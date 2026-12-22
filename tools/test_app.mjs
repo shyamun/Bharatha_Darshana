@@ -1,0 +1,420 @@
+// Opens the real site in a real browser and checks it the way a reader would use it.
+//
+//   node tools/test_app.mjs                 every test
+//   node tools/test_app.mjs pages offline   only these parts (pages, switch, layout, panels, offline)
+//
+// Needs Node 18 or newer and Playwright with Chromium.
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+import { extname, join, normalize } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const read = async (path) => JSON.parse(await readFile(join(ROOT, path), 'utf8'));
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' };
+
+const server = createServer(async (req, res) => {
+  const path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/\/$/, '/index.html');
+  try {
+    const body = await readFile(join(ROOT, path));
+    res.writeHead(200, { 'content-type': TYPES[extname(path)] || 'application/octet-stream', 'cache-control': 'no-store' }).end(body);
+  } catch { res.writeHead(404).end('not found'); }
+});
+await new Promise((done) => server.listen(0, '127.0.0.1', done));
+const SITE = `http://127.0.0.1:${server.address().port}/`;
+const browser = await chromium.launch();
+
+let passed = 0;
+const failed = [];
+const check = (ok, what) => { if (ok) passed += 1; else { failed.push(what); console.log(`  FAILED  ${what}`); } };
+
+const SCREENS = {
+  laptop: { viewport: { width: 1440, height: 900 }, screen: { width: 1440, height: 900 } },
+  phone: { viewport: { width: 390, height: 844 }, screen: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
+  sideways: { viewport: { width: 844, height: 390 }, screen: { width: 844, height: 390 }, isMobile: true, hasTouch: true },
+  tablet: { viewport: { width: 820, height: 1180 }, screen: { width: 820, height: 1180 }, isMobile: true, hasTouch: true },
+};
+
+// Opens a new reader's browser. Every console problem and failed request on any page is a failure.
+async function reader(kind, { saved = {}, expect = [], ...options } = {}) {
+  const ignore = [...expect, 'Service Worker registration blocked by Playwright'];
+  const context = await browser.newContext({ serviceWorkers: 'block', reducedMotion: 'reduce', ...SCREENS[kind], ...options });
+  if (Object.keys(saved).length) {
+    await context.addInitScript((x) => { for (const [k, v] of Object.entries(x)) if (localStorage.getItem(`bd.${k}`) === null) localStorage.setItem(`bd.${k}`, v); }, saved);
+  }
+  const page = await context.newPage();
+  const problem = (text) => { if (!ignore.some((x) => text.includes(x))) check(false, `${kind} ${page.url().split('#')[1] || 'home'}: ${text}`); };
+  page.on('console', (m) => { if (['error', 'warning'].includes(m.type())) problem(m.text()); });
+  page.on('pageerror', (e) => problem(e.message));
+  page.go = async (hash) => {
+    await page.goto(SITE + (hash ? `#${hash}` : ''));
+    await page.reload();
+    await ready(page);
+  };
+  page.to = async (hash) => { await page.evaluate((h) => { location.hash = h; }, hash); await ready(page, hash); };
+  return page;
+}
+const ready = (page, hash) => page.waitForFunction((h) => document.querySelector('#main h1') && (!h || document.documentElement.dataset.shown === h.split('--')[0]), hash);
+const html = (page, name) => page.evaluate((n) => document.documentElement.dataset[n], name);
+const pick = (page, name, value, inside = '') => page.locator(`${inside} input[data-pref="${name}"][value="${value}"]`).first().check({ force: true });
+const settle = (page) => page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+
+const chapterFile = await read('content/chapters/1.json');
+const peopleFile = (await read('content/people.json')).people;
+const events = chapterFile.events.map((id) => `1-${id}`);
+const persons = Object.keys(peopleFile).map((id) => `person-${id}`);
+const ALL = ['home', 'chapter-1', ...events, 'people', ...persons, 'about'];
+const MAIN = ['home', 'chapter-1', events[1], events[8], 'people', persons[5], 'about'];
+
+// What must be true of every page.
+const lookOver = (known) => {
+  const root = document.documentElement;
+  const main = document.querySelector('#main');
+  const faults = [];
+  if (root.scrollWidth > root.clientWidth + 1) faults.push(`scrolls sideways by ${root.scrollWidth - root.clientWidth}px`);
+  if (document.querySelectorAll('h1').length !== 1) faults.push('needs exactly one main heading');
+  if (!document.title || document.title.includes('undefined')) faults.push('has no title');
+  const text = document.body.innerText;
+  for (const bad of ['undefined', 'NaN', '[object', 'null,']) if (text.includes(bad)) faults.push(`shows "${bad}"`);
+  const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|kind|kinds|camp|stand|sources|map|draft|jump|about|error)\.[a-z]+(\.[a-z]+)*\b/g);
+  if (raw && raw.some((w) => !/\.(com|in|org)$/.test(w))) faults.push(`shows a word key: ${raw[0]}`);
+  for (const img of main.querySelectorAll('img')) { img.loading = 'eager'; if (!img.getAttribute('src')) faults.push('has a picture without a file'); }
+  for (const a of document.querySelectorAll('a[href^="#"]:not([data-cite]):not(.skip)')) {
+    const to = a.getAttribute('href').slice(1).split('--')[0];
+    if (!known.includes(to)) faults.push(`has a dead link: #${to}`);
+  }
+  for (const a of document.querySelectorAll('a[target="_blank"]')) if (!/^https:\/\//.test(a.href) || !a.rel.includes('noopener')) faults.push(`has an unsafe link: ${a.href}`);
+  const listed = new Set([...main.querySelectorAll('#sources .src-n')].map((n) => n.textContent));
+  for (const c of main.querySelectorAll('.cite')) for (const n of c.textContent.split(', ')) if (!listed.has(n)) faults.push(`source ${n} is not in the list`);
+  for (const el of document.querySelectorAll('button, a[href], input')) {
+    const name = el.getAttribute('aria-label') || el.textContent.trim() || el.closest('label')?.textContent.trim();
+    if (!name) faults.push(`has a control without a name: ${el.outerHTML.slice(0, 80)}`);
+  }
+  const ids = [...document.querySelectorAll('[id]')].map((e) => e.id);
+  const twice = ids.find((id, i) => ids.indexOf(id) !== i);
+  if (twice) faults.push(`uses the id "${twice}" twice`);
+  return faults;
+};
+
+const PARTS = {
+  // Every page, on both screens: opens, fits, no dead links, every source number is in the list.
+  async pages() {
+    const walk = async (kind, list, saved = {}) => {
+      const page = await reader(kind, { saved });
+      await page.go(list[0]);
+      for (const name of list) {
+        await page.to(name);
+        const faults = await page.evaluate(lookOver, ALL);
+        check(!faults.length, `${kind} ${name} ${faults.join('; ')}`);
+      }
+      await page.context().close();
+    };
+    const half = Math.ceil(ALL.length / 2);
+    await Promise.all([
+      walk('laptop', ALL.slice(0, half)), walk('laptop', ALL.slice(half)),
+      walk('phone', ALL.slice(0, half)), walk('phone', ALL.slice(half)),
+      walk('tablet', MAIN), walk('sideways', MAIN),
+      walk('phone', MAIN, { size: '1.4', side: 'left' }), walk('laptop', MAIN, { size: '1.4', side: 'right', theme: 'dark' }),
+    ]);
+    // Pictures really load.
+    const page = await reader('laptop');
+    await page.go('people');
+    const broken = await page.evaluate(async () => {
+      const all = [...document.querySelectorAll('#main img')];
+      all.forEach((i) => { i.loading = 'eager'; });
+      await Promise.all(all.map((i) => i.decode().catch(() => {})));
+      return all.filter((i) => !i.naturalWidth).map((i) => i.src);
+    });
+    check(!broken.length, `pictures that do not load: ${broken}`);
+    // A page that does not exist says so and offers a way back.
+    const lost = await reader('phone', { expect: ['404', 'Page could not be shown'] });
+    for (const name of ['nothing-here', 'chapter-2', '1-no-such-event', 'person-nobody', 'person-constructor', '%3Cimg%3E', '%']) {
+      await lost.go(name);
+      check(await lost.locator('#main a.button[href="#home"]').count() === 1, `#${name} shows the "could not be opened" page`);
+    }
+  },
+
+  // The Left / Both / Right switch.
+  async switch() {
+    const shows = (page) => page.evaluate(() => {
+      const seen = (s) => [...document.querySelectorAll(`#main ${s}`)].map((e) => e.offsetParent !== null);
+      return { left: seen('.side.L'), right: seen('.side.R'), facts: document.querySelector('#facts')?.innerText };
+    });
+    await Promise.all(['laptop', 'phone', 'tablet'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go(events[1]);
+      check(await html(page, 'side') === 'both', `${kind}: a first visit starts with both sides`);
+      const both = await shows(page);
+      check(both.left.every(Boolean) && both.right.every(Boolean), `${kind}: Both shows both tellings`);
+      for (const side of ['left', 'right']) {
+        const other = side === 'left' ? 'right' : 'left';
+        await pick(page, 'side', side, '#top');
+        const now = await shows(page);
+        check(now[side].every(Boolean) && !now[other].some(Boolean), `${kind}: ${side} shows only the ${side} telling`);
+        check(now.facts === both.facts, `${kind}: the facts are the same on ${side}`);
+        check(page.url().endsWith(`--${side}`), `${kind}: the address carries ${side}`);
+        await page.reload(); await ready(page);
+        check(await html(page, 'side') === side, `${kind}: ${side} is kept after reload`);
+        for (const name of ['chapter-1', persons[5], events[11]]) {
+          await page.to(name);
+          const here = await shows(page);
+          check(here[side].length && here[side].every(Boolean) && !here[other].some(Boolean), `${kind} ${name}: ${side} shows only the ${side} telling`);
+          const covered = await page.evaluate(() => {
+            const boxes = (row) => [...row.children].map((c) => c.getBoundingClientRect()).filter((r) => r.width > 5);
+            const over = (a, b) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 2 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 2;
+            return [...document.querySelectorAll('.duo')].some((row) => boxes(row).some((a, i, all) => all.slice(i + 1).some((b) => over(a, b))));
+          });
+          check(!covered, `${kind} ${name}: no column lies over another on ${side}`);
+        }
+        await page.to('people');
+        check(page.url().endsWith(`#people--${side}`), `${kind}: ${side} is kept on the next page`);
+        await page.to(events[1]);
+      }
+      await page.context().close();
+
+      // A shared link opens on its side.
+      const guest = await reader(kind);
+      await guest.go(`${events[4]}--left`);
+      check(await html(guest, 'side') === 'left', `${kind}: a shared link opens on its side`);
+      await guest.context().close();
+
+      // Flipping never loses the reader's place: every question, every change of side.
+      const place = await reader(kind, { saved: { side: 'left' } });
+      let worst = 0;
+      for (const name of [events[2], events[8]]) {
+        await place.go(name);
+        const rows = await place.locator('.duo.ask .mid h3').count();
+        for (let i = 0; i < rows; i++) {
+          for (const next of ['right', 'both', 'left']) {
+            const moved = await place.evaluate(async ([n, to]) => {
+              const h = document.querySelectorAll('.duo.ask .mid h3')[n];
+              const under = document.querySelector('#top').getBoundingClientRect().bottom + 70;
+              window.scrollBy({ top: h.getBoundingClientRect().top - under, behavior: 'instant' });
+              await new Promise((r) => requestAnimationFrame(r));
+              const before = h.getBoundingClientRect().top;
+              document.querySelector(`#top input[data-pref="side"][value="${to}"]`).click();
+              await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+              return Math.abs(h.getBoundingClientRect().top - before);
+            }, [i, next]);
+            worst = Math.max(worst, moved);
+          }
+        }
+      }
+      check(worst < 24, `${kind}: flipping keeps the reader's place (moved ${worst.toFixed(0)}px at worst)`);
+
+      // The button inside a telling flips it too.
+      await place.locator('.duo.ask .side.L button.flip').nth(1).click();
+      check(await html(place, 'side') === 'right', `${kind}: "See the Right's side" flips the page`);
+      const inView = await place.evaluate(() => { const b = document.querySelectorAll('.duo.ask .side.R')[1].getBoundingClientRect(); return b.top < innerHeight && b.bottom > 60; });
+      check(inView, `${kind}: the flipped answer is on the screen`);
+      await place.context().close();
+    }));
+    // The arrow keys move the switch.
+    const keys = await reader('laptop');
+    await keys.go(events[0]);
+    await keys.locator('#top input[data-pref="side"][value="both"]').focus();
+    await keys.keyboard.press('ArrowRight');
+    check(await html(keys, 'side') === 'right', 'the arrow keys move the switch');
+    // A choice in one tab shows in the other.
+    const twin = await keys.context().newPage();
+    await twin.goto(SITE); await ready(twin);
+    await pick(twin, 'side', 'left', '#top');
+    await keys.waitForFunction(() => document.documentElement.dataset.side === 'left', null, { timeout: 3000 }).then(() => check(true), () => check(false, 'another tab follows the choice'));
+  },
+
+  // Colours, layout, text size.
+  async layout() {
+    const start = async (kind, options) => { const page = await reader(kind, options); await page.go(events[1]); return page; };
+    const jobs = [
+      async () => {
+        for (const [kind, want] of [['laptop', 'laptop'], ['phone', 'phone'], ['sideways', 'phone'], ['tablet', 'phone']]) {
+          const page = await start(kind);
+          check(await html(page, 'layout') === want, `Automatic gives the ${want} layout on a ${kind} screen`);
+          await page.context().close();
+        }
+      },
+      async () => {
+        const page = await start('laptop');
+        await page.setViewportSize({ width: 700, height: 900 });
+        await page.waitForFunction(() => document.documentElement.dataset.layout === 'phone', null, { timeout: 3000 }).then(() => check(true), () => check(false, 'Automatic follows a window that gets narrow'));
+        await page.setViewportSize({ width: 1440, height: 900 });
+        await page.waitForFunction(() => document.documentElement.dataset.layout === 'laptop', null, { timeout: 3000 }).then(() => check(true), () => check(false, 'Automatic follows a window that gets wide'));
+        await pick(page, 'view', 'phone', '#top');
+        const narrow = await page.evaluate(() => [document.documentElement.dataset.layout, document.body.getBoundingClientRect().width]);
+        check(narrow[0] === 'phone' && narrow[1] < 430, `Phone on a laptop shows a phone-sized page (${narrow})`);
+        await page.reload(); await ready(page);
+        check(await html(page, 'layout') === 'phone', 'the chosen layout is kept after reload');
+        await page.locator('#top .gear').click();
+        await pick(page, 'view', 'auto', '#settings');
+        check(await html(page, 'layout') === 'laptop', 'Automatic brings the laptop layout back');
+      },
+      async () => {
+        const page = await start('phone');
+        await page.locator('#top .gear').click();
+        await pick(page, 'view', 'laptop', '#settings');
+        await settle(page);
+        const wide = await page.evaluate(() => [document.documentElement.dataset.layout, document.querySelector('#viewport-meta').content, document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1]);
+        check(wide[0] === 'laptop' && wide[1] === 'width=1280' && wide[2], `Laptop on a phone shows the laptop page (${wide})`);
+        for (const name of MAIN) { await page.to(name); const f = await page.evaluate(lookOver, ALL); check(!f.length, `laptop layout on a phone, ${name}: ${f.join('; ')}`); }
+      },
+      async () => {
+        for (const colorScheme of ['light', 'dark']) {
+          const page = await start('phone', { colorScheme });
+          check(await html(page, 'mode') === colorScheme, `Device colours follow a ${colorScheme} phone`);
+          await page.emulateMedia({ colorScheme: colorScheme === 'dark' ? 'light' : 'dark' });
+          await page.waitForFunction((was) => document.documentElement.dataset.mode !== was, colorScheme, { timeout: 3000 }).then(() => check(true), () => check(false, 'Device colours change with the phone'));
+          await page.locator('#top .gear').click();
+          await pick(page, 'theme', colorScheme, '#settings');
+          check(await html(page, 'mode') === colorScheme, `${colorScheme} can be chosen by hand`);
+          await page.reload(); await ready(page);
+          check(await html(page, 'mode') === colorScheme, `${colorScheme} is kept after reload`);
+          await page.context().close();
+        }
+      },
+      async () => {
+        const page = await start('laptop');
+        await page.locator('#top .gear').click();
+        const sizes = [];
+        for (const size of ['0.9', '1', '1.12', '1.25', '1.4']) { await pick(page, 'size', size, '#settings'); sizes.push(await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('#facts .steps li')).fontSize))); }
+        check(sizes.every((s, i) => !i || s > sizes[i - 1]), `text grows with each size (${sizes})`);
+      },
+      async () => {
+        // Text and its ground must differ enough to read (WCAG AA, 4.5 to 1), in both colour themes.
+        const page = await start('laptop');
+        for (const mode of ['light', 'dark']) {
+          await pick(page, 'theme', mode, '#top');
+          const low = await page.evaluate(() => {
+            const css = getComputedStyle(document.documentElement);
+            const light = (name) => {
+              const hex = css.getPropertyValue(name).trim().slice(1);
+              const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+              return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+            };
+            const pairs = [['--ink', '--bg'], ['--ink2', '--bg'], ['--ink2', '--wash'], ['--ink', '--wash'], ['--fact', '--bg'], ['--fact', '--wash'], ['--L-on', '--L'], ['--R-on', '--R'], ['--L-text', '--L-wash'], ['--R-text', '--R-wash'], ['--L-text', '--bg'], ['--R-text', '--bg'], ['--ink', '--L-wash'], ['--ink', '--R-wash'], ['--L-text', '--L-line'], ['--R-text', '--R-line'], ['--ink', '--land']];
+            return pairs.map(([a, b]) => { const [x, y] = [light(a), light(b)].sort((p, q) => q - p); return [`${a} on ${b}`, (x + 0.05) / (y + 0.05)]; }).filter(([, ratio]) => !(ratio >= 4.5)).map(([n, ratio]) => `${n} ${ratio.toFixed(2)}`);
+          });
+          check(!low.length, `${mode}: hard to read: ${low.join(', ')}`);
+        }
+      },
+    ];
+    await Promise.all(jobs.map((job) => job()));
+  },
+
+  // Sources, settings, people filter, page links, back button.
+  async panels() {
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go(events[2]);
+      const marker = page.locator('#facts .cite').first();
+      const count = (await marker.textContent()).split(', ').length;
+      await marker.click();
+      check(await page.locator('#drawer .src').count() === count, `${kind}: a source number opens its sources`);
+      check(await page.locator('#drawer').isVisible(), `${kind}: the drawer is on the screen`);
+      await page.keyboard.press('Escape');
+      check(!(await page.locator('#drawer').isVisible()), `${kind}: Escape closes the drawer`);
+      check(await marker.evaluate((m) => document.activeElement === m), `${kind}: focus goes back to the number`);
+      await page.locator('#top .gear').click();
+      check(await page.locator('#settings').isVisible(), `${kind}: the settings open`);
+      await page.keyboard.press('Shift+Tab');
+      check(await page.evaluate(() => document.querySelector('#settings').contains(document.activeElement)), `${kind}: the Tab key stays inside the settings`);
+      await page.mouse.click(kind === 'phone' ? 180 : 300, kind === 'phone' ? 120 : 600);
+      check(!(await page.locator('#settings').isVisible()), `${kind}: a tap outside closes the settings`);
+
+      // The links under the title go to their part of the page.
+      await page.locator('.jump button[data-goto="disputed"]').click();
+      await page.waitForTimeout(150);
+      const top = await page.evaluate(() => document.querySelector('#disputed').getBoundingClientRect().top);
+      check(top > 0 && top < 220, `${kind}: "Still disputed" scrolls to that part (${top.toFixed(0)}px)`);
+
+      // The back button returns to the same place.
+      await page.locator('.pager a.next').scrollIntoViewIfNeeded();
+      await page.waitForTimeout(250);
+      const from = await page.evaluate(() => scrollY);
+      await page.locator('.pager a.next').click();
+      await ready(page, events[3]);
+      check(await page.evaluate(() => scrollY) === 0, `${kind}: the next page starts at the top`);
+      await page.goBack();
+      await ready(page, events[2]);
+      const back = await page.evaluate(() => scrollY);
+      check(from > 500 && Math.abs(back - from) < 60, `${kind}: Back returns to the place on the page (${from.toFixed(0)}, then ${back.toFixed(0)})`);
+
+      await page.to('people');
+      await page.locator('[data-filter="right"]').click();
+      const shown = await page.evaluate(() => [...document.querySelectorAll('[data-camp]')].filter((g) => g.offsetParent).map((g) => g.dataset.camp));
+      check(shown.join() === 'right', `${kind}: the people filter shows one group`);
+      const report = await page.evaluate(async () => { location.hash = '1-quit-india'; await new Promise((r) => setTimeout(r, 400)); return document.querySelector('.page-tools a').href; });
+      check(/^https:\/\/github\.com\/[^/]+\/[^/]+\/issues\/new\?title=.*Quit/.test(report), `${kind}: "Report a problem" names the page`);
+      await page.context().close();
+    }));
+    // Listen, with a stand-in voice: reads only what is showing, sentence by sentence, and stops.
+    const ear = await reader('phone', { saved: { side: 'left' } });
+    await ear.context().addInitScript(() => {
+      window.heard = [];
+      window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+      const voice = { addEventListener() {}, getVoices: () => [{ lang: 'en_IN', name: 'Stand-in' }], cancel() { this.off = true; },
+        speak(u) { this.off = false; window.heard.push(u.text); setTimeout(() => { if (!this.off) u.onend(); }, window.pace || 1); } };
+      Object.defineProperty(window, 'speechSynthesis', { get: () => voice });
+    });
+    await ear.go(events[4]);
+    const button = ear.locator('[data-listen]').first();
+    check(await button.isVisible(), 'Listen shows when the device has a voice');
+    await button.click();
+    await ear.waitForFunction(() => document.querySelector('[data-listen]').getAttribute('aria-pressed') === 'false', null, { timeout: 20000 });
+    const spoken = await ear.evaluate(() => ({ heard: window.heard, right: [...document.querySelectorAll('.side.R [data-say]')].map((e) => e.firstChild.textContent.trim().slice(0, 60)), marks: document.querySelectorAll('.reading').length }));
+    const told = spoken.heard.join(' ');
+    check(spoken.heard.length > 60 && spoken.heard.every((x) => x.length > 1 && x.length < 420), `Listen reads short pieces (${spoken.heard.length}, longest ${Math.max(...spoken.heard.map((x) => x.length))})`);
+    check(!spoken.right.some((x) => told.includes(x)), 'Listen never reads the side that is hidden');
+    check(spoken.marks === 0, 'Listen leaves no mark on the page when it ends');
+    await ear.evaluate(() => { window.pace = 90; });          // now a voice slow enough to be stopped
+    await button.click(); await ear.waitForTimeout(200);
+    check(await button.getAttribute('aria-pressed') === 'true', 'Listen starts again');
+    await button.click();
+    const count = await ear.evaluate(() => window.heard.length);
+    await ear.waitForTimeout(400);
+    check(await ear.evaluate(() => window.heard.length) === count, 'Stop really stops');
+
+    // Without a saved copy of the reader's choices (private window) the site still works.
+    const shy = await reader('phone');
+    await shy.context().addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }); });
+    await shy.go(events[0]);
+    await pick(shy, 'side', 'right', '#top');
+    check(await html(shy, 'side') === 'right', 'works when the browser blocks saving');
+  },
+
+  // After one visit the whole site opens without internet.
+  async offline() {
+    const page = await reader('phone', { serviceWorkers: 'allow', expect: ['ERR_INTERNET_DISCONNECTED', 'Failed to fetch'] });
+    await page.go('home');
+    await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 15000 });
+    const missing = await page.evaluate(async () => {
+      const code = await (await fetch('offline-files.js')).text();
+      const files = JSON.parse(code.slice(code.indexOf('['), code.lastIndexOf(']') + 1));
+      const gone = [];
+      for (const f of files) if (!(await caches.match(new URL(f, location.href)))) gone.push(f);
+      return gone;
+    });
+    check(!missing.length, `files not saved for offline: ${missing}`);
+    await page.context().setOffline(true);
+    for (const name of ['home', 'chapter-1', events[11], persons[0], 'about']) {
+      await page.goto(`${SITE}#${name}`); await page.reload();
+      const ok = await page.waitForFunction((n) => document.documentElement.dataset.shown === n && document.querySelector('#main h1') && !document.querySelector('#main a.button[href="#home"]'), name, { timeout: 8000 }).then(() => true, () => false);
+      check(ok, `${name} opens without internet`);
+    }
+    const old = await page.evaluate(async () => (await caches.keys()).filter((k) => k.startsWith('bharatha-')).length);
+    check(old === 1, `only one saved copy is kept (${old})`);
+  },
+};
+
+const wanted = process.argv.slice(2).filter((a) => PARTS[a]);
+const began = Date.now();
+for (const name of wanted.length ? wanted : Object.keys(PARTS)) {
+  const before = failed.length;
+  try { await PARTS[name](); } catch (error) { check(false, `${name} stopped: ${error.message.split('\n')[0]}`); }
+  console.log(`${failed.length === before ? 'ok    ' : 'FAILED'} ${name}`);
+}
+await browser.close();
+server.close();
+console.log(`\n${passed} passed, ${failed.length} failed, ${((Date.now() - began) / 1000).toFixed(0)} s`);
+process.exit(failed.length ? 1 : 0);

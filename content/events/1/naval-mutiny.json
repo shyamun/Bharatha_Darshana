@@ -1,0 +1,89 @@
+{
+ "id": "naval-mutiny",
+ "chapter": 1,
+ "n": 7,
+ "when": "February 1946",
+ "start": "1946-02-18",
+ "place": "Bombay and Karachi",
+ "pins": [{"n": "Bombay", "lon": 72.84, "lat": 18.93}, {"n": "Karachi", "lon": 66.99, "lat": 24.84}],
+ "title": "The naval mutiny",
+ "oneLine": "Sailors take over their ships and fly three party flags together. Their own leaders ask them to surrender.",
+ "headline": {
+  "left": "The revolution the leaders refused",
+  "right": "The day Britain lost its soldiers"
+ },
+ "speakers": {
+  "left": "The Communist Party, which called the Bombay strike, and Aruna Asaf Ali, who wanted unity on the barricades.",
+  "right": "RSS writers today, who call it the last battle of independence and the true reason the British left."
+ },
+ "facts": {
+  "steps": [
+   {"d": "January 1946", "t": "Indian airmen at many air force stations go on strike over pay, food and unequal treatment.", "s": ["r-navy", "w-navy"]},
+   {"d": "18 February", "t": "Sailors at HMIS Talwar in Bombay stop work over bad food and racist abuse. The strike spreads to ships and shore bases.", "s": ["w-navy"]},
+   {"d": "Their demands", "t": "Better food and equal pay, freedom for INA prisoners, and the return of Indian troops from Indonesia. They raise the flags of Congress, the League and the Communist Party together.", "s": ["w-navy"]},
+   {"d": "19 February", "t": "In London, Prime Minister Attlee tells Parliament that three ministers will go to India to agree on how it will govern itself. He links this to a policy announced in September 1945.", "s": ["p-commons-mission"]},
+   {"d": "21–22 February", "t": "Workers strike across Bombay in support, at the call of the Communist Party. Police and British troops fire on crowds. In Karachi the crew of HMIS Hindustan fight the army with the ship’s guns.", "s": ["w-navy", "l-basu"]},
+   {"d": "23 February", "t": "Vallabhbhai Patel, and Jinnah too, ask the sailors to give in and promise that they will not be punished. The strike ends.", "s": ["w-navy"]},
+   {"d": "Afterwards", "t": "476 sailors are dismissed. Neither India nor Pakistan takes them back after 1947.", "s": ["w-navy"]}
+  ],
+  "numbers": [
+   {"k": "Sailors who joined", "v": "10,000 to 20,000", "note": "On 56 to 78 ships, by different counts", "s": ["w-navy"]},
+   {"k": "People killed in Bombay", "v": "Up to 236", "note": "Mostly civilians", "s": ["w-navy"]},
+   {"k": "Sailors killed in Karachi", "v": "8 to 14", "note": "", "s": ["w-navy"]},
+   {"k": "Sailors dismissed", "v": "476", "note": "", "s": ["w-navy"]}
+  ]
+ },
+ "agree": [
+  {"t": "The sailors were treated unjustly, first by the British and then by free India, which did not take them back.", "s": ["w-navy", "l-basu", "r-navy"]},
+  {"t": "The mutiny told London that it could no longer count on Indian forces.", "s": ["r-navy", "l-basu"]}
+ ],
+ "tellings": [
+  {
+   "q": "What kind of revolt was it?",
+   "left": {"t": "A workers’ and sailors’ revolt. It began with bad food and insults and became political within hours. The men flew the flags of Congress, the League and the Communist Party on one mast. When the government threatened to bomb them, the mill hands of Bombay walked out, and the railwaymen of Bengal and Assam struck too. For a few days a different India could be seen, where class counted more than religion.", "s": ["w-navy", "l-basu"]},
+   "right": {"t": "A soldiers’ revolt, and the last battle for freedom. The airmen struck in January, the sailors in February, and the army’s signalmen at Jabalpur soon after. They had been moved by Bose and by the trial of his men, and they asked for the release of INA prisoners. The Raj had lived through 1857, 1920 and 1942 because Indian soldiers obeyed. In February 1946 they stopped obeying.", "s": ["r-navy", "w-navy"]}
+  },
+  {
+   "q": "Why did it end so quickly?",
+   "left": {"t": "Because the big leaders were afraid of it. Patel told the sailors to surrender and Jinnah agreed. Gandhi said that if they had mutinied for India’s freedom, they were doubly wrong. Congress was weeks away from taking office and wanted an obedient navy to inherit. Jyoti Basu’s judgment is that the Congress leadership did not appreciate the revolutionary situation. People died on the streets of Bombay with no party of power behind them.", "s": ["w-navy", "l-basu"]},
+   "right": {"t": "Because the Congress leaders were close to a settlement and feared losing control of it. They had never planned for the day the forces came over to India’s side. Savarkar had said for years that freedom needed the army, and here was the moment. Instead the men were told to give up on a promise of no punishment. That promise was broken, and their names were left out of the story told to children.", "s": ["r-navy", "r-keer", "w-navy"]}
+  },
+  {
+   "q": "Did it make the British leave?",
+   "left": {"t": "It was one blow among many. In 1946 strikes cost more than twelve million working days, and peasants were about to rise in Bengal and Telangana. The mutiny mattered because it joined the men in uniform to the men in the mills. An empire can survive a protest, and it can sometimes survive a mutiny. It cannot survive both at once, in the same city, on the same day.", "s": ["w-navy", "l-basu", "w-tebhaga"]},
+   "right": {"t": "More than anything else did. Organiser points to the dates. The forces revolted in January and February 1946, and the plan to leave took shape after that. In 1967 the British High Commissioner, John Freeman, said that the mutiny had raised the fear of another 1857. Attlee’s ministers were in Delhi five weeks later. Britain left on a table, with signatures, because it dared not wait for the barracks.", "s": ["r-navy", "w-navy"]}
+  },
+  {
+   "q": "What was lost?",
+   "left": {"t": "The chance of a united freedom from below. Aruna Asaf Ali had said it was easier to unite Hindus and Muslims at the barricade than on the constitutional front. She was proved right within six months. The leaders chose the conference table, and by August Calcutta was burning. The unity of February was real. It was allowed to die because it threatened those who hoped to inherit the state as it stood.", "s": ["w-navy", "w-calcutta", "l-basu"]},
+   "right": {"t": "Honour for the men in uniform. Hundreds were thrown out, and free India did not call them back. The nation learned that it won freedom without weapons, and forgot sailors, airmen and Bose’s soldiers. For writers of this side that is not a small mistake in a textbook. A country that forgets its soldiers at its birth learns to neglect its defence, and India paid for that neglect later.", "s": ["r-navy", "w-navy", "r-women"]}
+  }
+ ],
+ "voices": {
+  "left": [
+   {"who": "Jyoti Basu", "role": "Communist leader who organised the railway strike", "when": "1997", "text": "This conjunction between civil and military unrest constituted a historic chapter in our glorious struggle for freedom. Unfortunately, the dominant Congress leadership did not appreciate the revolutionary situation.", "s": ["l-basu"]}
+  ],
+  "right": [
+   {"who": "Bhagwati Prakash Sharma", "role": "Writing in Organiser", "when": "2026", "text": "The British had ruled Bharat for around two centuries and had overcome the armed rebellion of 1857, the Non-Cooperation Movement of 1920-22, and the Quit India Movement of 1942-43, solely on the strength and loyalty of the Armed Forces…", "s": ["r-navy"]}
+  ]
+ },
+ "hard": {
+  "left": [
+   {"q": "Was there really a revolution to win?", "a": "It lasted five days. The sailors had no plan beyond their demands, and the Communist Party had not prepared one either. The government brought in British troops and ended it by force and by promises.", "s": ["w-navy"]},
+   {"q": "Who had helped fill these ranks?", "a": "During the war the Communist Party supported recruitment, as part of the people’s war. In 1946 it praised the men for turning against the service it had asked them to join.", "s": ["w-navy", "w-cpi"]}
+  ],
+  "right": [
+   {"q": "Did the RSS or the Mahasabha support it then?", "a": "The RSS neither supported nor joined it, by the standard account, and we found no sign that the Mahasabha did. The strike call came from communists and socialists. The praise in Organiser comes eighty years later.", "s": ["w-navy", "w-rss"]},
+   {"q": "Who told the sailors to surrender?", "a": "Vallabhbhai Patel, the leader this side honours most. He wanted discipline in the forces that India was about to inherit. That reason deserves the same attention as Nehru’s mistakes.", "s": ["w-navy", "w-patel"]}
+  ]
+ },
+ "outside": [
+  {"who": "M. K. Gandhi", "t": "He blamed the violence and said that such a revolt could be right only at the call of a prepared revolutionary party.", "s": ["w-navy"]},
+  {"who": "The sailors themselves", "t": "B. C. Dutt, who painted “Quit India” on the walls of HMIS Talwar, and strike leaders M. S. Khan and Madan Singh are among the few names we know. Most of the strike committee were under 25, and most remain unknown.", "s": ["w-navy"]}
+ ],
+ "disputed": [
+  {"q": "How large was it?", "t": "Counts run from 10,000 sailors on 56 ships to 20,000 sailors on 78 ships.", "s": ["w-navy"]},
+  {"q": "Did it decide the date of independence?", "t": "The war had emptied Britain’s treasury, and by one account London had already decided late in 1945 to end its rule. Attlee announced the Cabinet Mission one day after the sailors stopped work, so it was not sent because of them. Organiser says that the revolt of the forces, airmen first, is what decided Britain. We found no British paper that settles the question.", "s": ["w-partition", "p-commons-mission", "r-navy"]}
+ ],
+ "people": ["vallabhbhai-patel", "aruna-asaf-ali", "mahatma-gandhi", "muhammad-ali-jinnah", "pc-joshi"]
+}

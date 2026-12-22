@@ -1,0 +1,88 @@
+{
+ "id": "elections-1945-46",
+ "chapter": 1,
+ "n": 6,
+ "when": "Winter 1945–46",
+ "start": "1945-12-01",
+ "place": "All provinces of British India",
+ "pins": [{"n": "Delhi", "lon": 77.21, "lat": 28.61}, {"n": "Lucknow", "lon": 80.95, "lat": 26.85}, {"n": "Calcutta", "lon": 88.36, "lat": 22.57}, {"n": "Lahore", "lon": 74.34, "lat": 31.55}],
+ "title": "The elections of 1945–46",
+ "oneLine": "Congress sweeps the general seats and the League sweeps the Muslim seats. Most Indians cannot vote.",
+ "headline": {
+  "left": "A small electorate decides for everyone",
+  "right": "Muslim voters choose the League, and Pakistan"
+ },
+ "speakers": {
+  "left": "The Communist Party, which fought this election on its own, and historians who study the narrow franchise.",
+  "right": "The Hindu Mahasabha, which was crushed at the polls, and later nationalist writers."
+ },
+ "facts": {
+  "steps": [
+   {"d": "September 1945", "t": "After the war ends, Viceroy Wavell announces elections to the central and provincial assemblies.", "s": ["r-keer", "w-1945"]},
+   {"d": "The campaign", "t": "The League asks Muslims to vote for one thing, Pakistan. Congress promises freedom for an undivided India.", "s": ["w-1946", "r-keer"]},
+   {"d": "December 1945", "t": "In the Central Assembly the League wins all 30 Muslim seats. Congress wins 57 of the 102 elected seats.", "s": ["w-1945"]},
+   {"d": "January – March 1946", "t": "In the provinces Congress wins 923 of 1,585 seats. The League wins about 87% of the Muslim seats.", "s": ["w-1946"]},
+   {"d": "After the count", "t": "Congress forms governments in most provinces. The League governs Bengal and Sindh. In Punjab the Unionist Khizar Hayat Tiwana leads a coalition against the League.", "s": ["w-1946", "w-khizar"]}
+  ],
+  "numbers": [
+   {"k": "Indians who could vote", "v": "About 10%", "note": "About 13% among Muslims", "s": ["w-1946"]},
+   {"k": "Muslim seats won by the League, 1937", "v": "111 of 478", "note": "Tables differ slightly", "s": ["w-1937"]},
+   {"k": "Muslim seats won by the League, 1946", "v": "About 429 of 492", "note": "Some tables say 425", "s": ["w-1946"]},
+   {"k": "Seats won by the Communist Party", "v": "8 of 108 fought", "note": "About 2.5% of the vote", "s": ["w-cpi", "w-1946"]}
+  ]
+ },
+ "agree": [
+  {"t": "The result made the League the main voice of Muslims at the bargaining table.", "s": ["w-1946", "r-1946"]},
+  {"t": "Congress asked for votes for an undivided India, and could not keep that promise.", "s": ["r-keer", "w-partition"]}
+ ],
+ "tellings": [
+  {
+   "q": "What did the result mean?",
+   "left": {"t": "Less than people claim. Only about one Indian in ten could vote. The rest did not own or earn enough to qualify. Muslims voted in Muslim seats and others in general seats, so no candidate had to win over both. It was a contest inside boxes that the British had made. To call this a vote of Indian Muslims for Partition is to let the few speak for the many.", "s": ["w-1946", "p-cpi-manifesto"]},
+   "right": {"t": "Exactly what the League said it meant. Its slogan was Pakistan, and it won about 87% of the Muslim seats. In Bihar it went from none to 34 of 40, and in the United Provinces it took 54 of 64, though neither place could ever be in Pakistan. A limited vote is still a vote, and no party of poor Muslims rose up to disown it. Nationalists ask why this is so seldom taught.", "s": ["r-1946", "w-1946"]}
+  },
+  {
+   "q": "Why did the League win so big?",
+   "left": {"t": "Because Pakistan was never clearly explained, so each voter could hear what they hoped for in it. By one account even educated Muslims did not know what it meant. Congress had helped the League by refusing to share power in the United Provinces in 1937. Separate voting then did the rest. It rewarded every candidate for speaking only to his own community, and punished anyone who tried to speak to both.", "s": ["w-1946", "w-1937", "w-partition"]},
+   "right": {"t": "Because for years everyone had treated it as the voice of all Muslims. Gandhi went to Jinnah’s door in 1944, and the Viceroy gave him a veto in 1945. Religion did the rest. The campaign made casting the vote an Islamic act. Muslims who wanted a united India, like Punjab’s Unionists, were left without friends in Delhi and were swept away.", "s": ["w-simla", "w-1946", "w-khizar", "w-opposed"]}
+  },
+  {
+   "q": "What of the smaller parties?",
+   "left": {"t": "Communists asked all parties to stop fighting each other and fight the British. They won only eight seats, seven of them reserved for labour. Many voters could not forgive 1942. But the party still won more than six lakh votes with an electorate that shut out most workers and peasants. Its manifesto said that the franchise denied a vote to 70% of adults, and that a real verdict needed a real vote.", "s": ["w-cpi", "p-cpi-manifesto", "w-1946"]},
+   "right": {"t": "The Mahasabha warned that a vote for Congress was a vote for Pakistan. Hindus did not listen. It had little money and few newspapers, and Savarkar lay ill. Mookerjee withdrew from the central contest and won only a university seat in Bengal. Voters trusted Congress when it swore by an undivided India. Within eighteen months, the Mahasabha says, that promise was broken without going back to ask them.", "s": ["r-keer", "w-mookerjee", "w-1945"]}
+  },
+  {
+   "q": "Whom did it hurt?",
+   "left": {"t": "Everyone who wanted to live as neighbours. After the count, both big parties could say they spoke for a whole people. Tenants, workers, women and most Dalits had hardly voted, and nobody at the table carried their questions about land, wages and bread. The fight became one about flags and borders. The poor, who had the least say in the election, would pay the most for its result.", "s": ["w-1946", "p-cpi-manifesto", "w-partition"]},
+   "right": {"t": "Hindus and Sikhs of Punjab, Bengal, Sindh and the Frontier. In Delhi, Congress spoke for them as part of a large majority. In their own provinces they were a minority under parties that wanted another country. The election had shown what was coming, and no one told them to get ready. The Mahasabha did say so, and was called communal for it. A year later they were on the roads.", "s": ["r-keer", "w-1946", "w-homeland"]}
+  }
+ ],
+ "voices": {
+  "left": [
+   {"who": "Communist Party of India", "role": "Election manifesto", "when": "January 1946", "text": "Indian must not fight Indian but all Indians together must fight the British enslavers!", "s": ["p-cpi-manifesto"]}
+  ],
+  "right": [
+   {"who": "Hindu Mahasabha", "role": "Election slogan, as told by Savarkar’s biographer", "when": "Winter 1945–46", "text": "By our way lies, O Hindus, your salvation, Congress way lies your destruction and ruin.", "s": ["r-keer"]}
+  ]
+ },
+ "hard": {
+  "left": [
+   {"q": "Did the Left help the League’s cause?", "a": "In part. The party had backed a right to secede since 1942, and one of its members wrote the League’s Punjab manifesto. Its own plan called for seventeen separate constituent assemblies.", "s": ["p-cpi-pakistan", "p-cpi-manifesto", "r-cpi"]},
+   {"q": "Is a 10% electorate a full answer?", "a": "No. The same narrow franchise gave Congress its victory. If it cannot speak for Muslims, it cannot fully speak for anyone else in 1946 either.", "s": ["w-1946"]}
+  ],
+  "right": [
+   {"q": "Why did Hindus reject the Mahasabha?", "a": "They had a free choice in the general seats, and they chose Congress almost everywhere. The table of the new Central Assembly has no Mahasabha seats at all. The party could not claim to speak for Hindus.", "s": ["w-1945", "r-keer"]},
+   {"q": "Did every Muslim want Pakistan?", "a": "No. The Frontier, almost wholly Muslim, elected Congress. Muslim parties and clerics such as the Jamiat Ulama-i-Hind opposed Partition, and most Muslims had no vote.", "s": ["w-1946", "w-opposed", "w-khudai"]}
+  ]
+ },
+ "outside": [
+  {"who": "Ambedkar’s party", "t": "The Scheduled Castes Federation did badly. Ambedkar had long argued that Dalits could not choose their own voice when others voted for the seats kept for them.", "s": ["w-ambedkar"]},
+  {"who": "The Frontier’s Red Shirts", "t": "Ghaffar Khan’s movement won the North-West Frontier for Congress, against the League, in a province where almost everyone was Muslim.", "s": ["w-1946", "w-khudai"]},
+  {"who": "Punjab Unionists", "t": "Khizar Hayat Tiwana’s party of Muslim, Hindu and Sikh landowners lost most Muslim seats to the League. He stayed premier for a year by joining hands with Congress and the Akalis. He liked to point out that he had Hindu and Sikh relatives of the same clan.", "s": ["w-khizar", "w-unionist"]}
+ ],
+ "disputed": [
+  {"q": "Was it a vote on Partition?", "t": "The League said yes. Many voters may have understood Pakistan as a promise of dignity or land, with no idea where a border would run. Historians still argue over this.", "s": ["w-1946", "w-partition"]},
+  {"q": "Exactly how many seats?", "t": "Published tables differ for the League total and for Punjab. We show the range instead of picking one.", "s": ["w-1946"]}
+ ],
+ "people": ["muhammad-ali-jinnah", "jawaharlal-nehru", "khizar-tiwana", "khan-abdul-ghaffar-khan", "syama-prasad-mookerjee", "b-r-ambedkar", "pc-joshi"]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "bengal-famine",
+ "chapter": 1,
+ "n": 3,
+ "when": "1943",
+ "start": "1943-03-11",
+ "place": "Bengal",
+ "pins": [{"n": "Calcutta", "lon": 88.36, "lat": 22.57}, {"n": "Midnapore", "lon": 87.32, "lat": 22.42}],
+ "title": "The Bengal famine",
+ "oneLine": "Up to 3.8 million people die while a war is being won in their name.",
+ "headline": {
+  "left": "The poor are made to pay for the war",
+  "right": "Misrule in London, and misrule in Calcutta"
+ },
+ "speakers": {
+  "left": "Communists who ran relief kitchens, and left-wing economists who later studied the famine.",
+  "right": "Mookerjee, who organised relief and attacked the government, and nationalist writers after him."
+ },
+ "facts": {
+  "steps": [
+   {"d": "March – May 1942", "t": "Burma falls and its rice stops coming. Fearing a Japanese landing, the government removes rice from coastal Bengal and takes away about 45,000 boats. This is called the denial policy.", "s": ["w-famine"]},
+   {"d": "16–17 October 1942", "t": "A cyclone strikes the coast and kills about 14,500 people. Crop disease follows.", "s": ["w-famine"]},
+   {"d": "From December 1942", "t": "The War Cabinet in London refuses or cuts repeated requests to ship food grain to India.", "s": ["w-famine"]},
+   {"d": "11 March 1943", "t": "Bengal gives up its price controls. Rice runs out of reach of the poor.", "s": ["w-famine"]},
+   {"d": "March – April 1943", "t": "The Governor makes Fazlul Huq, the premier, sign a letter of resignation. A month later a Muslim League ministry led by Khawaja Nazimuddin takes over, with H. S. Suhrawardy in charge of civil supplies.", "s": ["w-huq", "r-mookerjee", "w-suhrawardy"]},
+   {"d": "22 August 1943", "t": "The Statesman prints photographs of people starving in Calcutta. The government never officially declares a famine.", "s": ["w-famine"]},
+   {"d": "October 1943", "t": "The new Viceroy, Lord Wavell, uses the army to move food and relief.", "s": ["w-famine", "w-wavell"]}
+  ],
+  "numbers": [
+   {"k": "Deaths", "v": "0.8 to 3.8 million", "note": "The official inquiry said about 1.5 million", "s": ["w-famine"]},
+   {"k": "Boats taken from the coast", "v": "About 45,000", "note": "Another account counts 8,000 destroyed fishing boats", "s": ["w-famine", "l-patnaik"]},
+   {"k": "Price of rice in Calcutta, per maund", "v": "Rs 6 to Rs 40", "note": "January 1942 to October 1943", "s": ["l-patnaik"]},
+   {"k": "Food supply in 1943", "v": "13% more than in 1941", "note": "Amartya Sen’s estimate, questioned by others", "s": ["w-famine"]}
+  ]
+ },
+ "agree": [
+  {"t": "British war policy in London and Delhi carries a heavy share of the guilt.", "s": ["l-patnaik", "r-mookerjee", "w-famine"]},
+  {"t": "Landless workers, fishermen and boatmen died first and in the largest numbers.", "s": ["w-famine"]}
+ ],
+ "tellings": [
+  {
+   "q": "What caused it?",
+   "left": {"t": "Not nature. Amartya Sen found that food supply was only about 5% below the average of the five years before, and higher than in 1941, when there was no famine. What the poor lost was the power to buy. Utsa Patnaik argues that Britain paid for its war by pushing prices up on purpose, far ahead of what people earned. She calls it profit inflation. In Calcutta a maund of rice went from Rs 6 to Rs 40 in less than two years.", "s": ["w-famine", "l-patnaik"]},
+   "right": {"t": "Bad policy, piled up at two levels. London refused ships, and the army’s denial policy took the rice and the boats of coastal Bengal. Then a League ministry, brought in by the Governor, let a food shortage grow into a full famine. It denied that there was a shortage at all. The economic historian Tirthankar Roy, who belongs to neither camp, also puts much of the blame on the government in Calcutta.", "s": ["r-mookerjee", "w-famine", "w-suhrawardy"]}
+  },
+  {
+   "q": "Who was guilty?",
+   "left": {"t": "The empire first. Churchill’s War Cabinet turned down plea after plea for grain. The writer Madhusree Mukerjee reads the record as a will to punish. Wavell, no radical, called it one of the greatest disasters that had befallen any people under British rule. Next come the traders: the official inquiry worked out that nearly a thousand rupees of profit was made for every person who died.", "s": ["w-famine"]},
+   "right": {"t": "London first, and here Left and Right stand together. But guilt in London should not hide guilt in Calcutta. The official inquiry said it lay in the power of the Government of Bengal, by bold and well-planned steps at the right time, to have largely prevented the tragedy. The minister in charge of supplies was Suhrawardy. Three years later he was the premier when Calcutta burned.", "s": ["w-famine", "w-suhrawardy", "r-mookerjee"]}
+  },
+  {
+   "q": "Who helped the starving?",
+   "left": {"t": "Communists opened relief kitchens and ran campaigns, and Jyoti Basu says this won them the respect of ordinary people. The party’s paper People’s War sent the photographer Sunil Janah into the villages, and his pictures showed India what officials would not say. Writers, singers and theatre groups carried the story from town to town. Out of that work grew the cultural movement that shaped Bengal for a generation.", "s": ["w-famine", "l-basu"]},
+   "right": {"t": "Mookerjee did, when the government would not. Out of office, he brought together the Mahabodhi Society, the Ramakrishna Mission and the Marwari Relief Society to feed people, and he attacked the ministry in the assembly. Organiser says he worked without rest through one of the worst famines in history. Temples, traders’ bodies and monks did what the state had failed to do. That service is rarely mentioned today.", "s": ["w-mookerjee", "r-mookerjee"]}
+  },
+  {
+   "q": "What does it prove?",
+   "left": {"t": "That hunger is about power more than about food. There was rice in Bengal, but it moved towards money, the army and the city. The same rule of property that starved the labourer in 1943 made sharecroppers rise in 1946 and demand two-thirds of the crop. Freedom that did not change who owns the land and the grain would leave the poor just as open to the next disaster.", "s": ["w-famine", "w-tebhaga", "l-basu"]},
+   "right": {"t": "That a people without a state of its own cannot protect itself. India’s grain, boats and trains were used for a war that India had not chosen, and nobody in power answered to the hungry. It also shows what weak and divided government in Bengal could cost. Mookerjee took from it the belief that Bengal’s Hindus could not trust their lives to a League government. He acted on that in 1947.", "s": ["r-mookerjee", "w-homeland", "r-bengal"]}
+  }
+ ],
+ "voices": {
+  "left": [
+   {"who": "Utsa Patnaik", "role": "Marxist economist", "when": "Introduction to The Man-Made Famine", "text": "Three million deaths from starvation, including at least a million children, as the result of Britain extracting £1,600 million from India to finance Allied forces during the War, through a deliberate Profit Inflation…", "s": ["l-patnaik"]}
+  ],
+  "right": [
+   {"who": "Sudip Kar Purkayastha", "role": "Writing in Organiser", "when": "2026", "text": "In Bengal, with a complicit League ministry in place, the British escalated the food shortage into a full-scale famine and epidemic that claimed approximately 3.5 million lives.", "s": ["r-mookerjee"]}
+  ]
+ },
+ "hard": {
+  "left": [
+   {"q": "Did the communists go easy on Britain?", "a": "Their critics say so. The party backed the war effort in 1943. Organiser says it blamed black marketeers and Japan while avoiding criticism of British war policy.", "s": ["r-netaji", "w-cpi"]},
+   {"q": "Was there really enough rice?", "a": "Not everyone agrees. Mark Tauger and Peter Bowbrick argue that the 1942 crop loss was far worse than Sen’s figures allow. If so, there was a real shortage as well as high prices.", "s": ["w-famine"]}
+  ],
+  "right": [
+   {"q": "Who was in office when the boats were taken?", "a": "Mookerjee was Bengal’s finance minister from December 1941 to November 1942. The denial policy began in those months. It was a British order, but his ministry was in place, and he resigned later.", "s": ["w-mookerjee", "w-famine"]},
+   {"q": "Was relief given to all alike?", "a": "Relief work was sometimes marred by bitter Hindu–Muslim accusations, on both sides. Private charity could not replace a government for millions of people.", "s": ["w-famine"]}
+  ]
+ },
+ "outside": [
+  {"who": "The dead themselves", "t": "Most were landless labourers, fishermen, boatmen and other poor villagers. They left few records of their own, so others mostly speak for them.", "s": ["w-famine"]}
+ ],
+ "disputed": [
+  {"q": "How far was Churchill to blame?", "t": "Mukerjee sees deliberate cruelty. Zareer Masani and others point to a real lack of ships in the middle of a world war. Tirthankar Roy calls the Churchill explanation naive and looks to the government in Bengal.", "s": ["w-famine"]},
+  {"q": "How many died?", "t": "The official inquiry said 1.5 million. Most later work goes higher, between two and three million or more.", "s": ["w-famine", "l-patnaik"]}
+ ],
+ "people": ["syama-prasad-mookerjee", "hs-suhrawardy", "fazlul-huq", "lord-wavell", "pc-joshi"]
+}

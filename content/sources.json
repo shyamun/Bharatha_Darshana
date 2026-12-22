@@ -1,0 +1,859 @@
+{
+ "checked": "2026-12-22",
+ "sources": {
+  "w-cripps": {
+   "t": "Cripps Mission",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Cripps_Mission",
+   "k": "fact"
+  },
+  "w-quit": {
+   "t": "Quit India Movement",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Quit_India_Movement",
+   "k": "fact"
+  },
+  "w-famine": {
+   "t": "Bengal famine of 1943",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
+   "k": "fact"
+  },
+  "w-ina": {
+   "t": "Indian National Army",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Indian_National_Army",
+   "k": "fact"
+  },
+  "w-trials": {
+   "t": "Indian National Army trials",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Indian_National_Army_trials",
+   "k": "fact"
+  },
+  "w-azadhind": {
+   "t": "Azad Hind",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Azad_Hind",
+   "k": "fact"
+  },
+  "w-bose": {
+   "t": "Subhas Chandra Bose",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+   "k": "fact"
+  },
+  "w-rajaji-formula": {
+   "t": "C. R. formula",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/C._R._formula",
+   "k": "fact"
+  },
+  "w-simla": {
+   "t": "Simla Conference",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Simla_Conference",
+   "k": "fact"
+  },
+  "w-1937": {
+   "t": "1937 Indian provincial elections",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1937_Indian_provincial_elections",
+   "k": "fact"
+  },
+  "w-1945": {
+   "t": "1945 Indian general election",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1945_Indian_general_election",
+   "k": "fact"
+  },
+  "w-1946": {
+   "t": "1946 Indian provincial elections",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1946_Indian_provincial_elections",
+   "k": "fact"
+  },
+  "w-navy": {
+   "t": "Royal Indian Navy mutiny",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Royal_Indian_Navy_mutiny",
+   "k": "fact"
+  },
+  "w-mission": {
+   "t": "1946 Cabinet Mission to India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+   "k": "fact"
+  },
+  "w-calcutta": {
+   "t": "Direct Action Day",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Direct_Action_Day",
+   "k": "fact"
+  },
+  "w-noakhali": {
+   "t": "Noakhali riots",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Noakhali_riots",
+   "k": "fact"
+  },
+  "w-bihar": {
+   "t": "1946 Bihar riots",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1946_Bihar_riots",
+   "k": "fact"
+  },
+  "w-rawalpindi": {
+   "t": "1947 Rawalpindi massacres",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1947_Rawalpindi_massacres",
+   "k": "fact"
+  },
+  "w-tebhaga": {
+   "t": "Tebhaga movement",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Tebhaga_movement",
+   "k": "fact"
+  },
+  "w-telangana": {
+   "t": "Telangana Rebellion",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Telangana_Rebellion",
+   "k": "fact"
+  },
+  "w-vayalar": {
+   "t": "Punnapra–Vayalar uprising",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Punnapra-Vayalar_uprising",
+   "k": "fact"
+  },
+  "w-interim": {
+   "t": "Interim Government of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Interim_Government_of_India",
+   "k": "fact"
+  },
+  "w-partition": {
+   "t": "Partition of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Partition_of_India",
+   "k": "fact"
+  },
+  "w-radcliffe": {
+   "t": "Radcliffe Line",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Radcliffe_Line",
+   "k": "fact"
+  },
+  "w-act": {
+   "t": "Indian Independence Act 1947",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947",
+   "k": "fact"
+  },
+  "w-nwfp": {
+   "t": "1947 North-West Frontier Province referendum",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1947_North-West_Frontier_Province_referendum",
+   "k": "fact"
+  },
+  "w-sylhet": {
+   "t": "1947 Sylhet referendum",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1947_Sylhet_referendum",
+   "k": "fact"
+  },
+  "w-united-bengal": {
+   "t": "United Bengal",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/United_Bengal",
+   "k": "fact"
+  },
+  "w-homeland": {
+   "t": "Bengali Hindu Homeland Movement",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Bengali_Hindu_Homeland_Movement",
+   "k": "fact"
+  },
+  "w-women": {
+   "t": "Violence against women during the partition of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Violence_against_women_during_the_partition_of_India",
+   "k": "fact"
+  },
+  "w-opposed": {
+   "t": "Opposition to the partition of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Opposition_to_the_partition_of_India",
+   "k": "fact"
+  },
+  "w-two-nation": {
+   "t": "Two-nation theory",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Two-nation_theory",
+   "k": "fact"
+  },
+  "w-lahore": {
+   "t": "Lahore Resolution",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Lahore_Resolution",
+   "k": "fact"
+  },
+  "w-deliverance": {
+   "t": "Day of Deliverance (India)",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Day_of_Deliverance_(India)",
+   "k": "fact"
+  },
+  "w-tryst": {
+   "t": "Tryst with Destiny",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Tryst_with_Destiny",
+   "k": "fact"
+  },
+  "w-boundary-force": {
+   "t": "Punjab Boundary Force",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Punjab_Boundary_Force",
+   "k": "fact"
+  },
+  "w-mahasabha": {
+   "t": "Hindu Mahasabha",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Hindu_Mahasabha",
+   "k": "fact"
+  },
+  "w-savarkar": {
+   "t": "Vinayak Damodar Savarkar",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Vinayak_Damodar_Savarkar",
+   "k": "fact"
+  },
+  "w-mookerjee": {
+   "t": "Syama Prasad Mukherjee",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Syama_Prasad_Mukherjee",
+   "k": "fact"
+  },
+  "w-rss": {
+   "t": "Rashtriya Swayamsevak Sangh",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Rashtriya_Swayamsevak_Sangh",
+   "k": "fact"
+  },
+  "w-golwalkar": {
+   "t": "M. S. Golwalkar",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/M._S._Golwalkar",
+   "k": "fact"
+  },
+  "w-cpi": {
+   "t": "Communist Party of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Communist_Party_of_India",
+   "k": "fact"
+  },
+  "w-joshi": {
+   "t": "Puran Chand Joshi",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Puran_Chand_Joshi",
+   "k": "fact"
+  },
+  "w-csp": {
+   "t": "Congress Socialist Party",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Congress_Socialist_Party",
+   "k": "fact"
+  },
+  "w-jp": {
+   "t": "Jayaprakash Narayan",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Jayaprakash_Narayan",
+   "k": "fact"
+  },
+  "w-lohia": {
+   "t": "Ram Manohar Lohia",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+   "k": "fact"
+  },
+  "w-aruna": {
+   "t": "Aruna Asaf Ali",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+   "k": "fact"
+  },
+  "w-usha": {
+   "t": "Usha Mehta",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Usha_Mehta",
+   "k": "fact"
+  },
+  "w-ambedkar": {
+   "t": "B. R. Ambedkar",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+   "k": "fact"
+  },
+  "w-periyar": {
+   "t": "Periyar",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Periyar",
+   "k": "fact"
+  },
+  "w-dravida": {
+   "t": "Dravida Nadu",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Dravida_Nadu",
+   "k": "fact"
+  },
+  "w-mandal": {
+   "t": "Jogendra Nath Mandal",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Jogendra_Nath_Mandal",
+   "k": "fact"
+  },
+  "w-khizar": {
+   "t": "Khizar Hayat Tiwana",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Khizar_Hayat_Tiwana",
+   "k": "fact"
+  },
+  "w-khudai": {
+   "t": "Khudai Khidmatgar",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Khudai_Khidmatgar",
+   "k": "fact"
+  },
+  "w-ghaffar": {
+   "t": "Abdul Ghaffar Khan",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+   "k": "fact"
+  },
+  "w-azad": {
+   "t": "Abul Kalam Azad",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Abul_Kalam_Azad",
+   "k": "fact"
+  },
+  "w-rajaji": {
+   "t": "C. Rajagopalachari",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+   "k": "fact"
+  },
+  "w-suhrawardy": {
+   "t": "Huseyn Shaheed Suhrawardy",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Huseyn_Shaheed_Suhrawardy",
+   "k": "fact"
+  },
+  "w-jinnah": {
+   "t": "Muhammad Ali Jinnah",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+   "k": "fact"
+  },
+  "w-patel": {
+   "t": "Vallabhbhai Patel",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+   "k": "fact"
+  },
+  "w-league": {
+   "t": "All-India Muslim League",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/All-India_Muslim_League",
+   "k": "fact"
+  },
+  "w-congress": {
+   "t": "Indian National Congress",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Indian_National_Congress",
+   "k": "fact"
+  },
+  "w-unionist": {
+   "t": "Unionist Party (Punjab)",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Unionist_Party_(Punjab)",
+   "k": "fact"
+  },
+  "w-mountbatten": {
+   "t": "Louis Mountbatten, 1st Earl Mountbatten of Burma",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma",
+   "k": "fact"
+  },
+  "w-wavell": {
+   "t": "Archibald Wavell, 1st Earl Wavell",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Archibald_Wavell,_1st_Earl_Wavell",
+   "k": "fact"
+  },
+  "w-linlithgow": {
+   "t": "Victor Hope, 2nd Marquess of Linlithgow",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Victor_Hope,_2nd_Marquess_of_Linlithgow",
+   "k": "fact"
+  },
+  "w-tara": {
+   "t": "Tara Singh",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Tara_Singh",
+   "k": "fact"
+  },
+  "w-huq": {
+   "t": "A. K. Fazlul Huq",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/A._K._Fazlul_Huq",
+   "k": "fact"
+  },
+  "w-assembly": {
+   "t": "Constituent Assembly of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "k": "fact"
+  },
+  "p-gandhi-1942": {
+   "t": "The Quit India speeches, 8 August 1942",
+   "by": "M. K. Gandhi",
+   "d": "1942",
+   "u": "https://www.mkgandhi.org/speeches/qui.php",
+   "k": "primary"
+  },
+  "p-commons-1942": {
+   "t": "House of Commons debate on India, 10 September 1942",
+   "by": "UK Parliament, Hansard",
+   "d": "1942",
+   "u": "https://api.parliament.uk/historic-hansard/commons/1942/sep/10/political-situation",
+   "k": "primary"
+  },
+  "p-commons-1946": {
+   "t": "House of Commons debate on the Cabinet Mission, 18 July 1946",
+   "by": "UK Parliament, Hansard",
+   "d": "1946",
+   "u": "https://api.parliament.uk/historic-hansard/commons/1946/jul/18/india-cabinet-mission",
+   "k": "primary"
+  },
+  "p-ina-1946": {
+   "t": "Written answer on the Indian National Army trials, 18 February 1946",
+   "by": "UK Parliament, Hansard",
+   "d": "1946",
+   "u": "https://api.parliament.uk/historic-hansard/written_answers/1946/feb/18/indian-national-army-trials",
+   "k": "primary"
+  },
+  "p-nehru-1946": {
+   "t": "Nehru’s press conference, Bombay, 10 July 1946",
+   "by": "Text collected on the Cabinet Mission Plan site",
+   "d": "1946",
+   "u": "https://sites.google.com/view/cabinetmissionplan/nehrupressconference10july1946",
+   "k": "primary"
+  },
+  "p-assembly-1947": {
+   "t": "Constituent Assembly debate, 14 August 1947",
+   "by": "Constitution of India .net",
+   "d": "1947",
+   "u": "https://www.constitutionofindia.net/debates/14-aug-1947/",
+   "k": "primary"
+  },
+  "p-cpi-letter": {
+   "t": "Open letter to the Congress Working Committee",
+   "by": "Communist Party of India",
+   "d": "1942",
+   "u": "https://www.marxists.org/subject/india/cpi/open-letter.pdf",
+   "k": "primary"
+  },
+  "p-cpi-pakistan": {
+   "t": "Resolution on Pakistan and national unity, 19 September 1942",
+   "by": "Communist Party of India",
+   "d": "1942",
+   "u": "https://www.marxists.org/subject/india/cpi/pakistan-national-unity/pak-resolution.pdf",
+   "k": "primary"
+  },
+  "p-cpi-welcome": {
+   "t": "“Welcome”, People’s War editorial, 14 May 1944",
+   "by": "Communist Party of India",
+   "d": "1944",
+   "u": "https://www.marxists.org/subject/india/cpi/welcome-gandhiji.pdf",
+   "k": "primary"
+  },
+  "p-cpi-manifesto": {
+   "t": "Election manifesto, January 1946",
+   "by": "Communist Party of India",
+   "d": "1946",
+   "u": "https://www.marxists.org/subject/india/cpi/46-cpi-election-manifesto.pdf",
+   "k": "primary"
+  },
+  "p-cpi-mission": {
+   "t": "Memorandum to the British Cabinet Mission, April 1946",
+   "by": "Communist Party of India",
+   "d": "1946",
+   "u": "https://www.marxists.org/subject/india/cpi/1946-declaration-independence.pdf",
+   "k": "primary"
+  },
+  "p-joshi-punjab": {
+   "t": "The Punjab Riots, Labour Monthly",
+   "by": "P. C. Joshi",
+   "d": "October 1947",
+   "u": "https://www.marxists.org/history/international/comintern/sections/britain/periodicals/labour_monthly/1947/10/1947-10-punjab.htm",
+   "k": "primary"
+  },
+  "p-dhanwantri": {
+   "t": "Bleeding Punjab Warns",
+   "by": "Dhanwantri, Communist Party of India",
+   "d": "1947",
+   "u": "https://www.marxists.org/subject/india/cpi/bleeding-punjab.pdf",
+   "k": "primary"
+  },
+  "k-calcutta": {
+   "t": "The Calcutta Riots of 1946",
+   "by": "Claude Markovits, Sciences Po",
+   "d": "2007",
+   "u": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/calcutta-riots-1946.html",
+   "k": "study"
+  },
+  "k-chimur": {
+   "t": "The Chimur revolt",
+   "by": "Amit Bhagat, Live History India",
+   "d": "2020",
+   "u": "https://livehistoryindia.com/story/eras/chimur-revolt",
+   "k": "study"
+  },
+  "k-trial": {
+   "t": "How a court martial hastened independence",
+   "by": "Ashis Ray, The Tribune",
+   "d": "2024",
+   "u": "https://tribuneindia.com/news/how-a-court-martial-hastened-independence",
+   "k": "study"
+  },
+  "k-attlee": {
+   "t": "Did Clement Attlee say Gandhi’s role was “minimal”?",
+   "by": "Hind Leaflet",
+   "d": "2022",
+   "u": "https://hindleaflet.blogspot.com/2022/11/did-clement-atlee-said-mahatma-gandhi.html",
+   "k": "study"
+  },
+  "k-kerala": {
+   "t": "Freedom-fighter list: communist leaders and the history council",
+   "by": "The News Minute",
+   "d": "2020",
+   "u": "https://www.thenewsminute.com/kerala/centres-list-freedom-fighters-communist-leaders-lock-horns-ichr-132619",
+   "k": "study"
+  },
+  "k-lost-dominion": {
+   "t": "The lost dominion",
+   "by": "Sudeep Paul, Open",
+   "d": "2023",
+   "u": "https://openthemagazine.com/cover-stories/the-lost-dominion/",
+   "k": "study"
+  },
+  "k-masani": {
+   "t": "All for the sake of Nehru",
+   "by": "Zareer Masani, Open",
+   "d": "2018",
+   "u": "https://openthemagazine.com/special/all-for-the-sake-of-nehru/",
+   "k": "study"
+  },
+  "l-basu": {
+   "t": "Communists and the Indian freedom struggle",
+   "by": "Jyoti Basu, CPI(M)",
+   "d": "1997",
+   "u": "https://cpim.org/communists-and-indian-freedom-struggle/",
+   "k": "left"
+  },
+  "l-vayalar": {
+   "t": "The saga of Punnapra–Vayalar",
+   "by": "People’s Democracy",
+   "d": "2020",
+   "u": "https://peoplesdemocracy.in/2020/0503_pd/saga-punnapra-vayalar",
+   "k": "left"
+  },
+  "l-newsclick": {
+   "t": "Communists during India’s freedom struggle",
+   "by": "Harshvardhan, NewsClick",
+   "d": "2020",
+   "u": "https://www.newsclick.in/Communists-During-India-Freedom-Struggle",
+   "k": "left"
+  },
+  "l-islam": {
+   "t": "A peep into the Hindutva archives on Quit India",
+   "by": "Shamsul Islam, Countercurrents",
+   "d": "2023",
+   "u": "https://countercurrents.org/2023/08/shameless-betrayal-of-quit-india-movement-1942-a-peep-into-hindutva-archives/",
+   "k": "left"
+  },
+  "l-lohia-nehru": {
+   "t": "Lohia’s quarrel with Nehru",
+   "by": "Mainstream Weekly",
+   "d": "2015",
+   "u": "https://mainstreamweekly.net/article5455.html",
+   "k": "left"
+  },
+  "l-lohia-partition": {
+   "t": "Guilty Men of India’s Partition, reviewed",
+   "by": "Harbans Singh, The Tribune",
+   "d": "2009",
+   "u": "https://www.tribuneindia.com/2009/20090125/spectrum/book4.htm",
+   "k": "left"
+  },
+  "l-patnaik": {
+   "t": "Introduction to The Man-Made Famine",
+   "by": "Utsa Patnaik",
+   "d": "",
+   "u": "https://www.marxists.org/subject/india/cpi/man-made-famine.pdf",
+   "k": "left"
+  },
+  "r-keer": {
+   "t": "Savarkar and His Times",
+   "by": "Dhananjay Keer",
+   "d": "1950",
+   "u": "https://archive.org/stream/in.ernet.dli.2015.52087/2015.52087.Savarkar-And-His-Times-1950_djvu.txt",
+   "k": "right"
+  },
+  "r-mookerjee": {
+   "t": "Quit India Movement and Syama Prasad Mookerjee",
+   "by": "Sudip Kar Purkayastha, Organiser",
+   "d": "2026",
+   "u": "https://organiser.org/2026/08/08/374053/bharat/quit-india-movement-and-syama-prasad-mookerjee-the-profound-prophecy/",
+   "k": "right"
+  },
+  "r-cpi": {
+   "t": "Partition’s other architect: the CPI’s role in dividing India",
+   "by": "Organiser",
+   "d": "2026",
+   "u": "https://organiser.org/2026/08/14/374661/bharat/partitions-other-architect-the-cpis-role-in-dividing-india/",
+   "k": "right"
+  },
+  "r-sangh": {
+   "t": "Recalling Sangh’s contribution to the freedom struggle",
+   "by": "Rajiv Chopra, Organiser",
+   "d": "2021",
+   "u": "https://organiser.org/2021/12/30/15126/bharat/recalling-sangh-s-contribution-to-freedom-struggle/",
+   "k": "right"
+  },
+  "r-sangh-untold": {
+   "t": "The untold story of RSS and the freedom struggle",
+   "by": "Organiser",
+   "d": "2026",
+   "u": "https://organiser.org/2026/11/01/308223/international/intl-rss-news/the-untold-story-of-rss-and-the-freedom-struggle-of-bharat/",
+   "k": "right"
+  },
+  "r-netaji": {
+   "t": "Netaji and the communists",
+   "by": "Anindya Bandyopadhyay, Organiser",
+   "d": "2026",
+   "u": "https://organiser.org/2026/10/13/386237/bharat/netaji-and-the-communists-the-red-flag-of-intolerance/",
+   "k": "right"
+  },
+  "r-navy": {
+   "t": "80th anniversary of the Royal Indian Navy revolt",
+   "by": "Bhagwati Prakash Sharma, Organiser",
+   "d": "2026",
+   "u": "https://organiser.org/2026/02/23/341316/bharat/80th-anniversary-of-royal-indian-navy-revolt/",
+   "k": "right"
+  },
+  "r-hyderabad": {
+   "t": "Hyderabad: why the communists continued their armed struggle",
+   "by": "Duggaraju Srinivasa Rao, Organiser",
+   "d": "2026",
+   "u": "https://organiser.org/2026/09/17/381099/bharat/hyderabad-liberation-why-the-communists-continued-their-armed-struggle-against-the-indian-army-after-nizams-surrender/",
+   "k": "right"
+  },
+  "r-women": {
+   "t": "1947 letter: how the government turned to the RSS to rescue women",
+   "by": "Kapil Kumar, Organiser",
+   "d": "2024",
+   "u": "https://organiser.org/2024/07/28/249161/bharat/1947-letter-how-congress-govt-turned-to-rss-to-rescue-our-women-from-pakistan/",
+   "k": "right"
+  },
+  "r-bengal": {
+   "t": "Why Bengali Hindus must celebrate West Bengal’s foundation day",
+   "by": "Jaideep Mazumdar, Swarajya",
+   "d": "2023",
+   "u": "https://swarajyamag.com/amp/story/commentary/instead-of-shunning-bengals-foundation-day-heres-why-bengali-hindus-must-celebrate-it-as-deliverance-day",
+   "k": "right"
+  },
+  "r-nehru-right": {
+   "t": "The bitter truth is that Nehru was right to choose Partition",
+   "by": "Harbir Singh, Swarajya",
+   "d": "2018",
+   "u": "https://swarajyamag.com/politics/the-bitter-truth-is-that-nehru-was-right-to-choose-partition",
+   "k": "right"
+  },
+  "r-patel": {
+   "t": "A Sardar Patel primer",
+   "by": "R. Jagannathan, Swarajya",
+   "d": "2018",
+   "u": "https://swarajyamag.com/books/a-sardar-patel-primer-for-clueless-indians-the-man-who-saved-india-and-the-idea-of-india",
+   "k": "right"
+  },
+  "r-1946": {
+   "t": "Muslims chose to stay back in India: an analysis",
+   "by": "Nupur J. Sharma, OpIndia",
+   "d": "2020",
+   "u": "https://www.opindia.com/2020/08/muslims-chose-stay-india-after-partition-myth-make-hindus-feel-guilty/",
+   "k": "right"
+  },
+  "r-opindia-1942": {
+   "t": "How Ambedkar, communists, Periyar and the League opposed Quit India",
+   "by": "Jinit Jain, OpIndia",
+   "d": "2022",
+   "u": "https://opindia.com/2022/08/how-ambedkar-communists-periyar-muslim-league-etc-opposed-gandhi-quit-india/",
+   "k": "right"
+  },
+  "w-nankana": {
+   "t": "Nankana Sahib",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Nankana_Sahib",
+   "k": "fact"
+  },
+  "k-scroll": {
+   "t": "The Red Fort trial and its place in history",
+   "by": "Ashis Ray, Scroll",
+   "d": "2025",
+   "u": "https://amp.scroll.in/article/1088632/scroll_in",
+   "k": "study"
+  },
+  "r-congress": {
+   "t": "Partition: when Congress preached unity",
+   "by": "Organiser",
+   "d": "2026",
+   "u": "https://organiser.org/2026/08/14/374872/bharat/when-congress-preached-unity-but-fueled-the-islamist-bloodbath/",
+   "k": "right"
+  },
+  "r-shield": {
+   "t": "RSS’s silent shield in the twilight hour of Partition",
+   "by": "Organiser",
+   "d": "2026",
+   "u": "https://organiser.org/2026/08/14/374637/bharat/rsss-silent-shield-in-indias-twilight-hour-of-partition/",
+   "k": "right"
+  },
+  "k-aicc": {
+   "t": "The Congress meeting that accepted Partition, June 1947",
+   "by": "Outlook",
+   "d": "1997",
+   "u": "https://outlookindia.com/books/princely-threats-news-203775",
+   "k": "study"
+  },
+  "r-lohia": {
+   "t": "A little-known side of Ram Manohar Lohia",
+   "by": "Venu Gopal Narayanan, Swarajya",
+   "d": "2022",
+   "u": "https://swarajyamag.com/books/a-startling-little-known-side-of-ram-manohar-lohia-and-the-socialist-origins-of-pseudo-secularism",
+   "k": "right"
+  },
+  "p-commons-mission": {
+   "t": "Attlee announces the Cabinet Mission, 19 February 1946",
+   "by": "UK Parliament, Hansard",
+   "d": "1946",
+   "u": "https://api.parliament.uk/historic-hansard/commons/1946/feb/19/india-cabinet-ministers-mission",
+   "k": "primary"
+  },
+  "w-moonje": {
+   "t": "B. S. Moonje",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/B._S._Moonje",
+   "k": "fact"
+  },
+  "w-ncc": {
+   "t": "Nirmal Chandra Chatterjee",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Nirmal_Chandra_Chatterjee",
+   "k": "fact"
+  },
+  "w-sikandar": {
+   "t": "Sikandar Hayat Khan",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Sikandar_Hayat_Khan",
+   "k": "fact"
+  },
+  "k-akali": {
+   "t": "Cripps Mission proposals and Muslim–Sikh relations in the British Punjab",
+   "by": "Akhtar Hussain Sandhu and Amna Mahmood, Journal of the Research Society of Pakistan",
+   "d": "2011",
+   "u": "https://pu.edu.pk/images/journal/history/PDF-FILES/akhtar.pdf",
+   "k": "study"
+  },
+  "r-tara": {
+   "t": "Master Tara Singh and the partition of Punjab",
+   "by": "Nirmal Kaur and Niyati Choudhary, Swarajya",
+   "d": "2022",
+   "u": "https://swarajyamag.com/ideas/master-tara-singh-and-the-partition-of-punjab-how-his-leadership-delivered-east-punjab-for-india-and-saved-the-sikh-faith",
+   "k": "right"
+  }
+ }
+}

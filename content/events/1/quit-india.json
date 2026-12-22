@@ -1,0 +1,93 @@
+{
+ "id": "quit-india",
+ "chapter": 1,
+ "n": 2,
+ "when": "August 1942",
+ "start": "1942-08-08",
+ "place": "Bombay and across India",
+ "pins": [{"n": "Bombay", "lon": 72.83, "lat": 18.96}, {"n": "Chimur", "lon": 79.37, "lat": 20.5}, {"n": "Tamluk", "lon": 87.92, "lat": 22.3}, {"n": "Ballia", "lon": 84.15, "lat": 25.76}, {"n": "Satara", "lon": 74.0, "lat": 17.68}],
+ "title": "Quit India",
+ "oneLine": "Gandhi says “Do or Die”. By morning the leaders are in jail and the people carry on without them.",
+ "headline": {
+  "left": "The people rise without their leaders",
+  "right": "A brave rising, called without a plan"
+ },
+ "speakers": {
+  "left": "Two voices that disagreed in 1942: Congress Socialists, who led the underground, and communists, who opposed the movement.",
+  "right": "The Hindu Mahasabha, which stayed out and said why, and RSS writers, who point to volunteers who joined on their own."
+ },
+ "facts": {
+  "steps": [
+   {"d": "14 July 1942", "t": "The Congress Working Committee, meeting at Wardha, demands that British rule in India end.", "s": ["w-quit"]},
+   {"d": "8 August", "t": "The All-India Congress Committee passes the Quit India resolution at Gowalia Tank, Bombay. Gandhi gives the call “Do or Die”.", "s": ["w-quit", "p-gandhi-1942"]},
+   {"d": "9 August", "t": "Within hours the leaders are arrested. Aruna Asaf Ali raises the flag at the same ground.", "s": ["w-quit", "w-aruna"]},
+   {"d": "August – September", "t": "Crowds cut telegraph wires and attack stations, post offices and police posts. The army uses 57 battalions against them.", "s": ["w-quit"]},
+   {"d": "16 August", "t": "At Chimur in the Central Provinces police fire on a crowd, and the angry crowd kills a magistrate and three other officials. Soldiers sent to the village assault its people and rape women. About 400 are arrested.", "s": ["k-chimur"]},
+   {"d": "27 August", "t": "A secret station goes on air: “This is the Congress radio calling… from somewhere in India.” Usha Mehta and her friends run it.", "s": ["w-usha"]},
+   {"d": "1942 – 1944", "t": "For a time people run their own governments in Ballia, Satara, Talcher and Tamluk.", "s": ["w-quit"]}
+  ],
+  "numbers": [
+   {"k": "People arrested", "v": "Over 100,000", "note": "", "s": ["w-quit"]},
+   {"k": "People killed", "v": "1,028 or 4,000–10,000", "note": "First figure British, second from Congress estimates", "s": ["w-quit"]},
+   {"k": "Post offices attacked", "v": "550", "note": "9 August to 21 September 1942", "s": ["w-quit"]},
+   {"k": "Railway stations attacked", "v": "250", "note": "Same weeks", "s": ["w-quit"]}
+  ]
+ },
+ "agree": [
+  {"t": "Ordinary people showed great courage, and the state answered with great force.", "s": ["w-quit", "k-chimur", "r-sangh"]},
+  {"t": "With Congress in jail, the Muslim League had the field to itself for years.", "s": ["w-quit", "w-partition", "r-mookerjee"]}
+ ],
+ "tellings": [
+  {
+   "q": "Whose movement was it?",
+   "left": {"t": "The people’s. The leaders were in jail by morning, and students, workers and villagers went on without orders. Socialists kept it alive underground: Jayaprakash Narayan, who climbed out of Hazaribagh jail, Ram Manohar Lohia, Aruna Asaf Ali, and Usha Mehta with her secret radio. In Satara, Ballia, Tamluk and Talcher people ran their own governments. That is the real story of 1942, more than any resolution passed in Bombay.", "s": ["w-quit", "w-csp", "w-jp", "w-usha"]},
+   "right": {"t": "It belonged to brave Indians, not to one party. At Chimur, RSS writers say, Sangh workers stood in front beside Congressmen. Dada Naik was sentenced to death, later commuted, and Balaji Rajapurkar was killed. Sangh homes gave shelter to Jayaprakash Narayan, Aruna Asaf Ali and Nana Patil. The organisation gave no call, because it did not want to hand the British a reason to ban it. Its volunteers went anyway, and textbooks seldom mention them.", "s": ["r-sangh", "r-sangh-untold", "k-chimur"]}
+  },
+  {
+   "q": "Was it the right moment?",
+   "left": {"t": "The Left split on this. Socialists said yes: the empire was at its weakest, and waiting would only save it. Communists said no: Hitler was inside Russia, Japan was at the border, and the war had become a people’s war. They wanted a national government to fight it, with Congress and the League together. Even they mocked the idea that British officials would pack up and go home because they were asked.", "s": ["w-csp", "w-cpi", "p-cpi-letter"]},
+   "right": {"t": "The goal was right and the method was wrong. Mookerjee asked for power at once, so that Indians could arm themselves against Japan. Savarkar offered to join if Congress promised to keep India whole and make no pact with the League. Congress would not promise. Savarkar also said that no revolution succeeds without the army on its side. Congress had made no plan to win the soldiers, and no plan for the day after its leaders were jailed.", "s": ["r-mookerjee", "r-keer"]}
+  },
+  {
+   "q": "What did the crackdown do?",
+   "left": {"t": "It showed what the empire was. There were mass fines, public floggings and more than 100,000 arrests. At Chimur, women told an inquiry by Nagpur activists that soldiers had raped them. The Viceroy wrote to Churchill that this was the most serious rebellion since 1857, and that its extent had been hidden from the world. A government that has to hide such a thing has already lost its right to rule.", "s": ["w-quit", "k-chimur"]},
+   "right": {"t": "It cleared the field for Pakistan. For nearly three years Gandhi, Nehru and Patel sat in jail while Jinnah built the League into a mass party. In Bengal the Governor pushed out Fazlul Huq’s ministry and a League ministry took over in April 1943. Jinnah said the war that nobody welcomed had proved a blessing in disguise. The bill for a rising without a plan was paid in 1947.", "s": ["w-quit", "w-partition", "r-mookerjee"]}
+  },
+  {
+   "q": "Did it bring freedom?",
+   "left": {"t": "It ended the old Raj in people’s minds. After 1942 no one could pretend that India accepted British rule. The strikes of 1945 and 1946, the anger over the Red Fort trials and the naval mutiny grew from the same soil. Prime Minister Attlee told Parliament in March 1946 that the temperature of 1946 was not that of 1920, of 1930, or even of 1942. The people had raised it.", "s": ["w-quit", "k-trial", "l-basu"]},
+   "right": {"t": "Not by itself. The rising was put down by force, and the British stayed five more years. What they could not survive was losing their soldiers: first Bose’s army, then the navy in 1946. The historian R. C. Majumdar would not accept that Gandhi’s non-violent movement alone, or even mainly, brought independence. Those who marched in 1942 deserve honour, and so do those who carried arms, who were left out for decades.", "s": ["w-quit", "k-attlee", "r-navy"]}
+  }
+ ],
+ "voices": {
+  "left": [
+   {"who": "Communist Party of India", "role": "Open letter to the Congress Working Committee", "when": "1942", "text": "You have called upon the British bureaucrats to go home and leave our country to us. We won’t insult your intelligence by suggesting that you expect them to act like obliging gentlemen and not the enslavers of our people.", "s": ["p-cpi-letter"]},
+   {"who": "Jyoti Basu", "role": "Communist leader, looking back", "when": "1997", "text": "Even at local levels many communist activists individually participated in the nationalist upsurge, ensuring support from the peasantry, working class and the tribals…", "s": ["l-basu"]}
+  ],
+  "right": [
+   {"who": "Dhananjay Keer", "role": "Savarkar’s biographer", "when": "1950", "text": "Savarkar was not for mere mass upheaval. The historian-leader wanted a pre-planned revolution which would attempt to gain the support of the military. For, no revolution ever succeeded without the backing of the army.", "s": ["r-keer"]},
+   {"who": "Sudip Kar Purkayastha", "role": "Writing in Organiser", "when": "2026", "text": "His difference with Congress strategy in 1942 was a matter of profound political foresight, not an opposition to the movement per se, with the goal of which he completely concurred, not its method.", "s": ["r-mookerjee"]}
+  ]
+ },
+ "hard": {
+  "left": [
+   {"q": "Where was the Communist Party?", "a": "Against the movement. The British lifted the ban on it on 22 July 1942, after it called the war a people’s war. Jyoti Basu later wrote that the party “officially stayed away” and was cut off from the nationalist mainstream.", "s": ["w-cpi", "l-basu"]},
+   {"q": "Was the rising non-violent?", "a": "Not everywhere. By official count 63 officers were killed. At Chimur the crowd killed a magistrate and three others. Gandhi had asked for a non-violent struggle.", "s": ["w-quit", "k-chimur", "p-gandhi-1942"]}
+  ],
+  "right": [
+   {"q": "What did Mahasabha leaders do in office?", "a": "Savarkar told members in government “to stick to their posts”. Mookerjee, then Bengal’s finance minister, wrote to the Governor on 26 July 1942 about how to make the movement “fail to take root in the province”. He resigned that November, calling the policy repressive.", "s": ["w-mahasabha", "w-mookerjee", "r-mookerjee"]},
+   {"q": "Did the RSS take part?", "a": "Not as an organisation. An official report said it had “scrupulously kept itself within the law” and stayed out of August 1942. Golwalkar later said the Sangh “vowed not to do anything directly”.", "s": ["w-rss", "w-golwalkar", "l-islam"]}
+  ]
+ },
+ "outside": [
+  {"who": "B. R. Ambedkar", "t": "Then Labour Member of the Viceroy’s council, he called the movement “both irresponsible and insane”. He said that a freedom struggle led by the governing class was, for the servile classes, a sham.", "s": ["w-ambedkar", "r-opindia-1942"]},
+  {"who": "C. Rajagopalachari", "t": "He had already left Congress. In a letter of 18 July 1942 he warned that no provisional government could work without an agreement between Congress and the League.", "s": ["w-rajaji", "r-mookerjee"]},
+  {"who": "League, Akalis and princes", "t": "The Muslim League, the Akali Dal of Tara Singh and the princely states also stayed out or opposed it.", "s": ["w-quit", "r-mookerjee"]},
+  {"who": "The British government", "t": "The minister in London, Leo Amery, told Parliament that there was no room for talks with an “open rebellion”. The Viceroy, Linlithgow, had 57 battalions sent in.", "s": ["p-commons-1942", "w-quit", "w-linlithgow"]}
+ ],
+ "disputed": [
+  {"q": "How many people died?", "t": "The government counted 1,028 killed and 3,125 wounded. Congress estimates run from 4,000 to 10,000. No full count exists.", "s": ["w-quit"]},
+  {"q": "How should Mookerjee’s letter be read?", "t": "Nobody disputes the words. Critics read them as helping the Raj. Admirers read them with his ten proposals to the Viceroy, his resignation and his demand for an inquiry into police violence in Midnapore.", "s": ["w-mookerjee", "l-islam", "r-mookerjee"]}
+ ],
+ "people": ["mahatma-gandhi", "jayaprakash-narayan", "ram-manohar-lohia", "aruna-asaf-ali", "usha-mehta", "vinayak-damodar-savarkar", "syama-prasad-mookerjee", "m-s-golwalkar", "pc-joshi", "b-r-ambedkar", "c-rajagopalachari"]
+}

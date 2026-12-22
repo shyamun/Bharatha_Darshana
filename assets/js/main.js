@@ -1,0 +1,139 @@
+// Starts the site, draws the header, and shows the page named in the address.
+// Addresses: #home  #chapter-1  #1-quit-india  #people  #person-jawaharlal-nehru  #about
+// A side can be added for sharing: #1-quit-india--left
+import { $, $$, debounce, getJSON, icon, root, toast } from './util.js';
+import { loadWords, t } from './i18n.js';
+import { control, initSettings, onChange, prefs } from './settings.js';
+import { initPanels, closePanels } from './panels.js';
+import { initSources, newPage, setSources } from './cite.js';
+import { initListen, showListen, stopListening } from './listen.js';
+import { initOffline } from './offline.js';
+import { REPO } from './parts.js';
+import { home } from './views/home.js';
+import { chapter } from './views/chapter.js';
+import { event } from './views/event.js';
+import { people, person } from './views/people.js';
+import { about } from './views/about.js';
+
+const ROUTES = [
+  [/^(?:home)?$/, home, 'home'],
+  [/^chapter-(\d+)$/, (n) => chapter(Number(n)), 'chapter'],
+  [/^(\d+)-([a-z0-9-]+)$/, (n, id) => event(Number(n), id), 'chapter'],
+  [/^people$/, people, 'people'],
+  [/^person-([a-z0-9-]+)$/, person, 'people'],
+  [/^about$/, about, 'about'],
+];
+
+const MENU = [['home', '#home', 'home'], ['chapter', '#chapter-1', 'book'], ['people', '#people', 'people'], ['about', '#about', 'info']];
+function address() {
+  const text = location.hash.slice(1);
+  try { return decodeURIComponent(text).split('--')[0]; } catch (e) { return text; }   // a broken link such as #%
+}
+
+function drawFrame() {
+  $('#skip').textContent = t('skip');
+  const links = (withIcons) => MENU.map(([name, href, pic]) => `<a href="${href}" data-nav="${name}">${withIcons ? icon(pic) : ''}<span>${t(`nav.${name}`)}</span></a>`).join('');
+  $('#top').innerHTML = `<a class="brand" href="#home"><img src="assets/img/icons/icon.svg" alt="" width="36" height="36"><span>${t('app.name')}</span></a>
+    <nav class="menu" aria-label="${t('nav.label')}">${links(false)}</nav>
+    <div class="tools">${control('side')}<div class="inline">${control('theme', { style: 'icons' })}${control('view', { style: 'icons' })}</div>
+      <button type="button" class="round gear" data-panel="settings" aria-controls="settings" aria-expanded="false" aria-label="${t('settings.title')}">${icon('gear')}</button></div>`;
+  $('#dock').setAttribute('aria-label', t('nav.label'));
+  $('#dock').innerHTML = links(true);
+  $('#settings').innerHTML = `<header><h2>${t('settings.title')}</h2><button type="button" class="round" data-close aria-label="${t('close')}">${icon('close')}</button></header>
+    ${['theme', 'view', 'size'].map((name) => `<div class="set"><p>${t(`${name}.legend`)}</p>${control(name)}</div>`).join('')}<p class="hint">${t('settings.hint')}</p>`;
+  $('#settings').setAttribute('aria-label', t('settings.title'));
+  $('#drawer').setAttribute('aria-label', t('sources.title'));
+  $('#foot').innerHTML = `<div class="in"><p><b>${t('app.name')}</b> ${t('foot.text')}</p><p><a href="#about">${t('nav.about')}</a> <a href="${REPO}" target="_blank" rel="noopener">${t('foot.code')}</a></p><p>${t('foot.licence')}</p></div>`;
+}
+
+// ---- pages ----
+const places = new Map();      // where the reader was on each page, for the back button
+let shown = null;
+let clicked = false;
+let drawing = 0;
+
+// The address keeps the chosen side, so a copied link opens the same telling.
+function writeAddress() {
+  const want = `#${address() || 'home'}${prefs.side === 'both' ? '' : `--${prefs.side}`}`;
+  if (location.hash === want) return;
+  try { history.replaceState(history.state, '', want); } catch (e) { /* not allowed in some previews */ }
+}
+
+async function show() {
+  const name = address();
+  if (name === shown) { writeAddress(); return; }
+  if (shown !== null) places.set(shown, window.scrollY);
+  const first = shown === null;
+  const goTop = clicked || !places.has(name);
+  clicked = false;
+  shown = name;
+  const turn = ++drawing;
+  stopListening();
+  closePanels();
+  newPage();
+  const route = ROUTES.find(([pattern]) => pattern.test(name));
+  let page;
+  try {
+    if (!route) throw new Error(name);
+    page = await route[1](...name.match(route[0]).slice(1));
+  } catch (error) {
+    console.warn('Page could not be shown:', error.message);
+    page = { title: t('error.title'), html: `<section class="band"><div class="in"><h1 tabindex="-1">${t('error.title')}</h1><p class="lead">${t('error.text')}</p><p><a class="button" href="#home">${t('error.home')}</a></p></div></section>` };
+  }
+  if (turn !== drawing) return;
+  const main = $('#main');
+  main.innerHTML = page.html;
+  root.dataset.shown = name;
+  document.title = page.title ? `${page.title} · ${t('app.name')}` : `${t('app.name')}: ${t('home.title')}`;
+  $$('[data-nav]').forEach((a) => (a.dataset.nav === route?.[2] ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+  page.ready?.(main);
+  writeAddress();
+  showListen();
+  window.scrollTo({ top: goTop ? 0 : places.get(name), behavior: 'instant' });
+  if (!first) $('h1', main)?.focus({ preventScroll: true });
+}
+
+function pageButtons() {
+  document.addEventListener('click', async (e) => {
+    const link = e.target.closest('a[href^="#"]:not([data-cite])');
+    if (link) {
+      clicked = true;
+      if (link.getAttribute('href').slice(1) === shown) { e.preventDefault(); clicked = false; closePanels(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      return;
+    }
+    const goto = e.target.closest('[data-goto]');
+    if (goto) { document.getElementById(goto.dataset.goto)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); return; }
+    if (e.target.closest('[data-print]')) { window.print(); return; }
+    if (e.target.closest('[data-share]')) {
+      const link2 = { title: document.title, url: location.href };
+      try {
+        if (navigator.share && root.dataset.layout === 'phone') await navigator.share(link2);
+        else { await navigator.clipboard.writeText(link2.url); toast(t('share.copied')); }
+      } catch (error) { if (error.name !== 'AbortError') toast(t('share.failed')); }
+    }
+  });
+}
+
+async function start() {
+  try {
+    const [, sources] = await Promise.all([loadWords(), getJSON('content/sources.json')]);
+    setSources(sources);
+  } catch (error) {
+    $('#main').innerHTML = '<p class="loading">The pages could not be loaded. Please check the connection and open the site again.</p>';
+    return;
+  }
+  drawFrame();
+  initSettings();
+  initPanels();
+  initSources();
+  initListen();
+  pageButtons();
+  onChange((name) => { if (name === 'side') { writeAddress(); stopListening(); } });
+  try { history.scrollRestoration = 'manual'; } catch (e) { /* fine without */ }
+  window.addEventListener('hashchange', show);
+  window.addEventListener('scroll', debounce(() => { if (shown !== null) places.set(shown, window.scrollY); }, 150), { passive: true });
+  await show();
+  initOffline();
+}
+
+start();

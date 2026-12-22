@@ -1,0 +1,93 @@
+{
+ "n": 1,
+ "title": "Quit India to Partition",
+ "years": "1942–1947",
+ "lead": [
+  {"t": "In early 1942 Japan stood at India’s door and Britain needed Indian help. Five and a half years later the British were gone, and one country had become two.", "s": ["w-cripps", "w-partition"]},
+  {"t": "Everyone agrees on the dates. Almost nobody agrees on the meaning. Who won freedom? Who broke the country? Who stood aside? Most quarrels of Indian politics today began in these years.", "s": ["w-partition", "w-quit"]}
+ ],
+ "before": [
+  {"d": "1885", "t": "The Indian National Congress is founded.", "s": ["w-congress"]},
+  {"d": "1906", "t": "The Muslim League is founded in Dacca.", "s": ["w-league"]},
+  {"d": "1915", "t": "The Hindu Mahasabha is formed from Hindu groups in the north.", "s": ["w-mahasabha"]},
+  {"d": "1925", "t": "The RSS starts in Nagpur. Communists hold their first all-India meeting in Kanpur. Some date their party from 1920 instead.", "s": ["w-rss", "w-cpi"]},
+  {"d": "1934", "t": "Socialists form the Congress Socialist Party inside Congress.", "s": ["w-csp"]},
+  {"d": "1937", "t": "Congress wins most provinces. The League does badly and is refused a share of power in the United Provinces.", "s": ["w-1937"]},
+  {"d": "1939", "t": "Britain takes India into the war without asking. Congress ministries resign, and the League calls it a Day of Deliverance.", "s": ["w-deliverance"]},
+  {"d": "1940", "t": "At Lahore the League asks for independent states in the Muslim-majority regions.", "s": ["w-lahore"]}
+ ],
+ "who": {
+  "left": {"t": "Congress Socialists such as Jayaprakash Narayan, Lohia and Aruna Asaf Ali. The Communist Party. Peasant and worker unions. Nehru’s wing of Congress leaned this way too. They did not agree with each other: in 1942 socialists led the underground while communists opposed the movement.", "s": ["w-csp", "w-cpi", "w-congress"]},
+  "right": {"t": "The Hindu Mahasabha of Savarkar and Mookerjee. The RSS of Golwalkar, which kept out of party politics. Later writers in Organiser and Swarajya who tell the story from their side. They did not agree either: the Mahasabha blamed the RSS for keeping silent on Partition.", "s": ["w-mahasabha", "w-rss", "r-keer"]},
+  "centre": {"t": "Gandhi, Patel, Rajagopalachari and most of Congress belonged to neither camp. Today both sides claim some of them and attack others.", "s": ["w-congress", "w-patel"]},
+  "outside": {"t": "The Muslim League, Sikh parties, Ambedkar’s party, the Dravidian movement and the princes had goals of their own. They do not fit on a Left–Right line, so each event page gives them their own space.", "s": ["w-league", "w-ambedkar", "w-dravida", "w-tara"]}
+ },
+ "telling": {
+  "left": [
+   {"t": "These five years were a people’s rising that its leaders were afraid to finish. In 1942 students, workers and peasants carried on after every big leader was in jail. In 1943 the poor of Bengal were left to starve for a war. In 1946 sailors tied three party flags together, mill hands struck beside them, and sharecroppers of both faiths took back their harvest.", "s": ["w-quit", "w-famine", "w-navy", "w-tebhaga"]},
+   {"t": "Each time, the men at the top reached for a settlement instead. The empire used every quarrel between Hindus and Muslims to delay and divide. The League and the Hindu Mahasabha gave it those quarrels. Congress, tired after years in prison, chose office over another struggle.", "s": ["l-basu", "l-lohia-partition", "p-cpi-manifesto"]},
+   {"t": "So freedom came, and it was real, but it came to a cut country with its landlords, its police and its princes still in place. The lesson the Left draws is simple. Unity is built in fields, factories and streets. It is broken in rooms where nobody asks the people.", "s": ["l-basu", "p-joshi-punjab"]}
+  ],
+  "right": [
+   {"t": "These five years were a victory for courage and a defeat for judgment. Brave people faced bullets in 1942, but no plan had been made for the day after. Congress sat in jail while the League grew. Bose raised an army abroad, and the sailors of 1946 broke Britain’s trust in its own forces. That, more than any resolution, sent the British home.", "s": ["r-keer", "r-navy", "r-mookerjee"]},
+   {"t": "At the table, the story was one of giving way. The opt-out of 1942, the Rajaji formula, equal seats at Simla: every concession was meant to win Jinnah over, and every one made him stronger. The Mahasabha warned that this road ended in Pakistan. It was called communal for saying so.", "s": ["r-keer", "w-rajaji-formula", "w-simla"]},
+   {"t": "When Partition came, Hindus and Sikhs in the west and the east were left without protection. Mookerjee at least saved West Bengal. The lesson the Right draws is simple too. A nation must know itself as one, be ready to defend itself, and never pay for peace with its own land.", "s": ["r-bengal", "r-shield", "r-keer"]}
+  ]
+ },
+ "agree": [
+  {"t": "British war policy and a hurried exit cost Indian lives on a huge scale.", "s": ["l-patnaik", "r-mookerjee", "w-boundary-force"]},
+  {"t": "Ordinary Indians showed more courage than their leaders showed foresight.", "s": ["l-basu", "r-keer"]},
+  {"t": "The sailors of 1946 and the soldiers of the INA were treated unjustly after freedom.", "s": ["w-navy", "w-ina", "r-women"]},
+  {"t": "The Congress leadership of 1947 accepted Partition in haste.", "s": ["l-lohia-partition", "r-keer"]}
+ ],
+ "stands": {
+  "cols": ["Britain’s war", "Quit India, 1942", "Partition, 1947"],
+  "rows": [
+   {"who": "Congress", "side": "centre", "cells": [
+    {"v": "no", "t": "No help without freedom", "s": ["w-quit"]},
+    {"v": "yes", "t": "Launched it", "s": ["w-quit"]},
+    {"v": "mixed", "t": "Opposed it, then accepted it", "s": ["w-opposed", "k-aicc"]}]},
+   {"who": "Congress Socialists", "side": "left", "cells": [
+    {"v": "no", "t": "Opposed it", "s": ["w-csp"]},
+    {"v": "yes", "t": "Led the underground", "s": ["w-csp", "w-quit"]},
+    {"v": "no", "t": "Spoke against it, did not vote", "s": ["w-opposed", "r-keer"]}]},
+   {"who": "Communist Party", "side": "left", "cells": [
+    {"v": "mixed", "t": "Against it, then for it after Hitler attacked Russia", "s": ["w-cpi"]},
+    {"v": "no", "t": "Opposed it as a party", "s": ["w-cpi", "l-basu"]},
+    {"v": "mixed", "t": "Accepted a right to secede, opposed the British plan", "s": ["p-cpi-pakistan", "p-cpi-manifesto"]}]},
+   {"who": "Hindu Mahasabha", "side": "right", "cells": [
+    {"v": "yes", "t": "Asked Hindus to enlist", "s": ["w-mahasabha", "r-keer"]},
+    {"v": "no", "t": "Told office-holders to stay at their posts", "s": ["w-mahasabha"]},
+    {"v": "no", "t": "Opposed it, but asked for Bengal to be divided", "s": ["r-keer", "w-homeland"]}]},
+   {"who": "RSS", "side": "right", "cells": [
+    {"v": "mixed", "t": "Took no public part", "s": ["w-rss"]},
+    {"v": "mixed", "t": "Stayed out as a body; some members joined", "s": ["w-rss", "r-sangh"]},
+    {"v": "no", "t": "Against it, but led no public protest", "s": ["w-rss", "r-keer"]}]},
+   {"who": "Muslim League", "side": "outside", "cells": [
+    {"v": "mixed", "t": "Helped, for a price", "s": ["w-league", "w-cripps"]},
+    {"v": "no", "t": "Asked Muslims to stay away", "s": ["w-quit"]},
+    {"v": "yes", "t": "Demanded it", "s": ["w-lahore", "w-league"]}]},
+   {"who": "Ambedkar and his party", "side": "outside", "cells": [
+    {"v": "yes", "t": "He was Labour Member in the Viceroy’s council", "s": ["w-ambedkar"]},
+    {"v": "no", "t": "Called it irresponsible", "s": ["w-ambedkar", "r-opindia-1942"]},
+    {"v": "mixed", "t": "Accept it if Muslims insist, with exchange of people", "s": ["w-ambedkar"]}]},
+   {"who": "Akali Dal", "side": "outside", "cells": [
+    {"v": "yes", "t": "Favoured Sikh recruitment", "s": ["k-akali", "r-tara"]},
+    {"v": "no", "t": "Stayed out", "s": ["r-mookerjee"]},
+    {"v": "mixed", "t": "Against Pakistan, for dividing Punjab", "s": ["w-tara", "w-partition"]}]},
+   {"who": "Punjab Unionists", "side": "outside", "cells": [
+    {"v": "yes", "t": "Strong support, even for conscription", "s": ["w-khizar"]},
+    {"v": "no", "t": "Opposed it", "s": ["w-sikandar"]},
+    {"v": "no", "t": "Wanted Punjab whole", "s": ["w-khizar"]}]},
+   {"who": "Dravidian movement", "side": "outside", "cells": [
+    {"v": "yes", "t": "Paused its own demand to help", "s": ["w-dravida"]},
+    {"v": "no", "t": "Opposed it", "s": ["r-opindia-1942"]},
+    {"v": "mixed", "t": "Wanted a country of its own", "s": ["w-dravida"]}]},
+   {"who": "The princes", "side": "outside", "cells": [
+    {"v": "yes", "t": "Stood with the British", "s": ["w-quit"]},
+    {"v": "no", "t": "Opposed it", "s": ["w-quit"]},
+    {"v": "mixed", "t": "Divided; some wanted to be independent", "s": ["w-partition", "w-vayalar"]}]}
+  ]
+ },
+ "events": ["cripps-mission", "quit-india", "bengal-famine", "ina-red-fort", "gandhi-jinnah-simla", "elections-1945-46", "naval-mutiny", "cabinet-mission", "calcutta-noakhali-bihar", "peasant-risings", "road-to-partition", "partition-independence"]
+}

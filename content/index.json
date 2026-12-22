@@ -1,0 +1,20 @@
+{
+ "title": "Bharatha Darshana",
+ "tagline": "One history, two tellings",
+ "span": "1942 – 2026",
+ "wall": {"year": "1947", "left": "Freedom comes, and the poor pay for it", "right": "Freedom comes, with the motherland cut", "event": "1/partition-independence"},
+ "chapters": [
+  {"n": 1, "years": "1942–1947", "title": "Quit India to Partition", "about": "Quit India, Bose’s army, the Bengal famine, failed talks, riots, and two new countries.", "ready": true},
+  {"n": 2, "years": "1947–1950", "title": "Making the Union", "about": "Princely states, Kashmir, the murder of Gandhi, the RSS ban and the Constitution.", "ready": false},
+  {"n": 3, "years": "1950–1964", "title": "Nehru’s India", "about": "The first elections, the Jana Sangh, linguistic states, five-year plans and the war with China.", "ready": false},
+  {"n": 4, "years": "1964–1975", "title": "From Shastri to Indira", "about": "Two wars, the Congress split, Naxalbari, Bangladesh and the JP movement.", "ready": false},
+  {"n": 5, "years": "1975–1977", "title": "The Emergency", "about": "Twenty-one months with rights suspended, and the election that ended them.", "ready": false},
+  {"n": 6, "years": "1977–1984", "title": "Janata, Punjab and Blue Star", "about": "The first non-Congress government, the birth of the BJP, Punjab, and the killings of 1984.", "ready": false},
+  {"n": 7, "years": "1984–1989", "title": "The Rajiv years", "about": "Shah Bano, Bofors, Sri Lanka, computers and the opening of the locks at Ayodhya.", "ready": false},
+  {"n": 8, "years": "1989–1998", "title": "Mandal, Mandir, Market", "about": "Reservations, the Babri Masjid, economic reform, Kashmir and coalition rule.", "ready": false},
+  {"n": 9, "years": "1998–2004", "title": "The Vajpayee years", "about": "Pokhran, Kargil, Parliament attacked, Gujarat 2002 and India Shining.", "ready": false},
+  {"n": 10, "years": "2004–2014", "title": "The UPA decade", "about": "New rights laws, the nuclear deal, the Mumbai attack, scams and the Anna movement.", "ready": false},
+  {"n": 11, "years": "2014–2019", "title": "Modi’s first term", "about": "A clear majority after thirty years, demonetisation, GST, mob killings and the Balakot strike.", "ready": false},
+  {"n": 12, "years": "2019–2026", "title": "Modi’s second and third terms", "about": "Article 370, the citizenship law, farm laws, the pandemic, the Ram temple and after.", "ready": false}
+ ]
+}

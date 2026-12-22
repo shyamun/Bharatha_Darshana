@@ -1,0 +1,93 @@
+{
+ "id": "partition-independence",
+ "chapter": 1,
+ "n": 12,
+ "when": "August 1947",
+ "start": "1947-08-15",
+ "place": "Delhi, Punjab, Bengal",
+ "pins": [{"n": "Delhi", "lon": 77.24, "lat": 28.65}, {"n": "Lahore", "lon": 74.34, "lat": 31.55}, {"n": "Amritsar", "lon": 74.87, "lat": 31.63}, {"n": "Karachi", "lon": 67.01, "lat": 24.86}, {"n": "Calcutta", "lon": 88.36, "lat": 22.57}, {"n": "Dacca", "lon": 90.41, "lat": 23.81}],
+ "title": "Partition and Independence",
+ "oneLine": "Two countries are born at midnight. Between 12 and 20 million people lose their homes.",
+ "care": "This page describes mass killing and violence against women. It names organisations and places, never a whole community, and it gives both sides of the new border the same space.",
+ "headline": {
+  "left": "Freedom comes, and the poor pay for it",
+  "right": "Freedom comes, with the motherland cut"
+ },
+ "speakers": {
+  "left": "Communists who worked in Punjab during the killing, and left-wing writers on class and freedom.",
+  "right": "The Hindu Mahasabha, which refused to celebrate, and RSS writers, who recall relief and rescue work."
+ },
+ "facts": {
+  "steps": [
+   {"d": "8 July 1947", "t": "Cyril Radcliffe, a British lawyer who has never been to India, arrives to draw the borders. He has about five weeks.", "s": ["w-radcliffe"]},
+   {"d": "14–15 August", "t": "Pakistan and India become independent. In Delhi’s Constituent Assembly Nehru speaks of a tryst with destiny.", "s": ["w-tryst", "p-assembly-1947", "w-act"]},
+   {"d": "17 August", "t": "The border is made public, two days after independence. Millions learn which country they are in.", "s": ["w-radcliffe"]},
+   {"d": "August – November", "t": "In Punjab, Hindus and Sikhs are driven out of the west and Muslims out of the east. Armed bands attack villages, trains and columns of walkers on both sides.", "s": ["w-partition", "p-dhanwantri"]},
+   {"d": "1 September", "t": "The Punjab Boundary Force, set up to keep the peace, is disbanded because it cannot control the killing.", "s": ["w-boundary-force"]},
+   {"d": "September", "t": "Muslims are killed and driven out in Delhi. Refugees from Pakistan fill camps and empty houses.", "s": ["w-partition"]},
+   {"d": "1947 – 1954", "t": "The two governments search for abducted women. By 1954 India and Pakistan report 20,728 and 9,032 recovered.", "s": ["w-women"]}
+  ],
+  "numbers": [
+   {"k": "People forced to move", "v": "12 to 20 million", "note": "", "s": ["w-partition"]},
+   {"k": "People killed", "v": "200,000 to 2 million", "note": "Many writers say at least 500,000", "s": ["w-partition"]},
+   {"k": "Women abducted", "v": "Over 80,000 in all", "note": "India claimed 33,000 and Pakistan claimed 50,000", "s": ["w-women"]},
+   {"k": "Refugees counted in 1951", "v": "About 7.2 and 7.3 million", "note": "Counts taken by the two countries", "s": ["w-partition"]}
+  ]
+ },
+ "agree": [
+  {"t": "Britain left in a hurry and did not protect the people it had ruled.", "s": ["p-dhanwantri", "r-keer", "w-boundary-force"]},
+  {"t": "The leaders of the time did not foresee the killing, and did not prepare for it.", "s": ["w-partition", "p-joshi-punjab", "r-shield"]}
+ ],
+ "tellings": [
+  {
+   "q": "What kind of freedom came?",
+   "left": {"t": "A great victory, and half a revolution. The British flag came down after two centuries, and communists joined the rejoicing. But the officers, the police, the landlords and the princes were still in place. The state changed hands without changing its habits. For a landless family in Bihar the sixteenth of August looked much like the fourteenth. For the Left, freedom was where the struggle for land, bread and work began, not where it ended.", "s": ["p-joshi-punjab", "l-basu"]},
+   "right": {"t": "Freedom with a wound. The dream of generations came true on a day when the motherland was cut in two. Savarkar said that there should be no rejoicing on 15 August. The Mahasabha asked Hindus not to celebrate while homes burned in Punjab and Sindh. Yet nationalists also served the new state from its first morning. Mookerjee took his seat in Nehru’s cabinet that day. India was smaller than it should have been, and it was free.", "s": ["r-keer", "w-mookerjee"]}
+  },
+  {
+   "q": "Who was responsible for the killing?",
+   "left": {"t": "Armed bands with patrons behind them. Dhanwantri, a comrade of Bhagat Singh who was in Punjab all year, wrote that this was no riot. It was a war to wipe out minorities: Sikhs and Hindus in the west, Muslims in the east. He named the League’s National Guards on one side, and Akali and RSS bands on the other. Behind them he saw British officers who let it spread, and princes, landlords and rich men who paid for it.", "s": ["p-dhanwantri", "p-joshi-punjab"]},
+   "right": {"t": "Those who asked for Pakistan, and those who agreed to it without a plan. The killing began in Rawalpindi in March, five months before the border, with League guards in it. Nobody in Delhi had prepared any protection for people who would be caught on the wrong side of the line. The RSS of that time blamed Gandhi, Nehru and Patel for a naivety that had led to Partition. What happened in the east of Punjab, this side says, came after Rawalpindi and out of it.", "s": ["w-rawalpindi", "w-rss", "r-keer"]}
+  },
+  {
+   "q": "Who helped?",
+   "left": {"t": "Those who refused to take revenge. Joshi wrote that neighbourliness and humanity seemed to have disappeared for a time. His party asked for refugee camps run by all parties together, for new troops under officers who could be trusted, and for families to be brought safely back to their own homes. In Calcutta, Gandhi came to calm the city, and communists organised peace processions on his advice. It was too little for so great a disaster, and it was the right side to be on.", "s": ["p-joshi-punjab", "p-dhanwantri", "l-basu"]},
+   "right": {"t": "Volunteers of the Sangh did, when the state could not. Organiser records protection squads, guards on refugee convoys, and food, shelter and medicine in the camps. In September 1947, Organiser reports, the Defence Minister, Baldev Singh, asked Patel to seek RSS help in rescuing more than 20,000 abducted women. Even Patel, in a letter that also blamed it, wrote that the RSS had served Hindu society by helping and protecting people in need.", "s": ["r-shield", "r-women", "w-rss"]}
+  },
+  {
+   "q": "What should we remember?",
+   "left": {"t": "That religion was made into a border, and women’s bodies were made into a battlefield. More than 80,000 women were abducted. When governments brought them back, many were not asked whether they wished to go. The Left tells this as a warning: whoever says that one faith owns a country, on either side, is writing the first line of the same story. India answered with equal citizenship for all, and must keep that answer.", "s": ["w-women", "p-joshi-punjab", "p-assembly-1947"]},
+   "right": {"t": "That weakness has a price, and that the dead deserve to be named. For decades, schoolbooks spoke of Partition in one quiet paragraph. India now marks 14 August as a remembrance day for its horrors. Hindus and Sikhs of West Punjab, Sindh and East Bengal lost homes that their families had held for centuries. To remember them is not hatred of anyone. A nation that forgets why it was divided can be divided again.", "s": ["r-congress", "r-shield", "w-partition"]}
+  }
+ ],
+ "voices": {
+  "left": [
+   {"who": "Dhanwantri", "role": "Punjab communist and former comrade of Bhagat Singh", "when": "1947", "text": "What happened in the Punjab cannot be called a riot. It was a regular war of extermination of the minorities, of Sikhs and Hindus in Western Punjab and of Muslims in Eastern Punjab.", "s": ["p-dhanwantri"]}
+  ],
+  "right": [
+   {"who": "Dhananjay Keer", "role": "Savarkar’s biographer, on 15 August", "when": "1950", "text": "Savarkar further declared that there should be no rejoicings on the 15th of August 1947, since the Motherland would be actually torn asunder on that day…", "s": ["r-keer"]}
+  ]
+ },
+ "hard": {
+  "left": [
+   {"q": "Does “equal guilt” tell the whole truth?", "a": "Not in each place. Joshi wrote that there was nothing to choose between the two sides. That is true of cruelty. But in West Punjab the victims were Hindus and Sikhs, in East Punjab they were Muslims, and each deserves a plain sentence.", "s": ["p-joshi-punjab", "w-partition"]},
+   {"q": "Could it all be blamed on the British?", "a": "No. They left fast and did little. But the men who burned the villages were Indians and Pakistanis, and many acted without any landlord or prince behind them.", "s": ["w-partition", "p-dhanwantri"]}
+  ],
+  "right": [
+   {"q": "Did RSS men only protect?", "a": "No. In September 1948 Patel wrote to Golwalkar that they had also attacked in revenge, and that innocent men, women and children had suffered. Dhanwantri named them among the armed bands of East Punjab.", "s": ["w-rss", "p-dhanwantri"]},
+   {"q": "What about the killing of Muslims?", "a": "It was vast too. In Alwar and Bharatpur alone about 30,000 Meo Muslims may have been killed. In Delhi estimates run from 1,000 to 25,000. This side’s books often leave it out.", "s": ["w-partition"]}
+  ]
+ },
+ "outside": [
+  {"who": "Dravidian movement", "t": "Periyar called 15 August a day of sorrow, a change of masters. His follower Annadurai disagreed and welcomed freedom. That split later gave birth to a new party.", "s": ["w-periyar", "w-dravida"]},
+  {"who": "Dalits", "t": "J. N. Mandal, a Dalit leader, chose Pakistan and became its first law minister. Ambedkar became India’s law minister on 15 August 1947.", "s": ["w-mandal", "w-ambedkar"]},
+  {"who": "Sikhs", "t": "The border left Nankana Sahib, the birthplace of Guru Nanak, in Pakistan. Almost all Sikhs had to leave the west of Punjab.", "s": ["w-nankana", "w-partition"]},
+  {"who": "Women", "t": "Many who had made new lives were sent “home” against their will. Many others were refused by their own families.", "s": ["w-women"]}
+ ],
+ "disputed": [
+  {"q": "How many died?", "t": "Estimates run from 200,000 to 2 million. There was no count, and officials on both sides had reasons to give low or high figures.", "s": ["w-partition"]},
+  {"q": "Was the border changed for India or Pakistan?", "t": "Pakistan says that Ferozepur and Gurdaspur were given to India under pressure from Mountbatten. Radcliffe burned his papers, so it cannot be proved.", "s": ["w-radcliffe"]},
+  {"q": "Did the RSS respect the flag?", "t": "In August 1947 Organiser wrote that the tricolour would never be respected and owned by Hindus. RSS writers answer that it was raised at Nagpur on 14 August.", "s": ["w-rss", "w-golwalkar"]}
+ ],
+ "people": ["jawaharlal-nehru", "mahatma-gandhi", "vallabhbhai-patel", "muhammad-ali-jinnah", "lord-mountbatten", "syama-prasad-mookerjee", "m-s-golwalkar", "pc-joshi", "b-r-ambedkar", "e-v-ramasamy", "tara-singh"]
+}

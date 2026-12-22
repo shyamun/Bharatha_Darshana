@@ -1,0 +1,885 @@
+{
+ "people": {
+  "mahatma-gandhi": {
+   "name": "M. K. Gandhi",
+   "role": "Leader of the freedom movement",
+   "life": "1869–1948",
+   "camp": "centre",
+   "bio": {
+    "t": "He gave the call “Do or Die” in August 1942 and spent the next 21 months in detention. In 1946 and 1947 he walked through riot-torn villages in Noakhali and Bihar.",
+    "s": [
+     "w-quit",
+     "w-noakhali"
+    ]
+   },
+   "left": {
+    "t": "A great mobiliser who pulled back whenever people went beyond his control, as in his words on the sailors of 1946. His last years, spent standing between mobs, are the part of him the Left honours most.",
+    "s": [
+     "w-navy",
+     "l-basu"
+    ]
+   },
+   "right": {
+    "t": "A patriot whose need for agreement cost the country dearly. He went to Jinnah’s door, gave his blessing to the Rajaji formula and, in the end, told Congress to accept Partition.",
+    "s": [
+     "r-keer",
+     "k-aicc"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/mahatma-gandhi.webp",
+    "credit": "Elliott & Fry",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+   }
+  },
+  "jawaharlal-nehru": {
+   "name": "Jawaharlal Nehru",
+   "role": "Congress leader, first prime minister",
+   "life": "1889–1964",
+   "camp": "centre",
+   "bio": {
+    "t": "Congress president in 1946, head of the interim government and prime minister from 15 August 1947. He was in jail from August 1942 to June 1945.",
+    "s": [
+     "w-interim",
+     "w-quit"
+    ]
+   },
+   "left": {
+    "t": "The Left’s hope inside Congress: secular, socialist, a friend of the world’s freedom movements. It never forgave him for choosing office and accepting Partition instead of leading one more struggle.",
+    "s": [
+     "l-lohia-nehru",
+     "l-basu"
+    ]
+   },
+   "right": {
+    "t": "A gifted man whose words did damage. His press conference of July 1946 gave Jinnah a way out. Yet some on the Right now say that he was right to refuse a weak and divided centre.",
+    "s": [
+     "r-patel",
+     "r-nehru-right",
+     "r-keer"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/jawaharlal-nehru.webp",
+    "credit": "Harry Pot",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nehru_in_the_Netherlands,_1957.jpg"
+   }
+  },
+  "vallabhbhai-patel": {
+   "name": "Vallabhbhai Patel",
+   "role": "Congress organiser, home minister",
+   "life": "1875–1950",
+   "camp": "centre",
+   "bio": {
+    "t": "He ran the Congress machine, held the Home department from September 1946, asked the naval ratings to surrender, and was among the first Congress leaders to accept Partition.",
+    "s": [
+     "w-patel",
+     "w-navy"
+    ]
+   },
+   "left": {
+    "t": "The strong hand of the Congress right wing. He ended the sailors’ revolt with a promise that was not kept, and preferred order from above to a rising from below.",
+    "s": [
+     "l-basu",
+     "w-navy"
+    ]
+   },
+   "right": {
+    "t": "The realist who saw early that a union with the League could not be governed. In this telling he lost the country’s edges in order to save its heart, and he is given far too little credit.",
+    "s": [
+     "r-patel"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/vallabhbhai-patel.webp",
+    "credit": "Government of India work",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Sardar_patel_(cropped).jpg"
+   }
+  },
+  "muhammad-ali-jinnah": {
+   "name": "Muhammad Ali Jinnah",
+   "role": "President of the Muslim League",
+   "life": "1876–1948",
+   "camp": "outside",
+   "bio": {
+    "t": "He led the League’s demand for Pakistan, claimed to speak for all Muslims, called Direct Action in 1946 and became Pakistan’s first governor-general.",
+    "s": [
+     "w-jinnah",
+     "w-calcutta"
+    ]
+   },
+   "left": {
+    "t": "An able lawyer who turned a minority’s real fears into a border. The communists of 1942 hoped to win him over by accepting self-determination. It was a costly mistake.",
+    "s": [
+     "p-cpi-pakistan",
+     "p-cpi-welcome"
+    ]
+   },
+   "right": {
+    "t": "The man who used a threat better than anyone else in Indian politics. He could be strong only because Congress and the British treated him, again and again, as the one voice of Muslims.",
+    "s": [
+     "r-keer",
+     "r-congress"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/muhammad-ali-jinnah.webp",
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Jinnah1945c.jpg"
+   }
+  },
+  "subhas-chandra-bose": {
+   "name": "Subhas Chandra Bose",
+   "role": "Commander of the Indian National Army",
+   "life": "1897–1945",
+   "camp": "outside",
+   "bio": {
+    "t": "Twice Congress president, he escaped from India in 1941, met Hitler in 1942 and led the INA from Singapore from July 1943. He was reported dead after an air crash on 18 August 1945.",
+    "s": [
+     "w-bose",
+     "w-ina"
+    ]
+   },
+   "left": {
+    "t": "A man of the Left who took a wrong road to a right goal. The communist press insulted him badly in the war years. Later the Left claimed him as a socialist who built a secular army.",
+    "s": [
+     "w-bose",
+     "p-cpi-welcome"
+    ]
+   },
+   "right": {
+    "t": "The hero whose soldiers broke the Raj’s faith in its own army. The Right says that Congress pushed him out, communists mocked him, and textbooks made him small.",
+    "s": [
+     "r-netaji",
+     "r-navy"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/subhas-chandra-bose.webp",
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Subhas_Chandra_Bose_NRB.jpg"
+   }
+  },
+  "vinayak-damodar-savarkar": {
+   "name": "V. D. Savarkar",
+   "role": "President of the Hindu Mahasabha",
+   "life": "1883–1966",
+   "camp": "right",
+   "bio": {
+    "t": "A former revolutionary who spent years in the Andamans jail. He led the Hindu Mahasabha from 1937 to 1943, urged Hindus to join the army and opposed both Quit India and Partition.",
+    "s": [
+     "w-savarkar",
+     "r-keer"
+    ]
+   },
+   "left": {
+    "t": "The man who gave two nations a Hindu voice, told his party to stay in office during Quit India, and let it share power with the League in Sindh. His petitions to the British are also remembered.",
+    "s": [
+     "w-savarkar",
+     "l-islam"
+    ]
+   },
+   "right": {
+    "t": "A thinker ahead of his time, who warned in 1942 and in 1944 that Congress was walking towards Pakistan. He wanted Indians to have arms before they had speeches.",
+    "s": [
+     "r-keer"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/vinayak-damodar-savarkar.webp",
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Swatyantra_Vir_Savarkar.jpg"
+   }
+  },
+  "syama-prasad-mookerjee": {
+   "name": "Syama Prasad Mookerjee",
+   "role": "Hindu Mahasabha leader from Bengal",
+   "life": "1901–1953",
+   "camp": "right",
+   "bio": {
+    "t": "Finance minister of Bengal in 1941–42, organiser of famine relief in 1943, leader of the campaign to divide Bengal in 1947, and a minister in Nehru’s first cabinet.",
+    "s": [
+     "w-mookerjee",
+     "w-homeland"
+    ]
+   },
+   "left": {
+    "t": "A minister who wrote to the Governor about how to stop Quit India, and who later asked for Bengal to be divided by religion even if India stayed whole.",
+    "s": [
+     "l-islam",
+     "w-homeland"
+    ]
+   },
+   "right": {
+    "t": "The man who saved West Bengal. He fed the hungry in 1943, resigned over police violence in Midnapore, and stopped Calcutta from going to Pakistan.",
+    "s": [
+     "r-mookerjee",
+     "r-bengal"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/syama-prasad-mookerjee.webp",
+    "credit": "NFAI Digital Archives",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Dr._Syama_Prasad_Mookerjee.jpg"
+   }
+  },
+  "m-s-golwalkar": {
+   "name": "M. S. Golwalkar",
+   "role": "Head of the RSS",
+   "life": "1906–1973",
+   "camp": "right",
+   "bio": {
+    "t": "He led the RSS from 1940. Under him it grew quickly, kept inside the law in 1942, and worked in refugee relief in 1947.",
+    "s": [
+     "w-golwalkar",
+     "w-rss"
+    ]
+   },
+   "left": {
+    "t": "He kept a large, trained body of young men out of the greatest struggle of the age, and said that to treat anti-British feeling as patriotism was a reactionary view. In 1947 some of his men took part in revenge killings.",
+    "s": [
+     "w-golwalkar",
+     "w-rss",
+     "p-dhanwantri"
+    ]
+   },
+   "right": {
+    "t": "He refused to give the British a reason to ban the Sangh, because he saw that harder days were coming. When Partition came, his volunteers were ready to guard and feed refugees.",
+    "s": [
+     "r-sangh",
+     "r-shield"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/m-s-golwalkar.webp",
+    "credit": "Filmindia Magazine, December 1949",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:M_S_Golwalkar.jpg"
+   }
+  },
+  "b-s-moonje": {
+   "name": "B. S. Moonje",
+   "role": "Hindu Mahasabha elder",
+   "life": "1872–1948",
+   "camp": "right",
+   "bio": {
+    "t": "A doctor who led the Hindu Mahasabha from 1927 to 1937 and then handed it to Savarkar. He founded the Bhonsala Military School, and in March 1942 he went with Savarkar and Mookerjee to meet Cripps.",
+    "s": [
+     "w-moonje",
+     "r-keer"
+    ]
+   },
+   "left": {
+    "t": "The Left remembers his journey to Italy in 1931. He met Mussolini, admired the fascist youth corps and wrote that Hindu India needed something like it. Critics see that wish in the drill of the RSS, whose founder he had guided.",
+    "s": [
+     "w-moonje"
+    ]
+   },
+   "right": {
+    "t": "A patriot who thought that an unarmed people would never be free, and who built a school instead of only saying so. In 1941 the Liberal leader Tej Bahadur Sapru praised him and Savarkar for putting a settlement above their party.",
+    "s": [
+     "r-keer",
+     "w-moonje"
+    ]
+   }
+  },
+  "n-c-chatterjee": {
+   "name": "N. C. Chatterjee",
+   "role": "Hindu Mahasabha leader in Bengal",
+   "life": "1895–1971",
+   "camp": "right",
+   "bio": {
+    "t": "A Calcutta lawyer who led the Bengal Hindu Mahasabha, took relief to Noakhali in 1946 and backed the division of Bengal in 1947. His son Somnath became a communist leader and Speaker of the Lok Sabha.",
+    "s": [
+     "w-ncc",
+     "w-noakhali",
+     "r-bengal"
+    ]
+   },
+   "left": {
+    "t": "One of the Calcutta leaders who chose a divided Bengal while a united one was still being discussed. He later stood up for civil liberties and won a seat with communist support, and the Left counts that too.",
+    "s": [
+     "w-united-bengal",
+     "w-ncc"
+    ]
+   },
+   "right": {
+    "t": "He went into Noakhali with food and medicine while the villages were still unsafe, and went back at least twice. What he saw there explains why he wanted Bengal’s Hindus to have a province of their own.",
+    "s": [
+     "w-noakhali",
+     "r-bengal"
+    ]
+   }
+  },
+  "b-r-ambedkar": {
+   "name": "B. R. Ambedkar",
+   "role": "Leader of the Depressed Classes",
+   "life": "1891–1956",
+   "camp": "outside",
+   "bio": {
+    "t": "Labour Member of the Viceroy’s council from 1942 to 1946. He opposed Quit India, wrote the most careful study of the Pakistan demand, and became law minister on 15 August 1947.",
+    "s": [
+     "w-ambedkar"
+    ]
+   },
+   "left": {
+    "t": "The Left admires his fight against caste and regrets his distance from the mass movement. He reminded it that freedom from Britain was not freedom from the village landlord.",
+    "s": [
+     "w-ambedkar",
+     "l-basu"
+    ]
+   },
+   "right": {
+    "t": "The Right quotes his clear warnings on Partition and his sharp words on Quit India. It speaks less about what he said of Savarkar, that he and Jinnah agreed on two nations.",
+    "s": [
+     "r-opindia-1942",
+     "r-patel",
+     "w-two-nation"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/b-r-ambedkar.webp",
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar_(lighting).jpg"
+   }
+  },
+  "jayaprakash-narayan": {
+   "name": "Jayaprakash Narayan",
+   "role": "Congress Socialist leader",
+   "life": "1902–1979",
+   "camp": "left",
+   "bio": {
+    "t": "He climbed over the wall of Hazaribagh jail in 1942 to join the underground. In June 1947 he clashed with Nehru and Patel over Partition.",
+    "s": [
+     "w-jp",
+     "k-aicc"
+    ]
+   },
+   "left": {
+    "t": "The hero of the August underground, who believed that people could rule themselves. He told Congress that Gandhi had been kept in the dark about the deal.",
+    "s": [
+     "w-jp",
+     "k-aicc"
+    ]
+   },
+   "right": {
+    "t": "A brave socialist whom RSS families say they sheltered in 1942. Decades later he and the Sangh stood on the same side against the Emergency. That is a story for a later chapter.",
+    "s": [
+     "r-sangh",
+     "r-sangh-untold"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/jayaprakash-narayan.webp",
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_with_Jayaprakash_Narayan_Crop.jpg"
+   }
+  },
+  "ram-manohar-lohia": {
+   "name": "Ram Manohar Lohia",
+   "role": "Congress Socialist leader",
+   "life": "1910–1967",
+   "camp": "left",
+   "bio": {
+    "t": "He worked with the secret Congress Radio in 1942, was jailed until 1946, and later wrote “Guilty Men of India’s Partition”.",
+    "s": [
+     "w-lohia",
+     "w-usha",
+     "l-lohia-partition"
+    ]
+   },
+   "left": {
+    "t": "The sharpest witness of June 1947. He called the Congress leaders old and tired, and he blamed those who shouted for undivided India while hating Muslims just as much.",
+    "s": [
+     "l-lohia-partition",
+     "l-lohia-nehru"
+    ]
+   },
+   "right": {
+    "t": "Nationalists enjoy his attack on Nehru and Patel. Swarajya also attacks him in turn, for writing that the opponents of Muslims in India were friends of Pakistan.",
+    "s": [
+     "l-lohia-partition",
+     "r-lohia"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/ram-manohar-lohia.webp",
+    "credit": "India Post, Government of India",
+    "license": "GODL-India",
+    "url": "https://commons.wikimedia.org/wiki/File:Ram_Manohar_Lohia_1977_stamp_of_India.jpg"
+   }
+  },
+  "abul-kalam-azad": {
+   "name": "Abul Kalam Azad",
+   "role": "Congress president, 1940–46",
+   "life": "1888–1958",
+   "camp": "centre",
+   "bio": {
+    "t": "A Muslim scholar who led Congress through Quit India and the Simla and Cabinet Mission talks. He opposed Partition to the end.",
+    "s": [
+     "w-azad",
+     "w-simla"
+    ]
+   },
+   "left": {
+    "t": "Proof that Muslim politics was never only the League. He wanted a loose union that could keep everyone inside, and he thought Congress had wasted the chance in July 1946.",
+    "s": [
+     "w-azad",
+     "w-mission"
+    ]
+   },
+   "right": {
+    "t": "The Right respects his stand against Partition. Savarkar’s biographer complains that, with Azad and Jinnah both at the table, no one there spoke openly for Hindus.",
+    "s": [
+     "r-keer",
+     "w-azad"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/abul-kalam-azad.webp",
+    "credit": "National Repository of Open Educational Resources",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Maulana_Abul_Kalam_Azad.jpg"
+   }
+  },
+  "c-rajagopalachari": {
+   "name": "C. Rajagopalachari",
+   "role": "Congress leader from Madras",
+   "life": "1878–1972",
+   "camp": "centre",
+   "bio": {
+    "t": "He left Congress over Quit India and in 1944 offered the formula that accepted a vote on separation. He was the first senior Congress leader to do so.",
+    "s": [
+     "w-rajaji",
+     "w-rajaji-formula"
+    ]
+   },
+   "left": {
+    "t": "A conservative with a clear mind. On economics the Left was his opponent. On talking to the League in 1944 it stood close to him, because it too wanted a common front.",
+    "s": [
+     "w-rajaji-formula",
+     "p-cpi-pakistan"
+    ]
+   },
+   "right": {
+    "t": "For the Mahasabha he was the man who gave Pakistan its first Congress signature. Others on the Right now call him far-sighted, since a country with a strong centre came out of it.",
+    "s": [
+     "r-keer",
+     "r-patel"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/c-rajagopalachari.webp",
+    "credit": "India Post, Government of India",
+    "license": "GODL-India",
+    "url": "https://commons.wikimedia.org/wiki/File:Chakravarthi_Rajagopalachari.jpg"
+   }
+  },
+  "khan-abdul-ghaffar-khan": {
+   "name": "Khan Abdul Ghaffar Khan",
+   "role": "Leader of the Khudai Khidmatgar",
+   "life": "1890–1988",
+   "camp": "outside",
+   "bio": {
+    "t": "His unarmed Red Shirts won the North-West Frontier for Congress in 1946. He opposed Partition and boycotted the 1947 referendum.",
+    "s": [
+     "w-ghaffar",
+     "w-khudai",
+     "w-nwfp"
+    ]
+   },
+   "left": {
+    "t": "A Muslim leader from the edge of the country who kept faith with a united India longer than most of its rulers did. The Left counts his desertion among the shames of 1947.",
+    "s": [
+     "w-ghaffar",
+     "w-opposed"
+    ]
+   },
+   "right": {
+    "t": "A loyal friend of India whom Congress left behind. For the Right his fate shows what became of those who trusted the promises that Congress made about an undivided country.",
+    "s": [
+     "w-ghaffar",
+     "r-keer"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/khan-abdul-ghaffar-khan.webp",
+    "credit": "Government of Pakistan",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Undated_picture_of_Bacha_Khan_1.jpg"
+   }
+  },
+  "aruna-asaf-ali": {
+   "name": "Aruna Asaf Ali",
+   "role": "Congress Socialist, underground leader",
+   "life": "1909–1996",
+   "camp": "left",
+   "bio": {
+    "t": "She raised the flag at Gowalia Tank on 9 August 1942 and stayed underground until 1946. She backed the naval ratings against the advice of Gandhi and Patel.",
+    "s": [
+     "w-aruna",
+     "w-navy"
+    ]
+   },
+   "left": {
+    "t": "She said it would be easier to unite Hindus and Muslims at the barricade than at the conference table. For the Left that sentence sums up the whole period.",
+    "s": [
+     "w-navy",
+     "w-aruna"
+    ]
+   },
+   "right": {
+    "t": "A brave woman of 1942. RSS writers recall that a Sangh leader in Delhi, Hansraj Gupta, hid her in his house, and ask why that is not better known.",
+    "s": [
+     "r-sangh",
+     "r-shield"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/aruna-asaf-ali.webp",
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Aruna_Asaf_Ali_in_the_1940s.png"
+   }
+  },
+  "usha-mehta": {
+   "name": "Usha Mehta",
+   "role": "Voice of the secret Congress Radio",
+   "life": "1920–2000",
+   "camp": "centre",
+   "bio": {
+    "t": "At 22 she helped to run a hidden radio station in Bombay in 1942, moving it from place to place until the police arrested her.",
+    "s": [
+     "w-usha"
+    ]
+   },
+   "left": {
+    "t": "A student who did what the jailed leaders could not. Her work with Lohia and other socialists shows how young, and how leaderless, the rising really was.",
+    "s": [
+     "w-usha",
+     "w-csp"
+    ]
+   },
+   "right": {
+    "t": "A follower of Gandhi whose courage belongs to every Indian. The Right honours her as it honours all who took risks in 1942, whatever it thinks of the plan.",
+    "s": [
+     "w-usha",
+     "r-mookerjee"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/usha-mehta.webp",
+    "credit": "Publication division, Government of India",
+    "license": "GODL-India",
+    "url": "https://commons.wikimedia.org/wiki/File:Usha_Mehta.png"
+   }
+  },
+  "lord-mountbatten": {
+   "name": "Lord Mountbatten",
+   "role": "Last Viceroy",
+   "life": "1900–1979",
+   "camp": "british",
+   "bio": {
+    "t": "He arrived in March 1947, brought the date of independence forward to August, and stayed on as India’s first governor-general.",
+    "s": [
+     "w-mountbatten",
+     "w-partition"
+    ]
+   },
+   "left": {
+    "t": "A charming face on a hurried retreat. He protected British interests, and left the poor of Punjab to a small force that broke up in a month.",
+    "s": [
+     "p-dhanwantri",
+     "w-boundary-force"
+    ]
+   },
+   "right": {
+    "t": "Too close to Nehru and too quick with the knife. The Right also blames him for advising that INA men be kept out of free India’s army.",
+    "s": [
+     "r-women",
+     "r-navy",
+     "w-ina"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/lord-mountbatten.webp",
+    "credit": "Allan Warren",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_Naval_in_colour_Allan_Warren_(cropped).jpg"
+   }
+  },
+  "lord-wavell": {
+   "name": "Lord Wavell",
+   "role": "Viceroy, 1943–47",
+   "life": "1883–1950",
+   "camp": "british",
+   "bio": {
+    "t": "A general who used the army to fight the Bengal famine, called the Simla Conference and worked with the Cabinet Mission. London replaced him in early 1947.",
+    "s": [
+     "w-wavell",
+     "w-famine",
+     "w-simla"
+    ]
+   },
+   "left": {
+    "t": "Honest about the famine, and still an officer of empire. At Simla he let one man’s refusal stop everything, and afterwards he planned a retreat, not a transfer to the people.",
+    "s": [
+     "w-simla",
+     "l-basu"
+    ]
+   },
+   "right": {
+    "t": "The Viceroy who offered 22% of Indians the same number of seats as the largest group. For the Mahasabha, his plan killed democracy before it was born.",
+    "s": [
+     "r-keer",
+     "w-simla"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/lord-wavell.webp",
+    "credit": "Bassano Ltd",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Archibald_Wavell,_1st_Earl_Wavell.jpg"
+   }
+  },
+  "stafford-cripps": {
+   "name": "Stafford Cripps",
+   "role": "British minister",
+   "life": "1889–1952",
+   "camp": "british",
+   "bio": {
+    "t": "A Labour politician who brought the offer of March 1942 and came back with the Cabinet Mission in 1946.",
+    "s": [
+     "w-cripps",
+     "w-mission"
+    ]
+   },
+   "left": {
+    "t": "A friend of India who was sent with empty hands. The Communist Party judged him by the policy he carried and not by his good wishes.",
+    "s": [
+     "w-cripps",
+     "p-cpi-manifesto"
+    ]
+   },
+   "right": {
+    "t": "The man who wrote down the first exit from India. Savarkar argued with him face to face and said that India was already one state.",
+    "s": [
+     "r-keer"
+    ]
+   }
+  },
+  "e-v-ramasamy": {
+   "name": "Periyar E. V. Ramasamy",
+   "role": "Leader of the Dravidian movement",
+   "life": "1879–1973",
+   "camp": "outside",
+   "bio": {
+    "t": "He asked Cripps for a separate Dravidian country in 1942 and called 15 August 1947 a day of sorrow.",
+    "s": [
+     "w-periyar",
+     "w-dravida"
+    ]
+   },
+   "left": {
+    "t": "The Left shares his war on caste and on priests. It did not share his wish for a separate country, or his view that British rule was better than self-rule.",
+    "s": [
+     "w-periyar",
+     "w-dravida"
+    ]
+   },
+   "right": {
+    "t": "The Right remembers him as an opponent of Quit India and of the nation itself. It seldom discusses the injustice in temples and schools that gave him his following.",
+    "s": [
+     "r-opindia-1942",
+     "w-periyar"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/e-v-ramasamy.webp",
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:C._N._Annadurai_and_E._V._Ramasami_(cropped).JPG"
+   }
+  },
+  "pc-joshi": {
+   "name": "P. C. Joshi",
+   "role": "General secretary, Communist Party",
+   "life": "1907–1980",
+   "camp": "left",
+   "bio": {
+    "t": "He led the Communist Party from 1935 to 1947, through the people’s war line, the famine relief work and the elections of 1946.",
+    "s": [
+     "w-joshi",
+     "w-cpi"
+    ]
+   },
+   "left": {
+    "t": "The leader who made a small, hunted party into a mass one, with peasant unions, a newspaper and a theatre movement. Many in his own party later thought he trusted Congress too much.",
+    "s": [
+     "w-joshi",
+     "l-basu"
+    ]
+   },
+   "right": {
+    "t": "The man at the head of the party when it opposed Quit India, called Bose a puppet and gave Jinnah’s demand a modern name. Organiser calls his party the other architect of Partition.",
+    "s": [
+     "r-cpi",
+     "r-netaji",
+     "p-cpi-welcome"
+    ]
+   }
+  },
+  "tara-singh": {
+   "name": "Master Tara Singh",
+   "role": "Akali Dal leader",
+   "life": "1885–1967",
+   "camp": "outside",
+   "bio": {
+    "t": "He spoke for the Sikhs in the talks of the 1940s, opposed the Rajaji formula and, in March 1947, led the protest against Pakistan in Lahore.",
+    "s": [
+     "w-tara",
+     "w-rajaji-formula"
+    ]
+   },
+   "left": {
+    "t": "For the Left he was a leader who answered one religious claim with another. Dhanwantri’s report puts armed Akali bands beside the League’s in the guilt of 1947.",
+    "s": [
+     "p-dhanwantri",
+     "w-tara"
+    ]
+   },
+   "right": {
+    "t": "He stood with the Mahasabha for an undivided India in 1944, and in March 1947 he said no to Pakistan in Lahore itself. The Right remembers him as a man who did not bend.",
+    "s": [
+     "r-keer",
+     "w-tara"
+    ]
+   }
+  },
+  "hs-suhrawardy": {
+   "name": "H. S. Suhrawardy",
+   "role": "Premier of Bengal, 1946–47",
+   "life": "1892–1963",
+   "camp": "outside",
+   "bio": {
+    "t": "Civil supplies minister during the famine and premier during the Calcutta killings. In 1947 he proposed a united, independent Bengal.",
+    "s": [
+     "w-suhrawardy",
+     "w-calcutta",
+     "w-united-bengal"
+    ]
+   },
+   "left": {
+    "t": "He failed Calcutta in August 1946. In 1947 he and Sarat Bose offered a way to keep Bengal whole, and the communists backed that plan, though they did not trust the man.",
+    "s": [
+     "w-united-bengal",
+     "w-calcutta"
+    ]
+   },
+   "right": {
+    "t": "The minister of the famine and the premier of the killings. When such a man offered Hindus a united Bengal, the Right says, they were right to refuse.",
+    "s": [
+     "r-bengal",
+     "w-suhrawardy",
+     "w-calcutta"
+    ]
+   }
+  },
+  "fazlul-huq": {
+   "name": "A. K. Fazlul Huq",
+   "role": "Premier of Bengal, 1937–43",
+   "life": "1873–1962",
+   "camp": "outside",
+   "bio": {
+    "t": "He moved the Lahore Resolution in 1940, then broke with Jinnah and ruled Bengal with Mookerjee until the Governor removed him in 1943.",
+    "s": [
+     "w-huq",
+     "w-mookerjee",
+     "w-lahore"
+    ]
+   },
+   "left": {
+    "t": "A peasants’ leader who put debt relief before religion. For the Left his fall in 1943 was a step on the way to both the famine and Partition.",
+    "s": [
+     "w-huq",
+     "w-famine"
+    ]
+   },
+   "right": {
+    "t": "A Muslim premier with whom the Mahasabha could work. For the Right this proves that it was never against Muslims as such, but against the League.",
+    "s": [
+     "r-keer",
+     "r-mookerjee"
+    ]
+   }
+  },
+  "khizar-tiwana": {
+   "name": "Khizar Hayat Tiwana",
+   "role": "Premier of Punjab, 1942–47",
+   "life": "1900–1975",
+   "camp": "outside",
+   "bio": {
+    "t": "He led the Unionists, a party of Muslim, Hindu and Sikh landowners, and held Punjab together until his resignation on 2 March 1947.",
+    "s": [
+     "w-khizar",
+     "w-unionist"
+    ]
+   },
+   "left": {
+    "t": "A landlords’ man and a friend of the British. Dhanwantri called him their lifelong trusted stooge. Still, on Pakistan he would not follow Jinnah.",
+    "s": [
+     "p-dhanwantri",
+     "w-khizar"
+    ]
+   },
+   "right": {
+    "t": "A Muslim leader who said that Punjab was one. He was left alone by everyone who could have helped him. Within days of his fall Rawalpindi was burning.",
+    "s": [
+     "w-khizar",
+     "w-rawalpindi"
+    ]
+   }
+  },
+  "lakshmi-sahgal": {
+   "name": "Lakshmi Sahgal",
+   "role": "Captain, Rani of Jhansi Regiment",
+   "life": "1914–2012",
+   "camp": "left",
+   "bio": {
+    "t": "A doctor from Madras who led the women’s regiment of the INA. In later life she was active in the Communist Party of India (Marxist).",
+    "s": [
+     "w-ina"
+    ]
+   },
+   "left": {
+    "t": "Her life joins two stories that are often kept apart: Bose’s army and the Left. She fought beside him and later worked with the party whose elders had insulted him.",
+    "s": [
+     "w-ina",
+     "r-netaji"
+    ]
+   },
+   "right": {
+    "t": "A captain of India’s first women’s fighting unit, and a sign of how modern Bose’s idea of the nation was. On this side her service in the INA comes before her later politics.",
+    "s": [
+     "r-keer",
+     "w-ina"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/lakshmi-sahgal.webp",
+    "credit": "Soman",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Lakshmi_Sahgal.jpg"
+   }
+  }
+ }
+}

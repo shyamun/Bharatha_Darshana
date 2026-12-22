@@ -1,0 +1,93 @@
+{
+ "id": "road-to-partition",
+ "chapter": 1,
+ "n": 11,
+ "when": "September 1946 – June 1947",
+ "start": "1946-09-02",
+ "place": "Delhi, Lahore, Calcutta",
+ "pins": [{"n": "Delhi", "lon": 77.21, "lat": 28.61}, {"n": "Rawalpindi", "lon": 73.05, "lat": 33.6}, {"n": "Calcutta", "lon": 88.36, "lat": 22.57}, {"n": "Peshawar", "lon": 71.57, "lat": 34.01}],
+ "title": "The road to the 3 June plan",
+ "oneLine": "Congress and the League share one government and cannot work together. Nine months later India’s leaders accept Partition.",
+ "headline": {
+  "left": "Tired leaders take the short road to power",
+  "right": "Surrender in Delhi, and a rescue in Bengal"
+ },
+ "speakers": {
+  "left": "Socialists such as Lohia and Jayaprakash Narayan, communists, and Sarat Bose in Bengal.",
+  "right": "Savarkar and the Mahasabha, who opposed Partition, and Mookerjee, who fought to divide Bengal once it was coming."
+ },
+ "facts": {
+  "steps": [
+   {"d": "2 September 1946", "t": "An interim government takes office. Nehru leads it and Patel holds Home. The League joins on 26 October, and Liaquat Ali Khan takes Finance.", "s": ["w-interim"]},
+   {"d": "20 February 1947", "t": "Attlee announces that Britain will leave by June 1948, with or without an agreement.", "s": ["w-partition"]},
+   {"d": "2–8 March 1947", "t": "Khizar’s ministry falls in Punjab. Around Rawalpindi, Muslim mobs attack Sikh and Hindu villages and kill thousands. Congress asks for Punjab to be divided.", "s": ["w-rawalpindi", "w-khizar", "w-partition"]},
+   {"d": "22 March", "t": "Mountbatten, the last Viceroy, arrives. He soon decides that waiting is too dangerous.", "s": ["w-partition", "w-mountbatten"]},
+   {"d": "3 June", "t": "The plan is announced: two countries, with Punjab and Bengal to be divided if their assemblies choose it. The date is brought forward to August 1947.", "s": ["w-partition", "w-act"]},
+   {"d": "14–15 June", "t": "The All-India Congress Committee accepts the plan. Gandhi, who had opposed Partition, tells it that he sees no strength for a revolt.", "s": ["k-aicc", "w-opposed"]},
+   {"d": "20 June", "t": "In Bengal, members from the western districts vote 58 to 21 to divide the province. Members from the east vote 106 to 35 against.", "s": ["w-united-bengal", "w-homeland"]},
+   {"d": "July", "t": "The Frontier votes for Pakistan in a referendum that Ghaffar Khan’s party boycotts. Sylhet, in Assam, votes to join East Bengal.", "s": ["w-nwfp", "w-sylhet"]}
+  ],
+  "numbers": [
+   {"k": "Congress vote on Partition", "v": "153 for, 29 against", "note": "36 did not vote either way", "s": ["k-aicc"]},
+   {"k": "Killed around Rawalpindi", "v": "2,000 to 8,000", "note": "Official count 2,263", "s": ["w-rawalpindi"]},
+   {"k": "Turnout in the Frontier vote", "v": "51%", "note": "289,244 for Pakistan, 2,874 for India", "s": ["w-nwfp"]}
+  ]
+ },
+ "agree": [
+  {"t": "The Congress leaders were worn out and wanted power soon. Lohia and Savarkar’s followers both say so.", "s": ["l-lohia-partition", "r-keer"]},
+  {"t": "Ordinary people were never directly asked whether India should be divided.", "s": ["r-keer", "l-lohia-partition", "w-1946"]}
+ ],
+ "tellings": [
+  {
+   "q": "Why did Congress accept Partition?",
+   "left": {"t": "Because it chose office over struggle. Lohia, who sat in the room, called his leaders old and tired, and said that Nehru and Patel were offensively aggressive to Gandhi. Jayaprakash Narayan said that Gandhi had been kept in the dark. The other road was to go back to the people, Hindu and Muslim, against the British and the League together. It was hard and dangerous. After three years in jail, few of them had the heart for it.", "s": ["l-lohia-partition", "l-lohia-nehru", "k-aicc", "l-basu"]},
+   "right": {"t": "Because it had been giving way for years. The opt-out of 1942, the Rajaji formula of 1944, equal seats at Simla in 1945: each step made the next one easier. Congress had asked for votes to keep India whole, then signed it away without going back to the voters. The Mahasabha demanded that Congress ministers resign and stand again on this question. Purushottam Das Tandon, inside Congress, called the plan an abject surrender.", "s": ["r-keer", "w-opposed", "k-lost-dominion"]}
+  },
+  {
+   "q": "Was there another way?",
+   "left": {"t": "Yes, though it was closing. In February 1946 Hindus and Muslims had faced bullets together. Sharecroppers were still doing so that very winter. In Bengal, Sarat Bose and Suhrawardy worked out a plan for a united, independent province, and the communists backed it. Nehru refused it in May 1947. The Left did not win these fights. It says they were real, and that the leaders in Delhi looked away from them.", "s": ["w-united-bengal", "l-basu", "w-tebhaga"]},
+   "right": {"t": "Not with the League of 1946 as a partner. Its finance minister blocked the work of Patel’s home ministry, and its National Guards were part of the violence in Punjab. Patel told Congress that Pakistan already existed in Punjab and Bengal in fact, and that he would prefer it by law. Many nationalists now agree with him. If the arm had to go, better a clean cut and a strong centre for the rest.", "s": ["r-patel", "w-rawalpindi", "k-aicc"]}
+  },
+  {
+   "q": "Who divided Bengal and Punjab?",
+   "left": {"t": "In Bengal, the Hindu Mahasabha and Congress did, together. Mookerjee wrote to Mountbatten that Bengal should be cut in two even if India stayed one. Sarat Bose warned that by making religion the only basis for provinces, Congress had cut itself away from its own moorings. Those who call themselves the enemies of Partition led the campaign for one. It saved the property of some, and it broke the lives of millions of poor people in the east.", "s": ["w-homeland", "w-united-bengal", "w-mookerjee"]},
+   "right": {"t": "Those who refused to live under the League saved what could be saved. Jinnah asked for all of Punjab and all of Bengal. Congress and the Sikhs asked for Punjab to be divided after the killings of March. In Bengal, Mookerjee led the campaign. If its Hindu members had not voted as they did, says Swarajya, West Bengal and Calcutta would have become part of East Pakistan. This was not a break-up. It was a rescue.", "s": ["r-bengal", "w-homeland", "w-partition"]}
+  },
+  {
+   "q": "Whose idea was two nations?",
+   "left": {"t": "It had two parents. Jinnah made it a demand, but Savarkar had said in 1937 that there were two antagonistic nations living side by side in India. In 1943 he said he had no quarrel with Jinnah’s theory. Ambedkar noticed that the two men, instead of being opposed, were in complete agreement about it. Religion as nationhood is the shared error. India’s answer was to refuse it, in its constitution, for everybody.", "s": ["w-savarkar", "w-two-nation", "w-ambedkar"]},
+   "right": {"t": "It was the League’s, and it is older than Savarkar. Organiser traces it to Syed Ahmad Khan, who said from 1876 onwards that Hindus and Muslims could never become one nation. Savarkar described a quarrel that he saw. He never asked for a border, and he wanted one state with equal rights for each citizen. It was the Communist Party, in September 1942, that gave the demand a modern dress and called it self-determination.", "s": ["r-congress", "r-keer", "r-cpi", "p-cpi-pakistan"]}
+  }
+ ],
+ "voices": {
+  "left": [
+   {"who": "Sarat Chandra Bose", "role": "Bengal leader, brother of Subhas", "when": "15 March 1947", "text": "By accepting religion as the sole basis of the distribution of Provinces, the Congress has cut itself away from its moorings…", "s": ["w-united-bengal"]},
+   {"who": "Ram Manohar Lohia", "role": "Socialist, on the Congress meeting of June 1947", "when": "Guilty Men of India’s Partition", "text": "Messrs Nehru and Patel were offensively aggressive to Gandhiji at the meeting… What appeared to be astonishing then as now… was the exceedingly rough behaviour of two chosen disciples towards their master.", "s": ["l-lohia-nehru"]}
+  ],
+  "right": [
+   {"who": "Hindu Mahasabha", "role": "Working Committee", "when": "June 1947", "text": "India is one and indivisible and there will never be peace unless and until the separated areas are brought back…", "s": ["r-keer"]},
+   {"who": "Jaideep Mazumdar", "role": "Writing in Swarajya", "when": "2023", "text": "Had the Hindu members of the assembly not voted for partition, West Bengal would have become part of East Pakistan.", "s": ["r-bengal"]}
+  ]
+ },
+ "hard": {
+  "left": [
+   {"q": "Did the communists open the door?", "a": "They gave the idea a respectable name. Their 1942 resolution accepted a right to secede and praised “the just essence” of the Pakistan demand. They said it need not lead to separation, and it did.", "s": ["p-cpi-pakistan", "r-cpi"]},
+   {"q": "What did the socialists do in the vote?", "a": "They did not vote against it, by the account of Savarkar’s biographer, who says they stayed neutral. Lohia and Jayaprakash Narayan clashed again and again with Nehru and Patel at the meeting, but that did not turn into votes.", "s": ["r-keer", "k-aicc", "l-lohia-nehru"]}
+  ],
+  "right": [
+   {"q": "How can one oppose Partition and lead one?", "a": "Mookerjee’s answer was that if India had to be cut, Bengal’s Hindus must not be left outside. But he asked for it even if India stayed whole. That made division by religion his own demand too.", "s": ["w-homeland", "w-mookerjee"]},
+   {"q": "What did the RSS do to stop it?", "a": "Very little in public. Savarkar’s own biographer complains that the RSS remained a mere passive spectator and refused to join even peaceful protests against Partition.", "s": ["r-keer"]}
+  ]
+ },
+ "outside": [
+  {"who": "Ghaffar Khan", "t": "His Red Shirts had stood with Congress for years. When Congress agreed to a vote between India and Pakistan alone, he said: “You have thrown us to the wolves.”", "s": ["w-ghaffar", "w-khudai"]},
+  {"who": "Sikhs", "t": "Tara Singh had called for resistance to Pakistan in Lahore in March. Sikhs asked for Punjab’s division, knowing that any line would cut through their land and shrines.", "s": ["w-tara", "w-partition"]},
+  {"who": "B. R. Ambedkar", "t": "He had argued since 1940 that if Muslims were set on Pakistan it should be conceded, with an orderly exchange of population. He wrote that divide and rule cannot succeed unless something already makes division possible.", "s": ["w-ambedkar", "w-two-nation"]},
+  {"who": "Muslims against Partition", "t": "Azad, the Jamiat Ulama-i-Hind and the Azad Muslim Conference opposed it to the end. Schoolbooks in both countries say little about them.", "s": ["w-opposed", "w-azad"]}
+ ],
+ "disputed": [
+  {"q": "Who accepted Partition first, Nehru or Patel?", "t": "The standard account says that Patel was one of the first Congress leaders to accept it, and that the violence of early 1947 made him sure. Admirers call that realism. Critics of Congress blame both men.", "s": ["w-patel", "r-patel"]},
+  {"q": "Was June 1947 too fast?", "t": "Some say Mountbatten’s speed cost lives, because nothing was ready. Others say that delay would have meant civil war across the whole country.", "s": ["w-mountbatten", "w-partition"]}
+ ],
+ "people": ["vallabhbhai-patel", "jawaharlal-nehru", "ram-manohar-lohia", "jayaprakash-narayan", "syama-prasad-mookerjee", "n-c-chatterjee", "vinayak-damodar-savarkar", "khan-abdul-ghaffar-khan", "lord-mountbatten", "khizar-tiwana", "tara-singh", "hs-suhrawardy"]
+}

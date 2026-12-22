@@ -1,0 +1,83 @@
+{
+ "id": "cripps-mission",
+ "chapter": 1,
+ "n": 1,
+ "when": "March – April 1942",
+ "start": "1942-03-22",
+ "place": "Delhi",
+ "pins": [{"n": "Delhi", "lon": 77.21, "lat": 28.61}],
+ "title": "The Cripps Mission",
+ "oneLine": "With Japan at the door, a British minister offers freedom after the war, and lets any province stay out.",
+ "headline": {
+  "left": "A failing empire offers a promise for later",
+  "right": "The first official door to Pakistan is opened"
+ },
+ "speakers": {
+  "left": "Mostly communists and Congress Socialists, who saw an empire buying time.",
+  "right": "Mostly the Hindu Mahasabha (Savarkar, Mookerjee) and later nationalist writers, who saw the break-up of India put on paper."
+ },
+ "facts": {
+  "steps": [
+   {"d": "15 February 1942", "t": "Singapore falls to Japan. By spring Japan also holds the Andaman and Nicobar Islands and has bombed Indian coastal cities.", "s": ["w-cripps", "r-mookerjee"]},
+   {"d": "9 March", "t": "Under pressure from the United States, Churchill’s War Cabinet agrees to send Sir Stafford Cripps to India.", "s": ["w-cripps"]},
+   {"d": "22 March", "t": "Cripps lands in Delhi. He is a Labour politician and a friend of Nehru.", "s": ["w-cripps"]},
+   {"d": "The offer", "t": "After the war India becomes a dominion, free even to leave the Commonwealth. Indians write the constitution. Any province may refuse to join. Until then Britain keeps control of defence.", "s": ["w-cripps"]},
+   {"d": "30 March", "t": "A Justice Party team that includes Periyar asks Cripps for a separate Dravidian country. He says only a vote in the Madras legislature or a referendum could decide that.", "s": ["w-dravida"]},
+   {"d": "Early April", "t": "The talks collapse. Congress and the Muslim League both turn the offer down. The Hindu Mahasabha condemns the clause that lets provinces stay out.", "s": ["w-cripps", "r-keer"]}
+  ],
+  "numbers": []
+ },
+ "agree": [
+  {"t": "Britain came because it was in danger, not because it had changed its mind about India.", "s": ["w-cripps", "r-mookerjee"]},
+  {"t": "The offer gave Indians no real control over defence while the war was on.", "s": ["w-cripps"]}
+ ],
+ "tellings": [
+  {
+   "q": "Why did Britain send Cripps?",
+   "left": {"t": "Because the empire was losing. Singapore had fallen and Japan was close. Washington wanted India fighting willingly, and Churchill had to show he had tried. So the offer spoke about tomorrow and asked for obedience today. Four years later the Communist Party still named the Cripps proposals as the first step of one long plan to keep India weak and divided after the flag came down.", "s": ["w-cripps", "p-cpi-manifesto"]},
+   "right": {"t": "Because Britain needed Indian soldiers and a quiet India. Japan had taken the Andamans and bombed our coast. London wanted Congress calm and the Muslim League friendly while the war lasted. To keep both, it put forward a scheme that Savarkar’s biographer calls mischievous: one half offered a free Union, and the other half offered every province a way to break it.", "s": ["w-cripps", "r-mookerjee", "r-keer"]}
+  },
+  {
+   "q": "What was wrong with the offer?",
+   "left": {"t": "It gave nothing now. The army stayed British, the Viceroy stayed on top, and Indian ministers would hold office without real power in the middle of a war. Freedom was a promise to be kept later by the same people who had broken earlier ones. Gandhi is remembered for calling it a post-dated cheque on a failing bank, though his exact words are not certain.", "s": ["w-cripps", "p-cpi-mission"]},
+   "right": {"t": "One clause. Any province could refuse to join the new India. Savarkar told Cripps that India was already one country, not a set of states coming together for the first time. The right to choose, he argued, belongs to a nation as a whole and not to a part of it. The League had asked for separate states only two years before. Now a British minister had written the exit door.", "s": ["r-keer", "w-lahore"]}
+  },
+  {
+   "q": "Why did the talks fail?",
+   "left": {"t": "They were pulled down from inside. Cripps had privately promised more than London allowed, a ministry that would work like a real cabinet. Papers released in 1970 show that the Viceroy, Linlithgow, and the minister in London, Amery, were against the mission and undercut him. When Congress asked for a true share of power, there was none to give. In public London called the mission proof of its goodwill. In private it was glad that it failed.", "s": ["w-cripps"]},
+   "right": {"t": "Congress argued about the wrong thing. It fought over defence and cabinet powers, and said far less about the clause that could split the country. It even stated that it could not compel the people of any territorial unit to stay in an Indian Union against their will. Cripps quoted that back to the House of Commons in 1946. The principle had been given away in 1942.", "s": ["p-commons-1946", "r-keer"]}
+  },
+  {
+   "q": "What did it leave behind?",
+   "left": {"t": "A clear lesson: freedom would not be given, it would have to be taken. Anger at the empty offer led straight to Quit India four months later. It also left a method. From now on Britain would answer every demand for freedom by pointing to Indian disagreement, first in 1942, then at Simla in 1945, then in 1946. The disagreement was real, and the empire made good use of it.", "s": ["w-quit", "p-cpi-manifesto", "p-cpi-mission"]},
+   "right": {"t": "A principle that never went away. After March 1942 every British plan carried some way for provinces to go their own way. Jinnah himself was surprised to find it in the offer. He refused the scheme because it did not go far enough, and kept the clause. The road from this paper leads to the Rajaji formula of 1944 and to the plan of June 1947.", "s": ["w-cripps", "w-rajaji-formula", "r-keer"]}
+  }
+ ],
+ "voices": {
+  "left": [
+   {"who": "Communist Party of India", "role": "Election manifesto", "when": "January 1946", "text": "It is a cunning plan for the permanent dismemberment and a new form of enslavement of our motherland. The basic principles of their plan and the broad outlines of their strategy are contained in the Cripps’ Proposals (1942)…", "s": ["p-cpi-manifesto"]}
+  ],
+  "right": [
+   {"who": "V. D. Savarkar", "role": "President, Hindu Mahasabha, to Cripps, as told by his biographer", "when": "March 1942", "text": "The question before us today is not to form out of separate and independent States or constituents a new nation, or a federation or a confederation. India is already a Unitarian State.", "s": ["r-keer"]}
+  ]
+ },
+ "hard": {
+  "left": [
+   {"q": "Did the Left accept the same idea a few months later?", "a": "Yes. In September 1942 the Communist Party resolved that every nationality in India has the right to secede “if it may so desire”. It attacked the clause when Britain offered it and defended the principle as its own.", "s": ["p-cpi-pakistan"]},
+   {"q": "Was the offer really empty?", "a": "Not fully. It accepted that Indians alone would write their constitution and that India could leave the Commonwealth. Much of that is what came in 1947.", "s": ["w-cripps", "w-act"]}
+  ],
+  "right": [
+   {"q": "Did the Mahasabha later govern beside the League?", "a": "Yes. In 1943 its ministers sat with the League in Sindh and the North-West Frontier. When the Sindh Assembly backed Pakistan in March 1943, they protested and stayed in office.", "s": ["w-mahasabha", "l-islam"]},
+   {"q": "Did the Mahasabha give Britain what it wanted?", "a": "On soldiers, yes. Savarkar asked Hindus to join the army all through the war. He said this would give them arms and training. It was also the help Cripps had come to find.", "s": ["w-mahasabha", "r-keer"]}
+  ]
+ },
+ "outside": [
+  {"who": "Dravidian movement", "t": "Periyar and the Justice Party asked for a country of their own in the south. For them Delhi’s rule was not automatically freedom. Cripps refused.", "s": ["w-dravida"]},
+  {"who": "Muslim League", "t": "Jinnah gained an opt-out he had not expected, and still refused, because the offer did not clearly promise Pakistan.", "s": ["w-cripps"]}
+ ],
+ "disputed": [
+  {"q": "Did Cripps go beyond his orders, or was he let down?", "t": "He promised a cabinet-style government that London had not approved. Some historians stress his mistake. Others stress that Linlithgow and Churchill wanted him to fail.", "s": ["w-cripps"]},
+  {"q": "What did Gandhi actually say about the cheque?", "t": "The famous line appears in several versions, with the bank “crashing” or “failing”. Treat it as a paraphrase.", "s": ["w-cripps"]}
+ ],
+ "people": ["stafford-cripps", "jawaharlal-nehru", "vinayak-damodar-savarkar", "b-s-moonje", "muhammad-ali-jinnah", "e-v-ramasamy", "mahatma-gandhi"]
+}
