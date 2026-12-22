@@ -2,6 +2,8 @@
 
 **One history, two tellings.** The politics of India from 1942 to 2026, told from the Left and from the Right. The facts stay the same on every page. The reader chooses who tells the story: **Left**, **Right**, or **Both** side by side.
 
+**Read it here: <https://shyamun.github.io/Bharatha_Darshana/>**
+
 > **Draft.** Chapter 1 (1942–1947) is written and checked against the sources listed on each page. It was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
 
 ![The home page on a laptop, with the Left on one side and the Right on the other](docs/pictures/laptop.webp)
