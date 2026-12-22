@@ -1,5 +1,32 @@
 # Changes
 
+## 0.2: Names behind every answer, and the states (22 December 2026)
+
+**Names**
+- Every answer of the Left and of the Right now says who held that view and when: the leader or writer, the year, and a small picture where a free one exists. The name opens that person's page.
+- All twelve events of Chapter 1 were rewritten for this, with more words quoted from the leaders' own books, letters and speeches.
+- 74 people instead of 28, and 36 of them with a freely licensed picture. A view from the Left or the Right is shown on a person's page only where a source for it was found.
+
+**States**
+- A new part, **States**: all 28 states and 8 union territories, each with a page that says what the place was in 1942 and what happened there, with sources.
+- Seven full stories from the states, told from both sides like the national events: Satara's parallel government, Periyar's Dravida Nadu, Assam and the grouping plan, Quit Kashmir, Punjab's Unionists, the plan for one Bengal, and independent Travancore.
+- The chapter page has two lists now, **At the Centre** and **In the states**.
+
+**Corrected**
+- Quit India: the page said that Gandhi, Nehru and Patel were all in jail for nearly three years. Gandhi was released in May 1944.
+
+**Site**
+- One new list for the engine, `content/list.json`, made by `tools/make_lists.py`.
+- The browser test also checks that every answer names its speaker, that every state opens, and that no word on a switch is cut off.
+- The link checker asks Wikipedia in lists of 50 pages, so it is no longer refused.
+
+**Checks on 22 December 2026**
+- `tools/check_content.py`: 0 errors. The two sides differ by at most 7% in length on every event and story.
+- `tools/test_app.mjs`: 521 checks passed on laptop, phone and tablet screens.
+- `tools/check_links.py`: 388 of 389 addresses answered. The one left, a page of Parliament's digital library, has to be opened by hand.
+- Quotes: each one was compared with the text of its source. Scanned books have reading errors, so 30 of about 320 were compared by eye.
+- Not done: review by a historian, and a test on a real Android phone.
+
 ## 0.1: Chapter 1, Quit India to Partition (22 December 2026)
 
 First version.

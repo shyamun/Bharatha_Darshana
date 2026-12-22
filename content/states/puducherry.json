@@ -1,0 +1,78 @@
+{
+ "id": "puducherry",
+ "lead": {
+  "t": "France held five small towns on the coast of India. When Britain left, France stayed. The fight against its rule was led by a communist who had sat in the French senate.",
+  "s": [
+   "w-puducherry",
+   "w-french-india",
+   "w-subbiah"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Pondicherry",
+   "lon": 79.83,
+   "lat": 11.93
+  },
+  {
+   "n": "Karaikal",
+   "lon": 79.84,
+   "lat": 10.92
+  },
+  {
+   "n": "Mahé",
+   "lon": 75.53,
+   "lat": 11.7
+  },
+  {
+   "n": "Yanam",
+   "lon": 82.22,
+   "lat": 16.73
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1946",
+    "t": "V. Subbiah, a communist and union leader, is elected to the assembly of French India. In January 1947 he becomes its senator in Paris.",
+    "s": [
+     "w-subbiah"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "6 October 1947",
+    "t": "France gives up its small trading posts at Surat, Calicut and Masulipatam.",
+    "s": [
+     "w-french-india"
+    ]
+   },
+   {
+    "d": "June 1948",
+    "t": "France and India agree that the people of each town will vote on their future.",
+    "s": [
+     "w-french-india",
+     "w-chandannagar"
+    ]
+   },
+   {
+    "d": "19 June 1949",
+    "t": "Chandernagore votes to join India, almost without a voice against. India takes charge on 2 May 1950.",
+    "s": [
+     "w-chandannagar"
+    ]
+   },
+   {
+    "d": "1948 – 1950",
+    "t": "Supporters of France attack Subbiah’s party. He has to live in hiding.",
+    "s": [
+     "w-subbiah"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "v-subbiah"
+ ]
+}

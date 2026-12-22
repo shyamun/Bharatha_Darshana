@@ -1,0 +1,94 @@
+{
+ "id": "maharashtra",
+ "lead": {
+  "t": "Quit India was announced in Bombay, the sailors rose there, and in Satara villagers ran their own government for almost three years. The RSS was founded here, and so was Ambedkar’s movement. Few places hold so many of the roots of Indian politics.",
+  "s": [
+   "w-quit",
+   "w-navy",
+   "w-satara",
+   "w-rss",
+   "w-ambedkar"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.95
+  },
+  {
+   "n": "Satara",
+   "lon": 74.0,
+   "lat": 17.68
+  },
+  {
+   "n": "Nagpur",
+   "lon": 79.09,
+   "lat": 21.15
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "8 August 1942",
+    "t": "Congress passes the Quit India resolution at Gowalia Tank in Bombay.",
+    "s": [
+     "w-quit"
+    ]
+   },
+   {
+    "d": "August 1943 – May 1946",
+    "t": "In large parts of Satara a hidden “parallel government” led by Nana Patil takes the place of British rule.",
+    "s": [
+     "w-satara",
+     "w-nana-patil"
+    ]
+   },
+   {
+    "d": "February 1946",
+    "t": "Sailors in Bombay take over their ships, and the city’s mills stop work in support.",
+    "s": [
+     "w-navy"
+    ]
+   },
+   {
+    "d": "1946",
+    "t": "B. G. Kher becomes premier of Bombay.",
+    "s": [
+     "w-bombay-state"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "February 1948",
+    "t": "After a Brahmin from Poona murders Gandhi, crowds attack Brahmins across western Maharashtra. About a thousand houses are burnt in Satara alone.",
+    "s": [
+     "w-mh-brahmin"
+    ]
+   },
+   {
+    "d": "1948",
+    "t": "Keshavrao Jedhe, Shankarrao More and Nana Patil leave Congress and form the Peasants and Workers Party.",
+    "s": [
+     "w-pwp",
+     "w-jedhe"
+    ]
+   },
+   {
+    "d": "1 March 1949",
+    "t": "Kolhapur is merged with Bombay.",
+    "s": [
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "vinayak-damodar-savarkar",
+  "b-r-ambedkar",
+  "m-s-golwalkar",
+  "nana-patil",
+  "aruna-asaf-ali"
+ ]
+}

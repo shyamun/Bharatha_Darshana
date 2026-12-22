@@ -1,0 +1,52 @@
+{
+ "id": "sikkim",
+ "lead": {
+  "t": "Sikkim did not join India in 1947. Its king, the Chogyal, stayed on his throne. But a new party in Gangtok wanted three things: an end to landlords, a government chosen by the people, and union with India.",
+  "s": [
+   "w-sikkim",
+   "w-ssc"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Gangtok",
+   "lon": 88.61,
+   "lat": 27.33
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1942 – 1947",
+    "t": "The king rules under British protection. In the talks before 1947, Sikkim and Bhutan are treated as different from the Indian states.",
+    "s": [
+     "w-sikkim"
+    ]
+   },
+   {
+    "d": "7 December 1947",
+    "t": "Three groups join to form the Sikkim State Congress.",
+    "s": [
+     "w-ssc"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "1 May 1949",
+    "t": "Crowds surround the palace. A popular ministry under Tashi Tshering takes office on 8 May. India’s officer in Gangtok dismisses it 29 days later.",
+    "s": [
+     "w-ssc"
+    ]
+   },
+   {
+    "d": "5 December 1950",
+    "t": "A treaty makes Sikkim a protectorate of India, which handles its defence and foreign affairs.",
+    "s": [
+     "w-sikkim"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

@@ -1,0 +1,99 @@
+{
+ "id": "telangana",
+ "lead": {
+  "t": "The Nizam was one of the richest men alive. Many of his peasants worked for landlords without pay. Between 1946 and 1951 three armies fought over their villages: communist guerrillas, the Razakars and then the soldiers of India.",
+  "s": [
+   "w-telangana",
+   "w-hyderabad",
+   "w-nizam"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Hyderabad",
+   "lon": 78.48,
+   "lat": 17.38
+  },
+  {
+   "n": "Nalgonda",
+   "lon": 79.27,
+   "lat": 17.05
+  },
+  {
+   "n": "Warangal",
+   "lon": 79.59,
+   "lat": 17.97
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1944 – 1946",
+    "t": "The Andhra Mahasabha, led by communists, grows in the villages and fights forced labour, called vetti.",
+    "s": [
+     "w-telangana"
+    ]
+   },
+   {
+    "d": "4 July 1946",
+    "t": "Doddi Komarayya is killed at Kadavendi by a landlord’s men. The revolt begins.",
+    "s": [
+     "w-telangana"
+    ]
+   },
+   {
+    "d": "11 June 1947",
+    "t": "The Nizam announces that Hyderabad will join neither India nor Pakistan.",
+    "s": [
+     "w-hyderabad"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "29 November 1947",
+    "t": "India and Hyderabad sign a standstill agreement for one year.",
+    "s": [
+     "w-polo",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1947 – 1948",
+    "t": "Kasim Razvi’s Razakars attack villages. Communists take over thousands of villages and share out land.",
+    "s": [
+     "w-razakars",
+     "w-telangana"
+    ]
+   },
+   {
+    "d": "13 – 17 September 1948",
+    "t": "The Indian Army takes Hyderabad in five days.",
+    "s": [
+     "w-polo",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "After September 1948",
+    "t": "Muslims are killed in revenge in many districts. A report to the government in Delhi puts the dead of these months at 30,000 to 40,000. It is made public only in 2013.",
+    "s": [
+     "w-sunderlal"
+    ]
+   },
+   {
+    "d": "1948 – 1951",
+    "t": "The communists go on fighting, now against the Indian Army. The party calls off the revolt on 25 October 1951.",
+    "s": [
+     "w-telangana"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "p-sundarayya",
+  "ravi-narayana-reddy",
+  "k-m-munshi",
+  "kasim-razvi"
+ ]
+}

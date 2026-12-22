@@ -1,0 +1,81 @@
+{
+ "id": "madhya-pradesh",
+ "lead": {
+  "t": "Four governments shared this land after 1947. One of them, Bhopal, had a Nawab who would have liked to stay outside India. It took a movement in his own city to change his mind.",
+  "s": [
+   "w-mp",
+   "w-bhopal"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Bhopal",
+   "lon": 77.4,
+   "lat": 23.26
+  },
+  {
+   "n": "Gwalior",
+   "lon": 78.18,
+   "lat": 26.22
+  },
+  {
+   "n": "Rewa",
+   "lon": 81.3,
+   "lat": 24.53
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1944 – 1947",
+    "t": "Hamidullah Khan, Nawab of Bhopal, leads the Chamber of Princes and speaks for the rulers in the talks on freedom.",
+    "s": [
+     "w-hamidullah",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "27 April 1946",
+    "t": "Ravi Shankar Shukla becomes premier of the Central Provinces and Berar, with Nagpur as the capital.",
+    "s": [
+     "w-shukla"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "4 April 1948",
+    "t": "More than thirty states in the east form Vindhya Pradesh, with Rewa as the capital.",
+    "s": [
+     "w-vindhya",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "28 May 1948",
+    "t": "Gwalior, Indore and other states form Madhya Bharat.",
+    "s": [
+     "w-madhya-bharat",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "January 1949",
+    "t": "In Bhopal a movement asks the Nawab to join India fully. Its leaders are jailed, among them Shankar Dayal Sharma, later President of India.",
+    "s": [
+     "w-bhopal",
+     "w-sd-sharma"
+    ]
+   },
+   {
+    "d": "1 June 1949",
+    "t": "The Centre takes over Bhopal.",
+    "s": [
+     "p-menon",
+     "w-bhopal"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

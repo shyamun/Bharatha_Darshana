@@ -1,0 +1,68 @@
+{
+ "id": "jharkhand",
+ "lead": {
+  "t": "Under this plateau lay much of India’s coal and iron. On top of it lived Adivasis who asked for a province of their own. Their spokesman was an Oxford man who had captained India to a hockey gold at the Olympics.",
+  "s": [
+   "w-jharkhand",
+   "w-jaipal"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Ranchi",
+   "lon": 85.33,
+   "lat": 23.35
+  },
+  {
+   "n": "Kharsawan",
+   "lon": 85.83,
+   "lat": 22.79
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1939 – 1947",
+    "t": "Jaipal Singh Munda leads the Adivasi Mahasabha, which asks for a separate province.",
+    "s": [
+     "w-jaipal",
+     "w-jkp"
+    ]
+   },
+   {
+    "d": "19 December 1946",
+    "t": "He tells the Constituent Assembly: “I am proud to be a Jungli, that is the name by which we are known in my part of the country.”",
+    "s": [
+     "k-jaipal"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "1 January 1948",
+    "t": "At Kharsawan, police of Orissa fire on a crowd of about 50,000, mostly Adivasis, who do not want their state joined to Orissa. The government admits 35 dead. Others say far more.",
+    "s": [
+     "w-kharsawan"
+    ]
+   },
+   {
+    "d": "18 May 1948",
+    "t": "Seraikela and Kharsawan are handed to Bihar.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1949 – 1950",
+    "t": "The Adivasi Mahasabha becomes the Jharkhand Party and opens its doors to people who are not Adivasis.",
+    "s": [
+     "w-jaipal",
+     "w-jkp"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "jaipal-singh-munda"
+ ]
+}

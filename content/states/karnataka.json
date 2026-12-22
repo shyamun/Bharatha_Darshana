@@ -1,0 +1,79 @@
+{
+ "id": "karnataka",
+ "lead": {
+  "t": "Kannada speakers lived under five governments. The best known was Mysore, a kingdom admired for its schools and factories. Its people won an elected ministry only after they marched on the palace, two months after India was free.",
+  "s": [
+   "w-karnataka",
+   "w-mysore",
+   "w-unification"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Mysore",
+   "lon": 76.65,
+   "lat": 12.3
+  },
+  {
+   "n": "Bangalore",
+   "lon": 77.59,
+   "lat": 12.97
+  },
+  {
+   "n": "Haveri",
+   "lon": 75.4,
+   "lat": 14.79
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1 April 1943",
+    "t": "Mailara Mahadevappa, who marched with Gandhi to Dandi, is shot dead with two others while seizing tax money to return to farmers.",
+    "s": [
+     "w-mailara"
+    ]
+   },
+   {
+    "d": "10 January 1946",
+    "t": "Patel opens a meeting in Bombay that asks for one Kannada-speaking province.",
+    "s": [
+     "w-unification"
+    ]
+   },
+   {
+    "d": "9 August 1947",
+    "t": "Maharaja Jayachamaraja Wadiyar signs the papers joining India. He does not yet share power.",
+    "s": [
+     "w-mysore-state"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "September – October 1947",
+    "t": "People march on the palace in the Mysore Chalo movement. On 25 October K. C. Reddy becomes the first elected prime minister of Mysore.",
+    "s": [
+     "w-kcreddy"
+    ]
+   },
+   {
+    "d": "17 September 1948",
+    "t": "The Kannada districts of the Nizam join India with the rest of Hyderabad.",
+    "s": [
+     "w-unification",
+     "w-polo"
+    ]
+   },
+   {
+    "d": "26 January 1950",
+    "t": "Mysore becomes a state of the republic, with the maharaja as its head.",
+    "s": [
+     "w-mysore",
+     "w-mysore-state"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

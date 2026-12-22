@@ -1,0 +1,57 @@
+{
+ "id": "ladakh",
+ "lead": {
+  "t": "High, cold and thinly peopled, Ladakh was the far end of the maharaja’s state. Its trade ran to Tibet and Central Asia. Within two years of 1947 a war had reached it from the west, and the road to the north was shut.",
+  "s": [
+   "w-ladakh"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Leh",
+   "lon": 77.58,
+   "lat": 34.16
+  },
+  {
+   "n": "Kargil",
+   "lon": 76.13,
+   "lat": 34.56
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1942 – 1947",
+    "t": "Ladakh is ruled from Srinagar and Jammu. Kargil is a halt on the caravan routes between Srinagar, Leh, Skardu and Padum.",
+    "s": [
+     "w-ladakh"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "November 1947",
+    "t": "The Gilgit Scouts rebel against the maharaja’s choice of India, and their force pushes into Ladakh.",
+    "s": [
+     "w-ladakh"
+    ]
+   },
+   {
+    "d": "1948",
+    "t": "Engineers widen the pony track from Sonamarg so that tanks can climb the Zoji La pass. Dras, Kargil and Leh are held for India.",
+    "s": [
+     "w-ladakh",
+     "w-war47"
+    ]
+   },
+   {
+    "d": "1949",
+    "t": "China closes the border between Nubra and Xinjiang. The old trade across the mountains ends.",
+    "s": [
+     "w-ladakh"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

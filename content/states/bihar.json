@@ -1,0 +1,78 @@
+{
+ "id": "bihar",
+ "lead": {
+  "t": "Bihar rose hardest in 1942, saw some of the worst killing in 1946, and was among the first to abolish its landlords by law. Swami Sahajanand’s peasants had asked for that for years.",
+  "s": [
+   "w-quit",
+   "w-bihar",
+   "w-sahajanand",
+   "w-sk-sinha"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.6
+  },
+  {
+   "n": "Bihta",
+   "lon": 84.87,
+   "lat": 25.56
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "August 1942",
+    "t": "Crowds seize police stations and tear up railway lines across the province. The army is sent in.",
+    "s": [
+     "w-quit"
+    ]
+   },
+   {
+    "d": "November 1942",
+    "t": "Jayaprakash Narayan escapes from Hazaribagh jail and joins the underground.",
+    "s": [
+     "w-jp"
+    ]
+   },
+   {
+    "d": "1946",
+    "t": "Shri Krishna Sinha becomes premier again.",
+    "s": [
+     "w-sk-sinha"
+    ]
+   },
+   {
+    "d": "October – November 1946",
+    "t": "Hindu mobs kill thousands of Muslims in Bihar’s villages.",
+    "s": [
+     "w-bihar"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "1949",
+    "t": "The Assembly passes a law to end the zamindari system of landlords, who resist it strongly.",
+    "s": [
+     "w-zamindars",
+     "w-sk-sinha"
+    ]
+   },
+   {
+    "d": "26 June 1950",
+    "t": "Swami Sahajanand, the monk who built the peasant movement, dies at Muzaffarpur.",
+    "s": [
+     "w-sahajanand"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "jayaprakash-narayan",
+  "sahajanand-saraswati",
+  "rajendra-prasad"
+ ]
+}

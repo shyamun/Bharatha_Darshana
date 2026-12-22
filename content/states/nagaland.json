@@ -1,0 +1,70 @@
+{
+ "id": "nagaland",
+ "lead": {
+  "t": "In 1944 some of the war’s hardest fighting took place around a tennis court at Kohima. Two years later the Nagas had a council. By 1950 it no longer asked for rights inside India. It asked for a country.",
+  "s": [
+   "w-kohima",
+   "w-nnc",
+   "w-phizo"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Kohima",
+   "lon": 94.11,
+   "lat": 25.67
+  },
+  {
+   "n": "Khonoma",
+   "lon": 94.02,
+   "lat": 25.65
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "4 April – 22 June 1944",
+    "t": "British and Indian soldiers stop the Japanese at Kohima.",
+    "s": [
+     "w-kohima"
+    ]
+   },
+   {
+    "d": "February 1946",
+    "t": "The Naga National Council is formed. In June it asks for self-rule inside Assam and free India.",
+    "s": [
+     "w-nnc"
+    ]
+   },
+   {
+    "d": "June 1947",
+    "t": "The Governor, Akbar Hydari, signs a nine-point agreement with the council. The two sides read its last point, on what happens after ten years, in opposite ways.",
+    "s": [
+     "w-nnc",
+     "w-hydari"
+    ]
+   },
+   {
+    "d": "14 August 1947",
+    "t": "Some Nagas, led by A. Z. Phizo, declare independence.",
+    "s": [
+     "w-phizo"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "End of 1949",
+    "t": "Phizo takes over the council. It will now accept nothing less than independence.",
+    "s": [
+     "w-nnc",
+     "w-phizo"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "angami-zapu-phizo",
+  "jaipal-singh-munda"
+ ]
+}

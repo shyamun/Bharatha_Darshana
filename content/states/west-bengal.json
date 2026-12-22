@@ -1,0 +1,108 @@
+{
+ "id": "west-bengal",
+ "lead": {
+  "t": "No province paid more in these years: a famine that killed about three million, a slaughter in Calcutta and then a border through the middle of a language. Both the Left and the Right of West Bengal were born from that.",
+  "s": [
+   "w-famine",
+   "w-calcutta",
+   "w-partition"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Tamluk",
+   "lon": 87.92,
+   "lat": 22.3
+  },
+  {
+   "n": "Cooch Behar",
+   "lon": 89.45,
+   "lat": 26.32
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "29 September 1942",
+    "t": "Matangini Hazra, aged 72, is shot dead at Tamluk while carrying the flag towards a police station.",
+    "s": [
+     "w-matangini"
+    ]
+   },
+   {
+    "d": "17 December 1942",
+    "t": "Rebels in Tamluk set up a national government. It lasts until August 1944.",
+    "s": [
+     "w-tamluk"
+    ]
+   },
+   {
+    "d": "1943",
+    "t": "Famine.",
+    "s": [
+     "w-famine"
+    ]
+   },
+   {
+    "d": "16 August 1946",
+    "t": "Direct Action Day in Calcutta.",
+    "s": [
+     "w-calcutta"
+    ]
+   },
+   {
+    "d": "20 June 1947",
+    "t": "Members from the west of Bengal vote 58 to 21 to divide the province.",
+    "s": [
+     "w-united-bengal",
+     "w-homeland"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "23 January 1948",
+    "t": "Bidhan Chandra Roy, a doctor, replaces Prafulla Chandra Ghosh as premier. He will govern for fourteen years.",
+    "s": [
+     "w-bcroy",
+     "w-pcghosh"
+    ]
+   },
+   {
+    "d": "25 March 1948",
+    "t": "The government bans the Communist Party and jails its leaders, Jyoti Basu among them.",
+    "s": [
+     "p-wb-ban",
+     "w-basu"
+    ]
+   },
+   {
+    "d": "1 January 1950",
+    "t": "Cooch Behar, a princely state in the north, becomes a district of West Bengal.",
+    "s": [
+     "p-menon",
+     "w-cooch"
+    ]
+   },
+   {
+    "d": "February – April 1950",
+    "t": "After riots in East Pakistan, Hindus arrive by the hundred thousand. There are riots against Muslims in Calcutta and Howrah too.",
+    "s": [
+     "w-riots50"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "syama-prasad-mookerjee",
+  "jyoti-basu",
+  "sarat-chandra-bose",
+  "bhowani-sen",
+  "b-c-roy"
+ ]
+}

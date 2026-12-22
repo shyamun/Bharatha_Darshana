@@ -5,7 +5,30 @@
  "when": "1942 – 1946",
  "start": "1943-07-04",
  "place": "Singapore, Imphal, Delhi",
- "pins": [{"n": "Delhi", "lon": 77.24, "lat": 28.65}, {"n": "Imphal", "lon": 93.94, "lat": 24.81}, {"n": "Moirang", "lon": 93.77, "lat": 24.5}],
+ "touches": [
+  "delhi",
+  "andaman-and-nicobar-islands",
+  "manipur",
+  "nagaland",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.24,
+   "lat": 28.65
+  },
+  {
+   "n": "Imphal",
+   "lon": 93.94,
+   "lat": 24.81
+  },
+  {
+   "n": "Moirang",
+   "lon": 93.77,
+   "lat": 24.5
+  }
+ ],
  "title": "Bose’s army and the Red Fort trials",
  "oneLine": "An army of Indian prisoners marches with Japan and loses. Its trial in Delhi shakes the Raj.",
  "headline": {
@@ -13,77 +36,375 @@
   "right": "The army that really frightened the British"
  },
  "speakers": {
-  "left": "Communists, who first attacked Bose and later defended his soldiers, and Nehru, who went to court for them.",
-  "right": "Savarkar’s circle and RSS writers, who see Bose and the soldiers as the men history pushed aside."
+  "left": "P. C. Joshi’s communists, who first attacked Bose and later defended his soldiers; Jayaprakash Narayan, who stood up for him; and Lakshmi Sahgal of the INA itself.",
+  "right": "Savarkar, who asked for a general amnesty for Bose’s men, H. V. Seshadri of the RSS, and Narendra Modi, who put up Bose’s statue in Delhi."
  },
  "facts": {
   "steps": [
-   {"d": "1942", "t": "Mohan Singh forms the first Indian National Army from Indian prisoners in Malaya and Singapore. It breaks up in December after quarrels with the Japanese.", "s": ["w-ina"]},
-   {"d": "4 July 1943", "t": "Subhas Chandra Bose takes command in Singapore. He raises the Rani of Jhansi Regiment, a women’s unit led by Lakshmi Sahgal.", "s": ["w-ina", "w-bose"]},
-   {"d": "October 1943", "t": "Bose announces the Azad Hind government and declares war on Britain and the United States.", "s": ["w-azadhind"]},
-   {"d": "1944", "t": "INA units march with the Japanese towards Imphal and Kohima. The flag is raised at Moirang. The campaign ends in a heavy defeat.", "s": ["w-ina", "w-azadhind"]},
-   {"d": "18 August 1945", "t": "Bose is reported dead after an air crash in Taiwan. Many Indians refuse to believe it.", "s": ["w-bose"]},
-   {"d": "5 November 1945", "t": "Shah Nawaz Khan, Prem Sahgal and Gurbaksh Singh Dhillon, a Muslim, a Hindu and a Sikh, go on trial at the Red Fort. Bhulabhai Desai leads the defence.", "s": ["w-trials", "k-trial"]},
-   {"d": "3 January 1946", "t": "The three are found guilty. The army chief, Auchinleck, cancels the sentence of transportation for life.", "s": ["w-trials", "k-trial"]}
+   {
+    "d": "1942",
+    "t": "Mohan Singh forms the first Indian National Army from Indian prisoners in Malaya and Singapore. It breaks up in December after quarrels with the Japanese.",
+    "s": [
+     "w-ina"
+    ]
+   },
+   {
+    "d": "4 July 1943",
+    "t": "Subhas Chandra Bose takes command in Singapore. He raises the Rani of Jhansi Regiment, a women’s unit led by Lakshmi Sahgal.",
+    "s": [
+     "w-ina",
+     "w-bose"
+    ]
+   },
+   {
+    "d": "October 1943",
+    "t": "Bose announces the Azad Hind government and declares war on Britain and the United States.",
+    "s": [
+     "w-azadhind"
+    ]
+   },
+   {
+    "d": "1944",
+    "t": "INA units march with the Japanese towards Imphal and Kohima. The flag is raised at Moirang. The campaign ends in a heavy defeat.",
+    "s": [
+     "w-ina",
+     "w-azadhind"
+    ]
+   },
+   {
+    "d": "18 August 1945",
+    "t": "Bose is reported dead after an air crash in Taiwan. Many Indians refuse to believe it.",
+    "s": [
+     "w-bose"
+    ]
+   },
+   {
+    "d": "5 November 1945",
+    "t": "Shah Nawaz Khan, Prem Sahgal and Gurbaksh Singh Dhillon, a Muslim, a Hindu and a Sikh, go on trial at the Red Fort. Bhulabhai Desai leads the defence.",
+    "s": [
+     "w-trials",
+     "k-trial"
+    ]
+   },
+   {
+    "d": "3 January 1946",
+    "t": "The three are found guilty. The army chief, Auchinleck, cancels the sentence of transportation for life.",
+    "s": [
+     "w-trials",
+     "k-trial"
+    ]
+   }
   ],
   "numbers": [
-   {"k": "People who joined the INA", "v": "About 43,000", "note": "Prisoners of war and civilians from South-East Asia", "s": ["w-ina"]},
-   {"k": "INA men captured", "v": "About 16,000", "note": "", "s": ["w-ina"]},
-   {"k": "Courts martial held", "v": "About 10", "note": "Up to May 1946", "s": ["w-trials"]}
+   {
+    "k": "People who joined the INA",
+    "v": "About 43,000",
+    "note": "Prisoners of war and civilians from South-East Asia",
+    "s": [
+     "w-ina"
+    ]
+   },
+   {
+    "k": "INA men captured",
+    "v": "About 16,000",
+    "note": "",
+    "s": [
+     "w-ina"
+    ]
+   },
+   {
+    "k": "Courts martial held",
+    "v": "About 10",
+    "note": "Up to May 1946",
+    "s": [
+     "w-trials"
+    ]
+   }
   ]
  },
  "agree": [
-  {"t": "The Red Fort trials turned a beaten army into heroes, across religion and party.", "s": ["w-trials", "k-trial"]},
-  {"t": "After 1947 free India did not take INA men back into its army.", "s": ["w-ina", "r-women"]}
+  {
+   "t": "The Red Fort trials turned a beaten army into heroes, across religion and party.",
+   "s": [
+    "w-trials",
+    "k-trial"
+   ]
+  },
+  {
+   "t": "After 1947 free India did not take INA men back into its army.",
+   "s": [
+    "w-ina",
+    "r-women"
+   ]
+  }
  ],
  "tellings": [
   {
    "q": "What was the INA?",
-   "left": {"t": "Brave Indians in very bad company. Nobody should doubt the courage of the soldiers, or of the women who joined the Rani of Jhansi Regiment. But their weapons came from imperial Japan, which had just conquered Malaya and Burma. In the 1940s communists saw fascism as the greater enemy and did not believe that Tokyo would hand freedom to Delhi. A new master is not freedom.", "s": ["w-ina", "l-newsclick", "p-cpi-welcome"]},
-   "right": {"t": "The only organised Indian army that fought the British from outside in this war. Bose did what nations have always done: he used his enemy’s enemy. Savarkar’s followers say the seed was older. By their account the elder revolutionary Ras Behari Bose, who founded the League behind the INA, saluted Savarkar on the radio. Bose himself, they say, praised him for urging young Indians into the army, where the INA found its trained men.", "s": ["r-keer", "w-ina"]}
+   "left": {
+    "by": [
+     {
+      "p": "pc-joshi",
+      "w": "1944"
+     },
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1943"
+     }
+    ],
+    "t": "The Left was divided. To P. C. Joshi’s communists fascism was the greater enemy, and they did not believe that Tokyo would hand freedom to Delhi. Jayaprakash Narayan, writing from hiding, answered those who called Bose a traitor: only the people who were themselves “quislings of Britain” found that easy. India, he said, knew Bose as a patriot. Yet Narayan also warned that “no outside help by itself can free us”. Nobody on the Left doubts the courage of the soldiers, or of the women who joined the Rani of Jhansi Regiment.",
+    "s": [
+     "p-cpi-welcome",
+     "l-jp",
+     "w-ina",
+     "l-newsclick"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1945"
+     },
+     {
+      "p": "dhananjay-keer",
+      "w": "1950"
+     }
+    ],
+    "t": "An Indian army that fought the British from outside. Savarkar counted “the war-like attempt of Subhash Babu and his army” among the few real revolts of the freedom struggle. Bose did what nations have always done: he used his enemy’s enemy. Savarkar’s biographer, Dhananjay Keer, says the seed was older. By his account the elder revolutionary Ras Behari Bose, who founded the League behind the INA, saluted Savarkar on the radio, and Bose himself praised him for urging young Indians into the army, where the INA found its trained men.",
+    "s": [
+     "r-statements",
+     "r-keer",
+     "w-ina"
+    ]
+   }
   },
   {
    "q": "What did the trials do?",
-   "left": {"t": "They put the people on the same side. A Muslim, a Hindu and a Sikh stood in one dock, and Congress and League flags flew side by side in the streets. In February 1946 Calcutta struck work over the sentence on another INA man, Abdul Rashid. Jyoti Basu remembered it as a unique show of Hindu–Muslim unity. For a few months the poor of the cities showed that unity could be built from below.", "s": ["w-trials", "w-ina", "l-basu"]},
-   "right": {"t": "They told every Indian soldier whom he should be proud of. Auchinleck, the army chief, noted that carrying out the sentence would have led to chaos in the country, and probably to mutiny and dissension in the army. That is a commander admitting he could no longer trust his own men. Within weeks airmen and sailors were on strike. The British had ruled through Indian soldiers, and that chain was now broken.", "s": ["w-trials", "k-trial", "r-navy"]}
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1997"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "They put the people on the same side. A Muslim, a Hindu and a Sikh stood in one dock, and Congress and League flags flew side by side in the streets. In February 1946 Calcutta struck work over the sentence on another INA man, Abdul Rashid. Jyoti Basu remembered it as a unique show of Hindu–Muslim unity. E. M. S. Namboodiripad recalls that 40 people died in the Calcutta protests of that winter and 23 in Bombay. His party had disagreed with Bose, he wrote, but had never questioned his patriotism.",
+    "s": [
+     "w-trials",
+     "l-basu",
+     "l-ems"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1945"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "They told every Indian soldier whom he should be proud of. On 1 December 1945 Savarkar cabled Prime Minister Attlee for a general amnesty for Bose’s men. After 1857, he reminded him, Britain had learned that “a whole nation could not be wisely sentenced”. H. V. Seshadri calls the release of the officers “nothing less than the acceptance by Britain of its defeat” before the people’s anger. Auchinleck, the army chief, noted that carrying out the sentence would have led to chaos in the country, and probably to mutiny in the army.",
+    "s": [
+     "r-statements",
+     "r-seshadri",
+     "w-trials"
+    ]
+   }
   },
   {
    "q": "Did Bose bring freedom?",
-   "left": {"t": "He was one part of a much larger upsurge. The INA lost its battles. What moved London was the mood behind the trials: strikes in the mills, risings in the villages, students on the streets and sailors in revolt. The army was shaken because the country was shaken. To give the credit to one hero, or to one saint, takes it away from millions of ordinary people.", "s": ["l-basu", "w-ina"]},
-   "right": {"t": "More than most schoolbooks say. Attlee told Parliament in March 1946 that the tide of nationalism had spread even among soldiers who had done wonderful service in the war. The historian R. C. Majumdar refused to believe that non-violent protest alone, or mainly, had won independence. The soldiers’ part was played down after 1947. INA men were kept out of free India’s army on Mountbatten’s advice, with Nehru’s agreement.", "s": ["k-trial", "k-attlee", "w-ina", "r-women"]}
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     },
+     {
+      "p": "jyoti-basu",
+      "w": "1997"
+     }
+    ],
+    "t": "He was one part of a much larger upsurge. Namboodiripad gives him real credit: the INA was a warning that “even the Indian soldiers who had been regarded as mercenaries of the British” might turn their guns the other way. But the INA lost its battles. What moved London was the mood behind the trials: strikes in the mills, risings in the villages, students on the streets and sailors in revolt. The army was shaken because the country was shaken. To give all the credit to one hero, or to one saint, the Left says, takes it away from millions of ordinary people.",
+    "s": [
+     "l-ems",
+     "l-basu",
+     "w-ina"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "More than most schoolbooks say. H. V. Seshadri lists what broke British confidence: the arrival of Bose’s forces on the border, the anger over the trials, and the revolt of the navy with its echoes in the air force and the police. Together, he writes, they “had made Bharat a seething volcano”. Attlee told Parliament in March 1946 that the tide of nationalism had spread even among soldiers who had done wonderful service in the war. Yet INA men were kept out of free India’s army, on Mountbatten’s advice and with Nehru’s agreement.",
+    "s": [
+     "r-seshadri",
+     "k-trial",
+     "w-ina",
+     "r-women"
+    ]
+   }
   },
   {
    "q": "Who owns his memory?",
-   "left": {"t": "Bose was a man of the Left. He was twice Congress president, spoke for socialism and planning, and founded the Forward Bloc. Indians saw his army as truly secular and national, while the British Indian Army kept religions and castes apart. Those who want a Hindu state cannot claim him honestly, because the force he built was the very opposite of one.", "s": ["w-bose", "w-ina"]},
-   "right": {"t": "He belongs to every patriot, and certainly not to the communists. Their papers drew him as a mask for Japan and as a toy of Tojo. In May 1944, with the INA at the gates of Imphal, People’s War called him a puppet. Congress had pushed him out in 1939. Nationalists kept his picture on the wall when the powerful found him awkward. Honouring him now is a debt being paid late.", "s": ["r-netaji", "p-cpi-welcome", "w-bose"]}
+   "left": {
+    "by": [
+     {
+      "p": "lakshmi-sahgal",
+      "w": "2002"
+     }
+    ],
+    "t": "Captain Lakshmi Sahgal gave her answer with her own life. She led the Rani of Jhansi Regiment under Bose, joined the Communist Party of India (Marxist) in 1972, and in 2002 was the Left’s candidate for President of India. Bose too was a man of the Left, this side says. He was twice Congress president, spoke for socialism and planning, and founded the Forward Bloc. Indians saw his army as truly secular and national, while the British Indian Army kept religions and castes apart. Those who want a Hindu state cannot claim him honestly.",
+    "s": [
+     "w-lakshmi",
+     "w-bose",
+     "w-ina"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2022"
+     }
+    ],
+    "t": "India owes him a debt, said Narendra Modi when he unveiled Bose’s statue near India Gate in September 2022. “If the country had followed the path shown by Subhas Babu after independence, then it would have reached new heights.” Instead, he said, “this great hero was forgotten after independence”. This side also remembers who insulted him. In May 1944, with the INA at the gates of Imphal, the communist paper People’s War called him a Japanese puppet. Congress had pushed him out in 1939. Honouring him now, it says, is a debt being paid late.",
+    "s": [
+     "r-modi-bose",
+     "p-cpi-welcome",
+     "r-netaji",
+     "w-bose"
+    ]
+   }
   }
  ],
  "voices": {
   "left": [
-   {"who": "Jawaharlal Nehru", "role": "Congress leader", "when": "On the Red Fort trial", "text": "The trial dramatised and gave visible form to the old contest: England versus India. It became in reality… a trial of strength between the will of the Indian people and the will of those who hold power in India.", "s": ["k-scroll"]}
+   {
+    "p": "jayaprakash-narayan",
+    "who": "Jayaprakash Narayan",
+    "role": "Socialist leader, writing from hiding",
+    "when": "1943",
+    "text": "It is easy to denounce Subhas as a Quisling. Those who are themselves quislings of Britain find it easiest to denounce him. But nationalist India knows him as a fervent patriot…",
+    "s": [
+     "l-jp"
+    ]
+   }
   ],
   "right": [
-   {"who": "Bhagwati Prakash Sharma", "role": "Writing in Organiser", "when": "2026", "text": "This would not have been possible if it was not the resilience and fortitude of Netaji Subhash Chandra Bose who propelled the Indian National Army to put the treacherous British colonialists on the backfoot.", "s": ["r-navy"]}
+   {
+    "p": "vinayak-damodar-savarkar",
+    "who": "V. D. Savarkar",
+    "role": "Cable to Prime Minister Attlee",
+    "when": "1 December 1945",
+    "text": "I implore apart from any question of right that every Indian under arrest of those war prisoners, whether they belong to the Subhash sainiks or outside of it, should be released without any humiliating conditions as an act of grace by declaring a general amnesty.",
+    "s": [
+     "r-statements"
+    ]
+   }
   ]
  },
  "hard": {
   "left": [
-   {"q": "What did the communist press say about Bose?", "a": "Harsh things. Its 1942–43 cartoons showed him as a tool of Tojo and Goebbels. In May 1944 it wrote of “Japanese aggressors aided by their puppet Bose”. The party began to support INA prisoners only in August 1945.", "s": ["p-cpi-welcome", "r-netaji", "w-joshi"]},
-   {"q": "Did the Left win the streets alone?", "a": "No. The defence committee was Congress’s work, and the League backed the prisoners too. The Left was one voice in a crowd that the big parties had called out.", "s": ["w-trials", "k-trial"]}
+   {
+    "q": "What did the communist press say about Bose?",
+    "a": "Harsh things. Its 1942–43 cartoons showed him as a tool of Tojo and Goebbels. In May 1944 it wrote of “Japanese aggressors aided by their puppet Bose”. The party began to support INA prisoners only in August 1945.",
+    "s": [
+     "p-cpi-welcome",
+     "r-netaji",
+     "w-joshi"
+    ]
+   },
+   {
+    "q": "Did the Left win the streets alone?",
+    "a": "No. The defence committee was Congress’s work, and the League backed the prisoners too. The Left was one voice in a crowd that the big parties had called out.",
+    "s": [
+     "w-trials",
+     "k-trial"
+    ]
+   }
   ],
   "right": [
-   {"q": "Which army was Savarkar filling?", "a": "The British Indian Army, the one that fought the INA in Burma. He said Hindus should take the training and use it later. In 1944 his recruits and Bose’s men were on opposite sides.", "s": ["w-mahasabha", "w-savarkar", "r-keer"]},
-   {"q": "Was Bose a Hindu nationalist?", "a": "No. He was a socialist, his army made no distinction of religion or caste, and Muslims held high command in it. That is far from the idea of a Hindu nation.", "s": ["w-bose", "w-ina"]}
+   {
+    "q": "Which army was Savarkar filling?",
+    "a": "The British Indian Army, the one that fought the INA in Burma. He said Hindus should take the training and use it later. In 1944 his recruits and Bose’s men were on opposite sides.",
+    "s": [
+     "w-mahasabha",
+     "w-savarkar",
+     "r-keer"
+    ]
+   },
+   {
+    "q": "Was Bose a Hindu nationalist?",
+    "a": "No. He was a socialist, his army made no distinction of religion or caste, and Muslims held high command in it. That is far from the idea of a Hindu nation.",
+    "s": [
+     "w-bose",
+     "w-ina"
+    ]
+   }
   ]
  },
  "outside": [
-  {"who": "Women of the INA", "t": "The Rani of Jhansi Regiment drew its volunteers from Indian families in Malaya and Burma, many of whom had never seen India.", "s": ["w-ina"]},
-  {"who": "The Muslim League", "t": "Like Congress, it made the release of the INA prisoners a public demand. For a short time the flags of the two parties flew together.", "s": ["w-trials", "w-ina"]}
+  {
+   "who": "Women of the INA",
+   "t": "The Rani of Jhansi Regiment drew its volunteers from Indian families in Malaya and Burma, many of whom had never seen India.",
+   "s": [
+    "w-ina"
+   ]
+  },
+  {
+   "who": "The Muslim League",
+   "t": "Like Congress, it made the release of the INA prisoners a public demand. For a short time the flags of the two parties flew together.",
+   "s": [
+    "w-trials",
+    "w-ina"
+   ]
+  }
  ],
  "disputed": [
-  {"q": "Did Attlee say Gandhi’s effect was “minimal”?", "t": "The story rests on one letter written in 1976 by a retired judge about a private talk in 1956. No record from Attlee supports it. Use it with care.", "s": ["k-attlee"]},
-  {"q": "Was Bose wrong to work with Hitler and Tojo?", "t": "He met Hitler in May 1942 and took arms from Japan. Admirers call it necessity. Critics point to what those governments were doing to other peoples at the time.", "s": ["w-bose"]},
-  {"q": "Were INA men guilty of cruelty?", "t": "In February 1946 the government told Parliament that one man had been convicted of brutality to fellow Indians, and that about twenty more such trials were expected.", "s": ["p-ina-1946"]}
+  {
+   "q": "Did Attlee say Gandhi’s effect was “minimal”?",
+   "t": "The story rests on one letter written in 1976 by a retired judge about a private talk in 1956. No record from Attlee supports it. Use it with care.",
+   "s": [
+    "k-attlee"
+   ]
+  },
+  {
+   "q": "Was Bose wrong to work with Hitler and Tojo?",
+   "t": "He met Hitler in May 1942 and took arms from Japan. Admirers call it necessity. Critics point to what those governments were doing to other peoples at the time.",
+   "s": [
+    "w-bose"
+   ]
+  },
+  {
+   "q": "Were INA men guilty of cruelty?",
+   "t": "In February 1946 the government told Parliament that one man had been convicted of brutality to fellow Indians, and that about twenty more such trials were expected.",
+   "s": [
+    "p-ina-1946"
+   ]
+  }
  ],
- "people": ["subhas-chandra-bose", "lakshmi-sahgal", "jawaharlal-nehru", "vinayak-damodar-savarkar", "pc-joshi", "mahatma-gandhi"]
+ "people": [
+  "subhas-chandra-bose",
+  "lakshmi-sahgal",
+  "jawaharlal-nehru",
+  "vinayak-damodar-savarkar",
+  "pc-joshi",
+  "mahatma-gandhi",
+  "jayaprakash-narayan",
+  "e-m-s-namboodiripad",
+  "jyoti-basu",
+  "h-v-seshadri",
+  "narendra-modi",
+  "dhananjay-keer"
+ ]
 }

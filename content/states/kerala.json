@@ -1,0 +1,94 @@
+{
+ "id": "kerala",
+ "lead": {
+  "t": "Two kingdoms and a British district shared one language. In 1946 workers here faced machine guns. In 1947 the chief minister of Travancore tried to turn it into an independent country, and he had support from a place few people expect.",
+  "s": [
+   "w-kerala",
+   "w-vayalar",
+   "w-cp"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Trivandrum",
+   "lon": 76.94,
+   "lat": 8.52
+  },
+  {
+   "n": "Alleppey",
+   "lon": 76.34,
+   "lat": 9.5
+  },
+  {
+   "n": "Kayyur",
+   "lon": 75.18,
+   "lat": 12.23
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "October 1946",
+    "t": "Workers rise at Punnapra and Vayalar near Alleppey. Hundreds are shot.",
+    "s": [
+     "w-vayalar",
+     "l-vayalar"
+    ]
+   },
+   {
+    "d": "April 1947",
+    "t": "The Maharaja of Cochin opens a meeting at Trichur that asks for a united Kerala.",
+    "s": [
+     "w-aikya"
+    ]
+   },
+   {
+    "d": "June 1947",
+    "t": "C. P. Ramaswami Iyer, the Dewan, announces that Travancore will be independent.",
+    "s": [
+     "w-cp",
+     "k-manorama-cp"
+    ]
+   },
+   {
+    "d": "25 July 1947",
+    "t": "K. C. S. Mani, a young socialist, attacks the Dewan with a blade. Within days the maharaja agrees to join India.",
+    "s": [
+     "w-mani",
+     "w-cp",
+     "p-menon"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "24 March 1948",
+    "t": "Pattom Thanu Pillai heads the first people’s ministry of Travancore. It falls in October.",
+    "s": [
+     "w-pattom"
+    ]
+   },
+   {
+    "d": "19 August 1948",
+    "t": "P. Krishna Pillai, who built the Communist Party here, dies of a snake bite while hiding from the police.",
+    "s": [
+     "w-krishna-pillai"
+    ]
+   },
+   {
+    "d": "1 July 1949",
+    "t": "Travancore and Cochin become one state.",
+    "s": [
+     "w-tc",
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "e-m-s-namboodiripad",
+  "a-k-gopalan",
+  "p-krishna-pillai",
+  "c-p-ramaswami-iyer"
+ ]
+}

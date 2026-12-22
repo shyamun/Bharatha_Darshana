@@ -1,0 +1,73 @@
+{
+ "id": "andaman-and-nicobar-islands",
+ "lead": {
+  "t": "India’s most feared prison stood here. Savarkar was one of those it held. In the war the Japanese took the islands, and Bose raised the flag of free India over them. For the people who lived there these were years of terror.",
+  "s": [
+   "w-andaman",
+   "w-andaman-war",
+   "w-savarkar"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Port Blair",
+   "lon": 92.74,
+   "lat": 11.67
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "23 March 1942",
+    "t": "The Japanese land at Port Blair without a fight.",
+    "s": [
+     "w-andaman-war"
+    ]
+   },
+   {
+    "d": "29 – 30 December 1943",
+    "t": "Bose visits and raises the flag. The islands are named Shaheed and Swaraj, but the Japanese keep control.",
+    "s": [
+     "w-andaman",
+     "w-andaman-war",
+     "w-azadhind"
+    ]
+   },
+   {
+    "d": "January 1944",
+    "t": "Diwan Singh, a doctor and poet, dies after 82 days of torture. At Homfreyganj 44 men are shot as spies.",
+    "s": [
+     "w-andaman-war",
+     "w-andaman"
+    ]
+   },
+   {
+    "d": "7 October 1945",
+    "t": "The islands return to British rule. About 2,000 people have died in the occupation.",
+    "s": [
+     "w-andaman"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "August 1947",
+    "t": "The islands go to India. The Muslim League had asked for them for Pakistan.",
+    "s": [
+     "w-andaman"
+    ]
+   },
+   {
+    "d": "26 January 1950",
+    "t": "They are placed directly under the Centre.",
+    "s": [
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "subhas-chandra-bose",
+  "vinayak-damodar-savarkar"
+ ]
+}

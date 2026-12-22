@@ -1,0 +1,95 @@
+{
+ "id": "delhi",
+ "lead": {
+  "t": "Power sat in Delhi before 1947 and after it. What changed was the city itself. In a few months it lost most of its Muslims and took in half a million refugees from Punjab.",
+  "s": [
+   "w-delhi"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Red Fort",
+   "lon": 77.24,
+   "lat": 28.66
+  },
+  {
+   "n": "Birla House",
+   "lon": 77.21,
+   "lat": 28.6
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "5 November 1945",
+    "t": "Three officers of Bose’s army go on trial at the Red Fort.",
+    "s": [
+     "w-trials",
+     "k-trial"
+    ]
+   },
+   {
+    "d": "2 September 1946",
+    "t": "An interim government of Indians takes office under the Viceroy.",
+    "s": [
+     "w-interim"
+    ]
+   },
+   {
+    "d": "9 December 1946",
+    "t": "The Constituent Assembly holds its first meeting.",
+    "s": [
+     "w-assembly"
+    ]
+   },
+   {
+    "d": "14 – 15 August 1947",
+    "t": "India becomes independent at midnight.",
+    "s": [
+     "w-tryst"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "September 1947",
+    "t": "Riots spread through the city. Muslims are killed or shelter in camps, and refugees move into their homes.",
+    "s": [
+     "w-partition",
+     "w-delhi"
+    ]
+   },
+   {
+    "d": "By 1948",
+    "t": "About 500,000 Hindu and Sikh refugees have come. About 300,000 Muslims have left.",
+    "s": [
+     "w-delhi"
+    ]
+   },
+   {
+    "d": "13 January 1948",
+    "t": "Gandhi begins his last fast. He asks for peace between Hindus and Muslims in the city.",
+    "s": [
+     "p-pyarelal",
+     "w-gandhi-murder"
+    ]
+   },
+   {
+    "d": "30 January 1948",
+    "t": "Nathuram Godse shoots Gandhi dead at Birla House.",
+    "s": [
+     "w-gandhi-murder"
+    ]
+   },
+   {
+    "d": "26 January 1950",
+    "t": "India becomes a republic. Delhi is placed directly under the Centre.",
+    "s": [
+     "w-constitution",
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

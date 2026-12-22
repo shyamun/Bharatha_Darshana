@@ -20,13 +20,34 @@ export function duo(middle, left, right, cls = '') {
     <div class="side R" data-keep><div>${right}</div></div></div>`;
 }
 
-const initials = (name) => { const w = name.replace(/^(Master|Lord) /, '').split(' '); return w[0][0] + w[w.length - 1][0]; };
+const initials = (name) => { const w = name.replace(/^(Master|Lord|Sheikh|Swami|Acharya|Sir) /, '').split(' '); return w[0][0] + w[w.length - 1][0]; };
 export const picture = (person, size = 120) => person.img
   ? `<img src="${esc(person.img.src)}" alt="" width="${size}" height="${Math.round(size * 1.2)}" loading="lazy" decoding="async">`
   : `<span class="letters" aria-hidden="true">${esc(initials(person.name))}</span>`;
 
 export const personCard = (id, person) => `<a class="who-card camp-${person.camp}" href="#person-${id}">
   <span class="pic">${picture(person)}</span><span class="who-name">${esc(person.name)}</span><span class="who-role">${esc(person.role)}</span></a>`;
+
+// Who holds a view: a small picture, the name and the year. A person with a page of their own is a link.
+// people is the short list from content/list.json.
+const mini = (person) => `<span class="mini camp-${person.camp}" aria-hidden="true">${picture(person, 40)}</span>`;
+export const says = (by, people) => (!by?.length ? '' : `<ul class="says" aria-label="${t('ev.says')}">${by.map((b) => {
+  const person = people[b.p];
+  const words = `<span><b>${esc(person ? person.name : b.n)}</b> <small>${esc(b.w)}</small></span>`;
+  return `<li>${person ? `<a href="#person-${b.p}">${mini(person)}${words}</a>` : words}</li>`;
+}).join('')}</ul>`);
+
+export const quote = (v, people) => {
+  const person = people[v.p];
+  const who = `<span><b>${esc(v.who)}</b> ${esc(v.role)}, ${esc(v.when)}</span>`;
+  return `<figure class="quote"><blockquote data-say>${esc(v.text)}${cite(v.s)}</blockquote><figcaption>${person ? `<a href="#person-${v.p}">${mini(person)}${who}</a>` : who}</figcaption></figure>`;
+};
+
+// One row in a list of events: the shared part in the middle, a headline on each side.
+export const eventRow = (key, e, above = '') => duo(
+  `<p class="when">${above ? `<b class="place">${esc(above)}</b>` : ''}${esc(e.when)}</p><h3><a href="#${key}">${esc(e.title)}</a></h3><p class="line">${esc(e.oneLine)}</p>`,
+  `${tag('left')}<p class="headline">${esc(e.headline.left)}</p>`,
+  `${tag('right')}<p class="headline">${esc(e.headline.right)}</p>`, 'row');
 
 function reportLink(name) {
   const body = `${t('report.page')}: ${name}\n${t('report.wrong')}:\n\n${t('report.source')}:\n`;

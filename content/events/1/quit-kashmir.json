@@ -1,0 +1,350 @@
+{
+ "id": "quit-kashmir",
+ "chapter": 1,
+ "n": 4,
+ "when": "May 1946 – September 1947",
+ "start": "1946-05-20",
+ "place": "Srinagar",
+ "state": "jammu-and-kashmir",
+ "touches": [
+  "ladakh"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Jammu",
+   "lon": 74.86,
+   "lat": 32.73
+  },
+  {
+   "n": "Kohala",
+   "lon": 73.5,
+   "lat": 34.1
+  }
+ ],
+ "title": "Quit Kashmir",
+ "oneLine": "Sheikh Abdullah tells the maharaja to go, and lands in prison. Every party in India has to say where it stands.",
+ "care": "People still die over Kashmir. This page keeps to what was said and done in 1946 and 1947, and marks what is disputed.",
+ "headline": {
+  "left": "A people against a throne",
+  "right": "One Hindu ruler is singled out"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad and the programme “New Kashmir”, which communists helped to write. They saw the boldest movement in any princely state.",
+  "right": "Savarkar, and Balraj Madhok, who organised for the RSS in Jammu and Srinagar in those years and wrote a book about them."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "1846",
+    "t": "The British sell Kashmir to Gulab Singh of Jammu for 75 lakh rupees. A hundred years later his family still rules.",
+    "s": [
+     "k-abdullah",
+     "w-hari"
+    ]
+   },
+   {
+    "d": "June 1939",
+    "t": "Sheikh Abdullah’s Muslim Conference becomes the National Conference, open to every religion.",
+    "s": [
+     "w-abdullah"
+    ]
+   },
+   {
+    "d": "1944",
+    "t": "The party hands the maharaja “New Kashmir”, a plan for an elected government, schooling and women’s rights. He would stay as a head without power.",
+    "s": [
+     "w-naya"
+    ]
+   },
+   {
+    "d": "May 1946",
+    "t": "Abdullah now says that the maharaja himself must go. He is arrested on 20 May, and nearly 300 others after him. Troops fire on a crowd.",
+    "s": [
+     "w-kak",
+     "k-bazaz"
+    ]
+   },
+   {
+    "d": "Summer 1946",
+    "t": "Nehru sets out to defend him and is stopped at the bridge of Kohala, on the border.",
+    "s": [
+     "w-kak",
+     "r-madhok-kashmir"
+    ]
+   },
+   {
+    "d": "Later in 1946",
+    "t": "A court sentences Abdullah to three years in prison.",
+    "s": [
+     "w-abdullah",
+     "w-kak"
+    ]
+   },
+   {
+    "d": "29 September 1947",
+    "t": "He is set free after sixteen months. Within four weeks raiders from Pakistan cross the border.",
+    "s": [
+     "w-abdullah",
+     "w-war47"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Price of Kashmir in 1846",
+    "v": "75 lakh rupees",
+    "note": "Treaty of Amritsar",
+    "s": [
+     "k-abdullah"
+    ]
+   },
+   {
+    "k": "Arrested after Abdullah",
+    "v": "Nearly 300",
+    "note": "Workers of the National Conference",
+    "s": [
+     "k-bazaz"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Friends on the Left helped to write “New Kashmir”. B. P. L. Bedi drafted it.",
+   "s": [
+    "w-naya",
+    "l-ems",
+    "r-madhok-kashmir"
+   ]
+  },
+  {
+   "t": "Nehru’s closeness to Abdullah, and his quarrel with the maharaja, shaped what India did next.",
+   "s": [
+    "l-ems",
+    "r-madhok-kashmir"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Against whom was the movement?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "Against a throne. Kashmir had been sold in 1846 like a piece of land, Abdullah argued, so its people could cancel the sale. No movement in any other princely state had gone so far, says E. M. S. Namboodiripad. The National Conference took in Hindus, Sikhs and Muslims. That such a party led a state with a Muslim majority was, for him, “a challenge to the League’s ‘two-nations’ theory”. The League, he adds, “was completely indifferent to the Kashmir issue”. That is the Left’s point. The men who asked for Pakistan did not lift a finger for this fight.",
+    "s": [
+     "l-ems",
+     "k-bazaz",
+     "w-abdullah"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1942"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1963"
+     }
+    ],
+    "t": "Against one Hindu ruler. As early as July 1942 Savarkar had warned of “slogan-ridden Hindus” who would support any Muslim move to “dominate and undermine the consolidated strength of the Hindu state”. Balraj Madhok, who organised for the RSS in Jammu, disputes Abdullah’s reasons too. With an old treaty as his plea, he writes, the leader of one valley wanted the British to hand all power to him. Congress “had not been consulted at all”. Only Nehru rushed to help. The Hindus of Jammu, whose own ruler was on the throne, heard in the slogan a threat to themselves.",
+    "s": [
+     "r-statements",
+     "r-madhok-kashmir"
+    ]
+   }
+  },
+  {
+   "q": "What was “New Kashmir”?",
+   "left": {
+    "by": [
+     {
+      "n": "The New Kashmir programme",
+      "w": "1944"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "A promise to people who had been ruled like property. “In our New Kashmir we shall build again the men and women of our State who have been dwarfed by centuries” of servitude, it said. It wanted an elected government, free schooling for girls, schools on boats for the boat people, and equal rights for women in law. Namboodiripad was proud that it was “considerably influenced by the ideologies of Communism and Socialism”. It did not stay on paper. Once in office, Abdullah’s government broke up the great estates and gave land to those who tilled it.",
+    "s": [
+     "k-naya",
+     "w-naya",
+     "l-ems",
+     "k-abdullah"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1963"
+     }
+    ],
+    "t": "A communist plan with a Kashmiri cover. It is “known to have been master-minded by leading Communists like B.P.L. Bedi and Dhanwantri”, wrote Madhok. He points to Abdullah’s foreword, which thanked Soviet Russia for proving that “real freedom takes birth only from economic emancipation”. The Communist Party of that time gave every people of India the right to leave it. The idea of an independent Kashmir, Madhok believed, was planted in Abdullah’s mind by “his Communist mentors”. In Jammu, he adds, Abdullah had “no followers worth the name”, and no one there had been asked.",
+    "s": [
+     "r-madhok-kashmir",
+     "p-cpi-manifesto"
+    ]
+   }
+  },
+  {
+   "q": "What did it lead to?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "To a friend for India in a place where it had few. Like the Khan brothers on the Frontier, wrote Namboodiripad, Abdullah’s party took “a firm stand against Muslim sectarianism”. In October 1947 raiders came over the border to make Kashmir a part of Pakistan. The largest party of the valley, with its secular creed, stood on India’s side. Without the years of “New Kashmir” and “Quit Kashmir” behind it, the Left says, there would have been no such party. A maharaja who had filled his jails with these people now needed them to save his state.",
+    "s": [
+     "l-ems",
+     "w-war47",
+     "w-abdullah"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1963"
+     }
+    ],
+    "t": "To years of trouble. The maharaja had Nehru stopped at Kohala, and Nehru never forgave him, wrote Madhok. This “personal vendetta” was “systematically exploited” by Abdullah to lead Delhi “from one wrong step to another”. The real winners, he says, were “the Communists as a party and Bakshi Ghulam Mohammed as an individual”. And Abdullah did not come out of prison for India. At his first meetings he called for “Freedom before Accession”, and he chose a colleague to talk with Pakistan’s leaders about terms. His later quarrel with India began here.",
+    "s": [
+     "r-madhok-kashmir",
+     "k-abdullah"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "e-m-s-namboodiripad",
+    "who": "E. M. S. Namboodiripad",
+    "role": "Communist leader, later Chief Minister of Kerala",
+    "when": "1977",
+    "text": "The democratic movements in no other Indian state had raised such a radical slogan with far-reaching consequences.",
+    "s": [
+     "l-ems"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "balraj-madhok",
+    "who": "Balraj Madhok",
+    "role": "RSS organiser in Jammu, later president of the Jana Sangh",
+    "when": "1963",
+    "text": "The Hindus of Jammu were scared by the anti-Dogra basis of his National Conference and his Quit Kashmir Movement which was mainly directed against the Dogra Hindus of Jammu.",
+    "s": [
+     "r-madhok-kashmir"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why was only this ruler told to go?",
+    "a": "Congress leaders asked it too. Acharya Kripalani, then president of the party, said that the maharaja was a son of the state and that it was absurd to ask him to quit. Communists were fighting the Nizam in Telangana in the same year, which is a fair answer. But the cry to leave the land itself was raised only against a Hindu ruler.",
+    "s": [
+     "k-bazaz",
+     "l-ems"
+    ]
+   },
+   {
+    "q": "Did Abdullah choose India when he left prison?",
+    "a": "Not at once. “Freedom before Accession” was his call. He wanted power for the people first, and then a choice between India, Pakistan and standing alone. He spoke warmly of Nehru and Gandhi, but he did not commit himself. The Left praises him as India’s friend, and should tell this part too.",
+    "s": [
+     "k-abdullah",
+     "r-madhok-kashmir"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "What did the maharaja’s people have to complain about?",
+    "a": "A great deal. More than three quarters of them were Muslims, and most were poor villagers. “New Kashmir” put their income at about eleven rupees a year. In July 1931 the guards fired on a crowd outside Srinagar’s jail and twenty-one people died. For Prem Nath Bazaz, himself a Kashmiri Pandit, it was the struggle of an “enslaved people against the despotic rule”.",
+    "s": [
+     "k-bazaz",
+     "k-naya"
+    ]
+   },
+   {
+    "q": "Did the maharaja himself choose India?",
+    "a": "Not on 15 August. He put off his answer and thought of staying independent, as Madhok himself writes. He signed for India on 26 October 1947, when raiders were already deep in his state. Nehru’s temper is one part of the story. The maharaja’s own delay is another.",
+    "s": [
+     "r-madhok-kashmir",
+     "w-hari",
+     "w-war47"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Prem Nath Bazaz",
+   "t": "This Kashmiri Pandit writer had worked with Abdullah and then left him. He called the cries of 1946 “attractive but fraudulent slogans”, meant to win back Muslims whom the party had lost.",
+   "s": [
+    "k-bazaz"
+   ]
+  },
+  {
+   "who": "The Muslim Conference and Jinnah",
+   "t": "Ghulam Abbas said that the campaign had been started for the Congress leaders. Jinnah claimed that the Muslims of Kashmir did not support it.",
+   "s": [
+    "k-bazaz"
+   ]
+  },
+  {
+   "who": "Sheikh Abdullah",
+   "t": "Looking back, he noted a strange line-up. Congress stood by him while its newspapers stood by the maharaja. Jinnah was against him while the League’s newspapers took his side.",
+   "s": [
+    "k-abdullah"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who wrote “New Kashmir”?",
+   "t": "B. P. L. Bedi drafted it by most accounts, and others are said to have helped. Madhok adds Dhanwantri to them. The lists do not agree.",
+   "s": [
+    "w-naya",
+    "r-madhok-kashmir"
+   ]
+  },
+  {
+   "q": "When was Nehru stopped at Kohala?",
+   "t": "Accounts give June or July 1946.",
+   "s": [
+    "k-bazaz",
+    "w-kak"
+   ]
+  }
+ ],
+ "people": [
+  "sheikh-abdullah",
+  "hari-singh",
+  "jawaharlal-nehru",
+  "balraj-madhok",
+  "dhanwantri",
+  "e-m-s-namboodiripad",
+  "vinayak-damodar-savarkar",
+  "muhammad-ali-jinnah"
+ ]
+}

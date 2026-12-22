@@ -5,7 +5,28 @@
  "when": "1946 – 1947",
  "start": "1946-07-04",
  "place": "Bengal, Telangana, Travancore",
- "pins": [{"n": "Dinajpur", "lon": 88.64, "lat": 25.63}, {"n": "Kadavendi", "lon": 79.3, "lat": 17.7}, {"n": "Vayalar", "lon": 76.33, "lat": 9.7}],
+ "touches": [
+  "west-bengal",
+  "kerala",
+  "telangana"
+ ],
+ "pins": [
+  {
+   "n": "Dinajpur",
+   "lon": 88.64,
+   "lat": 25.63
+  },
+  {
+   "n": "Kadavendi",
+   "lon": 79.3,
+   "lat": 17.7
+  },
+  {
+   "n": "Vayalar",
+   "lon": 76.33,
+   "lat": 9.7
+  }
+ ],
  "title": "Tebhaga, Telangana, Punnapra–Vayalar",
  "oneLine": "As leaders bargain in Delhi, peasants and workers led by communists rise in three corners of India.",
  "headline": {
@@ -13,75 +34,341 @@
   "right": "Real grievances, used to build a party’s power"
  },
  "speakers": {
-  "left": "The Communist Party and its peasant unions, which led all three risings.",
-  "right": "Organiser and historians close to it, who accept the grievances and question the party’s aims."
+  "left": "P. Sundarayya of Telangana, Bhowani Sen of Bengal and E. M. S. Namboodiripad of Kerala, whose Communist Party led all three risings, and Jyoti Basu.",
+  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, M. S. Golwalkar of the RSS, and historians close to this side."
  },
  "facts": {
   "steps": [
-   {"d": "4 July 1946", "t": "In Telangana, in the Nizam’s Hyderabad, Doddi Komarayya is killed at Kadavendi while protesting against a landlord. Resistance to forced labour, called vetti, spreads from village to village.", "s": ["w-telangana"]},
-   {"d": "September 1946", "t": "In Bengal the Kisan Sabha calls on sharecroppers to keep two-thirds of the crop instead of half. An official commission had already recommended this. The movement is called Tebhaga.", "s": ["w-tebhaga"]},
-   {"d": "22–25 October", "t": "In Travancore, workers around Alleppey strike against the Dewan’s plan for an “American model” of rule. They march on a police camp at Punnapra. Police open fire, many marchers die, and an officer and five of his men are killed too. Martial law follows.", "s": ["w-vayalar", "l-vayalar"]},
-   {"d": "27 October", "t": "Troops surround the communist camp at Vayalar and open fire. The defenders carry wooden spears. Hundreds die.", "s": ["w-vayalar", "l-vayalar"]},
-   {"d": "Winter 1946–47", "t": "Tebhaga spreads across Bengal. The first two men killed are Samiruddin, a Muslim, and Shibram Majhi, a tribal farmer. The League ministry brings in a law for sharecroppers, but it is never fully carried out.", "s": ["w-tebhaga"]},
-   {"d": "1947 onwards", "t": "The Telangana rising grows into an armed struggle that lasts until 1951. Chapter 2 continues it.", "s": ["w-telangana"]}
+   {
+    "d": "4 July 1946",
+    "t": "In Telangana, in the Nizam’s Hyderabad, Doddi Komarayya is killed at Kadavendi while protesting against a landlord. Resistance to forced labour, called vetti, spreads from village to village.",
+    "s": [
+     "w-telangana"
+    ]
+   },
+   {
+    "d": "September 1946",
+    "t": "In Bengal the Kisan Sabha calls on sharecroppers to keep two-thirds of the crop instead of half. An official commission had already recommended this. The movement is called Tebhaga.",
+    "s": [
+     "w-tebhaga"
+    ]
+   },
+   {
+    "d": "22–25 October",
+    "t": "In Travancore, workers around Alleppey strike against the Dewan’s plan for an “American model” of rule. They march on a police camp at Punnapra. Police open fire, many marchers die, and an officer and five of his men are killed too. Martial law follows.",
+    "s": [
+     "w-vayalar",
+     "l-vayalar"
+    ]
+   },
+   {
+    "d": "27 October",
+    "t": "Troops surround the communist camp at Vayalar and open fire. The defenders carry wooden spears. Hundreds die.",
+    "s": [
+     "w-vayalar",
+     "l-vayalar"
+    ]
+   },
+   {
+    "d": "Winter 1946–47",
+    "t": "Tebhaga spreads across Bengal. The first two men killed are Samiruddin, a Muslim, and Shibram Majhi, a tribal farmer. The League ministry brings in a law for sharecroppers, but it is never fully carried out.",
+    "s": [
+     "w-tebhaga"
+    ]
+   },
+   {
+    "d": "1947 onwards",
+    "t": "The Telangana rising grows into an armed struggle that lasts until 1951. Chapter 2 continues it.",
+    "s": [
+     "w-telangana"
+    ]
+   }
   ],
   "numbers": [
-   {"k": "Share asked for by sharecroppers", "v": "Two-thirds", "note": "They were giving up half", "s": ["w-tebhaga"]},
-   {"k": "Killed at Punnapra and Vayalar", "v": "About 600 or more", "note": "Exact numbers are still not known", "s": ["w-vayalar", "k-kerala"]},
-   {"k": "Peasants killed in Telangana, 1946–51", "v": "At least 4,000", "note": "Communist Party figure", "s": ["l-basu"]}
+   {
+    "k": "Share asked for by sharecroppers",
+    "v": "Two-thirds",
+    "note": "They were giving up half",
+    "s": [
+     "w-tebhaga"
+    ]
+   },
+   {
+    "k": "Killed at Punnapra and Vayalar",
+    "v": "About 600 or more",
+    "note": "Exact numbers are still not known",
+    "s": [
+     "w-vayalar",
+     "k-kerala"
+    ]
+   },
+   {
+    "k": "Peasants killed in Telangana, 1946–51",
+    "v": "At least 4,000",
+    "note": "Communist Party figure",
+    "s": [
+     "l-basu"
+    ]
+   }
   ]
  },
  "agree": [
-  {"t": "The grievances were real: forced labour in Telangana, and half the crop taken in Bengal.", "s": ["w-telangana", "w-tebhaga", "r-hyderabad"]},
-  {"t": "Communists were the organisers, and thousands of poor people trusted them.", "s": ["w-telangana", "l-basu", "r-hyderabad"]}
+  {
+   "t": "The grievances were real: forced labour in Telangana, and half the crop taken in Bengal.",
+   "s": [
+    "w-telangana",
+    "w-tebhaga",
+    "r-hyderabad"
+   ]
+  },
+  {
+   "t": "Communists were the organisers, and thousands of poor people trusted them.",
+   "s": [
+    "w-telangana",
+    "l-basu",
+    "r-hyderabad"
+   ]
+  }
  ],
  "tellings": [
   {
    "q": "What were people fighting for?",
-   "left": {"t": "For the things freedom should mean. In Telangana landlords could take a family’s labour for nothing, and called it custom. In Bengal the man who ploughed gave half the crop to the man who owned the paper. These people did not need a speech about liberty. They wanted grain, land and an end to beatings. “Land to the tiller” was their cry, and it was heard in the villages before the flag was raised in Delhi.", "s": ["w-telangana", "w-tebhaga", "l-basu"]},
-   "right": {"t": "For justice at first, and nationalist writers do not deny it. The Nizam’s rule was cruel and his landlords were worse. The question is who used that anger, and for what. Organiser argues that communists joined the struggle not to end the Nizam’s tyranny, but to capture power and make a red zone in the Deccan. The farmer wanted his field. The party wanted a base.", "s": ["r-hyderabad", "w-telangana"]}
+   "left": {
+    "by": [
+     {
+      "p": "p-sundarayya",
+      "w": "1946"
+     },
+     {
+      "p": "bhowani-sen",
+      "w": "1945"
+     }
+    ],
+    "t": "For the things freedom should mean. “The feudal yoke of jagirdars and deshmukhs lies heavy on the people,” P. Sundarayya wrote of Telangana in 1946. “Various forms of forced labour and tithes are being extorted.” In Bengal the man who ploughed gave half the crop to the man who owned the paper. Bhowani Sen’s party asked for two-thirds, and for an end to the landlord system. These people did not need a speech about liberty, the Left says. They wanted grain, land and an end to beatings, before the flag was raised in Delhi.",
+    "s": [
+     "l-sundarayya",
+     "l-bhowani",
+     "w-telangana",
+     "w-tebhaga"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1957"
+     }
+    ],
+    "t": "For real wrongs at first, and this side does not deny it. K. M. Munshi was no friend of the communists. Yet he wrote that they moved against feudal barons and landlords “for whom there was plenty of dislike in the villages”, and that corrupt officials “had created universal discontent”. The question is who used that anger, and for what. “There were enough grievances in Hyderabad to delight the Communist heart,” he added. Organiser argues that the party wanted to capture power and make a red zone in the Deccan. The farmer wanted his field. The party wanted a base.",
+    "s": [
+     "r-munshi",
+     "r-hyderabad",
+     "w-telangana"
+    ]
+   }
   },
   {
    "q": "What happened at Vayalar?",
-   "left": {"t": "Workers stopped a kingdom from breaking away. The Dewan of Travancore, C. P. Ramaswami Iyer, wanted an “American model” with himself at the head, and later declared Travancore independent. Coir workers and farm labourers shouted that they would throw the American model into the Arabian Sea. They were shot down with wooden spears in their hands. People’s Democracy calls it part of the fight to keep India united. Within a year the Dewan was gone.", "s": ["l-vayalar", "w-vayalar"]},
-   "right": {"t": "Poor men were sent against an army. The party had set up camps, had former soldiers train its men, and armed them with wooden spears. When six policemen died at Punnapra, the state’s answer was certain. The leaders lived to write the history, and the workers did not. C. I. Isaac, of the government’s history council, adds that a national government already sat in Delhi by then, so this was not a fight against the British.", "s": ["w-vayalar", "k-kerala"]}
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "Workers stopped a kingdom from breaking away. The Dewan of Travancore, C. P. Ramaswami Iyer, wanted an “American model”, a government that no assembly could remove, and an independent Travancore. Namboodiripad, Kerala’s communist leader, wrote that the model “was a negation of the democratic objective” of the whole freedom movement. A separate country on that coast, he added, “would bring danger to India’s security”. Coir workers and farm labourers shouted that they would throw the American model into the Arabian Sea. They were shot down with wooden spears in their hands. Within a year the Dewan was gone.",
+    "s": [
+     "l-ems",
+     "l-vayalar",
+     "w-vayalar"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. I. Isaac, historian",
+      "w": "2020"
+     }
+    ],
+    "t": "Poor men were sent against an army. The party had set up camps, had former soldiers train its men, and armed them with wooden spears. When six policemen died at Punnapra, the state’s answer was certain. The leaders lived to write the history, and the workers did not. C. I. Isaac, of the government’s history council, adds that a national government already sat in Delhi by then, so in his view this was not a fight against the British. No prominent leader of the Right took up the matter at the time. The judgment comes from historians, and much later.",
+    "s": [
+     "w-vayalar",
+     "k-kerala"
+    ]
+   }
   },
   {
    "q": "Did class unite where religion divided?",
-   "left": {"t": "Yes, and in the very worst months. After Calcutta and Noakhali, Hindu and Muslim sharecroppers in Bengal still carried the harvest to their own yards together, under one flag. The first two to die were a Muslim and a tribal man. Women took part in great numbers. It shows what Bengal could have been. The fight over land gave people a reason to stay together, and leaders in Delhi never offered one.", "s": ["w-tebhaga", "l-basu"]},
-   "right": {"t": "For a season, in some districts. It did not stop Partition or save a single village in Noakhali. In many places the landlords were Hindu and the peasants were Muslim. Communists spoke of class, Organiser argues, but it was the League that gathered the benefit, as the defender of Muslims. When class and religion point the same way, a class slogan can feed a communal fire. The Left seldom studies that part of its own story.", "s": ["r-cpi", "w-tebhaga", "w-noakhali"]}
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1997"
+     }
+    ],
+    "t": "Yes, and in the very worst months. After Calcutta and Noakhali, Hindu and Muslim sharecroppers in Bengal still carried the harvest to their own yards together, under one flag. Jyoti Basu recalled their cry, “Langal jar jami tar”: the land belongs to the one who holds the plough. The first two to die were a Muslim and a tribal man. Women took part in great numbers. It shows what Bengal could have been, the Left says. The fight over land gave people a reason to stay together, and leaders in Delhi never offered one.",
+    "s": [
+     "l-basu",
+     "w-tebhaga"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "n": "Writers in Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "For a season, in some districts. It did not stop Partition or save a single village in Noakhali. In many places the landlords were Hindu and the peasants were Muslim, and Organiser argues that the League gathered the benefit, as the defender of Muslims. M. S. Golwalkar did not believe in unity through class at all. Communism, he said, “takes root only where faith is shattered”. What holds a people together, in his view, is patriotism, character and a shared culture, and not a promise of better living. The Left, this side adds, seldom studies that part of its own story.",
+    "s": [
+     "r-golwalkar",
+     "r-cpi",
+     "w-tebhaga",
+     "w-noakhali"
+    ]
+   }
   },
   {
    "q": "How should they be remembered?",
-   "left": {"t": "As freedom fighters. The Left asks why a man who died with a flag in his hand in Bombay is a martyr, and a man who died with a spear in Vayalar is a footnote. These risings put land reform on free India’s agenda. They gave Kerala, Bengal and Telangana a politics of dignity that lasted for decades. A freedom movement that leaves out peasants is only the story of its lawyers.", "s": ["l-vayalar", "l-basu", "k-kerala"]},
-   "right": {"t": "As victims of two powers, the landlord and the party. Many of the dead deserve honour. But the party in the lead had opposed Quit India in 1942 and, from 1948, went on fighting against free India itself. A reviewer for the national history council wanted Vayalar taken off the list of freedom martyrs. Remember the farmers by name, this side says, and judge the party by its own papers.", "s": ["r-hyderabad", "k-kerala", "l-basu"]}
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "As freedom fighters. Namboodiripad wrote that Punnapra–Vayalar and Telangana “represented the highest form of the post-war revolutionary struggles”. The Left asks why a man who died with a flag in Bombay is a martyr, and a man who died with a spear in Vayalar is a footnote. These risings put land reform on free India’s agenda. They gave Kerala, Bengal and Telangana a politics of dignity that lasted for decades. A freedom movement that leaves out peasants, this side says, is only the story of its lawyers.",
+    "s": [
+     "l-ems",
+     "l-vayalar",
+     "k-kerala"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1957"
+     }
+    ],
+    "t": "As victims of two powers, the landlord and the party. Many of the dead deserve honour. But the party in the lead had opposed Quit India in 1942 and, from 1948, went on fighting against free India itself. Munshi, who watched it from Hyderabad, feared that in the end the communists “would obtain a complete hold over Andhra”. A reviewer for the national history council wanted Vayalar taken off the list of freedom martyrs. Remember the farmers by name, this side says, and judge the party by its own papers.",
+    "s": [
+     "r-munshi",
+     "r-hyderabad",
+     "k-kerala"
+    ]
+   }
   }
  ],
  "voices": {
   "left": [
-   {"who": "People’s Democracy", "role": "Weekly of the CPI(M)", "when": "2020", "text": "[It was] part of the struggle waged by the Indian people to keep India united.", "s": ["l-vayalar"]}
+   {
+    "p": "e-m-s-namboodiripad",
+    "who": "E. M. S. Namboodiripad",
+    "role": "Communist leader from Kerala",
+    "when": "1977",
+    "text": "In Travancore, the Communist Party was born in the background in which democratic struggles of the people and the independent workers’ struggles were helping and relying on each other.",
+    "s": [
+     "l-ems"
+    ]
+   }
   ],
   "right": [
-   {"who": "Duggaraju Srinivasa Rao", "role": "Writing in Organiser", "when": "2026", "text": "[Communists joined] not with the aim of ending the tyranny of the Nizam but to capture power and establish a Red spot in the Deccan area.", "s": ["r-hyderabad"]}
+   {
+    "p": "k-m-munshi",
+    "who": "K. M. Munshi",
+    "role": "India’s agent in Hyderabad, later a founder of the Vishva Hindu Parishad",
+    "when": "1957",
+    "text": "The controls and other restrictive measures such as the levy of foodgrains … were being enforced by corrupt officials and had created universal discontent.",
+    "s": [
+     "r-munshi"
+    ]
+   }
   ]
  },
  "hard": {
   "left": [
-   {"q": "Were the workers at Vayalar led to their deaths?", "a": "The party trained them and set the camps, and it knew that the state had declared martial law. Whether the leaders could have pulled them back in time is a question its own histories pass over quickly.", "s": ["w-vayalar", "k-kerala"]},
-   {"q": "What happened after freedom?", "a": "In Telangana the party went on fighting after the Indian Army removed the Nizam in 1948, until 1951. Many who had backed it against the Nizam did not follow it against India.", "s": ["w-telangana", "r-hyderabad"]}
+   {
+    "q": "Were the workers at Vayalar led to their deaths?",
+    "a": "The party trained them and set the camps, and it knew that the state had declared martial law. Whether the leaders could have pulled them back in time is a question its own histories pass over quickly.",
+    "s": [
+     "w-vayalar",
+     "k-kerala"
+    ]
+   },
+   {
+    "q": "What happened after freedom?",
+    "a": "In Telangana the party went on fighting after the Indian Army removed the Nizam in 1948, until 1951. Many who had backed it against the Nizam did not follow it against India.",
+    "s": [
+     "w-telangana",
+     "r-hyderabad"
+    ]
+   }
   ],
   "right": [
-   {"q": "Where was the Right in these villages?", "a": "Mostly absent. We found no peasant movement of the Mahasabha or the RSS on this scale. Those who criticise how the poor were led have little to show of leading them.", "s": ["w-telangana", "w-tebhaga"]},
-   {"q": "Is the date test fair?", "a": "If nothing after 2 September 1946 counts as freedom struggle, then many others are struck off too. Travancore was not under Delhi’s interim government. It was preparing to leave India.", "s": ["k-kerala", "w-vayalar"]}
+   {
+    "q": "Where was the Right in these villages?",
+    "a": "Mostly absent. We found no peasant movement of the Mahasabha or the RSS on this scale. Those who criticise how the poor were led have little to show of leading them.",
+    "s": [
+     "w-telangana",
+     "w-tebhaga"
+    ]
+   },
+   {
+    "q": "Is the date test fair?",
+    "a": "If nothing after 2 September 1946 counts as freedom struggle, then many others are struck off too. Travancore was not under Delhi’s interim government. It was preparing to leave India.",
+    "s": [
+     "k-kerala",
+     "w-vayalar"
+    ]
+   }
   ]
  },
  "outside": [
-  {"who": "Tribal farmers", "t": "Tribal sharecroppers were part of Tebhaga from the start. Shibram Majhi, one of the first two people killed, was one of them.", "s": ["w-tebhaga"]},
-  {"who": "Women", "t": "Women took part in great numbers, in Telangana even in the armed squads. Ila Mitra was one of Tebhaga’s main leaders.", "s": ["w-tebhaga", "w-telangana"]}
+  {
+   "who": "Tribal farmers",
+   "t": "Tribal sharecroppers were part of Tebhaga from the start. Shibram Majhi, one of the first two people killed, was one of them.",
+   "s": [
+    "w-tebhaga"
+   ]
+  },
+  {
+   "who": "Women",
+   "t": "Women took part in great numbers, in Telangana even in the armed squads. Ila Mitra was one of Tebhaga’s main leaders.",
+   "s": [
+    "w-tebhaga",
+    "w-telangana"
+   ]
+  }
  ],
  "disputed": [
-  {"q": "How many died at Punnapra and Vayalar?", "t": "One count gives over 470 at Vayalar and at least 130 elsewhere. Local people say many bodies were hidden. A newspaper check in 2020 found that the exact number is still not known.", "s": ["w-vayalar", "k-kerala"]},
-  {"q": "Was it part of the freedom struggle?", "t": "Kerala’s communist leaders say yes, and a member of the national history council says no. We found no final decision.", "s": ["k-kerala"]}
+  {
+   "q": "How many died at Punnapra and Vayalar?",
+   "t": "One count gives over 470 at Vayalar and at least 130 elsewhere. Local people say many bodies were hidden. A newspaper check in 2020 found that the exact number is still not known.",
+   "s": [
+    "w-vayalar",
+    "k-kerala"
+   ]
+  },
+  {
+   "q": "Was it part of the freedom struggle?",
+   "t": "Kerala’s communist leaders say yes, and a member of the national history council says no. We found no final decision.",
+   "s": [
+    "k-kerala"
+   ]
+  }
  ],
- "people": ["pc-joshi"]
+ "people": [
+  "pc-joshi",
+  "p-sundarayya",
+  "bhowani-sen",
+  "e-m-s-namboodiripad",
+  "jyoti-basu",
+  "k-m-munshi",
+  "m-s-golwalkar"
+ ]
 }

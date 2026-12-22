@@ -5,7 +5,23 @@
  "when": "March – July 1946",
  "start": "1946-03-24",
  "place": "Delhi and Bombay",
- "pins": [{"n": "Delhi", "lon": 77.21, "lat": 28.61}, {"n": "Bombay", "lon": 72.83, "lat": 18.96}],
+ "touches": [
+  "delhi",
+  "assam",
+  "himachal-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.96
+  }
+ ],
  "title": "The Cabinet Mission",
  "oneLine": "One last plan for a single, loose India. Both sides say yes, and within weeks it is dead.",
  "headline": {
@@ -13,71 +29,346 @@
   "right": "A trap: a weak India with Pakistan inside it"
  },
  "speakers": {
-  "left": "Those who wanted a loose federation, such as Azad, and communists, who distrusted the British plan itself.",
-  "right": "Two views. One blames Nehru’s loose words. The other says he was right to refuse a country without a centre."
+  "left": "Jayaprakash Narayan and P. C. Joshi, who distrusted the British plan itself, and E. M. S. Namboodiripad, looking back.",
+  "right": "Mookerjee and the Hindu Mahasabha, who refused it; H. V. Seshadri, who sides with Nehru; and Jaswant Singh, who blamed him."
  },
  "facts": {
   "steps": [
-   {"d": "24 March 1946", "t": "Three British ministers reach Delhi: Pethick-Lawrence, Cripps and Alexander.", "s": ["w-mission", "p-commons-mission"]},
-   {"d": "16 May", "t": "Their plan rejects a separate Pakistan. The centre will hold only defence, foreign affairs and communications. Provinces form three groups, two of them with Muslim majorities.", "s": ["w-mission"]},
-   {"d": "6 June", "t": "The Muslim League accepts the plan. Congress later accepts it too, but reads the grouping as optional.", "s": ["w-mission", "r-keer"]},
-   {"d": "10 July", "t": "Nehru, the new Congress president, tells the press in Bombay that Congress has agreed only to enter the Constituent Assembly, and that there will probably be no grouping.", "s": ["p-nehru-1946"]},
-   {"d": "29 July", "t": "The League withdraws its acceptance and calls for direct action.", "s": ["w-mission"]},
-   {"d": "9 December", "t": "The Constituent Assembly meets for the first time. The League stays away.", "s": ["w-assembly", "w-interim"]}
+   {
+    "d": "24 March 1946",
+    "t": "Three British ministers reach Delhi: Pethick-Lawrence, Cripps and Alexander.",
+    "s": [
+     "w-mission",
+     "p-commons-mission"
+    ]
+   },
+   {
+    "d": "16 May",
+    "t": "Their plan rejects a separate Pakistan. The centre will hold only defence, foreign affairs and communications. Provinces form three groups, two of them with Muslim majorities.",
+    "s": [
+     "w-mission"
+    ]
+   },
+   {
+    "d": "6 June",
+    "t": "The Muslim League accepts the plan. Congress later accepts it too, but reads the grouping as optional.",
+    "s": [
+     "w-mission",
+     "r-keer"
+    ]
+   },
+   {
+    "d": "10 July",
+    "t": "Nehru, the new Congress president, tells the press in Bombay that Congress has agreed only to enter the Constituent Assembly, and that there will probably be no grouping.",
+    "s": [
+     "p-nehru-1946"
+    ]
+   },
+   {
+    "d": "29 July",
+    "t": "The League withdraws its acceptance and calls for direct action.",
+    "s": [
+     "w-mission"
+    ]
+   },
+   {
+    "d": "9 December",
+    "t": "The Constituent Assembly meets for the first time. The League stays away.",
+    "s": [
+     "w-assembly",
+     "w-interim"
+    ]
+   }
   ],
   "numbers": []
  },
  "agree": [
-  {"t": "Nehru’s press conference gave Jinnah the reason he needed to walk out.", "s": ["w-mission", "w-azad", "r-patel", "r-keer"]},
-  {"t": "The plan depended on trust between Congress and the League, and there was none.", "s": ["w-mission", "p-commons-1946"]}
+  {
+   "t": "Nehru’s press conference gave Jinnah the reason he needed to walk out.",
+   "s": [
+    "w-mission",
+    "w-azad",
+    "r-patel",
+    "r-keer"
+   ]
+  },
+  {
+   "t": "The plan depended on trust between Congress and the League, and there was none.",
+   "s": [
+    "w-mission",
+    "p-commons-1946"
+   ]
+  }
  ],
  "tellings": [
   {
    "q": "Was it a good plan?",
-   "left": {"t": "It was the last plan with one India in it. Provinces would have had real freedom, minorities would have had weight, and nobody would have crossed a border on foot. Azad had asked for something close to this. Communists did not trust it, because the assembly was chosen by a tenth of the people and princes would send their own men. They wanted the British out first, and unity settled by Indians, freely, afterwards.", "s": ["w-mission", "w-azad", "p-cpi-mission"]},
-   "right": {"t": "It was Pakistan by another door. The centre would have held three subjects, with no say over law, land or industry in the provinces. Whole groups of provinces could be run by the League, and Hindus in Assam and western Bengal would have been placed under them. The Mahasabha told the Mission that India was one and indivisible in geography, politics and culture. A country tied together this loosely would have come apart later, and with armies.", "s": ["w-mission", "r-keer", "r-nehru-right", "r-patel"]}
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1946"
+     },
+     {
+      "p": "pc-joshi",
+      "w": "1946"
+     }
+    ],
+    "t": "The Left distrusted the men who brought it. Jayaprakash Narayan said that the Mission had not come to deliver freedom to India, but “to play the mediator between the Congress and the Muslim League”. P. C. Joshi’s Communist Party told the Mission that unity was for Indians to settle, freely, after the British had gone. It objected that a tenth of the people would choose the assembly and that princes would send their own men. Yet it was the last plan with one India in it. Azad, the Congress president, had asked for something close to this, and nobody would have crossed a border on foot.",
+    "s": [
+     "l-jp",
+     "p-cpi-mission",
+     "w-mission",
+     "w-azad"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1946"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "It was Pakistan by another door. The Hindu Mahasabha, with Mookerjee among its leaders, told the Mission that India was one and indivisible in geography, politics and culture. The plan gave the centre three subjects, with no say over law, land or industry in the provinces. Whole groups of provinces could be run by the League, and Hindus in Assam and western Bengal would have been placed under them. H. V. Seshadri says it left the League free to rule every area it had claimed for Pakistan. A country tied together this loosely would have come apart later, and with armies.",
+    "s": [
+     "r-madhok-spm",
+     "r-keer",
+     "r-seshadri",
+     "w-mission"
+    ]
+   }
   },
   {
    "q": "Who killed it?",
-   "left": {"t": "Many hands. The Viceroy had given Jinnah a private guarantee about the interim government, while Congress read the same plan as the end of Pakistan. Congress wanted a strong centre more than it wanted the League. Azad later called Nehru’s statement one of those unfortunate events which changed the course of history. Behind the quarrel stood two leaderships, each unwilling to share the state with the other, and a people who were never asked.", "s": ["w-mission", "w-azad", "p-cpi-mission"]},
-   "right": {"t": "Nehru, by talking. Congress had accepted the plan as it stood. Then, Savarkar’s biographer writes, one unstatesmanly statement gave a handle to Jinnah. R. Jagannathan in Swarajya says Nehru sabotaged the deal, and that Patel covered up for him. Yet the League was never honest about it either. In June Jinnah had written in a private letter that his side could take the groups first and “blow up the topmast” later. He wanted a way out, and Nehru handed him one.", "s": ["r-keer", "r-patel", "w-mission"]}
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "Many hands. E. M. S. Namboodiripad tells it as a quarrel over one clause. The League read the groups of provinces as Pakistan in the making. Congress accepted the plan with a reading of its own, which emptied them. When Nehru declared that nobody could limit the new assembly, this “angered the League leaders”. Azad later called Nehru’s statement one of those unfortunate events which changed the course of history. The Viceroy had also given Jinnah a private guarantee about the interim government. Each leadership was unwilling to share the state with the other, the Left says, and the people were never asked.",
+    "s": [
+     "l-ems",
+     "w-mission",
+     "w-azad"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jaswant-singh",
+      "w": "2009"
+     },
+     {
+      "p": "dhananjay-keer",
+      "w": "1950"
+     }
+    ],
+    "t": "Nehru, by talking, said Jaswant Singh, a founder of the BJP, in his book of 2009. He put the blame on Nehru’s wish for a strong centre, and his party expelled him for it. Savarkar’s biographer, Keer, had said something like it long before: Congress accepted the plan, and then one unstatesmanly statement gave a handle to Jinnah. Yet the League was never honest about the plan either. In June Jinnah had written privately that his side could take the groups first and “blow up the topmast” later. He wanted a way out, and Nehru handed him one.",
+    "s": [
+     "w-jaswant-book",
+     "r-jaswant",
+     "r-keer",
+     "w-mission"
+    ]
+   }
   },
   {
    "q": "Was Nehru right in the end?",
-   "left": {"t": "He was right about democracy and wrong about the moment. A sovereign assembly cannot be tied in advance by a British paper, and Nehru said so. But he said it in the one week when silence would have kept the League inside. The plan’s defenders say a loose union could have grown closer with time. Partition could not be undone. The careless words of one afternoon helped to close that road.", "s": ["p-nehru-1946", "w-mission", "w-azad"]},
-   "right": {"t": "Here the Right is divided. Harbir Singh, writing in Swarajya, says plainly that Nehru was right: a League state inside India, with half the say over the army, would have been worse than one outside it. Jagannathan thinks that Patel, the realist, would have ended in the same place. Others cannot forgive the price. All agree that a strong centre was needed. They differ on whether Partition had to be the cost.", "s": ["r-nehru-right", "r-patel"]}
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1946"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "The Left asks a different question. Jayaprakash Narayan told Congress in July 1946 not to debate the British scheme at all, but to use the new forces in the country to drive the British out. Namboodiripad agrees in his history: workers, peasants and students were on the move, and they “were not affected either by the Congress-League conflicts or the quarrels between the Hindus and Muslims”. On the narrow point, many on this side think Nehru was right about democracy and wrong about the moment. A sovereign assembly cannot be tied in advance by a British paper.",
+    "s": [
+     "l-jp",
+     "l-ems",
+     "p-nehru-1946"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     },
+     {
+      "p": "jaswant-singh",
+      "w": "2009"
+     },
+     {
+      "n": "Harbir Singh, in Swarajya",
+      "w": "2018"
+     }
+    ],
+    "t": "Here the Right is divided. H. V. Seshadri sides with Nehru, whose views, he writes, “were entirely in line with Gandhiji’s reactions”: Gandhi had called the plan worse than Pakistan. Harbir Singh, in Swarajya, says plainly that a League state inside India, with half the say over the army, would have been worse than one outside it. Jaswant Singh thought that Partition was the greater disaster, and spoke of its “fruitlessness”. They differ on whether a strong centre was worth that price. Many on this side cannot forgive the price, whoever was right.",
+    "s": [
+     "r-seshadri",
+     "r-nehru-right",
+     "r-jaswant",
+     "r-patel"
+    ]
+   }
   },
   {
    "q": "What followed?",
-   "left": {"t": "Violence with a date fixed in advance. Once the talks died, politics left the conference room for the street. Communists had asked for all British troops to leave within six months, and for Indians to settle unity among themselves. Instead, leaders waited for the next British statement. The League named a day of action, and Calcutta was already tense. Four days in August would undo what sailors and workers had built together in February.", "s": ["p-cpi-mission", "w-calcutta", "w-navy"]},
-   "right": {"t": "The mask came off. Jinnah said goodbye to constitutional methods, and asked his followers to prepare for direct action. That was a threat against the whole country, made in public, and Congress had no answer ready. Within three weeks Calcutta had seen the worst killing the city had known. After that, the argument for one India at any price lost most of its supporters, Patel among them.", "s": ["w-mission", "w-calcutta", "r-patel"]}
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1946"
+     },
+     {
+      "p": "pc-joshi",
+      "w": "1946"
+     }
+    ],
+    "t": "Violence with a date fixed in advance. Once the talks died, politics left the conference room for the street. The League named a day of action, and Calcutta was already tense. Jayaprakash Narayan had asked Congress to go straight to ordinary Muslims and break the League’s hold on them. P. C. Joshi’s party had asked for all British troops to leave within six months, and for Indians to settle unity among themselves. Neither was tried. Four days in August would undo what sailors and workers had built together in February.",
+    "s": [
+     "l-jp",
+     "p-cpi-mission",
+     "w-calcutta",
+     "w-navy"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "The mask came off. Jinnah said goodbye to constitutional methods. The British and Congress each held a pistol at the League, he told his party, and “we also have a pistol”. H. V. Seshadri repeats those words and goes straight on to Calcutta: “And this was how Jinnah used the pistol.” It was a threat against the whole country, made in public, and Congress had no answer ready. Within three weeks Calcutta had seen the worst killing the city had known. After that, the argument for one India at any price lost most of its supporters, Patel among them.",
+    "s": [
+     "r-seshadri",
+     "w-mission",
+     "w-calcutta",
+     "r-patel"
+    ]
+   }
   }
  ],
  "voices": {
   "left": [
-   {"who": "Communist Party of India", "role": "Memorandum to the Cabinet Mission", "when": "April 1946", "text": "The question of Indian unity is an internal question to be settled by the people themselves. It cannot be made an excuse for the refusal of Britain to transfer power.", "s": ["p-cpi-mission"]}
+   {
+    "who": "Communist Party of India",
+    "role": "Memorandum to the Cabinet Mission",
+    "when": "April 1946",
+    "text": "The question of Indian unity is an internal question to be settled by the people themselves. It cannot be made an excuse for the refusal of Britain to transfer power.",
+    "s": [
+     "p-cpi-mission"
+    ]
+   }
   ],
   "right": [
-   {"who": "Harbir Singh", "role": "Writing in Swarajya", "when": "2018", "text": "If the Muslim League had ensured that an Islamic state would for all practical purposes exist in South Asia, it was better that it was removed from India and exist separately, than for it to shape and control India from within.", "s": ["r-nehru-right"]}
+   {
+    "p": "jaswant-singh",
+    "who": "Jaswant Singh",
+    "role": "Former BJP minister, on his book about Jinnah",
+    "when": "Interview, 2009",
+    "text": "Once the full book is read, [and] the narrative is grasped, then you understand the enormity of the tragedy and the fruitlessness of the partition, certainly to me.",
+    "s": [
+     "r-jaswant"
+    ]
+   }
   ]
  },
  "hard": {
   "left": [
-   {"q": "Was the Left’s own plan any more united?", "a": "No. In January 1946 the Communist Party asked for seventeen sovereign assemblies, each free to stay or go. That was looser than anything the Mission proposed.", "s": ["p-cpi-manifesto"]},
-   {"q": "Can Nehru carry all the blame?", "a": "Azad’s account is popular, but it lets the League off lightly. In a letter of 10 June 1946 he explained that accepting the plan was only a first step, and that nothing could stop the groups from leaving later.", "s": ["w-mission", "w-azad"]}
+   {
+    "q": "Was the Left’s own plan any more united?",
+    "a": "No. In January 1946 the Communist Party asked for seventeen sovereign assemblies, each free to stay or go. That was looser than anything the Mission proposed.",
+    "s": [
+     "p-cpi-manifesto"
+    ]
+   },
+   {
+    "q": "Can Nehru carry all the blame?",
+    "a": "Azad’s account is popular, but it lets the League off lightly. In a letter of 10 June 1946 he explained that accepting the plan was only a first step, and that nothing could stop the groups from leaving later.",
+    "s": [
+     "w-mission",
+     "w-azad"
+    ]
+   }
   ],
   "right": [
-   {"q": "Did wanting a strong centre bring Partition closer?", "a": "Yes, and some on this side say so openly. If a loose India was unacceptable, then separation was the only other road. One cannot reject the plan and also mourn that India was not kept whole.", "s": ["r-nehru-right", "w-mission"]},
-   {"q": "Was undivided India on the Mahasabha’s terms possible?", "a": "Its memorandum offered no share of power that the League’s voters would take. In the elections weeks earlier, Hindu voters had turned the party down as well.", "s": ["r-keer", "w-1946"]}
+   {
+    "q": "Did wanting a strong centre bring Partition closer?",
+    "a": "Yes, and some on this side say so openly. If a loose India was unacceptable, then separation was the only other road. One cannot reject the plan and also mourn that India was not kept whole.",
+    "s": [
+     "r-nehru-right",
+     "w-mission"
+    ]
+   },
+   {
+    "q": "Was undivided India on the Mahasabha’s terms possible?",
+    "a": "Its memorandum offered no share of power that the League’s voters would take. In the elections weeks earlier, Hindu voters had turned the party down as well.",
+    "s": [
+     "r-keer",
+     "w-1946"
+    ]
+   }
   ]
  },
  "outside": [
-  {"who": "Assam", "t": "Assam did not want to be tied to Muslim-majority Bengal. Gandhi told its leaders in December 1946 to stay out of the group if need be: “Assam must not lose its soul.”", "s": ["w-mission"]},
-  {"who": "Muslim League", "t": "Jinnah had accepted a loose India in June. When Congress said it was not bound by the grouping, he said the bargain was broken, and took back his yes.", "s": ["w-mission"]}
+  {
+   "who": "Assam",
+   "t": "Assam did not want to be tied to Muslim-majority Bengal. Gandhi told its leaders in December 1946 to stay out of the group if need be: “Assam must not lose its soul.”",
+   "s": [
+    "w-mission"
+   ]
+  },
+  {
+   "who": "Muslim League",
+   "t": "Jinnah had accepted a loose India in June. When Congress said it was not bound by the grouping, he said the bargain was broken, and took back his yes.",
+   "s": [
+    "w-mission"
+   ]
+  }
  ],
  "disputed": [
-  {"q": "Would the plan have worked?", "t": "Some think a loose union would have held and grown. Others think it would have ended in civil war between armed groups of provinces. Nobody can know.", "s": ["w-mission", "k-lost-dominion", "k-masani"]},
-  {"q": "Did the League ever mean its yes?", "t": "Jinnah’s letter of June 1946 calls it only a first step, which looks like bad faith. Others say that Congress never meant its yes either, since it rejected the grouping at the heart of the plan.", "s": ["w-mission"]}
+  {
+   "q": "Would the plan have worked?",
+   "t": "Some think a loose union would have held and grown. Others think it would have ended in civil war between armed groups of provinces. Nobody can know.",
+   "s": [
+    "w-mission",
+    "k-lost-dominion",
+    "k-masani"
+   ]
+  },
+  {
+   "q": "Did the League ever mean its yes?",
+   "t": "Jinnah’s letter of June 1946 calls it only a first step, which looks like bad faith. Others say that Congress never meant its yes either, since it rejected the grouping at the heart of the plan.",
+   "s": [
+    "w-mission"
+   ]
+  }
  ],
- "people": ["jawaharlal-nehru", "abul-kalam-azad", "muhammad-ali-jinnah", "vallabhbhai-patel", "stafford-cripps", "lord-wavell", "mahatma-gandhi"]
+ "people": [
+  "jawaharlal-nehru",
+  "abul-kalam-azad",
+  "muhammad-ali-jinnah",
+  "vallabhbhai-patel",
+  "stafford-cripps",
+  "lord-wavell",
+  "mahatma-gandhi",
+  "jayaprakash-narayan",
+  "pc-joshi",
+  "e-m-s-namboodiripad",
+  "syama-prasad-mookerjee",
+  "h-v-seshadri",
+  "jaswant-singh"
+ ]
 }

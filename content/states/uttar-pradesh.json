@@ -1,0 +1,90 @@
+{
+ "id": "uttar-pradesh",
+ "lead": {
+  "t": "This province gave Congress its biggest crowds and many of its leaders. It also gave the Muslim League much of its leadership. After 1947 three questions shook it: land, language and Ayodhya.",
+  "s": [
+   "w-up",
+   "w-pant"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Lucknow",
+   "lon": 80.95,
+   "lat": 26.85
+  },
+  {
+   "n": "Ballia",
+   "lon": 84.15,
+   "lat": 25.76
+  },
+  {
+   "n": "Ayodhya",
+   "lon": 82.2,
+   "lat": 26.8
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "19 August 1942",
+    "t": "In Ballia a crowd opens the jail, and Chittu Pandey heads a government of its own. The British are back within days.",
+    "s": [
+     "w-chittu",
+     "w-up"
+    ]
+   },
+   {
+    "d": "1942 – 1945",
+    "t": "Govind Ballabh Pant is held in Ahmednagar Fort with Nehru and the rest of the Congress command.",
+    "s": [
+     "w-pant"
+    ]
+   },
+   {
+    "d": "1 April 1946",
+    "t": "Pant becomes premier after Congress wins the election.",
+    "s": [
+     "w-pant"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "June – July 1948",
+    "t": "Narendra Deva and other socialists give up their seats and leave Congress. He loses the by-election at Faizabad to Raghav Das, a Hindu monk put up by Congress.",
+    "s": [
+     "w-deva",
+     "w-raghav-das"
+    ]
+   },
+   {
+    "d": "22 – 23 December 1949",
+    "t": "At night, idols of Rama and Sita are placed inside the Babri mosque at Ayodhya. The gates are locked, and the case goes to court.",
+    "s": [
+     "w-ayodhya",
+     "w-pant"
+    ]
+   },
+   {
+    "d": "24 January 1950",
+    "t": "The United Provinces take the name Uttar Pradesh.",
+    "s": [
+     "w-up"
+    ]
+   },
+   {
+    "d": "1949 – 1950",
+    "t": "Rampur, Banaras and Tehri Garhwal are merged with the province.",
+    "s": [
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "purushottam-das-tandon",
+  "narendra-deva",
+  "govind-ballabh-pant"
+ ]
+}

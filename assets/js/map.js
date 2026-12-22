@@ -8,6 +8,7 @@ const wide = (text) => text.length * SIZE * 0.5 + 6;
 const overlap = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 
 // whole: the whole region (chapter page). Otherwise a shorter picture that holds every place of the event.
+// A pin with an href becomes a link; its label is then the full name of the place.
 export async function mapFigure(pins, { caption = '', whole = false } = {}) {
   const m = await getJSON('data/map/india.json');
   const spots = [];
@@ -36,11 +37,12 @@ export async function mapFigure(pins, { caption = '', whole = false } = {}) {
       return box.x > view.x + 6 && box.x + w < view.x + view.w - 6 && !taken.some((o) => overlap(box, o));
     });
     if (free) taken.push({ x: free.x, y: free.y, w, h: 22 });
-    return `<circle class="ring" cx="${s.x.toFixed(1)}" cy="${s.y.toFixed(1)}" r="12"/><circle class="pin" cx="${s.x.toFixed(1)}" cy="${s.y.toFixed(1)}" r="6"/>${
+    const dot = `<circle class="ring" cx="${s.x.toFixed(1)}" cy="${s.y.toFixed(1)}" r="12"/><circle class="pin" cx="${s.x.toFixed(1)}" cy="${s.y.toFixed(1)}" r="6"/>${
       free ? `<text x="${free.tx.toFixed(1)}" y="${free.ty.toFixed(1)}" text-anchor="${free.a}">${esc(s.n)}</text>` : ''}`;
+    return s.href ? `<a href="${s.href}" aria-label="${esc(s.label)}">${dot}</a>` : dot;
   }).join('');
-  const names = spots.map((s) => s.n).join(', ');
-  return `<figure class="map"><svg viewBox="${view.x} ${view.y.toFixed(0)} ${view.w} ${view.h.toFixed(0)}" role="img" aria-label="${esc(t('map.label', { places: names }))}">
+  const names = spots.map((s) => s.label || s.n).join(', ');
+  return `<figure class="map"><svg viewBox="${view.x} ${view.y.toFixed(0)} ${view.w} ${view.h.toFixed(0)}" role="${spots.some((s) => s.href) ? 'group' : 'img'}" aria-label="${esc(t('map.label', { places: names }))}">
     <path class="land" d="${m.land}"/><path class="rivers" d="${m.rivers}"/>${marks}</svg>
     <figcaption>${esc(caption || t('map.note'))}</figcaption></figure>`;
 }

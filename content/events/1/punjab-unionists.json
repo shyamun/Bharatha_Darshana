@@ -1,0 +1,343 @@
+{
+ "id": "punjab-unionists",
+ "chapter": 1,
+ "n": 5,
+ "when": "1937 – March 1947",
+ "start": "1947-03-02",
+ "place": "Lahore",
+ "state": "punjab",
+ "touches": [
+  "haryana",
+  "himachal-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Lahore",
+   "lon": 74.34,
+   "lat": 31.55
+  },
+  {
+   "n": "Rohtak",
+   "lon": 76.57,
+   "lat": 28.9
+  },
+  {
+   "n": "Amritsar",
+   "lon": 74.87,
+   "lat": 31.63
+  }
+ ],
+ "title": "The Punjab that was neither League nor Congress",
+ "oneLine": "Muslim, Hindu and Sikh landowners govern Punjab together for ten years. When their government falls, the killing begins.",
+ "care": "The fall of this government opened the way to mass killing. This page is about the politics before it. The violence has its own page in this chapter.",
+ "headline": {
+  "left": "A landlords’ peace that could not last",
+  "right": "The last wall before Pakistan"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad, P. C. Joshi, and Dhanwantri, who was in Punjab in 1947. They had no love for the landlords and less for the governor.",
+  "right": "H. V. Seshadri of the RSS. His history of Partition collects what the Unionist leaders themselves said against dividing Punjab."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "1937",
+    "t": "The Unionist Party of Muslim, Hindu and Sikh landowners wins 98 of 175 seats. Sikandar Hayat Khan becomes premier. In October he makes a pact with Jinnah.",
+    "s": [
+     "w-unionist",
+     "w-1937",
+     "w-sikandar"
+    ]
+   },
+   {
+    "d": "1934 – 1938",
+    "t": "Laws pushed through by Chhotu Ram, the party’s Hindu leader, cut farmers’ debts and give mortgaged land back to them.",
+    "s": [
+     "w-chhotu"
+    ]
+   },
+   {
+    "d": "April 1944",
+    "t": "Jinnah wants the government renamed after the Muslim League. Premier Khizar Tiwana refuses, and later that year the League expels him.",
+    "s": [
+     "w-khizar"
+    ]
+   },
+   {
+    "d": "9 January 1945",
+    "t": "Chhotu Ram dies.",
+    "s": [
+     "w-chhotu"
+    ]
+   },
+   {
+    "d": "Early 1946",
+    "t": "The League wins most of the Muslim seats. Khizar stays premier with the help of Congress and the Akali Dal.",
+    "s": [
+     "w-khizar",
+     "w-1946"
+    ]
+   },
+   {
+    "d": "2 March 1947",
+    "t": "After weeks of League protests Khizar resigns, and the British governor rules alone. Within three days there are riots in Lahore, Amritsar, Multan and Rawalpindi.",
+    "s": [
+     "w-khizar",
+     "w-rawalpindi"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Unionist seats, 1937",
+    "v": "98 of 175",
+    "note": "",
+    "s": [
+     "w-unionist"
+    ]
+   },
+   {
+    "k": "Unionist seats, 1946",
+    "v": "10 to 20",
+    "note": "The sources do not agree",
+    "s": [
+     "l-ems",
+     "w-unionist",
+     "w-1946"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "While the Unionists held together, the Muslim League could not govern Punjab.",
+   "s": [
+    "l-ems",
+    "r-seshadri",
+    "w-khizar"
+   ]
+  },
+  {
+   "t": "The killing in Punjab began in the same week in which this government fell.",
+   "s": [
+    "p-dhanwantri",
+    "w-rawalpindi"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the Unionist Party?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     },
+     {
+      "p": "pc-joshi",
+      "w": "1947"
+     }
+    ],
+    "t": "A party of landowners that suited the rulers. The British had “tried to foster the Unionist Party as a Muslim party independent of the League but loyal to the British”, wrote E. M. S. Namboodiripad. Its peace between Hindus, Muslims and Sikhs was real, but it was a peace among owners. Tenants and farm labourers had no seat at that table. P. C. Joshi thought that Congress had paid dearly for standing beside it. In October 1947 he wrote that Congress had always been weak in Punjab, and had “become weaker still because of the unnatural alliance with the Unionists first and later with the reactionary Akalis”.",
+    "s": [
+     "l-ems",
+     "w-unionist",
+     "p-joshi-punjab"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Living proof that Hindus, Muslims and Sikhs could govern together. H. V. Seshadri quotes Premier Sikandar Hayat Khan, himself a member of the League, in the Punjab assembly in March 1941: “We do not ask for freedom, that there may be Muslim raj here and Hindu raj elsewhere. If that is what Pakistan means, I will have nothing to do with it.” Beside him stood Chhotu Ram, a Hindu Jat, who wrote the laws that freed farmers from the moneylender. The party was loyal to the Raj. On the one question that mattered most, a united Punjab, it stood firm.",
+    "s": [
+     "r-seshadri",
+     "w-chhotu",
+     "w-unionist"
+    ]
+   }
+  },
+  {
+   "q": "Who broke it?",
+   "left": {
+    "by": [
+     {
+      "n": "R. Palme Dutt, British communist",
+      "w": "1947"
+     },
+     {
+      "p": "dhanwantri",
+      "w": "1947"
+     }
+    ],
+    "t": "Its own landlords first, and then a British governor. Younger members of the League took up the daily worries of the villages, “winning mass support among the poorer Moslems”, wrote the British communist R. Palme Dutt in his history India Today. The old party had little to set against them. Dhanwantri tells the last act. Governor Jenkins, he says, asked Khizar to get out of the way in order to raise the hopes of the League and the anger of Sikhs and Hindus. Then he used his special powers “not to prevent and stop riots but to provoke and spread” them.",
+    "s": [
+     "l-dutt",
+     "p-dhanwantri"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Congress did, by talking to Jinnah over its head. When Gandhi decided to meet Jinnah in 1944, Chhotu Ram sent him a long letter, which Seshadri quotes. Such talks, he warned, treated Jinnah as the only man who could speak for Muslims. They “restored the morale of the Muslim Leaguers and demoralised the Muslim allies of the Congress”. Muslims in Punjab who had stood up to the League now stood alone. The League called Khizar a traitor and an unbeliever and held mock funerals outside his house. Mookerjee too had begged Gandhi not to go.",
+    "s": [
+     "r-seshadri",
+     "w-khizar"
+    ]
+   }
+  },
+  {
+   "q": "Could Punjab have stayed whole?",
+   "left": {
+    "by": [
+     {
+      "p": "dhanwantri",
+      "w": "1947"
+     },
+     {
+      "p": "pc-joshi",
+      "w": "1947"
+     }
+    ],
+    "t": "Its people had not given up on each other, said Dhanwantri. While Calcutta, Noakhali and Bihar burned, “the Punjab had no trouble throughout 1946”. Even in the League’s protests of early 1947 he heard the cry that Hindus and Muslims were brothers and the officials their common enemy. Hindus and Sikhs came to those meetings and were glad. What was missing was a party that could join them. Congress was weak, wrote P. C. Joshi, and the League and the Akalis each had armed bands. So a quarrel of leaders, stirred by a governor, became a war of villages.",
+    "s": [
+     "p-dhanwantri",
+     "p-joshi-punjab"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Perhaps, if anyone had listened to its own leaders. Khizar said on 19 April 1947: “It will be ruinous for all communities to split up the Province into bits.” One canal system and one power grid would be torn apart. Seshadri believes that Congress misread the moment. The Muslim leaders of Punjab and Bengal, he writes, “were for long against Partition and only of late had joined the League Camp”. But after the killings around Rawalpindi in March, Hindus and Sikhs no longer trusted any promise of a shared Punjab. They asked for the eastern half as their only safety.",
+    "s": [
+     "r-seshadri",
+     "w-rawalpindi",
+     "r-tara"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "dhanwantri",
+    "who": "Dhanwantri",
+    "role": "Punjab communist and former comrade of Bhagat Singh",
+    "when": "1947",
+    "text": "It was to rouse hopes in the League of being able to form a ministry and rouse the anger of the Akali Sikhs and Hindus at such a prospect.",
+    "s": [
+     "p-dhanwantri"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "h-v-seshadri",
+    "who": "H. V. Seshadri",
+    "role": "RSS writer, later its general secretary, on the Muslim leaders of Punjab and Bengal",
+    "when": "1982",
+    "text": "the Muslim leaders of Punjab and Bengal were for long against Partition and only of late had joined the League Camp",
+    "s": [
+     "r-seshadri"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did the communists help the League in Punjab?",
+    "a": "Yes. During the war the Communist Party held that Muslims had a right to their own homelands. It lent members to the League. One of them, Daniyal Latifi, wrote the Punjab League’s election manifesto, as Organiser likes to recall. The party that later mourned a united Punjab had helped to weaken the one government that stood for it.",
+    "s": [
+     "r-cpi",
+     "p-cpi-manifesto"
+    ]
+   },
+   {
+    "q": "Was it really only a landlords’ party?",
+    "a": "No. Its laws cut old debts and returned mortgaged fields to small farmers. Hindu, Muslim and Sikh villagers all gained. Chhotu Ram was given the name Deenbandhu, friend of the poor, and is still known by it. To call it a landlords’ party tells only half of the story.",
+    "s": [
+     "w-chhotu",
+     "w-1937"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did the Hindu Right stand by the Unionists?",
+    "a": "We found little sign of it. Seshadri quoted them with respect in 1982, thirty-five years after they fell. In April 1947, while Khizar was still pleading for an undivided province, Savarkar was calling for a Hindu and Sikh province in the east of Punjab.",
+    "s": [
+     "r-seshadri",
+     "r-statements"
+    ]
+   },
+   {
+    "q": "Were the armed bands only on one side?",
+    "a": "No. Dhanwantri named the League’s National Guards, and he also named Akali bands and the RSS, which was gaining ground in the towns with money from rich merchants. The killing began in the west in March. By August both halves had their gangs, and the weak paid on both sides.",
+    "s": [
+     "p-dhanwantri",
+     "w-rawalpindi"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Khizar Hayat Tiwana",
+   "t": "“There are Hindu and Sikh Tiwanas who are my relatives,” he told Jinnah. “I go to their weddings and other ceremonies. How can I possibly regard them as coming from another nation?”",
+   "s": [
+    "w-khizar"
+   ]
+  },
+  {
+   "who": "Master Tara Singh and the Akali Dal",
+   "t": "They joined Khizar’s last government to keep the League out. When it fell they asked for Punjab to be divided, so that Sikhs would not come under Pakistan.",
+   "s": [
+    "w-khizar",
+    "r-tara"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many seats did each side win in 1946?",
+   "t": "For the League the sources say 73, 75 or 79 of the Muslim seats. For the Unionists they say 10, 19 or 20 in all.",
+   "s": [
+    "w-unionist",
+    "w-1946",
+    "l-ems"
+   ]
+  },
+  {
+   "q": "Why did Khizar resign?",
+   "t": "Because of the League’s street protests and the news that Britain was leaving, most accounts say. Dhanwantri wrote that the governor had asked him to go.",
+   "s": [
+    "w-khizar",
+    "w-rawalpindi",
+    "p-dhanwantri"
+   ]
+  }
+ ],
+ "people": [
+  "khizar-tiwana",
+  "chhotu-ram",
+  "muhammad-ali-jinnah",
+  "tara-singh",
+  "dhanwantri",
+  "pc-joshi",
+  "e-m-s-namboodiripad",
+  "h-v-seshadri"
+ ]
+}

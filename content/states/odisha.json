@@ -1,0 +1,95 @@
+{
+ "id": "odisha",
+ "lead": {
+  "t": "Orissa was the first province made for a language. In the princely states around it, revolt against the rajas had broken out in 1938. When Patel came to Cuttack in December 1947 to end those states, half the work had been done from below.",
+  "s": [
+   "w-odisha",
+   "w-talcher",
+   "p-menon"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Cuttack",
+   "lon": 85.88,
+   "lat": 20.46
+  },
+  {
+   "n": "Eram",
+   "lon": 86.75,
+   "lat": 21.13
+  },
+  {
+   "n": "Mathili",
+   "lon": 82.2,
+   "lat": 18.55
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "21 August 1942",
+    "t": "Laxman Nayak leads Adivasis to the police station at Mathili. Police fire. He is later convicted over the death of a forest guard.",
+    "s": [
+     "w-laxman",
+     "k-orissa"
+    ]
+   },
+   {
+    "d": "28 September 1942",
+    "t": "At Eram police fire on a crowd of about five thousand. A Congress leader’s count is 35 dead on the spot.",
+    "s": [
+     "k-orissa"
+    ]
+   },
+   {
+    "d": "29 March 1943",
+    "t": "Laxman Nayak is hanged in Berhampur jail.",
+    "s": [
+     "w-laxman"
+    ]
+   },
+   {
+    "d": "23 April 1946",
+    "t": "Harekrushna Mahatab becomes premier.",
+    "s": [
+     "w-mahatab"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "November 1947",
+    "t": "Nilgiri is in revolt against its raja. The government of Orissa takes over the state.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "14 – 15 December 1947",
+    "t": "At Cuttack, Patel and V. P. Menon get the rulers to sign away their states after talks that last all night.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1 January 1948",
+    "t": "Orissa takes over the states that signed.",
+    "s": [
+     "p-menon",
+     "w-odisha"
+    ]
+   },
+   {
+    "d": "9 November 1948",
+    "t": "Mayurbhanj, the largest of them, joins too.",
+    "s": [
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "harekrushna-mahatab"
+ ]
+}

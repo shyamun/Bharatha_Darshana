@@ -1,0 +1,100 @@
+{
+ "id": "punjab",
+ "lead": {
+  "t": "In 1942 Muslim, Hindu and Sikh landowners still ruled Punjab together through one party. Five years later the province was cut in two and almost every family on the wrong side of the line had fled or died.",
+  "s": [
+   "w-unionist",
+   "w-partition"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Amritsar",
+   "lon": 74.87,
+   "lat": 31.63
+  },
+  {
+   "n": "Patiala",
+   "lon": 76.4,
+   "lat": 30.34
+  },
+  {
+   "n": "Jalandhar",
+   "lon": 75.58,
+   "lat": 31.33
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1942",
+    "t": "Khizar Hayat Tiwana becomes premier for the Unionist Party, an alliance of landowners and farmers of all three faiths.",
+    "s": [
+     "w-khizar",
+     "w-unionist"
+    ]
+   },
+   {
+    "d": "February 1946",
+    "t": "The League becomes the largest party. Khizar stays on with the help of Congress and the Akalis.",
+    "s": [
+     "w-khizar",
+     "w-1946"
+    ]
+   },
+   {
+    "d": "2 March 1947",
+    "t": "After weeks of League protests Khizar resigns. Killing begins in Lahore, Amritsar, Multan and Rawalpindi.",
+    "s": [
+     "w-khizar",
+     "w-rawalpindi"
+    ]
+   },
+   {
+    "d": "August 1947",
+    "t": "The province is divided. Millions cross the new border in both directions.",
+    "s": [
+     "w-partition",
+     "w-radcliffe"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "15 August 1947",
+    "t": "Gopi Chand Bhargava becomes premier of East Punjab, with refugees arriving every day.",
+    "s": [
+     "w-bhargava"
+    ]
+   },
+   {
+    "d": "April 1948",
+    "t": "Master Tara Singh of the Akali Dal asks for a Punjabi-speaking state.",
+    "s": [
+     "w-suba"
+    ]
+   },
+   {
+    "d": "15 July 1948",
+    "t": "Eight princely states, led by Patiala, form a union of their own called PEPSU.",
+    "s": [
+     "w-pepsu",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "2 October 1949",
+    "t": "The Sachar Formula divides the province into a Punjabi zone and a Hindi zone for schools. Few are satisfied.",
+    "s": [
+     "w-suba",
+     "w-sachar"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "khizar-tiwana",
+  "tara-singh",
+  "dhanwantri"
+ ]
+}

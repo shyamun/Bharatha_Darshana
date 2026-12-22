@@ -5,7 +5,28 @@
  "when": "August – November 1946",
  "start": "1946-08-16",
  "place": "Calcutta, Noakhali, Bihar",
- "pins": [{"n": "Calcutta", "lon": 88.36, "lat": 22.57}, {"n": "Noakhali", "lon": 91.1, "lat": 22.82}, {"n": "Patna", "lon": 85.14, "lat": 25.6}],
+ "touches": [
+  "west-bengal",
+  "bihar",
+  "tripura"
+ ],
+ "pins": [
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Noakhali",
+   "lon": 91.1,
+   "lat": 22.82
+  },
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.6
+  }
+ ],
  "title": "Calcutta, Noakhali, Bihar",
  "oneLine": "Three months of killing in three places. Hindus and Muslims are both victims, and both are killers.",
  "care": "This page describes communal killing. It names leaders and organisations, never a whole community, and it gives the victims of each place in the same way.",
@@ -14,76 +35,373 @@
   "right": "A ruling party calls its people to action"
  },
  "speakers": {
-  "left": "Communists and trade unionists of Calcutta, and historians who study both communities’ armed groups.",
-  "right": "The Hindu Mahasabha and later nationalist writers, who hold the League ministry of Bengal responsible."
+  "left": "E. M. S. Namboodiripad and Jyoti Basu, communists, and historians who study both communities’ armed groups.",
+  "right": "Mookerjee and Savarkar of the Hindu Mahasabha, and later H. V. Seshadri and M. S. Golwalkar of the RSS, who hold the League responsible."
  },
  "facts": {
   "steps": [
-   {"d": "16 August 1946", "t": "The League calls Direct Action Day for Pakistan. Bengal’s premier, H. S. Suhrawardy, declares a public holiday. After a large rally in Calcutta, killing begins.", "s": ["w-calcutta", "k-calcutta"]},
-   {"d": "16–19 August", "t": "Muslim mobs attack Hindus, and Hindu and Sikh armed groups attack Muslims. The army is called in late. Thousands are dead.", "s": ["k-calcutta", "w-calcutta"]},
-   {"d": "From 10 October", "t": "In Noakhali and Tipperah, in eastern Bengal, Muslim mobs led by Ghulam Sarwar Hussaini kill Hindus, burn homes, abduct women and force thousands to convert. The first troops come on 14 October.", "s": ["w-noakhali"]},
-   {"d": "Late October – early November", "t": "In Bihar, Hindu mobs kill Muslim villagers in the name of revenge for Noakhali.", "s": ["w-bihar"]},
-   {"d": "November", "t": "Nehru goes to Bihar and threatens to bomb the rioters. Gandhi says he will fast to death if it does not stop.", "s": ["w-bihar"]},
-   {"d": "7 November onwards", "t": "Gandhi goes to Noakhali. He walks 116 miles through 47 villages.", "s": ["w-noakhali"]}
+   {
+    "d": "16 August 1946",
+    "t": "The League calls Direct Action Day for Pakistan. Bengal’s premier, H. S. Suhrawardy, declares a public holiday. After a large rally in Calcutta, killing begins.",
+    "s": [
+     "w-calcutta",
+     "k-calcutta"
+    ]
+   },
+   {
+    "d": "16–19 August",
+    "t": "Muslim mobs attack Hindus, and Hindu and Sikh armed groups attack Muslims. The army is called in late. Thousands are dead.",
+    "s": [
+     "k-calcutta",
+     "w-calcutta"
+    ]
+   },
+   {
+    "d": "From 10 October",
+    "t": "In Noakhali and Tipperah, in eastern Bengal, Muslim mobs led by Ghulam Sarwar Hussaini kill Hindus, burn homes, abduct women and force thousands to convert. The first troops come on 14 October.",
+    "s": [
+     "w-noakhali"
+    ]
+   },
+   {
+    "d": "Late October – early November",
+    "t": "In Bihar, Hindu mobs kill Muslim villagers in the name of revenge for Noakhali.",
+    "s": [
+     "w-bihar"
+    ]
+   },
+   {
+    "d": "November",
+    "t": "Nehru goes to Bihar and threatens to bomb the rioters. Gandhi says he will fast to death if it does not stop.",
+    "s": [
+     "w-bihar"
+    ]
+   },
+   {
+    "d": "7 November onwards",
+    "t": "Gandhi goes to Noakhali. He walks 116 miles through 47 villages.",
+    "s": [
+     "w-noakhali"
+    ]
+   }
   ],
   "numbers": [
-   {"k": "Killed in Calcutta", "v": "About 4,000 to 10,000", "note": "Official count about 4,000", "s": ["k-calcutta", "w-calcutta"]},
-   {"k": "Killed in Noakhali and Tipperah", "v": "200–300 to 5,000", "note": "First figure official", "s": ["w-noakhali"]},
-   {"k": "Forced conversions in Tipperah alone", "v": "9,895", "note": "Admitted by the Bengal government; other counts are far higher", "s": ["w-noakhali"]},
-   {"k": "Killed in Bihar", "v": "2,000 to 30,000", "note": "Congress and League figures; the British Parliament was told 5,000", "s": ["w-bihar"]}
+   {
+    "k": "Killed in Calcutta",
+    "v": "About 4,000 to 10,000",
+    "note": "Official count about 4,000",
+    "s": [
+     "k-calcutta",
+     "w-calcutta"
+    ]
+   },
+   {
+    "k": "Killed in Noakhali and Tipperah",
+    "v": "200–300 to 5,000",
+    "note": "First figure official",
+    "s": [
+     "w-noakhali"
+    ]
+   },
+   {
+    "k": "Forced conversions in Tipperah alone",
+    "v": "9,895",
+    "note": "Admitted by the Bengal government; other counts are far higher",
+    "s": [
+     "w-noakhali"
+    ]
+   },
+   {
+    "k": "Killed in Bihar",
+    "v": "2,000 to 30,000",
+    "note": "Congress and League figures; the British Parliament was told 5,000",
+    "s": [
+     "w-bihar"
+    ]
+   }
   ]
  },
  "agree": [
-  {"t": "Bengal’s government failed to protect its people, and the British Governor called the army too late.", "s": ["k-calcutta", "w-calcutta", "r-keer"]},
-  {"t": "These months made Partition seem possible to people who had never wanted it.", "s": ["k-calcutta", "r-patel"]}
+  {
+   "t": "Bengal’s government failed to protect its people, and the British Governor called the army too late.",
+   "s": [
+    "k-calcutta",
+    "w-calcutta",
+    "r-keer"
+   ]
+  },
+  {
+   "t": "These months made Partition seem possible to people who had never wanted it.",
+   "s": [
+    "k-calcutta",
+    "r-patel"
+   ]
+  }
  ],
  "tellings": [
   {
    "q": "Who was responsible for Calcutta?",
-   "left": {"t": "Suhrawardy’s government first of all. He gave a holiday to a tense city and did not stop the killing. But the historian Joya Chatterji shows that Hindu leaders share the guilt. Groups close to the Mahasabha and to Congress, many of their members middle class, were very active in the killing. By 17 August, the worst day, both sides were hunting people down. Most of the city’s Muslims were poor: factory workers, rickshaw pullers, servants. The men who had stirred up the crowds were not.", "s": ["k-calcutta", "w-calcutta"]},
-   "right": {"t": "The Muslim League. Jinnah had said there would be either a divided India or a destroyed India. Its premier in Bengal ran the police, declared the holiday and, by several reports, told the rally that the police would not interfere. When a ruling party calls its followers out for direct action, the state itself has joined one side. Hindus and Sikhs fought back on the second day because nobody else was going to protect them.", "s": ["w-calcutta", "k-calcutta", "r-keer"]}
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     },
+     {
+      "n": "Joya Chatterji, historian",
+      "w": "1994"
+     }
+    ],
+    "t": "Suhrawardy’s government first of all. E. M. S. Namboodiripad did not soften it: “The League organized these riots against the Hindus and the Congress.” The ministry took no action, he wrote, and the British Governor did not move either, while about 5,000 people died. But the historian Joya Chatterji shows that Hindu leaders share the guilt: groups close to the Mahasabha and to Congress were very active in the killing. By 17 August, the worst day, both sides were hunting people down. Most of the city’s Muslims were poor. The men who had stirred up the crowds were not.",
+    "s": [
+     "l-ems",
+     "k-calcutta",
+     "w-calcutta"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1946"
+     }
+    ],
+    "t": "The Muslim League, which ran the government. “The stage for the gruesome Calcutta killing was set by the premier of Bengal,” writes H. V. Seshadri, and that premier, Suhrawardy, also held the police. He declared the holiday and, by several reports, told the rally that the police would not interfere. When a ruling party calls its followers out for direct action, the state itself has joined one side. Mookerjee went about the burning quarters, his follower Balraj Madhok wrote, and raised a volunteer guard. Hindus and Sikhs fought back, this side says, because nobody else was going to protect them.",
+    "s": [
+     "r-seshadri",
+     "r-madhok-spm",
+     "w-calcutta",
+     "k-calcutta"
+    ]
+   }
   },
   {
    "q": "What was Noakhali?",
-   "left": {"t": "An organised attack on a small minority, and communists do not deny it. They ask why it did not spread everywhere. Jyoti Basu recalls ten thousand communist volunteers with sticks who drove back rioters trying to enter Tripura from Noakhali. The peasant unions, he says, stayed watchful against the poison. Where Hindu and Muslim farmers already belonged to one organisation, there was something to stand on. Speeches alone could not give them that.", "s": ["w-noakhali", "l-basu"]},
-   "right": {"t": "A planned attempt to wipe out a Hindu minority. Rajendralal Roychowdhury, the district’s Mahasabha president, was killed at his home. Homes were burned, women were taken, and whole villages were made to change their faith. The Congress president-elect, Kripalani, toured the area and said it had been planned. One paper wrote that nobody went near the place until there was no more to bleed. This side asks that Noakhali be taught by its name.", "s": ["w-noakhali", "r-keer"]}
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1997"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "An organised attack on a small minority, and communists do not deny it. Namboodiripad writes that it was organised to avenge the attacks on Muslims in Calcutta. Jyoti Basu asks why it did not spread everywhere. He recalls ten thousand communist volunteers with sticks who drove back rioters trying to enter Tripura from Noakhali. The peasant unions, he says, “remained ever vigilant” against the poison. Where Hindu and Muslim farmers already belonged to one organisation, there was something to stand on. Speeches alone could not give them that.",
+    "s": [
+     "l-ems",
+     "l-basu",
+     "w-noakhali"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1946"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "A planned attempt to wipe out a Hindu minority. Rajendralal Roychowdhury, the district’s Mahasabha president, was killed at his home. Homes were burned, women were taken, and whole villages were made to change their faith. H. V. Seshadri quotes Muriel Lester, an English friend of Gandhi, who wrote from a relief centre that it was “not a spontaneous rising of the villagers”. Kripalani, the Congress president-elect, also said that it had been planned. Mookerjee was among the first to reach the villages, this side says. It asks that Noakhali be taught by its name.",
+    "s": [
+     "r-seshadri",
+     "w-noakhali",
+     "r-keer"
+    ]
+   }
   },
   {
    "q": "And Bihar?",
-   "left": {"t": "Bihar proves that no community owns innocence. There, Hindu mobs killed thousands of Muslims, in a province under a Congress ministry. The League blamed the governor and Congress for it. Nehru was so shaken that he spoke of bombing the rioters. Whoever remembers Noakhali and forgets Bihar, or the other way round, is not mourning the dead. That person is counting them for use.", "s": ["w-bihar", "w-noakhali"]},
-   "right": {"t": "Bihar was wrong, and nationalist writers seldom defend it. Savarkar’s biographer says he is not out to justify the attacks. But he asks why Delhi moved so differently. For Noakhali there were statements. For Bihar there were threats of bombs and a fast to death, in days. A state that is slow when Hindus are killed and quick when Hindus kill, he argues, teaches people to stop trusting it.", "s": ["r-keer", "w-bihar"]}
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "Revenge, says Namboodiripad in plain words. The attack on Bihar’s Muslims “was organized to avenge the attack on the Hindu minority in Noakhali”, just as Noakhali had been revenge for Calcutta. Hindu mobs killed thousands of Muslims, in a province under a Congress ministry. Nehru was so shaken that he spoke of bombing the rioters. For the Left, Bihar proves that no community owns innocence. Whoever remembers Noakhali and forgets Bihar, or the other way round, is not mourning the dead. That person is counting them for use.",
+    "s": [
+     "l-ems",
+     "w-bihar",
+     "w-noakhali"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "dhananjay-keer",
+      "w": "1950"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Savarkar’s biographer, Dhananjay Keer, wrote that he was not out to justify the attacks. But he asked why Delhi moved so differently. For Noakhali there were statements. For Bihar there were threats of bombs and a fast to death, in days. H. V. Seshadri makes the same contrast. In Bihar, he says, leaders rushed in, the police fired on the rioters, and Hindus gave money to bring Muslims home. A state that is slow when Hindus are killed and quick when Hindus kill, they argue, teaches people to stop trusting it. Savarkar himself went much further, as the hard questions below show.",
+    "s": [
+     "r-keer",
+     "r-seshadri",
+     "w-bihar"
+    ]
+   }
   },
   {
    "q": "What did these months change?",
-   "left": {"t": "They broke the unity of February. Yet it did not vanish everywhere. Communist-led tram workers in Calcutta, Hindu and Muslim together, kept the peace in their own ranks. That winter sharecroppers of both faiths rose side by side in the same Bengal. The killing was not the voice of the people. It was the voice of those who feared what the people might do if they stayed together.", "s": ["l-basu", "w-tebhaga"]},
-   "right": {"t": "They ended the dream of living under the League. Bengal’s Hindus had seen what a League ministry meant in Calcutta and in Noakhali. From then on Mookerjee asked for a homeland for them in the west of Bengal, whatever happened to the rest. In Delhi, Patel and others began to think that a division would cost less than a union of this kind. Fear had done what argument could not.", "s": ["w-homeland", "r-bengal", "r-patel"]}
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1997"
+     }
+    ],
+    "t": "They broke the unity of February. Yet it did not vanish everywhere. Communist-led tram workers in Calcutta, Hindu and Muslim together, “played a constructive role in combating the communal fury”, Jyoti Basu remembered. The killing dampened such politics for a time, he wrote, but could not stop it: that winter sharecroppers of both faiths rose side by side in the same Bengal. The killing was not the voice of the people, the Left says. It was the voice of those who feared what the people might do if they stayed together.",
+    "s": [
+     "l-basu",
+     "w-tebhaga"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1947"
+     }
+    ],
+    "t": "M. S. Golwalkar, the RSS chief, wrote later that the bloodshed “had unnerved our leaders and made them succumb to bartering away the unity of our motherland”. Bengal’s Hindus had seen what a League ministry meant. From then on Mookerjee asked for a homeland for them in the west of Bengal, whatever happened to the rest. “Why must we hide our head ostrich-like and ignore present realities?” he asked in March 1947. In Delhi, Patel and others began to think that a division would cost less than a union of this kind. Fear had done what argument could not.",
+    "s": [
+     "r-golwalkar",
+     "r-madhok-spm",
+     "w-homeland",
+     "r-patel"
+    ]
+   }
   }
  ],
  "voices": {
   "left": [
-   {"who": "Jyoti Basu", "role": "Communist leader, looking back", "when": "1997", "text": "While in Calcutta the communist-led Tramway Workers’ Union played a constructive role in combating the communal fury, the Kisan Sabhas remained ever vigilant in checking the spread of communal virus.", "s": ["l-basu"]}
+   {
+    "p": "e-m-s-namboodiripad",
+    "who": "E. M. S. Namboodiripad",
+    "role": "Communist leader, in his history of the freedom struggle",
+    "when": "1977",
+    "text": "As it was found that the ministers and the Governor who were responsible for putting down the riots were not acting in that way, the Hindus and the Sikhs also started resorting to violence.",
+    "s": [
+     "l-ems"
+    ]
+   }
   ],
   "right": [
-   {"who": "Dhananjay Keer", "role": "Savarkar’s biographer, on Noakhali", "when": "1950", "text": "The Congress leaders in power proved utterly unequal to the task… British imperialism had physically disarmed the Hindus, Gandhism had enfeebled them mentally, and the curfew Raj had done the rest for them.", "s": ["r-keer"]}
+   {
+    "p": "dhananjay-keer",
+    "who": "Dhananjay Keer",
+    "role": "Savarkar’s biographer, on Noakhali",
+    "when": "1950",
+    "text": "The Congress leaders in power proved utterly unequal to the task… British imperialism had physically disarmed the Hindus, Gandhism had enfeebled them mentally, and the curfew Raj had done the rest for them.",
+    "s": [
+     "r-keer"
+    ]
+   }
   ]
  },
  "hard": {
   "left": [
-   {"q": "Does “both sides” hide something?", "a": "It can. In Calcutta one party held the government and the police. In Noakhali the victims were almost all Hindus. Saying only that the poor killed the poor leaves out who gave the call.", "s": ["w-calcutta", "w-noakhali"]},
-   {"q": "Had the Left helped the League’s standing?", "a": "Yes, its critics say. It had treated the League as a party of freedom since 1942 and accepted the core of the Pakistan demand. In August 1946 it had little power to stop what followed.", "s": ["p-cpi-pakistan", "r-cpi"]}
+   {
+    "q": "Does “both sides” hide something?",
+    "a": "It can. In Calcutta one party held the government and the police. In Noakhali the victims were almost all Hindus. Saying only that the poor killed the poor leaves out who gave the call.",
+    "s": [
+     "w-calcutta",
+     "w-noakhali"
+    ]
+   },
+   {
+    "q": "Had the Left helped the League’s standing?",
+    "a": "Yes, its critics say. It had treated the League as a party of freedom since 1942 and accepted the core of the Pakistan demand. In August 1946 it had little power to stop what followed.",
+    "s": [
+     "p-cpi-pakistan",
+     "r-cpi"
+    ]
+   }
   ],
   "right": [
-   {"q": "Who were most of the dead in Calcutta?", "a": "Probably Muslims, most of them poor. No count proves it, but several historians think so. The story of an attack by one side alone does not fit the evidence of 17 August.", "s": ["k-calcutta", "w-calcutta"]},
-   {"q": "Is Bihar told with the same detail as Noakhali?", "a": "Seldom. More people were killed in Bihar than in Noakhali by almost every count, and there the victims were Muslims. An honest account gives both the same space.", "s": ["w-bihar", "w-noakhali"]}
+   {
+    "q": "Who were most of the dead in Calcutta?",
+    "a": "Probably Muslims, most of them poor. No count proves it, but several historians think so. The story of an attack by one side alone does not fit the evidence of 17 August.",
+    "s": [
+     "k-calcutta",
+     "w-calcutta"
+    ]
+   },
+   {
+    "q": "What did Savarkar say about Bihar?",
+    "a": "In June 1947 he congratulated its Hindus on the “Pan-Hindu patriotism and valour” with which they had met and “forestalled” attacks. He told them to brush aside Gandhi’s appeal to shelter homeless Muslims. Almost every count puts the dead of Bihar above those of Noakhali.",
+    "s": [
+     "r-statements",
+     "w-bihar",
+     "w-noakhali"
+    ]
+   }
   ]
  },
  "outside": [
-  {"who": "Gandhi in Noakhali", "t": "He was 77. He walked barefoot from village to village, held prayer meetings and tried to win the trust of local Muslim leaders. Mistrust remained, and some attacks went on even while he was there.", "s": ["w-noakhali"]},
-  {"who": "The Muslim League’s view", "t": "Jinnah had called for peaceful demonstrations. League supporters said Congress was behind the violence, to weaken the League’s government in Bengal. He gave the highest figure for Bihar, 30,000.", "s": ["k-calcutta", "w-calcutta", "w-bihar"]}
+  {
+   "who": "Gandhi in Noakhali",
+   "t": "He was 77. He walked barefoot from village to village, held prayer meetings and tried to win the trust of local Muslim leaders. Mistrust remained, and some attacks went on even while he was there.",
+   "s": [
+    "w-noakhali"
+   ]
+  },
+  {
+   "who": "The Muslim League’s view",
+   "t": "Jinnah had called for peaceful demonstrations. League supporters said Congress was behind the violence, to weaken the League’s government in Bengal. He gave the highest figure for Bihar, 30,000.",
+   "s": [
+    "k-calcutta",
+    "w-calcutta",
+    "w-bihar"
+   ]
+  }
  ],
  "disputed": [
-  {"q": "What did Suhrawardy say at the rally?", "t": "Several people reported that he said the police and army would not interfere. No transcript exists, and he denied planning any violence.", "s": ["w-calcutta"]},
-  {"q": "How many were killed?", "t": "Every number on this page is an estimate, and each party gave its own. We print the range and say whose figure it is.", "s": ["k-calcutta", "w-noakhali", "w-bihar"]}
+  {
+   "q": "What did Suhrawardy say at the rally?",
+   "t": "Several people reported that he said the police and army would not interfere. No transcript exists, and he denied planning any violence.",
+   "s": [
+    "w-calcutta"
+   ]
+  },
+  {
+   "q": "How many were killed?",
+   "t": "Every number on this page is an estimate, and each party gave its own. We print the range and say whose figure it is.",
+   "s": [
+    "k-calcutta",
+    "w-noakhali",
+    "w-bihar"
+   ]
+  }
  ],
- "people": ["hs-suhrawardy", "muhammad-ali-jinnah", "mahatma-gandhi", "jawaharlal-nehru", "syama-prasad-mookerjee", "n-c-chatterjee"]
+ "people": [
+  "hs-suhrawardy",
+  "muhammad-ali-jinnah",
+  "mahatma-gandhi",
+  "jawaharlal-nehru",
+  "syama-prasad-mookerjee",
+  "n-c-chatterjee",
+  "e-m-s-namboodiripad",
+  "jyoti-basu",
+  "h-v-seshadri",
+  "m-s-golwalkar",
+  "vinayak-damodar-savarkar",
+  "dhananjay-keer"
+ ]
 }

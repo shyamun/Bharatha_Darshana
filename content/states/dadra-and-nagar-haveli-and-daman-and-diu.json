@@ -1,0 +1,56 @@
+{
+ "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+ "lead": {
+  "t": "British rule never reached these places. Lisbon ruled them before 1947 and kept them after it. Dadra and Nagar Haveli broke away in 1954, and Daman and Diu came to India with Goa in 1961.",
+  "s": [
+   "w-dnh",
+   "w-daman"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Daman",
+   "lon": 72.85,
+   "lat": 20.4
+  },
+  {
+   "n": "Diu",
+   "lon": 70.98,
+   "lat": 20.71
+  },
+  {
+   "n": "Silvassa",
+   "lon": 73.0,
+   "lat": 20.27
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1942 – 1947",
+    "t": "Governors sent from Portugal rule all four places, as they have for centuries.",
+    "s": [
+     "w-daman",
+     "w-dnh"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "January 1948",
+    "t": "Nehru raises the future of Goa and the other Portuguese lands with Lisbon’s consul. Portugal will not talk about leaving.",
+    "s": [
+     "w-goa-movement"
+    ]
+   },
+   {
+    "d": "1947 – 1950",
+    "t": "Movements to join India grow, but nothing changes on the ground. This story continues in Chapter 3.",
+    "s": [
+     "w-dnh"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

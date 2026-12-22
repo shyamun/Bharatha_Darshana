@@ -11,16 +11,19 @@ Last updated: 22 December 2026.
 3. The **Left / Right switch first** in the top bar, and the theme and device settings right beside it.
 4. **Laptop and Android layouts, and an automatic one.**
 5. One chapter at a time: the owner approves a chapter, then gives directions for the next.
+6. **Names behind every answer.** Each Left and Right answer says which prominent leader or writer held that view. If a leader can be found for both sides, both are named.
+7. **The Centre and the states.** Every state has a page, and prominent stories get the full treatment from both sides. The owner will say later which states need more.
 
 ## 2. Where things stand
 
-Chapter 1 (1942–1947) is written and waits for the owner's approval. The engine is complete for reading: switch, three themes, three layouts, five text sizes, sources, people, listen, share, print, offline.
+Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth. The engine is complete for reading: switch, three themes, three layouts, five text sizes, sources, people, states, listen, share, print, offline.
 
 ## 3. Questions for the owner
 
 - **Languages.** Only English exists. Hindi, Kannada and others are possible. Which ones, and now or after more chapters?
 - **Reports.** "Report a problem" opens a GitHub form, which needs a GitHub account. The older project Itihāsa sends reports to an email inbox instead. Should this site use the same inbox?
-- **Length.** Is the depth of Chapter 1 right for the chapters to come?
+- **States.** Which states should get more full stories?
+- **Look.** The owner finds the design "somewhat unsatisfying" and wants to come back to it later. What should change: colours, letters, the home page, or the way a page is laid out?
 
 ## 4. To do
 
@@ -40,13 +43,14 @@ Chapter 1 (1942–1947) is written and waits for the owner's approval. The engin
 | 11 | 2014–2019 | Modi's first term |
 | 12 | 2019–2026 | Modi's second and third terms |
 
-From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 7 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
 
 ### Chapter 1
 
 - A historian from each side should read it.
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- Eight people have no picture yet: Cripps, Tara Singh, Suhrawardy, Fazlul Huq, Khizar Tiwana, P. C. Joshi, Moonje and N. C. Chatterjee. Use only pictures with a clear free licence.
+- About half of the people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### Features that can come later
 
@@ -58,5 +62,4 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 ### Small things in the code
 
-- The links "Chapter 1" in the menu and in the phone's bottom bar are fixed (`MENU` in `assets/js/main.js`). With a second chapter they should open the chapter that was read last.
-- The heading "The twelve events" (`ch.events` in `content/i18n/en.json`), "the five years" and "Three tests of these years" are written for Chapter 1. Move them into the chapter file when Chapter 2 needs its own.
+- "Chapters" in the menu opens the home page. It could remember the chapter that was read last.

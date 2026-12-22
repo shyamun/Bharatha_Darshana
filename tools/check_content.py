@@ -3,13 +3,16 @@
 
     python3 tools/check_content.py
 
-It fails (exit code 1) when a file is broken, a source or link is missing, or
-when the Left and the Right are not treated equally. Warnings do not fail.
+It fails (exit code 1) when a file is broken, a source or link is missing, an
+answer does not say who holds that view, or the Left and the Right are not
+treated equally. Warnings do not fail.
 """
 import json
 import re
 import sys
 from pathlib import Path
+
+import make_lists
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -17,7 +20,8 @@ SIDES = ("left", "right")
 MAX_GAP = 0.15        # the two sides may differ by at most 15% in total words
 MAX_ROW_GAP = 0.35    # and by at most 35% in any single question
 MIN_ROW, MAX_ROW = 45, 110
-TELLINGS = 4
+TELLINGS = 4          # questions on a page about the Centre
+STATE_TELLINGS = 3    # a story from a state may have three
 
 errors, warnings = [], []
 
@@ -51,7 +55,10 @@ def gap(a, b):
 sources = (load(CONTENT / "sources.json") or {}).get("sources", {})
 people = (load(CONTENT / "people.json") or {}).get("people", {})
 index = load(CONTENT / "index.json") or {}
+places = load(CONTENT / "states.json") or {}
+states = places.get("states", {})
 used = set()
+speaking = {}         # person -> how many answers name them
 
 
 def check_sources(where, ids, need=True):
@@ -82,6 +89,22 @@ def check_block(where, block, keys=("t",), need=True):
     check_sources(where, block.get("s"), need)
 
 
+def check_by(where, by, side):
+    """Every answer names the leaders or writers who hold that view, and when they said it."""
+    if not by:
+        err(where, "say who holds this view (by)")
+    for b in by or []:
+        if ("p" in b) == ("n" in b):
+            err(where, "a speaker needs either p (a person) or n (a name without a page)")
+        if "p" in b and b["p"] not in people:
+            err(where, f"unknown person '{b['p']}'")
+        if "p" in b:
+            speaking.setdefault(b["p"], {"left": 0, "right": 0})[side] += 1
+        check_text(f"{where}.by", b.get("w"))
+        if "n" in b:
+            check_text(f"{where}.by", b["n"])
+
+
 def check_pair(where, left, right, max_gap):
     lw, rw = words(left), words(right)
     if gap(lw, rw) > max_gap:
@@ -89,11 +112,16 @@ def check_pair(where, left, right, max_gap):
     return lw, rw
 
 
-def check_event(path, chapter):
+def check_event(path, chapter, local=False):
     ev = load(path)
     if ev is None:
         return None
     w = ev.get("id", path.stem)
+    if local != bool(ev.get("state")):
+        err(w, "a story from a state needs 'state', an event at the Centre must not have it")
+    for sid in [ev.get("state")] * local + ev.get("touches", []):
+        if sid not in states:
+            err(w, f"unknown state '{sid}'")
     if ev.get("id") != path.stem:
         err(w, f"id does not match the file name {path.stem}")
     if ev.get("chapter") != chapter:
@@ -117,13 +145,15 @@ def check_event(path, chapter):
         check_text(f"{w}.speakers.{s}", ev["speakers"].get(s))
     check_pair(f"{w}.speakers", ev["speakers"]["left"], ev["speakers"]["right"], 0.5)
 
-    if len(ev["tellings"]) != TELLINGS:
-        err(w, f"needs {TELLINGS} questions, has {len(ev['tellings'])}")
+    enough = (STATE_TELLINGS, TELLINGS) if local else (TELLINGS,)
+    if len(ev["tellings"]) not in enough:
+        err(w, f"needs {' or '.join(map(str, enough))} questions, has {len(ev['tellings'])}")
     for i, row in enumerate(ev["tellings"]):
         at = f"{w}.tellings[{i}]"
         check_text(f"{at}.q", row.get("q"))
         for s in SIDES:
             check_block(f"{at}.{s}", row[s])
+            check_by(f"{at}.{s}", row[s].get("by"), s)
             n = words(row[s]["t"])
             total[s] += n
             cites[s] += len(row[s].get("s", []))
@@ -138,6 +168,8 @@ def check_event(path, chapter):
         for s in SIDES:
             for i, item in enumerate(ev[group][s]):
                 check_block(f"{w}.{group}.{s}[{i}]", item, keys)
+                if "p" in item and item["p"] not in people:
+                    err(f"{w}.{group}.{s}[{i}]", f"unknown person '{item['p']}'")
     lh = sum(words(h["a"]) for h in ev["hard"]["left"])
     rh = sum(words(h["a"]) for h in ev["hard"]["right"])
     if gap(lh, rh) > 0.3:
@@ -193,17 +225,26 @@ def check_chapter(meta):
             if c.get("v") == "none":
                 warn(f"{w}.stands.{r['who']}", "one cell is not checked yet")
 
-    rows = []
+    for k in ("cast", "later"):
+        for pid in ch.get(k, []):
+            if pid not in people:
+                err(f"{w}.{k}", f"unknown person '{pid}'")
+    for pid in set(ch["cast"]) & set(ch["later"]):
+        err(w, f"{pid} is in both cast and later")
+
     files = {p.stem for p in (CONTENT / "events" / str(n)).glob("*.json")}
-    listed = ch.get("events", [])
+    listed = ch["events"] + ch["states"]
     for missing in files - set(listed):
         err(w, f"event file {missing} is not listed in the chapter")
-    for eid in listed:
-        rows.append(check_event(CONTENT / "events" / str(n) / f"{eid}.json", n))
-    rows = [r for r in rows if r]
-    for pos, r in enumerate(rows, 1):
-        if r["n"] != pos:
-            err(r["id"], f"n is {r['n']}, but it is event {pos} in the chapter")
+    if len(set(listed)) != len(listed):
+        err(w, "an event is listed twice")
+    rows = []
+    for group in ("events", "states"):
+        for pos, eid in enumerate(ch[group], 1):
+            r = check_event(CONTENT / "events" / str(n) / f"{eid}.json", n, group == "states")
+            if r and r["n"] != pos:
+                err(r["id"], f"n is {r['n']}, but it is number {pos} in its list")
+            rows += [r] if r else []
     print(f"\nChapter {n}: {meta['title']}")
     print(f"  {'event':28} {'left':>5} {'right':>5}  {'gap':>4}   sources   hard questions")
     print(f"  {'(chapter page)':28} {lw:5} {rw:5}  {gap(lw, rw):4.0%}")
@@ -217,6 +258,34 @@ for meta in index.get("chapters", []):
     if meta.get("ready"):
         check_chapter(meta)
 
+listed = [sid for r in places.get("regions", []) for sid in r["states"]]
+if sorted(listed) != sorted(states):
+    err("states.json", f"every state belongs to exactly one region: {set(listed) ^ set(states)}")
+for sid, st in states.items():
+    w = f"state {sid}"
+    for k in ("name", "code", "was", "since"):
+        check_text(f"{w}.{k}", st.get(k))
+    if st.get("kind") not in ("state", "ut"):
+        err(w, "kind must be state or ut")
+    page = load(CONTENT / "states" / f"{sid}.json")
+    if page is None:
+        continue
+    if page.get("id") != sid or not page.get("pins"):
+        err(w, "needs its own id and at least one pin")
+    check_block(f"{w}.lead", page.get("lead", {}))
+    for pid in page.get("people", []):
+        if pid not in people:
+            err(w, f"unknown person '{pid}'")
+    for meta in index.get("chapters", []):
+        facts = page["chapters"].get(str(meta["n"]))
+        if meta.get("ready") and not facts:
+            err(w, f"says nothing about chapter {meta['n']}")
+        for i, x in enumerate(facts or []):
+            check_block(f"{w}.{meta['n']}[{i}]", x, ("d", "t"))
+for p in (CONTENT / "states").glob("*.json"):
+    if p.stem not in states:
+        err(f"state {p.stem}", "is not listed in states.json")
+
 wall = index.get("wall", {})
 wall_event = load(CONTENT / "events" / f"{wall.get('event')}.json") or {}
 for s in SIDES:
@@ -229,8 +298,10 @@ for pid, p in people.items():
         check_text(f"{w}.{k}", p.get(k))
     check_block(f"{w}.bio", p.get("bio", {}))
     for s in SIDES:
-        check_block(f"{w}.{s}", p.get(s, {}))
-    check_pair(w, p["left"]["t"], p["right"]["t"], 0.35)
+        if s in p:
+            check_block(f"{w}.{s}", p[s])
+    if all(s in p for s in SIDES):
+        check_pair(w, p["left"]["t"], p["right"]["t"], 0.35)
     img = p.get("img")
     if img:
         if not (ROOT / img["src"]).exists():
@@ -238,6 +309,13 @@ for pid, p in people.items():
         for k in ("credit", "license", "url"):
             if not img.get(k):
                 err(w, f"picture has no {k}")
+
+try:
+    fresh = make_lists.build_list()
+    if (CONTENT / "list.json").read_text(encoding="utf-8") != fresh:
+        err("list.json", "is old. Run python3 tools/make_lists.py")
+except (KeyError, FileNotFoundError) as e:
+    err("list.json", f"cannot be made: {e!r}")
 
 KINDS = {"fact", "primary", "study", "left", "right"}
 for sid, s in sources.items():
@@ -250,7 +328,8 @@ for sid, s in sources.items():
 for sid in sorted(set(sources) - used):
     warn(f"source {sid}", "listed but never used")
 
-print(f"\n{len(sources)} sources, {len(people)} people")
+print(f"\n{len(sources)} sources, {len(people)} people, {len(states)} states and territories")
+print("Most quoted:", ", ".join(f"{people[p]['name']} {sum(c.values())}" for p, c in sorted(speaking.items(), key=lambda x: -sum(x[1].values()))[:12] if p in people))
 for x in warnings:
     print("warning:", x)
 for x in errors:

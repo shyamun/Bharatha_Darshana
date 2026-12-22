@@ -1,0 +1,474 @@
+{
+ "regions": [
+  {
+   "id": "north",
+   "name": "North",
+   "states": [
+    "jammu-and-kashmir",
+    "ladakh",
+    "himachal-pradesh",
+    "punjab",
+    "chandigarh",
+    "haryana",
+    "delhi",
+    "uttarakhand",
+    "uttar-pradesh",
+    "rajasthan"
+   ]
+  },
+  {
+   "id": "west",
+   "name": "West",
+   "states": [
+    "gujarat",
+    "dadra-and-nagar-haveli-and-daman-and-diu",
+    "maharashtra",
+    "goa"
+   ]
+  },
+  {
+   "id": "central",
+   "name": "Centre of the map",
+   "states": [
+    "madhya-pradesh",
+    "chhattisgarh"
+   ]
+  },
+  {
+   "id": "south",
+   "name": "South",
+   "states": [
+    "telangana",
+    "andhra-pradesh",
+    "karnataka",
+    "kerala",
+    "tamil-nadu",
+    "puducherry",
+    "lakshadweep"
+   ]
+  },
+  {
+   "id": "east",
+   "name": "East",
+   "states": [
+    "bihar",
+    "jharkhand",
+    "odisha",
+    "west-bengal",
+    "andaman-and-nicobar-islands"
+   ]
+  },
+  {
+   "id": "north-east",
+   "name": "North-East",
+   "states": [
+    "assam",
+    "arunachal-pradesh",
+    "meghalaya",
+    "manipur",
+    "mizoram",
+    "nagaland",
+    "sikkim",
+    "tripura"
+   ]
+  }
+ ],
+ "states": {
+  "jammu-and-kashmir": {
+   "name": "Jammu and Kashmir",
+   "code": "JK",
+   "kind": "ut",
+   "since": "A union territory since 31 October 2019",
+   "was": "A princely state under Maharaja Hari Singh",
+   "pin": {
+    "lon": 74.8,
+    "lat": 34.1
+   }
+  },
+  "ladakh": {
+   "name": "Ladakh",
+   "code": "LA",
+   "kind": "ut",
+   "since": "A union territory since 31 October 2019",
+   "was": "A mountain district of Jammu and Kashmir",
+   "pin": {
+    "lon": 77.58,
+    "lat": 34.16
+   }
+  },
+  "himachal-pradesh": {
+   "name": "Himachal Pradesh",
+   "code": "HP",
+   "kind": "state",
+   "since": "A state since 25 January 1971",
+   "was": "About thirty small hill states, and the hills of Punjab",
+   "pin": {
+    "lon": 77.1,
+    "lat": 31.7
+   }
+  },
+  "punjab": {
+   "name": "Punjab",
+   "code": "PB",
+   "kind": "state",
+   "since": "A state within its present borders since 1 November 1966",
+   "was": "Undivided Punjab, a province of British India, with Sikh and other princely states",
+   "pin": {
+    "lon": 74.87,
+    "lat": 31.63
+   }
+  },
+  "chandigarh": {
+   "name": "Chandigarh",
+   "code": "CH",
+   "kind": "ut",
+   "since": "A union territory since 1 November 1966",
+   "was": "Villages and farms below the Shivalik hills",
+   "pin": {
+    "lon": 76.78,
+    "lat": 30.73
+   }
+  },
+  "haryana": {
+   "name": "Haryana",
+   "code": "HR",
+   "kind": "state",
+   "since": "A state since 1 November 1966",
+   "was": "The south-eastern districts of Punjab",
+   "pin": {
+    "lon": 76.6,
+    "lat": 28.9
+   }
+  },
+  "delhi": {
+   "name": "Delhi",
+   "code": "DL",
+   "kind": "ut",
+   "since": "The National Capital Territory. The seat of government through all these years",
+   "was": "The capital of British India, a small province ruled by a chief commissioner",
+   "pin": {
+    "lon": 77.2,
+    "lat": 28.6
+   }
+  },
+  "uttarakhand": {
+   "name": "Uttarakhand",
+   "code": "UK",
+   "kind": "state",
+   "since": "A state since 9 November 2000",
+   "was": "The hills of the United Provinces, and the kingdom of Tehri Garhwal",
+   "pin": {
+    "lon": 79.0,
+    "lat": 30.3
+   }
+  },
+  "uttar-pradesh": {
+   "name": "Uttar Pradesh",
+   "code": "UP",
+   "kind": "state",
+   "since": "A state since 26 January 1950, under a name two days older",
+   "was": "The United Provinces, the most crowded province of British India",
+   "pin": {
+    "lon": 80.95,
+    "lat": 26.85
+   }
+  },
+  "rajasthan": {
+   "name": "Rajasthan",
+   "code": "RJ",
+   "kind": "state",
+   "since": "A state since 30 March 1949",
+   "was": "About twenty princely states, called Rajputana, around British Ajmer",
+   "pin": {
+    "lon": 74.6,
+    "lat": 26.5
+   }
+  },
+  "gujarat": {
+   "name": "Gujarat",
+   "code": "GJ",
+   "kind": "state",
+   "since": "A state since 1 May 1960",
+   "was": "Five districts of Bombay Province and hundreds of princely states",
+   "pin": {
+    "lon": 71.2,
+    "lat": 22.3
+   }
+  },
+  "dadra-and-nagar-haveli-and-daman-and-diu": {
+   "name": "Dadra and Nagar Haveli and Daman and Diu",
+   "code": "DN",
+   "kind": "ut",
+   "since": "One union territory since 26 January 2020",
+   "was": "Small pieces of Portuguese India",
+   "pin": {
+    "lon": 72.85,
+    "lat": 20.4
+   }
+  },
+  "maharashtra": {
+   "name": "Maharashtra",
+   "code": "MH",
+   "kind": "state",
+   "since": "A state since 1 May 1960",
+   "was": "Marathi-speaking lands under Bombay, the Central Provinces and the Nizam of Hyderabad",
+   "pin": {
+    "lon": 74.5,
+    "lat": 18.9
+   }
+  },
+  "goa": {
+   "name": "Goa",
+   "code": "GA",
+   "kind": "state",
+   "since": "A state since 30 May 1987",
+   "was": "The capital of Portuguese India",
+   "pin": {
+    "lon": 73.95,
+    "lat": 15.4
+   }
+  },
+  "madhya-pradesh": {
+   "name": "Madhya Pradesh",
+   "code": "MP",
+   "kind": "state",
+   "since": "A state within these borders since 1 November 1956, less Chhattisgarh since 2000",
+   "was": "The Central Provinces, Bhopal, Gwalior, Indore, Rewa and dozens of smaller states",
+   "pin": {
+    "lon": 77.4,
+    "lat": 23.26
+   }
+  },
+  "chhattisgarh": {
+   "name": "Chhattisgarh",
+   "code": "CG",
+   "kind": "state",
+   "since": "A state since 1 November 2000",
+   "was": "The eastern end of the Central Provinces, and fifteen princely states",
+   "pin": {
+    "lon": 81.63,
+    "lat": 21.25
+   }
+  },
+  "telangana": {
+   "name": "Telangana",
+   "code": "TG",
+   "kind": "state",
+   "since": "A state since 2 June 2014",
+   "was": "The Telugu districts of the Nizam’s Hyderabad",
+   "pin": {
+    "lon": 78.48,
+    "lat": 17.38
+   }
+  },
+  "andhra-pradesh": {
+   "name": "Andhra Pradesh",
+   "code": "AP",
+   "kind": "state",
+   "since": "A state since 1 November 1956, without Telangana since 2014",
+   "was": "The Telugu districts of Madras Province",
+   "pin": {
+    "lon": 80.6,
+    "lat": 16.5
+   }
+  },
+  "karnataka": {
+   "name": "Karnataka",
+   "code": "KA",
+   "kind": "state",
+   "since": "A state since 1 November 1956, called Mysore until 1973",
+   "was": "Mysore, and Kannada districts under Bombay, Madras, Coorg and the Nizam",
+   "pin": {
+    "lon": 76.6,
+    "lat": 12.97
+   }
+  },
+  "kerala": {
+   "name": "Kerala",
+   "code": "KL",
+   "kind": "state",
+   "since": "A state since 1 November 1956",
+   "was": "The kingdoms of Travancore and Cochin, and Malabar district under Madras",
+   "pin": {
+    "lon": 76.5,
+    "lat": 10.0
+   }
+  },
+  "tamil-nadu": {
+   "name": "Tamil Nadu",
+   "code": "TN",
+   "kind": "state",
+   "since": "A state since 26 January 1950, called Madras until 1969",
+   "was": "The southern half of Madras Province",
+   "pin": {
+    "lon": 78.7,
+    "lat": 11.0
+   }
+  },
+  "puducherry": {
+   "name": "Puducherry",
+   "code": "PY",
+   "kind": "ut",
+   "since": "A union territory since 1963. India took charge on 1 November 1954",
+   "was": "French India: Pondicherry, Karaikal, Mahé, Yanam and Chandernagore",
+   "pin": {
+    "lon": 79.83,
+    "lat": 11.93
+   }
+  },
+  "lakshadweep": {
+   "name": "Lakshadweep",
+   "code": "LD",
+   "kind": "ut",
+   "since": "A union territory since 1 November 1956",
+   "was": "Islands under the Malabar and South Canara districts of Madras Province",
+   "pin": {
+    "lon": 72.64,
+    "lat": 10.57
+   }
+  },
+  "bihar": {
+   "name": "Bihar",
+   "code": "BR",
+   "kind": "state",
+   "since": "A province since 1912, a state since 26 January 1950",
+   "was": "Bihar Province, with Jharkhand in its south",
+   "pin": {
+    "lon": 85.14,
+    "lat": 25.6
+   }
+  },
+  "jharkhand": {
+   "name": "Jharkhand",
+   "code": "JH",
+   "kind": "state",
+   "since": "A state since 15 November 2000",
+   "was": "Chota Nagpur, the southern plateau of Bihar",
+   "pin": {
+    "lon": 85.33,
+    "lat": 23.35
+   }
+  },
+  "odisha": {
+   "name": "Odisha",
+   "code": "OD",
+   "kind": "state",
+   "since": "A province since 1 April 1936, a state since 26 January 1950",
+   "was": "Orissa Province, with twenty-six princely states around it",
+   "pin": {
+    "lon": 85.8,
+    "lat": 20.3
+   }
+  },
+  "west-bengal": {
+   "name": "West Bengal",
+   "code": "WB",
+   "kind": "state",
+   "since": "A province since 15 August 1947, a state since 26 January 1950",
+   "was": "The western part of Bengal, a province of 60 million",
+   "pin": {
+    "lon": 88.36,
+    "lat": 22.57
+   }
+  },
+  "andaman-and-nicobar-islands": {
+   "name": "Andaman and Nicobar Islands",
+   "code": "AN",
+   "kind": "ut",
+   "since": "A union territory since 1 November 1956",
+   "was": "A British prison colony in the Bay of Bengal",
+   "pin": {
+    "lon": 92.74,
+    "lat": 11.67
+   }
+  },
+  "assam": {
+   "name": "Assam",
+   "code": "AS",
+   "kind": "state",
+   "since": "A province since 1912, a state since 26 January 1950",
+   "was": "Assam Province, with the hills of today’s Nagaland, Mizoram, Meghalaya and Arunachal, and Sylhet",
+   "pin": {
+    "lon": 92.94,
+    "lat": 26.2
+   }
+  },
+  "arunachal-pradesh": {
+   "name": "Arunachal Pradesh",
+   "code": "AR",
+   "kind": "state",
+   "since": "A state since 20 February 1987",
+   "was": "The North-East Frontier Tracts, hills between Assam and Tibet",
+   "pin": {
+    "lon": 93.6,
+    "lat": 27.1
+   }
+  },
+  "meghalaya": {
+   "name": "Meghalaya",
+   "code": "ML",
+   "kind": "state",
+   "since": "A state since 21 January 1972",
+   "was": "The Khasi, Jaintia and Garo hills of Assam, with many small Khasi states",
+   "pin": {
+    "lon": 91.88,
+    "lat": 25.57
+   }
+  },
+  "manipur": {
+   "name": "Manipur",
+   "code": "MN",
+   "kind": "state",
+   "since": "A state since 21 January 1972",
+   "was": "A princely state on the border with Burma",
+   "pin": {
+    "lon": 93.94,
+    "lat": 24.81
+   }
+  },
+  "mizoram": {
+   "name": "Mizoram",
+   "code": "MZ",
+   "kind": "state",
+   "since": "A state since 20 February 1987",
+   "was": "The Lushai Hills, a district of Assam kept apart as an “excluded area”",
+   "pin": {
+    "lon": 92.72,
+    "lat": 23.73
+   }
+  },
+  "nagaland": {
+   "name": "Nagaland",
+   "code": "NL",
+   "kind": "state",
+   "since": "A state since 1 December 1963",
+   "was": "The Naga Hills district of Assam",
+   "pin": {
+    "lon": 94.11,
+    "lat": 25.67
+   }
+  },
+  "sikkim": {
+   "name": "Sikkim",
+   "code": "SK",
+   "kind": "state",
+   "since": "A state since 16 May 1975",
+   "was": "A Himalayan kingdom under British protection",
+   "pin": {
+    "lon": 88.61,
+    "lat": 27.33
+   }
+  },
+  "tripura": {
+   "name": "Tripura",
+   "code": "TR",
+   "kind": "state",
+   "since": "A state since 21 January 1972",
+   "was": "A princely state, enclosed on three sides by Bengal",
+   "pin": {
+    "lon": 91.28,
+    "lat": 23.83
+   }
+  }
+ }
+}

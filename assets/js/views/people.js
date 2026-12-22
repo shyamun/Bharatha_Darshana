@@ -1,4 +1,4 @@
-// The people of the chapter, and one page for each: a shared life story, then how each side sees them.
+// Everyone who appears on the site, and one page for each: a shared life story, then how each side sees them.
 import { $, $$, esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { sourceList } from '../cite.js';
@@ -7,7 +7,7 @@ import { draftNote, duo, flipTo, pageTools, para, personCard, picture, tag } fro
 const CAMPS = ['left', 'centre', 'right', 'outside', 'british'];
 
 export async function people() {
-  const { people: all } = await content('people');
+  const { people: all } = await content('list');
   const groups = CAMPS.map((camp) => {
     const cards = Object.entries(all).filter(([, p]) => p.camp === camp).map(([id, p]) => personCard(id, p)).join('');
     return cards ? `<section class="people-group group-${camp}" data-camp="${camp}"><h2>${t(`camp.${camp}`)}</h2><p>${t(`camp.${camp}.text`)}</p><div class="who-cards">${cards}</div></section>` : '';
@@ -29,26 +29,26 @@ export async function people() {
 }
 
 export async function person(id) {
-  const [{ people: all }, index] = await Promise.all([content('people'), content('index')]);
+  const [{ people: all }, { events: list, people: short }, { states }] = await Promise.all([content('people'), content('list'), content('states')]);
   if (!Object.hasOwn(all, id)) throw new Error(id);
   const p = all[id];
-  const seen = [];
-  for (const c of index.chapters.filter((x) => x.ready)) {
-    const ch = await content(`chapters/${c.n}`);
-    for (const e of await Promise.all(ch.events.map((x) => content(`events/${c.n}/${x}`)))) if (e.people.includes(id)) seen.push(e);
-  }
-  const events = seen.map((e) => `<li><a href="#${e.chapter}-${e.id}"><span class="when">${esc(e.when)}</span><b>${esc(e.title)}</b>${icon('next')}</a></li>`).join('');
+  const events = Object.entries(list).filter(([, e]) => e.people.includes(id))
+    .map(([key, e]) => `<li><a href="#${key}"><span class="when">${esc(e.when)}</span><b>${esc(e.title)}</b>${icon('next')}</a></li>`).join('');
+  const places = (short[id].places || [])
+    .map((sid) => `<li><a href="#state-${sid}"><span class="when">${t('nav.states')}</span><b>${esc(states[sid].name)}</b>${icon('next')}</a></li>`).join('');
   const credit = p.img ? `<p class="credit">${t('people.picture')}: ${esc(p.img.credit)}, ${esc(p.img.license)}. <a href="${esc(p.img.url)}" target="_blank" rel="noopener">${t('people.original')}</a></p>` : `<p class="credit">${t('people.nopicture')}</p>`;
   const bio = para(p.bio, 'lead');          // first, so that the source numbers follow the reading order
   const heading = `<h2><span class="at-both">${t('people.views')}</span><span class="at-left">${t('people.views.left')}</span><span class="at-right">${t('people.views.right')}</span></h2>`;
-  const sides = duo(heading, `${tag('left')}${para(p.left)}${flipTo('left')}`, `${tag('right')}${para(p.right)}${flipTo('right')}`, 'ask');
+  // A view is shown only where a source for it was found. If one side is missing, the page says so.
+  const view = (side) => `${tag(side)}${p[side] ? para(p[side]) : `<p class="missing">${t(`people.missing.${side}`)}</p>`}${flipTo(side)}`;
+  const sides = p.left || p.right ? `<section class="wide">${duo(heading, view('left'), view('right'), 'ask')}</section>` : '';
   return {
     title: p.name,
     html: `<article><header class="head person"><div class="in"><div class="portrait camp-${p.camp}">${picture(p, 240)}</div><div class="names">
       <p class="crumbs"><a href="#people">${t('nav.people')}</a> <span>${t(`camp.${p.camp}`)}</span></p>
       <h1 tabindex="-1">${esc(p.name)}</h1><p class="years">${esc(p.life)}<span>${esc(p.role)}</span></p></div>
       <div class="life">${bio}${pageTools(p.name)}${credit}</div></div></header>
-      ${draftNote()}<section class="wide">${sides}</section>
-      <section class="band"><div class="in"><h2>${t('people.events')}</h2><ul class="links">${events}</ul></div></section>${sourceList()}</article>`,
+      ${draftNote()}${sides}
+      ${events || places ? `<section class="band"><div class="in"><h2>${t('people.events')}</h2><ul class="links">${events}${places}</ul></div></section>` : ''}${sourceList()}</article>`,
   };
 }

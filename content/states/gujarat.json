@@ -1,0 +1,99 @@
+{
+ "id": "gujarat",
+ "lead": {
+  "t": "Gandhi and Patel both came from here. It was also a puzzle of about two hundred tiny states. One of them, Junagadh, chose Pakistan, and the answer India gave there shaped its case in Kashmir and Hyderabad.",
+  "s": [
+   "w-gujarat",
+   "w-junagadh",
+   "w-saurashtra"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Junagadh",
+   "lon": 70.46,
+   "lat": 21.52
+  },
+  {
+   "n": "Rajkot",
+   "lon": 70.8,
+   "lat": 22.3
+  },
+  {
+   "n": "Baroda",
+   "lon": 73.2,
+   "lat": 22.31
+  },
+  {
+   "n": "Bhuj",
+   "lon": 69.67,
+   "lat": 23.25
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "9 August 1942",
+    "t": "U. N. Dhebar, returning to Rajkot from the Quit India meeting in Bombay, is arrested on the train. He is held for three years.",
+    "s": [
+     "w-dhebar"
+    ]
+   },
+   {
+    "d": "15 August 1947",
+    "t": "The Nawab of Junagadh announces that his state, where most people are Hindu, will join Pakistan.",
+    "s": [
+     "w-junagadh",
+     "p-menon"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "25 September 1947",
+    "t": "Samaldas Gandhi forms a government in exile for Junagadh in Bombay. Its volunteers begin to take villages.",
+    "s": [
+     "w-samaldas",
+     "w-junagadh"
+    ]
+   },
+   {
+    "d": "9 November 1947",
+    "t": "The Nawab has fled to Karachi. India takes over Junagadh, and a vote three months later is almost all for India.",
+    "s": [
+     "w-junagadh",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "15 February 1948",
+    "t": "About two hundred states of Kathiawar become one, later called Saurashtra, with Dhebar as premier.",
+    "s": [
+     "w-saurashtra",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1 June 1948",
+    "t": "The Centre takes over Kutch.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1 May 1949",
+    "t": "Baroda is merged with Bombay.",
+    "s": [
+     "w-saurashtra",
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "vallabhbhai-patel",
+  "samaldas-gandhi",
+  "u-n-dhebar",
+  "k-m-munshi"
+ ]
+}

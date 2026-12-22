@@ -1,0 +1,88 @@
+{
+ "id": "rajasthan",
+ "lead": {
+  "t": "Here the prince was the government. People’s associations called praja mandals asked for a constitution and often got a prison cell. Rajasthan was then put together in five steps, state by state, in little more than a year.",
+  "s": [
+   "w-rajasthan",
+   "w-praja-mandal",
+   "p-menon"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Jaipur",
+   "lon": 75.8,
+   "lat": 26.9
+  },
+  {
+   "n": "Alwar",
+   "lon": 76.6,
+   "lat": 27.56
+  },
+  {
+   "n": "Jodhpur",
+   "lon": 73.02,
+   "lat": 26.28
+  },
+  {
+   "n": "Jaisalmer",
+   "lon": 70.9,
+   "lat": 26.91
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "4 April 1946",
+    "t": "Sagarmal Gopa, who wrote a book against the ruler of Jaisalmer, burns to death in his prison. The official inquiry calls it suicide.",
+    "s": [
+     "w-gopa"
+    ]
+   },
+   {
+    "d": "1947",
+    "t": "In Alwar and Bharatpur, Meo Muslims are attacked and driven out. Alwar’s premier is N. B. Khare, once a Congress leader and later president of the Hindu Mahasabha.",
+    "s": [
+     "p-menon",
+     "w-khare"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "7 February 1948",
+    "t": "After Gandhi’s murder the Centre takes over Alwar and orders its ruler and Khare to stay in Delhi. An inquiry later clears both of any part in the murder.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "18 March 1948",
+    "t": "Alwar, Bharatpur, Dholpur and Karauli form the Matsya Union.",
+    "s": [
+     "w-matsya",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "18 April 1948",
+    "t": "Udaipur joins a union of smaller states. Its Maharana becomes head of the enlarged union.",
+    "s": [
+     "w-bhupal",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "30 March 1949",
+    "t": "Jaipur, Jodhpur, Bikaner and Jaisalmer join, and Greater Rajasthan is born. Hiralal Shastri becomes its premier.",
+    "s": [
+     "w-rajasthan",
+     "w-hiralal"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "n-b-khare"
+ ]
+}

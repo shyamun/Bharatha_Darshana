@@ -1,0 +1,57 @@
+{
+ "id": "arunachal-pradesh",
+ "lead": {
+  "t": "The parties of Delhi hardly reached these hills. A few officers and soldiers of the Assam Rifles stood for the government. The border with Tibet was a line on a map, and Tawang still paid its taxes to Tibet.",
+  "s": [
+   "w-arunachal",
+   "w-tawang"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Tawang",
+   "lon": 91.86,
+   "lat": 27.58
+  },
+  {
+   "n": "Walong",
+   "lon": 97.02,
+   "lat": 28.13
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1944",
+    "t": "British officers set up posts from Dirang Dzong in the west to Walong in the east, and send away the tax collectors from Tibet.",
+    "s": [
+     "w-arunachal"
+    ]
+   },
+   {
+    "d": "1945",
+    "t": "A regulation lets village councils go on settling disputes by custom.",
+    "s": [
+     "w-nefa"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "October 1947",
+    "t": "Tibet asks independent India to give back lands on the border. India does not.",
+    "s": [
+     "w-arunachal"
+    ]
+   },
+   {
+    "d": "15 August 1950",
+    "t": "The great earthquake has its centre in the Mishmi Hills.",
+    "s": [
+     "w-quake"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

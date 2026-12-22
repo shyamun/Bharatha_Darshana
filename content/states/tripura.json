@@ -1,0 +1,67 @@
+{
+ "id": "tripura",
+ "lead": {
+  "t": "Two things changed Tripura for good. A group of tribal students started schools and then a revolt. And Partition sent so many Bengali refugees across the border that the first people of the state became a minority in it.",
+  "s": [
+   "w-tripura",
+   "w-deb",
+   "w-jana-shiksha"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Agartala",
+   "lon": 91.28,
+   "lat": 23.83
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "27 December 1945",
+    "t": "Young tribal men, Dasarath Deb among them, found a society that opens hundreds of schools in the hills.",
+    "s": [
+     "w-jana-shiksha",
+     "l-dasarath"
+    ]
+   },
+   {
+    "d": "October 1946",
+    "t": "Hindus fleeing the riots in Noakhali and Tipperah cross into the state.",
+    "s": [
+     "w-noakhali",
+     "w-tripura"
+    ]
+   },
+   {
+    "d": "17 May 1947",
+    "t": "The maharaja dies. His widow, Kanchan Prava Devi, rules for their young son.",
+    "s": [
+     "w-tripura",
+     "w-kanchan"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "1948",
+    "t": "Tribal peasants led by Dasarath Deb form the Mukti Parishad and take up arms against moneylenders and the police.",
+    "s": [
+     "l-dasarath",
+     "w-deb"
+    ]
+   },
+   {
+    "d": "15 October 1949",
+    "t": "The regent’s agreement takes effect, and Tripura comes under the Centre.",
+    "s": [
+     "w-tripura",
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "dasarath-deb"
+ ]
+}

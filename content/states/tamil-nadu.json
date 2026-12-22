@@ -1,0 +1,79 @@
+{
+ "id": "tamil-nadu",
+ "lead": {
+  "t": "The main quarrel here was not between Left and Right. It was between Congress and a movement that asked whether the south belonged in India at all. Periyar led it. In 1949 his best speaker left him and founded the party that still leads one side of the state’s politics.",
+  "s": [
+   "w-tamil-nadu",
+   "w-dk",
+   "w-dmk"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  },
+  {
+   "n": "Salem",
+   "lon": 78.15,
+   "lat": 11.65
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "August 1944",
+    "t": "At Salem, Periyar’s Justice Party becomes the Dravidar Kazhagam. It gives up elections and British titles.",
+    "s": [
+     "k-dravidian",
+     "w-dk"
+    ]
+   },
+   {
+    "d": "11 May 1947",
+    "t": "A law opens the temples of Madras Province to all Hindus, whatever their caste.",
+    "s": [
+     "w-omandur"
+    ]
+   },
+   {
+    "d": "15 August 1947",
+    "t": "Periyar calls the day one of mourning. C. N. Annadurai, his general secretary, says in public that he is wrong.",
+    "s": [
+     "k-dravidian",
+     "w-anna"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "1948",
+    "t": "A new agitation begins against the teaching of Hindi in schools.",
+    "s": [
+     "w-periyar"
+    ]
+   },
+   {
+    "d": "3 March 1948",
+    "t": "The princely state of Pudukkottai is merged with Madras.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "17 September 1949",
+    "t": "Annadurai and his friends leave Periyar and found the DMK.",
+    "s": [
+     "w-dmk",
+     "w-anna"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "e-v-ramasamy",
+  "c-n-annadurai",
+  "c-rajagopalachari"
+ ]
+}

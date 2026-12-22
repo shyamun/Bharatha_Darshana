@@ -1,0 +1,60 @@
+{
+ "id": "meghalaya",
+ "lead": {
+  "t": "Among the hill people here, land passed from mother to daughter. Their fear was to be swallowed by the plains. A Khasi pastor worked for an answer, and it is still part of the Constitution.",
+  "s": [
+   "w-meghalaya",
+   "w-nichols",
+   "p-menon"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Shillong",
+   "lon": 91.88,
+   "lat": 25.57
+  },
+  {
+   "n": "Tura",
+   "lon": 90.21,
+   "lat": 25.51
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "11 February 1946",
+    "t": "J. J. M. Nichols Roy, a pastor and politician of the hills, joins Bordoloi’s Congress ministry.",
+    "s": [
+     "w-nichols"
+    ]
+   },
+   {
+    "d": "1947",
+    "t": "He and Bordoloi help to work out how the hill people will be governed in free India.",
+    "s": [
+     "w-nichols",
+     "w-bordoloi"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "After 15 August 1947",
+    "t": "The Khasi states do not join India at once. First they form a federation of their own. Then they accede together.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1949 – 1950",
+    "t": "The Sixth Schedule of the Constitution gives hill districts councils of their own.",
+    "s": [
+     "w-nichols",
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

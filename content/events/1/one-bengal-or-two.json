@@ -1,0 +1,327 @@
+{
+ "id": "one-bengal-or-two",
+ "chapter": 1,
+ "n": 6,
+ "when": "April – June 1947",
+ "start": "1947-04-27",
+ "place": "Calcutta",
+ "state": "west-bengal",
+ "touches": [],
+ "pins": [
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Tarakeswar",
+   "lon": 88.02,
+   "lat": 22.89
+  },
+  {
+   "n": "Dacca",
+   "lon": 90.41,
+   "lat": 23.81
+  },
+  {
+   "n": "Noakhali",
+   "lon": 91.1,
+   "lat": 22.82
+  }
+ ],
+ "title": "One Bengal or two?",
+ "oneLine": "For eight weeks some leaders try to keep Bengal whole as a free state. Others fight to have it cut in two.",
+ "care": "Millions of families were divided by this vote, and their memories differ. Both are told here without ranking them.",
+ "headline": {
+  "left": "One people, torn in two",
+  "right": "The half that was saved"
+ },
+ "speakers": {
+  "left": "Sarat Chandra Bose, the socialist elder brother of Subhas, and Jyoti Basu, who sat in that assembly and looked back fifty years later.",
+  "right": "Syama Prasad Mookerjee, his biographer Balraj Madhok, and Jaideep Mazumdar, who writes in Swarajya today."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "Spring 1947",
+    "t": "Mookerjee tours Bengal and asks that its Hindu-majority part stay in India. In April a meeting at Tarakeswar tells him to go ahead.",
+    "s": [
+     "r-madhok-spm",
+     "w-mookerjee"
+    ]
+   },
+   {
+    "d": "27 April 1947",
+    "t": "Premier Suhrawardy of the Muslim League proposes an “independent, undivided, and sovereign Bengal” instead.",
+    "s": [
+     "w-united-bengal"
+    ]
+   },
+   {
+    "d": "12 – 13 May 1947",
+    "t": "Sarat Chandra Bose and Abul Hashim of the League explain the plan to Gandhi. The next day Mookerjee speaks to him against it.",
+    "s": [
+     "w-united-bengal",
+     "r-madhok-spm"
+    ]
+   },
+   {
+    "d": "20 May 1947",
+    "t": "The plan is set down in five points for a “Free State of Bengal”.",
+    "s": [
+     "w-united-bengal"
+    ]
+   },
+   {
+    "d": "3 June 1947",
+    "t": "Mountbatten’s plan lets the two halves of Bengal vote separately on dividing it.",
+    "s": [
+     "w-partition",
+     "r-madhok-spm"
+    ]
+   },
+   {
+    "d": "20 June 1947",
+    "t": "All members together vote 126 to 90 for joining Pakistan’s assembly if Bengal stays whole. The west then votes 58 to 21 to divide it. The east votes 106 to 35 against.",
+    "s": [
+     "w-united-bengal"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Members from the west",
+    "v": "58 to 21",
+    "note": "For dividing Bengal",
+    "s": [
+     "w-united-bengal"
+    ]
+   },
+   {
+    "k": "Members from the east",
+    "v": "106 to 35",
+    "note": "Against dividing it",
+    "s": [
+     "w-united-bengal"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Ordinary voters were never asked. An assembly elected in 1946 decided for them.",
+   "s": [
+    "w-united-bengal",
+    "l-sarat"
+   ]
+  },
+  {
+   "t": "Both sides knew that Calcutta, the great port and capital, was the prize.",
+   "s": [
+    "r-madhok-spm",
+    "r-bengal",
+    "l-sarat"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the plan for one Bengal?",
+   "left": {
+    "by": [
+     {
+      "p": "sarat-chandra-bose",
+      "w": "1947"
+     }
+    ],
+    "t": "A free socialist Bengal, said Sarat Chandra Bose. His points of May 1947 were short. Bengal was “to be a Socialist Republic”. Every adult would vote, Hindus and Muslims together and not on separate lists. The League ministry would go, a joint one would come, and the two communities would share the public services equally. A new assembly would then decide how Bengal should live with the rest of India. He had dreamed of it in prison in 1944: “I conceive of my country as a Union of Socialist Republics.” For him one Bengal was a way back to one India, not a way out of it.",
+    "s": [
+     "l-sarat",
+     "w-united-bengal"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1947"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "A trap. The plan came from the League’s premier, H. S. Suhrawardy, under whose government Calcutta had burned in August 1946. What would stop a sovereign Bengal from joining Pakistan by a simple vote, Mookerjee asked Gandhi on 13 May. “Can you contemplate Bengal lying separate from the rest of India?” Gandhi had no reply, writes his biographer Balraj Madhok. Suhrawardy, says Madhok, only “feigned to be a Bengali first” in order to keep Calcutta, and Sarat Bose “fell into his trap”. Mookerjee suspected that British business stood behind the scheme as well.",
+    "s": [
+     "r-madhok-spm",
+     "w-calcutta"
+    ]
+   }
+  },
+  {
+   "q": "Who spoke for the Hindus of the east?",
+   "left": {
+    "by": [
+     {
+      "p": "sarat-chandra-bose",
+      "w": "1947"
+     }
+    ],
+    "t": "Not the men who asked for the cut, said Sarat Bose. From reports and from people he had met, he made “bold to say that the overwhelming majority of the Hindus in Eastern Bengal are dead against partition”. The demand came from “a section of the upper middle classes”, he wrote, and they did not speak for more than ten million others. The promise that Hindus of the west would come to their rescue was a “sop”. He feared that the weakest would be left where they were, with fewer friends beside them. In the years that followed, great numbers of them became refugees all the same.",
+    "s": [
+     "l-sarat",
+     "w-partition"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1947"
+     }
+    ],
+    "t": "Mookerjee did, and he went to them first. He toured above all the east, Madhok writes, and told mass meetings why at least a part had to be saved. To those who called this mixing religion with politics he answered with a question. If nearly half of Bengal’s people were to be ruled as slaves for their faith, “is it a crime on our part to demand that we must have our own territory where we can live as free men?” Noakhali, where Hindus had been attacked in October 1946, stood behind every word. A Hindu-majority province next door would at least be a place to run to.",
+    "s": [
+     "r-madhok-spm",
+     "w-noakhali"
+    ]
+   }
+  },
+  {
+   "q": "What does 20 June mean today?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1997"
+     }
+    ],
+    "t": "A defeat that should be studied. Jyoti Basu was a young member of that assembly. Fifty years later, after twenty years as chief minister, he wrote that the question had to be asked: “why did we fail to prevent the Partition”. He named the British, who feared the strikes and mutinies of 1946. He named a Congress that was “no more confident of leading a prolonged mass struggle by uniting the Hindus and Muslims”. For the Left, a day on which an assembly voted along the lines of religion is not a birthday. It is a day to ask what Bengal lost, and why.",
+    "s": [
+     "l-basu",
+     "w-basu",
+     "w-united-bengal"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaideep Mazumdar in Swarajya",
+      "w": "2023"
+     }
+    ],
+    "t": "A birthday, and a rescue. Jaideep Mazumdar wrote in 2023 that West Bengal should keep 20 June as “Deliverance Day”. If most Hindu members of the assembly had not voted for division, he says, “all would have been lost for Bengali Hindus”. He recalls that it was no one-man campaign. Lawyers of the High Court, chambers of commerce and industrialists such as G. D. Birla stood behind it, as did many in Congress. West Bengal exists because of that vote, this side says. A state that is embarrassed by its own foundation day forgets what it was founded to protect.",
+    "s": [
+     "r-bengal",
+     "r-madhok-spm"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "sarat-chandra-bose",
+    "who": "Sarat Chandra Bose",
+    "role": "Socialist leader of Bengal, on the plan of 3 June",
+    "when": "June 1947",
+    "text": "What has surprised me most is that those who were until recently most vehement in demanding that India should remain one and undivided should have so readily supported division of India and even partition of provinces.",
+    "s": [
+     "l-sarat"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "Leader of the Hindu Mahasabha in Bengal",
+    "when": "March 1947",
+    "text": "No one desires religion to be introduced into politics. But why must we hide our head ostrich-like and ignore present realities?",
+    "s": [
+     "r-madhok-spm"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Could Hindus trust Suhrawardy?",
+    "a": "Many could not, and with reason. He was premier during the Calcutta killings of August 1946, and many held him responsible for them. Noakhali followed two months later under the same government. Sarat Bose asked people to share a sovereign state with this man, and could offer them little more than his own good faith.",
+    "s": [
+     "w-calcutta",
+     "w-suhrawardy",
+     "w-noakhali"
+    ]
+   },
+   {
+    "q": "How did the communists in the assembly vote on 20 June?",
+    "a": "We could not find a source that says. Jyoti Basu was a member. In 1997 he asked why the Left had failed to stop Partition, but the article that we read does not say how he himself voted on that day. If a reader knows a record, we would like to add it.",
+    "s": [
+     "l-basu",
+     "w-basu"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did Mookerjee want Bengal cut even if India stayed whole?",
+    "a": "Yes. In May 1947 he wrote to Mountbatten that Bengal must be divided even if India was not. So it was not only an answer to Pakistan. He wanted the Hindu-majority west out of reach of the League’s government in Calcutta in any case.",
+    "s": [
+     "w-mookerjee"
+    ]
+   },
+   {
+    "q": "Who was left behind?",
+    "a": "More than ten million Hindus of the east. The vote of 20 June kept Calcutta in India and left them in Pakistan. A plan made to save Bengali Hindus saved those of the west. Great numbers of them came later as refugees, with little left.",
+    "s": [
+     "l-sarat",
+     "w-partition"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jogendra Nath Mandal",
+   "t": "The leader of Bengal’s Scheduled Castes was against dividing it. In a small West Bengal, he feared, his people would live under the upper castes. He became a minister in Pakistan, and left it for India in 1950.",
+   "s": [
+    "w-mandal"
+   ]
+  },
+  {
+   "who": "Gandhi",
+   "t": "He disliked the division of provinces as much as that of India. Of people who took it lightly he said: “They do not seem to realise they are gambling with the lives of millions.”",
+   "s": [
+    "p-pyarelal"
+   ]
+  },
+  {
+   "who": "Huseyn Shaheed Suhrawardy",
+   "t": "“Let us pause for a moment to consider what Bengal can be if it remains united,” he told the press on 27 April 1947.",
+   "s": [
+    "w-united-bengal"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Would a united Bengal have joined Pakistan?",
+   "t": "Mookerjee was sure of it. Sarat Bose wanted the new assembly to decide, and hoped for a tie with India. Jinnah was open to the idea, and each side read that in its own way.",
+   "s": [
+    "w-united-bengal",
+    "r-madhok-spm",
+    "l-sarat"
+   ]
+  }
+ ],
+ "people": [
+  "sarat-chandra-bose",
+  "syama-prasad-mookerjee",
+  "hs-suhrawardy",
+  "mahatma-gandhi",
+  "jyoti-basu",
+  "balraj-madhok"
+ ]
+}

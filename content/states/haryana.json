@@ -1,0 +1,75 @@
+{
+ "id": "haryana",
+ "lead": {
+  "t": "These dry districts were the back yard of Punjab. Their great leader was Chhotu Ram, a farmer’s son from Rohtak who sat in government with Muslim landowners and cut the debts of peasants. He died before the province did.",
+  "s": [
+   "w-chhotu",
+   "w-haryana"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Rohtak",
+   "lon": 76.6,
+   "lat": 28.9
+  },
+  {
+   "n": "Faridabad",
+   "lon": 77.31,
+   "lat": 28.41
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1937 – 1945",
+    "t": "Chhotu Ram is a minister of Punjab. His laws return mortgaged land to farmers and curb the moneylenders.",
+    "s": [
+     "w-chhotu"
+    ]
+   },
+   {
+    "d": "November 1944",
+    "t": "He settles the terms for the Bhakra dam with the Raja of Bilaspur.",
+    "s": [
+     "w-chhotu"
+    ]
+   },
+   {
+    "d": "9 January 1945",
+    "t": "Chhotu Ram dies in Lahore and is cremated at Rohtak.",
+    "s": [
+     "w-chhotu"
+    ]
+   },
+   {
+    "d": "July 1947",
+    "t": "Ranbir Singh Hooda, a farmer and freedom fighter from Rohtak, joins the Constituent Assembly.",
+    "s": [
+     "w-hooda"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "1947",
+    "t": "Hindu and Sikh refugees from the west settle across these districts.",
+    "s": [
+     "w-haryana"
+    ]
+   },
+   {
+    "d": "1949 – 1950",
+    "t": "About 50,000 refugees, many from the Frontier, build a new town at Faridabad. Kamaladevi Chattopadhyay is among those who lead the work.",
+    "s": [
+     "w-faridabad",
+     "w-kamaladevi"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "chhotu-ram",
+  "kamaladevi-chattopadhyay"
+ ]
+}

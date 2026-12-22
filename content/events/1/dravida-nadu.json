@@ -1,0 +1,361 @@
+{
+ "id": "dravida-nadu",
+ "chapter": 1,
+ "n": 2,
+ "when": "1944 – 1947",
+ "start": "1944-08-27",
+ "place": "Salem, Madras and Tiruchirappalli",
+ "state": "tamil-nadu",
+ "touches": [
+  "andhra-pradesh",
+  "karnataka",
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "Salem",
+   "lon": 78.15,
+   "lat": 11.65
+  },
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  },
+  {
+   "n": "Tiruchirappalli",
+   "lon": 78.69,
+   "lat": 10.8
+  },
+  {
+   "n": "Erode",
+   "lon": 77.72,
+   "lat": 11.34
+  }
+ ],
+ "title": "Periyar asks for a separate South",
+ "oneLine": "A movement against caste, priests and Hindi says that the South should be a country of its own.",
+ "care": "Words about caste and race still hurt. This page explains the argument without repeating the insults of that time.",
+ "headline": {
+  "left": "A just anger, led into a blind alley",
+  "right": "A foreign idea with local leaders"
+ },
+ "speakers": {
+  "left": "P. Jeevanandham, who began as Periyar’s comrade and became a communist, E. M. S. Namboodiripad, and P. C. Joshi’s party.",
+  "right": "Golwalkar, head of the RSS, H. V. Seshadri, its later general secretary, and Savarkar. They saw one people and a foreign hand."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "1937 – 1940",
+    "t": "The Congress government of Rajagopalachari makes Hindi compulsory in schools. The protests end with 1,198 arrests and two deaths. In February 1940 the order is withdrawn.",
+    "s": [
+     "w-hindi-tn"
+    ]
+   },
+   {
+    "d": "Spring 1942",
+    "t": "Periyar and his friends ask Cripps for a separate Dravidian nation. He answers that it would need a vote in the Madras legislature or of the whole people.",
+    "s": [
+     "w-dravida"
+    ]
+   },
+   {
+    "d": "August 1944",
+    "t": "At Salem the Justice Party becomes the Dravidar Kazhagam. Members are to give up British titles and names that show caste. A separate Dravidian nation is a central aim.",
+    "s": [
+     "w-dk",
+     "w-anna",
+     "w-dravida"
+    ]
+   },
+   {
+    "d": "1 July 1947",
+    "t": "The movement holds a day for the separation of Dravida Nadu.",
+    "s": [
+     "w-dravida"
+    ]
+   },
+   {
+    "d": "13 – 16 July 1947",
+    "t": "A meeting at Tiruchirappalli asks for an independent country. Gandhi says that he is against it.",
+    "s": [
+     "w-dravida"
+    ]
+   },
+   {
+    "d": "15 August 1947",
+    "t": "Periyar calls it a day of mourning. C. N. Annadurai, the best speaker of the movement, says openly that it is a good day.",
+    "s": [
+     "w-dravida",
+     "w-anna",
+     "k-dravidian"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Arrested in the first Hindi protests",
+    "v": "1,198",
+    "note": "73 of those jailed were women",
+    "s": [
+     "w-hindi-tn"
+    ]
+   },
+   {
+    "k": "Brahmins in the Madras Presidency",
+    "v": "About 3 in 100",
+    "note": "By the nineteenth century they filled most jobs open to Indians",
+    "s": [
+     "w-justice"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "The idea never won the other languages of the South.",
+   "s": [
+    "w-dravida"
+   ]
+  },
+  {
+   "t": "The Tamil poet Kamban belongs to everyone, whatever quarrel is fought over his Ramayana.",
+   "s": [
+    "k-jeeva",
+    "r-golwalkar"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was Periyar asking for?",
+   "left": {
+    "by": [
+     {
+      "p": "p-jeevanandham",
+      "w": "1930s"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "An end to caste, and on that the Left had marched beside him. P. Jeevanandham worked under Periyar in the Self-Respect Movement and put the Communist Manifesto into Tamil for its paper. He left over what he felt was its support for the “pro-landlord, pro-imperialist and pro-capitalist politics of the Justice Party”. E. M. S. Namboodiripad judged that party in the same way: it tried to “fan the anti-Hindi sentiments of the people and turn it against the Congress”. A just demand for dignity, in this telling, was tied to landlords in search of a new flag, and then to a border.",
+    "s": [
+     "k-jeeva",
+     "w-jeeva",
+     "l-ems"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Another Pakistan, with a foreign hand behind it. The movement “owes its origin to the scheming brain of a foreigner”, wrote Golwalkar of the RSS. He meant a Christian missionary who had toured Tamil Nadu in the nineteenth century and told Tamils that they were a nation apart. H. V. Seshadri names the next helper: Jinnah “advocated the Dravidastan theory” at Madras and promised the Muslim hand of friendship. Love of Tamil was never the quarrel, this side says. Golwalkar called it “a much richer and older language” than Hindi. He would not let a language become a frontier.",
+    "s": [
+     "r-golwalkar",
+     "r-seshadri"
+    ]
+   }
+  },
+  {
+   "q": "Are Aryans and Dravidians two peoples?",
+   "left": {
+    "by": [
+     {
+      "p": "pc-joshi",
+      "w": "1946"
+     },
+     {
+      "p": "p-jeevanandham",
+      "w": "1950s"
+     }
+    ],
+    "t": "Many peoples, yes. Two races, no. P. C. Joshi’s Communist Party spoke of languages and homelands, never of blood. Its manifesto of January 1946 set Tamilnad beside Andhra, Kerala, Bengal and thirteen others, each with an assembly of its own in a free India. Jeevanandham carried the argument into poetry. When followers of the Dravidian movement burned the Kamba Ramayanam as a book of the Aryans, he went from platform to platform to defend it. In Kamban he found “a democratic philosopher” and a poet of justice, who belonged to the common people of Tamil Nadu.",
+    "s": [
+     "p-cpi-manifesto",
+     "k-jeeva"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "One people, said Golwalkar. “The Aryan-Dravidian controversy, for example, is very recent and artificial.” The same Rama is praised by Valmiki in Sanskrit, by Tulsi in Hindi and by Kamban in Tamil, he wrote. The language changes, and the light shining through it does not. The Tirukkural, which Tamil separatists held up as the scripture of another people, was for him “purely a Hindu text”. The quarrel of North and South he called “pure and simple power-politics”. Here the two sides, for quite different reasons, were defending the same Tamil poet.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Was 15 August a day to mourn?",
+   "left": {
+    "by": [
+     {
+      "p": "pc-joshi",
+      "w": "1947"
+     },
+     {
+      "n": "The Communist Party",
+      "w": "1948"
+     }
+    ],
+    "t": "No, said the communists that summer, and P. C. Joshi’s party joined the celebrations. The British flag was coming down, and Hindus and Muslims were embracing in the streets. Half a year later the party changed its mind and its leader. What the plan had given the people, it now declared, was “not real but fake independence”. But its complaint was never Periyar’s. He said that Aryans had taken over from the British. The communists said that the rich had, wherever in India they came from.",
+    "s": [
+     "p-dhanwantri",
+     "l-ems",
+     "p-cpi-1948",
+     "w-dravida"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1947"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "There was reason to grieve, but not this one. Savarkar too said that nobody should rejoice on 15 August, because the motherland had been cut. Periyar grieved because it had not been cut again. Seshadri tells how Jinnah had urged the movement on. In 1947 Jinnah dropped it and refused to help. Golwalkar drew the lesson. A country founded only on hopes of gain becomes a toy, he warned: “some foreign power is bound to make it a pawn in its hands by throwing material baits”, and both halves are ruined.",
+    "s": [
+     "r-keer",
+     "r-seshadri",
+     "w-dravida",
+     "r-golwalkar"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "e-m-s-namboodiripad",
+    "who": "E. M. S. Namboodiripad",
+    "role": "Communist leader, on the Hindi quarrel of 1937",
+    "when": "1977",
+    "text": "This was the beginning of the anti-North India slogan raised by the Dravidar Kazhagam and the Dravida Munnetra Kazhagam later on.",
+    "s": [
+     "l-ems"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "m-s-golwalkar",
+    "who": "M. S. Golwalkar",
+    "role": "Head of the RSS, 1940–73",
+    "when": "1966",
+    "text": "History has amply proved that the fortunes of any one part of the country are inseparably linked with those of the rest of the country.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did the communists not offer Tamils a way out too?",
+    "a": "They did. The manifesto of 1946 wanted seventeen sovereign assemblies, one of them for Tamilnad, which would then decide together how to form a union. P. C. Joshi’s party called this the road to unity. It is hard to scold Periyar for asking for one separate country while drawing seventeen sovereign ones on the map.",
+    "s": [
+     "p-cpi-manifesto"
+    ]
+   },
+   {
+    "q": "Was the Justice Party only a club of landlords?",
+    "a": "No. Landlords led it, and it worked with the British. But it also brought caste-based reservation and wider schooling to Madras, where about three people in a hundred had filled most of the jobs open to Indians. The Left tells the first half of this more often than the second.",
+    "s": [
+     "w-justice"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If it was all a foreign trick, why did so many listen?",
+    "a": "Because caste was real. Brahmins were about three in a hundred people in the Madras Presidency and had long filled most of the jobs open to Indians. A missionary’s speeches eighty years earlier cannot explain the anger of a whole generation. The passage in which Golwalkar explains the movement does not mention caste.",
+    "s": [
+     "w-justice",
+     "r-golwalkar"
+    ]
+   },
+   {
+    "q": "Was the fear of Hindi only “fiction”?",
+    "a": "Golwalkar called it “pure fiction cooked up by interested politicians”. But a government order did make Hindi compulsory in Madras schools before the war. More than a thousand people were arrested over it, two died, and the order had to be taken back. People were not imagining it.",
+    "s": [
+     "r-golwalkar",
+     "w-hindi-tn"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Periyar (E. V. Ramasamy)",
+   "t": "He fits neither camp. He wanted caste, priesthood and northern rule to end together, and he saw 15 August as the transfer of power from the British to “Aryans”.",
+   "s": [
+    "w-periyar",
+    "w-dravida"
+   ]
+  },
+  {
+   "who": "C. N. Annadurai",
+   "t": "He too wanted Dravida Nadu, but not against freedom from Britain. “This is a good day for Dravidians, not a day of mourning,” he said of 15 August. The quarrel led to a party of his own in 1949.",
+   "s": [
+    "k-dravidian",
+    "w-anna",
+    "w-dravida"
+   ]
+  },
+  {
+   "who": "B. R. Ambedkar",
+   "t": "Periyar met him in 1944. Ambedkar told him that “Brahminism” was “a problem for the entire subcontinent”, not for the South alone.",
+   "s": [
+    "w-dravida"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the demand for a separate country ever serious?",
+   "t": "It was a central aim of the party in 1944. By the 1950s observers called it a slogan to catch the imagination. Annadurai’s DMK gave it up in 1963, when a new law forbade the demand.",
+   "s": [
+    "w-dravida"
+   ]
+  },
+  {
+   "q": "What did Jinnah promise?",
+   "t": "He is quoted as offering Periyar “every sympathy” and all his help. In 1947 he refused to do anything.",
+   "s": [
+    "w-dravida"
+   ]
+  }
+ ],
+ "people": [
+  "e-v-ramasamy",
+  "c-n-annadurai",
+  "p-jeevanandham",
+  "c-rajagopalachari",
+  "muhammad-ali-jinnah",
+  "e-m-s-namboodiripad",
+  "m-s-golwalkar",
+  "h-v-seshadri"
+ ]
+}

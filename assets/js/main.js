@@ -1,5 +1,5 @@
 // Starts the site, draws the header, and shows the page named in the address.
-// Addresses: #home  #chapter-1  #1-quit-india  #people  #person-jawaharlal-nehru  #about
+// Addresses: #home  #chapter-1  #1-quit-india  #states  #state-kerala  #people  #person-jawaharlal-nehru  #about
 // A side can be added for sharing: #1-quit-india--left
 import { $, $$, debounce, getJSON, icon, root, toast } from './util.js';
 import { loadWords, t } from './i18n.js';
@@ -12,19 +12,22 @@ import { REPO } from './parts.js';
 import { home } from './views/home.js';
 import { chapter } from './views/chapter.js';
 import { event } from './views/event.js';
+import { state, states } from './views/states.js';
 import { people, person } from './views/people.js';
 import { about } from './views/about.js';
 
 const ROUTES = [
   [/^(?:home)?$/, home, 'home'],
-  [/^chapter-(\d+)$/, (n) => chapter(Number(n)), 'chapter'],
-  [/^(\d+)-([a-z0-9-]+)$/, (n, id) => event(Number(n), id), 'chapter'],
+  [/^chapter-(\d+)$/, (n) => chapter(Number(n)), 'home'],
+  [/^(\d+)-([a-z0-9-]+)$/, (n, id) => event(Number(n), id), 'home'],
+  [/^states$/, states, 'states'],
+  [/^state-([a-z-]+)$/, state, 'states'],
   [/^people$/, people, 'people'],
   [/^person-([a-z0-9-]+)$/, person, 'people'],
   [/^about$/, about, 'about'],
 ];
 
-const MENU = [['home', '#home', 'home'], ['chapter', '#chapter-1', 'book'], ['people', '#people', 'people'], ['about', '#about', 'info']];
+const MENU = [['home', '#home', 'book'], ['states', '#states', 'pin'], ['people', '#people', 'people'], ['about', '#about', 'info']];
 function address() {
   const text = location.hash.slice(1);
   try { return decodeURIComponent(text).split('--')[0]; } catch (e) { return text; }   // a broken link such as #%
@@ -85,7 +88,8 @@ async function show() {
   main.innerHTML = page.html;
   root.dataset.shown = name;
   document.title = page.title ? `${page.title} · ${t('app.name')}` : `${t('app.name')}: ${t('home.title')}`;
-  $$('[data-nav]').forEach((a) => (a.dataset.nav === route?.[2] ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+  const part = page.nav || route?.[2];
+  $$('[data-nav]').forEach((a) => (a.dataset.nav === part ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   page.ready?.(main);
   writeAddress();
   showListen();

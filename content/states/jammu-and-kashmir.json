@@ -1,0 +1,108 @@
+{
+ "id": "jammu-and-kashmir",
+ "lead": {
+  "t": "A Hindu maharaja ruled a state where most people were Muslim. Three pulls divided it: Sheikh Abdullah’s National Conference, which wanted the ruler gone; those who looked to Pakistan; and those in Jammu who wanted full union with India. All three are still heard today.",
+  "s": [
+   "w-hari",
+   "w-abdullah",
+   "w-praja"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.1
+  },
+  {
+   "n": "Jammu",
+   "lon": 74.86,
+   "lat": 32.73
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1944",
+    "t": "The National Conference hands the maharaja its programme, Naya Kashmir (New Kashmir). It asks for an elected government, with the ruler as a figurehead, and a planned economy.",
+    "s": [
+     "w-naya"
+    ]
+   },
+   {
+    "d": "20 May 1946",
+    "t": "After Abdullah tells the maharaja to quit Kashmir, the state declares martial law and arrests the leaders. Abdullah is sentenced to three years. Nehru tries to come and defend him, and is turned back.",
+    "s": [
+     "w-kak",
+     "w-quit-kashmir"
+    ]
+   },
+   {
+    "d": "14 August 1947",
+    "t": "Hari Singh joins neither country. He signs a standstill agreement with Pakistan and asks India for one too.",
+    "s": [
+     "w-hari"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "October 1947",
+    "t": "Poonch rises against the maharaja, and armed tribesmen enter from Pakistan.",
+    "s": [
+     "w-hari",
+     "w-war47"
+    ]
+   },
+   {
+    "d": "26 October 1947",
+    "t": "Hari Singh signs the papers joining India. Indian soldiers are flown to Srinagar.",
+    "s": [
+     "w-war47"
+    ]
+   },
+   {
+    "d": "October – November 1947",
+    "t": "In Jammu between 20,000 and 100,000 Muslims are killed. In Mirpur and Rajouri many Hindus and Sikhs are killed by the invaders.",
+    "s": [
+     "w-jammu47"
+    ]
+   },
+   {
+    "d": "November 1947",
+    "t": "The Praja Parishad is founded in Jammu to work for full union with India.",
+    "s": [
+     "w-praja"
+    ]
+   },
+   {
+    "d": "5 March 1948",
+    "t": "Sheikh Abdullah becomes prime minister of the state.",
+    "s": [
+     "w-abdullah"
+    ]
+   },
+   {
+    "d": "1 January 1949",
+    "t": "A ceasefire ends the first war and leaves the state divided.",
+    "s": [
+     "w-war47"
+    ]
+   },
+   {
+    "d": "1950",
+    "t": "A new law lets nobody own more than 182 kanals of farm land, about 23 acres. Abdullah’s government hands the rest to the tillers.",
+    "s": [
+     "k-bazaz",
+     "k-abdullah"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "sheikh-abdullah",
+  "hari-singh",
+  "balraj-madhok",
+  "dhanwantri"
+ ]
+}

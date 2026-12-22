@@ -1,0 +1,70 @@
+{
+ "id": "andhra-pradesh",
+ "lead": {
+  "t": "Telugu speakers were among the first to ask that provinces follow languages. Congress had promised it for years. After 1947 its leaders asked them to wait, and the waiting ended with a man’s death.",
+  "s": [
+   "w-ap",
+   "w-dar",
+   "w-sreeramulu"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Bezwada",
+   "lon": 80.62,
+   "lat": 16.52
+  },
+  {
+   "n": "Kurnool",
+   "lon": 78.04,
+   "lat": 15.83
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "30 April 1946",
+    "t": "Tanguturi Prakasam, who wants to end the zamindari system of landlords, becomes premier of Madras. His own party brings him down in March 1947.",
+    "s": [
+     "w-prakasam"
+    ]
+   },
+   {
+    "d": "1946",
+    "t": "P. Sundarayya of the Communist Party publishes Vishala Andhra, a plan for one state of all Telugu speakers.",
+    "s": [
+     "l-sundarayya"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "10 December 1948",
+    "t": "The Dar Commission advises against dividing India by language.",
+    "s": [
+     "w-dar"
+    ]
+   },
+   {
+    "d": "April 1949",
+    "t": "Nehru, Patel and Pattabhi Sitaramayya, himself from Andhra, also ask people to wait. They allow that Andhra may come first.",
+    "s": [
+     "w-dar",
+     "w-pattabhi"
+    ]
+   },
+   {
+    "d": "26 September 1949",
+    "t": "Madras declares the Communist Party unlawful. Many of the leaders of the Telangana revolt come from its Telugu districts.",
+    "s": [
+     "p-madras-ban",
+     "w-telangana"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "p-sundarayya",
+  "t-prakasam"
+ ]
+}

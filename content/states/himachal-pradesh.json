@@ -1,0 +1,82 @@
+{
+ "id": "himachal-pradesh",
+ "lead": {
+  "t": "There was no Himachal in 1942. There were some thirty hill states, a few of them no bigger than a valley, and each had its raja. People’s associations in these states asked for one thing first: a hill province of their own, not a place inside Punjab.",
+  "s": [
+   "w-himachal",
+   "w-parmar",
+   "p-menon"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Shimla",
+   "lon": 77.17,
+   "lat": 31.1
+  },
+  {
+   "n": "Suket",
+   "lon": 76.9,
+   "lat": 31.5
+  },
+  {
+   "n": "Bilaspur",
+   "lon": 76.76,
+   "lat": 31.33
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "4 April 1946",
+    "t": "The Raja of Bilaspur tells the Cabinet Mission that every state, large or small, has a right to independence. His own has less than 500 square miles.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1946",
+    "t": "Y. S. Parmar, a former judge from Sirmaur, speaks for the hills in the Constituent Assembly.",
+    "s": [
+     "w-parmar"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "Early 1948",
+    "t": "Parmar leads a satyagraha in Suket. Its ruler, and the ruler of Balsan, hand over their governments.",
+    "s": [
+     "w-parmar",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "8 March 1948",
+    "t": "The rulers agree to merge their states. They and their people refuse to join East Punjab.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "15 April 1948",
+    "t": "Himachal Pradesh is formed from about thirty states and ruled by a chief commissioner from Delhi.",
+    "s": [
+     "w-himachal",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "12 October 1948",
+    "t": "Bilaspur, where the Bhakra dam is planned, is taken over separately. It joins Himachal only in 1954.",
+    "s": [
+     "p-menon",
+     "w-himachal"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "y-s-parmar"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "uttarakhand",
+ "lead": {
+  "t": "Half of these hills was British and half belonged to the king of Tehri Garhwal. In his kingdom a young man starved himself to death in prison to win the right to hold a meeting.",
+  "s": [
+   "w-uttarakhand",
+   "w-suman"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Tehri",
+   "lon": 78.48,
+   "lat": 30.38
+  },
+  {
+   "n": "Almora",
+   "lon": 79.66,
+   "lat": 29.6
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "30 December 1943",
+    "t": "Sri Dev Suman, who started the people’s association of Tehri, is jailed by the king’s government.",
+    "s": [
+     "w-suman"
+    ]
+   },
+   {
+    "d": "25 July 1944",
+    "t": "Suman dies in prison after a fast of 84 days. He was 28.",
+    "s": [
+     "w-suman"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "11 January 1948",
+    "t": "Nagendra Saklani, a young communist, is shot dead at Kirti Nagar while leading people against the king’s rule.",
+    "s": [
+     "w-saklani"
+    ]
+   },
+   {
+    "d": "1 August 1949",
+    "t": "Tehri Garhwal is merged into the United Provinces.",
+    "s": [
+     "w-garhwal",
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

@@ -14,15 +14,16 @@
 
 ## What is ready
 
-- **Chapter 1, Quit India to Partition**: twelve events, from the Cripps Mission to August 1947, and a chapter page with the short story, the camps, a table of who stood where, and the dates before 1942.
-- **28 people**, each with one life story that never changes and then how each side sees that person.
-- **122 sources**, each marked as a reference page, a first-hand document, a study, or a writer of the Left or the Right.
+- **Chapter 1, Quit India to Partition**: twelve events at the Centre and seven stories from the states, and a chapter page with the short story, the camps, a table of who stood where, and the dates before 1942.
+- **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there.
+- **74 people**, each with one life story that never changes and then how each side sees that person.
+- **More than 350 sources**, each marked as a reference page, a first-hand document, a study, or a writer of the Left or the Right.
 - The other eleven chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 
 1. **What happened**: dates, numbers and the points on which both sides agree. The switch never changes this part.
-2. **Two tellings**: the same four questions, answered by each side the way its own thinkers would answer them, and a quote in each side's own words.
+2. **Two tellings**: the same questions, answered by each side the way its own thinkers would answer them. Every answer names the leader or writer who held that view, with the year, and there are quotes in each side's own words.
 3. **Hard questions**: two that the Left would rather not be asked, and two for the Right.
 4. **Outside the two camps**: people who do not fit on a line from Left to Right.
 5. **Still disputed**, and a numbered source for every passage.
@@ -64,7 +65,7 @@ On Android, open that address in Chrome and choose **Add to Home screen**. After
 
 ```sh
 python3 tools/check_content.py       # content: sources, links, equal treatment of both sides
-python3 tools/make_offline_list.py   # refresh the list of files saved for offline reading
+python3 tools/make_lists.py          # refresh the lists of events, people and offline files
 node tools/test_app.mjs              # open every page in a real browser, laptop and phone
 python3 tools/check_links.py         # now and then: does every source still open?
 ```
@@ -80,6 +81,7 @@ assets/js/                boot (first paint), settings, place (keeps the reader'
 content/index.json        the twelve chapters
 content/chapters/1.json   the chapter page
 content/events/1/*.json   one file for each event
+content/states.json       the states, and content/states/*.json with a page for each
 content/people.json       people and picture credits
 content/sources.json      every source, once
 content/i18n/en.json      the words of the interface

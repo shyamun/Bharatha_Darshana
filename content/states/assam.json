@@ -1,0 +1,88 @@
+{
+ "id": "assam",
+ "lead": {
+  "t": "In 1946 London’s plan put Assam in one group with Bengal, where the Muslim League would have had the votes. Gopinath Bordoloi, the premier, refused, and Gandhi told him to. Who may settle on the land of Assam was a burning question even then.",
+  "s": [
+   "w-mission",
+   "w-bordoloi"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Gauhati",
+   "lon": 91.75,
+   "lat": 26.18
+  },
+  {
+   "n": "Gohpur",
+   "lon": 93.63,
+   "lat": 26.88
+  },
+  {
+   "n": "Shillong",
+   "lon": 91.88,
+   "lat": 25.57
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "24 August 1942 – 11 February 1946",
+    "t": "Muhammed Saadulah of the League is premier. His plan to settle farmers from Bengal on state land divides the province.",
+    "s": [
+     "w-saadulah",
+     "w-bordoloi"
+    ]
+   },
+   {
+    "d": "20 September 1942",
+    "t": "At Gohpur police shoot two marchers dead as they carry the flag to the police station.",
+    "s": [
+     "w-gohpur"
+    ]
+   },
+   {
+    "d": "16 May 1946",
+    "t": "The Cabinet Mission groups Assam with Bengal. Bordoloi, premier since February, fights the plan until it falls.",
+    "s": [
+     "w-mission",
+     "w-bordoloi"
+    ]
+   },
+   {
+    "d": "6 – 7 July 1947",
+    "t": "Sylhet votes to join East Bengal. Assam keeps only Karimganj.",
+    "s": [
+     "w-sylhet"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "1947 – 1950",
+    "t": "Hindu refugees from East Pakistan settle in Assam.",
+    "s": [
+     "w-riots50",
+     "w-bordoloi"
+    ]
+   },
+   {
+    "d": "5 August 1950",
+    "t": "Bordoloi dies in office.",
+    "s": [
+     "w-bordoloi"
+    ]
+   },
+   {
+    "d": "15 August 1950",
+    "t": "One of the strongest earthquakes ever measured kills more than 1,500 people in Assam.",
+    "s": [
+     "w-quake"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "gopinath-bordoloi"
+ ]
+}

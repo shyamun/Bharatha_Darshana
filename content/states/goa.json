@@ -1,0 +1,74 @@
+{
+ "id": "goa",
+ "lead": {
+  "t": "Goa had been Portuguese for more than four hundred years. When a socialist from the north spoke in Margao in June 1946, he broke a ban on public meetings and started a fight that lasted fifteen years.",
+  "s": [
+   "w-goa-movement",
+   "w-goa"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Margao",
+   "lon": 73.96,
+   "lat": 15.27
+  },
+  {
+   "n": "Panjim",
+   "lon": 73.83,
+   "lat": 15.5
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1944",
+    "t": "T. B. Cunha publishes a booklet, Denationalisation of Goans, on how Portuguese rule has cut Goans off from India.",
+    "s": [
+     "w-cunha"
+    ]
+   },
+   {
+    "d": "18 June 1946",
+    "t": "Ram Manohar Lohia and Juliao Menezes hold a meeting at Margao. Both are arrested, and Lohia is put out of Goa.",
+    "s": [
+     "w-goa-movement",
+     "w-lohia"
+    ]
+   },
+   {
+    "d": "October – November 1946",
+    "t": "Goans offer satyagraha. Their leaders are arrested, and some are sent to prison in Portugal.",
+    "s": [
+     "w-goa-movement"
+    ]
+   },
+   {
+    "d": "June 1947",
+    "t": "Goan groups meet in Bombay and ask Portugal to quit India.",
+    "s": [
+     "w-goa-movement"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "3 August 1947",
+    "t": "Lohia warns that freedom for India will not bring freedom for Goa, and that Goans must go on with their struggle.",
+    "s": [
+     "w-goa-movement"
+    ]
+   },
+   {
+    "d": "January 1948",
+    "t": "Nehru asks Portugal to talk about joining Goa to India. It refuses.",
+    "s": [
+     "w-goa-movement"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "ram-manohar-lohia"
+ ]
+}

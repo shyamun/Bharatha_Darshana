@@ -1,0 +1,58 @@
+{
+ "id": "chhattisgarh",
+ "lead": {
+  "t": "Forests, iron ore and Adivasi villages covered most of this land. Its princes tried to stay together in a union of their own. It lasted a few months, and the next century began before Chhattisgarh got a government to itself.",
+  "s": [
+   "w-chhattisgarh",
+   "p-menon"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Raipur",
+   "lon": 81.63,
+   "lat": 21.25
+  },
+  {
+   "n": "Jagdalpur, Bastar",
+   "lon": 82.03,
+   "lat": 19.08
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "1946",
+    "t": "Khubchand Baghel, a doctor who will later ask for a separate Chhattisgarh, is elected from Raipur.",
+    "s": [
+     "w-baghel"
+    ]
+   },
+   {
+    "d": "1 August 1947",
+    "t": "Princes of Chhattisgarh and Orissa set up the Eastern States Union. Bastar and Mayurbhanj stay out.",
+    "s": [
+     "p-menon"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "15 December 1947",
+    "t": "Patel meets the rulers at Nagpur. They agree to sign away their states.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1 January 1948",
+    "t": "Fifteen states, Bastar the largest, join the Central Provinces.",
+    "s": [
+     "p-menon",
+     "w-bastar"
+    ]
+   }
+  ]
+ },
+ "people": []
+}

@@ -1,7 +1,7 @@
 // Opens the real site in a real browser and checks it the way a reader would use it.
 //
 //   node tools/test_app.mjs                 every test
-//   node tools/test_app.mjs pages offline   only these parts (pages, switch, layout, panels, offline)
+//   node tools/test_app.mjs pages offline   only these parts (pages, names, states, switch, layout, panels, offline)
 //
 // Needs Node 18 or newer and Playwright with Chromium.
 import { createServer } from 'node:http';
@@ -61,12 +61,17 @@ const html = (page, name) => page.evaluate((n) => document.documentElement.datas
 const pick = (page, name, value, inside = '') => page.locator(`${inside} input[data-pref="${name}"][value="${value}"]`).first().check({ force: true });
 const settle = (page) => page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
 
-const chapterFile = await read('content/chapters/1.json');
+const { chapters } = await read('content/index.json');
+const opened = chapters.filter((c) => c.ready).map((c) => c.n);
+const files = await Promise.all(opened.map((n) => read(`content/chapters/${n}.json`)));
 const peopleFile = (await read('content/people.json')).people;
-const events = chapterFile.events.map((id) => `1-${id}`);
+const events = files[0].events.map((id) => `1-${id}`);
+const stories = files.flatMap((c) => c.states.map((id) => `${c.n}-${id}`));
 const persons = Object.keys(peopleFile).map((id) => `person-${id}`);
-const ALL = ['home', 'chapter-1', ...events, 'people', ...persons, 'about'];
-const MAIN = ['home', 'chapter-1', events[1], events[8], 'people', persons[5], 'about'];
+const states = Object.keys((await read('content/states.json')).states).map((id) => `state-${id}`);
+const last = files.at(-1);
+const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...files.flatMap((c) => c.events.map((id) => `${c.n}-${id}`)), ...stories, 'states', ...states, 'people', ...persons, 'about'];
+const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'states', 'state-kerala', 'people', persons[5], 'about'];
 
 // What must be true of every page.
 const lookOver = (known) => {
@@ -78,7 +83,7 @@ const lookOver = (known) => {
   if (!document.title || document.title.includes('undefined')) faults.push('has no title');
   const text = document.body.innerText;
   for (const bad of ['undefined', 'NaN', '[object', 'null,']) if (text.includes(bad)) faults.push(`shows "${bad}"`);
-  const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|kind|kinds|camp|stand|sources|map|draft|jump|about|error)\.[a-z]+(\.[a-z]+)*\b/g);
+  const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|draft|jump|about|error)\.[a-z]+(\.[a-z]+)*\b/g);
   if (raw && raw.some((w) => !/\.(com|in|org)$/.test(w))) faults.push(`shows a word key: ${raw[0]}`);
   for (const img of main.querySelectorAll('img')) { img.loading = 'eager'; if (!img.getAttribute('src')) faults.push('has a picture without a file'); }
   for (const a of document.querySelectorAll('a[href^="#"]:not([data-cite]):not(.skip)')) {
@@ -86,6 +91,7 @@ const lookOver = (known) => {
     if (!known.includes(to)) faults.push(`has a dead link: #${to}`);
   }
   for (const a of document.querySelectorAll('a[target="_blank"]')) if (!/^https:\/\//.test(a.href) || !a.rel.includes('noopener')) faults.push(`has an unsafe link: ${a.href}`);
+  for (const b of document.querySelectorAll('.seg .face')) if (b.offsetParent && b.scrollWidth > b.clientWidth + 1) { faults.push(`cuts off the word "${b.textContent.trim()}" on a switch`); break; }
   const listed = new Set([...main.querySelectorAll('#sources .src-n')].map((n) => n.textContent));
   for (const c of main.querySelectorAll('.cite')) for (const n of c.textContent.split(', ')) if (!listed.has(n)) faults.push(`source ${n} is not in the list`);
   for (const el of document.querySelectorAll('button, a[href], input')) {
@@ -130,10 +136,51 @@ const PARTS = {
     check(!broken.length, `pictures that do not load: ${broken}`);
     // A page that does not exist says so and offers a way back.
     const lost = await reader('phone', { expect: ['404', 'Page could not be shown'] });
-    for (const name of ['nothing-here', 'chapter-2', '1-no-such-event', 'person-nobody', 'person-constructor', '%3Cimg%3E', '%']) {
+    const closed = chapters.find((c) => !c.ready);
+    for (const name of ['nothing-here', ...(closed ? [`chapter-${closed.n}`] : []), '1-no-such-event', 'person-nobody', 'person-constructor', 'state-nowhere', 'state-constructor', '%3Cimg%3E', '%']) {
       await lost.go(name);
       check(await lost.locator('#main a.button[href="#home"]').count() === 1, `#${name} shows the "could not be opened" page`);
     }
+  },
+
+  // Every answer says who held that view, on its own side only, and the name leads to that person's page.
+  async names() {
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go(events[0]);
+      for (const name of [...events, ...stories]) {
+        await page.to(name);
+        const seen = await page.evaluate(() => {
+          const answers = [...document.querySelectorAll('.duo.ask .side')].filter((side) => side.querySelector('.says'));
+          const all = [...document.querySelectorAll('.duo.ask .side')].length;
+          const empty = answers.filter((a) => !a.querySelector('.says').innerText.trim()).length;
+          return { all, named: answers.length, empty, questions: document.querySelectorAll('.duo.ask .mid h3').length };
+        });
+        check(seen.questions >= 3 && seen.named >= seen.questions * 2 && !seen.empty, `${kind} ${name}: every answer names its speaker (${JSON.stringify(seen)})`);
+      }
+      const link = page.locator('.says a').first();
+      const to = (await link.getAttribute('href')).slice(1);
+      await link.click(); await ready(page, to);
+      check((await page.locator('#main h1').textContent()).length > 3, `${kind}: a speaker's name opens that person's page`);
+      await page.context().close();
+    }));
+  },
+
+  // The states: every state is listed once, opens from the list, and shows facts for every ready chapter.
+  async states() {
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go('states');
+      const listed = await page.evaluate(() => [...document.querySelectorAll('.state-list a')].map((a) => a.getAttribute('href').slice(1)));
+      check(listed.length === states.length && new Set(listed).size === states.length, `${kind}: all ${states.length} states are listed once (${listed.length})`);
+      await page.locator('.state-list a[href="#state-kerala"]').click(); await ready(page, 'state-kerala');
+      const parts = await page.evaluate(() => [...document.querySelectorAll('[id^="years-"]')].map((e) => e.querySelectorAll('.steps li').length));
+      check(parts.length === opened.length && parts.every((n) => n > 0), `${kind}: Kerala has facts for every chapter (${parts})`);
+      const story = await page.locator('.state-story a[href^="#1-"]').first().getAttribute('href');
+      await page.to(story.slice(1));
+      check(await page.locator('a[href="#state-kerala"]').count() > 0, `${kind}: a state story leads back to its state`);
+      await page.context().close();
+    }));
   },
 
   // The Left / Both / Right switch.
@@ -397,7 +444,7 @@ const PARTS = {
     });
     check(!missing.length, `files not saved for offline: ${missing}`);
     await page.context().setOffline(true);
-    for (const name of ['home', 'chapter-1', events[11], persons[0], 'about']) {
+    for (const name of ['home', 'chapter-1', events[11], stories.at(-1), 'state-kerala', persons[0], 'about']) {
       await page.goto(`${SITE}#${name}`); await page.reload();
       const ok = await page.waitForFunction((n) => document.documentElement.dataset.shown === n && document.querySelector('#main h1') && !document.querySelector('#main a.button[href="#home"]'), name, { timeout: 8000 }).then(() => true, () => false);
       check(ok, `${name} opens without internet`);

@@ -5,7 +5,23 @@
  "when": "1944 – July 1945",
  "start": "1944-09-09",
  "place": "Bombay and Simla",
- "pins": [{"n": "Bombay", "lon": 72.8, "lat": 18.95}, {"n": "Simla", "lon": 77.17, "lat": 31.1}],
+ "touches": [
+  "himachal-pradesh",
+  "maharashtra",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Bombay",
+   "lon": 72.8,
+   "lat": 18.95
+  },
+  {
+   "n": "Simla",
+   "lon": 77.17,
+   "lat": 31.1
+  }
+ ],
  "title": "Rajaji’s formula, Gandhi and Jinnah, Simla",
  "oneLine": "Three attempts at a deal between Congress and the League. All three fail, and Jinnah comes out stronger.",
  "headline": {
@@ -13,71 +29,321 @@
   "right": "Talks that made Jinnah a king"
  },
  "speakers": {
-  "left": "Communists, who pressed for a Congress–League agreement, and liberals around Rajagopalachari.",
-  "right": "Savarkar, Mookerjee and the Hindu Mahasabha, who marched against the talks."
+  "left": "P. C. Joshi, whose Communist Party pressed for a Congress–League agreement; Jayaprakash Narayan, who refused one; and E. M. S. Namboodiripad, looking back.",
+  "right": "Savarkar and Mookerjee, whose Hindu Mahasabha marched against the talks, and later H. V. Seshadri of the RSS."
  },
  "facts": {
   "steps": [
-   {"d": "6 May 1944", "t": "Gandhi is freed from detention on health grounds. The other Congress leaders stay in jail.", "s": ["w-rajaji-formula", "p-cpi-welcome"]},
-   {"d": "1944", "t": "C. Rajagopalachari offers a formula. The League backs independence now. After the war, all adults in the Muslim-majority districts next to each other vote on whether to separate. Defence, trade and communications stay shared.", "s": ["w-rajaji-formula"]},
-   {"d": "9 September 1944", "t": "Gandhi begins talks at Jinnah’s house in Bombay on the basis of the formula. After about two weeks they fail.", "s": ["w-rajaji-formula", "w-jinnah"]},
-   {"d": "14 June 1945", "t": "Viceroy Wavell offers a new council of Indians, with equal numbers of “caste Hindus” and Muslims.", "s": ["w-simla"]},
-   {"d": "25 June – 14 July 1945", "t": "Leaders meet at Simla. Azad, a Muslim, leads the Congress side. Jinnah says only the League may name Muslims. Wavell gives up.", "s": ["w-simla"]}
+   {
+    "d": "6 May 1944",
+    "t": "Gandhi is freed from detention on health grounds. The other Congress leaders stay in jail.",
+    "s": [
+     "w-rajaji-formula",
+     "p-cpi-welcome"
+    ]
+   },
+   {
+    "d": "1944",
+    "t": "C. Rajagopalachari offers a formula. The League backs independence now. After the war, all adults in the Muslim-majority districts next to each other vote on whether to separate. Defence, trade and communications stay shared.",
+    "s": [
+     "w-rajaji-formula"
+    ]
+   },
+   {
+    "d": "9 September 1944",
+    "t": "Gandhi begins talks at Jinnah’s house in Bombay on the basis of the formula. After about two weeks they fail.",
+    "s": [
+     "w-rajaji-formula",
+     "w-jinnah"
+    ]
+   },
+   {
+    "d": "14 June 1945",
+    "t": "Viceroy Wavell offers a new council of Indians, with equal numbers of “caste Hindus” and Muslims.",
+    "s": [
+     "w-simla"
+    ]
+   },
+   {
+    "d": "25 June – 14 July 1945",
+    "t": "Leaders meet at Simla. Azad, a Muslim, leads the Congress side. Jinnah says only the League may name Muslims. Wavell gives up.",
+    "s": [
+     "w-simla"
+    ]
+   }
   ],
-  "numbers": [
-  ]
+  "numbers": []
  },
  "agree": [
-  {"t": "Simla failed because Jinnah claimed the right to name every Muslim member.", "s": ["w-simla", "r-keer"]},
-  {"t": "Jinnah left both rounds of talks with more standing than he had before.", "s": ["r-keer", "w-simla"]}
+  {
+   "t": "Simla failed because Jinnah claimed the right to name every Muslim member.",
+   "s": [
+    "w-simla",
+    "r-keer"
+   ]
+  },
+  {
+   "t": "Jinnah left both rounds of talks with more standing than he had before.",
+   "s": [
+    "r-keer",
+    "w-simla"
+   ]
+  }
  ],
  "tellings": [
   {
    "q": "Was Rajaji’s formula wise?",
-   "left": {"t": "It was honest. A demand backed by millions could not be answered with slogans. Rajaji said: let all the people of those districts, Hindu, Muslim and Sikh, vote after freedom, and let us throw out the British together first. Communists had been asking Congress and the League to join hands since 1942. If a union has to be held by force, they argued, it is not a union. A people who feel safe do not leave.", "s": ["w-rajaji-formula", "p-cpi-pakistan", "p-cpi-welcome"]},
-   "right": {"t": "It gave away the country before the bargaining began. For the first time a senior Congressman put Partition on paper, with Gandhi’s blessing. Savarkar answered that the provinces were not the private property of Gandhi and Rajaji, to be given to anyone they liked. Mookerjee and Srinivasa Sastri opposed it too. Once the principle was accepted, only the size of Pakistan was left to discuss.", "s": ["r-keer", "w-rajaji-formula"]}
+   "left": {
+    "by": [
+     {
+      "p": "pc-joshi",
+      "w": "1944"
+     },
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1943"
+     }
+    ],
+    "t": "The Left did not agree. P. C. Joshi’s Communist Party had backed such a settlement since 1942. The League, he wrote, had become “an anti-imperialist organisation expressing the freedom urge of the Muslim peoples”. Rajaji’s formula said: let all the people of those districts, Hindu, Muslim and Sikh, vote after freedom, and let us throw out the British together first. Jayaprakash Narayan had already answered from hiding. “The League is in league with Britain,” he wrote, and a settlement with it “in no way strengthens the forces of freedom”.",
+    "s": [
+     "l-joshi-cc",
+     "w-rajaji-formula",
+     "p-cpi-pakistan",
+     "l-jp"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1944"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1944"
+     }
+    ],
+    "t": "It gave away the country before the bargaining began. For the first time a senior Congressman put Partition on paper, with Gandhi’s blessing. Savarkar answered in July 1944 that the provinces were not the private property of Gandhi and Rajaji, to be given to anyone they liked. Mookerjee told the Mahasabha that December that Jinnah’s standing had been on the wane until Gandhi blessed the formula “and thus gave the League a fresh lease of life”. Once the principle was accepted, this side says, only the size of Pakistan was left to discuss.",
+    "s": [
+     "r-statements",
+     "r-madhok-spm",
+     "r-keer",
+     "w-rajaji-formula"
+    ]
+   }
   },
   {
    "q": "Should Gandhi have gone to Jinnah?",
-   "left": {"t": "Yes. The empire’s best argument was that Indians could not agree. The Communist paper People’s War welcomed Gandhi’s release by saying that every League member was waiting to see what he would do. It believed that together the two parties could win a national government. Gandhi went to Jinnah’s house again and again. It failed because Jinnah wanted Pakistan first and freedom later, and Gandhi wanted freedom first.", "s": ["p-cpi-welcome", "w-rajaji-formula"]},
-   "right": {"t": "No. By going again and again to Jinnah’s door he told India that one man spoke for all Muslims. Muslims who stood against the League, in Punjab, Sindh, Bengal and the Frontier, were left standing alone. The Mahasabha called an Akhand Hindustan conference in October 1944, and Tara Singh came to it. Savarkar said the cry of Quit India had ended, as he had warned, in a cry of Split India.", "s": ["r-keer", "w-opposed"]}
+   "left": {
+    "by": [
+     {
+      "p": "pc-joshi",
+      "w": "1944"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "Yes, said P. C. Joshi. After the rising of 1942 had failed, he wrote, serious patriots could see that “Congress-League unity was the only practical way out”. His paper told readers that every League member was waiting to see what Gandhi would do. Looking back, E. M. S. Namboodiripad was cooler. His own party, he wrote, had treated the talks “as a divine cure for the Congress-League conflicts”, and had missed the rivalry of Hindu and Muslim business classes behind the quarrel. The talks failed because Jinnah wanted Pakistan first and freedom later, and Gandhi wanted freedom first.",
+    "s": [
+     "l-joshi-cc",
+     "p-cpi-welcome",
+     "l-ems",
+     "w-rajaji-formula"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1944"
+     }
+    ],
+    "t": "No. “From ‘Quit India’ the Congress has inevitably landed on ‘Split India’,” Savarkar said that July. By going again and again to Jinnah’s door, this side argues, Gandhi told India that one man spoke for all Muslims. Muslims who stood against the League, in Punjab, Sindh, Bengal and the Frontier, were left standing alone. The Mahasabha kept an anti-Pakistan week in August, and in October it called a conference for an undivided India. Tara Singh, the Sikh leader, came to it. Savarkar asked people not to blame Rajaji alone, who had only been “a willing tool in the hands of Gandhiji”.",
+    "s": [
+     "r-statements",
+     "r-keer",
+     "w-opposed"
+    ]
+   }
   },
   {
    "q": "Why did Simla fail?",
-   "left": {"t": "Because Britain gave one man a veto. Wavell’s own plan could have gone ahead without the League, and it did not. The scheme also sorted Indians by religion and caste before it gave them any power, and even Gandhi disliked the words “caste Hindus”. Congress came with a Muslim president and spoke as a party of all Indians. The Viceroy counted communities, not citizens. That is how an empire prefers its subjects.", "s": ["w-simla"]},
-   "right": {"t": "Because it began from an unjust sum. A community that the Mahasabha counted as 22% of Indians was offered the same number of seats as caste Hindus, who were more than half. The Mahasabha was not even invited. It held a protest week in July 1945 with meetings across the country. And even that was not enough for Jinnah, who wanted to pick every Muslim himself. Congress had accepted parity and got nothing for it.", "s": ["r-keer", "w-simla"]}
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "Because Britain gave one man a veto. Critics of Wavell said at the time that if he had stood firm and gone ahead without the League, Partition could have been avoided. “This cannot be dismissed as meaningless,” writes E. M. S. Namboodiripad: some Muslim leaders in Punjab and Bengal already feared that Pakistan would mean cutting up their own provinces. The scheme also sorted Indians by religion and caste before it gave them any power, and even Gandhi disliked the words “caste Hindus”. Congress came with a Muslim president, as a party of all Indians. The Viceroy counted communities, not citizens.",
+    "s": [
+     "l-ems",
+     "w-simla"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1945"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Because it began from an unjust sum. Savarkar put it in figures: the plan raised a Muslim minority of 25 per cent to parity with a Hindu majority of 75. His party was not even invited. It held protest meetings that July in Lahore, Amritsar, Delhi, Calcutta, Bombay, Poona and other cities. H. V. Seshadri writes that Gandhi objected to parity between Hindus and Muslims, but that the protest “remained only on paper” and the talks went on. Even that was not enough for Jinnah, who wanted to pick every Muslim himself. Congress had accepted parity and got nothing for it.",
+    "s": [
+     "r-statements",
+     "r-seshadri",
+     "w-simla"
+    ]
+   }
   },
   {
    "q": "What was the result?",
-   "left": {"t": "A door closed. Many writers call Simla perhaps the last real chance for a united and free India. When it shut, the argument moved from the table to the ballot box, and then to the street. The people who lost most were ordinary Muslims and Hindus who lived side by side, and who had not been asked about any of this. Leaders on every side had gone on bargaining over their heads.", "s": ["w-simla", "w-1946"]},
-   "right": {"t": "Jinnah became the sole spokesman without winning a single argument. He had refused twice and been rewarded twice. Muslim politicians in Punjab and Bengal could see which side was rising. Six months later the League swept the Muslim seats. If Congress had treated him as one party leader among others, as Punjab’s Unionists tried to do, Pakistan might have stayed a slogan.", "s": ["w-simla", "w-1946", "w-khizar", "r-keer"]}
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "A door closed. After Simla, writes Namboodiripad, people “felt helpless before the obstinacy of Jinnah and Britain’s encouragement to it”, and had little hope left. Many writers call the conference perhaps the last real chance for a united and free India. When it failed, the argument moved from the table to the ballot box, and then to the street. The people who lost most were ordinary Muslims and Hindus who lived side by side, and who had not been asked about any of this. Leaders on every side had gone on bargaining over their heads.",
+    "s": [
+     "l-ems",
+     "w-simla",
+     "w-1946"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Jinnah became the sole spokesman without winning a single argument. By breaking the talks, says H. V. Seshadri, he gave notice to every ambitious Muslim that the road to power ran “only through the League”. Seshadri repeats a story told by the journalist Durga Das, who asked Jinnah why he had refused parity. “Am I a fool to accept this when I am offered Pakistan on a platter?” Jinnah is said to have replied. Muslim politicians in Punjab and Bengal could see which side was rising. Six months later the League swept the Muslim seats.",
+    "s": [
+     "r-seshadri",
+     "w-simla",
+     "w-1946",
+     "w-khizar"
+    ]
+   }
   }
  ],
  "voices": {
   "left": [
-   {"who": "People’s War", "role": "Communist Party weekly, editorial", "when": "14 May 1944", "text": "Every Leaguer is looking to Gandhiji, to see what he does to accept their right of self-determination and negotiate with their leader Mr. Jinnah…", "s": ["p-cpi-welcome"]}
+   {
+    "p": "pc-joshi",
+    "who": "P. C. Joshi",
+    "role": "General secretary of the Communist Party",
+    "when": "December 1944",
+    "text": "When we first began to agitate for Congress-League unity, the cheap gibe hurled at us was that we were advancing an impossible slogan only to escape joining the coming ‘national struggle’ ourselves.",
+    "s": [
+     "l-joshi-cc"
+    ]
+   }
   ],
   "right": [
-   {"who": "V. D. Savarkar", "role": "President, Hindu Mahasabha", "when": "July 1944", "text": "The Indian provinces were not the private properties of Gandhiji and Rajaji so that they could make a gift of them to anyone they liked.", "s": ["r-keer"]}
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "Hindu Mahasabha president, at Bilaspur",
+    "when": "December 1944",
+    "text": "Once we allow religious considerations to determine the sovereignty of particular areas in India, which will by no means be confined to one single community following one religion, there will be no peace and progress for us.",
+    "s": [
+     "r-madhok-spm"
+    ]
+   }
   ]
  },
  "hard": {
   "left": [
-   {"q": "Did self-determination help the League?", "a": "It gave the League respectable friends. In 1942 the Communist Party said it conceded “the just essence of the Pakistan demand”. It hoped this would lead to unity. It did not.", "s": ["p-cpi-pakistan", "r-cpi"]},
-   {"q": "What about those who did not want to leave?", "a": "Sikh leaders called the formula a betrayal, because Sikhs had no district where they were a majority. Any vote by district would have cut their people in two.", "s": ["w-rajaji-formula", "w-tara"]}
+   {
+    "q": "Did self-determination help the League?",
+    "a": "It gave the League respectable friends. In 1942 the Communist Party said it conceded “the just essence of the Pakistan demand”. It hoped this would lead to unity. It did not.",
+    "s": [
+     "p-cpi-pakistan",
+     "r-cpi"
+    ]
+   },
+   {
+    "q": "What about those who did not want to leave?",
+    "a": "Sikh leaders called the formula a betrayal, because Sikhs had no district where they were a majority. Any vote by district would have cut their people in two.",
+    "s": [
+     "w-rajaji-formula",
+     "w-tara"
+    ]
+   }
   ],
   "right": [
-   {"q": "Was the Mahasabha’s own idea so different?", "a": "In August 1943 Savarkar said he had “no quarrel with Mr Jinnah’s two-nation theory”. He wanted one state with two nations in it. Ambedkar said that on this point the two men were in complete agreement.", "s": ["w-savarkar", "w-two-nation"]},
-   {"q": "What was the alternative to talking?", "a": "The Mahasabha wanted no concession at all. It did not explain how a united India would govern provinces where most voters might refuse it, except by majority rule and a strong army.", "s": ["r-keer", "w-opposed"]}
+   {
+    "q": "Was the Mahasabha’s own idea so different?",
+    "a": "In August 1943 Savarkar said he had “no quarrel with Mr Jinnah’s two-nation theory”. He wanted one state with two nations in it. Ambedkar said that on this point the two men were in complete agreement.",
+    "s": [
+     "w-savarkar",
+     "w-two-nation"
+    ]
+   },
+   {
+    "q": "What was the alternative to talking?",
+    "a": "The Mahasabha wanted no concession at all. It did not explain how a united India would govern provinces where most voters might refuse it, except by majority rule and a strong army.",
+    "s": [
+     "r-keer",
+     "w-opposed"
+    ]
+   }
   ]
  },
  "outside": [
-  {"who": "Jinnah and the League", "t": "He called the formula a maimed and moth-eaten Pakistan. He wanted six full provinces, and separation before the British left, not after.", "s": ["w-rajaji-formula"]},
-  {"who": "Sikhs", "t": "At the conference of October 1944 Tara Singh said that the Sikhs were the gatekeepers of India. He had not come to lend support, he said, but to seek it.", "s": ["r-keer"]}
+  {
+   "who": "Jinnah and the League",
+   "t": "He called the formula a maimed and moth-eaten Pakistan. He wanted six full provinces, and separation before the British left, not after.",
+   "s": [
+    "w-rajaji-formula"
+   ]
+  },
+  {
+   "who": "Sikhs",
+   "t": "At the conference of October 1944 Tara Singh said that the Sikhs were the gatekeepers of India. He had not come to lend support, he said, but to seek it.",
+   "s": [
+    "r-keer"
+   ]
+  }
  ],
  "disputed": [
-  {"q": "Did the talks build up Jinnah?", "t": "Savarkar’s followers and many later writers think so. Defenders of Gandhi say Jinnah was already strong, and that refusing to talk would have proved the British right.", "s": ["r-keer", "w-rajaji-formula"]},
-  {"q": "Who killed the Simla Conference?", "t": "Jinnah’s claim to name all Muslims stopped it. Wavell chose to end it when he could have gone on without him.", "s": ["w-simla"]}
+  {
+   "q": "Did the talks build up Jinnah?",
+   "t": "Savarkar’s followers and many later writers think so. Defenders of Gandhi say Jinnah was already strong, and that refusing to talk would have proved the British right.",
+   "s": [
+    "r-keer",
+    "w-rajaji-formula"
+   ]
+  },
+  {
+   "q": "Who killed the Simla Conference?",
+   "t": "Jinnah’s claim to name all Muslims stopped it. Wavell chose to end it when he could have gone on without him.",
+   "s": [
+    "w-simla"
+   ]
+  }
  ],
- "people": ["c-rajagopalachari", "mahatma-gandhi", "muhammad-ali-jinnah", "lord-wavell", "abul-kalam-azad", "vinayak-damodar-savarkar", "tara-singh"]
+ "people": [
+  "c-rajagopalachari",
+  "mahatma-gandhi",
+  "muhammad-ali-jinnah",
+  "lord-wavell",
+  "abul-kalam-azad",
+  "vinayak-damodar-savarkar",
+  "tara-singh",
+  "pc-joshi",
+  "jayaprakash-narayan",
+  "e-m-s-namboodiripad",
+  "syama-prasad-mookerjee",
+  "h-v-seshadri"
+ ]
 }

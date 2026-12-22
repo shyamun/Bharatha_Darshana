@@ -1,0 +1,337 @@
+{
+ "id": "satara-parallel-government",
+ "chapter": 1,
+ "n": 1,
+ "when": "1943 – 1946",
+ "start": "1943-06-07",
+ "place": "Satara and Sangli, western Maharashtra",
+ "state": "maharashtra",
+ "touches": [],
+ "pins": [
+  {
+   "n": "Satara",
+   "lon": 74.0,
+   "lat": 17.68
+  },
+  {
+   "n": "Kundal",
+   "lon": 74.42,
+   "lat": 17.13
+  },
+  {
+   "n": "Dhule",
+   "lon": 74.78,
+   "lat": 20.9
+  }
+ ],
+ "title": "The parallel government of Satara",
+ "oneLine": "For almost three years hundreds of villages in western Maharashtra govern themselves, in the middle of the British Raj.",
+ "headline": {
+  "left": "Villages that ruled themselves",
+  "right": "The flame of 1942, kept alight"
+ },
+ "speakers": {
+  "left": "Captain Bhau, a raider of the “whirlwind army”, who told his story to P. Sainath at 94, the CPI(M), and E. M. S. Namboodiripad.",
+  "right": "Writers in Organiser, the weekly of the RSS family. They count Satara among the great stands of 1942 and say that Sangh men hid its leader."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "August 1942",
+    "t": "Quit India comes to Satara district. Police fire on people at five places, and eleven are killed.",
+    "s": [
+     "l-nana"
+    ]
+   },
+   {
+    "d": "7 June 1943",
+    "t": "Fighters of the Toofan Sena, the “whirlwind army”, stop a railway pay train near Shenoli and carry off the money.",
+    "s": [
+     "l-captain",
+     "l-satara"
+    ]
+   },
+   {
+    "d": "August 1943",
+    "t": "The prati sarkar, a government of their own, begins to work in the villages. Its best-known leader, Nana Patil, lives in hiding.",
+    "s": [
+     "l-satara",
+     "w-nana-patil"
+    ]
+   },
+   {
+    "d": "10 October 1943",
+    "t": "The fighters take rifles from the police station at Sangaon in Kolhapur district.",
+    "s": [
+     "l-satara"
+    ]
+   },
+   {
+    "d": "14 April 1944",
+    "t": "They stop a treasury van on the road at Chimthana in Dhule district, far to the north.",
+    "s": [
+     "l-satara"
+    ]
+   },
+   {
+    "d": "May 1946",
+    "t": "The parallel government comes to an end. Independence is now in sight, and Nana Patil is out of hiding.",
+    "s": [
+     "l-satara",
+     "l-nana"
+    ]
+   },
+   {
+    "d": "1948 – 1957",
+    "t": "Its people go separate ways: to the Peasants and Workers Party, the Communist Party and Congress. In 1957 Satara sends Nana Patil to Parliament.",
+    "s": [
+     "l-captain",
+     "w-nana-patil"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "How long it lasted",
+    "v": "Almost 3 years",
+    "note": "August 1943 to May 1946",
+    "s": [
+     "l-satara"
+    ]
+   },
+   {
+    "k": "Villages it reached",
+    "v": "150 to 1,400",
+    "note": "Every source gives its own number",
+    "s": [
+     "r-qi-unsung",
+     "l-captain",
+     "l-nana"
+    ]
+   },
+   {
+    "k": "Nana Patil in hiding",
+    "v": "44 months",
+    "note": "",
+    "s": [
+     "w-nana-patil"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "It lasted because the villages stood behind it.",
+   "s": [
+    "l-captain",
+    "r-qi-unsung"
+   ]
+  },
+  {
+   "t": "It belongs with Ballia, Midnapore and Bhagalpur among the parallel governments that grew out of Quit India.",
+   "s": [
+    "l-ems",
+    "l-satara",
+    "r-qi-unsung"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the parallel government?",
+   "left": {
+    "by": [
+     {
+      "n": "Captain Bhau of the Toofan Sena",
+      "w": "2016"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "“We were the government here. The Raj could not enter,” Captain Bhau told the journalist P. Sainath in 2016. He was 94, and had led the raid on the pay train as a young man. The villages ran their own courts and markets, shared out grain, and punished moneylenders and landlords who worked with the Raj. “It is unfair to say we ‘looted’ the train,” he insisted. It was “money stolen” from Indians, and they had brought it back. E. M. S. Namboodiripad called such governments “an important development”. In 1942 people did not only protest. In some places they began to rule.",
+    "s": [
+     "l-captain",
+     "l-ems"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Divyansh Dev in Organiser",
+      "w": "2017"
+     }
+    ],
+    "t": "A stand of the whole nation, made by people whom free India forgot. Organiser, the weekly of the RSS family, counts Satara’s “National Government” among the feats of the “unsung heroes” of 1942. Its writer Divyansh Dev repeats that it was “a guerrilla type of struggle” with “solid peasant support”, and sets it beside Ballia, Tamluk and Talcher. He blames the silence on “the Congress leaders’ prejudice and sycophancy towards the Gandhi-Nehru family”. What counts in this telling is not class. It is that farmers far from Delhi took the words “Quit India” at their full meaning.",
+    "s": [
+     "r-qi-unsung"
+    ]
+   }
+  },
+  {
+   "q": "Who sheltered the fighters?",
+   "left": {
+    "by": [
+     {
+      "n": "Captain Bhau of the Toofan Sena",
+      "w": "2016"
+     },
+     {
+      "n": "Shamsul Islam, historian",
+      "w": "2023"
+     }
+    ],
+    "t": "The villages did. “The people were with us,” said Captain Bhau. Nana Patil lived for some months in the village of Dhankawadi, helped by its headman. The historian Shamsul Islam adds the other side of the story: while 1942 was burning, the RSS as an organisation stood apart. The British government in Bombay noted that it had “scrupulously kept itself within the law”. One leader of the Sangh may well have opened his door to a hunted man. That is to his honour, the Left says, and it does not make the Sangh a part of the rising.",
+    "s": [
+     "l-captain",
+     "w-nana-patil",
+     "l-islam",
+     "w-rss"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Writers in Organiser",
+      "w": "2023–2026"
+     }
+    ],
+    "t": "Nationalists did, and men of the RSS were among them. Pandit Satwalekar, the scholar who headed the Sangh in Aundh, “kept in his house Nana Patil of Patri fame safe”, writes Organiser. In Delhi, it says, the local chief Hansraj Gupta hid Aruna Asaf Ali and Jayaprakash Narayan. It sets this against the Communist Party, which stood with Britain’s war: “While the commies went all out to get the nationalist elements arrested, the RSS volunteers sheltered many of them.” The Sangh did not march under its own name, this side says. Its people helped those who did.",
+    "s": [
+     "r-qi-paved",
+     "r-sangh-untold",
+     "r-shield"
+    ]
+   }
+  },
+  {
+   "q": "Whose hero is Nana Patil?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "2022"
+     },
+     {
+      "n": "Captain Bhau of the Toofan Sena",
+      "w": "2016"
+     }
+    ],
+    "t": "The Left’s, by his own later choice. He joined the Peasants and Workers Party in 1948, then stood for the Communist Party, and sat in Parliament for Satara and later for Beed. He became president of the farmers’ union, the Kisan Sabha. The CPI(M) calls the government that he led “a beautiful socialistic dream”. Captain Bhau was less content. “We did achieve Independence,” he said at 94. “But I don’t think the dream was ever realised … today the man who has money rules. This is the state of our freedom.”",
+    "s": [
+     "l-nana",
+     "l-satara",
+     "l-captain",
+     "w-nana-patil"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Writers in Organiser",
+      "w": "2017–2023"
+     }
+    ],
+    "t": "The nation’s, before any party’s. When he fought, Nana Patil was a Congress man who had been to jail eight or nine times. The Communist Party stood against the very rising that made his name. It had “unashamedly stabbed the movement in the back”, as Organiser puts it, and it gave him a ticket only when the Raj was long gone. So this side honours him as a fighter of 1942, together with Matangini Hazra and Kanaklata Barua, and asks why such people “went into oblivion” in the India they had freed.",
+    "s": [
+     "r-qi-unsung",
+     "r-qi-paved",
+     "w-nana-patil"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Captain Bhau (Ramchandra Sripati Lad)",
+    "role": "Fighter of the Toofan Sena, speaking at 94",
+    "when": "2016",
+    "text": "We dreamed of bringing freedom to the common man. It was a beautiful dream.",
+    "s": [
+     "l-captain"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Organiser",
+    "role": "Weekly of the RSS family",
+    "when": "2023",
+    "text": "While the commies went all out to get the nationalist elements arrested, the RSS volunteers sheltered many of them.",
+    "s": [
+     "r-qi-paved"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did the communists back the rising that made Nana Patil famous?",
+    "a": "No. The Communist Party supported the war after Hitler attacked the Soviet Union, and it opposed Quit India in 1942. Nana Patil was a Congress man then, and came to the Left only years later. The Left can be proud of his whole life. It cannot claim that its party stood beside him when it was hardest.",
+    "s": [
+     "w-quit",
+     "w-nana-patil",
+     "l-newsclick"
+    ]
+   },
+   {
+    "q": "What about the punishments?",
+    "a": "Some people called it the “patri sarkar”, after the punishment it gave to robbers, traitors and those who stood in its way. A government in hiding hears no appeals. Nobody can say today how many of the punished were guilty, and the admiring accounts that we read do not ask.",
+    "s": [
+     "w-achyut",
+     "l-satara"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did the RSS take part in the rising?",
+    "a": "Not as an organisation. The government of Bombay noted that it had “scrupulously kept itself within the law” and stayed out of the disturbances. Single members joined, and the Sangh’s own writers name them. But the fight in Satara was led by Congress rebels, with socialists such as Achyut Patwardhan behind them.",
+    "s": [
+     "w-rss",
+     "r-sangh-untold",
+     "w-achyut"
+    ]
+   },
+   {
+    "q": "How sure is the story of the shelter?",
+    "a": "It comes from the Sangh’s own writers, who tell it in nearly the same words each time. We found no paper from the 1940s and no account by Nana Patil that confirms it, and the article on Satwalekar’s life that we read does not mention it. It may be true. It should be told as a claim.",
+    "s": [
+     "r-qi-paved",
+     "r-sangh-untold",
+     "w-satwalekar"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The reformers of Satara",
+   "t": "Nana Patil had worked for ten years with the Prarthana Samaj and the Satyashodhak movement, against caste and ruinous weddings, before he was famous. That work, older than any party line, was part of the soil from which the parallel government grew.",
+   "s": [
+    "w-nana-patil",
+    "l-satara"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many villages?",
+   "t": "Organiser says more than 150. P. Sainath writes at least 150, and Captain Bhau told him over 600. People’s Democracy says over 250. An article of the CPI(M) says over 1,400.",
+   "s": [
+    "r-qi-unsung",
+    "l-captain",
+    "l-satara",
+    "l-nana"
+   ]
+  }
+ ],
+ "people": [
+  "nana-patil",
+  "e-m-s-namboodiripad",
+  "aruna-asaf-ali"
+ ]
+}

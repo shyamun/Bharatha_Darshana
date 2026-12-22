@@ -8,7 +8,7 @@ The text is in `content/`. Open the file, change it, and run:
 
 ```sh
 python3 tools/check_content.py
-python3 tools/make_offline_list.py
+python3 tools/make_lists.py
 ```
 
 Use curly quotes (“ ” ’) in the text. Read [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md) first: a change to one side's telling may need a matching change on the other.
@@ -25,16 +25,29 @@ Use curly quotes (“ ” ’) in the text. Read [docs/EDITORIAL_POLICY.md](docs
 | `headline`, `speakers` | one line for each side, and who is speaking |
 | `facts.steps`, `facts.numbers` | what happened, in order, and the numbers |
 | `agree` | points on which both sides agree |
-| `tellings` | four questions, each with a `left` and a `right` answer of 45 to 110 words |
-| `voices` | quotes: who, role, when, exact words |
+| `tellings` | four questions, each with a `left` and a `right` answer of 45 to 110 words. `by` says who held that view: `{"p": "person-id", "w": "1942"}` for someone with a page, `{"n": "Name", "w": "1942"}` for someone without |
+| `voices` | quotes: who, role, when, exact words, and `p` if the person has a page |
+| `touches` | the states that this event touched, by id |
 | `hard` | two hard questions for each side |
 | `outside`, `disputed` | voices outside the two camps, and open questions |
 | `people` | ids from `content/people.json` |
 | `care` | optional note for pages about violence |
 
 3. Every text has `t` (the text) and `s` (a list of source ids). New sources go into `content/sources.json` once, with a mark: `fact`, `primary`, `study`, `left` or `right`.
-4. Add the event's id to the chapter file, `content/chapters/<n>.json`.
+4. Add the event's id to the list `events` in the chapter file, `content/chapters/<n>.json`.
 5. Run the checks in the [README](README.md#before-every-change).
+
+## Write a story from a state
+
+It is an event file like the others, with two differences: it has `state` with the id of the state, and three or four questions. Its id goes into the list `states` of the chapter file.
+
+## Add facts to a state
+
+Each state has a file in `content/states/`. The list for a chapter stands under its number in `chapters`: date `d`, text `t`, sources `s`.
+
+## Add a person
+
+Add the person to `content/people.json`: name, role, years, camp, and a life story `bio` with sources. Add `left` and `right`, how each side sees that person, only when you have a source for it.
 
 ## Add a chapter
 

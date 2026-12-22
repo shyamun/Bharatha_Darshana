@@ -1,0 +1,79 @@
+{
+ "id": "manipur",
+ "lead": {
+  "t": "War came to Manipur before politics did. Then it wrote a constitution of its own and elected an assembly in 1948, four years before India’s first general election. A year later its maharaja signed the state away in Shillong. Whether he was free to refuse is disputed to this day.",
+  "s": [
+   "w-manipur",
+   "w-manipur-state",
+   "w-imphal"
+  ]
+ },
+ "pins": [
+  {
+   "n": "Imphal",
+   "lon": 93.94,
+   "lat": 24.81
+  },
+  {
+   "n": "Moirang",
+   "lon": 93.77,
+   "lat": 24.5
+  }
+ ],
+ "chapters": {
+  "1": [
+   {
+    "d": "March – July 1944",
+    "t": "The Japanese army and Bose’s INA fight for Imphal. They are beaten in the largest defeat Japan had suffered until then.",
+    "s": [
+     "w-imphal",
+     "w-ina"
+    ]
+   },
+   {
+    "d": "March 1946",
+    "t": "Hijam Irabot, who married into the royal family and became a communist, comes home after years of jail and exile.",
+    "s": [
+     "w-irabot"
+    ]
+   },
+   {
+    "d": "July – August 1947",
+    "t": "Manipur gets a constitution of its own. On 11 August the maharaja joins India for defence, foreign affairs and communications.",
+    "s": [
+     "w-manipur",
+     "w-manipur-state"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "d": "June – July 1948",
+    "t": "The state elects an assembly. Irabot wins a seat, but goes underground after a clash with the police in September.",
+    "s": [
+     "w-irabot",
+     "w-manipur-state"
+    ]
+   },
+   {
+    "d": "21 September 1949",
+    "t": "In Shillong Maharaja Bodhchandra signs a merger with India. The assembly is not asked.",
+    "s": [
+     "w-manipur",
+     "w-manipur-state"
+    ]
+   },
+   {
+    "d": "15 October 1949",
+    "t": "The Centre takes over. The assembly is dissolved.",
+    "s": [
+     "w-manipur-state",
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "people": [
+  "hijam-irabot"
+ ]
+}
