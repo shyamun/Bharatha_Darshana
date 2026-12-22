@@ -43,8 +43,8 @@ The reader stays at the same question when the telling flips. Choices are kept o
 It is a static site with no build step. Any web server works:
 
 ```sh
-git clone https://github.com/shyamun/bharatha_darshana.git
-cd bharatha_darshana
+git clone https://github.com/shyamun/Bharatha_Darshana.git
+cd Bharatha_Darshana
 python3 -m http.server 8000
 ```
 
@@ -54,7 +54,7 @@ Then open <http://localhost:8000>. Opening `index.html` directly from the disk d
 
 1. On GitHub, open **Settings → Pages** in this repository.
 2. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-3. After a minute the site is live at `https://shyamun.github.io/bharatha_darshana/`.
+3. After a minute the site is live at `https://shyamun.github.io/Bharatha_Darshana/`.
 
 On Android, open that address in Chrome and choose **Add to Home screen**. After the first visit the whole site also opens without internet.
 

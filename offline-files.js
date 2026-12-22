@@ -1,5 +1,5 @@
 // Made by tools/make_offline_list.py. Do not edit by hand.
-self.VERSION = 'e8a248c0fb80';
+self.VERSION = '1af0189920c5';
 self.FILES = [
  "./",
  "assets/css/app.css",

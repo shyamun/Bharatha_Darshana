@@ -3,7 +3,7 @@ import { esc, icon } from './util.js';
 import { t } from './i18n.js';
 import { cite } from './cite.js';
 
-export const REPO = 'https://github.com/shyamun/bharatha_darshana';
+export const REPO = 'https://github.com/shyamun/Bharatha_Darshana';
 
 // A sentence or paragraph with its source numbers. data-say marks what "Listen" reads.
 export const para = (block, cls = '') => `<p${cls ? ` class="${cls}"` : ''} data-say>${esc(block.t)}${cite(block.s)}</p>`;

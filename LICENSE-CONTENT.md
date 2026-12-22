@@ -6,7 +6,7 @@ Full licence: <https://creativecommons.org/licenses/by-sa/4.0/legalcode>
 
 You may share and adapt this text for any purpose, including commercially, as long as you:
 
-- **give credit**: "Bharatha Darshana contributors, https://github.com/shyamun/bharatha_darshana", with a link to the licence and a note of any changes; and
+- **give credit**: "Bharatha Darshana contributors, https://github.com/shyamun/Bharatha_Darshana", with a link to the licence and a note of any changes; and
 - **share alike**: release your version under the same licence.
 
 Short quotes from books, speeches, newspapers and party papers belong to their authors. They are used here for comment, with the source beside each one.
