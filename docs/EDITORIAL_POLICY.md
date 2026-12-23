@@ -84,6 +84,7 @@ Every page carries the word **Draft** until a historian has read it. A reviewed 
 A report from a newspaper of those days stands inside the story, at the part it belongs to.
 
 - Only what was printed, word for word, read in a picture of the page. Machine-read text of old papers is full of mistakes. Never invent or improve a headline.
+- The archive of The Economic Weekly holds text that was set again by a reading machine, not photographs. Quote from it only passages without reading mistakes.
 - Say which paper, which day and which page, and link to it.
 - Our own words stand in [square brackets]. Three dots show what was left out.
 - First reports can be wrong. If later research says something else, add a short note with a source. Do it for every community and every side in the same way.
