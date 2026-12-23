@@ -1,5 +1,5 @@
-// One event, at the Centre or in a state. First the whole story with its numbers and its days, the same for
-// every reader, and what nobody knows for sure. Only then the two sides: where they agree, how the Left, the
+// One event, at the Centre or in a state. First the whole story, with what a newspaper printed at the time, its
+// numbers and its days, the same for every reader, and what nobody knows for sure. Only then the two sides: where they agree, how the Left, the
 // Right, or both tell it, and what each of them would rather not be asked.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
@@ -8,7 +8,7 @@ import { mapFigure } from '../map.js';
 import { agreed, dayList, draftNote, duo, figures, flipTo, jump, pageTools, para, quote, says, sides, storyText, tag, whoIsWho } from '../parts.js';
 
 export async function event(n, id) {
-  const [ch, ev, { people, events }] = await Promise.all([content(`chapters/${n}`), content(`events/${n}/${id}`), content('list')]);
+  const [ch, ev, { people, events }, { papers }] = await Promise.all([content(`chapters/${n}`), content(`events/${n}/${id}`), content('list'), content('index')]);
   const { states } = ev.state ? await content('states') : {};
   const group = ev.state ? ch.states : ch.events;      // the stories of the states have their own order
   const at = group.indexOf(id);
@@ -17,7 +17,7 @@ export async function event(n, id) {
   const map = await mapFigure(ev.pins);
 
   // The pieces are made in reading order, because that is how the sources get their numbers.
-  const story = storyText(ev.story);
+  const story = storyText(ev.story, ev.news, papers);
   const numbers = figures(ev.facts.numbers);
   const days = dayList(ev.facts.steps);
   const disputed = ev.disputed.map((d) => `<li><b data-say>${esc(d.q)}</b><p data-say>${esc(d.t)}${cite(d.s)}</p></li>`).join('');

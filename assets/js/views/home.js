@@ -1,9 +1,9 @@
-// Home: the story itself, one chapter after the other with its numbers, then the states. The two sides are
+// Home: the story itself, one chapter after the other with its numbers and headlines of the time, then the states. The two sides are
 // not offered here. They come inside every story, after it has been told.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { mapFigure } from '../map.js';
-import { draftNote, figures, picture, rich } from '../parts.js';
+import { draftNote, figures, headlines, picture, rich } from '../parts.js';
 
 export async function home() {
   const [index, { people, chapters: told }, { states }] = await Promise.all([content('index'), content('list'), content('states')]);
@@ -11,7 +11,8 @@ export async function home() {
   const ready = index.chapters.filter((c) => c.ready);
   const story = ready.map((c) => `<li data-keep><header><p class="years">${esc(c.years)}</p><h3><a href="#chapter-${c.n}">${esc(c.title)}</a></h3></header>
     <div class="text">${told[c.n].lead.map((p) => `<p>${rich(p)}</p>`).join('')}<a class="button" href="#chapter-${c.n}">${t('home.open')}${icon('next')}</a></div>
-    ${figures(told[c.n].numbers, false)}</li>`).join('');
+    ${figures(told[c.n].numbers, false)}
+    <div class="papers"><p><b>${t('home.papers')}</b> <span>${t('home.papers.from')}</span></p>${headlines(c.n, told[c.n].front.filter((f) => f.home), false)}</div></li>`).join('');
   const soon = index.chapters.filter((c) => !c.ready).map((c) => `<li><span class="years">${esc(c.years)}</span><div><b>${esc(c.title)}</b><p>${esc(c.about)}</p></div></li>`).join('');
   const pins = Object.entries(states).map(([id, s]) => ({ ...s.pin, n: s.code, label: s.name, href: `#state-${id}` }));
   const map = await mapFigure(pins, { caption: t('states.map'), whole: true });

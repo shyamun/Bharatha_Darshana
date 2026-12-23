@@ -35,6 +35,8 @@
  "home.lead": "It begins in the middle of a world war, with India still under British rule. It ends in our own time. Here is what happened, year after year, with the numbers and a source for every statement.",
  "home.start": "Start in 1942",
  "home.open": "Read this chapter",
+ "home.papers": "In the papers",
+ "home.papers.from": "The Bombay Chronicle",
  "home.chapters.one": "Chapter {n} is ready to read. The others will follow one at a time.",
  "home.chapters.many": "The first {n} chapters are ready to read. The others will follow one at a time.",
  "home.states": "Delhi is only half of the story",
@@ -46,13 +48,17 @@
 
  "how.title": "How every story is told here",
  "how.story": "The story",
- "how.story.text": "What happened, from the beginning to the end, and the people who were in it.",
+ "how.story.text": "What happened, from the beginning to the end, the people who were in it, and what a newspaper printed at the time.",
  "how.numbers": "The numbers and the days",
  "how.numbers.text": "Figures, dates and documents. A small number after a sentence shows where it comes from.",
  "how.open": "What is not settled",
  "how.open.text": "The points on which historians and witnesses still do not agree.",
  "how.sides": "Then the two sides",
  "how.sides.text": "When the story is told, you can hear what the Left and the Right make of it. You choose one of them, or both.",
+
+ "news.about": "The grey boxes show what a newspaper printed at the time, word for word. Only the words in [brackets] are ours. The first news of a day can be wrong, and a paper takes sides too.",
+ "news.note": "Our note:",
+ "news.page": "See the printed page",
 
  "ch.word": "Chapter",
  "ch.of": "Chapter {n} of {all}",
@@ -77,6 +83,8 @@
  "ch.before.text": "Dates that explain the start.",
  "ch.sides.text": "The same years in short, as each side would tell them. Then who belongs to which side, and who wanted what.",
  "ch.story": "The story of these years",
+ "ch.front": "On the front pages",
+ "ch.front.text": "These years in the headlines of one daily paper, The Bombay Chronicle. Each one opens its story.",
 
  "ev.of": "Event {n} of {all}",
  "ev.number": "Event {n}",
@@ -158,12 +166,14 @@
 
  "kind.fact": "Reference page",
  "kind.primary": "First-hand document",
+ "kind.news": "Newspaper of the time",
  "kind.study": "Study or newspaper article",
  "kind.left": "Writer of the Left",
  "kind.right": "Writer of the Right",
 
  "kinds.fact": "Reference pages",
  "kinds.primary": "First-hand documents",
+ "kinds.news": "Newspapers of the time",
  "kinds.study": "Studies and articles",
  "kinds.left": "Writers of the Left",
  "kinds.right": "Writers of the Right",

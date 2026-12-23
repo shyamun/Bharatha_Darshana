@@ -1,5 +1,17 @@
 # Changes
 
+## 0.5: The news of the time (23 December 2026)
+
+The owner asked for a story with "facts and news". Now a real newspaper speaks in it.
+
+- **66 reports from The Bombay Chronicle**, 1942 to 1951, stand inside 41 stories, at the part they belong to: paper, day and page, headline, the first sentences, and a link to the printed page. Every word was read in a picture of the page.
+- **Our note** says where the first news was wrong: four shots at Gandhi instead of three, 450 dead in Calcutta instead of thousands, 5,000 dead in Noakhali instead of 200 to 300.
+- Every page with a report says where this paper stood: with Gandhi and the Congress, against the Muslim League's Pakistan.
+- **On the front pages**: nine headlines on the page of each chapter, and three beside each chapter on the home page. Each opens its story.
+- Reports have a mark of their own in the lists of sources, and Listen reads them too.
+- The content checker has rules for them (date and page, length, order, a source for every note), and the browser test compares every report on the page with the file. The browser test now walks through every event of every open chapter. Before, it left out the Centre events of Chapter 2 in two of its parts.
+- Not done: other papers of the time, and a report for Ayodhya 1949, see [PENDING_WORK.md](PENDING_WORK.md).
+
 ## 0.4: The story first (23 December 2026)
 
 The owner asked for this order: first the story with its facts and numbers, complete, and only inside it the Left, the Right or both.

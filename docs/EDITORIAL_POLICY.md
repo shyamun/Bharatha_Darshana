@@ -4,7 +4,7 @@ Bharatha Darshana tells every event of Indian politics from 1942 to 2026 as one 
 
 ## 1. The story first
 
-- The story, the numbers, the days and the people come first on every page, complete, and they never change with the switch.
+- The story, the news of the time, the numbers, the days and the people come first on every page, complete, and they never change with the switch.
 - The story takes no side. It does not say what the Left or the Right thinks, and it does not use the words of one side for the deeds of the other. If only one side says something, it belongs further down, in that side's telling.
 - It is told in the order in which it happened, from the background to what came after, in short plain sentences.
 - The switch **Left, Both, Right** stands only below the story. The home page, the states and the list of people have none.
@@ -64,7 +64,7 @@ No page says which side is right. Where a question is open, it stands under **St
 
 ## 10. Sources
 
-Each source has a mark: reference page, first-hand document, study or article, writer of the Left, writer of the Right. A partisan source is good evidence of what that side thinks, and weak evidence of what happened, so it never stands alone under a disputed fact. Wikipedia is a starting point. Replace it with books, archives and studies whenever possible.
+Each source has a mark: reference page, newspaper of the time, first-hand document, study or article, writer of the Left, writer of the Right. A partisan source is good evidence of what that side thinks, and weak evidence of what happened, so it never stands alone under a disputed fact. Wikipedia is a starting point. Replace it with books, archives and studies whenever possible.
 
 ## 11. Maps and pictures
 
@@ -78,3 +78,15 @@ Short sentences and everyday words, so that a school student can follow. Loaded 
 ## 13. Draft until reviewed
 
 Every page carries the word **Draft** until a historian has read it. A reviewed page will say who reviewed it and when. It is best to ask two people, one from each side.
+
+## 14. The news of the time
+
+A report from a newspaper of those days stands inside the story, at the part it belongs to.
+
+- Only what was printed, word for word, read in a picture of the page. Machine-read text of old papers is full of mistakes. Never invent or improve a headline.
+- Say which paper, which day and which page, and link to it.
+- Our own words stand in [square brackets]. Three dots show what was left out.
+- First reports can be wrong. If later research says something else, add a short note with a source. Do it for every community and every side in the same way.
+- A paper has a view of its own. `content/index.json` says where each paper stood, and every page with a report shows it.
+- If the report is only one side of a quarrel, look for a report of the other side.
+- Leave out insults against a community, the names of children, and people known only as victims of sexual violence.

@@ -1,14 +1,14 @@
 # Bharatha Darshana
 
-**The story of Indian politics, 1942 to 2026.** Every event is first told as one story, with its numbers, its days and its people. This part takes no side. Below it stands what the **Left** and the **Right** make of the same facts, and the reader can hear one of them or both.
+**The story of Indian politics, 1942 to 2026.** Every event is first told as one story, with its numbers, its days, its people and what a newspaper printed at the time. This part takes no side. Below it stands what the **Left** and the **Right** make of the same facts, and the reader can hear one of them or both.
 
 **Read it here: <https://shyamun.github.io/Bharatha_Darshana/>**
 
 > **Draft.** Chapters 1 and 2 (1942–1950) are written and checked against the sources listed on each page. It was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
 
-![The home page on a laptop: the story of each chapter with its numbers](docs/pictures/laptop.webp)
+![The home page on a laptop: the story of each chapter with its numbers and the headlines of those years](docs/pictures/laptop.webp)
 
-![An event on a laptop opens with its story and its numbers](docs/pictures/event.webp)
+![An event on a laptop opens with its story and its numbers. A report from a newspaper of the time stands inside it](docs/pictures/event.webp)
 
 ![Further down on the same page: the switch, and what the Left and the Right say](docs/pictures/sides.webp)
 
@@ -18,17 +18,18 @@
 
 - **Chapter 1, Quit India to Partition (1942–1947)**: twelve events at the Centre and seven stories from the states.
 - **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and ten stories from the states.
-- **A page for each chapter** with the story of its years, the numbers, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
+- **66 newspaper reports of the time**, from 60 issues of The Bombay Chronicle, word for word and with a link to each printed page.
+- **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there.
 - **87 people**, each with one life story and then how each side sees that person.
-- **More than 500 sources**, each marked as a reference page, a first-hand document, a study, or a writer of the Left or the Right.
+- **More than 600 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
 - The other ten chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 
 First the story, the same for every reader:
 
-1. **The story**: what happened from beginning to end, in four or five short parts.
+1. **The story**: what happened from beginning to end, in four or five short parts, with reports from a newspaper of those days.
 2. **The numbers**, **Day by day** and **Who is who**.
 3. **Still disputed**: the points on which historians and witnesses do not agree.
 

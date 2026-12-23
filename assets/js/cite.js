@@ -12,6 +12,7 @@ const here = () => location.hash.split('--')[0];
 
 export const setSources = (data) => { all = data.sources; };
 export const newPage = () => { order = new Map(); };
+export const source = (id) => all[id] || {};
 
 export function cite(ids = []) {
   if (!ids.length) return '';
@@ -33,7 +34,7 @@ export function sourceList() {
   const ids = [...order.keys()];
   const count = {};
   ids.forEach((id) => { const k = all[id]?.k; count[k] = (count[k] || 0) + 1; });
-  const parts = ['fact', 'primary', 'study', 'left', 'right'].filter((k) => count[k])
+  const parts = ['fact', 'news', 'primary', 'study', 'left', 'right'].filter((k) => count[k])
     .map((k) => `<li class="src-${k}">${t(`kinds.${k}`)} <b>${count[k]}</b></li>`).join('');
   const open = document.documentElement.dataset.layout === 'laptop' || unfolded.has(here());
   return `<section class="band sources" id="sources" data-keep><div class="in">

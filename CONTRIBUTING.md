@@ -23,6 +23,7 @@ Use curly quotes (“ ” ’) in the text. Read [docs/EDITORIAL_POLICY.md](docs
 | `when`, `place`, `title`, `oneLine` | the head of the page |
 | `pins` | places for the map: name, longitude, latitude |
 | `story` | what happened, told once for everybody: four or five parts, 250 to 400 words. Each part has a heading `h`, a date `d` and paragraphs `p`. Write `{person-id\|their name}` to link a person and `{#2-hyderabad\|some words}` to link another page |
+| `news` | reports from newspapers of the time, see below |
 | `facts.steps`, `facts.numbers` | the days, in order, and the numbers. `facts.key` says which number stands beside the event in lists (0 is the first) |
 | `headline`, `speakers` | one line for each side, and who is speaking |
 | `agree` | points on which both sides agree |
@@ -36,9 +37,32 @@ Use curly quotes (“ ” ’) in the text. Read [docs/EDITORIAL_POLICY.md](docs
 
 The story comes before the two sides on the page. It takes no side and does not mention the Left or the Right. The check fails when it does.
 
-3. Every text has `t` (the text) and `s` (a list of source ids). New sources go into `content/sources.json` once, with a mark: `fact`, `primary`, `study`, `left` or `right`.
+3. Every text has `t` (the text) and `s` (a list of source ids). New sources go into `content/sources.json` once, with a mark: `fact`, `news`, `primary`, `study`, `left` or `right`.
 4. Add the event's id to the list `events` in the chapter file, `content/chapters/<n>.json`.
 5. Run the checks in the [README](README.md#before-every-change).
+
+## Add a newspaper report of the time
+
+Read rule 14 of the editorial policy first. Every issue is one source in `content/sources.json`: its id is `n-<paper>-<date>`, its date `d` ends with the page, and its address opens the printed page.
+
+```json
+"n-bc-1942-08-10": { "t": "The Bombay Chronicle", "by": "Daily paper, Bombay", "d": "10 August 1942, front page",
+                     "u": "https://archive.org/details/…", "k": "news" }
+```
+
+The report goes into the list `news` of the event:
+
+| Part | What it holds |
+|---|---|
+| `at` | the part of the story after which it stands, 1 for the first |
+| `s` | the issue, exactly one source |
+| `h`, `sub` | the headline and, if there is one, the line below it |
+| `from` | place and date as printed, without the name of the agency |
+| `t` | one to three passages, word for word, together 10 to 100 words. Our own words in [square brackets] |
+| `note` | optional: what we know better today, with sources |
+| `front` | 1 shows the headline on the page of the chapter, 2 on the start page as well. Three, six or nine headlines for each chapter, three of them with a 2 |
+
+A new paper needs an entry in `papers` in `content/index.json` that says where it stood.
 
 ## Write a story from a state
 

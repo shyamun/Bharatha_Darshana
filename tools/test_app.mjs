@@ -1,7 +1,7 @@
 // Opens the real site in a real browser and checks it the way a reader would use it.
 //
 //   node tools/test_app.mjs                 every test
-//   node tools/test_app.mjs pages offline   only these parts (story, pages, names, states, switch, layout, panels, offline)
+//   node tools/test_app.mjs pages offline   only these parts (story, news, pages, names, states, switch, layout, panels, offline)
 //
 // Needs Node 18 or newer and Playwright with Chromium.
 import { createServer } from 'node:http';
@@ -67,10 +67,11 @@ const files = await Promise.all(opened.map((n) => read(`content/chapters/${n}.js
 const peopleFile = (await read('content/people.json')).people;
 const events = files[0].events.map((id) => `1-${id}`);
 const stories = files.flatMap((c) => c.states.map((id) => `${c.n}-${id}`));
+const every = files.flatMap((c) => [...c.events, ...c.states].map((id) => `${c.n}-${id}`));
 const persons = Object.keys(peopleFile).map((id) => `person-${id}`);
 const states = Object.keys((await read('content/states.json')).states).map((id) => `state-${id}`);
 const last = files.at(-1);
-const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...files.flatMap((c) => c.events.map((id) => `${c.n}-${id}`)), ...stories, 'states', ...states, 'people', ...persons, 'about'];
+const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...every, 'states', ...states, 'people', ...persons, 'about'];
 const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'states', 'state-kerala', 'people', persons[5], 'about'];
 
 // What must be true of every page.
@@ -105,7 +106,7 @@ const lookOver = ([known, name]) => {
   if (/\bTODO\b/.test(text)) faults.push('is not finished');
   const sides = main.querySelector('#sides');
   for (const el of document.querySelectorAll('.side, .slab, .flip, .tag, input[data-pref="side"]')) if (!el.closest('#sides')) { faults.push(`lets a side speak outside its part: ${el.outerHTML.slice(0, 80)}`); break; }
-  for (const id of ['story', 'numbers', 'days', 'people', 'open', 'events', 'in-states', 'before']) {
+  for (const id of ['story', 'numbers', 'front', 'days', 'people', 'open', 'events', 'in-states', 'before']) {
     const el = main.querySelector(`#${id}`);
     if (sides && el && !(el.compareDocumentPosition(sides) & Node.DOCUMENT_POSITION_FOLLOWING)) faults.push(`shows the two sides before #${id}`);
   }
@@ -130,12 +131,12 @@ const PARTS = {
       await page.locator('.head a.button').click(); await ready(page, 'chapter-1');
       await page.locator('.head a.button').click(); await ready(page, events[0]);
       check(true, `${kind}: two taps lead from the start page to the first event`);
-      for (const name of [...events, ...stories]) {
+      for (const name of every) {
         await page.to(name);
         const got = await page.evaluate(() => ({
           order: [...document.querySelectorAll('#main article [id]')].map((e) => e.id).filter((id) => ['story', 'numbers', 'days', 'people', 'open', 'sides', 'agree', 'tellings', 'outside', 'sources'].includes(id)).join(' '),
           parts: document.querySelectorAll('#story .part').length,
-          bare: [...document.querySelectorAll('#story p')].filter((p) => p.textContent.length > 60 && !p.querySelector('.cite')).length,
+          bare: [...document.querySelectorAll('#story p, #story .cutting')].filter((p) => p.textContent.length > 60 && !p.querySelector('.cite') && !p.closest('.cutting blockquote')).length,
           numbers: document.querySelectorAll('#numbers .fig').length,
           who: document.querySelectorAll('#people .who-cards a').length,
         }));
@@ -145,6 +146,50 @@ const PARTS = {
       const to = (await link.getAttribute('href')).slice(1);
       await link.click(); await ready(page, to);
       check(true, `${kind}: a name in the story opens its page`);
+      await page.context().close();
+    }));
+  },
+
+  // What a paper printed at the time: every report stands in its part of the story, word for word, with its printed page.
+  async news() {
+    const told = Object.fromEntries(await Promise.all(every.map(async (name) => [name, (await read(`content/events/${name[0]}/${name.slice(2)}.json`)).news || []])));
+    check(Object.values(told).flat().length > 60, 'there are reports of the time');
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go(events[0]);
+      for (const [name, news] of Object.entries(told)) {
+        await page.to(name);
+        const seen = await page.evaluate(() => {
+          const parts = [...document.querySelectorAll('#story .part')];
+          return {
+            reports: [...document.querySelectorAll('.cutting')].map((c) => ({
+              at: parts.indexOf(c.closest('.part')) + 1, h: c.querySelector('h4').textContent, note: !!c.querySelector('.note'),
+              words: [...c.querySelectorAll('blockquote p:not(.deck)')].map((p) => { const x = p.cloneNode(true); x.querySelectorAll('.from, .cite').forEach((e) => e.remove()); return x.textContent.trim(); }),
+              ours: c.querySelectorAll('.ours').length, fits: c.scrollWidth <= c.clientWidth + 1,
+              link: c.querySelector('a.printed').href, about: c.querySelector('figcaption').innerText.replace(/\s+/g, ' '),
+            })),
+            told: document.querySelectorAll('#story .about-papers .cite').length,
+          };
+        });
+        const right = seen.reports.length === news.length && news.every((n, i) => {
+          const r = seen.reports[i];
+          return r.at === n.at && r.h === n.h && r.words.join('|') === n.t.join('|') && r.note === !!n.note && r.ours === n.t.join('').split('[').length - 1
+            && r.fits && /^https:\/\/archive\.org\/details\//.test(r.link) && /^The Bombay Chronicle( Weekly)? \d+ \w+ 19\d\d (front page|pages? \d+( and \d+)?)$/.test(r.about);
+        });
+        check(right && seen.told === (news.length ? 1 : 0), `${kind} ${name}: the reports of the time are shown as printed (${JSON.stringify(seen).slice(0, 400)})`);
+      }
+      // The headlines on the page of the chapter and on the start page open their stories.
+      for (const n of opened) {
+        const wanted = Object.entries(told).filter(([name]) => name.startsWith(`${n}-`)).flatMap(([name, news]) => news.filter((x) => x.front).map((x) => [x.s[0].slice(-10), `#${name}`, x.h, x.front])).sort();
+        const rows = (inside) => page.locator(`${inside} .fronts a`).evaluateAll((all) => all.map((a) => [a.getAttribute('href'), a.querySelector('b').textContent]));
+        await page.to(`chapter-${n}`);
+        check(JSON.stringify(await rows('#front')) === JSON.stringify(wanted.map((x) => x.slice(1, 3))), `${kind}: chapter ${n} shows its headlines in the order of the days`);
+        const some = wanted[n % wanted.length];
+        await page.locator('#front .fronts a', { hasText: some[2] }).click(); await ready(page, some[1].slice(1));
+        check(await page.locator('.cutting h4', { hasText: some[2] }).count() === 1, `${kind}: a headline of chapter ${n} opens the story it belongs to`);
+        await page.to('home');
+        check(JSON.stringify(await rows(`.told > li:nth-child(${opened.indexOf(n) + 1})`)) === JSON.stringify(wanted.filter((x) => x[3] === 2).map((x) => x.slice(1, 3))), `${kind}: the start page shows three headlines of chapter ${n}`);
+      }
       await page.context().close();
     }));
   },
@@ -192,7 +237,7 @@ const PARTS = {
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind);
       await page.go(events[0]);
-      for (const name of [...events, ...stories]) {
+      for (const name of every) {
         await page.to(name);
         const seen = await page.evaluate(() => {
           const answers = [...document.querySelectorAll('.duo.ask .side')].filter((side) => side.querySelector('.says'));
@@ -490,6 +535,8 @@ const PARTS = {
     await ear.waitForFunction(() => document.querySelector('[data-listen]').getAttribute('aria-pressed') === 'false', null, { timeout: 20000 });
     const spoken = await ear.evaluate(() => ({ heard: window.heard, right: [...document.querySelectorAll('.side.R [data-say]')].map((e) => e.firstChild.textContent.trim().slice(0, 60)), marks: document.querySelectorAll('.reading').length }));
     const told = spoken.heard.join(' ');
+    const report = (await read(`content/events/1/${events[4].slice(2)}.json`)).news[0];
+    check(told.includes(report.h) && told.includes(report.t[0].slice(0, 40)), 'Listen reads the report of the paper too');
     check(spoken.heard.length > 60 && spoken.heard.every((x) => x.length > 1 && x.length < 420), `Listen reads short pieces (${spoken.heard.length}, longest ${Math.max(...spoken.heard.map((x) => x.length))})`);
     check(!spoken.right.some((x) => told.includes(x)), 'Listen never reads the side that is hidden');
     check(spoken.marks === 0, 'Listen leaves no mark on the page when it ends');

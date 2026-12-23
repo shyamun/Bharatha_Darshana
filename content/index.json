@@ -15,5 +15,11 @@
   {"n": 10, "years": "2004–2014", "title": "The UPA decade", "about": "New rights laws, the nuclear deal, the Mumbai attack, scams and the Anna movement.", "ready": false},
   {"n": 11, "years": "2014–2019", "title": "Modi’s first term", "about": "A clear majority after thirty years, demonetisation, GST, mob killings and the Balakot strike.", "ready": false},
   {"n": 12, "years": "2019–2026", "title": "Modi’s second and third terms", "about": "Article 370, the citizenship law, farm laws, the pandemic, the Ram temple and after.", "ready": false}
- ]
+ ],
+ "papers": {
+  "bc": {
+   "t": "The Bombay Chronicle, a daily of Bombay, stood with Gandhi and the Congress and against the Muslim League’s Pakistan.",
+   "s": ["k-brelvi", "w-chronicle"]
+  }
+ }
 }

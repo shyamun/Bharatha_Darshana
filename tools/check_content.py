@@ -4,7 +4,7 @@
     python3 tools/check_content.py
 
 It fails (exit code 1) when a file is broken, a source or link is missing, a
-story is too short, too long or takes a side, an answer does not say who holds
+newspaper report has no date or page, a story is too short, too long or takes a side, an answer does not say who holds
 that view, or the Left and the Right are not treated equally. Warnings do not fail.
 """
 import json
@@ -23,6 +23,7 @@ MIN_ROW, MAX_ROW = 45, 110
 TELLINGS = 4          # questions on a page about the Centre
 STATE_TELLINGS = 3    # a story from a state may have three
 MIN_STORY, MAX_STORY = 230, 450   # words of a story, and it has three to six parts
+MIN_NEWS, MAX_NEWS = 10, 100      # words quoted from one newspaper report
 LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")   # {person-id|their name} or {#address|words}
 CAMPS = re.compile(r"\b[Tt]he (Left|Right)\b|\b(both|two) camps\b|\bthis side\b|\b[Bb]oth sides (agree|say|claim)\b")
 
@@ -60,6 +61,7 @@ people = (load(CONTENT / "people.json") or {}).get("people", {})
 index = load(CONTENT / "index.json") or {}
 places = load(CONTENT / "states.json") or {}
 states = places.get("states", {})
+papers = index.get("papers", {})
 used = set()
 speaking = {}         # person -> how many answers name them
 
@@ -157,6 +159,51 @@ def check_numbers(where, numbers, low, high):
             check_neutral(f"{where}[{i}].{k}", num.get(k))
 
 
+def check_news(ev):
+    """What a paper printed at the time: the exact words, inside the part of the story they belong to."""
+    w, news, front = ev["id"], ev.get("news", []), 0
+    if not news:
+        warn(w, "no newspaper report of the time yet")
+    before = (0, "")
+    for i, item in enumerate(news):
+        at = f"{w}.news[{i}]"
+        sid = (item.get("s") or [""])[0]
+        issue = re.fullmatch(r"n-([a-z]+)-(\d{4}-\d{2}-\d{2})", sid)
+        if len(item.get("s", [])) != 1 or not issue:
+            err(at, "needs exactly one source, the issue of the paper, like n-bc-1942-08-10")
+            continue
+        check_sources(at, item["s"])
+        if issue[1] not in papers:
+            err(at, f"index.json does not say which paper '{issue[1]}' is and where it stood")
+        if not sources.get(sid, {}).get("d", "").startswith(f"{make_lists.day(issue[2])}, "):
+            err(at, f"source {sid} needs its date and page, like '{make_lists.day(issue[2])}, front page'")
+        if sources.get(sid, {}).get("k") != "news":
+            err(at, f"source {sid} needs the mark news")
+        if not 1 <= item.get("at", 0) <= len(ev.get("story") or []):
+            err(at, f"stands in part {item.get('at')}, which is not there")
+        if (item.get("at", 0), issue[2]) < before:
+            err(at, "is out of order. First by part of the story, then by date")
+        before = (item.get("at", 0), issue[2])
+        for k in ("h", "sub", "from"):
+            if k == "h" or k in item:
+                check_text(f"{at}.{k}", item.get(k))
+        for text in item.get("t") or [""]:
+            check_text(f"{at}.t", text)
+            if text.count("[") != text.count("]"):
+                err(at, "a square bracket is not closed. Our own words stand in [brackets]")
+        n = sum(words(text) for text in item.get("t", []))
+        if not MIN_NEWS <= n <= MAX_NEWS:
+            err(at, f"{n} words, should be {MIN_NEWS} to {MAX_NEWS}")
+        if "note" in item:
+            check_block(f"{at}.note", item["note"])
+            check_neutral(f"{at}.note", item["note"].get("t"))
+        if item.get("front") not in (None, 1, 2):
+            err(at, "front is 1 (page of the chapter) or 2 (start page as well)")
+        front += bool(item.get("front"))
+    if front > 1:
+        err(w, "only one report of an event can stand on the page of the chapter")
+
+
 def check_by(where, by, side):
     """Every answer names the leaders or writers who hold that view, and when they said it."""
     if not by:
@@ -201,6 +248,7 @@ def check_event(path, chapter, local=False):
 
     check_neutral(f"{w}.oneLine", ev.get("oneLine"))
     told = check_story(f"{w}.story", ev.get("story"))
+    check_news(ev)
     for i, step in enumerate(ev["facts"]["steps"]):
         check_block(f"{w}.facts.steps[{i}]", step, ("d", "t"))
         check_neutral(f"{w}.facts.steps[{i}]", step.get("t"))
@@ -321,6 +369,9 @@ def check_chapter(meta):
             if r and r["n"] != pos:
                 err(r["id"], f"n is {r['n']}, but it is number {pos} in its list")
             rows += [r] if r else []
+    front = [x for eid in listed for x in (load(CONTENT / "events" / str(n) / f"{eid}.json") or {}).get("news", []) if x.get("front")]
+    if len(front) not in (0, 3, 6, 9) or sum(x["front"] == 2 for x in front) not in (0, 3):
+        err(w, f"needs 3, 6 or 9 headlines of the time (front), three of them for the start page. Has {len(front)}")
     print(f"\nChapter {n}: {meta['title']}")
     print(f"  {'event':28} {'story':>5} {'left':>5} {'right':>5}  {'gap':>4}   sources   hard questions")
     print(f"  {'(chapter page)':28} {told:5} {lw:5} {rw:5}  {gap(lw, rw):4.0%}")
@@ -377,6 +428,10 @@ for p in (CONTENT / "states").glob("*.json"):
     if p.stem not in states:
         err(f"state {p.stem}", "is not listed in states.json")
 
+for key, paper in papers.items():
+    check_block(f"index.papers.{key}", paper)
+    check_neutral(f"index.papers.{key}", paper.get("t"))
+
 for pid, name in index.get("faces", []):
     check_text("index.faces", name)
     if not people.get(pid, {}).get("img"):
@@ -407,7 +462,7 @@ try:
 except (KeyError, FileNotFoundError) as e:
     err("list.json", f"cannot be made: {e!r}")
 
-KINDS = {"fact", "primary", "study", "left", "right"}
+KINDS = {"fact", "news", "primary", "study", "left", "right"}
 for sid, s in sources.items():
     if s.get("k") not in KINDS:
         err(f"source {sid}", f"unknown kind {s.get('k')}")

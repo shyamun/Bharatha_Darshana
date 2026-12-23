@@ -1,7 +1,7 @@
 // Pieces of a page that several views share.
 import { esc, icon } from './util.js';
 import { t } from './i18n.js';
-import { cite } from './cite.js';
+import { cite, source } from './cite.js';
 import { control } from './settings.js';
 
 export const REPO = 'https://github.com/shyamun/Bharatha_Darshana';
@@ -15,9 +15,31 @@ export const rich = (text) => esc(text).replace(LINK, (all, page, to, words) => 
 const named = (story) => [...new Set(story.flatMap((part) => part.p.flatMap((b) => [...b.t.matchAll(LINK)].filter((m) => !m[1]).map((m) => m[2]))))];
 
 // ---- the first half of a page, the same for every reader: the story, the numbers, the days ----
-export const storyText = (parts) => parts.map((part) => `<section class="part" data-keep>
+// The reports of the time stand in the story itself, each after the part it belongs to (at).
+export const storyText = (parts, news = [], papers = {}) => parts.map((part, i) => `<section class="part" data-keep>
   <header>${part.d ? `<p class="date">${esc(part.d)}</p>` : ''}<h3 data-say>${esc(part.h)}</h3></header>
-  <div>${part.p.map((b) => para(b)).join('')}</div></section>`).join('');
+  <div>${part.p.map((b) => para(b)).join('')}${news.filter((n) => n.at === i + 1).map(cutting).join('')}</div></section>`).join('') + aboutPapers(news, papers);
+
+// A report from a paper of those days, set like a cutting. The words are the paper's own. Only what stands in
+// square brackets, and the note below, is ours.
+function cutting(n) {
+  const paper = source(n.s[0]);
+  const [day, page] = paper.d.split(', ');
+  const text = n.t.map((words, i) => `<p data-say>${i || !n.from ? '' : `<span class="from">${esc(n.from)}:</span> `}${esc(words).replace(/\[[^\]]+\]/g, '<span class="ours">$&</span>')}${i === n.t.length - 1 ? cite(n.s) : ''}</p>`).join('');
+  return `<figure class="cutting" data-keep><figcaption data-say><b>${esc(paper.t)}</b> <span>${esc(day)}</span> <span>${esc(page)}</span></figcaption>
+    <blockquote><h4 data-say>${esc(n.h)}</h4>${n.sub ? `<p class="deck">${esc(n.sub)}</p>` : ''}${text}</blockquote>
+    ${n.note ? `<p class="note" data-say><b>${t('news.note')}</b> ${esc(n.note.t)}${cite(n.note.s)}</p>` : ''}
+    <a class="printed" href="${esc(paper.u)}" target="_blank" rel="noopener">${t('news.page')}${icon('out')}</a></figure>`;
+}
+
+// The headlines of the time in rows, each opens its story. all: with the second line of the headline.
+export const headlines = (n, list, all = true) => `<ol class="fronts">${list.map((f) => `<li><a href="#${n}-${f.e}"><span class="date">${esc(f.d)}</span><b>${esc(f.h)}</b>${all && f.sub ? `<small>${esc(f.sub)}</small>` : ''}</a></li>`).join('')}</ol>`;
+
+// Which papers these are, and where each of them stood. The key of a paper is the middle of its source ids: n-bc-1942-08-10.
+function aboutPapers(news, papers) {
+  const keys = [...new Set(news.map((n) => n.s[0].split('-')[1]))].filter((k) => papers[k]);
+  return keys.length ? `<p class="about-papers">${t('news.about')} ${keys.map((k) => esc(papers[k].t) + cite(papers[k].s)).join(' ')}</p>` : '';
+}
 
 export const figures = (items, sources = true) => `<dl class="figs">${items.map((x) => `<div><dt>${esc(x.k)}</dt>
   <dd class="fig">${esc(x.v)}${sources ? cite(x.s) : ''}</dd>${x.note ? `<dd class="note">${esc(x.note)}</dd>` : ''}</div>`).join('')}</dl>`;

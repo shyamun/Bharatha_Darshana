@@ -20,9 +20,9 @@ Chapter 1 (1942–1947) is written: twelve events at the Centre and seven storie
 
 Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states.
 
-Since version 0.4 every one of these 42 pages, and both chapter pages, open with a story of their own that takes no side.
+Since version 0.4 every one of these 42 pages, and both chapter pages, open with a story of their own that takes no side. Since version 0.5 newspaper reports of the time stand inside 41 of these stories.
 
-Chapter 3 (1950–1964) is half written on the branch `chapter-3-draft`: eight of thirteen events at the Centre. They still need their `story`, and the states, the people pages and the chapter page are missing.
+Chapter 3 (1950–1964) is half written: eight of thirteen events at the Centre are in `content/events/3/`, hidden until the chapter is marked ready. They still need their `story`, and the states, the people pages and the chapter page are missing.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -64,7 +64,12 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 ### News of the time
 
-The owner asked for "facts and news". Real newspaper reports of the days could stand between the story and the day-by-day list: paper, date, headline, link. Never invent a headline. Some archives (Papers Past, the New York Times, NLB Singapore) do not allow programs to read them.
+All reports come from one paper, The Bombay Chronicle, because its issues from 1942 to 1950 are free to read in the Internet Archive. What is missing:
+
+- A report on the night of 22 December 1949 in Ayodhya. None was found in the Chronicle.
+- Other papers of those years, so that not only a paper near the Congress speaks: Dawn, People's War, Organiser, the papers of Madras, Lahore and Calcutta.
+- Papers after 1950. Of the Chronicle only weekly issues of 1951–1953 and 1956–1958 were found.
+- Some archives (Papers Past, the New York Times, NLB Singapore) do not allow programs to read them. A person can.
 
 ### Features that can come later
 

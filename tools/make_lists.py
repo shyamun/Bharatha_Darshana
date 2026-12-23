@@ -4,7 +4,8 @@
     python3 tools/make_lists.py
 
 content/list.json   a short line for every chapter, event, state story and person, so that a page can
-                    show them without loading every file, and knows where each person appears.
+                    show them without loading every file, and knows where each person appears. For a
+                    chapter also the headlines of the time that are marked "front".
 offline-files.js    every file the reader needs, for offline reading (used by sw.js). Its version is
                     made from the files themselves, so readers get the new copy as soon as anything
                     changes. Drafts of a chapter that is not ready yet are left out.
@@ -14,6 +15,7 @@ Run it before each commit, after changing any text, picture or code.
 import hashlib
 import json
 import re
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,6 +27,12 @@ SIDES = ("left", "right")
 
 def read(path):
     return json.loads((CONTENT / path).read_text(encoding="utf-8"))
+
+
+def day(iso):
+    """1942-08-10 -> 10 August 1942"""
+    d = date.fromisoformat(iso)
+    return f"{d.day} {d:%B %Y}"
 
 
 def in_story(parts):
@@ -47,6 +55,7 @@ def build_list():
             continue
         n = meta["n"]
         chapter = read(f"chapters/{n}.json")
+        front = []                               # the headlines of the time, for the page of the chapter
         chapters[n] = {"lead": [p["t"] for p in chapter["lead"]],
                        "numbers": [{k: x[k] for k in ("k", "v", "note") if x.get(k)} for x in chapter["numbers"][:3]]}
         acting = list(chapter["cast"])
@@ -56,6 +65,9 @@ def build_list():
             num = ev["facts"]["numbers"][ev["facts"].get("key", 0)]
             events[f"{n}-{eid}"] = {**line, "num": {k: num[k] for k in ("k", "v")}, "people": everyone(ev)}
             acting += in_story(ev["story"])
+            front += [(x["s"][0][-10:], {"e": eid, "d": day(x["s"][0][-10:]), **{k: x[k] for k in ("h", "sub") if x.get(k)}, **({"home": True} if x["front"] == 2 else {})})
+                      for x in ev.get("news", []) if x.get("front")]
+        chapters[n]["front"] = [line for _, line in sorted(front, key=lambda x: x[0])]
         for pid in acting:                       # the chapter in which the story first meets a person
             if pid not in chapter["later"]:      # but not somebody who only looks back from later years
                 first.setdefault(pid, n)

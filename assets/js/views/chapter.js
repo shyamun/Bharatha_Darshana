@@ -1,11 +1,11 @@
-// A chapter. First the story of these years with its numbers, the events at the Centre and in the states,
-// and the background. Only then the two sides: where they agree, the short telling, who belongs where, and who
+// A chapter. First the story of these years with its numbers, the headlines of the time, the events at the
+// Centre and in the states, and the background. Only then the two sides: where they agree, the short telling, who belongs where, and who
 // wanted what.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { cite, sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
-import { agreed, draftNote, duo, eventRow, figures, flipTo, jump, pageTools, para, personCard, sides, storyText } from '../parts.js';
+import { agreed, draftNote, duo, eventRow, figures, flipTo, headlines, jump, pageTools, para, personCard, sides, storyText } from '../parts.js';
 
 const MARK = {
   yes: '<circle cx="8" cy="8" r="6" fill="currentColor"/>',
@@ -16,7 +16,7 @@ const MARK = {
 const mark = (v) => `<svg class="mark mark-${v}" viewBox="0 0 16 16" role="img" aria-label="${t(`stand.${v}`)}">${MARK[v]}</svg>`;
 
 export async function chapter(n) {
-  const [ch, { people, events }, { states }, index] = await Promise.all([content(`chapters/${n}`), content('list'), content('states'), content('index')]);
+  const [ch, { people, events, chapters }, { states }, index] = await Promise.all([content(`chapters/${n}`), content('list'), content('states'), content('index')]);
   const find = (id) => [`${n}-${id}`, events[`${n}-${id}`]];
   const centre = ch.events.map(find);
   const local = ch.states.map(find);
@@ -26,6 +26,7 @@ export async function chapter(n) {
   const lead = ch.lead.map((p) => para(p, 'lead')).join('');
   const story = storyText(ch.story);
   const numbers = figures(ch.numbers);
+  const { front } = chapters[n];
   const before = ch.before.map((b) => `<li><b>${esc(b.d)}</b><span data-say>${esc(b.t)}${cite(b.s)}</span></li>`).join('');
   const agree = agreed(ch.agree);
 
@@ -58,9 +59,10 @@ export async function chapter(n) {
         ${lead}
         <a class="button" href="#${n}-${ch.events[0]}">${t('ch.start')}${icon('next')}</a>${pageTools(`${t('ch.word')} ${n}: ${ch.title}`)}</div>${map}</div></header>
       ${draftNote()}
-      ${jump([['story', t('ev.story')], ['events', t('ch.events')], ['in-states', t('ch.states')], ['before', t('ch.before')], ['sides', t('sides.short')], ['sources', t('sources.title')]])}
+      ${jump([['story', t('ev.story')], ...(front.length ? [['front', t('ch.front')]] : []), ['events', t('ch.events')], ['in-states', t('ch.states')], ['before', t('ch.before')], ['sides', t('sides.short')], ['sources', t('sources.title')]])}
       <div class="band flow in"><section class="main story" id="story"><h2>${t('ch.story')}</h2>${story}</section>
         <section class="rail" id="numbers" data-keep><h2>${t('ev.numbers')}</h2>${numbers}</section></div>
+      ${front.length ? `<section class="band papers" id="front"><div class="in" data-keep><h2>${t('ch.front')}</h2><p class="lede">${t('ch.front.text')}</p>${headlines(n, front)}</div></section>` : ''}
       <section class="band wash" id="events"><div class="in"><h2>${t('ch.events')}</h2><p class="lede">${t('ch.events.text')}</p><ol class="rows">${centre.map(([key, e]) => eventRow(key, e)).join('')}</ol></div></section>
       <section class="band" id="in-states"><div class="in"><h2>${t('ch.states')}</h2><p class="lede">${t('ch.states.text')} <a href="#states">${t('ch.states.all')}</a></p><ol class="rows">${local.map(([key, e]) => eventRow(key, e, states[e.state].name)).join('')}</ol></div></section>
       <section class="band wash" id="before"><div class="in" data-keep><h2>${t('ch.before')}</h2><p class="lede">${t('ch.before.text')}</p><ol class="before">${before}</ol></div></section>
