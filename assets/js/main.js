@@ -3,7 +3,7 @@
 // A side can be added for sharing: #1-quit-india--left
 import { $, $$, debounce, getJSON, icon, root, toast } from './util.js';
 import { loadWords, t } from './i18n.js';
-import { control, initSettings, onChange, prefs } from './settings.js';
+import { control, initSettings, onChange, prefs, setPref } from './settings.js';
 import { initPanels, closePanels } from './panels.js';
 import { initSources, newPage, setSources } from './cite.js';
 import { initListen, showListen, stopListening } from './listen.js';
@@ -56,10 +56,18 @@ let clicked = false;
 let drawing = 0;
 
 // The address keeps the chosen side, so a copied link opens the same telling.
+// Addresses written here are marked as ours, so the back button does not undo a later choice.
 function writeAddress() {
   const want = `#${address() || 'home'}${prefs.side === 'both' ? '' : `--${prefs.side}`}`;
-  if (location.hash === want) return;
-  try { history.replaceState(history.state, '', want); } catch (e) { /* not allowed in some previews */ }
+  if (location.hash === want && history.state?.ours) return;
+  try { history.replaceState({ ours: true }, '', want); } catch (e) { /* not allowed in some previews */ }
+}
+
+// A shared link that is opened where the site is already open switches to its side.
+function follow() {
+  const side = location.hash.split('--')[1];
+  if (side && !history.state?.ours) setPref('side', side, { save: false });
+  show();
 }
 
 async function show() {
@@ -134,7 +142,7 @@ async function start() {
   pageButtons();
   onChange((name) => { if (name === 'side') { writeAddress(); stopListening(); } });
   try { history.scrollRestoration = 'manual'; } catch (e) { /* fine without */ }
-  window.addEventListener('hashchange', show);
+  window.addEventListener('hashchange', follow);
   window.addEventListener('scroll', debounce(() => { if (shown !== null) places.set(shown, window.scrollY); }, 150), { passive: true });
   await show();
   initOffline();

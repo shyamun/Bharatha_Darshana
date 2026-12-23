@@ -225,6 +225,10 @@ const PARTS = {
       const guest = await reader(kind);
       await guest.go(`${events[4]}--left`);
       check(await html(guest, 'side') === 'left', `${kind}: a shared link opens on its side`);
+      await guest.to(`${events[5]}--right`);
+      check(await html(guest, 'side') === 'right', `${kind}: a shared link opened in the same tab switches the side`);
+      await guest.goBack(); await ready(guest, events[4]);
+      check(await html(guest, 'side') === 'right' && guest.url().endsWith(`${events[4]}--right`), `${kind}: the back button keeps the chosen side`);
       await guest.context().close();
 
       // Flipping never loses the reader's place: every question, every change of side.
