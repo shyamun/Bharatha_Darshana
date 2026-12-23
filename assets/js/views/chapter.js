@@ -5,7 +5,7 @@ import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { cite, sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
-import { agreed, draftNote, duo, eventRow, figures, flipTo, headlines, jump, pageTools, para, personCard, sides, storyText } from '../parts.js';
+import { agreed, draftNote, duo, eventRow, figures, flipTo, headlines, jump, pageTools, papersOf, para, personCard, sides, storyText } from '../parts.js';
 
 const MARK = {
   yes: '<circle cx="8" cy="8" r="6" fill="currentColor"/>',
@@ -62,7 +62,7 @@ export async function chapter(n) {
       ${jump([['story', t('ev.story')], ...(front.length ? [['front', t('ch.front')]] : []), ['events', t('ch.events')], ['in-states', t('ch.states')], ['before', t('ch.before')], ['sides', t('sides.short')], ['sources', t('sources.title')]])}
       <div class="band flow in"><section class="main story" id="story"><h2>${t('ch.story')}</h2>${story}</section>
         <section class="rail" id="numbers" data-keep><h2>${t('ev.numbers')}</h2>${numbers}</section></div>
-      ${front.length ? `<section class="band papers" id="front"><div class="in" data-keep><h2>${t('ch.front')}</h2><p class="lede">${t('ch.front.text')}</p>${headlines(n, front)}</div></section>` : ''}
+      ${front.length ? `<section class="band papers" id="front"><div class="in" data-keep><h2>${t('ch.front')}</h2><p class="lede">${t('ch.front.text', { papers: papersOf(front, index.papers) })}</p>${headlines(n, front)}</div></section>` : ''}
       <section class="band wash" id="events"><div class="in"><h2>${t('ch.events')}</h2><p class="lede">${t('ch.events.text')}</p><ol class="rows">${centre.map(([key, e]) => eventRow(key, e)).join('')}</ol></div></section>
       <section class="band" id="in-states"><div class="in"><h2>${t('ch.states')}</h2><p class="lede">${t('ch.states.text')} <a href="#states">${t('ch.states.all')}</a></p><ol class="rows">${local.map(([key, e]) => eventRow(key, e, states[e.state].name)).join('')}</ol></div></section>
       <section class="band wash" id="before"><div class="in" data-keep><h2>${t('ch.before')}</h2><p class="lede">${t('ch.before.text')}</p><ol class="before">${before}</ol></div></section>

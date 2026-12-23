@@ -29,6 +29,11 @@ def read(path):
     return json.loads((CONTENT / path).read_text(encoding="utf-8"))
 
 
+def issue(sid):
+    """The paper and the day of a report: n-bc-1942-08-10 is The Bombay Chronicle of that day. A second page of one issue ends in -p5."""
+    return re.fullmatch(r"n-([a-z]+)-(\d{4}-\d{2}-\d{2})(?:-p\d+)?", sid).groups()
+
+
 def day(iso):
     """1942-08-10 -> 10 August 1942"""
     d = date.fromisoformat(iso)
@@ -65,8 +70,8 @@ def build_list():
             num = ev["facts"]["numbers"][ev["facts"].get("key", 0)]
             events[f"{n}-{eid}"] = {**line, "num": {k: num[k] for k in ("k", "v")}, "people": everyone(ev)}
             acting += in_story(ev["story"])
-            front += [(x["s"][0][-10:], {"e": eid, "d": day(x["s"][0][-10:]), **{k: x[k] for k in ("h", "sub") if x.get(k)}, **({"home": True} if x["front"] == 2 else {})})
-                      for x in ev.get("news", []) if x.get("front")]
+            front += [(date, {"e": eid, "d": day(date), **{k: x[k] for k in ("h", "sub") if x.get(k)}, "paper": paper, **({"home": True} if x["front"] == 2 else {})})
+                      for x in ev.get("news", []) if x.get("front") for paper, date in [issue(x["s"][0])]]
         chapters[n]["front"] = [line for _, line in sorted(front, key=lambda x: x[0])]
         for pid in acting:                       # the chapter in which the story first meets a person
             if pid not in chapter["later"]:      # but not somebody who only looks back from later years

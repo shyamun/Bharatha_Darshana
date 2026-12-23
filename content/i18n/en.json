@@ -36,7 +36,6 @@
  "home.start": "Start in 1942",
  "home.open": "Read this chapter",
  "home.papers": "In the papers",
- "home.papers.from": "The Bombay Chronicle",
  "home.chapters.one": "Chapter {n} is ready to read. The others will follow one at a time.",
  "home.chapters.many": "The first {n} chapters are ready to read. The others will follow one at a time.",
  "home.states": "Delhi is only half of the story",
@@ -84,7 +83,8 @@
  "ch.sides.text": "The same years in short, as each side would tell them. Then who belongs to which side, and who wanted what.",
  "ch.story": "The story of these years",
  "ch.front": "On the front pages",
- "ch.front.text": "These years in the headlines of one daily paper, The Bombay Chronicle. Each one opens its story.",
+ "ch.front.and": " and ",
+ "ch.front.text": "These years in the headlines of {papers}. Each one opens its story.",
 
  "ev.of": "Event {n} of {all}",
  "ev.number": "Event {n}",

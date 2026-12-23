@@ -174,13 +174,13 @@ const PARTS = {
         const right = seen.reports.length === news.length && news.every((n, i) => {
           const r = seen.reports[i];
           return r.at === n.at && r.h === n.h && r.words.join('|') === n.t.join('|') && r.note === !!n.note && r.ours === n.t.join('').split('[').length - 1
-            && r.fits && /^https:\/\/archive\.org\/details\//.test(r.link) && /^The Bombay Chronicle( Weekly)? \d+ \w+ 19\d\d (front page|pages? \d+( and \d+)?)$/.test(r.about);
+            && r.fits && /^https:\/\/(archive\.org\/details|www\.epw\.in\/journal)\//.test(r.link) && /^(The Bombay Chronicle( Weekly)?|Sunday Chronicle|The Economic Weekly) \d+ \w+ 19\d\d (front page|pages? \d+( and \d+)?)$/.test(r.about);
         });
         check(right && seen.told === (news.length ? 1 : 0), `${kind} ${name}: the reports of the time are shown as printed (${JSON.stringify(seen).slice(0, 400)})`);
       }
       // The headlines on the page of the chapter and on the start page open their stories.
       for (const n of opened) {
-        const wanted = Object.entries(told).filter(([name]) => name.startsWith(`${n}-`)).flatMap(([name, news]) => news.filter((x) => x.front).map((x) => [x.s[0].slice(-10), `#${name}`, x.h, x.front])).sort();
+        const wanted = Object.entries(told).filter(([name]) => name.startsWith(`${n}-`)).flatMap(([name, news]) => news.filter((x) => x.front).map((x) => [x.s[0].match(/\d{4}-\d\d-\d\d/)[0], `#${name}`, x.h, x.front])).sort();
         const rows = (inside) => page.locator(`${inside} .fronts a`).evaluateAll((all) => all.map((a) => [a.getAttribute('href'), a.querySelector('b').textContent]));
         await page.to(`chapter-${n}`);
         check(JSON.stringify(await rows('#front')) === JSON.stringify(wanted.map((x) => x.slice(1, 3))), `${kind}: chapter ${n} shows its headlines in the order of the days`);

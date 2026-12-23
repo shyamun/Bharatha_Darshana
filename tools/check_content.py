@@ -168,9 +168,9 @@ def check_news(ev):
     for i, item in enumerate(news):
         at = f"{w}.news[{i}]"
         sid = (item.get("s") or [""])[0]
-        issue = re.fullmatch(r"n-([a-z]+)-(\d{4}-\d{2}-\d{2})", sid)
+        issue = re.fullmatch(r"n-([a-z]+)-(\d{4}-\d{2}-\d{2})(-p\d+)?", sid)
         if len(item.get("s", [])) != 1 or not issue:
-            err(at, "needs exactly one source, the issue of the paper, like n-bc-1942-08-10")
+            err(at, "needs exactly one source, the issue of the paper, like n-bc-1942-08-10 (a second page of it: n-bc-1942-08-10-p5)")
             continue
         check_sources(at, item["s"])
         if issue[1] not in papers:
@@ -429,7 +429,7 @@ for p in (CONTENT / "states").glob("*.json"):
         err(f"state {p.stem}", "is not listed in states.json")
 
 for key, paper in papers.items():
-    check_block(f"index.papers.{key}", paper)
+    check_block(f"index.papers.{key}", paper, ("name", "t"))
     check_neutral(f"index.papers.{key}", paper.get("t"))
 
 for pid, name in index.get("faces", []):

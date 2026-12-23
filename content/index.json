@@ -18,8 +18,14 @@
  ],
  "papers": {
   "bc": {
+   "name": "The Bombay Chronicle",
    "t": "The Bombay Chronicle, a daily of Bombay, stood with Gandhi and the Congress and against the Muslim League’s Pakistan.",
    "s": ["k-brelvi", "w-chronicle"]
+  },
+  "ew": {
+   "name": "The Economic Weekly",
+   "t": "The Economic Weekly of Bombay, founded in 1949, was the place where India’s economists argued about planning. Its successor, the Economic and Political Weekly, is known as left-leaning.",
+   "s": ["k-ew", "w-epw"]
   }
  }
 }

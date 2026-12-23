@@ -3,16 +3,20 @@
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { mapFigure } from '../map.js';
-import { draftNote, figures, headlines, picture, rich } from '../parts.js';
+import { draftNote, figures, headlines, papersOf, picture, rich } from '../parts.js';
 
 export async function home() {
   const [index, { people, chapters: told }, { states }] = await Promise.all([content('index'), content('list'), content('states')]);
   const faces = index.faces.map(([id, name]) => `<li><a href="#person-${id}"><span class="pic">${picture(people[id])}</span>${esc(name)}</a></li>`).join('');
   const ready = index.chapters.filter((c) => c.ready);
+  const papers = (n) => {
+    const list = told[n].front.filter((f) => f.home);
+    return list.length ? `<div class="papers"><p><b>${t('home.papers')}</b> <span>${papersOf(list, index.papers)}</span></p>${headlines(n, list, false)}</div>` : '';
+  };
   const story = ready.map((c) => `<li data-keep><header><p class="years">${esc(c.years)}</p><h3><a href="#chapter-${c.n}">${esc(c.title)}</a></h3></header>
     <div class="text">${told[c.n].lead.map((p) => `<p>${rich(p)}</p>`).join('')}<a class="button" href="#chapter-${c.n}">${t('home.open')}${icon('next')}</a></div>
     ${figures(told[c.n].numbers, false)}
-    <div class="papers"><p><b>${t('home.papers')}</b> <span>${t('home.papers.from')}</span></p>${headlines(c.n, told[c.n].front.filter((f) => f.home), false)}</div></li>`).join('');
+    ${papers(c.n)}</li>`).join('');
   const soon = index.chapters.filter((c) => !c.ready).map((c) => `<li><span class="years">${esc(c.years)}</span><div><b>${esc(c.title)}</b><p>${esc(c.about)}</p></div></li>`).join('');
   const pins = Object.entries(states).map(([id, s]) => ({ ...s.pin, n: s.code, label: s.name, href: `#state-${id}` }));
   const map = await mapFigure(pins, { caption: t('states.map'), whole: true });

@@ -32,6 +32,9 @@ function cutting(n) {
     <a class="printed" href="${esc(paper.u)}" target="_blank" rel="noopener">${t('news.page')}${icon('out')}</a></figure>`;
 }
 
+// The names of the papers a list of headlines comes from.
+export const papersOf = (list, papers) => [...new Set(list.map((f) => papers[f.paper].name))].map(esc).join(t('ch.front.and'));
+
 // The headlines of the time in rows, each opens its story. all: with the second line of the headline.
 export const headlines = (n, list, all = true) => `<ol class="fronts">${list.map((f) => `<li><a href="#${n}-${f.e}"><span class="date">${esc(f.d)}</span><b>${esc(f.h)}</b>${all && f.sub ? `<small>${esc(f.sub)}</small>` : ''}</a></li>`).join('')}</ol>`;
 
