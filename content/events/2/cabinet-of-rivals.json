@@ -30,14 +30,70 @@
  "title": "A cabinet of rivals, a city of refugees",
  "oneLine": "Nehru takes old opponents into the first government. Three weeks later the capital is burning, and every fourth person in it is a refugee.",
  "care": "This page speaks of mass killing and of the abduction of women.",
- "headline": {
-  "left": "Stand with Gandhi against revenge",
-  "right": "A government that could not protect its people"
- },
- "speakers": {
-  "left": "P. C. Joshi and the Communist Party’s birthday tribute to Gandhi, both of autumn 1947, B. T. Ranadive, who led the party six months later, and Ram Manohar Lohia, who worked in the riot streets of Delhi.",
-  "right": "Savarkar in September and October 1947, Balraj Madhok, who wrote the life of Mookerjee, H. V. Seshadri of the RSS, and Narendra Modi and the weekly Organiser on the refugees."
- },
+ "story": [
+  {
+   "h": "Old opponents at one table",
+   "d": "15 August 1947",
+   "p": [
+    {
+     "t": "On the first day of freedom {jawaharlal-nehru|Nehru} formed a government with fifteen other ministers. {vallabhbhai-patel|Patel}, the strong man of the Congress, was his deputy and looked after the police, the princely states and the radio. But four men came from outside the Congress, and some had fought it for years. {b-r-ambedkar|B. R. Ambedkar} became law minister. {syama-prasad-mookerjee|Syama Prasad Mookerjee} of the Hindu Mahasabha took industry, R. K. Shanmukham Chetty finance, and the Sikh leader Baldev Singh defence. They all had to govern a country that had just been cut in two.",
+     "s": [
+      "w-cabinet",
+      "w-ambedkar",
+      "w-mookerjee"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The capital burns",
+   "d": "September 1947",
+   "p": [
+    {
+     "t": "Every day trains and columns brought people from West Punjab who had lost everything. {#1-partition-independence|What they told} filled Delhi with anger. On 4 September riots broke out. Muslims were driven from their homes into camps at the old fort, the Purana Qila, at the Idgah and at Nizamuddin. Dead bodies lay in the lanes. Sweepers who had been brought in to clean the Purana Qila were so frightened that they begged to be sent home.",
+     "s": [
+      "r-seshadri",
+      "w-partition",
+      "p-pyarelal"
+     ]
+    },
+    {
+     "t": "On 9 September {mahatma-gandhi|Gandhi} came from Calcutta. “I cannot leave this place until Delhi is peaceful again,” he said. A week later he spoke to a rally of the RSS. If Hindus felt that India had no place for anyone but Hindus, he told them, “they will kill Hinduism”. The education minister, {abul-kalam-azad|Abul Kalam Azad}, filled his own house and garden with Muslims who had fled for their lives.",
+     "s": [
+      "p-pyarelal",
+      "p-cpi-gandhi",
+      "p-azad"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Trains, trucks and feet",
+   "d": "Autumn 1947",
+   "p": [
+    {
+     "t": "People moved in numbers that nobody had planned for. By 6 November 673 trains had carried nearly 2.8 million refugees, inside India and across the border. Trucks took hundreds of thousands more. Most of the others had to walk. In 1951 India counted 7.3 million refugees from Pakistan, and Pakistan counted 7.2 million from India. Delhi took in more of them than any other city.",
+     "s": [
+      "p-pyarelal",
+      "w-partition"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What kind of country?",
+   "d": "November 1947",
+   "p": [
+    {
+     "t": "Pakistan had been made for Muslims. Was India now a country for Hindus? In November the committee of the Congress gave its answer: “a democratic secular State where all citizens enjoy full rights”. It wanted Muslims who had fled to be able to come home. But the streets did not yet obey. In {#2-gandhis-last-fast|January} Gandhi stopped eating to make Delhi keep the promise.",
+     "s": [
+      "p-pyarelal",
+      "w-partition"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -113,6 +169,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Stand with Gandhi against revenge",
+  "right": "A government that could not protect its people"
+ },
+ "speakers": {
+  "left": "P. C. Joshi and the Communist Party’s birthday tribute to Gandhi, both of autumn 1947, B. T. Ranadive, who led the party six months later, and Ram Manohar Lohia, who worked in the riot streets of Delhi.",
+  "right": "Savarkar in September and October 1947, Balraj Madhok, who wrote the life of Mookerjee, H. V. Seshadri of the RSS, and Narendra Modi and the weekly Organiser on the refugees."
  },
  "agree": [
   {
@@ -377,21 +441,5 @@
   "h-v-seshadri",
   "m-s-golwalkar",
   "narendra-modi"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "August – December 1947",
-   "p": [
-    {
-     "t": "Nehru takes old opponents into the first government. Three weeks later the capital is burning, and every fourth person in it is a refugee.",
-     "s": [
-      "w-cabinet",
-      "w-ambedkar",
-      "w-mookerjee"
-     ]
-    }
-   ]
-  }
  ]
 }

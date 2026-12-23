@@ -2,10 +2,10 @@
  "id": "punjab-unionists",
  "chapter": 1,
  "n": 5,
+ "state": "punjab",
  "when": "1937 – March 1947",
  "start": "1947-03-02",
  "place": "Lahore",
- "state": "punjab",
  "touches": [
   "haryana",
   "himachal-pradesh"
@@ -30,14 +30,77 @@
  "title": "The Punjab that was neither League nor Congress",
  "oneLine": "Muslim, Hindu and Sikh landowners govern Punjab together for ten years. When their government falls, the killing begins.",
  "care": "The fall of this government opened the way to mass killing. This page is about the politics before it. The violence has its own page in this chapter.",
- "headline": {
-  "left": "A landlords’ peace that could not last",
-  "right": "The last wall before Pakistan"
- },
- "speakers": {
-  "left": "E. M. S. Namboodiripad, P. C. Joshi, and Dhanwantri, who was in Punjab in 1947. They had no love for the landlords and less for the governor.",
-  "right": "H. V. Seshadri of the RSS. His history of Partition collects what the Unionist leaders themselves said against dividing Punjab."
- },
+ "story": [
+  {
+   "h": "A government of farmers and landlords",
+   "d": "1937",
+   "p": [
+    {
+     "t": "In most of India politics was a fight between the Congress and the Muslim League. In Punjab it was not. There the Unionist Party ruled, a party of Muslim, Hindu and Sikh landowners. In 1937 it won 98 of 175 seats, and Sikandar Hayat Khan became premier.",
+     "s": [
+      "w-unionist",
+      "w-1937",
+      "w-sikandar"
+     ]
+    },
+    {
+     "t": "Its Hindu leader was {chhotu-ram|Chhotu Ram}, a farmer’s son from the district of Rohtak. The laws he pushed through cut the debts of farmers and gave mortgaged land back to them, whatever their religion.",
+     "s": [
+      "w-chhotu",
+      "w-unionist"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A pact with Jinnah, and the end of it",
+   "d": "1937 to 1944",
+   "p": [
+    {
+     "t": "In October 1937 Sikandar made a pact with {muhammad-ali-jinnah|Jinnah}. The Muslims of his party joined the League, and he went on ruling Punjab with Hindus and Sikhs. After his death {khizar-tiwana|Khizar Hayat Tiwana} became premier. In April 1944 Jinnah wanted the government to take the name of the League.",
+     "s": [
+      "w-sikandar",
+      "w-khizar"
+     ]
+    },
+    {
+     "t": "Khizar refused. “There are Hindu and Sikh Tiwanas who are my relatives,” he told Jinnah. “How can I possibly regard them as coming from another nation?” The League threw him out. In January 1945 Chhotu Ram died, and the party lost its strongest man.",
+     "s": [
+      "w-khizar",
+      "w-chhotu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Almost alone",
+   "d": "1946",
+   "p": [
+    {
+     "t": "In the {#1-elections-1945-46|elections of 1946} the League took nearly all the Muslim seats of Punjab. The Unionists kept no more than 20. Khizar stayed premier, but only with the help of the Congress and the Akali Dal. The League called him a traitor and filled the streets against him.",
+     "s": [
+      "w-1946",
+      "w-khizar",
+      "w-unionist"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The dam breaks",
+   "d": "March 1947",
+   "p": [
+    {
+     "t": "On 2 March 1947 Khizar gave up. The British governor took over, because no party could form a government. Within three days there were riots in Lahore, Amritsar, Multan and Rawalpindi. Hindus and Sikhs now asked for {#1-road-to-partition|Punjab to be divided}. Five months later a border ran through the land that the Unionists had governed together.",
+     "s": [
+      "w-khizar",
+      "w-rawalpindi",
+      "w-partition"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -107,6 +170,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A landlords’ peace that could not last",
+  "right": "The last wall before Pakistan"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad, P. C. Joshi, and Dhanwantri, who was in Punjab in 1947. They had no love for the landlords and less for the governor.",
+  "right": "H. V. Seshadri of the RSS. His history of Partition collects what the Unionist leaders themselves said against dividing Punjab."
  },
  "agree": [
   {
@@ -339,21 +410,5 @@
   "pc-joshi",
   "e-m-s-namboodiripad",
   "h-v-seshadri"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1937 – March 1947",
-   "p": [
-    {
-     "t": "Muslim, Hindu and Sikh landowners govern Punjab together for ten years. When their government falls, the killing begins.",
-     "s": [
-      "w-unionist",
-      "w-1937",
-      "w-sikandar"
-     ]
-    }
-   ]
-  }
  ]
 }

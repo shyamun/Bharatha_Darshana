@@ -2,10 +2,10 @@
  "id": "kashmir-land",
  "chapter": 2,
  "n": 1,
+ "state": "jammu-and-kashmir",
  "when": "1948 – 1950",
  "start": "1949-10-17",
  "place": "Srinagar and Jammu",
- "state": "jammu-and-kashmir",
  "touches": [
   "jammu-and-kashmir",
   "ladakh"
@@ -24,14 +24,71 @@
  ],
  "title": "Land without a price",
  "oneLine": "Sheikh Abdullah’s government takes land from those who own much and pays them nothing for it. The villages of Kashmir cheer. In Jammu the crowds march against him.",
- "headline": {
-  "left": "The boldest land law in India",
-  "right": "One man’s rule, and Jammu had to pay"
- },
- "speakers": {
-  "left": "Krishan Dev Sethi, a communist from Mirpur who sat in the state’s assembly. For today: the CPI(M) and M. Y. Tarigami, its member of the assembly for Kulgam.",
-  "right": "Balraj Madhok, who helped to found the Praja Parishad in Jammu. For today: Amit Shah and Ranbir Singh Pathania of the BJP."
- },
+ "story": [
+  {
+   "h": "Who owned the valley?",
+   "d": "1948",
+   "p": [
+    {
+     "t": "When the {#2-kashmir-war|war in Kashmir} began, {sheikh-abdullah|Sheikh Abdullah} took over the government, and he had an old promise to keep. Most of the farm land belonged to landlords, and the villagers worked on it. Above them stood 396 great lords, the jagirdars, who collected the taxes of whole districts for themselves, and about 9,000 large landowners. The first step came in April. The rights of the 396 lords were ended. In October tenants were protected from being thrown out at will.",
+     "s": [
+      "k-jk-land",
+      "k-abdullah"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Jammu marches",
+   "d": "1949",
+   "p": [
+    {
+     "t": "In Jammu many Hindus were angry. They felt ruled by the valley, and later some of their leaders called the land law unfair to Hindu owners. A new party, the Praja Parishad, wanted the state to join India fully, with the same laws as everywhere else. Its leader {prem-nath-dogra|Prem Nath Dogra} and up to 294 members went to jail. In June the maharaja, {hari-singh|Hari Singh}, left the state for good and made his son of 18 the regent.",
+     "s": [
+      "w-praja",
+      "r-madhok-divided",
+      "k-jk-land",
+      "w-hari"
+     ]
+    },
+    {
+     "t": "On 17 October the Constituent Assembly in Delhi gave the state a place of its own in the Constitution, later known as Article 370. “Why this discrimination, please?” asked Hasrat Mohani, a poet from the North. The minister pointed to the special conditions of Kashmir.",
+     "s": [
+      "p-cad",
+      "w-370"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty-three acres",
+   "d": "13 July and 17 October 1950",
+   "p": [
+    {
+     "t": "Then came the great step. Nobody could keep more than 182 kanals of farm land, about 23 acres. What lay above that went to the families who tilled it. The old owners were paid nothing, while other states of India paid them. Orchards were left out, and so was Ladakh, where the Buddhist monasteries held much of the land.",
+     "s": [
+      "k-jk-land",
+      "k-bazaz",
+      "r-madhok-divided"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "By the official count 230,000 acres went to the tillers. Critics said that many owners had saved their land by dividing it within the family or by planting fruit trees. The villages of the valley cheered Abdullah. In Jammu the fight against him went on, and in the first election of 1951 the Praja Parishad stayed away.",
+     "s": [
+      "k-jk-land",
+      "w-praja",
+      "r-madhok-spm"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -115,7 +172,16 @@
      "w-370"
     ]
    }
-  ]
+  ],
+  "key": 1
+ },
+ "headline": {
+  "left": "The boldest land law in India",
+  "right": "One man’s rule, and Jammu had to pay"
+ },
+ "speakers": {
+  "left": "Krishan Dev Sethi, a communist from Mirpur who sat in the state’s assembly. For today: the CPI(M) and M. Y. Tarigami, its member of the assembly for Kulgam.",
+  "right": "Balraj Madhok, who helped to found the Praja Parishad in Jammu. For today: Amit Shah and Ranbir Singh Pathania of the BJP."
  },
  "agree": [
   {
@@ -359,20 +425,5 @@
   "syama-prasad-mookerjee",
   "dhanwantri",
   "amit-shah"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1948 – 1950",
-   "p": [
-    {
-     "t": "Sheikh Abdullah’s government takes land from those who own much and pays them nothing for it. The villages of Kashmir cheer. In Jammu the crowds march against him.",
-     "s": [
-      "k-jk-land",
-      "k-abdullah"
-     ]
-    }
-   ]
-  }
  ]
 }

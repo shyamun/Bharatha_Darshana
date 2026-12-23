@@ -24,14 +24,71 @@
  ],
  "title": "The Cabinet Mission",
  "oneLine": "One last plan for a single, loose India. Both sides say yes, and within weeks it is dead.",
- "headline": {
-  "left": "The last chance for one India is thrown away",
-  "right": "A trap: a weak India with Pakistan inside it"
- },
- "speakers": {
-  "left": "Jayaprakash Narayan and P. C. Joshi, who distrusted the British plan itself, and E. M. S. Namboodiripad, looking back.",
-  "right": "Mookerjee and the Hindu Mahasabha, who refused it; H. V. Seshadri, who sides with Nehru; and Jaswant Singh, who blamed him."
- },
+ "story": [
+  {
+   "h": "Three ministers in Delhi",
+   "d": "March 1946",
+   "p": [
+    {
+     "t": "On 24 March 1946 three members of the British cabinet arrived in Delhi: Lord Pethick-Lawrence, {stafford-cripps|Sir Stafford Cripps} and A. V. Alexander. Prime Minister Attlee wanted to hand over power, if possible to one India. But the {#1-elections-1945-46|elections} had just shown how far apart the two big parties stood. The Congress wanted one undivided India. The League wanted Pakistan. The ministers looked for something in between.",
+     "s": [
+      "w-mission",
+      "p-commons-mission",
+      "w-1946"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One India, very loose",
+   "d": "16 May 1946",
+   "p": [
+    {
+     "t": "The ministers’ plan said no to a separate Pakistan. There would be one India, but its centre would hold only three things: defence, foreign affairs and communications. Everything else would belong to the provinces, and these would stand in three groups. In two of the groups Muslims would be in the majority.",
+     "s": [
+      "w-mission"
+     ]
+    },
+    {
+     "t": "On 6 June the League accepted. {muhammad-ali-jinnah|Jinnah} called it, in a letter, only a first step. The Congress accepted too, but it said that no province could be forced into a group. Assam above all did not want to be {#1-assam-grouping|tied to Bengal}. So both had said yes, but not to the same thing.",
+     "s": [
+      "w-mission",
+      "r-keer"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A press conference in Bombay",
+   "d": "10 July 1946",
+   "p": [
+    {
+     "t": "{jawaharlal-nehru|Nehru} had just taken over the presidency of the Congress from {abul-kalam-azad|Azad}. On 10 July he told reporters that the Congress had agreed to nothing except to enter the Constituent Assembly, and that there would probably be no grouping at all. Azad later wrote that this was “one of those unfortunate events which change the course of history”. Jinnah said that the bargain was broken. On 29 July the League took back its yes and called for direct action.",
+     "s": [
+      "p-nehru-1946",
+      "p-azad",
+      "w-mission"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The plan dies, the killing begins",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Eighteen days later the {#1-calcutta-noakhali-bihar|killing began in Calcutta}. In September Nehru formed an interim government, and in October the League joined it. On 9 December the Constituent Assembly met in Delhi for the first time, but the League stayed away. This was the last British plan for one undivided India. The next one was {#1-road-to-partition|Partition}.",
+     "s": [
+      "w-calcutta",
+      "w-interim",
+      "w-assembly",
+      "w-mission",
+      "w-partition"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -82,14 +139,38 @@
   ],
   "numbers": [
    {
-    "k": "TODO",
-    "v": "1",
+    "k": "Subjects left to the centre",
+    "v": "3",
+    "note": "Defence, foreign affairs, communications",
     "s": [
-     "w-mission",
-     "p-commons-mission"
+     "w-mission"
+    ]
+   },
+   {
+    "k": "How long the League’s yes lasted",
+    "v": "53 days",
+    "note": "6 June to 29 July 1946",
+    "s": [
+     "w-mission"
+    ]
+   },
+   {
+    "k": "Seats planned in the Constituent Assembly",
+    "v": "389",
+    "note": "93 of them for the princely states",
+    "s": [
+     "w-assembly"
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The last chance for one India is thrown away",
+  "right": "A trap: a weak India with Pakistan inside it"
+ },
+ "speakers": {
+  "left": "Jayaprakash Narayan and P. C. Joshi, who distrusted the British plan itself, and E. M. S. Namboodiripad, looking back.",
+  "right": "Mookerjee and the Hindu Mahasabha, who refused it; H. V. Seshadri, who sides with Nehru; and Jaswant Singh, who blamed him."
  },
  "agree": [
   {
@@ -305,7 +386,7 @@
    },
    {
     "q": "Can Nehru carry all the blame?",
-    "a": "Azad’s account is popular, but it lets the League off lightly. In a letter of 10 June 1946 he explained that accepting the plan was only a first step, and that nothing could stop the groups from leaving later.",
+    "a": "Azad’s account is popular, but it lets the League off lightly. In a letter of 10 June 1946 Jinnah explained that accepting the plan was only a first step, and that nothing could stop the groups from leaving later.",
     "s": [
      "w-mission",
      "w-azad"
@@ -379,20 +460,5 @@
   "syama-prasad-mookerjee",
   "h-v-seshadri",
   "jaswant-singh"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "March – July 1946",
-   "p": [
-    {
-     "t": "One last plan for a single, loose India. Both sides say yes, and within weeks it is dead.",
-     "s": [
-      "w-mission",
-      "p-commons-mission"
-     ]
-    }
-   ]
-  }
  ]
 }

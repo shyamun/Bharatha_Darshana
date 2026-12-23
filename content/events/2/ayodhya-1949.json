@@ -2,10 +2,10 @@
  "id": "ayodhya-1949",
  "chapter": 2,
  "n": 5,
+ "state": "uttar-pradesh",
  "when": "December 1949",
  "start": "1949-12-22",
  "place": "Ayodhya",
- "state": "uttar-pradesh",
  "touches": [
   "uttar-pradesh"
  ],
@@ -19,14 +19,73 @@
  "title": "The night of 22 December",
  "oneLine": "In Ayodhya stands a mosque from the time of Babur. Many Hindus believe that the god Ram was born on this ground. One winter night idols are carried inside, and nobody carries them out again.",
  "care": "This page is about 1949. The mosque was destroyed in 1992, the Supreme Court decided in 2019, and a temple stands there now. Those years get pages of their own.",
- "headline": {
-  "left": "A mosque was taken by night",
-  "right": "Ram came back to his birthplace"
- },
- "speakers": {
-  "left": "Sitaram Yechury, who led the CPI(M) from 2015 to 2024, and the Polit Bureau of his party, after the judgment of 2019.",
-  "right": "Mahant Digvijaynath, leader of the Hindu Mahasabha in the province, and K. K. Nayar, the magistrate on the spot. For today: Narendra Modi, the weekly Organiser and the magazine Swarajya."
- },
+ "story": [
+  {
+   "h": "A mosque and a wish",
+   "d": "Autumn 1949",
+   "p": [
+    {
+     "t": "In Ayodhya stood a mosque that was said to go back to the emperor Babur and the year 1528. Many Hindus believed that the god Ram was born on this ground. Since the nineteenth century Hindus had prayed at a platform in the yard and Muslims inside. In October 1949 Hindus asked to build a large temple beside the mosque. In December the life of Ram was recited in front of it for nine days.",
+     "s": [
+      "w-ayodhya",
+      "p-sc-2019",
+      "r-org-nair"
+     ]
+    },
+    {
+     "t": "The police chief warned that people would try to break in. The district magistrate, K. K. Nayar, wrote that there was nothing to fear. On 16 December Muslims prayed there on a Friday for the last time.",
+     "s": [
+      "k-ay-court",
+      "p-sc-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The night",
+   "d": "22 December 1949",
+   "p": [
+    {
+     "t": "In the night fifty to sixty people broke the locks, carried idols of Ram inside and set them up under the central dome. In the morning crowds came to see what they were told was a miracle. The police wrote down the names of three men.",
+     "s": [
+      "p-sc-2019",
+      "k-ay-court",
+      "k-ay-quint"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“A dangerous example”",
+   "d": "26 to 29 December 1949",
+   "p": [
+    {
+     "t": "{jawaharlal-nehru|Nehru} sent a telegram to the premier, {govind-ballabh-pant|Govind Ballabh Pant}: a “dangerous example” was being set. Lucknow wanted the idols taken out. Nayar refused. It would lead to bloodshed, he said, and he offered to give up his post. On 29 December a court officer took over the building. The inner part was locked. Priests could care for the idols, and Muslims could not come in.",
+     "s": [
+      "k-ay-nehru",
+      "k-ay-court",
+      "k-ay-quint",
+      "p-sc-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sixty-nine years in court",
+   "d": "1950 and after",
+   "p": [
+    {
+     "t": "A local Congressman, Akshay Brahmachari, starved himself twice for the mosque in 1950, once for 32 days. It changed nothing. In January 1950 the first of five cases went to court. The mosque was torn down by a crowd in 1992. In 2019 the Supreme Court called the night of 1949 a wrong and gave the ground to the Hindus.",
+     "s": [
+      "k-akshay",
+      "k-ay-court",
+      "p-sc-2019",
+      "w-ayodhya"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -113,7 +172,16 @@
      "k-akshay"
     ]
    }
-  ]
+  ],
+  "key": 1
+ },
+ "headline": {
+  "left": "A mosque was taken by night",
+  "right": "Ram came back to his birthplace"
+ },
+ "speakers": {
+  "left": "Sitaram Yechury, who led the CPI(M) from 2015 to 2024, and the Polit Bureau of his party, after the judgment of 2019.",
+  "right": "Mahant Digvijaynath, leader of the Hindu Mahasabha in the province, and K. K. Nayar, the magistrate on the spot. For today: Narendra Modi, the weekly Organiser and the magazine Swarajya."
  },
  "agree": [
   {
@@ -351,19 +419,5 @@
   "govind-ballabh-pant",
   "jawaharlal-nehru",
   "vallabhbhai-patel"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "December 1949",
-   "p": [
-    {
-     "t": "In Ayodhya stands a mosque from the time of Babur. Many Hindus believe that the god Ram was born on this ground. One winter night idols are carried inside, and nobody carries them out again.",
-     "s": [
-      "r-org-nair"
-     ]
-    }
-   ]
-  }
  ]
 }

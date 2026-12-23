@@ -2,10 +2,10 @@
  "id": "punjab-language",
  "chapter": 2,
  "n": 4,
+ "state": "punjab",
  "when": "1948 – 1951",
  "start": "1948-01-05",
  "place": "Punjab",
- "state": "punjab",
  "touches": [
   "punjab",
   "haryana",
@@ -25,14 +25,67 @@
  ],
  "title": "Whose language is Punjabi?",
  "oneLine": "Punjab has lost its western half. What is left speaks Punjabi and Hindi, prays in temples and gurdwaras, and begins to quarrel about both. In the old princely states tenants fight for their fields.",
- "headline": {
-  "left": "A language belongs to all who speak it",
-  "right": "Hindus and Sikhs are one people"
- },
- "speakers": {
-  "left": "P. C. Joshi, head of the Communist Party until 1948, the party in Punjab, and Teja Singh Swatantar, who led the tenants’ revolt.",
-  "right": "M. S. Golwalkar of the RSS and Balraj Madhok of the Jana Sangh. For today: Agrah Pandit in the weekly Organiser."
- },
+ "story": [
+  {
+   "h": "A smaller Punjab",
+   "d": "1947 and 1948",
+   "p": [
+    {
+     "t": "Partition took the western half of Punjab away. In the eastern half now lived mostly Hindus and Sikhs. The Sikhs were about a third of the people, but the majority in 7 of its 13 districts. In July 1948 {vallabhbhai-patel|Patel} opened a new state made of eight kingdoms, PEPSU. He called it a “homeland of the Sikhs”.",
+     "s": [
+      "w-suba",
+      "w-pepsu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A demand and an answer",
+   "d": "August 1948 to 1949",
+   "p": [
+    {
+     "t": "In August {tara-singh|Master Tara Singh} of the Akali Dal asked for a state for those who speak Punjabi. Delhi heard the word “Sikh” in it, and after {#1-partition-independence|Partition} it wanted no state for a religion. In February 1949 he was arrested. In October the premier, Bhim Sen Sachar, found a middle way: the schools of one part would teach in Punjabi and those of the other in Hindi, and every child would learn both.",
+     "s": [
+      "w-suba",
+      "p-suba-report"
+     ]
+    },
+    {
+     "t": "In November Hukam Singh told the Constituent Assembly that the Sikhs did not agree to the Constitution. They had asked for a province of their language, he said, and had been called communal for it.",
+     "s": [
+      "p-cad",
+      "w-suba"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The fields of Kishangarh",
+   "d": "1949",
+   "p": [
+    {
+     "t": "In the old kingdoms another fight went on. Tenants refused to pay rent to landlords who had been put over them by the rulers. A small “Red” Communist Party gave them guns. At the village of Kishangarh they beat back the police, and the army had to come. Six people died. In 1953 the tenants got the land by law.",
+     "s": [
+      "w-lalcp",
+      "k-muzara"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What do you speak?",
+   "d": "1951",
+   "p": [
+    {
+     "t": "Before the census of 1951 Hindu papers and societies told people to put down Hindi as their language, even where everyone spoke Punjabi at home. It came to blows, and the count of languages was stopped. The Punjabi-speaking state came only in 1966.",
+     "s": [
+      "w-suba",
+      "k-brass"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -120,7 +173,16 @@
      "k-muzara"
     ]
    }
-  ]
+  ],
+  "key": 1
+ },
+ "headline": {
+  "left": "A language belongs to all who speak it",
+  "right": "Hindus and Sikhs are one people"
+ },
+ "speakers": {
+  "left": "P. C. Joshi, head of the Communist Party until 1948, the party in Punjab, and Teja Singh Swatantar, who led the tenants’ revolt.",
+  "right": "M. S. Golwalkar of the RSS and Balraj Madhok of the Jana Sangh. For today: Agrah Pandit in the weekly Organiser."
  },
  "agree": [
   {
@@ -352,19 +414,5 @@
   "balraj-madhok",
   "vinayak-damodar-savarkar",
   "vallabhbhai-patel"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1948 – 1951",
-   "p": [
-    {
-     "t": "Punjab has lost its western half. What is left speaks Punjabi and Hindi, prays in temples and gurdwaras, and begins to quarrel about both. In the old princely states tenants fight for their fields.",
-     "s": [
-      "w-lalcp"
-     ]
-    }
-   ]
-  }
  ]
 }

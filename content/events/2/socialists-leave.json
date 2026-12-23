@@ -29,14 +29,74 @@
  ],
  "title": "The socialists walk out",
  "oneLine": "For fourteen years they were the young left wing of the Congress. In 1948 the Congress bans parties inside the party, and they leave.",
- "headline": {
-  "left": "We leave our old home with a heavy heart",
-  "right": "One tree had split into two branches"
- },
- "speakers": {
-  "left": "Jayaprakash Narayan, Narendra Deva and Ram Manohar Lohia, who led the socialists. The communist thesis of 1948 under B. T. Ranadive answers them.",
-  "right": "Mookerjee, who was minister for industry, Golwalkar on socialism as an idea, Balraj Madhok, H. V. Seshadri and Narendra Modi."
- },
+ "story": [
+  {
+   "h": "A party inside the party",
+   "d": "1934 to 1947",
+   "p": [
+    {
+     "t": "In 1934 young Congressmen, some of them just out of prison, founded a Socialist Party inside the Congress. {jayaprakash-narayan|Jayaprakash Narayan}, {narendra-deva|Narendra Deva} and {ram-manohar-lohia|Ram Manohar Lohia} wanted freedom, and then land for the peasants and factories for the workers. In {#1-quit-india|1942} they led much of the revolt from hiding. They were heroes when freedom came, but they had almost no power in the new government.",
+     "s": [
+      "l-jp-ssd",
+      "w-csp",
+      "l-deva-speech"
+     ]
+    },
+    {
+     "t": "In February 1947 they took the word “Congress” out of their name, so that others could join them too. In November {mahatma-gandhi|Gandhi} suggested one of them, Narayan or Narendra Deva, as president of the Congress. {jawaharlal-nehru|Nehru} and {vallabhbhai-patel|Patel} did not want that, and {rajendra-prasad|Rajendra Prasad} got the post.",
+     "s": [
+      "k-sp-split",
+      "l-ems"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new rule",
+   "d": "Early 1948",
+   "p": [
+    {
+     "t": "A few weeks after Gandhi’s death the Congress changed its rules. Whoever belonged to another party could no longer be a member. The socialists had to choose. In March they met at Nashik and decided to go. They also decided to give back every seat that they had won under the name of the Congress.",
+     "s": [
+      "k-sp-split",
+      "l-jp-ssd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twelve empty chairs",
+   "d": "30 March 1948",
+   "p": [
+    {
+     "t": "In Lucknow Narendra Deva stood up in the assembly of the United Provinces. “We are leaving today our ancestral house with a sad and a heavy heart,” he said, “but we are not relinquishing our claim to our inheritance.” Then he and eleven others resigned. They had been elected as men of the Congress. Now the voters were to choose again.",
+     "s": [
+      "l-deva-speech"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Faizabad",
+   "d": "Summer 1948",
+   "p": [
+    {
+     "t": "Narendra Deva stood again in his home town, Faizabad, next to Ayodhya. The Congress sent a holy man against him, Baba Raghav Das. The voters were told that the scholar did not believe in God. Posters made him Ravana, the demon king, and his opponent Rama. He lost by 4,080 votes to 5,392.",
+     "s": [
+      "l-deva-speech",
+      "w-raghav-das"
+     ]
+    },
+    {
+     "t": "From now on the socialists were a party of their own, against the Congress and against the communists. In the same town, a year later, {#2-ayodhya-1949|idols of Rama appeared in a mosque}.",
+     "s": [
+      "l-jp-ssd",
+      "w-ayodhya"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -111,6 +171,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "We leave our old home with a heavy heart",
+  "right": "One tree had split into two branches"
+ },
+ "speakers": {
+  "left": "Jayaprakash Narayan, Narendra Deva and Ram Manohar Lohia, who led the socialists. The communist thesis of 1948 under B. T. Ranadive answers them.",
+  "right": "Mookerjee, who was minister for industry, Golwalkar on socialism as an idea, Balraj Madhok, H. V. Seshadri and Narendra Modi."
  },
  "agree": [
   {
@@ -395,19 +463,5 @@
   "h-v-seshadri",
   "narendra-modi",
   "b-r-ambedkar"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "March – July 1948",
-   "p": [
-    {
-     "t": "For fourteen years they were the young left wing of the Congress. In 1948 the Congress bans parties inside the party, and they leave.",
-     "s": [
-      "k-sp-split"
-     ]
-    }
-   ]
-  }
  ]
 }

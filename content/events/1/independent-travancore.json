@@ -2,10 +2,10 @@
  "id": "independent-travancore",
  "chapter": 1,
  "n": 7,
+ "state": "kerala",
  "when": "June – August 1947",
  "start": "1947-06-18",
  "place": "Trivandrum",
- "state": "kerala",
  "touches": [
   "tamil-nadu"
  ],
@@ -28,14 +28,76 @@
  ],
  "title": "Travancore declares itself a country",
  "oneLine": "A kingdom at the southern tip of India plans to go its own way. Under its beaches lies a mineral that the atom powers want.",
- "headline": {
-  "left": "The people overrule a minister",
-  "right": "A Hindu state’s claim, and its wiser choice"
- },
- "speakers": {
-  "left": "E. M. S. Namboodiripad and A. K. Gopalan, who led Kerala’s communists, and Romesh Chandra, who wrote the party’s booklet on the princes.",
-  "right": "Savarkar, who backed an independent Travancore, and H. V. Seshadri of the RSS, who later praised the maharaja for giving it up."
- },
+ "story": [
+  {
+   "h": "A kingdom with its own plans",
+   "d": "1946",
+   "p": [
+    {
+     "t": "Travancore was a princely state at the southern tip of India. Its maharaja was young, and the man who decided was his Dewan, or chief minister, a famous lawyer from Madras: {c-p-ramaswami-iyer|C. P. Ramaswami Iyer}. Under him the temples had been opened to every caste in 1936, and factories were built.",
+     "s": [
+      "w-cp"
+     ]
+    },
+    {
+     "t": "But in the constitution that he planned, all power stayed with the Dewan. He called it the “American model”. Against it workers {#1-peasant-risings|rose at Punnapra and Vayalar} in October 1946, and hundreds were killed.",
+     "s": [
+      "w-mani",
+      "w-vayalar",
+      "l-akg"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Travancore will become an independent country”",
+   "d": "June 1947",
+   "p": [
+    {
+     "t": "On 11 June 1947, eight days after the British plan for Partition, Iyer announced that Travancore would belong to neither India nor Pakistan. On 18 June the maharaja repeated it on the radio. {vinayak-damodar-savarkar|Savarkar} sent a telegram of support. Iyer had already talked with {muhammad-ali-jinnah|Jinnah} about trade. And he knew that the beaches of Travancore held thorium, which the atomic powers wanted.",
+     "s": [
+      "k-manorama-1947",
+      "k-lhi-travancore",
+      "k-manorama-cp"
+     ]
+    },
+    {
+     "t": "There was protest from all sides. He banned the state’s own Congress party. On 22 July he told {lord-mountbatten|Mountbatten} that Travancore would never join India.",
+     "s": [
+      "k-manorama-1947",
+      "k-manorama-cp"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An attack after a concert",
+   "d": "25 July 1947",
+   "p": [
+    {
+     "t": "On the evening of 25 July Iyer left a concert in Trivandrum. K. C. S. Mani, a socialist of 25, stabbed him. Iyer lived. Three days later he wrote to the maharaja and left the choice to him. On 30 July Travancore agreed to join India. The country had been independent, on paper, for 42 days, and before the British had even left.",
+     "s": [
+      "w-mani",
+      "w-cp",
+      "k-manorama-1947"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One state fewer to worry about",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "On 19 August Iyer resigned and left. For the other princes it was a sign. How {#2-joining-the-princes|more than five hundred of them} joined India is told in the next chapter. In 1949 Travancore was united with its neighbour Cochin, and in 1956 it became a part of Kerala.",
+     "s": [
+      "w-mani",
+      "w-kerala"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -110,6 +172,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The people overrule a minister",
+  "right": "A Hindu state’s claim, and its wiser choice"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad and A. K. Gopalan, who led Kerala’s communists, and Romesh Chandra, who wrote the party’s booklet on the princes.",
+  "right": "Savarkar, who backed an independent Travancore, and H. V. Seshadri of the RSS, who later praised the maharaja for giving it up."
  },
  "agree": [
   {
@@ -326,20 +396,5 @@
   "vinayak-damodar-savarkar",
   "h-v-seshadri",
   "lord-mountbatten"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "June – August 1947",
-   "p": [
-    {
-     "t": "A kingdom at the southern tip of India plans to go its own way. Under its beaches lies a mineral that the atom powers want.",
-     "s": [
-      "w-vayalar",
-      "l-akg"
-     ]
-    }
-   ]
-  }
  ]
 }

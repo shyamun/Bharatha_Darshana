@@ -39,14 +39,69 @@
  "title": "The first war over Kashmir",
  "oneLine": "A maharaja hopes to join neither India nor Pakistan. Raiders come over the hills, soldiers fly in, and the line where they stopped still divides his land.",
  "care": "This page speaks of massacres and of the abduction of women.",
- "headline": {
-  "left": "Trust the people of Kashmir",
-  "right": "A war stopped before it was won"
- },
- "speakers": {
-  "left": "E. M. S. Namboodiripad and a communist weekly of January 1950, who both looked to Sheikh Abdullah’s movement, and Abdullah himself as their witness.",
-  "right": "Golwalkar and H. V. Seshadri of the RSS, and Balraj Madhok, who was organising the Sangh in Kashmir when the raiders came and wrote about it from 1949 on."
- },
+ "story": [
+  {
+   "h": "The maharaja who could not decide",
+   "d": "August to October 1947",
+   "p": [
+    {
+     "t": "Kashmir touched both India and Pakistan. Its ruler, {hari-singh|Hari Singh}, was a Hindu, and most of his people were Muslims. He wanted to belong to neither country. The most popular leader of the valley, {sheikh-abdullah|Sheikh Abdullah}, had sat in prison for {#1-quit-kashmir|telling him to go} and was free only since the end of September. In Poonch in the west Muslims rose against the maharaja.",
+     "s": [
+      "w-war47",
+      "w-abdullah"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five days",
+   "d": "22 to 27 October 1947",
+   "p": [
+    {
+     "t": "On 22 October thousands of armed tribesmen crossed into Kashmir from Pakistan. At Baramulla, on the road to the capital, they stopped to rob and kill, and Hindus, Sikhs, Muslims and Christians all suffered. That stop gave Srinagar time. The maharaja left the city at night and drove to Jammu. There {v-p-menon|V. P. Menon} woke him on 26 October, and he signed for India. {lord-mountbatten|Mountbatten} accepted and added that the people should decide once the raiders were gone.",
+     "s": [
+      "w-war47",
+      "k-abdullah",
+      "p-menon"
+     ]
+    },
+    {
+     "t": "Early next morning more than a hundred aircraft, most of them from civil airlines, began to carry soldiers to Srinagar. The first landed at nine, with the raiders only a short drive away. Volunteers of Abdullah’s party kept order in the streets. The city was held.",
+     "s": [
+      "p-menon",
+      "k-abdullah"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Jammu and Mirpur",
+   "d": "Autumn 1947",
+   "p": [
+    {
+     "t": "Farther south it was the killing of Partition over again. In Jammu armed bands and state troops killed tens of thousands of Muslims. When Mirpur and Rajouri fell to the other side, Hindus and Sikhs were killed there in great numbers.",
+     "s": [
+      "w-jammu47",
+      "r-madhok-kashmir"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A line, and a vote that never came",
+   "d": "1948 and 1949",
+   "p": [
+    {
+     "t": "On 1 January 1948 India took its case to the United Nations. The Security Council asked Pakistan to pull its men out, India to cut its troops, and both to prepare a vote. The two countries never agreed on how to do it, and the vote was never held. The fighting went on all year. In 1948 Pakistan’s own army entered it. On 1 January 1949 the guns stopped, and in July officers drew a cease-fire line. About two thirds of the state lay on India’s side. It is divided to this day.",
+     "s": [
+      "w-unsc47",
+      "w-war47",
+      "w-karachi"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -131,6 +186,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Trust the people of Kashmir",
+  "right": "A war stopped before it was won"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad and a communist weekly of January 1950, who both looked to Sheikh Abdullah’s movement, and Abdullah himself as their witness.",
+  "right": "Golwalkar and H. V. Seshadri of the RSS, and Balraj Madhok, who was organising the Sangh in Kashmir when the raiders came and wrote about it from 1949 on."
  },
  "agree": [
   {
@@ -415,20 +478,5 @@
   "m-s-golwalkar",
   "h-v-seshadri",
   "balraj-madhok"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "October 1947 – July 1949",
-   "p": [
-    {
-     "t": "A maharaja hopes to join neither India nor Pakistan. Raiders come over the hills, soldiers fly in, and the line where they stopped still divides his land.",
-     "s": [
-      "w-war47",
-      "k-abdullah"
-     ]
-    }
-   ]
-  }
  ]
 }

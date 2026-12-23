@@ -2,10 +2,10 @@
  "id": "bengal-homeless",
  "chapter": 2,
  "n": 3,
+ "state": "west-bengal",
  "when": "1947 – 1950",
  "start": "1947-11-21",
  "place": "Calcutta",
- "state": "west-bengal",
  "touches": [
   "west-bengal"
  ],
@@ -18,14 +18,69 @@
  ],
  "title": "The homeless and the police",
  "oneLine": "Bengal has been cut in two, and people who have lost everything sleep on the station platforms of Calcutta. The new government passes a law to jail without a trial. The refugees take land by night.",
- "headline": {
-  "left": "We stayed with the people",
-  "right": "The Congress failed them, the communists used them"
- },
- "speakers": {
-  "left": "Jyoti Basu, one of two communists in the first Assembly of West Bengal and much later its chief minister.",
-  "right": "Syama Prasad Mookerjee, minister in Delhi and leader of Bengal’s Hindu politics, and Eknath Ranade of the RSS. For today: the weekly Organiser."
- },
+ "story": [
+  {
+   "h": "A city full of strangers",
+   "d": "1947",
+   "p": [
+    {
+     "t": "Partition had cut Bengal in two, and Hindus from the east came to Calcutta. Delhi did far less for them than for the refugees of Punjab. By 1951 there were 433,000 in the city alone.",
+     "s": [
+      "k-refcol",
+      "l-basu-memoir",
+      "r-org-bengal08"
+     ]
+    },
+    {
+     "t": "On 21 November 1947 the new Assembly of West Bengal met for the first time. A young communist, {jyoti-basu|Jyoti Basu}, sat in it. A few streets away the police drove off thousands of farmers with sticks and tear gas.",
+     "s": [
+      "l-basu-memoir"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A law to jail without a trial",
+   "d": "December 1947 to March 1948",
+   "p": [
+    {
+     "t": "In December the government asked for a law that let the police lock up people without a trial. {sarat-chandra-bose|Sarat Chandra Bose}, the communists and {n-c-chatterjee|N. C. Chatterjee} of the Hindu Mahasabha protested side by side. The police fired at a crowd, and a young ambulance worker died. In January the law was passed by 46 votes to 12. The famous doctor {b-c-roy|Bidhan Chandra Roy} became premier. In March he had the {#2-communist-revolt|Communist Party} banned, and Basu was arrested at dawn.",
+     "s": [
+      "l-basu-memoir",
+      "w-bcroy",
+      "p-wb-ban"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Land by night",
+   "d": "1948 to 1950",
+   "p": [
+    {
+     "t": "The refugees began to help themselves. At Jadavpur they moved into empty army barracks and called the place Bijoygarh, the fort of victory. Others followed. They came at night, divided the land into small plots and put up huts as fast as they could. Landlords sent their men to drive them out, and there were real battles.",
+     "s": [
+      "k-refcol"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "149 colonies",
+   "d": "1950 and after",
+   "p": [
+    {
+     "t": "After the {#2-bengal-1950|killings of 1950} in East Bengal hundreds of thousands more came. By the end of the year there were 149 of these colonies, with committees and schools, and a council that spoke for them all. In 1952 the communists, who had taken up their cause, won 28 seats in the Assembly. Poorer refugees, many of them Dalits, stayed in camps for years.",
+     "s": [
+      "w-riots50",
+      "k-refcol",
+      "l-basu-memoir",
+      "w-wb52"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -114,6 +169,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "We stayed with the people",
+  "right": "The Congress failed them, the communists used them"
+ },
+ "speakers": {
+  "left": "Jyoti Basu, one of two communists in the first Assembly of West Bengal and much later its chief minister.",
+  "right": "Syama Prasad Mookerjee, minister in Delhi and leader of Bengal’s Hindu politics, and Eknath Ranade of the RSS. For today: the weekly Organiser."
  },
  "agree": [
   {
@@ -340,19 +403,5 @@
   "sarat-chandra-bose",
   "n-c-chatterjee",
   "b-t-ranadive"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1947 – 1950",
-   "p": [
-    {
-     "t": "Bengal has been cut in two, and people who have lost everything sleep on the station platforms of Calcutta. The new government passes a law to jail without a trial. The refugees take land by night.",
-     "s": [
-      "l-basu-memoir"
-     ]
-    }
-   ]
-  }
  ]
 }

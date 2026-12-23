@@ -31,14 +31,70 @@
  "title": "The pact that Mookerjee would not sign",
  "oneLine": "Hindus are killed and driven out in East Bengal, Muslims are attacked in Calcutta. Nehru makes a pact with Pakistan’s Prime Minister. Syama Prasad Mookerjee leaves the government.",
  "care": "This page speaks of killings between neighbours. It gives both sides of the border.",
- "headline": {
-  "left": "The poor of two faiths paid for one line",
-  "right": "A government made peace with those who drove Hindus out"
- },
- "speakers": {
-  "left": "Sarat Chandra Bose, who wrote about it to the last hour of his life, the socialist Jayaprakash Narayan and the communist Jyoti Basu. For today: Sitaram Yechury of the CPI(M).",
-  "right": "Syama Prasad Mookerjee, in the speech with which he left the cabinet, and Balraj Madhok, who wrote his life. For today: Amit Shah of the BJP."
- },
+ "story": [
+  {
+   "h": "It begins in the villages",
+   "d": "Winter 1949–50",
+   "p": [
+    {
+     "t": "Partition had cut Bengal in two, but millions of Hindus still lived in the east and millions of Muslims in the west. In December 1949 the police in East Bengal hunted for communists in the district of Khulna. At the village of Kalshira a search ended in a fight. The police came back with armed men and attacked the Hindu villages around it. In Rajshahi it was the Santals who suffered. Frightened people crossed into India and told what they had seen.",
+     "s": [
+      "w-riots50"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two cities burn",
+   "d": "February 1950",
+   "p": [
+    {
+     "t": "On 8 February a riot broke out in Calcutta. Muslims were stabbed, looted and burnt out of their homes. Two days later killing and looting of Hindus began in Dhaka, and it spread to Barisal and other districts. Each crowd said that it was only answering the other. Hundreds of thousands fled in both directions.",
+     "s": [
+      "k-calmus",
+      "w-riots50",
+      "k-return"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On the edge of war",
+   "d": "March 1950",
+   "p": [
+    {
+     "t": "Many in Calcutta wanted the army to march in. {sarat-chandra-bose|Sarat Chandra Bose} wrote on the last day of his life that East Bengal should join India as a state of its own. {jawaharlal-nehru|Nehru} sent troops towards the border, and people talked of war. Then he asked Pakistan’s Prime Minister to come to Delhi.",
+     "s": [
+      "k-scroll-pact",
+      "l-sarat"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A pact, and a chair left empty",
+   "d": "1 to 8 April 1950",
+   "p": [
+    {
+     "t": "{syama-prasad-mookerjee|Syama Prasad Mookerjee}, the industry minister from Bengal, did not believe in promises from Pakistan. On 1 April he handed in his resignation. K. C. Neogy, the other minister from Bengal, went too. After six days of talks Nehru and {liaquat-ali-khan|Liaquat Ali Khan} signed on 8 April. Each country promised to protect its minorities, and refugees could return to look after their property. {vallabhbhai-patel|Patel} disliked the pact, but he went to Calcutta to defend it.",
+     "s": [
+      "r-madhok-spm",
+      "w-pact",
+      "w-patel",
+      "k-scroll-pact"
+     ]
+    },
+    {
+     "t": "There was no war. Many Muslims came back to West Bengal. But Hindus went on {#2-bengal-homeless|leaving the east}. In October Pakistan’s own law minister, the Dalit leader {jogendra-nath-mandal|Jogendra Nath Mandal}, fled to India. Mookerjee looked for a party of his own, and in 1951 he founded the Jana Sangh.",
+     "s": [
+      "k-return",
+      "w-mandal",
+      "r-madhok-spm"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -125,6 +181,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The poor of two faiths paid for one line",
+  "right": "A government made peace with those who drove Hindus out"
+ },
+ "speakers": {
+  "left": "Sarat Chandra Bose, who wrote about it to the last hour of his life, the socialist Jayaprakash Narayan and the communist Jyoti Basu. For today: Sitaram Yechury of the CPI(M).",
+  "right": "Syama Prasad Mookerjee, in the speech with which he left the cabinet, and Balraj Madhok, who wrote his life. For today: Amit Shah of the BJP."
  },
  "agree": [
   {
@@ -396,19 +460,5 @@
   "liaquat-ali-khan",
   "jogendra-nath-mandal",
   "amit-shah"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "December 1949 – October 1950",
-   "p": [
-    {
-     "t": "Hindus are killed and driven out in East Bengal, Muslims are attacked in Calcutta. Nehru makes a pact with Pakistan’s Prime Minister. Syama Prasad Mookerjee leaves the government.",
-     "s": [
-      "w-riots50"
-     ]
-    }
-   ]
-  }
  ]
 }

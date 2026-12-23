@@ -30,14 +30,72 @@
  "title": "Calcutta, Noakhali, Bihar",
  "oneLine": "Three months of killing in three places. Hindus and Muslims are both victims, and both are killers.",
  "care": "This page describes communal killing. It names leaders and organisations, never a whole community, and it gives the victims of each place in the same way.",
- "headline": {
-  "left": "Leaders light the fire, and the poor burn",
-  "right": "A ruling party calls its people to action"
- },
- "speakers": {
-  "left": "E. M. S. Namboodiripad and Jyoti Basu, communists, and historians who study both communities’ armed groups.",
-  "right": "Mookerjee and Savarkar of the Hindu Mahasabha, and later H. V. Seshadri and M. S. Golwalkar of the RSS, who hold the League responsible."
- },
+ "story": [
+  {
+   "h": "A call for action",
+   "d": "Summer 1946",
+   "p": [
+    {
+     "t": "After the {#1-cabinet-mission|Cabinet Mission}’s plan had collapsed, the Muslim League called for a day of “direct action” for Pakistan on 16 August 1946. {muhammad-ali-jinnah|Jinnah} asked for peaceful meetings. In Bengal the League governed. Its premier, {hs-suhrawardy|H. S. Suhrawardy}, had the day declared a public holiday. The Congress in Bengal protested. It feared that its own people would be forced to close their shops. Calcutta was the capital of a province with a Muslim majority, but in the city itself about three people in four were Hindus.",
+     "s": [
+      "w-mission",
+      "w-calcutta",
+      "k-calcutta"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four days in Calcutta",
+   "d": "16 to 19 August 1946",
+   "p": [
+    {
+     "t": "Trouble began in the morning, with stones, stabbings and shops forced to close. In the afternoon at least 100,000 people came to the rally on the Maidan. Suhrawardy told them, several witnesses said, that he had seen to it that the police would not interfere. Then the killing started. Muslim mobs attacked Hindus. Hindu and Sikh armed groups attacked Muslims. Gangsters who knew each street led many of them. The police were not enough, and the Governor called the army in late. When it was over, thousands of people were dead, by the first count more than 4,000, and 100,000 had lost their homes.",
+     "s": [
+      "w-calcutta",
+      "k-calcutta"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Noakhali and Bihar",
+   "d": "October and November 1946",
+   "p": [
+    {
+     "t": "On 10 October, a Hindu festival day, it began in the villages of Noakhali and Tipperah in eastern Bengal. Muslim mobs led by Ghulam Sarwar Hussaini killed Hindus, burned houses, abducted women and forced thousands to change their religion. It went on for about a week.",
+     "s": [
+      "w-noakhali"
+     ]
+    },
+    {
+     "t": "Then Hindu mobs in Bihar took “revenge” on Muslim villagers who had nothing to do with Noakhali. Thousands were killed, and tens of thousands fled. {jawaharlal-nehru|Nehru}, now the head of the interim government, went there and threatened to have the rioters bombed from the air. “We must put an end to this madness,” he said. {mahatma-gandhi|Gandhi} said that he would fast to death if it did not stop.",
+     "s": [
+      "w-bihar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An old man walks",
+   "d": "November 1946 and after",
+   "p": [
+    {
+     "t": "Gandhi was 77. In November he went to Noakhali and walked barefoot from village to village, 116 miles through 47 villages. He lived in a half-burnt house and held prayer meetings. Some people came to trust him. Others did not, and attacks went on even while he was there. Most of the Hindu survivors later left for India.",
+     "s": [
+      "w-noakhali"
+     ]
+    },
+    {
+     "t": "In these months many who had never wanted {#1-road-to-partition|Partition} began to think that it could not be avoided.",
+     "s": [
+      "k-calcutta",
+      "r-patel"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -120,6 +178,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Leaders light the fire, and the poor burn",
+  "right": "A ruling party calls its people to action"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad and Jyoti Basu, communists, and historians who study both communities’ armed groups.",
+  "right": "Mookerjee and Savarkar of the Hindu Mahasabha, and later H. V. Seshadri and M. S. Golwalkar of the RSS, who hold the League responsible."
  },
  "agree": [
   {
@@ -403,20 +469,5 @@
   "m-s-golwalkar",
   "vinayak-damodar-savarkar",
   "dhananjay-keer"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "August – November 1946",
-   "p": [
-    {
-     "t": "Three months of killing in three places. Hindus and Muslims are both victims, and both are killers.",
-     "s": [
-      "w-calcutta",
-      "k-calcutta"
-     ]
-    }
-   ]
-  }
  ]
 }

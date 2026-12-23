@@ -22,14 +22,73 @@
  ],
  "title": "The naval mutiny",
  "oneLine": "Sailors take over their ships and fly three party flags together. Their own leaders ask them to surrender.",
- "headline": {
-  "left": "The revolution the leaders refused",
-  "right": "The day Britain lost its soldiers"
- },
- "speakers": {
-  "left": "Aruna Asaf Ali, who stood with the sailors, Jyoti Basu, who organised the railway strike, and E. M. S. Namboodiripad, looking back.",
-  "right": "H. V. Seshadri of the RSS, and writers in Organiser today, who call it the last battle for freedom."
- },
+ "story": [
+  {
+   "h": "An angry service",
+   "d": "Winter 1945–46",
+   "p": [
+    {
+     "t": "The war was over, and thousands of Indian sailors waited to be sent home. The food was bad, British sailors were paid more, and officers insulted them. In the same winter the {#1-ina-red-fort|trials of Bose’s soldiers} stirred the whole country. In January airmen went on strike at many air force stations.",
+     "s": [
+      "w-navy",
+      "r-navy",
+      "w-trials"
+     ]
+    },
+    {
+     "t": "At HMIS Talwar, a signals school in Bombay, some young sailors painted slogans on the walls at night: “Quit India”, “Jai Hind”. One of them, Balai Chandra Dutt, was caught early in February and locked up.",
+     "s": [
+      "w-navy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From one school to the whole navy",
+   "d": "17 to 22 February 1946",
+   "p": [
+    {
+     "t": "On 17 February men of Talwar began to refuse their food and their orders. On the next day the school was in their hands, and a day later the strike had reached 22 ships in the harbour. The sailors chose a committee and flew three flags together: those of the Congress, the League and the Communist Party. They asked for better food, equal pay, freedom for Bose’s men and the return of Indian troops from Indonesia.",
+     "s": [
+      "w-navy"
+     ]
+    },
+    {
+     "t": "It spread to Karachi, Calcutta and other ports. In Karachi the crew of HMIS Hindustan fired its guns at the army. In Bombay the Communist Party called a general strike, and workers filled the streets. Police and British troops fired into the crowds. Among the well-known Congress leaders only {aruna-asaf-ali|Aruna Asaf Ali} took the sailors’ side.",
+     "s": [
+      "w-navy",
+      "l-basu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Black flags",
+   "d": "23 February 1946",
+   "p": [
+    {
+     "t": "The British gathered a stronger force around the harbour. {vallabhbhai-patel|Patel} told the committee to give up, and {muhammad-ali-jinnah|Jinnah} gave the same advice. They promised that nobody would be punished. On 23 February the committee asked all ships to fly black flags of surrender. {mahatma-gandhi|Gandhi} condemned the violence.",
+     "s": [
+      "w-navy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The promise that was not kept",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "The promise did not hold: 476 sailors were dismissed. After 1947 neither India nor Pakistan took them back. In that same week London had announced that {#1-cabinet-mission|three ministers} would come to India to talk about freedom. How much the revolt had to do with the end of British rule is still argued over.",
+     "s": [
+      "w-navy",
+      "p-commons-mission",
+      "r-navy"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -118,6 +177,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The revolution the leaders refused",
+  "right": "The day Britain lost its soldiers"
+ },
+ "speakers": {
+  "left": "Aruna Asaf Ali, who stood with the sailors, Jyoti Basu, who organised the railway strike, and E. M. S. Namboodiripad, looking back.",
+  "right": "H. V. Seshadri of the RSS, and writers in Organiser today, who call it the last battle for freedom."
  },
  "agree": [
   {
@@ -385,20 +452,5 @@
   "e-m-s-namboodiripad",
   "jyoti-basu",
   "h-v-seshadri"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "February 1946",
-   "p": [
-    {
-     "t": "Sailors take over their ships and fly three party flags together. Their own leaders ask them to surrender.",
-     "s": [
-      "r-navy",
-      "w-navy"
-     ]
-    }
-   ]
-  }
  ]
 }

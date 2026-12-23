@@ -30,14 +30,68 @@
  ],
  "title": "The last fight between Nehru and Patel",
  "oneLine": "Nehru says that he cannot work under Purushottam Das Tandon. Patel backs Tandon, and Tandon wins. Four months later Patel is dead, and the camps have argued over him ever since.",
- "headline": {
-  "left": "Two men at the top of one party of the rich",
-  "right": "The man who saw clearly was given the second place"
- },
- "speakers": {
-  "left": "B. T. Ranadive, who led the Communist Party from 1948 to 1950, and the socialist Ram Manohar Lohia. For today: Suravaram Sudhakar Reddy and P. Sandosh Kumar of the CPI.",
-  "right": "M. S. Golwalkar, whom Patel had put in jail, Syama Prasad Mookerjee, who had sat beside him in the cabinet, and the writer Balraj Madhok. For today: Narendra Modi and Amit Shah of the BJP."
- },
+ "story": [
+  {
+   "h": "Two men, one government",
+   "d": "1947 to 1950",
+   "p": [
+    {
+     "t": "{jawaharlal-nehru|Nehru} was Prime Minister and spoke to the crowds. {vallabhbhai-patel|Patel}, fourteen years older, was his deputy and looked after the police and the princes. In 1946 most provinces had named Patel as president of the Congress, but {mahatma-gandhi|Gandhi} wanted Nehru, and Patel stepped back. They disagreed often: about the refugees, about Pakistan, about China. In the week after Gandhi’s murder each wrote to the other that they had to stay together. Patel called the two of them “lifelong comrades”.",
+     "s": [
+      "w-patel",
+      "p-patel6",
+      "p-patel10",
+      "k-tnm-1946",
+      "k-wire-1946"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who leads the party?",
+   "d": "August 1950",
+   "p": [
+    {
+     "t": "In the summer of 1950 the Congress needed a new president. {purushottam-das-tandon|Purushottam Das Tandon} stood, a respected old fighter for freedom and for Hindi. To many people, Nehru wrote to him, he stood for a “communal and revivalist outlook”. Patel backed him. Late in the night of 28 August Nehru wrote to Patel that Tandon’s victory “would be bad for the Congress and the country”. Patel asked him to trust old and loyal friends. Tandon won with 1,306 votes. J. B. Kripalani had 1,092.",
+     "s": [
+      "k-lhi-tandon",
+      "p-patel10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A letter about China, and a death",
+   "d": "September to December 1950",
+   "p": [
+    {
+     "t": "In September the party met at Nashik. Tandon sat in the chair, and yet the resolutions that Nehru had written were passed. In October China’s army entered Tibet. On 7 November Patel wrote Nehru a long letter and warned him of a new danger in the north. On 15 December he died in Bombay, 75 years old.",
+     "s": [
+      "k-lhi-tandon",
+      "p-patel10",
+      "r-org-patel18",
+      "w-patel"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One man at the top",
+   "d": "1951 and after",
+   "p": [
+    {
+     "t": "Without Patel the balance was gone. In June 1951 Kripalani left the Congress and founded another party. In September Tandon gave up his post, and Nehru led the party as well as the government. Patel has been a quarrel of others ever since. He got the Bharat Ratna 41 years after his death. In 2018 a statue of him, 182 metres high, was opened in Gujarat, the tallest in the world.",
+     "s": [
+      "w-kmpp",
+      "k-lhi-tandon",
+      "w-tandon",
+      "w-patel",
+      "w-statue"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -125,6 +179,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Two men at the top of one party of the rich",
+  "right": "The man who saw clearly was given the second place"
+ },
+ "speakers": {
+  "left": "B. T. Ranadive, who led the Communist Party from 1948 to 1950, and the socialist Ram Manohar Lohia. For today: Suravaram Sudhakar Reddy and P. Sandosh Kumar of the CPI.",
+  "right": "M. S. Golwalkar, whom Patel had put in jail, Syama Prasad Mookerjee, who had sat beside him in the cabinet, and the writer Balraj Madhok. For today: Narendra Modi and Amit Shah of the BJP."
  },
  "agree": [
   {
@@ -408,19 +470,5 @@
   "abul-kalam-azad",
   "p-sundarayya",
   "amit-shah"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "August – December 1950",
-   "p": [
-    {
-     "t": "Nehru says that he cannot work under Purushottam Das Tandon. Patel backs Tandon, and Tandon wins. Four months later Patel is dead, and the camps have argued over him ever since.",
-     "s": [
-      "k-lhi-tandon"
-     ]
-    }
-   ]
-  }
  ]
 }

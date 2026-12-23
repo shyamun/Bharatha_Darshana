@@ -2,10 +2,10 @@
  "id": "alwar-meos",
  "chapter": 2,
  "n": 6,
+ "state": "rajasthan",
  "when": "1947 – 1950",
  "start": "1947-08-25",
  "place": "Alwar and Bharatpur",
- "state": "rajasthan",
  "touches": [
   "rajasthan",
   "haryana"
@@ -30,14 +30,68 @@
  "title": "Driven out of Alwar",
  "oneLine": "The Meos are Muslim farmers who keep many Hindu customs. In the summer of 1947 they are driven out of two princely states. Two men stand against each other in this story: a communist whose grandfather came from Alwar, and the premier of Alwar.",
  "care": "This page is about killings between neighbours, and about people who were made to change their faith.",
- "headline": {
-  "left": "The palace cleared the land",
-  "right": "A revolt was put down"
- },
- "speakers": {
-  "left": "Kunwar Mohammad Ashraf, communist and historian, whose family came from Alwar. With him P. C. Joshi and B. T. Ranadive, who led the Communist Party before and after December 1947.",
-  "right": "N. B. Khare, premier of Alwar in 1947 and later president of the Hindu Mahasabha. With him V. D. Savarkar and M. S. Golwalkar."
- },
+ "story": [
+  {
+   "h": "Farmers between two faiths",
+   "d": "1932 to 1947",
+   "p": [
+    {
+     "t": "South of Delhi live the Meos, farmers and herders. They are Muslims, and they kept many Hindu customs. Many of them were subjects of two princes, in Alwar and in Bharatpur. In 1932 and 1933 they had risen against heavy taxes. Soldiers shot more than thirty of them, and the British took Alwar away from its ruler for a time.",
+     "s": [
+      "k-ashraf-wire",
+      "r-org-mewat",
+      "k-alwar-wire",
+      "w-meo"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The villages burn",
+   "d": "Summer 1947",
+   "p": [
+    {
+     "t": "In April 1947 {n-b-khare|N. B. Khare}, once a premier of the Congress and now its enemy, became premier of Alwar. In the next district Meos and Hindus were already fighting. In July and August villages burned on both sides. Then the soldiers of the princes and armed bands drove the Meos out. Tens of thousands stayed alive only by becoming Hindus. Khare himself reckoned them at 40,000 to 45,000 in Alwar.",
+     "s": [
+      "r-khare",
+      "k-alwar-wire",
+      "k-mewat-scroll"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Gandhi at Ghasera",
+   "d": "19 December 1947",
+   "p": [
+    {
+     "t": "Many Meos were on their way to Pakistan. {mahatma-gandhi|Gandhi} had met them in a camp in Delhi. In December he drove to their village Ghasera, south of the capital, and asked them to stay. They were the backbone of the country, he said. Many stayed. The village keeps the day every year.",
+     "s": [
+      "p-pyarelal",
+      "k-mewat-gandhi",
+      "w-meo"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A kingdom ends",
+   "d": "1948 and 1949",
+   "p": [
+    {
+     "t": "Six weeks later {#2-gandhis-last-fast|Gandhi was dead}. Rumours said that some of the plotters had hidden in Alwar. On 7 February Delhi took over the state and kept its ruler and Khare in the capital. An inquiry cleared them both. In summer Vinoba Bhave asked for land for the Meos before the rains came. Alwar and Bharatpur went into Rajasthan. The census of 1951 showed what had happened: in Alwar Muslims had been 26 of 100 people, and now they were 6.",
+     "s": [
+      "p-menon",
+      "r-khare",
+      "k-mewat-scroll",
+      "p-patel6",
+      "k-alwar-wire",
+      "w-matsya"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -123,6 +177,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The palace cleared the land",
+  "right": "A revolt was put down"
+ },
+ "speakers": {
+  "left": "Kunwar Mohammad Ashraf, communist and historian, whose family came from Alwar. With him P. C. Joshi and B. T. Ranadive, who led the Communist Party before and after December 1947.",
+  "right": "N. B. Khare, premier of Alwar in 1947 and later president of the Hindu Mahasabha. With him V. D. Savarkar and M. S. Golwalkar."
  },
  "agree": [
   {
@@ -359,20 +421,5 @@
   "vinayak-damodar-savarkar",
   "mahatma-gandhi",
   "vallabhbhai-patel"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1947 – 1950",
-   "p": [
-    {
-     "t": "The Meos are Muslim farmers who keep many Hindu customs. In the summer of 1947 they are driven out of two princely states. Two men stand against each other in this story: a communist whose grandfather came from Alwar, and the premier of Alwar.",
-     "s": [
-      "k-alwar-wire",
-      "k-ashraf-wire"
-     ]
-    }
-   ]
-  }
  ]
 }

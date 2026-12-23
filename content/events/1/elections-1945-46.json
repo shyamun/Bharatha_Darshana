@@ -35,14 +35,85 @@
  ],
  "title": "The elections of 1945–46",
  "oneLine": "Congress sweeps the general seats and the League sweeps the Muslim seats. Most Indians cannot vote.",
- "headline": {
-  "left": "A small electorate decides for everyone",
-  "right": "Muslim voters choose the League, and Pakistan"
- },
- "speakers": {
-  "left": "P. C. Joshi, whose Communist Party fought this election on its own; Jayaprakash Narayan; and E. M. S. Namboodiripad, looking back.",
-  "right": "Savarkar, whose Hindu Mahasabha was crushed at the polls, and later H. V. Seshadri of the RSS."
- },
+ "story": [
+  {
+   "h": "Britain wants to know who speaks for whom",
+   "d": "Autumn 1945",
+   "p": [
+    {
+     "t": "The war was over. In Britain the Labour Party had won, and on 19 September 1945 the Viceroy, {lord-wavell|Wavell}, announced elections. India had last voted in the winter of 1936–37. Since then the Congress had gone to prison, and the Muslim League had asked for a country of its own.",
+     "s": [
+      "w-1945",
+      "w-1937",
+      "w-quit",
+      "w-lahore"
+     ]
+    },
+    {
+     "t": "Only about one Indian in ten could vote, because the right depended on property and income. And people did not vote together. Muslims voted for Muslim candidates in seats of their own.",
+     "s": [
+      "w-1946"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two promises",
+   "d": "Winter 1945–46",
+   "p": [
+    {
+     "t": "The League of {muhammad-ali-jinnah|Jinnah} went to the Muslims with one word: Pakistan. Landowners and religious men carried it from village to village, and to vote for the League was called a duty of faith. What Pakistan would be, and where its border would run, even educated voters did not know. The Congress of {jawaharlal-nehru|Nehru} and {vallabhbhai-patel|Patel} promised freedom for one undivided India.",
+     "s": [
+      "w-1946",
+      "r-keer",
+      "w-partition"
+     ]
+    },
+    {
+     "t": "Smaller parties were squeezed in between. {b-r-ambedkar|Ambedkar}’s party did badly. The communists fought 108 seats and won 8. One of the eight was a young man from Calcutta, {jyoti-basu|Jyoti Basu}.",
+     "s": [
+      "w-ambedkar",
+      "w-1946"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "December 1945 to March 1946",
+   "p": [
+    {
+     "t": "In the Central Assembly the League took every one of the 30 Muslim seats. The Congress took 57 of the 102 that were elected. In the provinces the Congress won 923 of 1,585 seats and nine out of ten general seats. The League won nearly nine out of ten Muslim seats, and in Bengal 113 of 119. Nine years before it had won about one in four.",
+     "s": [
+      "w-1945",
+      "w-1946",
+      "w-1937"
+     ]
+    },
+    {
+     "t": "There were two great exceptions. The North-West Frontier, almost wholly Muslim, chose the Congress and {khan-abdul-ghaffar-khan|Ghaffar Khan}’s Red Shirts. In Punjab the League became the largest party, but {khizar-tiwana|Khizar Hayat Tiwana} formed a government without it, together with the Congress and the Akalis. Jinnah called it an insult to the will of the Muslims, and the League began a campaign to bring it down.",
+     "s": [
+      "w-1946",
+      "w-khudai",
+      "w-khizar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the numbers decided",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "The new provincial assemblies also elected the people who would write the Constitution. And at the bargaining table two chairs now counted most. When the {#1-cabinet-mission|Cabinet Mission} arrived in March, it had to find a plan that both the Congress and the League would sign.",
+     "s": [
+      "w-assembly",
+      "w-mission"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -119,6 +190,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A small electorate decides for everyone",
+  "right": "Muslim voters choose the League, and Pakistan"
+ },
+ "speakers": {
+  "left": "P. C. Joshi, whose Communist Party fought this election on its own; Jayaprakash Narayan; and E. M. S. Namboodiripad, looking back.",
+  "right": "Savarkar, whose Hindu Mahasabha was crushed at the polls, and later H. V. Seshadri of the RSS."
  },
  "agree": [
   {
@@ -383,20 +462,5 @@
   "e-m-s-namboodiripad",
   "vinayak-damodar-savarkar",
   "h-v-seshadri"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "Winter 1945–46",
-   "p": [
-    {
-     "t": "Congress sweeps the general seats and the League sweeps the Muslim seats. Most Indians cannot vote.",
-     "s": [
-      "r-keer",
-      "w-1945"
-     ]
-    }
-   ]
-  }
  ]
 }

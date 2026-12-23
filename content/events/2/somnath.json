@@ -23,14 +23,73 @@
  ],
  "title": "The temple that made a President and a Prime Minister quarrel",
  "oneLine": "Patel promises to rebuild Somnath, which Mahmud of Ghazni had robbed in 1026. When the President is asked to consecrate it, Nehru objects.",
- "headline": {
-  "left": "A state must not kneel in anyone’s temple",
-  "right": "A free people may lift up what was thrown down"
- },
- "speakers": {
-  "left": "The parties of the Left said little about Somnath at the time, so these voices are later ones: the historian Romila Thapar, Sitaram Yechury of the CPI(M) and the writer Ram Puniyani.",
-  "right": "K. M. Munshi, the minister who led the rebuilding, M. S. Golwalkar of the RSS, and two later leaders of the BJP, L. K. Advani and Narendra Modi."
- },
+ "story": [
+  {
+   "h": "A ruin by the sea",
+   "d": "1026 to 1947",
+   "p": [
+    {
+     "t": "On the coast of Kathiawar stood a famous temple of Shiva. In 1026 Mahmud of Ghazni came across the desert, robbed it and broke its sacred stone. It was rebuilt and attacked again more than once. In 1947 there was a ruin, and a mosque had been built into it. The place belonged to the Muslim ruler of Junagadh. When he signed for Pakistan, many of his people protested, and in November 1947 {#2-joining-the-princes|India took over the state}.",
+     "s": [
+      "w-somnath",
+      "r-munshi-somnath",
+      "w-junagadh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Patel’s promise",
+   "d": "13 November 1947",
+   "p": [
+    {
+     "t": "Four days later {vallabhbhai-patel|Patel} stood in the ruins and promised that the temple would be built again. The minister {k-m-munshi|K. M. Munshi} took charge of the work. {mahatma-gandhi|Gandhi} gave his blessing, but he said that the money must come from the people and not from the state. Patel agreed. A trust collected gifts.",
+     "s": [
+      "r-munshi-somnath",
+      "r-advani-somnath",
+      "l-puniyani"
+     ]
+    },
+    {
+     "t": "In October 1950 the ruins were pulled down, and the mosque was moved some kilometres away. In December Patel died. He never saw the new temple.",
+     "s": [
+      "w-somnath",
+      "r-munshi-somnath",
+      "w-patel"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "May a President do that?",
+   "d": "Spring 1951",
+   "p": [
+    {
+     "t": "Munshi invited the President of India, {rajendra-prasad|Rajendra Prasad}, to install the new sacred stone. {jawaharlal-nehru|Nehru} thought that the head of a secular state should not do that. He wrote to Prasad and to the chief ministers and argued with Munshi in the cabinet. The government of Saurashtra had set aside 5 lakh rupees for the ceremony. In a country with too little food he found that “almost shocking”.",
+     "s": [
+      "k-nh-letters",
+      "r-munshi-somnath"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The President goes",
+   "d": "11 May 1951",
+   "p": [
+    {
+     "t": "Prasad went all the same. “I would do the same with a mosque or church if I were invited,” he had told Munshi. He installed the stone before a huge crowd. He and Nehru stayed in office side by side, and the question stayed too: how close may a state come to a temple? In January 2026, a thousand years after the raid, Prime Minister {narendra-modi|Narendra Modi} led a festival there, and the old quarrel began again.",
+     "s": [
+      "r-advani-somnath",
+      "r-munshi-somnath",
+      "w-somnath",
+      "r-modi-som",
+      "r-org-17"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -116,6 +175,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A state must not kneel in anyone’s temple",
+  "right": "A free people may lift up what was thrown down"
+ },
+ "speakers": {
+  "left": "The parties of the Left said little about Somnath at the time, so these voices are later ones: the historian Romila Thapar, Sitaram Yechury of the CPI(M) and the writer Ram Puniyani.",
+  "right": "K. M. Munshi, the minister who led the rebuilding, M. S. Golwalkar of the RSS, and two later leaders of the BJP, L. K. Advani and Narendra Modi."
  },
  "agree": [
   {
@@ -377,20 +444,5 @@
   "jawaharlal-nehru",
   "vallabhbhai-patel",
   "mahatma-gandhi"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "November 1947 – May 1951",
-   "p": [
-    {
-     "t": "Patel promises to rebuild Somnath, which Mahmud of Ghazni had robbed in 1026. When the President is asked to consecrate it, Nehru objects.",
-     "s": [
-      "r-munshi-somnath",
-      "r-advani-somnath"
-     ]
-    }
-   ]
-  }
  ]
 }

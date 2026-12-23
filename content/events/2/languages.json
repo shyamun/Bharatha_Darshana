@@ -35,14 +35,71 @@
  ],
  "title": "One country, many languages",
  "oneLine": "Which language shall the Union speak? And shall every large language get its own state? The answers of 1949 are a truce, and people argue about them to this day.",
- "headline": {
-  "left": "Unity grows when every tongue is equal",
-  "right": "A nation needs a voice of its own, and one centre"
- },
- "speakers": {
-  "left": "The communists P. Sundarayya and E. M. S. Namboodiripad, the Communist Party’s paper of 1949, and Sitaram Yechury of the CPI(M) seventy years later.",
-  "right": "V. D. Savarkar, Syama Prasad Mookerjee, K. M. Munshi and M. S. Golwalkar. For today: Amit Shah of the BJP and Sunil Ambekar of the RSS."
- },
+ "story": [
+  {
+   "h": "An old promise",
+   "d": "1920 to 1948",
+   "p": [
+    {
+     "t": "In 1920 the Congress had promised that every large language should have a province of its own. The British had drawn their provinces as it suited them: Tamils and Telugus sat together in Madras, Marathi and Gujarati speakers in Bombay. After independence the people reminded the leaders of the promise. In June 1948 the government asked a commission under the judge S. K. Dar for advice.",
+     "s": [
+      "p-jvp",
+      "w-src",
+      "p-dar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not now",
+   "d": "December 1948 to April 1949",
+   "p": [
+    {
+     "t": "Dar’s answer was no. Such provinces, he wrote, were “not in the larger interests of the Indian nation”. After {#1-partition-independence|Partition} many were afraid that the country would break up into still more pieces. There was so much anger that the Congress looked at the matter once more. {jawaharlal-nehru|Nehru}, {vallabhbhai-patel|Patel} and Pattabhi Sitaramayya wanted to wait some years. But if the people insisted, they wrote, “we, as democrats, have to submit to it”. Andhra should come first.",
+     "s": [
+      "p-dar",
+      "w-src",
+      "p-jvp"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three days about words",
+   "d": "12 to 14 September 1949",
+   "p": [
+    {
+     "t": "Then the Constituent Assembly had to choose a language for the Union. For three days the members argued. Many from the North wanted Hindi at once. T. T. Krishnamachari from Madras answered that it was up to them to have a “whole-India” or a “Hindi-India”. Hifzur Rahman asked for Hindustani in two scripts, as {mahatma-gandhi|Gandhi} had wished. {jaipal-singh-munda|Jaipal Singh Munda} spoke for Mundari, Gondi and Oraon, the languages of millions of Adivasis.",
+     "s": [
+      "p-cad",
+      "w-hindi-tn"
+     ]
+    },
+    {
+     "t": "On 14 September they accepted a compromise by {k-m-munshi|K. M. Munshi} and N. Gopalaswami Ayyangar. Hindi in the Devanagari script became the official language of the Union. English would stay for fifteen years. The text does not call Hindi the national language.",
+     "s": [
+      "p-cad",
+      "w-official"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The truce does not hold",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Both answers were a truce. In 1953 the first language state, Andhra, was made after all, and in 1956 most of the map was drawn anew. When the fifteen years were over, in 1965, Madras rose against Hindi. English has stayed to this day.",
+     "s": [
+      "w-ap",
+      "w-src",
+      "w-hindi-tn",
+      "w-official"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -118,6 +175,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Unity grows when every tongue is equal",
+  "right": "A nation needs a voice of its own, and one centre"
+ },
+ "speakers": {
+  "left": "The communists P. Sundarayya and E. M. S. Namboodiripad, the Communist Party’s paper of 1949, and Sitaram Yechury of the CPI(M) seventy years later.",
+  "right": "V. D. Savarkar, Syama Prasad Mookerjee, K. M. Munshi and M. S. Golwalkar. For today: Amit Shah of the BJP and Sunil Ambekar of the RSS."
  },
  "agree": [
   {
@@ -406,20 +471,5 @@
   "vallabhbhai-patel",
   "b-r-ambedkar",
   "amit-shah"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "June 1948 – September 1949",
-   "p": [
-    {
-     "t": "Which language shall the Union speak? And shall every large language get its own state? The answers of 1949 are a truce, and people argue about them to this day.",
-     "s": [
-      "p-dar",
-      "p-patel7"
-     ]
-    }
-   ]
-  }
  ]
 }

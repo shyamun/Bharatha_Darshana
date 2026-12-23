@@ -2,10 +2,10 @@
  "id": "satara-parallel-government",
  "chapter": 1,
  "n": 1,
+ "state": "maharashtra",
  "when": "1943 – 1946",
  "start": "1943-06-07",
  "place": "Satara and Sangli, western Maharashtra",
- "state": "maharashtra",
  "touches": [],
  "pins": [
   {
@@ -26,14 +26,76 @@
  ],
  "title": "The parallel government of Satara",
  "oneLine": "For almost three years hundreds of villages in western Maharashtra govern themselves, in the middle of the British Raj.",
- "headline": {
-  "left": "Villages that ruled themselves",
-  "right": "The flame of 1942, kept alight"
- },
- "speakers": {
-  "left": "Captain Bhau, a raider of the “whirlwind army”, who told his story to P. Sainath at 94, the CPI(M), and E. M. S. Namboodiripad.",
-  "right": "Writers in Organiser, the weekly of the RSS family. They count Satara among the great stands of 1942 and say that Sangh men hid its leader."
- },
+ "story": [
+  {
+   "h": "Eleven dead at five places",
+   "d": "August 1942",
+   "p": [
+    {
+     "t": "{#1-quit-india|Quit India} reached Satara in western Maharashtra in August 1942, and it began without violence. The police fired on the people at five places and killed eleven. For a short time the rising was put down. Then it came back in another form.",
+     "s": [
+      "l-nana"
+     ]
+    },
+    {
+     "t": "Its best-known leader was {nana-patil|Nana Patil}. He was 42 and had been in prison eight or nine times. For ten years he had also worked with reformers against caste and against weddings that ruined families. Now he went into hiding, and he stayed there for 44 months.",
+     "s": [
+      "w-nana-patil",
+      "l-satara",
+      "l-nana"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A train stops at Shenoli",
+   "d": "June 1943",
+   "p": [
+    {
+     "t": "On 7 June 1943 young men of the Toofan Sena, the “whirlwind army”, piled rocks on the railway line near Shenoli. The train that stopped there carried the salaries of British officials. They had sickles, sticks and a few home-made bombs, and they took the money. “It is unfair to say we ‘looted’ the train,” one of them, known as Captain Bhau, said more than seventy years later. It was money stolen from the Indian people, and they had brought it back.",
+     "s": [
+      "l-captain",
+      "l-satara"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A government without an office",
+   "d": "August 1943 to 1946",
+   "p": [
+    {
+     "t": "In August 1943 the villages began to govern themselves. People called it the prati sarkar, the parallel government. It handed out grain, ran its own courts and punished moneylenders and landlords who helped the Raj. “We were the government here,” said Captain Bhau. It reached at least 150 villages, and by other counts many hundreds.",
+     "s": [
+      "l-captain",
+      "r-qi-unsung",
+      "l-nana"
+     ]
+    },
+    {
+     "t": "Its fighters needed weapons and money. In October 1943 they took rifles from the police station at Sangaon. In April 1944 they stopped a treasury van at Chimthana in Dhule, far to the north.",
+     "s": [
+      "l-satara"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Out of hiding",
+   "d": "May 1946 and after",
+   "p": [
+    {
+     "t": "After almost three years the parallel government came to an end in May 1946. Independence was in sight, and Nana Patil could come out of hiding. His people went different ways: into the Peasants and Workers Party, the Communist Party and the Congress. In 1957 the voters of Satara sent Nana Patil to Parliament.",
+     "s": [
+      "l-satara",
+      "l-nana",
+      "l-captain",
+      "w-nana-patil"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -118,6 +180,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Villages that ruled themselves",
+  "right": "The flame of 1942, kept alight"
+ },
+ "speakers": {
+  "left": "Captain Bhau, a raider of the “whirlwind army”, who told his story to P. Sainath at 94, the CPI(M), and E. M. S. Namboodiripad.",
+  "right": "Writers in Organiser, the weekly of the RSS family. They count Satara among the great stands of 1942 and say that Sangh men hid its leader."
  },
  "agree": [
   {
@@ -333,19 +403,5 @@
   "nana-patil",
   "e-m-s-namboodiripad",
   "aruna-asaf-ali"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1943 – 1946",
-   "p": [
-    {
-     "t": "For almost three years hundreds of villages in western Maharashtra govern themselves, in the middle of the British Raj.",
-     "s": [
-      "l-nana"
-     ]
-    }
-   ]
-  }
  ]
 }

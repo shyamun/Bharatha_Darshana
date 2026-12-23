@@ -2,10 +2,10 @@
  "id": "telangana-villages",
  "chapter": 2,
  "n": 2,
+ "state": "telangana",
  "when": "1948 – 1951",
  "start": "1948-09-18",
  "place": "Nalgonda, Warangal and Khammam",
- "state": "telangana",
  "touches": [
   "telangana",
   "andhra-pradesh"
@@ -30,14 +30,64 @@
  "title": "The villages that ruled themselves",
  "oneLine": "In some three thousand villages the communists have driven out the landlords and shared the land. Then the Nizam falls, and they go on fighting, now against the Indian Army.",
  "care": "Here armed men killed villagers, and soldiers killed villagers. Each camp counts mostly the dead of the other one’s making. This page tries to name both.",
- "headline": {
-  "left": "Two full meals a day",
-  "right": "A second army on Indian soil"
- },
- "speakers": {
-  "left": "P. Sundarayya, who led the communists of the Telugu country and wrote the party’s history of the revolt.",
-  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, and M. S. Golwalkar, head of the RSS. For today: Duggaraju Srinivasa Rao in the weekly Organiser."
- },
+ "story": [
+  {
+   "h": "Three thousand villages",
+   "d": "1946 to 1948",
+   "p": [
+    {
+     "t": "In the east of the {#2-hyderabad|Nizam’s state} landlords had ruled over villages like small kings. People had to work for them without pay. {#1-peasant-risings|In 1946 the peasants rose}, and communists led them. By 1948 the lords and their officers had fled from about 3,000 villages. Village committees ran them. They shared out land and ended forced labour. They were also hard judges: people who were called informers or enemies were killed. {ravi-narayana-reddy|Ravi Narayana Reddy} and {p-sundarayya|P. Sundarayya} were the best-known leaders.",
+     "s": [
+      "l-telangana",
+      "w-telangana",
+      "r-munshi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The army comes",
+   "d": "September 1948",
+   "p": [
+    {
+     "t": "On 17 September the Nizam gave up. Many peasants were glad that the Razakars were gone. But the communists kept their guns, because they wanted the revolution in all of India. Now they stood against the army of free India. By August 1949 about 2,000 peasants had been killed and 25,000 arrested. In the same month the government ended the great estates by law.",
+     "s": [
+      "w-polo",
+      "w-telangana",
+      "p-menon",
+      "l-telangana"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In the forests",
+   "d": "1950 and 1951",
+   "p": [
+    {
+     "t": "The fighters went into the forests on the Godavari and the Krishna. To cut them off, tribal villages were emptied, and the people had to live in guarded camps. On 18 April 1951 a man of 55 came to Pochampally in Nalgonda on foot. It was Vinoba Bhave, a follower of {mahatma-gandhi|Gandhi}. He asked for land for the poorest, and one landowner gave him some of his own. With this gift a movement began that went through all of India.",
+     "s": [
+      "w-telangana",
+      "l-telangana",
+      "w-bhoodan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From the forest to Parliament",
+   "d": "October 1951 and after",
+   "p": [
+    {
+     "t": "In October 1951 the {#2-communist-revolt|Communist Party} called off the fight. A few months later India voted. Ravi Narayana Reddy, just out of jail, was elected to Parliament with more votes than {jawaharlal-nehru|Nehru}.",
+     "s": [
+      "w-telangana",
+      "w-ravi"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -127,6 +177,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Two full meals a day",
+  "right": "A second army on Indian soil"
+ },
+ "speakers": {
+  "left": "P. Sundarayya, who led the communists of the Telugu country and wrote the party’s history of the revolt.",
+  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, and M. S. Golwalkar, head of the RSS. For today: Duggaraju Srinivasa Rao in the weekly Organiser."
  },
  "agree": [
   {
@@ -353,20 +411,5 @@
   "m-s-golwalkar",
   "jawaharlal-nehru",
   "vallabhbhai-patel"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1948 – 1951",
-   "p": [
-    {
-     "t": "In some three thousand villages the communists have driven out the landlords and shared the land. Then the Nizam falls, and they go on fighting, now against the Indian Army.",
-     "s": [
-      "l-telangana",
-      "w-telangana"
-     ]
-    }
-   ]
-  }
  ]
 }

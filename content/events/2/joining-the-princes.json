@@ -42,14 +42,66 @@
  ],
  "title": "Five hundred kings and one country",
  "oneLine": "The British leave behind about 565 princely states, free on paper to go where they like. Two years later there is not one kingdom on the map.",
- "headline": {
-  "left": "The people pushed, the princes were paid",
-  "right": "The iron will that made one country"
- },
- "speakers": {
-  "left": "P. C. Joshi and Romesh Chandra, who wrote for the Communist Party in 1947, B. T. Ranadive’s party line of 1948 and 1949, and E. M. S. Namboodiripad looking back.",
-  "right": "Savarkar’s messages of 1947 and 1949, H. V. Seshadri and Golwalkar of the RSS, Balraj Madhok, and N. B. Khare, who was prime minister of a princely state."
- },
+ "story": [
+  {
+   "h": "A country full of holes",
+   "d": "Summer 1947",
+   "p": [
+    {
+     "t": "Two-fifths of India had never been ruled by the British directly. It belonged to about 565 princes, from the Nizam of Hyderabad, who had 16 million subjects, down to lords of a few villages. When the British left, their treaties with the princes ended. On paper every one of them could now go where he liked.",
+     "s": [
+      "p-menon",
+      "w-integration"
+     ]
+    },
+    {
+     "t": "{vallabhbhai-patel|Patel} took charge, with an experienced civil servant, {v-p-menon|V. P. Menon}, at his side. They asked the princes for little: only defence, foreign affairs and communications. The Viceroy, {lord-mountbatten|Lord Mountbatten}, helped to persuade them. Their choice was free, he said, but they could not run away from their neighbour.",
+     "s": [
+      "p-menon",
+      "w-integration"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A blank sheet and a fountain pen",
+   "d": "August 1947",
+   "p": [
+    {
+     "t": "Some tried to bargain. {muhammad-ali-jinnah|Jinnah} gave the young maharaja of Jodhpur a blank sheet of paper and his own fountain pen. “You can fill in all your conditions,” he said. But another prince, from Jaisalmer, made it clear that he would not side with Muslims against Hindus. The maharaja began to doubt, went home to think, and signed for India. {#1-independent-travancore|Travancore} gave up its plan to stand alone. By 15 August nearly all states that bordered on India had joined. Three had not: Junagadh, {#2-hyderabad|Hyderabad} and {#2-kashmir-war|Kashmir}.",
+     "s": [
+      "p-menon",
+      "w-integration"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From joining to vanishing",
+   "d": "December 1947 to 1949",
+   "p": [
+    {
+     "t": "Then Patel went further. In December he told the rulers of the small states of Orissa to give up their kingdoms altogether. If they did not listen, he said, their own people might drive them out. State after state was merged. Out of 222 states of Kathiawar came one, Saurashtra. Junagadh’s nawab had signed for Pakistan and fled there. In February 1948 its people voted: 190,870 cast a ballot, and 91 of them chose Pakistan.",
+     "s": [
+      "p-menon",
+      "w-junagadh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Patel’s plane",
+   "d": "30 March 1949",
+   "p": [
+    {
+     "t": "Patel flew to Jaipur to open the new state of Rajasthan. On the way the engine failed, and the pilot landed in the bed of a river. For hours nobody knew where he was. “Don’t you know that nothing will happen to me?” he said to Menon the next day. Not one kingdom was left on the map. In return the rulers kept their titles and got 5.8 crore rupees a year, free of tax.",
+     "s": [
+      "p-menon"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -129,6 +181,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The people pushed, the princes were paid",
+  "right": "The iron will that made one country"
+ },
+ "speakers": {
+  "left": "P. C. Joshi and Romesh Chandra, who wrote for the Communist Party in 1947, B. T. Ranadive’s party line of 1948 and 1949, and E. M. S. Namboodiripad looking back.",
+  "right": "Savarkar’s messages of 1947 and 1949, H. V. Seshadri and Golwalkar of the RSS, Balraj Madhok, and N. B. Khare, who was prime minister of a princely state."
  },
  "agree": [
   {
@@ -402,19 +462,5 @@
   "samaldas-gandhi",
   "u-n-dhebar",
   "harekrushna-mahatab"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "July 1947 – 1949",
-   "p": [
-    {
-     "t": "The British leave behind about 565 princely states, free on paper to go where they like. Two years later there is not one kingdom on the map.",
-     "s": [
-      "p-menon"
-     ]
-    }
-   ]
-  }
  ]
 }

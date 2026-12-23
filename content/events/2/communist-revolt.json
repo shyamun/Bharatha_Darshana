@@ -33,14 +33,74 @@
  "title": "The party that declared war on Nehru",
  "oneLine": "Half a year after independence the Communist Party calls the new freedom a fake and tries to start a revolution. The state answers with jail.",
  "care": "This page speaks of political killings and of prisoners shot in jail.",
- "headline": {
-  "left": "We were right about the hunger, wrong about the hour",
-  "right": "An army inside the country that took its orders abroad"
- },
- "speakers": {
-  "left": "The Communist Party’s own voices, which disagree: B. T. Ranadive, who led the revolt, P. C. Joshi, whom he threw out, and A. K. Gopalan, who sat in jail through it all.",
-  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, Mookerjee in the cabinet, Golwalkar and Balraj Madhok."
- },
+ "story": [
+  {
+   "h": "A new line in Calcutta",
+   "d": "February 1948",
+   "p": [
+    {
+     "t": "Half a year after independence 632 delegates of the Communist Party met in Calcutta. Their secretary, {pc-joshi|P. C. Joshi}, had wanted to support {jawaharlal-nehru|Nehru} against the forces on his right. Now he was voted out. {b-t-ranadive|B. T. Ranadive} took over. He told the delegates that the new freedom was a fake and that the peasants of {#2-telangana-villages|Telangana} showed the way for all India.",
+     "s": [
+      "k-overstreet"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bombs, strikes and prisons",
+   "d": "March 1948 to 1949",
+   "p": [
+    {
+     "t": "The state answered quickly. In late March West Bengal outlawed the party, and in one week its leaders were arrested from Bombay to Madras. In Calcutta bombs were thrown at buses and trams. In the jails prisoners rioted and fasted, and warders shot at them. Madras and Hyderabad outlawed the party as well. Nehru never banned it in the whole country.",
+     "s": [
+      "k-overstreet",
+      "p-wb-ban",
+      "l-akg"
+     ]
+    },
+    {
+     "t": "On 9 March 1949 the party called a strike on all the railways. It was to be the start of the revolution. The trains ran. {jayaprakash-narayan|Jayaprakash Narayan}, the president of the railwaymen’s union, had made his peace with the government.",
+     "s": [
+      "l-joshi-1950",
+      "k-overstreet"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A prisoner goes to court",
+   "d": "1950",
+   "p": [
+    {
+     "t": "{a-k-gopalan|A. K. Gopalan} sat in prison without a trial. When the Constitution came into force, he took his case to the new Supreme Court. It was one of its first great cases. He lost: the court let the law on detention stand, all but one clause.",
+     "s": [
+      "w-gopalan",
+      "l-akg"
+     ]
+    },
+    {
+     "t": "In the same year the party turned against its own leader. Moscow’s newspapers praised the Chinese way, through the villages, and Ranadive lost his post.",
+     "s": [
+      "k-overstreet"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From Stalin’s table to the ballot box",
+   "d": "1951",
+   "p": [
+    {
+     "t": "In February 1951 four Indian communists travelled to Moscow in secret. Stalin told them that Nehru’s government was no puppet of the British. In October the party called off the fight in Telangana and prepared for the first general election. With its allies it won 26 seats and became the largest group of the opposition.",
+     "s": [
+      "p-stalin-1951",
+      "w-telangana",
+      "k-overstreet"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -130,6 +190,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "We were right about the hunger, wrong about the hour",
+  "right": "An army inside the country that took its orders abroad"
+ },
+ "speakers": {
+  "left": "The Communist Party’s own voices, which disagree: B. T. Ranadive, who led the revolt, P. C. Joshi, whom he threw out, and A. K. Gopalan, who sat in jail through it all.",
+  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, Mookerjee in the cabinet, Golwalkar and Balraj Madhok."
  },
  "agree": [
   {
@@ -403,19 +471,5 @@
   "m-s-golwalkar",
   "balraj-madhok",
   "jayaprakash-narayan"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "February 1948 – October 1951",
-   "p": [
-    {
-     "t": "Half a year after independence the Communist Party calls the new freedom a fake and tries to start a revolution. The state answers with jail.",
-     "s": [
-      "k-overstreet"
-     ]
-    }
-   ]
-  }
  ]
 }

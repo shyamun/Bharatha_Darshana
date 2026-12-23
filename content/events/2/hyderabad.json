@@ -31,14 +31,72 @@
  "title": "Five days in September",
  "oneLine": "India’s largest princely state wants to stay out of India. The army ends that in five days. Then Muslims are killed in the villages, and the report about it disappears for 65 years.",
  "care": "This page speaks of mass killing and of violence against women.",
- "headline": {
-  "left": "Freed from the Nizam, given back to the landlords",
-  "right": "The sword that Patel had to draw"
- },
- "speakers": {
-  "left": "P. Sundarayya, who led the communists of the Telugu country and wrote the history of the revolt, B. T. Ranadive’s party thesis, and writers of the CPI(M) today.",
-  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, the RSS writer H. V. Seshadri, Amit Shah as Home Minister, and writers in Organiser."
- },
+ "story": [
+  {
+   "h": "The richest man and his state",
+   "d": "1947",
+   "p": [
+    {
+     "t": "Hyderabad was the largest of the princely states. It lay in the middle of India and had 16 million people. About 85 of 100 were Hindus, but the ruler, the Nizam {mir-osman-ali-khan|Mir Osman Ali Khan}, was a Muslim, and so were most of his officers. He had once been called the richest man in the world. He wanted to join neither India nor Pakistan. On 29 November 1947 he signed an agreement with Delhi: for one year everything should stay as it was.",
+     "s": [
+      "w-sunderlal",
+      "w-nizam",
+      "r-munshi",
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Razakars",
+   "d": "1948",
+   "p": [
+    {
+     "t": "Two forces shook the state from below. In the villages of the east {#2-telangana-villages|peasants led by communists} drove out landlords. And a Muslim militia, the Razakars of {kasim-razvi|Kasim Razvi}, raided villages that were for India or for the communists. Hundreds of thousands of people fled across the border. Not all Muslims were with Razvi. The editor Shoaibullah Khan wrote for joining India. On 22 August he was shot, and his hands were cut off.",
+     "s": [
+      "w-telangana",
+      "w-sunderlal",
+      "r-munshi"
+     ]
+    },
+    {
+     "t": "Letters went back and forth. {lord-mountbatten|Mountbatten} tried to find a compromise and left India in June without one. The Nizam took his case to the United Nations.",
+     "s": [
+      "p-menon",
+      "r-munshi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "108 hours",
+   "d": "13 to 17 September 1948",
+   "p": [
+    {
+     "t": "On 13 September the Indian army marched in from two sides. {vallabhbhai-patel|Patel} had long wanted to act. The government called it a “police action”. After 108 hours the Nizam’s army gave up. More than 800 men had been killed on its side. On 18 September Major-General Chaudhuri entered the city of Hyderabad and ruled as military governor.",
+     "s": [
+      "p-menon",
+      "w-sunderlal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A report in a drawer",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Then came the revenge. Mobs killed Muslims in the villages, most of all in the Marathi and Kannada districts, and in places soldiers joined in. Nehru sent Pandit Sunderlal and two others to look. They estimated 27,000 to 40,000 dead. Patel rejected the paper, and it stayed secret until 2013. The Nizam accepted India’s Constitution in 1949 and remained the head of the state in name until 1956.",
+     "s": [
+      "w-sunderlal",
+      "k-quint-hyd",
+      "p-menon",
+      "w-nizam"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -123,6 +181,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Freed from the Nizam, given back to the landlords",
+  "right": "The sword that Patel had to draw"
+ },
+ "speakers": {
+  "left": "P. Sundarayya, who led the communists of the Telugu country and wrote the history of the revolt, B. T. Ranadive’s party thesis, and writers of the CPI(M) today.",
+  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, the RSS writer H. V. Seshadri, Amit Shah as Home Minister, and writers in Organiser."
  },
  "agree": [
   {
@@ -398,20 +464,5 @@
   "v-p-menon",
   "lord-mountbatten",
   "amit-shah"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "November 1947 – November 1949",
-   "p": [
-    {
-     "t": "India’s largest princely state wants to stay out of India. The army ends that in five days. Then Muslims are killed in the villages, and the report about it disappears for 65 years.",
-     "s": [
-      "r-munshi",
-      "p-menon"
-     ]
-    }
-   ]
-  }
  ]
 }

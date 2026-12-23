@@ -34,14 +34,74 @@
  ],
  "title": "The road to the 3 June plan",
  "oneLine": "Congress and the League share one government and cannot work together. Nine months later India’s leaders accept Partition.",
- "headline": {
-  "left": "Tired leaders take the short road to power",
-  "right": "Surrender in Delhi, and a rescue in Bengal"
- },
- "speakers": {
-  "left": "Ram Manohar Lohia and Jayaprakash Narayan, who were in the room; Sarat Chandra Bose of Bengal; and Sitaram Yechury of the CPI(M), looking back.",
-  "right": "Savarkar, who opposed Partition; Mookerjee, who fought to divide Bengal once it was coming; Golwalkar and Seshadri of the RSS; Purushottam Das Tandon of Congress; and Ram Madhav today."
- },
+ "story": [
+  {
+   "h": "One government, two parties",
+   "d": "September 1946 to February 1947",
+   "p": [
+    {
+     "t": "On 2 September 1946 an interim government of Indians took office. {jawaharlal-nehru|Nehru} led it, and {vallabhbhai-patel|Patel} had Home Affairs. The Muslim League came in only on 26 October. {abul-kalam-azad|Azad} later told how the Congress offered it Finance, sure that it would say no. But {liaquat-ali-khan|Liaquat Ali Khan} took it, and now not even a messenger could be hired without his consent. The two parties shared the offices, but they did not work together. On 20 February 1947 Prime Minister Attlee announced that Britain would leave by June 1948, whether the parties agreed or not.",
+     "s": [
+      "w-interim",
+      "p-azad",
+      "w-partition"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Punjab burns",
+   "d": "March 1947",
+   "p": [
+    {
+     "t": "For weeks the League had filled the streets of Punjab against {khizar-tiwana|Khizar Hayat Tiwana}’s government. On 2 March he resigned. The Sikh leader {tara-singh|Tara Singh} called for resistance to Pakistan. Then the killing began, first in Lahore and Amritsar. Around Rawalpindi, Muslim mobs attacked Sikh and Hindu villages and killed thousands. The Congress now asked for Punjab itself to be divided.",
+     "s": [
+      "w-khizar",
+      "w-tara",
+      "w-rawalpindi",
+      "w-partition"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The last Viceroy",
+   "d": "22 March to 3 June 1947",
+   "p": [
+    {
+     "t": "{lord-mountbatten|Lord Mountbatten} landed on 22 March. London had asked him to keep India in one piece if he could. He soon decided that he could not, and that waiting was too dangerous. On 3 June his plan was made public: two countries, with Punjab and Bengal divided if their assemblies wished it. The British would go in August, ten months earlier than announced.",
+     "s": [
+      "w-partition",
+      "w-mountbatten",
+      "w-act"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The votes",
+   "d": "June and July 1947",
+   "p": [
+    {
+     "t": "On 14 and 15 June the All-India Congress Committee met in Delhi. Patel had won over Nehru and the other leaders. {purushottam-das-tandon|Purushottam Das Tandon} begged the members to reject the plan. {mahatma-gandhi|Gandhi} had always opposed Partition. Now he told them that he saw no strength for a revolt. 153 voted for the plan, 29 against, and 36 did not vote.",
+     "s": [
+      "k-aicc",
+      "w-opposed",
+      "w-partition",
+      "r-keer"
+     ]
+    },
+    {
+     "t": "Bengal’s assembly voted to divide the province. The North-West Frontier chose Pakistan in a vote that {khan-abdul-ghaffar-khan|Ghaffar Khan}’s party boycotted. Sylhet left Assam for East Bengal. Now somebody had to {#1-partition-independence|draw the line}.",
+     "s": [
+      "w-united-bengal",
+      "w-nwfp",
+      "w-sylhet"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -134,6 +194,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Tired leaders take the short road to power",
+  "right": "Surrender in Delhi, and a rescue in Bengal"
+ },
+ "speakers": {
+  "left": "Ram Manohar Lohia and Jayaprakash Narayan, who were in the room; Sarat Chandra Bose of Bengal; and Sitaram Yechury of the CPI(M), looking back.",
+  "right": "Savarkar, who opposed Partition; Mookerjee, who fought to divide Bengal once it was coming; Golwalkar and Seshadri of the RSS; Purushottam Das Tandon of Congress; and Ram Madhav today."
  },
  "agree": [
   {
@@ -472,19 +540,5 @@
   "purushottam-das-tandon",
   "ram-madhav",
   "jyoti-basu"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "September 1946 – June 1947",
-   "p": [
-    {
-     "t": "Congress and the League share one government and cannot work together. Nine months later India’s leaders accept Partition.",
-     "s": [
-      "w-interim"
-     ]
-    }
-   ]
-  }
  ]
 }

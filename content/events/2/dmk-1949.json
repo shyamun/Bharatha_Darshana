@@ -2,10 +2,10 @@
  "id": "dmk-1949",
  "chapter": 2,
  "n": 9,
+ "state": "tamil-nadu",
  "when": "1949 – 1950",
  "start": "1949-09-17",
  "place": "Madras and Salem",
- "state": "tamil-nadu",
  "touches": [
   "tamil-nadu",
   "kerala",
@@ -31,14 +31,70 @@
  "title": "A party born in the rain",
  "oneLine": "In September 1949 C. N. Annadurai leaves Periyar and founds the DMK. Nine days later Madras bans the Communist Party. In February, 22 of its prisoners are shot dead in Salem jail.",
  "care": "This page tells of prisoners who were shot in their jail.",
- "headline": {
-  "left": "When land is at stake, the rich stand together",
-  "right": "They told brothers that they were strangers"
- },
- "speakers": {
-  "left": "P. Ramamurti, A. K. Gopalan, P. Sundarayya and S. A. Dange, leaders of the Communist Party. Later: K. Varadha Rajan of the CPI(M).",
-  "right": "M. S. Golwalkar, head of the RSS. Later: the weekly Organiser, which is close to the RSS, with P. Bhaskara Yogi."
- },
+ "story": [
+  {
+   "h": "The old man and his best speaker",
+   "d": "1944 to 1948",
+   "p": [
+    {
+     "t": "In Madras {e-v-ramasamy|Periyar} led the Dravidar Kazhagam. He fought against the priests, against caste and against Hindi, and he wanted {#1-dravida-nadu|a country of their own for the Dravidians}. His best speaker was {c-n-annadurai|C. N. Annadurai}, thirty years younger, a writer of plays. When India became free, Periyar called it a day of mourning. Annadurai was glad. In 1948 Madras made Hindi compulsory in its schools, and the two men went to jail together.",
+     "s": [
+      "w-dravida",
+      "k-tnm-split",
+      "w-hindi-tn",
+      "k-hardgrave"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A wedding and a party",
+   "d": "July to September 1949",
+   "p": [
+    {
+     "t": "In July 1949 Periyar, almost seventy, married his helper Maniyammai, who was about thirty. She was to be his heir. He could trust none of his lieutenants, he said. That was too much for them.",
+     "s": [
+      "k-tnm-sept",
+      "k-double-gun"
+     ]
+    },
+    {
+     "t": "On 17 September, Periyar’s birthday, Annadurai founded a new party, the Dravida Munnetra Kazhagam, the DMK. Soon after, he spoke to a great crowd in pouring rain. The chair of the president would stay empty for Periyar, he said. At least three of four members went with him.",
+     "s": [
+      "k-double-gun",
+      "k-tnm-sept",
+      "w-dmk"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The prison of Salem",
+   "d": "September 1949 to February 1950",
+   "p": [
+    {
+     "t": "Nine days later Madras banned {#2-communist-revolt|the Communist Party}. Its people filled the jails. On 11 February 1950 prisoners and warders clashed in the jail of Salem. The warders fired, and 22 prisoners were dead. Even {vallabhbhai-patel|Patel}, the home minister, wrote that the number was “abnormally high”.",
+     "s": [
+      "p-madras-ban",
+      "p-patel9"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "1952 and 1967",
+   "p": [
+    {
+     "t": "In the first election of 1952 the DMK did not stand. Periyar helped the communists, and with his help 13 of their 16 candidates won. Annadurai waited and built up his party. In 1967 he became chief minister. For more than fifty years after that, only parties with the word “Dravida” in their name governed the state.",
+     "s": [
+      "k-hardgrave",
+      "w-dmk"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -119,7 +175,16 @@
      "k-hardgrave"
     ]
    }
-  ]
+  ],
+  "key": 1
+ },
+ "headline": {
+  "left": "When land is at stake, the rich stand together",
+  "right": "They told brothers that they were strangers"
+ },
+ "speakers": {
+  "left": "P. Ramamurti, A. K. Gopalan, P. Sundarayya and S. A. Dange, leaders of the Communist Party. Later: K. Varadha Rajan of the CPI(M).",
+  "right": "M. S. Golwalkar, head of the RSS. Later: the weekly Organiser, which is close to the RSS, with P. Bhaskara Yogi."
  },
  "agree": [
   {
@@ -370,19 +435,5 @@
   "m-s-golwalkar",
   "vallabhbhai-patel",
   "c-rajagopalachari"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1949 – 1950",
-   "p": [
-    {
-     "t": "In September 1949 C. N. Annadurai leaves Periyar and founds the DMK. Nine days later Madras bans the Communist Party. In February, 22 of its prisoners are shot dead in Salem jail.",
-     "s": [
-      "w-hindi-tn"
-     ]
-    }
-   ]
-  }
  ]
 }

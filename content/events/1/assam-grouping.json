@@ -2,10 +2,10 @@
  "id": "assam-grouping",
  "chapter": 1,
  "n": 3,
+ "state": "assam",
  "when": "May 1946 – July 1947",
  "start": "1946-05-16",
  "place": "Guwahati, Shillong and Sylhet",
- "state": "assam",
  "touches": [
   "meghalaya",
   "nagaland"
@@ -30,14 +30,74 @@
  "title": "Assam says no to the group",
  "oneLine": "A British plan ties Assam to Bengal. Its premier refuses, and Gandhi backs him against the doubts of his own party.",
  "care": "People who had moved to Assam to farm are part of this story. This page names leaders and policies, never a community.",
- "headline": {
-  "left": "A small people’s right to decide",
-  "right": "The eastern gate is held"
- },
- "speakers": {
-  "left": "E. M. S. Namboodiripad and P. C. Joshi’s party on every people’s right to decide, and Pranesh Biswas and Achintya Bhattacharya, who organised Assam’s peasants.",
-  "right": "Mookerjee, who had warned of such a plan in 1944, Savarkar, who sent Assam’s premier his advice by telegram, and Golwalkar of the RSS."
- },
+ "story": [
+  {
+   "h": "Land, and who may settle on it",
+   "d": "1937 to 1945",
+   "p": [
+    {
+     "t": "Assam was a small province next to a crowded one. In the years before and during the war the governments of Muhammed Saadulla of the Muslim League settled farmers from East Bengal on Assam’s land. The slogan was “grow more food”. Many Assamese feared that they would become a minority in their own home.",
+     "s": [
+      "w-saadulah",
+      "w-bordoloi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ten against sixty",
+   "d": "16 May 1946",
+   "p": [
+    {
+     "t": "Then came the {#1-cabinet-mission|Cabinet Mission}. Its plan put Assam into one group with Bengal, and this group would write the constitution of its provinces. Assam would have 10 members there and Bengal 60. {gopinath-bordoloi|Gopinath Bordoloi}, the Congress premier of Assam, understood at once what that meant. His party held an “anti-grouping day” in June.",
+     "s": [
+      "w-bordoloi",
+      "w-mission"
+     ]
+    },
+    {
+     "t": "{jawaharlal-nehru|Nehru} promised that every Congress province would write its own constitution. But in Delhi the leaders were also afraid that the whole plan would break down over Assam. In the hills, the Naga National Council spoke against the group too. It wanted self-government for the Nagas inside Assam.",
+     "s": [
+      "w-bordoloi",
+      "w-nnc"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Assam must not lose its soul”",
+   "d": "December 1946",
+   "p": [
+    {
+     "t": "The Assam Assembly had told its ten members to resist any constitution made by a group. On 15 December its leaders asked {mahatma-gandhi|Gandhi} what to do. He told them to stay out, even against the advice of the Congress if need be. It was “an impertinent suggestion”, he said, “that Bengal should dominate Assam in any way”.",
+     "s": [
+      "w-bordoloi",
+      "w-mission"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The plan dies, Sylhet leaves",
+   "d": "1947",
+   "p": [
+    {
+     "t": "The Cabinet Mission’s plan died, and with it the group. But the quarrel over land went on. Bordoloi’s government evicted settlers, and in March 1947 the League’s leader Abdul Hamid Khan Bhashani began a campaign against it.",
+     "s": [
+      "w-bordoloi",
+      "w-bhashani"
+     ]
+    },
+    {
+     "t": "In July the district of Sylhet, where most people were Muslims, voted to join East Bengal, and so Pakistan. Only Karimganj stayed with India. Assam became smaller and remained a province of its own. The questions of land, language and settlers did not go away. They come back in later chapters.",
+     "s": [
+      "w-sylhet",
+      "w-bordoloi"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -102,6 +162,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A small people’s right to decide",
+  "right": "The eastern gate is held"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad and P. C. Joshi’s party on every people’s right to decide, and Pranesh Biswas and Achintya Bhattacharya, who organised Assam’s peasants.",
+  "right": "Mookerjee, who had warned of such a plan in 1944, Savarkar, who sent Assam’s premier his advice by telegram, and Golwalkar of the RSS."
  },
  "agree": [
   {
@@ -323,19 +391,5 @@
   "syama-prasad-mookerjee",
   "vinayak-damodar-savarkar",
   "m-s-golwalkar"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "May 1946 – July 1947",
-   "p": [
-    {
-     "t": "A British plan ties Assam to Bengal. Its premier refuses, and Gandhi backs him against the doubts of his own party.",
-     "s": [
-      "w-saadulah"
-     ]
-    }
-   ]
-  }
  ]
 }

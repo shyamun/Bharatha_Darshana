@@ -2,10 +2,10 @@
  "id": "one-bengal-or-two",
  "chapter": 1,
  "n": 6,
+ "state": "west-bengal",
  "when": "April – June 1947",
  "start": "1947-04-27",
  "place": "Calcutta",
- "state": "west-bengal",
  "touches": [],
  "pins": [
   {
@@ -32,14 +32,68 @@
  "title": "One Bengal or two?",
  "oneLine": "For eight weeks some leaders try to keep Bengal whole as a free state. Others fight to have it cut in two.",
  "care": "Millions of families were divided by this vote, and their memories differ. Both are told here without ranking them.",
- "headline": {
-  "left": "One people, torn in two",
-  "right": "The half that was saved"
- },
- "speakers": {
-  "left": "Sarat Chandra Bose, the socialist elder brother of Subhas, and Jyoti Basu, who sat in that assembly and looked back fifty years later.",
-  "right": "Syama Prasad Mookerjee, his biographer Balraj Madhok, and Jaideep Mazumdar, who writes in Swarajya today."
- },
+ "story": [
+  {
+   "h": "If India is divided, what about Bengal?",
+   "d": "Spring 1947",
+   "p": [
+    {
+     "t": "After the {#1-calcutta-noakhali-bihar|killings of 1946} Bengal was tired and afraid. More than half of its people were Muslims, but the west of the province and the great port of Calcutta had a Hindu majority. {syama-prasad-mookerjee|Syama Prasad Mookerjee} of the Hindu Mahasabha travelled through the province. If India was divided, he said, Bengal had to be divided too. In April a meeting at Tarakeswar gave him its support.",
+     "s": [
+      "w-calcutta",
+      "r-madhok-spm",
+      "w-mookerjee"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A third country?",
+   "d": "27 April 1947",
+   "p": [
+    {
+     "t": "Then Premier {hs-suhrawardy|H. S. Suhrawardy} of the Muslim League surprised everybody. He proposed an “independent, undivided, and sovereign Bengal”, neither in India nor in Pakistan. {sarat-chandra-bose|Sarat Chandra Bose}, the elder brother of {#1-ina-red-fort|Subhas}, had thought along the same lines. On 20 May they wrote down a plan for a “Free State of Bengal”. Its government would have as many Hindus as Muslims, and all voters would vote together.",
+     "s": [
+      "w-united-bengal",
+      "l-sarat"
+     ]
+    },
+    {
+     "t": "They took it to {mahatma-gandhi|Gandhi}, who listened. Mookerjee went to him the next day and spoke against it. {muhammad-ali-jinnah|Jinnah} did not object. The Congress leaders in Delhi did. {jawaharlal-nehru|Nehru} would agree to a united Bengal “only if it remains in the Indian Union”. The party’s president, J. B. Kripalani, said that all it wanted now was to save as much land as possible from the League and Pakistan.",
+     "s": [
+      "w-united-bengal",
+      "r-madhok-spm"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three votes in one day",
+   "d": "20 June 1947",
+   "p": [
+    {
+     "t": "{lord-mountbatten|Mountbatten}’s plan of 3 June left the decision to the members of the assembly, who had been elected in 1946. On 20 June they voted three times. All together they chose Pakistan, by 126 to 90, if Bengal stayed whole. The members from the west voted 58 to 21 to divide it. The members from the east voted 106 to 35 against. One yes was enough. Bengal was divided.",
+     "s": [
+      "w-united-bengal",
+      "w-partition"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two halves",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "{jogendra-nath-mandal|Jogendra Nath Mandal}, who led many of Bengal’s Dalits, had wanted one Bengal. He became a minister in Pakistan and fled to India three years later. Millions of others {#2-bengal-homeless|made the same journey}.",
+     "s": [
+      "w-mandal",
+      "w-partition"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -106,6 +160,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "One people, torn in two",
+  "right": "The half that was saved"
+ },
+ "speakers": {
+  "left": "Sarat Chandra Bose, the socialist elder brother of Subhas, and Jyoti Basu, who sat in that assembly and looked back fifty years later.",
+  "right": "Syama Prasad Mookerjee, his biographer Balraj Madhok, and Jaideep Mazumdar, who writes in Swarajya today."
  },
  "agree": [
   {
@@ -323,20 +385,5 @@
   "mahatma-gandhi",
   "jyoti-basu",
   "balraj-madhok"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "April – June 1947",
-   "p": [
-    {
-     "t": "For eight weeks some leaders try to keep Bengal whole as a free state. Others fight to have it cut in two.",
-     "s": [
-      "r-madhok-spm",
-      "w-mookerjee"
-     ]
-    }
-   ]
-  }
  ]
 }

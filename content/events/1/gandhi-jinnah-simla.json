@@ -24,14 +24,76 @@
  ],
  "title": "Rajaji’s formula, Gandhi and Jinnah, Simla",
  "oneLine": "Three attempts at a deal between Congress and the League. All three fail, and Jinnah comes out stronger.",
- "headline": {
-  "left": "Unity was worth one more try",
-  "right": "Talks that made Jinnah a king"
- },
- "speakers": {
-  "left": "P. C. Joshi, whose Communist Party pressed for a Congress–League agreement; Jayaprakash Narayan, who refused one; and E. M. S. Namboodiripad, looking back.",
-  "right": "Savarkar and Mookerjee, whose Hindu Mahasabha marched against the talks, and later H. V. Seshadri of the RSS."
- },
+ "story": [
+  {
+   "h": "A formula from Madras",
+   "d": "May to July 1944",
+   "p": [
+    {
+     "t": "In May 1944 {mahatma-gandhi|Gandhi} came out of detention, ill and seventy-four years old. Most Congress leaders were still in prison after {#1-quit-india|Quit India}. The Muslim League had asked for Pakistan since 1940 and had grown in the meantime. Somebody had to talk to it.",
+     "s": [
+      "w-rajaji-formula",
+      "p-cpi-welcome",
+      "w-lahore",
+      "w-partition"
+     ]
+    },
+    {
+     "t": "{c-rajagopalachari|C. Rajagopalachari} had worked out an offer. The League would support independence now. After the war, everybody living in the districts with a clear Muslim majority, Hindus and Sikhs too, would vote on whether to separate. Defence, trade and communications would stay in common. Many in the Congress disliked it. {vinayak-damodar-savarkar|Savarkar} and {syama-prasad-mookerjee|Syama Prasad Mookerjee} of the Hindu Mahasabha attacked it openly.",
+     "s": [
+      "w-rajaji-formula"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two weeks at Malabar Hill",
+   "d": "September 1944",
+   "p": [
+    {
+     "t": "On 9 September Gandhi went to see {muhammad-ali-jinnah|Jinnah} at his house on Malabar Hill in Bombay. They talked for about two weeks and agreed on nothing. Gandhi wanted freedom first and the vote afterwards. Jinnah wanted Pakistan before the British left, and he wanted whole provinces. What the formula offered him was, he said, a maimed and moth-eaten Pakistan.",
+     "s": [
+      "w-rajaji-formula",
+      "w-jinnah",
+      "w-simla"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The conference at Simla",
+   "d": "June and July 1945",
+   "p": [
+    {
+     "t": "The next attempt came from the Viceroy, {lord-wavell|Lord Wavell}. In June 1945 the leaders of the Congress were let out of prison, and he called everybody to Simla. His idea was a new council in which all but two members would be Indians, with as many Muslims as “caste Hindus”.",
+     "s": [
+      "w-simla"
+     ]
+    },
+    {
+     "t": "The Congress was led there by its president, {abul-kalam-azad|Abul Kalam Azad}, a Muslim. Jinnah would not accept that the Congress could name Muslims at all. Only the League could do that, he said, and he called the Muslims of the Congress “show boys”. Wavell then made his own list. Four of its five Muslims came from the League. Jinnah still refused. On 14 July the Viceroy gave up.",
+     "s": [
+      "w-simla"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who came out stronger",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Jinnah had given nothing away, and yet Gandhi and the Viceroy had both come to bargain with him. In the same summer the Labour Party won the election in Britain. The new government soon called {#1-elections-1945-46|elections in India}. They would show whom the Muslims really wanted.",
+     "s": [
+      "r-keer",
+      "w-simla",
+      "w-partition",
+      "w-1945"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -74,14 +136,39 @@
   ],
   "numbers": [
    {
-    "k": "TODO",
-    "v": "1",
+    "k": "Length of the talks in Bombay",
+    "v": "About 2 weeks",
+    "note": "They began on 9 September 1944",
     "s": [
      "w-rajaji-formula",
-     "p-cpi-welcome"
+     "w-jinnah"
+    ]
+   },
+   {
+    "k": "Members on Wavell’s own list",
+    "v": "14",
+    "note": "Twelve Indians, the Viceroy and the army chief",
+    "s": [
+     "w-simla"
+    ]
+   },
+   {
+    "k": "Muslims and “caste Hindus” on that list",
+    "v": "5 and 5",
+    "note": "Four of the five Muslims were from the League",
+    "s": [
+     "w-simla"
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Unity was worth one more try",
+  "right": "Talks that made Jinnah a king"
+ },
+ "speakers": {
+  "left": "P. C. Joshi, whose Communist Party pressed for a Congress–League agreement; Jayaprakash Narayan, who refused one; and E. M. S. Namboodiripad, looking back.",
+  "right": "Savarkar and Mookerjee, whose Hindu Mahasabha marched against the talks, and later H. V. Seshadri of the RSS."
  },
  "agree": [
   {
@@ -354,20 +441,5 @@
   "e-m-s-namboodiripad",
   "syama-prasad-mookerjee",
   "h-v-seshadri"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1944 – July 1945",
-   "p": [
-    {
-     "t": "Three attempts at a deal between Congress and the League. All three fail, and Jinnah comes out stronger.",
-     "s": [
-      "w-rajaji-formula",
-      "p-cpi-welcome"
-     ]
-    }
-   ]
-  }
  ]
 }

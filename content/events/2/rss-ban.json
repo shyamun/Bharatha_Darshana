@@ -30,14 +30,72 @@
  ],
  "title": "The ban on the RSS",
  "oneLine": "Five days after Gandhi’s murder the RSS is outlawed. Its chief goes to jail twice before a written constitution opens the door again.",
- "headline": {
-  "left": "A ban that Patel wrote and never quite meant",
-  "right": "Punished for a murder it did not plan"
- },
- "speakers": {
-  "left": "Sitaram Yechury, writing in 2021, and the Communist Party’s thesis of March 1948, which was adopted under B. T. Ranadive a month after the ban.",
-  "right": "Mookerjee in his letters to Patel, Golwalkar, who led the RSS, Balraj Madhok, Narendra Modi in 2025, and the weekly Organiser."
- },
+ "story": [
+  {
+   "h": "Patriots, says Patel",
+   "d": "January 1948",
+   "p": [
+    {
+     "t": "The RSS had grown fast in the months of Partition. Its young men drilled every morning, wore a uniform and followed one leader, {m-s-golwalkar|M. S. Golwalkar}. They had helped refugees, and they were accused of attacks on Muslims. The government did not agree about them. In early January {vallabhbhai-patel|Patel} called them patriots who love their country, and he wanted the Congress to win them over. {jawaharlal-nehru|Nehru} saw in them a danger to the kind of country he wanted.",
+     "s": [
+      "w-rss",
+      "r-relief",
+      "p-patel7"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The ban",
+   "d": "February 1948",
+   "p": [
+    {
+     "t": "On 30 January {#2-gandhis-last-fast|Gandhi was murdered} by a man who had once been in the RSS. On 4 February the government outlawed the organisation. Its members, said the order, had taken part in arson, robbery and murder and had collected arms. About 20,000 people were arrested in the next months. Golwalkar was one of the first.",
+     "s": [
+      "k-ban",
+      "w-gandhi-murder",
+      "r-gm-myths"
+     ]
+    },
+    {
+     "t": "On 27 February Patel wrote to Nehru that the RSS had no part in the murder itself. It had “other sins and crimes to answer for, but not for this one”. Most of the prisoners were free again within six months, but the ban stayed.",
+     "s": [
+      "p-patel6",
+      "w-gandhi-murder"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Letters and jail",
+   "d": "August 1948 to spring 1949",
+   "p": [
+    {
+     "t": "Golwalkar came out of prison in August and asked for an end to the ban. Patel answered that the speeches of the RSS had been “full of communal poison”. He asked for a written constitution with open rules. The talks failed, and Golwalkar was arrested again. In that winter men of the RSS went to jail of their own will all over the country, more than 77,000 by their own count.",
+     "s": [
+      "w-rss",
+      "k-ban",
+      "r-gm-myths"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A paper opens the door",
+   "d": "11 July 1949",
+   "p": [
+    {
+     "t": "In summer the RSS put down in writing that it accepted the Constitution of India and the national flag and that it rejected violence and secrecy. On 11 July 1949 the ban was lifted, after seventeen months. During those months the RSS had found few friends in Parliament. The wish for a party of its own grew, and in 1951 the Jana Sangh was founded.",
+     "s": [
+      "k-ban",
+      "w-rss",
+      "r-madhok-spm",
+      "l-yechury"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -116,6 +174,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A ban that Patel wrote and never quite meant",
+  "right": "Punished for a murder it did not plan"
+ },
+ "speakers": {
+  "left": "Sitaram Yechury, writing in 2021, and the Communist Party’s thesis of March 1948, which was adopted under B. T. Ranadive a month after the ban.",
+  "right": "Mookerjee in his letters to Patel, Golwalkar, who led the RSS, Balraj Madhok, Narendra Modi in 2025, and the weekly Organiser."
  },
  "agree": [
   {
@@ -371,19 +437,5 @@
   "sitaram-yechury",
   "balraj-madhok",
   "narendra-modi"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "February 1948 – July 1949",
-   "p": [
-    {
-     "t": "Five days after Gandhi’s murder the RSS is outlawed. Its chief goes to jail twice before a written constitution opens the door again.",
-     "s": [
-      "w-rss"
-     ]
-    }
-   ]
-  }
  ]
 }

@@ -29,14 +29,75 @@
  "title": "The last fast and three shots",
  "oneLine": "At 78 Gandhi stops eating until Delhi is safe for Muslims. He wins. Twelve days later a Hindu editor from Pune shoots him.",
  "care": "This page speaks of a murder and of the mob attacks that followed it.",
- "headline": {
-  "left": "Killed because he stood in the way",
-  "right": "The crime of a few, laid on all Hindus"
- },
- "speakers": {
-  "left": "E. M. S. Namboodiripad, who wrote a book on Gandhi in 1958, the Communist Party’s thesis of March 1948 under B. T. Ranadive, Ram Manohar Lohia and Sitaram Yechury.",
-  "right": "Mookerjee and Golwalkar in their letters of 1948, Savarkar’s biographer Dhananjay Keer, Balraj Madhok, and H. V. Seshadri of the RSS."
- },
+ "story": [
+  {
+   "h": "A man stops eating",
+   "d": "13 January 1948",
+   "p": [
+    {
+     "t": "{mahatma-gandhi|Gandhi} was 78. Since September he had lived in Delhi and gone from camp to camp. But Muslims were still not safe there. Many mosques had been damaged or occupied, and in some of them idols had been put up. On 13 January he stopped eating. He would eat again, he said, when Muslims could live and move in the capital without fear.",
+     "s": [
+      "p-pyarelal"
+     ]
+    },
+    {
+     "t": "On 15 January the government gave way on another point too. It had held back 55 crore rupees, Pakistan’s share of the old common cash, because the two countries were fighting in {#2-kashmir-war|Kashmir}. Now it paid.",
+     "s": [
+      "p-pyarelal",
+      "w-gandhi-murder"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A glass of orange juice",
+   "d": "18 January 1948",
+   "p": [
+    {
+     "t": "Gandhi had named seven conditions. On the sixth day leaders of every community came to his bed and signed that they would protect the lives, the property and the faith of the Muslims. Men of the Hindu Mahasabha and the RSS were in the room as well. {abul-kalam-azad|Azad} handed him a glass of orange juice. He had won.",
+     "s": [
+      "p-pyarelal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A bomb and three shots",
+   "d": "20 and 30 January 1948",
+   "p": [
+    {
+     "t": "Not everybody in the city was glad. Two days later a bomb went off at his prayer meeting. One man was caught, a refugee named Madanlal Pahwa. The others got away. Years later a judge found that the men responsible for Gandhi’s safety had been careless.",
+     "s": [
+      "p-pyarelal",
+      "w-gandhi-murder",
+      "w-kapur"
+     ]
+    },
+    {
+     "t": "On 30 January he was late for his evening prayer and walked quickly through the garden of Birla House. Nathuram Godse, the editor of a newspaper in Pune, stepped out of the crowd, bent down before him and fired three shots. Godse was well known in the Hindu Mahasabha and had been in the RSS when he was young. “The light has gone out of our lives, and there is darkness everywhere,” said {jawaharlal-nehru|Nehru} on the radio that night.",
+     "s": [
+      "p-pyarelal",
+      "w-gandhi-murder",
+      "r-keer"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Anger, arrests and a trial",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Because the killer was a Brahmin, crowds in Maharashtra burned the houses of Brahmins. The police arrested more than 25,000 people. {#2-rss-ban|The RSS was banned}. {vinayak-damodar-savarkar|V. D. Savarkar} stood trial with seven others in the Red Fort. The court let him go and found the seven guilty, two of whom were freed on appeal. Godse and Narayan Apte were hanged in November 1949.",
+     "s": [
+      "p-patel6",
+      "r-keer",
+      "w-gandhi-murder"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -121,6 +182,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Killed because he stood in the way",
+  "right": "The crime of a few, laid on all Hindus"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad, who wrote a book on Gandhi in 1958, the Communist Party’s thesis of March 1948 under B. T. Ranadive, Ram Manohar Lohia and Sitaram Yechury.",
+  "right": "Mookerjee and Golwalkar in their letters of 1948, Savarkar’s biographer Dhananjay Keer, Balraj Madhok, and H. V. Seshadri of the RSS."
  },
  "agree": [
   {
@@ -392,19 +461,5 @@
   "b-t-ranadive",
   "ram-manohar-lohia",
   "sitaram-yechury"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "January 1948 – November 1949",
-   "p": [
-    {
-     "t": "At 78 Gandhi stops eating until Delhi is safe for Muslims. He wins. Twelve days later a Hindu editor from Pune shoots him.",
-     "s": [
-      "p-pyarelal"
-     ]
-    }
-   ]
-  }
  ]
 }

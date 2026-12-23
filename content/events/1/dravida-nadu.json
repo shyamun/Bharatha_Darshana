@@ -2,10 +2,10 @@
  "id": "dravida-nadu",
  "chapter": 1,
  "n": 2,
+ "state": "tamil-nadu",
  "when": "1944 – 1947",
  "start": "1944-08-27",
  "place": "Salem, Madras and Tiruchirappalli",
- "state": "tamil-nadu",
  "touches": [
   "andhra-pradesh",
   "karnataka",
@@ -36,14 +36,82 @@
  "title": "Periyar asks for a separate South",
  "oneLine": "A movement against caste, priests and Hindi says that the South should be a country of its own.",
  "care": "Words about caste and race still hurt. This page explains the argument without repeating the insults of that time.",
- "headline": {
-  "left": "A just anger, led into a blind alley",
-  "right": "A foreign idea with local leaders"
- },
- "speakers": {
-  "left": "P. Jeevanandham, who began as Periyar’s comrade and became a communist, E. M. S. Namboodiripad, and P. C. Joshi’s party.",
-  "right": "Golwalkar, head of the RSS, H. V. Seshadri, its later general secretary, and Savarkar. They saw one people and a foreign hand."
- },
+ "story": [
+  {
+   "h": "Hindi comes to school",
+   "d": "1937 to 1940",
+   "p": [
+    {
+     "t": "In 1937 the Congress won Madras, and Premier {c-rajagopalachari|C. Rajagopalachari} made Hindi a compulsory subject in schools. Protests broke out. Nearly 1,200 people were arrested, 73 of the prisoners were women, and two young men, Natarajan and Thalamuthu, died in custody. In February 1940 the order was withdrawn.",
+     "s": [
+      "w-hindi-tn"
+     ]
+    },
+    {
+     "t": "The protests made {e-v-ramasamy|E. V. Ramasamy} the strongest voice against the Congress in the South. People called him Periyar, which means the elder, the respected one. He came from a merchant family in Erode, had once been in the Congress himself and had left it in 1925. He fought caste, priests and superstition. Brahmins were about three in a hundred people in Madras, and they had long filled most of the posts open to Indians. Now Hindi came from the North.",
+     "s": [
+      "w-periyar",
+      "w-dk",
+      "w-justice",
+      "w-hindi-tn"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A map and a party",
+   "d": "1940 to 1944",
+   "p": [
+    {
+     "t": "In 1940 Periyar showed a map of a country called Dravida Nadu, the land where Tamil, Telugu, Kannada and Malayalam are spoken. In 1942 he asked {stafford-cripps|Cripps} for it. {muhammad-ali-jinnah|Jinnah}, who wanted Pakistan, sent him words of sympathy.",
+     "s": [
+      "w-dravida"
+     ]
+    },
+    {
+     "t": "In August 1944, at Salem, the old Justice Party became the Dravidar Kazhagam. Its members were to give up British titles and names that showed their caste. They wore black shirts. The new party did not stand in elections. A separate country was one of its main aims.",
+     "s": [
+      "w-dk",
+      "w-dravida",
+      "w-anna"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A day of joy or a day of mourning?",
+   "d": "July and August 1947",
+   "p": [
+    {
+     "t": "When the British got ready to leave, the movement held a day for Dravida Nadu on 1 July 1947. {mahatma-gandhi|Gandhi} said that he was against it. Jinnah now did nothing. Periyar called 15 August a day of mourning, because power went, he said, only from the British to the “Aryans”.",
+     "s": [
+      "w-dravida",
+      "w-periyar"
+     ]
+    },
+    {
+     "t": "His best speaker, {c-n-annadurai|C. N. Annadurai}, said openly that he was wrong: “This is a good day for Dravidians, not a day of mourning.”",
+     "s": [
+      "k-dravidian",
+      "w-anna"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A split",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "The quarrel grew. In 1949 Annadurai left and founded {#2-dmk-1949|the DMK}. The dream of a separate country found few friends outside the Tamil districts. In 1963 the DMK gave it up.",
+     "s": [
+      "w-anna",
+      "w-dravida"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -111,6 +179,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A just anger, led into a blind alley",
+  "right": "A foreign idea with local leaders"
+ },
+ "speakers": {
+  "left": "P. Jeevanandham, who began as Periyar’s comrade and became a communist, E. M. S. Namboodiripad, and P. C. Joshi’s party.",
+  "right": "Golwalkar, head of the RSS, H. V. Seshadri, its later general secretary, and Savarkar. They saw one people and a foreign hand."
  },
  "agree": [
   {
@@ -357,19 +433,5 @@
   "e-m-s-namboodiripad",
   "m-s-golwalkar",
   "h-v-seshadri"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1944 – 1947",
-   "p": [
-    {
-     "t": "A movement against caste, priests and Hindi says that the South should be a country of its own.",
-     "s": [
-      "w-hindi-tn"
-     ]
-    }
-   ]
-  }
  ]
 }

@@ -29,14 +29,72 @@
  ],
  "title": "Tebhaga, Telangana, Punnapra–Vayalar",
  "oneLine": "As leaders bargain in Delhi, peasants and workers led by communists rise in three corners of India.",
- "headline": {
-  "left": "The other freedom struggle, for land and bread",
-  "right": "Real grievances, used to build a party’s power"
- },
- "speakers": {
-  "left": "P. Sundarayya of Telangana, Bhowani Sen of Bengal and E. M. S. Namboodiripad of Kerala, whose Communist Party led all three risings, and Jyoti Basu.",
-  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, M. S. Golwalkar of the RSS, and historians close to this side."
- },
+ "story": [
+  {
+   "h": "Half the crop, and work without pay",
+   "d": "1946",
+   "p": [
+    {
+     "t": "While the leaders bargained in Delhi, poor farmers had a fight of their own. In Telangana, in the Nizam’s Hyderabad, a few great landlords, the deshmukhs, held most of the land. They lent money, collected the taxes and could make families work for nothing. This was called vetti. In Bengal, sharecroppers gave up half of the harvest to the owner of the land. In both places communists had begun to organise them.",
+     "s": [
+      "w-telangana",
+      "w-tebhaga"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Telangana: a death at Kadavendi",
+   "d": "July 1946",
+   "p": [
+    {
+     "t": "On 4 July 1946 Doddi Komarayya was killed at Kadavendi during a protest against a landlord. His death did not frighten people into silence. Village after village refused forced labour. The peasants’ union was called the Andhra Conference, and here the communists led it.",
+     "s": [
+      "w-telangana"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bengal: two parts for us",
+   "d": "Autumn and winter 1946–47",
+   "p": [
+    {
+     "t": "In September 1946 the Kisan Sabha, the peasant union of the communists, told Bengal’s sharecroppers to keep two-thirds of the crop and to store it in their own barns, not in the landlord’s. An official commission had already recommended that share. In places landlords fled from their villages. The first two dead were Samiruddin, a Muslim, and Shibram Majhi, a tribal farmer. The League ministry drew up a law, but it was never fully carried out. The police put the movement down.",
+     "s": [
+      "w-tebhaga"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Travancore: wooden spears",
+   "d": "October 1946",
+   "p": [
+    {
+     "t": "In the south the Dewan of Travancore, {c-p-ramaswami-iyer|C. P. Ramaswami Iyer}, planned a new constitution. He called it the “American model”: the Dewan, and not an elected leader, would hold the power, and Travancore would {#1-independent-travancore|stand alone}. The communists answered with a slogan: throw the American model into the Arabian Sea. The coir workers around Alleppey went on strike. At Punnapra they marched on a police camp and were met with gunfire. An officer and five of his men were killed too. On 27 October troops surrounded the camp at Vayalar. The people inside had spears cut from palm wood. Hundreds were shot dead.",
+     "s": [
+      "w-vayalar",
+      "l-vayalar",
+      "w-mani"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In 1950 West Bengal wrote the two-thirds share into law. In Telangana the fight turned into an {#2-telangana-villages|armed struggle} that went on until 1951, first against the Nizam and then against {#2-communist-revolt|free India}.",
+     "s": [
+      "w-tebhaga",
+      "w-telangana"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -111,6 +169,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The other freedom struggle, for land and bread",
+  "right": "Real grievances, used to build a party’s power"
+ },
+ "speakers": {
+  "left": "P. Sundarayya of Telangana, Bhowani Sen of Bengal and E. M. S. Namboodiripad of Kerala, whose Communist Party led all three risings, and Jyoti Basu.",
+  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, M. S. Golwalkar of the RSS, and historians close to this side."
  },
  "agree": [
   {
@@ -370,19 +436,5 @@
   "jyoti-basu",
   "k-m-munshi",
   "m-s-golwalkar"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1946 – 1947",
-   "p": [
-    {
-     "t": "As leaders bargain in Delhi, peasants and workers led by communists rise in three corners of India.",
-     "s": [
-      "w-telangana"
-     ]
-    }
-   ]
-  }
  ]
 }

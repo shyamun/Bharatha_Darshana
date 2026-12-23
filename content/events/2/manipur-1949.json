@@ -2,10 +2,10 @@
  "id": "manipur-1949",
  "chapter": 2,
  "n": 10,
+ "state": "manipur",
  "when": "1948 – 1951",
  "start": "1949-09-21",
  "place": "Imphal and Shillong",
- "state": "manipur",
  "touches": [
   "manipur",
   "meghalaya",
@@ -32,14 +32,72 @@
  "title": "Signed in Shillong",
  "oneLine": "In 1948 Manipur elects an assembly of its own. A year later its king signs the state over to India, far from home. The communist who might have stood in the way is in hiding.",
  "care": "This page touches wounds that are still open. It tells of 1948 to 1951 and does not judge the violence between communities in Manipur since 2023.",
- "headline": {
-  "left": "One man signed, and nobody asked the rest",
-  "right": "Manipur joined as one, with a promise in writing"
- },
- "speakers": {
-  "left": "Hijam Irabot, founder of the Communist Party in Manipur. Later: M. Nara and Pallab Sengupta of the CPI, and the scholar Malem Ningthouja.",
-  "right": "M. S. Golwalkar, head of the RSS. Later: Leishemba Sanajaoba, the king’s grandson, N. Biren Singh and Narendra Modi of the BJP, and Mohan Bhagwat."
- },
+ "story": [
+  {
+   "h": "A small kingdom votes",
+   "d": "1947 and 1948",
+   "p": [
+    {
+     "t": "Manipur is a green valley with hills all around. In August 1947 its king, {bodhchandra-singh|Bodhchandra Singh}, had joined India for defence, foreign affairs and communications only. For the rest Manipur had a constitution of its own. In summer 1948 it elected an assembly. The king’s party governed, together with the peasant party of {hijam-irabot|Hijam Irabot} and members from the hills.",
+     "s": [
+      "w-manipur",
+      "w-manipur-state",
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two clashes",
+   "d": "27 August and 21 September 1948",
+   "p": [
+    {
+     "t": "The Nagas in the hills did not want to be ruled from the valley. At Mao they paid no tax. Soldiers fired on a protest, and three people died.",
+     "s": [
+      "k-mao48",
+      "k-jneic"
+     ]
+    },
+    {
+     "t": "Irabot had married into the king’s family and had given up his post under the king to fight for the poor. Now he was a communist. On 21 September he called people together against a plan to join Manipur to its neighbours. On the way there was a clash, and a police officer was killed. Irabot’s groups were banned, and he went into hiding.",
+     "s": [
+      "w-irabot"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The king in Shillong",
+   "d": "September 1949",
+   "p": [
+    {
+     "t": "In September 1949 the king travelled to Shillong to meet the governor. He was given a paper: Manipur was to become a part of India for good. He asked to talk to his ministers first. Delhi did not recognise them, he was told. Manipuri writers say that armed men stood around his house. On 21 September he signed.",
+     "s": [
+      "p-mn-merger",
+      "w-manipur-state",
+      "k-jneic",
+      "k-redlands"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No assembly, and a long wait",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "On 15 October India took over. The assembly and the ministers were sent home, and an official from Delhi ruled. Irabot died in the hills of Burma in 1951. Manipur became a full state only in 1972. The question of how the paper came to be signed has never been laid to rest, and some still call it an annexation.",
+     "s": [
+      "w-manipur-state",
+      "p-menon",
+      "w-irabot",
+      "w-manipur",
+      "l-ningthouja"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -122,6 +180,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "One man signed, and nobody asked the rest",
+  "right": "Manipur joined as one, with a promise in writing"
+ },
+ "speakers": {
+  "left": "Hijam Irabot, founder of the Communist Party in Manipur. Later: M. Nara and Pallab Sengupta of the CPI, and the scholar Malem Ningthouja.",
+  "right": "M. S. Golwalkar, head of the RSS. Later: Leishemba Sanajaoba, the king’s grandson, N. Biren Singh and Narendra Modi of the BJP, and Mohan Bhagwat."
  },
  "agree": [
   {
@@ -395,20 +461,5 @@
   "m-s-golwalkar",
   "narendra-modi",
   "vallabhbhai-patel"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1948 – 1951",
-   "p": [
-    {
-     "t": "In 1948 Manipur elects an assembly of its own. A year later its king signs the state over to India, far from home. The communist who might have stood in the way is in hiding.",
-     "s": [
-      "w-manipur",
-      "w-manipur-state"
-     ]
-    }
-   ]
-  }
  ]
 }

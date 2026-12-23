@@ -46,14 +46,74 @@
  "title": "Partition and Independence",
  "oneLine": "Two countries are born at midnight. Between 12 and 20 million people lose their homes.",
  "care": "This page describes mass killing and violence against women. It names organisations and places, never a whole community, and it gives both sides of the new border the same space.",
- "headline": {
-  "left": "Freedom comes, and the poor pay for it",
-  "right": "Freedom comes, with the motherland cut"
- },
- "speakers": {
-  "left": "P. C. Joshi and Dhanwantri, communists who saw Punjab during the killing, E. M. S. Namboodiripad, and Sitaram Yechury of the CPI(M) today.",
-  "right": "Savarkar, who refused to celebrate, Golwalkar and Advani of the RSS, H. V. Seshadri, and Narendra Modi today."
- },
+ "story": [
+  {
+   "h": "A line drawn in five weeks",
+   "d": "July and August 1947",
+   "p": [
+    {
+     "t": "On 8 July 1947 a British lawyer, Cyril Radcliffe, arrived to draw the borders through Punjab and Bengal. He had never been to India before. He had about five weeks. The Congress and the League had each named two judges for every border, but these men could hardly bear to speak to each other. So Radcliffe decided almost alone. By 12 August the maps were ready, and they were kept secret. He refused his fee, took his papers home and burned them.",
+     "s": [
+      "w-radcliffe"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Midnight",
+   "d": "14 and 15 August 1947",
+   "p": [
+    {
+     "t": "On 14 August Pakistan was born, with {muhammad-ali-jinnah|Jinnah} as its first Governor-General. Towards midnight the Constituent Assembly met in Delhi. “At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom,” said {jawaharlal-nehru|Nehru}. {mahatma-gandhi|Gandhi} was not there. He was in Calcutta, keeping the peace between Hindus and Muslims.",
+     "s": [
+      "w-jinnah",
+      "w-tryst",
+      "p-assembly-1947",
+      "w-lohia"
+     ]
+    },
+    {
+     "t": "The border was made public only on 17 August. Millions of people learned two days after independence which country they were in.",
+     "s": [
+      "w-radcliffe"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The great flight",
+   "d": "August to November 1947",
+   "p": [
+    {
+     "t": "In Punjab, Hindus and Sikhs were driven out of the west and Muslims out of the east. They went on foot in long columns and by train, and armed bands attacked them on both sides of the line. A Boundary Force had been set up to keep the peace. It was disbanded on 1 September because it could not. By the end about 6.5 million Muslims had gone west across Punjab, and 4.7 million Hindus and Sikhs had come east.",
+     "s": [
+      "w-partition",
+      "p-dhanwantri",
+      "w-boundary-force"
+     ]
+    },
+    {
+     "t": "In September it reached Delhi. One historian counts 20,000 to 25,000 Muslims killed in the capital. Tens of thousands fled into the old fort, the Purana Qila. Refugees from Pakistan slept in schools, temples and barracks, and many moved into the empty houses.",
+     "s": [
+      "w-partition"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two countries",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Between 12 and 20 million people lost their homes. How many were killed, nobody counted. More than 80,000 women had been abducted, and the two governments searched for them for years. Some were sent “home” against their will. In Bengal {#2-bengal-homeless|the flight went on for years}. And one great question was still open: what would the {#2-joining-the-princes|princes} do?",
+     "s": [
+      "w-partition",
+      "w-women"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -143,6 +203,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Freedom comes, and the poor pay for it",
+  "right": "Freedom comes, with the motherland cut"
+ },
+ "speakers": {
+  "left": "P. C. Joshi and Dhanwantri, communists who saw Punjab during the killing, E. M. S. Namboodiripad, and Sitaram Yechury of the CPI(M) today.",
+  "right": "Savarkar, who refused to celebrate, Golwalkar and Advani of the RSS, H. V. Seshadri, and Narendra Modi today."
  },
  "agree": [
   {
@@ -444,19 +512,5 @@
   "l-k-advani",
   "narendra-modi",
   "jyoti-basu"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "August 1947",
-   "p": [
-    {
-     "t": "Two countries are born at midnight. Between 12 and 20 million people lose their homes.",
-     "s": [
-      "w-radcliffe"
-     ]
-    }
-   ]
-  }
  ]
 }

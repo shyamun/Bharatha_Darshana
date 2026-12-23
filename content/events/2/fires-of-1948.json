@@ -2,10 +2,10 @@
  "id": "fires-of-1948",
  "chapter": 2,
  "n": 7,
+ "state": "maharashtra",
  "when": "February 1948",
  "start": "1948-01-31",
  "place": "Satara, Sangli, Kolhapur, Pune",
- "state": "maharashtra",
  "touches": [
   "maharashtra"
  ],
@@ -34,14 +34,70 @@
  "title": "The burning houses",
  "oneLine": "The man who shot Gandhi was a Brahmin from Pune. In the days that follow, crowds go from village to village in western Maharashtra and set fire to the houses of Brahmins who had nothing to do with it.",
  "care": "This page is about killing and arson against people because of their caste.",
- "headline": {
-  "left": "An old anger found a spark",
-  "right": "A whole caste was punished"
- },
- "speakers": {
-  "left": "Keshavrao Jedhe and Shankarrao More, who founded the Peasants and Workers Party in 1948, and B. T. Ranadive’s Communist Party. For today: the writer Anand Teltumbde.",
-  "right": "Dhananjay Keer, the biographer of Savarkar. For today: Suyash on the website OpIndia and Ajay Date, who wrote a book about the fires."
- },
+ "story": [
+  {
+   "h": "The caste of the murderer",
+   "d": "30 January 1948",
+   "p": [
+    {
+     "t": "{#2-gandhis-last-fast|The man who shot Gandhi} was a Brahmin from Pune. In western Maharashtra Brahmins were few, but they had long been the officials, the teachers, the priests and the moneylenders. Other castes had fought their power for a hundred years. Now many people blamed all Brahmins for the murder.",
+     "s": [
+      "w-gandhi-murder",
+      "w-mh-brahmin",
+      "p-patel6"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "At the door",
+   "d": "31 January and 1 February 1948",
+   "p": [
+    {
+     "t": "The next day some 500 men stormed the house of {vinayak-damodar-savarkar|V. D. Savarkar} in Bombay. The police came in time. Then the crowd stoned his brother Narayanrao, who was badly hurt. In Bombay 15 people died on the first day, and in Pune 50.",
+     "s": [
+      "r-keer",
+      "w-mh-brahmin"
+     ]
+    },
+    {
+     "t": "On 1 February the Kolhatkar family in Satara was about to have lunch. A crowd stood at the door and politely asked the old grandfather to come out with everyone. Nobody would be hurt, they said. Then they smashed the furniture, broke up the family’s printing press and threw burning paper into the house. The neighbours, most of them not Brahmins, fetched water from the stream and put out the fire.",
+     "s": [
+      "p-kolhatkar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A thousand houses",
+   "d": "February 1948",
+   "p": [
+    {
+     "t": "It went on for weeks, in Satara, Sangli, Kolhapur, Belgaum and Nagpur. In the district of Satara alone about 1,000 houses burned in some 300 villages. Men of the Congress were in the crowds, in the name of a man who had lived for non-violence.",
+     "s": [
+      "w-mh-brahmin",
+      "w-chitpavan",
+      "r-opindia-1948",
+      "p-patel6"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Punish or forgive?",
+   "d": "May and June 1948",
+   "p": [
+    {
+     "t": "Hundreds were arrested. But in court nobody dared to speak, and the first three trials ended without a sentence. Premier B. G. Kher let many of the accused go if they confessed and helped to build up the houses again. {vallabhbhai-patel|Patel} was not convinced. Many Brahmin families moved to the towns in the years after.",
+     "s": [
+      "p-patel6",
+      "r-opindia-1948",
+      "w-mh-brahmin"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -118,6 +174,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "An old anger found a spark",
+  "right": "A whole caste was punished"
+ },
+ "speakers": {
+  "left": "Keshavrao Jedhe and Shankarrao More, who founded the Peasants and Workers Party in 1948, and B. T. Ranadive’s Communist Party. For today: the writer Anand Teltumbde.",
+  "right": "Dhananjay Keer, the biographer of Savarkar. For today: Suyash on the website OpIndia and Ajay Date, who wrote a book about the fires."
  },
  "agree": [
   {
@@ -355,19 +419,5 @@
   "b-t-ranadive",
   "vallabhbhai-patel",
   "mahatma-gandhi"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "February 1948",
-   "p": [
-    {
-     "t": "The man who shot Gandhi was a Brahmin from Pune. In the days that follow, crowds go from village to village in western Maharashtra and set fire to the houses of Brahmins who had nothing to do with it.",
-     "s": [
-      "r-keer"
-     ]
-    }
-   ]
-  }
  ]
 }

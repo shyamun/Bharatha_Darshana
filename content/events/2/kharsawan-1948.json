@@ -2,10 +2,10 @@
  "id": "kharsawan-1948",
  "chapter": 2,
  "n": 8,
+ "state": "jharkhand",
  "when": "1 January 1948",
  "start": "1948-01-01",
  "place": "Kharsawan",
- "state": "jharkhand",
  "touches": [
   "jharkhand",
   "odisha",
@@ -36,14 +36,67 @@
  "title": "New Year’s Day at Kharsawan",
  "oneLine": "On the first day of 1948 Orissa takes over the little kingdom of Kharsawan. Thousands of Adivasis come to the market to say no. The police shoot into the crowd.",
  "care": "This page is about the killing of a crowd by the police.",
- "headline": {
-  "left": "Nobody had asked the people of the land",
-  "right": "Congress fired, and others pulled the strings"
- },
- "speakers": {
-  "left": "B. T. Ranadive’s Communist Party in 1948 and 1949, and A. K. Roy, who helped to found the Jharkhand Mukti Morcha. For today: Brinda Karat of the CPI(M).",
-  "right": "M. S. Golwalkar and H. V. Seshadri of the RSS. For today: Arjun Munda, Champai Soren and Pratul Shah Deo of the BJP, and the weekly Organiser."
- },
+ "story": [
+  {
+   "h": "Sign now, ask later",
+   "d": "December 1947",
+   "p": [
+    {
+     "t": "Kharsawan was a small kingdom in what is now Jharkhand, and most of its people were Adivasis. In December 1947 {vallabhbhai-patel|Patel} called the rulers of the {#2-joining-the-princes|small states of Orissa} to Cuttack. The Rajah of Kharsawan said that his Adivasis would rather belong to Bihar. {v-p-menon|V. P. Menon} told him to sign first. The people could be asked later.",
+     "s": [
+      "p-menon",
+      "w-kharsawan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Market day",
+   "d": "1 January 1948",
+   "p": [
+    {
+     "t": "On New Year’s Day Orissa took over. It was also the day of the weekly market. Some 50,000 people came, many of them on foot from far away. They wanted to hear {jaipal-singh-munda|Jaipal Singh Munda}, the captain of India’s hockey team at the Olympic Games of 1928 and now the leader of the Adivasis. But he did not come. The crowd turned towards the palace. Then the military police of Orissa opened fire.",
+     "s": [
+      "w-kharsawan",
+      "k-khars-ians",
+      "p-menon",
+      "w-jaipal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How many?",
+   "d": "January 1948",
+   "p": [
+    {
+     "t": "The government said that 35 people had died. Others spoke of hundreds, and a book of the year 2000 names 2,000. Jaipal Singh spoke of bodies lying across the market and of wounded people who cried for water. There was an inquiry, but its report was never made public. Nobody was punished.",
+     "s": [
+      "w-kharsawan",
+      "k-khars-ians",
+      "k-khars-civils"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The road to Jharkhand",
+   "d": "1948 to 2000",
+   "p": [
+    {
+     "t": "In May 1948 the government gave Kharsawan and its neighbour Seraikela to Bihar after all. In 1949 Jaipal Singh’s movement became the Jharkhand Party. It won 32 seats in Bihar in 1952, more than any other party but the Congress. Only in the year 2000 did Jharkhand become a state. On every first of January large numbers of people come to the Martyrs’ Memorial at Kharsawan.",
+     "s": [
+      "p-menon",
+      "w-jh-party",
+      "w-jaipal",
+      "w-jkp",
+      "w-jharkhand",
+      "k-khars-ians"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -95,20 +148,22 @@
   ],
   "numbers": [
    {
-    "k": "Dead, by the count of Orissa",
-    "v": "35",
-    "note": "The report of the inquiry was never made public",
+    "k": "How many died",
+    "v": "35 or 2,000?",
+    "note": "35 is the count of Orissa. 2,000 stands in a book of 2000 by P. K. Deo, which we know only from others who quote it",
     "s": [
      "w-kharsawan",
-     "k-khars-ians"
+     "k-khars-ians",
+     "k-khars-civils"
     ]
    },
    {
-    "k": "Dead, by a book of 2000",
-    "v": "2,000",
-    "note": "By P. K. Deo. We know the number only from others who quote him",
+    "k": "People at the market",
+    "v": "50,000",
+    "note": "An estimate. Most of them were Adivasis",
     "s": [
-     "k-khars-civils"
+     "w-kharsawan",
+     "k-khars-ians"
     ]
    },
    {
@@ -121,6 +176,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Nobody had asked the people of the land",
+  "right": "Congress fired, and others pulled the strings"
+ },
+ "speakers": {
+  "left": "B. T. Ranadive’s Communist Party in 1948 and 1949, and A. K. Roy, who helped to found the Jharkhand Mukti Morcha. For today: Brinda Karat of the CPI(M).",
+  "right": "M. S. Golwalkar and H. V. Seshadri of the RSS. For today: Arjun Munda, Champai Soren and Pratul Shah Deo of the BJP, and the weekly Organiser."
  },
  "agree": [
   {
@@ -373,19 +436,5 @@
   "vallabhbhai-patel",
   "v-p-menon",
   "harekrushna-mahatab"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "1 January 1948",
-   "p": [
-    {
-     "t": "On the first day of 1948 Orissa takes over the little kingdom of Kharsawan. Thousands of Adivasis come to the market to say no. The police shoot into the crowd.",
-     "s": [
-      "p-menon"
-     ]
-    }
-   ]
-  }
  ]
 }

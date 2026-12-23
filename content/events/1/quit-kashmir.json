@@ -2,10 +2,10 @@
  "id": "quit-kashmir",
  "chapter": 1,
  "n": 4,
+ "state": "jammu-and-kashmir",
  "when": "May 1946 – September 1947",
  "start": "1946-05-20",
  "place": "Srinagar",
- "state": "jammu-and-kashmir",
  "touches": [
   "ladakh"
  ],
@@ -29,14 +29,70 @@
  "title": "Quit Kashmir",
  "oneLine": "Sheikh Abdullah tells the maharaja to go, and lands in prison. Every party in India has to say where it stands.",
  "care": "People still die over Kashmir. This page keeps to what was said and done in 1946 and 1947, and marks what is disputed.",
- "headline": {
-  "left": "A people against a throne",
-  "right": "One Hindu ruler is singled out"
- },
- "speakers": {
-  "left": "E. M. S. Namboodiripad and the programme “New Kashmir”, which communists helped to write. They saw the boldest movement in any princely state.",
-  "right": "Savarkar, and Balraj Madhok, who organised for the RSS in Jammu and Srinagar in those years and wrote a book about them."
- },
+ "story": [
+  {
+   "h": "A country that was sold",
+   "d": "1846 to 1939",
+   "p": [
+    {
+     "t": "In 1846 the British sold Kashmir to Gulab Singh of Jammu for 75 lakh rupees. A hundred years later his family still ruled. The maharaja, {hari-singh|Hari Singh}, was a Hindu, and most of his people were Muslims. In 1931 great protests shook the state. One of the first to be arrested was {sheikh-abdullah|Sheikh Abdullah}, a young man who had just come back from Aligarh with a degree in chemistry. He became the leader. In 1939 he opened his Muslim Conference to every religion and called it the National Conference.",
+     "s": [
+      "k-abdullah",
+      "w-hari",
+      "w-abdullah"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "New Kashmir",
+   "d": "1944",
+   "p": [
+    {
+     "t": "In 1944 his party handed the maharaja a plan with the name “New Kashmir”. It asked for an elected government, schooling for everyone and equal rights for women. The maharaja could stay, but without real power. Friends on the Left had helped to write it.",
+     "s": [
+      "w-naya",
+      "w-abdullah"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Quit Kashmir”",
+   "d": "May 1946",
+   "p": [
+    {
+     "t": "While the {#1-cabinet-mission|Cabinet Mission} was in India, Abdullah went one step further. The sale of 1846 had never been just, he said, and the ruling family must go. The prime minister, Ram Chandra Kak, declared martial law. Abdullah was arrested on 20 May, and nearly 300 workers of his party after him. Troops fired on a crowd.",
+     "s": [
+      "w-kak",
+      "k-bazaz",
+      "k-abdullah"
+     ]
+    },
+    {
+     "t": "Not everybody was on his side. The Muslim Conference said that the campaign served the Congress, and {muhammad-ali-jinnah|Jinnah} said that the Muslims of Kashmir did not want it. {jawaharlal-nehru|Nehru} set out to defend his friend in court. At the bridge of Kohala the maharaja’s men stopped him.",
+     "s": [
+      "k-bazaz",
+      "w-kak"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Free, four weeks before the war",
+   "d": "September 1947",
+   "p": [
+    {
+     "t": "Abdullah was sentenced to three years in prison. In August 1947 the British left, and Hari Singh joined neither India nor Pakistan. On 29 September he let Abdullah go, after sixteen months. Within four weeks armed raiders came over the border from Pakistan. What happened then is told in {#2-kashmir-war|Chapter 2}.",
+     "s": [
+      "w-abdullah",
+      "w-kak",
+      "w-war47"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -112,6 +168,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A people against a throne",
+  "right": "One Hindu ruler is singled out"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad and the programme “New Kashmir”, which communists helped to write. They saw the boldest movement in any princely state.",
+  "right": "Savarkar, and Balraj Madhok, who organised for the RSS in Jammu and Srinagar in those years and wrote a book about them."
  },
  "agree": [
   {
@@ -346,20 +410,5 @@
   "e-m-s-namboodiripad",
   "vinayak-damodar-savarkar",
   "muhammad-ali-jinnah"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "May 1946 – September 1947",
-   "p": [
-    {
-     "t": "Sheikh Abdullah tells the maharaja to go, and lands in prison. Every party in India has to say where it stands.",
-     "s": [
-      "k-abdullah",
-      "w-hari"
-     ]
-    }
-   ]
-  }
  ]
 }

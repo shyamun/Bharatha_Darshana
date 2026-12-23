@@ -17,14 +17,73 @@
  ],
  "title": "The book that both ends attacked",
  "oneLine": "India gives itself a Constitution and a vote for every adult. The communists call it a fraud. The weekly of the RSS finds nothing Indian in it. Today both sides swear by it.",
- "headline": {
-  "left": "A vote for all, but bread is only a wish",
-  "right": "A borrowed coat for an old nation"
- },
- "speakers": {
-  "left": "Jayaprakash Narayan of the Socialist Party, the manifesto of the Communist Party and the economist K. T. Shah. For today: the CPI(M).",
-  "right": "M. S. Golwalkar, V. D. Savarkar, K. M. Munshi, who helped to draft the text, and the weekly Organiser. For today: Dattatreya Hosabale of the RSS and Narendra Modi."
- },
+ "story": [
+  {
+   "h": "A house that writes a law for everyone",
+   "d": "December 1946 to November 1948",
+   "p": [
+    {
+     "t": "The Constituent Assembly had met since December 1946. The {#1-elections-1945-46|provincial assemblies} had chosen its members, so only a part of the people had had a say. It was meant for an undivided India, but the Muslim League stayed away, and then came Partition. {b-r-ambedkar|B. R. Ambedkar}, the law minister, led the committee that wrote the draft. B. N. Rau, a judge, had made the first version.",
+     "s": [
+      "w-assembly",
+      "w-1946",
+      "p-ambedkar13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A year of debate",
+   "d": "November 1948 to November 1949",
+   "p": [
+    {
+     "t": "On 4 November 1948 Ambedkar laid the draft on the table. The members asked for 7,635 changes and dealt with 2,473 of them. They fought over language, over property, over the rights of minorities and of the states. K. T. Shah wanted the word “secular” and the word “socialist” in the text. Ambedkar was against it, and the Assembly said no. These two words came in only in 1976.",
+     "s": [
+      "p-cad",
+      "w-constitution",
+      "w-preamble"
+     ]
+    },
+    {
+     "t": "In his last speech Ambedkar gave a warning. “We are going to enter into a life of contradictions,” he said. “In politics we will have equality and in social and economic life we will have inequality.”",
+     "s": [
+      "p-ambedkar13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Every adult, one vote",
+   "d": "26 November 1949",
+   "p": [
+    {
+     "t": "On 26 November 1949 the Assembly accepted the text. Every adult would have a vote, women and men, rich and poor, with or without schooling. Untouchability was forbidden. Seats were kept for Dalits and Adivasis. Everyone got basic rights that a court could defend.",
+     "s": [
+      "w-constitution",
+      "p-cad",
+      "w-ambedkar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A republic, and two angry voices",
+   "d": "26 January 1950",
+   "p": [
+    {
+     "t": "On 24 January {rajendra-prasad|Rajendra Prasad} was elected the first President. Nobody stood against him. Two days later India became a republic. Not everybody cheered. The communists called for strikes against a “slave Constitution”. The weekly Organiser, close to the RSS, wrote that there was nothing Indian in it. Among the first to test the new rights in court was a communist in prison, {a-k-gopalan|A. K. Gopalan}. Today every party swears by this book.",
+     "s": [
+      "w-pres1950",
+      "p-cad",
+      "w-constitution",
+      "p-cpi-const",
+      "k-org-1949",
+      "w-gopalan"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -108,6 +167,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A vote for all, but bread is only a wish",
+  "right": "A borrowed coat for an old nation"
+ },
+ "speakers": {
+  "left": "Jayaprakash Narayan of the Socialist Party, the manifesto of the Communist Party and the economist K. T. Shah. For today: the CPI(M).",
+  "right": "M. S. Golwalkar, V. D. Savarkar, K. M. Munshi, who helped to draft the text, and the weekly Organiser. For today: Dattatreya Hosabale of the RSS and Narendra Modi."
  },
  "agree": [
   {
@@ -384,20 +451,5 @@
   "jawaharlal-nehru",
   "vallabhbhai-patel",
   "a-k-gopalan"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "d": "November 1948 – January 1950",
-   "p": [
-    {
-     "t": "India gives itself a Constitution and a vote for every adult. The communists call it a fraud. The weekly of the RSS finds nothing Indian in it. Today both sides swear by it.",
-     "s": [
-      "p-cad",
-      "p-ambedkar13"
-     ]
-    }
-   ]
-  }
  ]
 }
