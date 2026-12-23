@@ -46,14 +46,140 @@
  ],
  "title": "The Dalai Lama comes to India",
  "oneLine": "The young ruler of Tibet flees over the mountains from the Chinese army. India takes him in, but will not fight for his country. The communists defend Peking. The Jana Sangh asks for Tibet’s freedom, and so do the socialists.",
- "headline": {
-  "left": "Landlords’ revolt or nation’s revolt?",
-  "right": "We were faithless to Tibet"
- },
- "speakers": {
-  "left": "Rahul Sankrityayan and the leaders of the Communist Party, the socialists Jayaprakash Narayan and Ram Manohar Lohia, and Prakash Karat of the CPI(M).",
-  "right": "Atal Bihari Vajpayee and Deendayal Upadhyaya of the Jana Sangh, M. S. Golwalkar and Indresh Kumar of the RSS, and C. Rajagopalachari."
- },
+ "story": [
+  {
+   "h": "An army on the roof of the world",
+   "d": "October 1950",
+   "p": [
+    {
+     "t": "For almost forty years Tibet had ruled itself, though no country had recognised it as a state. In October 1950 the army of communist China marched in. {vallabhbhai-patel|Vallabhbhai Patel} warned {jawaharlal-nehru|Nehru} in a long letter: China now stood “almost up to our gates”. Nehru protested in Peking, but at the United Nations India asked for delay. The next year Tibet had to accept China as its overlord. In return it was promised its own government.",
+     "s": [
+      "w-tibsov",
+      "p-patel-tibet",
+      "n-bc-1950-11-01",
+      "p-ls-1959-09-04",
+      "p-dl-tezpur"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five principles",
+   "d": "29 April 1954",
+   "p": [
+    {
+     "t": "Nehru wanted the two largest nations of Asia to be friends. In 1954 India and China signed a treaty on trade with Tibet, and in it India called Tibet a region of China. The treaty began with five principles, among them not to attack and not to interfere. Crowds shouted “Hindi-Chini bhai-bhai”, Indians and Chinese are brothers. {b-r-ambedkar|B. R. Ambedkar} did not believe in it. “There is no room for Panchsheel in politics”, he said.",
+     "s": [
+      "w-panch",
+      "w-sinowar",
+      "p-ls-1959-05-08",
+      "p-ambedkar15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The flight",
+   "d": "March 1959",
+   "p": [
+    {
+     "t": "In the east of Tibet men had been fighting the Chinese since 1956. In March 1959 the {dalai-lama|Dalai Lama}, twenty-three years old, was to watch a dance in the camp of the Chinese army. The people of Lhasa feared a trap. Thousands of them stood around his palace and did not let him go. On 17 March two or three shells fell into a pond nearby. In the night he left the city in secret. Three days later Chinese guns fired on the palace, and there was fighting in the streets.",
+     "s": [
+      "w-tib59",
+      "p-dl-tezpur",
+      "w-dalai"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Let us face facts”",
+   "d": "April to September 1959",
+   "p": [
+    {
+     "t": "At the end of March he reached India near Tawang. Nehru gave him shelter and visited him in Mussoorie. The Dalai Lama hoped for freedom. “Let us face facts”, said Nehru. “Can India start a world war?” The country argued. The communists said that landlords had made the rising. {jayaprakash-narayan|Jayaprakash Narayan} called China’s rule “a new imperialism”. {atal-bihari-vajpayee|Atal Bihari Vajpayee} asked the Lok Sabha to go to the United Nations, but the House followed Nehru and refused.",
+     "s": [
+      "w-dalai",
+      "p-mussoorie",
+      "p-cpi-vol8",
+      "l-jp-tibet",
+      "p-ls-1959-08-21",
+      "p-ls-1959-09-04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Little Lhasa",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "About 80,000 Tibetans came after him. Since 1960 his government in exile has sat in Dharamshala, which people call “Little Lhasa”. In 1989 he received the Nobel Peace Prize. The friendship with China did not last. In August 1959 shots were fired on the border, and in the year in which the treaty ran out, {#3-china-war|the war came}. In 2003 Vajpayee, now Prime Minister, signed that Tibet is part of China.",
+     "s": [
+      "w-dalai",
+      "w-longju",
+      "w-panch",
+      "k-decl03"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-bc-1950-11-01"
+   ],
+   "from": "New Delhi, October 31",
+   "h": "Peking Tells Delhi: Hands Off Lhasa",
+   "sub": "Tibet Is Integral Part Of China",
+   "t": [
+    "China’s reply to India’s note on the invasion of Tibet has been received in Delhi, it was officially stated here today. While the exact terms of China’s reply are not known, the PTI staff correspondent in Peking reliably learnt that the Chinese Government had reiterated its stand that Tibet is an integral part of China, and any foreign inquiry or intervention regarding the Chinese action in Tibet was absolutely unwarranted."
+   ]
+  },
+  {
+   "at": 1,
+   "s": [
+    "n-bc-1950-12-08"
+   ],
+   "from": "New Delhi, Dec. 7",
+   "h": "Nehru Deplores Lack Of Realism",
+   "sub": "Future Of Tibet – People Must Decide",
+   "t": [
+    "“… it is ultimately the wishes of the people of Tibet that should prevail, not any legal or constitutional argument. … it is a right and proper thing to say – and I see no difficulty in saying it to the Chinese Government – ‘whether you have suzerainty or sovereignty over Tibet, surely, according to the principles you proclaim and I proclaim, the last voice in regard to Tibet should be the voice of the people of Tibet’.” (cheers)"
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-ew-1959-03-28"
+   ],
+   "from": "Leading article",
+   "h": "Revolt Of The Khampas",
+   "t": [
+    "The difficulty of discussing the situation that is said to have arisen in Tibet is that there are far too many gaps in our knowledge of the events there at the present time. There is, of course, a good deal of rumour. … Is the Dalai Lama safe? Is he in prison? If he is, why? On none of these crucial points is any dependable information available."
+   ],
+   "note": {
+    "t": "When this was printed he was already on his way to India.",
+    "s": [
+     "p-dl-tezpur",
+     "w-dalai"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-ew-1959-04-18"
+   ],
+   "from": "Leading article",
+   "h": "Tibet, China And India",
+   "t": [
+    "After all, what is it that they [Nehru’s critics] expect India to do? Do they seriously expect Nehru to send the Indian armed forces to Lhasa and force the Chinese back? … The fact is that Nehru’s attitude has been precisely right. … We have hospitably and respectfully received the Dalai Lama in our midst – that is our gesture of friendship and sympathy for the rebel Tibetans."
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -116,7 +242,7 @@
   "numbers": [
    {
     "k": "Tibetans who followed him",
-    "v": "about 80,000",
+    "v": "About 80,000",
     "note": "They were settled in India, with schools of their own",
     "s": [
      "w-dalai"
@@ -139,6 +265,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Landlords’ revolt or nation’s revolt?",
+  "right": "We were faithless to Tibet"
+ },
+ "speakers": {
+  "left": "Rahul Sankrityayan and the leaders of the Communist Party, the socialists Jayaprakash Narayan and Ram Manohar Lohia, and Prakash Karat of the CPI(M).",
+  "right": "Atal Bihari Vajpayee and Deendayal Upadhyaya of the Jana Sangh, M. S. Golwalkar and Indresh Kumar of the RSS, and C. Rajagopalachari."
  },
  "agree": [
   {
