@@ -1,0 +1,361 @@
+{
+ "id": "kashmir-land",
+ "chapter": 2,
+ "n": 1,
+ "when": "1948 – 1950",
+ "start": "1949-10-17",
+ "place": "Srinagar and Jammu",
+ "state": "jammu-and-kashmir",
+ "touches": [
+  "jammu-and-kashmir",
+  "ladakh"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Jammu",
+   "lon": 74.86,
+   "lat": 32.73
+  }
+ ],
+ "title": "Land without a price",
+ "oneLine": "Sheikh Abdullah’s government takes land from those who own much and pays them nothing for it. The villages of Kashmir cheer. In Jammu the crowds march against him.",
+ "headline": {
+  "left": "The boldest land law in India",
+  "right": "One man’s rule, and Jammu had to pay"
+ },
+ "speakers": {
+  "left": "Krishan Dev Sethi, a communist from Mirpur who sat in the state’s assembly. For today: the CPI(M) and M. Y. Tarigami, its member of the assembly for Kulgam.",
+  "right": "Balraj Madhok, who helped to found the Praja Parishad in Jammu. For today: Amit Shah and Ranbir Singh Pathania of the BJP."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "April 1948",
+    "t": "The new government of Sheikh Abdullah ends the jagirs, the estates of 396 great lords.",
+    "s": [
+     "k-jk-land",
+     "k-abdullah"
+    ]
+   },
+   {
+    "d": "Early 1949",
+    "t": "In Jammu the Praja Parishad protests against Abdullah’s rule. Its leader Prem Nath Dogra and as many as 294 members are arrested.",
+    "s": [
+     "w-praja",
+     "r-madhok-divided"
+    ]
+   },
+   {
+    "d": "9 June 1949",
+    "t": "Maharaja Hari Singh, who has left the state for good, names his son Karan Singh as regent. The prince is 18.",
+    "s": [
+     "w-hari"
+    ]
+   },
+   {
+    "d": "17 October 1949",
+    "t": "The Assembly in Delhi adopts a special article for Kashmir, number 306A, later known as Article 370.",
+    "s": [
+     "p-cad",
+     "w-370"
+    ]
+   },
+   {
+    "d": "13 July 1950",
+    "t": "Abdullah announces that land above a limit will go to those who till it.",
+    "s": [
+     "k-jk-land"
+    ]
+   },
+   {
+    "d": "17 October 1950",
+    "t": "The Big Landed Estates Abolition Act becomes law. The owners are paid nothing.",
+    "s": [
+     "k-jk-land",
+     "k-bazaz"
+    ]
+   },
+   {
+    "d": "1951",
+    "t": "The state elects an assembly of its own. After many of its candidates are refused, the Praja Parishad stays away, and Abdullah’s party wins every seat in Jammu.",
+    "s": [
+     "w-praja",
+     "r-madhok-spm"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "The most farm land one person could keep",
+    "v": "182 kanals",
+    "note": "About 23 acres. Orchards were not counted",
+    "s": [
+     "k-bazaz",
+     "k-jk-land"
+    ]
+   },
+   {
+    "k": "Land given to those who tilled it",
+    "v": "230,000 acres",
+    "note": "By the government’s own count in the late 1950s",
+    "s": [
+     "k-jk-land"
+    ]
+   },
+   {
+    "k": "Subjects left to Delhi in 1947",
+    "v": "3",
+    "note": "Defence, foreign affairs and communications",
+    "s": [
+     "w-370"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "The owners got nothing for their land. The Left praises it and the Right attacks it, and nobody denies it.",
+   "s": [
+    "l-sethi",
+    "r-madhok-divided",
+    "r-pathania"
+   ]
+  },
+  {
+   "t": "The article for Kashmir stood in the Constitution under the word “temporary”. What that word meant is the quarrel.",
+   "s": [
+    "w-370",
+    "p-cad"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the land law just?",
+   "left": {
+    "by": [
+     {
+      "n": "Krishan Dev Sethi, communist",
+      "w": "2006"
+     },
+     {
+      "n": "M. Y. Tarigami, CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, and no other state had dared as much. Some nine thousand landlords owned the best fields, and three hundred thousand peasants had none. Krishan Dev Sethi had grown up among them in Mirpur. They were at the mercy of landlords, moneylenders and the maharaja’s officials, who made them work without pay. Now the field was theirs, for nothing. “It was the leftist element” in Abdullah’s party, he said, that got the law passed. A communist, B. P. L. Bedi, had helped to write its programme. In 2025 M. Y. Tarigami of the CPI(M) still praised Abdullah for bringing “a dignified living even for the poorest of the poor”.",
+    "s": [
+     "l-sethi",
+     "k-jk-land",
+     "k-bedi",
+     "l-tarigami"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1949"
+     },
+     {
+      "n": "Ranbir Singh Pathania, BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "It was robbery by law. The new rules “amount to despoilation of the landlords”, wrote Balraj Madhok in 1949, without any payment at all. Elsewhere in India an owner had a right to something. Many of those hit in the valley were Kashmiri Pandits with a few fields to live on, and they began to leave in hundreds. The aims might be good, he said, but the “haste and high-handedness” were not. Nor was it the same law for all: orchards, the wealth of the valley, were spared. Ranbir Singh Pathania of the BJP said in 2025 that the reform was “primarily designed to weaken the Dogra landholding class”.",
+    "s": [
+     "r-madhok-divided",
+     "r-pathania",
+     "k-jk-land"
+    ]
+   }
+  },
+  {
+   "q": "Why did Jammu march against Abdullah?",
+   "left": {
+    "by": [
+     {
+      "n": "Krishan Dev Sethi, communist",
+      "w": "2006"
+     },
+     {
+      "p": "sheikh-abdullah",
+      "w": "1993"
+     }
+    ],
+    "t": "Because the old masters could not bear to lose. “We faced strong resistance from landlords, feudalists and moneylenders,” Sethi recalled. “They were scared of losing power.” The Praja Parishad grew out of the RSS in Jammu, and Sheikh Abdullah writes that the maharaja’s circle gave it money. And Jammu was no peaceful place. Many thousands of Muslims had been murdered there in 1947. Sethi and his friends tried to make the few who were left feel safe. For that he was called an agent of Pakistan and arrested. This side sees no rising of the people, but the old order with a new flag in its hand.",
+    "s": [
+     "l-sethi2",
+     "l-sethi",
+     "k-abdullah",
+     "w-praja",
+     "w-jammu47"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1949"
+     }
+    ],
+    "t": "Because it was treated like a beaten country. The rule of the maharaja, wrote Balraj Madhok, had only been exchanged for “the dictatorship of Sheikh Abdullah”. A Dogra district was cut in two. Known communists sat in high offices. When Prem Nath Dogra, a man of 64 and the best-loved leader of Jammu, told visitors from the Assembly in Delhi about it, he was put in jail without a trial. Then the crowds came out, women too, and were met with sticks. What did they want? No kingdom of their own. They wanted to belong to India, as Punjab or Bombay did.",
+    "s": [
+     "r-madhok-divided",
+     "r-madhok-spm",
+     "w-praja",
+     "w-dogra"
+    ]
+   }
+  },
+  {
+   "q": "Article 370: a bridge or a wall?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "A bridge, and it was built on a promise. The people of Kashmir joined India “in the face of invaders from Pakistan”, says the CPI(M), and a “solemn commitment” was made to them in return: in all but a few matters they would govern themselves. India holds together by making room for differences. And it was this freedom that let Abdullah give land to the poor without paying the rich, as Delhi’s Constitution then required. In August 2019 the article was emptied within two days, with thousands of soldiers in the streets and Kashmir’s leaders locked up. The party called it “the biggest attack on national unity”.",
+    "s": [
+     "l-cpim-370",
+     "k-jk-more",
+     "w-370"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1949"
+     },
+     {
+      "n": "Amit Shah",
+      "w": "2019"
+     }
+    ],
+    "t": "A wall. The minister who moved it told the Assembly that Kashmir was “not yet ripe” for what all other states had accepted, and that he hoped it soon would be. It was to be temporary, and it stood for seventy years. Balraj Madhok saw the trap at once: Abdullah wanted “all the advantages of accession without its responsibilities”. The article “has prevented J&K to merge with India”, Amit Shah told Parliament in 2019. Refugees of 1947 never got full rights in the state, he said, and a few people at the top kept the young poor. In 2023 the Supreme Court upheld its end, with all five judges.",
+    "s": [
+     "p-cad",
+     "r-madhok-divided",
+     "r-shah-370",
+     "w-370"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Krishan Dev Sethi",
+    "role": "Communist, member of the state’s assembly in the 1950s",
+    "when": "2006",
+    "text": "Another major development was the radical land reforms that Sheikh Abdullah’s government undertook, abolishing landlordism and providing land to the tillers and tenants. This was unprecedented in the whole of India.",
+    "s": [
+     "l-sethi"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "balraj-madhok",
+    "who": "Balraj Madhok",
+    "role": "A founder of the Praja Parishad",
+    "when": "1949",
+    "text": "He wants to enjoy all the advantages of accession without its responsibilities.",
+    "s": [
+     "r-madhok-divided"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Who really got the land?",
+    "a": "The scholar Daniel Thorner visited the villages in 1953. The law had helped those who were already better off, he wrote, and “done the least for the petty tenants and landless labourers”. Officials took bribes, and landlords chose the best fields to keep.",
+    "s": [
+     "k-jk-land"
+    ]
+   },
+   {
+    "q": "Where was the other party?",
+    "a": "Prem Nath Bazaz wrote in 1954 that more than ten thousand people of different parties had been jailed in the valley alone since 1947. The assembly of 1951 had no opposition. Krishan Dev Sethi was one of its members.",
+    "s": [
+     "k-bazaz",
+     "w-praja",
+     "w-sethi"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "What did Mookerjee himself offer?",
+    "a": "He sat in Nehru’s cabinet when the article was adopted. In January 1953 he wrote that he would “readily agree to treat the valley with Sheikh Abdullah as the head in any special manner”, if only Jammu and Ladakh were joined fully to India.",
+    "s": [
+     "k-gatade"
+    ]
+   },
+   {
+    "q": "And how had the owners come by the land?",
+    "a": "When the British sold Kashmir to the maharaja’s family in 1846, says Abdullah, all its fields became the ruler’s own property. Peasants walked to the plains each winter so as not to starve. Madhok’s book has pity for the landlords and little for these.",
+    "s": [
+     "k-abdullah",
+     "r-madhok-divided"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Hasrat Mohani, poet and member of the Assembly in Delhi",
+   "t": "“Why this discrimination, please?” he asked on 17 October 1949, when Kashmir alone was given its own rule. The minister answered that it was “due to the special conditions of Kashmir”.",
+   "s": [
+    "p-cad"
+   ]
+  },
+  {
+   "who": "Prem Nath Bazaz, a Kashmiri Pandit who opposed Abdullah",
+   "t": "He had asked for land for the tillers as early as 1940. This law, he wrote, was made “with the political purpose of playing to the gallery”, to win votes before a plebiscite.",
+   "s": [
+    "k-bazaz"
+   ]
+  },
+  {
+   "who": "The monasteries of Ladakh",
+   "t": "The reform was not brought to Ladakh, where Buddhist monasteries held much of the land. The government did not want to anger the lamas.",
+   "s": [
+    "k-jk-land"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much did the law change?",
+   "t": "By the official count 9,000 owners lost 450,000 acres. Critics of the time said that many had hidden their land by dividing it within the family or by planting fruit trees.",
+   "s": [
+    "k-jk-land"
+   ]
+  },
+  {
+   "q": "Could Delhi end the article alone?",
+   "t": "The text asked for the consent of the state’s own assembly, which had dissolved itself in 1957. To some that made the article permanent. The Supreme Court decided otherwise in 2023.",
+   "s": [
+    "w-370"
+   ]
+  }
+ ],
+ "people": [
+  "sheikh-abdullah",
+  "hari-singh",
+  "balraj-madhok",
+  "syama-prasad-mookerjee",
+  "dhanwantri"
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "id": "punjab-language",
+ "chapter": 2,
+ "n": 4,
+ "when": "1948 – 1951",
+ "start": "1948-01-05",
+ "place": "Punjab",
+ "state": "punjab",
+ "touches": [
+  "punjab",
+  "haryana",
+  "himachal-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Amritsar",
+   "lon": 74.87,
+   "lat": 31.63
+  },
+  {
+   "n": "Patiala",
+   "lon": 76.39,
+   "lat": 30.34
+  }
+ ],
+ "title": "Whose language is Punjabi?",
+ "oneLine": "Punjab has lost its western half. What is left speaks Punjabi and Hindi, prays in temples and gurdwaras, and begins to quarrel about both. In the old princely states tenants fight for their fields.",
+ "headline": {
+  "left": "A language belongs to all who speak it",
+  "right": "Hindus and Sikhs are one people"
+ },
+ "speakers": {
+  "left": "P. C. Joshi, head of the Communist Party until 1948, the party in Punjab, and Teja Singh Swatantar, who led the tenants’ revolt.",
+  "right": "M. S. Golwalkar of the RSS and Balraj Madhok of the Jana Sangh. For today: Agrah Pandit in the weekly Organiser."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "5 – 8 January 1948",
+    "t": "A part of Punjab’s communists breaks away and founds a “Red” party of its own at Nakodar. It calls for armed revolution.",
+    "s": [
+     "w-lalcp"
+    ]
+   },
+   {
+    "d": "15 July 1948",
+    "t": "Eight princely states, led by Patiala, become one state called PEPSU. Patel opens it with the words “homeland of the Sikhs”.",
+    "s": [
+     "w-suba",
+     "w-pepsu"
+    ]
+   },
+   {
+    "d": "2 August 1948",
+    "t": "Master Tara Singh of the Akali Dal asks for a state for those who speak Punjabi.",
+    "s": [
+     "w-suba"
+    ]
+   },
+   {
+    "d": "20 February 1949",
+    "t": "Tara Singh is arrested and stays in jail for months.",
+    "s": [
+     "w-suba"
+    ]
+   },
+   {
+    "d": "1949",
+    "t": "In the village of Kishangarh armed tenants fight the police. The army surrounds the village. Six people are killed.",
+    "s": [
+     "w-lalcp"
+    ]
+   },
+   {
+    "d": "2 October 1949",
+    "t": "The Sachar Formula: schools teach in Punjabi in one part of the province and in Hindi in the other. Every child learns both.",
+    "s": [
+     "w-suba",
+     "p-suba-report"
+    ]
+   },
+   {
+    "d": "21 November 1949",
+    "t": "Hukam Singh tells the Constituent Assembly that the Sikhs do not agree to the Constitution.",
+    "s": [
+     "p-cad",
+     "w-suba"
+    ]
+   },
+   {
+    "d": "Early 1951",
+    "t": "Before the census newspapers and the Arya Samaj tell Hindus to name Hindi as their mother tongue, even where all speak Punjabi.",
+    "s": [
+     "w-suba"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Share of the Sikhs in East Punjab",
+    "v": "35%",
+    "note": "They were the majority in 7 of its 13 districts",
+    "s": [
+     "w-suba"
+    ]
+   },
+   {
+    "k": "Until there was a Punjabi-speaking state",
+    "v": "18 years",
+    "note": "From the demand of 1948 to 1 November 1966",
+    "s": [
+     "w-suba"
+    ]
+   },
+   {
+    "k": "Until the tenants owned the land",
+    "v": "23 years",
+    "note": "From the first refusal of rent in 1930 to the law of 1953",
+    "s": [
+     "k-muzara"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Punjabi is the mother tongue of Punjab’s Hindus as well as of its Sikhs. The communists said so, and the head of the RSS said so too.",
+   "s": [
+    "k-brass",
+    "r-org-punjabi"
+   ]
+  },
+  {
+   "t": "Neither camp wanted a state made for one religion.",
+   "s": [
+    "k-brass",
+    "r-golwalkar"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "A state for Punjabi, or a state for the Sikhs?",
+   "left": {
+    "by": [
+     {
+      "p": "pc-joshi",
+      "w": "1947"
+     },
+     {
+      "n": "The Communist Party in Punjab",
+      "w": "1960"
+     }
+    ],
+    "t": "A state for the language, open to everyone who speaks it. If Telugu may have its own state, why not Punjabi? The communists wanted two states here, one for Punjabi and one for Hindi. But they would not follow Master Tara Singh when he asked for it in the name of the Sikhs. In October 1947 P. C. Joshi had warned of Akali leaders who ruled the villages “through armed bands” and dreamt of a Khalistan. A language belongs to all who speak it, says this side, a religion only to those who believe. When a later Akali leader spoke of language instead of faith, the party marched with him.",
+    "s": [
+     "k-brass",
+     "p-joshi-punjab"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1966"
+     }
+    ],
+    "t": "What Tara Singh wanted was a state for the Sikhs with a language as its label, says this side. Golwalkar called it a “separate sectarian Sikh State”. It hurt him that some heirs of the Gurus, who had fought to protect Hindu society, now said that they were no Hindus at all. And who would divide a border province just after Pakistan had been cut out of it? Yet when the new state came in 1966, the camp accepted it, because it had been made for a language and not for a faith. Balraj Madhok added: “The Jana Sangh regards the Sikhs as part and parcel of the Hindu Society.”",
+    "s": [
+     "r-golwalkar",
+     "k-brass"
+    ]
+   }
+  },
+  {
+   "q": "Who gave Punjabi away?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party in Punjab",
+      "w": "1960"
+     }
+    ],
+    "t": "Those who made it a matter of religion. A Hindu trader of Jalandhar bargained, sang and dreamt in Punjabi. But his newspaper told him to name Hindi in the census, so that the Sikhs would be left alone with the language. In 1949 the city’s schools switched to Hindi only, and the university of Punjab refused to teach in Punjabi. The communists held on to a simple rule: school and office should use the language of the region, whatever people believe. A whole people was talked out of its mother tongue, says this side. Neither the peasant nor the worker gained anything by it, only the politicians did.",
+    "s": [
+     "w-suba",
+     "k-brass"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1960"
+     }
+    ],
+    "t": "Many Hindus did, and the head of the RSS told them that they were wrong. In 1960 Golwalkar came to Jalandhar and said that Punjabi was the mother tongue of every Punjabi. Leaders of the Jana Sangh begged him to take it back. He refused. For him Tamil, Bengali, Marathi and Punjabi were all “our national languages”. But one should also ask why people had done it, says this side. They were told that Punjabi could be written only in the script of the Sikh holy book, and they feared to become strangers in their own town. Fear made them deny what they spoke at home.",
+    "s": [
+     "w-suba",
+     "r-org-punjabi",
+     "r-golwalkar",
+     "k-brass"
+    ]
+   }
+  },
+  {
+   "q": "Who freed the tenants?",
+   "left": {
+    "by": [
+     {
+      "n": "Teja Singh Swatantar, Red Communist Party",
+      "w": "1949"
+     },
+     {
+      "n": "Jagir Singh Joga, tenants’ leader",
+      "w": "1952"
+     }
+    ],
+    "t": "The tenants themselves, with the red flag in front. In Patiala men close to the Maharaja had been made lords over whole villages, and the old owners had become tenants on their own fields. From 1930 they refused to hand over half of the harvest. When free India changed nothing, Teja Singh Swatantar’s Red party gave them guards against the landlords’ gangs. At Kishangarh the new state sent its army. But the old fear was gone, and in 1952 and 1953 laws made the tenants owners. The communists were not content even then. Why pay for land that had been taken from one’s own grandfather?",
+    "s": [
+     "k-muzara",
+     "w-lalcp"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "n": "Agrah Pandit, Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "The law did, not the gun. The tenants had been wronged, but the Red party wanted more than justice for them, says this side. It wanted a revolution. Its men killed landlords, and some of them robbed a bank. When the land had been settled by law, the farmers went home. Golwalkar warned against “land to the tiller” even as a slogan of kind people, because it would only prove the communists right. Hatred comes from contempt more than from poverty, he taught: “Every work is the worship of the same Almighty in the form of society.” In 2017, notes Organiser, they won 0.4 per cent of the votes.",
+    "s": [
+     "w-lalcp",
+     "k-muzara",
+     "r-golwalkar",
+     "r-org-leftout"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "pc-joshi",
+    "who": "P. C. Joshi",
+    "role": "General secretary of the Communist Party",
+    "when": "October 1947",
+    "text": "In the countryside it is the big landlords who raised and led big armed bands to kill or drive out the minorities.",
+    "s": [
+     "p-joshi-punjab"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "vinayak-damodar-savarkar",
+    "who": "Vinayak Damodar Savarkar",
+    "role": "Telegram to Master Tara Singh, just out of jail",
+    "when": "5 October 1949",
+    "text": "You were one of the few leaders who kept up the heroic spirit of our people in the dark days of the Partition.",
+    "s": [
+     "r-statements"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why did your own people walk out?",
+    "a": "In 1960 communists from the Hindi-speaking districts left the party. Many of them felt that it stood too close to the Akalis. Even comrades could not agree across the line between the two languages.",
+    "s": [
+     "k-fpj60"
+    ]
+   },
+   {
+    "q": "Did the guns help?",
+    "a": "The armed guard of the Red party never had more than about 40 men. Some of its own leaders said later that there could be no armed revolution without a rising of the people, and that robbing a bank had been wrong.",
+    "s": [
+     "k-muzara",
+     "w-lalcp"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why did you fight the Punjabi state in the streets?",
+    "a": "In March 1966 the Jana Sangh called strikes against it. Shops burnt from Amritsar to Delhi, and fourteen people died. A few months later the party accepted the new state and its language.",
+    "s": [
+     "w-suba",
+     "k-brass"
+    ]
+   },
+   {
+    "q": "Who decides whether a Sikh is a Hindu?",
+    "a": "Golwalkar and Madhok meant to include the Sikhs. Many Sikhs hear something else in it: that their faith is not allowed to be one of its own. Hukam Singh spoke in the Assembly for a religious minority.",
+    "s": [
+     "r-golwalkar",
+     "k-brass",
+     "p-cad"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Hukam Singh of the Akali Dal, November 1949",
+   "t": "“Their demands were very simple. They wanted a Punjabi speaking province.” The majority, he said, “went so far as to disown their mother tongue”.",
+   "s": [
+    "p-cad"
+   ]
+  },
+  {
+   "who": "Thakur Das Bhargava, Congress, for Hissar in the south",
+   "t": "He feared that children there would have to learn Punjabi: “Nothing could be more cruel than this.” His district is now in Haryana.",
+   "s": [
+    "p-cad"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it about a language or about a religion?",
+   "t": "Hukam Singh said that it was “not a communal demand, but a territorial one”. Delhi did not believe it for eighteen years.",
+   "s": [
+    "p-cad",
+    "w-suba"
+   ]
+  },
+  {
+   "q": "How many people spoke what?",
+   "t": "Nobody knows. The census of 1951 led to clashes and false entries, and the Prime Minister stopped the count of languages in Punjab.",
+   "s": [
+    "w-suba",
+    "k-brass"
+   ]
+  }
+ ],
+ "people": [
+  "pc-joshi",
+  "tara-singh",
+  "m-s-golwalkar",
+  "balraj-madhok",
+  "vinayak-damodar-savarkar",
+  "vallabhbhai-patel"
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "id": "telangana-villages",
+ "chapter": 2,
+ "n": 2,
+ "when": "1948 – 1951",
+ "start": "1948-09-18",
+ "place": "Nalgonda, Warangal and Khammam",
+ "state": "telangana",
+ "touches": [
+  "telangana",
+  "andhra-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Nalgonda",
+   "lon": 79.27,
+   "lat": 17.05
+  },
+  {
+   "n": "Warangal",
+   "lon": 79.59,
+   "lat": 17.97
+  },
+  {
+   "n": "Pochampally",
+   "lon": 78.82,
+   "lat": 17.35
+  }
+ ],
+ "title": "The villages that ruled themselves",
+ "oneLine": "In some three thousand villages the communists have driven out the landlords and shared the land. Then the Nizam falls, and they go on fighting, now against the Indian Army.",
+ "care": "Here armed men killed villagers, and soldiers killed villagers. Each camp counts mostly the dead of the other one’s making. This page tries to name both.",
+ "headline": {
+  "left": "Two full meals a day",
+  "right": "A second army on Indian soil"
+ },
+ "speakers": {
+  "left": "P. Sundarayya, who led the communists of the Telugu country and wrote the party’s history of the revolt.",
+  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, and M. S. Golwalkar, head of the RSS. For today: Duggaraju Srinivasa Rao in the weekly Organiser."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "1947 – 1948",
+    "t": "Village committees led by communists rule in about 3,000 villages. They share out land and end forced labour.",
+    "s": [
+     "l-telangana",
+     "w-telangana"
+    ]
+   },
+   {
+    "d": "17 September 1948",
+    "t": "The Nizam surrenders to the Indian Army. The communists keep their guns.",
+    "s": [
+     "w-polo",
+     "w-telangana"
+    ]
+   },
+   {
+    "d": "August 1949",
+    "t": "About 2,000 peasants have been killed and 25,000 arrested in the campaign against the revolt.",
+    "s": [
+     "w-telangana"
+    ]
+   },
+   {
+    "d": "15 August 1949",
+    "t": "The government abolishes the jagirs of Hyderabad, the great estates. Their lords are paid over the years.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "1950 – 1951",
+    "t": "The fighters hide in the forests. Tribal villages are emptied, and the people have to live in guarded camps.",
+    "s": [
+     "w-telangana",
+     "l-telangana"
+    ]
+   },
+   {
+    "d": "18 April 1951",
+    "t": "At Pochampally in Nalgonda, Vinoba Bhave asks for land for the poor, and a landowner gives him some of his. The land-gift movement, Bhoodan, begins.",
+    "s": [
+     "w-bhoodan"
+    ]
+   },
+   {
+    "d": "25 October 1951",
+    "t": "The Communist Party calls off the revolt.",
+    "s": [
+     "w-telangana"
+    ]
+   },
+   {
+    "d": "1952",
+    "t": "Ravi Narayan Reddy, just out of jail, is elected to Parliament with more votes than Nehru.",
+    "s": [
+     "w-telangana",
+     "w-ravi"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Villages under communist committees",
+    "v": "3,000",
+    "note": "The party’s own count. Other sources speak of 4,000",
+    "s": [
+     "l-telangana"
+    ]
+   },
+   {
+    "k": "Land shared out",
+    "v": "1 million acres",
+    "note": "Also by the party’s count",
+    "s": [
+     "l-telangana"
+    ]
+   },
+   {
+    "k": "People killed by the communists",
+    "v": "Nearly 2,000",
+    "note": "Up to September 1948, by the count of the government of Hyderabad",
+    "s": [
+     "r-munshi"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "The peasants had good reason to rise. Munshi himself writes that there were “enough grievances in Hyderabad to delight the Communist heart”.",
+   "s": [
+    "r-munshi",
+    "l-telangana",
+    "p-menon"
+   ]
+  },
+  {
+   "t": "It took the government about three years to end the revolt, and the party itself called it off.",
+   "s": [
+    "p-menon",
+    "l-telangana",
+    "r-org-hyd26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "How did people live in the rebel villages?",
+   "left": {
+    "by": [
+     {
+      "p": "p-sundarayya",
+      "w": "1972"
+     }
+    ],
+    "t": "As free people, for the first time. The landlord had fled from his fortress of a house. In his place sat a committee of five or seven, chosen by all the adults, with women on it too. It gave back the fields that he had taken for old debts. Land above a limit went to those who had none. Nobody had to work unpaid. “There was no government agent to collect taxes,” writes P. Sundarayya, “and the money remained with the people.” The committees dug canals and raised wages. Many plans for the poor were written in Delhi. Here, says this side, the poor carried out their own.",
+    "s": [
+     "l-telangana"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1957"
+     }
+    ],
+    "t": "In fear. The peasants had been wronged, K. M. Munshi grants that. But those who did not want to join the communists were beaten, he writes, or could no longer let their cattle graze on their own land. Village officers were driven out, and later the men of the Congress. He quotes a government report: up to September 1948 the communists “brutally murdered nearly 2000 persons”. At Peddavid they killed ten villagers, women and children among them, because one man had talked to the police. One master had gone, says this side. The new one carried a gun, held court himself and allowed no other opinion.",
+    "s": [
+     "r-munshi"
+    ]
+   }
+  },
+  {
+   "q": "What did the army do in the villages?",
+   "left": {
+    "by": [
+     {
+      "p": "p-sundarayya",
+      "w": "1972"
+     },
+     {
+      "n": "Sumanta Banerjee",
+      "w": "2018"
+     }
+    ],
+    "t": "It brought the landlords back. Two weeks after the tanks, writes P. Sundarayya, they stood beside the soldiers and pointed out who had taken their fields. In the forests, huts were burnt so that the fighters would find no food, and the Koya people were herded into camps. He counts as many as 4,000 communists and peasants dead, and at least 50,000 people beaten in the camps of the army and the police. Sumanta Banerjee quotes a witness whom nobody can call a communist. The American ambassador Chester Bowles wrote of “concentration camps filled with captured Communists” and of “very ruthless suppression” in some places.",
+    "s": [
+     "l-telangana",
+     "l-banerjee-hyd",
+     "w-telangana"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Duggaraju Srinivasa Rao",
+      "w": "2026"
+     },
+     {
+      "p": "k-m-munshi",
+      "w": "1957"
+     }
+    ],
+    "t": "It protected people from armed men. The new government offered a pardon to every rebel who gave up his gun, writes Duggaraju Srinivasa Rao in Organiser, and the communists refused. The party’s lists of thousands of dead are to him a “falsification of the Indian Army’s character”. That army, he says, has never killed men who had surrendered. K. M. Munshi remembers what else the campaign brought to Nalgonda and Warangal: new villages, and roads through the jungle in which the rebels “had dug themselves in”. The tyrant was gone and India was free. Against whom, asks this side, were these guns still pointed?",
+    "s": [
+     "r-org-hyd26",
+     "r-munshi"
+    ]
+   }
+  },
+  {
+   "q": "What was left of the revolt?",
+   "left": {
+    "by": [
+     {
+      "p": "p-sundarayya",
+      "w": "1972"
+     }
+    ],
+    "t": "The question of the land, and nobody could push it away again. The estates of the great lords were abolished in 1949. Without the rifles in the forest, says P. Sundarayya, that would not have happened. The revolt compelled “the unwilling hands of the Congress leaders”. Many tenants kept their fields, and labourers their better wages. In 1952 the villages gave their judgement and sent Ravi Narayan Reddy to Parliament with more votes than Nehru. And where did Vinoba Bhave ask the rich for a gift of land, and get it? In Nalgonda, where the landlords had learned to be afraid of those who asked.",
+    "s": [
+     "l-telangana",
+     "w-ravi",
+     "w-telangana",
+     "w-bhoodan"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Graves, and a wrong lesson. The estates were ended by a law, and five million people were glad of it without a shot being fired. M. S. Golwalkar saw another danger, that good men had begun to talk like communists. Vinoba Bhave’s followers told the owners to give their land before the communists would “take away your all by force”. That, he wrote, “will be an indirect sanction for Communism”. Hatred between rich and poor does not come from the size of a field. Only “a right and positive faith” can lift people above it. A village needs a common heart, says this side, not a list of enemies.",
+    "s": [
+     "r-golwalkar",
+     "p-menon"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "p-sundarayya",
+    "who": "P. Sundarayya",
+    "role": "Leader of the communists in the Telugu country",
+    "when": "1972",
+    "text": "People in these villages used to say that for the first time in their lives, they were having two full meals a day.",
+    "s": [
+     "l-telangana"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "k-m-munshi",
+    "who": "K. M. Munshi",
+    "role": "India’s agent in Hyderabad in 1948",
+    "when": "1957",
+    "text": "There were enough grievances in Hyderabad to delight the Communist heart.",
+    "s": [
+     "r-munshi"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "How free was a village where the party had the guns?",
+    "a": "Sundarayya writes that “the moderates, the right wing, who sowed confusion” were put on public trial and punished, and that people who had helped the police got “suitable punishment”. He does not say how many died of it.",
+    "s": [
+     "l-telangana"
+    ]
+   },
+   {
+    "q": "What did the leaders themselves say later?",
+    "a": "Ravi Narayan Reddy came to think that it had been wrong to seize the land. Sundarayya argues against him, but reports it. He also writes that by 1960 half of the protected tenants had lost their fields again.",
+    "s": [
+     "l-telangana"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "What about the camps?",
+    "a": "That tribal people were moved in masses into guarded camps is not a tale of the communists only. It followed a British model from Malaya. The article in Organiser speaks of pardons and does not mention the camps.",
+    "s": [
+     "w-telangana",
+     "r-org-hyd26"
+    ]
+   },
+   {
+    "q": "Would the great estates have gone without the revolt?",
+    "a": "V. P. Menon, Patel’s own secretary, writes that ending them “largely neutralized whatever appeal communism might have had for the masses”. The law was made with one eye on the rebels.",
+    "s": [
+     "p-menon"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "V. P. Menon, secretary of the ministry of states",
+   "t": "Near Warangal he saw the burnt house of a village officer whose wife had been murdered. The neighbours, twenty yards away, told him that they had seen nothing.",
+   "s": [
+    "p-menon"
+   ]
+  },
+  {
+   "who": "Chakali Ilamma, of the washermen’s caste",
+   "t": "She had refused to give up her field to the lord of Visnoor, years before the great revolt. For many poor people she, and no party leader, is the face of it.",
+   "s": [
+    "w-ilamma"
+   ]
+  },
+  {
+   "who": "Vinoba Bhave, follower of Gandhi",
+   "t": "He came to Nalgonda on foot and asked the rich to give land of their own free will. He wanted neither the gun nor the law.",
+   "s": [
+    "w-bhoodan"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "When did the landlords come back?",
+   "t": "Sundarayya writes that they came within two weeks of the army. For the election of 1952 he writes that they “had not yet returned to the villages”. Organiser quotes the second line, the Left the first.",
+   "s": [
+    "l-telangana",
+    "r-org-hyd26"
+   ]
+  },
+  {
+   "q": "How many died?",
+   "t": "The party speaks of 4,000 killed on its side and some say 6,000. Organiser says that the party’s own book names only about 300.",
+   "s": [
+    "l-telangana",
+    "r-org-hyd26"
+   ]
+  }
+ ],
+ "people": [
+  "p-sundarayya",
+  "ravi-narayana-reddy",
+  "k-m-munshi",
+  "m-s-golwalkar",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel"
+ ]
+}

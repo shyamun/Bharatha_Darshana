@@ -1,0 +1,344 @@
+{
+ "id": "bengal-homeless",
+ "chapter": 2,
+ "n": 3,
+ "when": "1947 – 1950",
+ "start": "1947-11-21",
+ "place": "Calcutta",
+ "state": "west-bengal",
+ "touches": [
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  }
+ ],
+ "title": "The homeless and the police",
+ "oneLine": "Bengal has been cut in two, and people who have lost everything sleep on the station platforms of Calcutta. The new government passes a law to jail without a trial. The refugees take land by night.",
+ "headline": {
+  "left": "We stayed with the people",
+  "right": "The Congress failed them, the communists used them"
+ },
+ "speakers": {
+  "left": "Jyoti Basu, one of two communists in the first Assembly of West Bengal and much later its chief minister.",
+  "right": "Syama Prasad Mookerjee, minister in Delhi and leader of Bengal’s Hindu politics, and Eknath Ranade of the RSS. For today: the weekly Organiser."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "21 November 1947",
+    "t": "The Assembly of West Bengal meets for the first time. A few streets away the police drive off thousands of farmers with sticks and tear gas.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   },
+   {
+    "d": "10 December 1947",
+    "t": "Crowds protest against a security law. The police open fire, and a young ambulance worker is killed.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   },
+   {
+    "d": "15 January 1948",
+    "t": "The law is passed by 46 votes to 12. A week later Bidhan Chandra Roy, a famous doctor, becomes premier.",
+    "s": [
+     "l-basu-memoir",
+     "w-bcroy"
+    ]
+   },
+   {
+    "d": "26 March 1948",
+    "t": "The Communist Party is banned in the state. Jyoti Basu is arrested at dawn.",
+    "s": [
+     "l-basu-memoir",
+     "p-wb-ban"
+    ]
+   },
+   {
+    "d": "1948",
+    "t": "Refugees occupy empty army barracks at Jadavpur. Bijoygarh becomes the first of the squatters’ colonies.",
+    "s": [
+     "k-refcol"
+    ]
+   },
+   {
+    "d": "1949",
+    "t": "The police shoot at a march of women in Bowbazar. Four of their leaders and a young man die.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   },
+   {
+    "d": "February – April 1950",
+    "t": "After the riots in East Pakistan refugees come by the hundred thousand.",
+    "s": [
+     "w-riots50"
+    ]
+   },
+   {
+    "d": "End of 1950",
+    "t": "There are 149 squatters’ colonies in and around the city, and a council of refugees speaks for them.",
+    "s": [
+     "k-refcol"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Bengali Hindu refugees in Calcutta",
+    "v": "433,000",
+    "note": "Found by the census of 1951",
+    "s": [
+     "k-refcol"
+    ]
+   },
+   {
+    "k": "Squatters’ colonies in 1950",
+    "v": "149",
+    "note": "In and around Calcutta. Another 175 came up in the next twenty years",
+    "s": [
+     "k-refcol"
+    ]
+   },
+   {
+    "k": "Communists elected to the Assembly",
+    "v": "2 → 28",
+    "note": "In 1946 for this half of Bengal, and in 1952",
+    "s": [
+     "l-basu-memoir",
+     "w-wb52"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Delhi did far too little for the refugees from East Bengal. Both camps say it to this day.",
+   "s": [
+    "l-basu-memoir",
+    "r-org-bengal08"
+   ]
+  },
+  {
+   "t": "The security law of 1947 was fought by men of both camps. N. C. Chatterjee of the Hindu Mahasabha sat in one committee with Sarat Bose and the communists.",
+   "s": [
+    "l-basu-memoir"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the security law needed?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1998"
+     }
+    ],
+    "t": "Only by those in power. When Suhrawardy made such a rule in 1946, writes Jyoti Basu, Congressmen shouted against it. A year later they made it a law of free India. The premier promised that no honest movement would be touched. Basu spoke against it almost sixty times. Ten weeks later he was in jail himself. His crimes: he had spoken to workers and led a march. When the High Court wanted to look into such cases, the government changed the rules overnight. The British had left, says this side, but their way of dealing with a crowd had stayed.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1948"
+     },
+     {
+      "p": "n-c-chatterjee",
+      "w": "1947"
+     }
+    ],
+    "t": "Against those who wanted to bring down the state, yes. In February 1948 the communists met in Calcutta and called for revolt. Their agents were “undermining security and authority”, Syama Prasad Mookerjee wrote to Patel that July. They had to be “put down completely in every sphere of activity, specially labour”. But this side saw the danger of such a law too. N. C. Chatterjee of the Hindu Mahasabha helped to lead the protest against it. And in the same letter Mookerjee complained that men of the RSS were held without proof. A law against wreckers, says this side, must not fall on those who only love their country.",
+    "s": [
+     "p-patel6",
+     "l-basu-memoir",
+     "p-cpi-1948"
+    ]
+   }
+  },
+  {
+   "q": "Who stood by the refugees?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1998"
+     },
+     {
+      "n": "The refugee council UCRC",
+      "w": "1950"
+     }
+    ],
+    "t": "They helped themselves, and the Left helped them. The first had some schooling and some money. After 1950 came those who had nothing, and many lived in camps or at the railway stations. So people took empty land by night, measured out small plots and had huts standing before the owner woke up. When the landlord’s men or the police came, the whole colony faced them. From 1950 a council of refugees led by communists spoke for almost all these colonies. In 1951 it forced the government to rewrite a law meant to drive them out. “Even after 50 years,” writes Jyoti Basu, Delhi “could not solve this problem”.",
+    "s": [
+     "k-refcol",
+     "l-basu-memoir"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Eknath Ranade, RSS",
+      "w": "1950"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1950"
+     }
+    ],
+    "t": "The Sangh did, and Mookerjee gave up his office for them. In 1950 Eknath Ranade of the RSS led a relief committee for the homeless from East Bengal. Its volunteers collected grain and clothes all over India. In April Mookerjee left the government, because it trusted Pakistan’s word for the safety of those who had stayed. These people were not just poor, says this side. They had been driven out because they were Hindus, and few in power liked to say so. As for the communists: in 1979, when refugees settled on the island of Marichjhapi, it was Jyoti Basu’s own government that sent the police.",
+    "s": [
+     "r-eknath",
+     "r-madhok-spm",
+     "r-org-mari"
+    ]
+   }
+  },
+  {
+   "q": "Why did Bengal turn to the Left?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1998"
+     }
+    ],
+    "t": "Because the Left was there when it hurt. The party made bad mistakes in these years, Jyoti Basu admits. It “gave itself over to some recklessness”, and its railway strike of March 1949 failed on the first morning. But its people went to jail and to the grave with the poor. Four of its women were shot dead at the march in Bowbazar. In 1952 they came back to the Assembly as its largest opposition. “In the final count, we did not desert the public and always stayed with them.” In 1977 they won the state, and kept it for 34 years.",
+    "s": [
+     "l-basu-memoir",
+     "w-wb52",
+     "w-basu"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The weekly Organiser",
+      "w": "2008"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1950"
+     }
+    ],
+    "t": "Because others failed twice. First the Muslim League drove the Hindus out of East Bengal. Then the Congress left them lying at the stations. That “colossal failure”, wrote Organiser in 2008, let the communists “get hold over the struggling refugee people”. They did not heal the wound, says this side, they lived off it. They taught the refugee to hate the landlord of Calcutta and kept quiet about those who had burnt his house. Mookerjee had offered another road, and in 1952 the city sent him to Parliament. A year later he was dead. Bengal paid for that with decades of strikes, closed mills and party rule.",
+    "s": [
+     "r-org-bengal08",
+     "w-mookerjee",
+     "r-madhok-spm"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "jyoti-basu",
+    "who": "Jyoti Basu",
+    "role": "Communist member of the Assembly, in jail in 1948",
+    "when": "1998",
+    "text": "In the final count, we did not desert the public and always stayed with them.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "Minister, in a letter to Patel",
+    "when": "July 1948",
+    "text": "There can and should be no compromise with Communists.",
+    "s": [
+     "p-patel6"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Could one disagree inside the party?",
+    "a": "Basu had doubts about the call for revolt in 1948 and sent the leaders written questions. He and the others who had asked were told to apologise, he writes. He told the public about it fifty years later.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   },
+   {
+    "q": "Whose land did the colonies take?",
+    "a": "Not only landlords lost. On the edges of the city Muslims had to give way to the refugees and to fear. The census of 1951 found 130,000 fewer Muslims in Calcutta than expected.",
+    "s": [
+     "k-refcol"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did you not want harder jails?",
+    "a": "Mookerjee sat in the cabinet until April 1950. The letter in which he asks for fairness to the RSS also asks for “clear and emphatic directions” to suppress the communists. The same law served for both.",
+    "s": [
+     "p-patel6"
+    ]
+   },
+   {
+    "q": "Whose voice was heard in the colonies?",
+    "a": "The historian Anwesha Sengupta names one political force in nearly all of them, the council led by communists. The relief work of the RSS does not appear in her account.",
+    "s": [
+     "k-refcol"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Bidhan Chandra Roy, premier from 1948 to 1962",
+   "t": "He had been a friend of Jyoti Basu’s father. His police arrested the son twice, and he himself saw to it that Basu got his pay as a member. He is remembered for the new towns of Durgapur and Kalyani.",
+   "s": [
+    "l-basu-memoir",
+    "w-bcroy"
+   ]
+  },
+  {
+   "who": "Refugees of the lower castes",
+   "t": "The colonies were mostly founded by people with some education. Poorer refugees, many of them Dalits, were kept in camps for years and later sent far away from Bengal.",
+   "s": [
+    "k-refcol",
+    "r-org-mari"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the communists help the refugees or use them?",
+   "t": "Historians disagree. Some see a party in search of votes. Others see real work for people whom nobody else would defend.",
+   "s": [
+    "k-refcol"
+   ]
+  },
+  {
+   "q": "How many came?",
+   "t": "Nobody counted them properly, and the estimates lie far apart. Jyoti Basu speaks of 35 lakh at first and about 70 lakh in the end.",
+   "s": [
+    "w-ebrefugees",
+    "l-basu-memoir"
+   ]
+  }
+ ],
+ "people": [
+  "jyoti-basu",
+  "syama-prasad-mookerjee",
+  "b-c-roy",
+  "sarat-chandra-bose",
+  "n-c-chatterjee",
+  "b-t-ranadive"
+ ]
+}
