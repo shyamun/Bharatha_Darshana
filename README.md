@@ -15,7 +15,7 @@
 ## What is ready
 
 - **Chapter 1, Quit India to Partition (1942–1947)**: twelve events at the Centre and seven stories from the states.
-- **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and nine stories from the states.
+- **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and ten stories from the states.
 - **A page for each chapter** with the short story, the camps, a table of who stood where, and the dates that explain the start.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there.
 - **86 people**, each with one life story that never changes and then how each side sees that person.

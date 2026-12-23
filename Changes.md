@@ -4,12 +4,12 @@
 
 **Chapter 2, 1947–1950**
 - Thirteen events at the Centre: the first cabinet and the refugees, the princely states, the war over Kashmir, Gandhi's last fast and his murder, the ban on the RSS, the communist revolt, the socialists' exit from Congress, Hyderabad, Somnath, the quarrel over languages, the Constitution, the Bengal riots and the pact of 1950, and the last fight between Nehru and Patel.
-- Nine stories from the states: the land law of Kashmir, the villages of Telangana, the homeless of Bengal, the language of Punjab, the night of 22 December 1949 in Ayodhya, the Meos of Alwar, the burning houses of Maharashtra, New Year's Day at Kharsawan, and the birth of the DMK in Tamil Nadu.
+- Ten stories from the states: the land law of Kashmir, the villages of Telangana, the homeless of Bengal, the language of Punjab, the night of 22 December 1949 in Ayodhya, the Meos of Alwar, the burning houses of Maharashtra, New Year's Day at Kharsawan, the birth of the DMK in Tamil Nadu, and the paper that the king of Manipur signed in Shillong.
 - Every answer names the leader or writer who held that view, as in Chapter 1. Where a side has nobody from those years who spoke about a question, it is answered by a later leader or writer, and the year says so.
 - A page for the chapter: three paragraphs from each side, the camps, a table of where nine groups stood on jail without trial, language states and the Constitution, and eight dates that explain the start.
 
 **People**
-- Twelve new pages: V. P. Menon, B. T. Ranadive, P. Ramamurti, S. A. Dange, K. M. Ashraf, A. K. Roy, Mahant Digvijaynath, Prem Nath Dogra, Amit Shah, the last Nizam, Liaquat Ali Khan and Jogendra Nath Mandal. 86 people now.
+- Thirteen new pages: V. P. Menon, B. T. Ranadive, P. Ramamurti, S. A. Dange, K. M. Ashraf, A. K. Roy, Mahant Digvijaynath, Prem Nath Dogra, Amit Shah, the last Nizam, Liaquat Ali Khan, Jogendra Nath Mandal and the last maharaja of Manipur. 87 people now.
 - The life stories of fourteen others go on to 1950.
 - 21 more portraits, all with a free licence. 57 people have one now.
 

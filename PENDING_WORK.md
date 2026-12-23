@@ -18,7 +18,7 @@ Last updated: 23 December 2026.
 
 Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth.
 
-Chapter 2 (1947–1950) is written: thirteen events at the Centre and nine stories from the states. The owner has not commented on it yet.
+Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states. The owner has not commented on it yet.
 
 New work goes on the branch `chapter-2-draft` and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -53,7 +53,7 @@ From about 1984 on, most people in the story are alive and some cases are still 
 ### Chapters 1 and 2
 
 - A historian from each side should read them.
-- More stories from the states for 1947–1950: Manipur and Tripura, Nagaland, Kerala, Gujarat (Junagadh and Saurashtra).
+- More stories from the states for 1947–1950: Tripura, Nagaland, Kerala, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
 - A third of the people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
