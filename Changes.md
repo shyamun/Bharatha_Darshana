@@ -4,8 +4,8 @@
 
 Readers do not see any of this yet. The chapter opens when it is complete.
 
-- Twelve of thirteen events at the Centre are written, 1950 to 1965: the two banned weeklies, the first election, Mookerjee and Kashmir, the Hindu Code, the new map, land, the plans and the Swatantra Party, Ambedkar's conversion, the Dalai Lama's flight, the war with China, the summer of 1963 with Lohia's three annas and the first no-confidence motion, and the split of the Communist Party.
-- Each has its story, told before any side, and together they have 45 newspaper reports of the time. Five of them come from a third paper, TIME of New York.
+- All thirteen events at the Centre are written, 1950 to 1965: the two banned weeklies, the first election, Mookerjee and Kashmir, the Hindu Code, the new map, land, the plans and the Swatantra Party, Ambedkar's conversion, the Dalai Lama's flight, the war with China, the summer of 1963 with Lohia's three annas and the first no-confidence motion, the split of the Communist Party, and the death of Nehru.
+- Each has its story, told before any side, and together they have 51 newspaper reports of the time. Seven of them come from a third paper, TIME of New York.
 - A second paper can speak now: The Economic Weekly, for the years in which no free issue of The Bombay Chronicle was found. The app names every paper on the page of the chapter and on the home page.
 
 ## 0.5: The news of the time (23 December 2026)

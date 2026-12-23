@@ -22,7 +22,7 @@ Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten storie
 
 Since version 0.4 every one of these 42 pages, and both chapter pages, open with a story of their own that takes no side. Since version 0.5 newspaper reports of the time stand inside 41 of these stories.
 
-Chapter 3 (1950–1964) is being written on the branch `chapter-3-part-2`. Twelve of thirteen events at the Centre are in `content/events/3/`, each with its story and in all 45 newspaper reports. They stay hidden until the chapter is marked ready. Still missing are the last event (the death of Nehru), the stories from the states, facts for every state, some twenty people pages and the chapter page.
+Chapter 3 (1950–1964) is being written on the branch `chapter-3-part-2`. All thirteen events at the Centre are in `content/events/3/`, each with its story and in all 51 newspaper reports. They stay hidden until the chapter is marked ready. Still missing are the stories from the states, facts for every state, some twenty-five people pages and the chapter page.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
