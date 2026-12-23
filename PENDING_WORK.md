@@ -22,7 +22,7 @@ Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten storie
 
 Since version 0.4 every one of these 42 pages, and both chapter pages, open with a story of their own that takes no side. Since version 0.5 newspaper reports of the time stand inside 41 of these stories.
 
-Chapter 3 (1950–1964) is being written on the branch `chapter-3-part-2`. Ten of thirteen events at the Centre are in `content/events/3/`, each with its story and in all 36 newspaper reports. They stay hidden until the chapter is marked ready. Still missing are three events (the first no-confidence motion, the split of the Communist Party, the death of Nehru), the stories from the states, facts for every state, some twenty people pages and the chapter page.
+Chapter 3 (1950–1964) is being written on the branch `chapter-3-part-2`. Eleven of thirteen events at the Centre are in `content/events/3/`, each with its story and in all 40 newspaper reports. They stay hidden until the chapter is marked ready. Still missing are two events (the split of the Communist Party, the death of Nehru), the stories from the states, facts for every state, some twenty people pages and the chapter page.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -64,7 +64,7 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 ### News of the time
 
-All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, because its issues from 1942 to 1950 are free to read in the Internet Archive. Chapter 3 adds The Economic Weekly of Bombay for the years in which no free issue of the Chronicle was found. What is missing:
+All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, because its issues from 1942 to 1950 are free to read in the Internet Archive. Chapter 3 adds The Economic Weekly of Bombay for the years in which no free issue of the Chronicle was found, and TIME of New York for 1963, a year that is missing in both. What is missing:
 
 - A report on the night of 22 December 1949 in Ayodhya. None was found in the Chronicle.
 - Other papers of those years, so that not only a paper near the Congress speaks: Dawn, People's War, Organiser, the papers of Madras, Lahore and Calcutta.

@@ -1,0 +1,631 @@
+{
+ "id": "three-annas",
+ "chapter": 3,
+ "n": 11,
+ "when": "Summer of 1963",
+ "start": "1963-08-19",
+ "place": "Lok Sabha, New Delhi",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "gujarat",
+  "tamil-nadu",
+  "jammu-and-kashmir",
+  "odisha",
+  "bihar",
+  "madhya-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Amroha",
+   "lon": 78.47,
+   "lat": 28.9
+  },
+  {
+   "n": "Farrukhabad",
+   "lon": 79.58,
+   "lat": 27.39
+  },
+  {
+   "n": "Jaunpur",
+   "lon": 82.68,
+   "lat": 25.75
+  },
+  {
+   "n": "Rajkot",
+   "lon": 70.8,
+   "lat": 22.3
+  },
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  }
+ ],
+ "title": "Three annas a day",
+ "oneLine": "In August 1963 Nehru faces India’s first motion of no confidence. Ram Manohar Lohia tells the Lok Sabha that 27 crore Indians live on three annas a day. Nehru wins the vote. Two days later twelve of the most powerful men in the Congress give up office.",
+ "story": [
+  {
+   "h": "The bill for the war",
+   "d": "Early 1963",
+   "p": [
+    {
+     "t": "After {#3-china-war|the defeat in the mountains} India had to pay for a bigger army. The finance minister, {morarji-desai|Morarji Desai}, raised the taxes. Even people with very small wages had to put money into a state deposit. Gold was bought abroad, and India needed its foreign money for other things. So new ornaments could now have only 14 carats. Goldsmiths by the lakh lost their living, and prices went up.",
+     "s": [
+      "w-goldcontrol",
+      "p-ls-1963-08-19",
+      "p-ls-1963-08-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three critics win",
+   "d": "May 1963",
+   "p": [
+    {
+     "t": "Some seats in the Lok Sabha had fallen vacant, and three sharp critics of {jawaharlal-nehru|Nehru} stood for them. {j-b-kripalani|J. B. Kripalani}, once president of the Congress, beat one of his ministers in Amroha. {ram-manohar-lohia|Ram Manohar Lohia} won in Farrukhabad, and {minoo-masani|Minoo Masani} of the Swatantra Party in Rajkot. The other opposition parties had helped them. A fourth critic lost: {deendayal-upadhyaya|Deendayal Upadhyaya} of the Jana Sangh, in Jaunpur. People there wanted him to ask for votes as a Brahmin. Then he would rather not stand at all, he answered.",
+     "s": [
+      "n-tm-1963-06-07",
+      "r-swat-nl35",
+      "r-ddu-sarma",
+      "w-kripalani"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first motion of no confidence",
+   "d": "13 to 20 August 1963",
+   "p": [
+    {
+     "t": "The Lok Sabha had never debated a motion of no confidence. The communist {renu-chakravartty|Renu Chakravartty} asked for one, but only 36 members stood up for it, and 50 were needed. Then Kripalani asked, and 72 stood up. The debate began on 19 August. This government has failed at home and abroad, said Kripalani. His friends did not all want the same thing, and Ravindra Varma of the Congress laughed at them for it. Some wanted Nehru to go because he had nationalised, he said, and others because he had not nationalised enough.",
+     "s": [
+      "k-prs-noconf",
+      "p-ls-1963-08-13",
+      "p-ls-1963-08-19",
+      "n-tm-1963-08-30"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three annas a day",
+   "d": "21 and 22 August 1963",
+   "p": [
+    {
+     "t": "On the third day Lohia made his first speech in the House, in Hindi. An anna was the sixteenth part of a rupee. 27 crore Indians lived on three annas a day, he said, and the Prime Minister’s dog cost three rupees. It is at least five times as much, answered Nehru, for Lohia had mixed up a family with one person. Nehru won by 346 votes to 61, and the communists did not vote. But the annas stayed. In September the House spoke about them once more, and every side brought another number.",
+     "s": [
+      "p-ls-1963-08-21",
+      "p-ls-1963-08-22",
+      "n-tm-1963-08-30",
+      "p-ls-1963-09-06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Kamaraj Plan",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "{k-kamaraj|K. Kamaraj}, the chief minister of Madras, had a cure for his tired party. Its leaders should give up their offices and go back to party work. All of them offered it, and Nehru could choose. On 24 August he named twelve, among them Morarji Desai and {lal-bahadur-shastri|Lal Bahadur Shastri}. In October Kamaraj became president of the Congress. In January 1964 Nehru fell ill, and he called Shastri back. By then the whole country was asking who would come after him.",
+     "s": [
+      "w-kamaraj",
+      "k-mankekar-lbs",
+      "k-kt-kamaraj",
+      "n-tm-1963-11-15"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1963-06-07"
+   ],
+   "h": "The Critics Return",
+   "t": [
+    "In the past fortnight, three of Nehru’s most acid-tongued foes have scored overwhelming by-election victories over hand-picked Congress candidates for the Lok Sabha, lower house of Parliament. … Though the election results left the Congress still with a solid majority of 369 of the Lok Sabha’s 509 seats, Nehru was plainly concerned."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1963-08-23"
+   ],
+   "h": "Thunder on Left & Right",
+   "t": [
+    "On the eve of the 16th anniversary of Indian independence, 2,000 demonstrators marched outside Parliament in Delhi, waving banners and chanting: “Leave the throne, Jawaharlal.” … With Nehru’s Congress Party holding a massive 229-seat plurality in Parliament, there is no chance that the censure motion will be carried. But Nehru is plainly worried …"
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1963-08-30"
+   ],
+   "h": "The Case of Nehru’s Dog",
+   "t": [
+    "In India, cried a socialist politician last week, 270 million people exist on 4¢ a day, while it takes 63¢ daily to feed Jawaharlal Nehru’s dog. Not so, retorted Nehru: daily subsistence for 70% of the population is all of 20¢. (He did not deny his canine food costs.) … while he spoke, at least two members of his party slumbered in their seats."
+   ],
+   "note": {
+    "t": "The politician was Ram Manohar Lohia. The record of the House speaks of 60 of 100 Indians, not of 70.",
+    "s": [
+     "p-ls-1963-08-21",
+     "p-ls-1963-08-22"
+    ]
+   }
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-tm-1963-11-15"
+   ],
+   "h": "Under the Banyan Tree",
+   "t": [
+    "A celebrated criticism of Nehru is that he resembles India’s banyan tree, which proverbially kills every other organism that grows in its shade. … There is even widespread suspicion that Nehru forced the resignations of his ablest ministers in order to clear the way for his daughter, imperious Indira Gandhi, 45 …"
+   ],
+   "note": {
+    "t": "Two months later Nehru fell ill and called back one of the twelve, Lal Bahadur Shastri.",
+    "s": [
+     "k-mankekar-lbs"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "Early 1963",
+    "t": "New taxes pay for the army. The Gold Control Order forbids new ornaments of more than 14 carats, and goldsmiths all over India lose their work. Even people who earn very little must put money into a state deposit.",
+    "s": [
+     "w-goldcontrol",
+     "p-ls-1963-08-19",
+     "p-ls-1963-08-20"
+    ]
+   },
+   {
+    "d": "May 1963",
+    "t": "The Congress loses three by-elections. J. B. Kripalani wins in Amroha, Ram Manohar Lohia in Farrukhabad and Minoo Masani in Rajkot. In Jaunpur it beats Deendayal Upadhyaya of the Jana Sangh.",
+    "s": [
+     "r-ddu-sarma",
+     "r-swat-nl35",
+     "n-tm-1963-06-07"
+    ]
+   },
+   {
+    "d": "13 August 1963",
+    "t": "The communist Renu Chakravartty asks for a motion of no confidence. Fifty members have to stand up for it, and only 36 do. Then J. B. Kripalani asks for one, and 72 stand up.",
+    "s": [
+     "p-ls-1963-08-13"
+    ]
+   },
+   {
+    "d": "19 to 22 August 1963",
+    "t": "The Lok Sabha debates for 21 hours. On the third day Lohia speaks of three annas a day. Nehru wins by 346 votes to 61, and the communists do not vote.",
+    "s": [
+     "k-prs-noconf",
+     "p-ls-1963-08-21",
+     "p-ls-1963-08-22",
+     "n-tm-1963-08-30"
+    ]
+   },
+   {
+    "d": "24 August 1963",
+    "t": "Under the Kamaraj Plan six ministers in Delhi leave office, among them Morarji Desai, S. K. Patil, Jagjivan Ram and Lal Bahadur Shastri, and six chief ministers.",
+    "s": [
+     "k-kt-kamaraj",
+     "r-ff-sep63",
+     "k-mankekar-lbs"
+    ]
+   },
+   {
+    "d": "6 September 1963",
+    "t": "The House debates the annas once more, now with tables and surveys. Every side has another number.",
+    "s": [
+     "p-ls-1963-09-06"
+    ]
+   },
+   {
+    "d": "9 October 1963",
+    "t": "K. Kamaraj, who has given up his own office in Madras, is chosen to lead the Congress. Eight months later he will have to find a successor to Nehru.",
+    "s": [
+     "w-kamaraj",
+     "k-mankekar-lbs"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "What 27 crore Indians live on, says Lohia",
+    "v": "3 annas a day",
+    "note": "At least five times as much, says Nehru. The planning minister’s number is 7½ annas",
+    "s": [
+     "p-ls-1963-08-21",
+     "p-ls-1963-08-22",
+     "p-ls-1963-09-06"
+    ]
+   },
+   {
+    "k": "Votes for the motion of no confidence",
+    "v": "61",
+    "note": "346 were against it, and the communists did not vote",
+    "s": [
+     "p-ls-1963-08-22",
+     "n-tm-1963-08-30"
+    ]
+   },
+   {
+    "k": "Leaders who gave up office under the Kamaraj Plan",
+    "v": "12",
+    "note": "Six ministers in Delhi and six chief ministers",
+    "s": [
+     "k-mankekar-lbs",
+     "r-ff-sep63"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The poor get poorer, and a few grow fat",
+  "right": "State rule has fed officials, not the poor"
+ },
+ "speakers": {
+  "left": "Ram Manohar Lohia and Madhu Limaye of the socialists, Hiren Mukerjee, A. K. Gopalan, Renu Chakravartty and P. C. Joshi of the Communist Party, and the economists Utsa and Prabhat Patnaik.",
+  "right": "Minoo Masani, N. G. Ranga, C. Rajagopalachari and K. M. Munshi of the Swatantra Party, Deendayal Upadhyaya and U. M. Trivedi of the Jana Sangh, Narendra Modi of the BJP, and Organiser."
+ },
+ "agree": [
+  {
+   "t": "India was still terribly poor, whatever the right number was. N. G. Ranga of the Swatantra Party thanked the socialist Lohia for making the House search its heart “in regard to the stark poverty that is prevalent in the country”.",
+   "s": [
+    "p-ls-1963-09-06"
+   ]
+  },
+  {
+   "t": "The new burdens hit the wrong people. The communist Hiren Mukerjee spoke of goldsmiths who were “starving”. U. M. Trivedi of the Jana Sangh brought 387 telegrams from them to the House.",
+   "s": [
+    "p-ls-1963-08-19",
+    "p-ls-1963-08-20"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why were so many still so poor?",
+   "left": {
+    "by": [
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1963"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1963"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1963"
+     }
+    ],
+    "t": "Because a few take so much, said the Left. Fifty lakh big people swallow a third of the national income, said Ram Manohar Lohia, and 43½ crore have to live on the rest (our translation). They copy the Prime Minister, he said, and that ruins India. The country earns more than before, said the communist A. K. Gopalan, but “a big chunk of the increase in national income has gone to fatten a handful of monopolists”. Hiren Mukerjee asked why goldsmiths starved while the hoards of gold and the pensions of the princes were not touched. He wanted the state to take over the banks, foreign oil and foreign trade.",
+    "s": [
+     "p-ls-1963-08-21",
+     "p-ls-1963-08-20",
+     "p-ls-1963-08-19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "minoo-masani",
+      "w": "1963"
+     },
+     {
+      "p": "n-g-ranga",
+      "w": "1963"
+     },
+     {
+      "n": "U. M. Trivedi, Jana Sangh",
+      "w": "1963"
+     }
+    ],
+    "t": "Because the state does everything and does it badly, said the Right. Only one class lives better than before, said Minoo Masani: “some politicians in office, some officials and a few businessmen who work hand-in-glove with these politicians”. That was not socialism but “State capitalism”. “We trust neither men nor money. We only trust Government.” Money should go to the fields first, where the return is “quick and ample”, not into a steel company that makes a loss. Taxes take one anna of the few the poor have, said N. G. Ranga. A man with 25 rupees a month cannot save, said U. M. Trivedi of the Jana Sangh.",
+    "s": [
+     "p-ls-1963-08-19",
+     "p-ls-1963-09-06",
+     "p-ls-1963-08-20"
+    ]
+   }
+  },
+  {
+   "q": "Should opposites stand together?",
+   "left": {
+    "by": [
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1963"
+     },
+     {
+      "p": "pc-joshi",
+      "w": "1963"
+     },
+     {
+      "n": "Madhu Limaye, socialist",
+      "w": "1979"
+     }
+    ],
+    "t": "The Left was split. Ram Manohar Lohia wanted to gather everyone against the Congress. The mortar is still wet, he told the House, and the mould is not ready, but it is being made (our translation). The communists stayed away. These parties “have nothing in common”, wrote P. C. Joshi, not the Jana Sangh with the Muslim League, nor “the Hindi fanatic Lohia” with the DMK. Lohia’s own friend Madhu Limaye argued with him for two years. “I kept insisting throughout that we cannot have any alliance with the RSS and the Jan Sangh”, he recalled. He gave in, but he stayed sure that the two would clash one day.",
+    "s": [
+     "p-ls-1963-08-21",
+     "l-na-pcj63",
+     "l-limaye79"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "minoo-masani",
+      "w": "1963"
+     },
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1963"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     }
+    ],
+    "t": "Yes, but only where they agree, said the Right. Minoo Masani wanted the parties to work together on single issues, and to “live and let live” otherwise. For 1967 he hoped for one opposition candidate in every seat “against the ruling party or the Communist Party”. The Jana Sangh fought the by-elections side by side with Lohia. But Deendayal Upadhyaya would not hear of a lasting front: “we won’t live in an imaginary world”. Today Narendra Modi praises the socialist. “Whenever Dr. Lohia spoke, inside or outside Parliament, the Congress trembled with fear”, he wrote in 2019. Lohia’s followers betray him, he said, when they join hands with the Congress.",
+    "s": [
+     "r-masani-opp63",
+     "r-ddu-sarma",
+     "r-modi-lohia"
+    ]
+   }
+  },
+  {
+   "q": "Was the Kamaraj Plan a cure or a trick?",
+   "left": {
+    "by": [
+     {
+      "p": "renu-chakravartty",
+      "w": "1963"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1963"
+     },
+     {
+      "p": "pc-joshi",
+      "w": "1963"
+     }
+    ],
+    "t": "First a trick, then a chance, said the communists. Renu Chakravartty called it “only an eye-wash”. No “organisational jugglery” will save the ruling party, said A. K. Gopalan, if its policy stays as it is. S. K. Patil and Morarji Desai had to go, they said. Two days after the vote both were gone. Now P. C. Joshi praised the plan. It stood “in the grand national tradition set by Mahatma Gandhi”, and the Right had lost “their two keymen”. But Nehru, he wrote, had “long practised the technique of talking Left, but let the Right act”. “Morarji is gone, his reactionary policies must also go.”",
+    "s": [
+     "p-ls-1963-08-22",
+     "p-ls-1963-08-20",
+     "l-na-pcj63"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "c-rajagopalachari",
+      "w": "1963"
+     },
+     {
+      "p": "k-m-munshi",
+      "w": "1963"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1963"
+     }
+    ],
+    "t": "A trick, said the Right, and a dangerous one. “Reshuffling is not renunciation”, wrote C. Rajagopalachari. The ministers had offered a sacrifice, but it was left to Nehru whom to take at his word. “Murder, so to say, has taken the place of proposed sati.” K. M. Munshi called it “unconstitutional” that a party sends away ministers who have to answer to the legislature. “It is putting the party before the State”, said Minoo Masani. “How will it create less corruption if four Cabinet ministers resign and four other Congressmen come in their place?” Others in his party saw the wishes of the communists behind it.",
+    "s": [
+     "r-swat-nl37",
+     "p-ls-1963-08-19"
+    ]
+   }
+  },
+  {
+   "q": "How many are poor today?",
+   "left": {
+    "by": [
+     {
+      "p": "utsa-patnaik",
+      "w": "2024"
+     },
+     {
+      "n": "Prabhat Patnaik, economist",
+      "w": "2024"
+     }
+    ],
+    "t": "Far more than the government says, answer economists of the Left. Utsa Patnaik counts food, not rupees. The planners once drew the line at 2,200 calories a day for a villager. In 2011–12 68 of 100 villagers did not reach it, by 2017–18 more than 80. Who earns more also eats more, writes Prabhat Patnaik in the weekly of the CPI(M), so less food means less income. The new survey of 2022–23 was made differently and cannot be compared, he says. “No matter what spin the government gives on poverty the world knows that India is a desperately poor country.”",
+    "s": [
+     "l-patnaik-pov24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     },
+     {
+      "n": "Writers in Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Fewer than ever before, says the Right. “For five decades you have heard slogans of eradicating poverty and now 25 crore poor people have come out after defeating poverty”, Narendra Modi told the Lok Sabha in February 2025. He named four crore houses, twelve crore toilets and free grain. In June 2025 the World Bank reported that extreme poverty had fallen from 27 to 5 of 100 Indians in eleven years. The bank had just raised its line to three dollars a day, and still the number fell, wrote Organiser. It came from growth, it said, and from help that goes straight to the poor.",
+    "s": [
+     "r-modi-ls25",
+     "k-dh-pov25",
+     "r-org-pov25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "ram-manohar-lohia",
+    "who": "Ram Manohar Lohia",
+    "role": "Socialist Party, in his first speech in the Lok Sabha (our translation from Hindi)",
+    "when": "21 August 1963",
+    "text": "I want it always to be remembered that 27 crore people live on three annas a day, while three rupees a day have to be spent on the Prime Minister’s dog.",
+    "s": [
+     "p-ls-1963-08-21"
+    ]
+   },
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "Communist Party, in the Lok Sabha",
+    "when": "6 September 1963",
+    "text": "If this misery is not eliminated, there is a very thin line between hunger and anger.",
+    "s": [
+     "p-ls-1963-09-06"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "minoo-masani",
+    "who": "Minoo Masani",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "19 August 1963",
+    "text": "… all this talk of socialism, however well-intentioned it may have been, has been a cover for setting up State capitalism and bureaucracy",
+    "s": [
+     "p-ls-1963-08-19"
+    ]
+   },
+   {
+    "p": "n-g-ranga",
+    "who": "N. G. Ranga",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "6 September 1963",
+    "text": "The dispute is not between three annas and seven annas, but … whether … the actual living conditions of the general masses of this country have improved or not.",
+    "s": [
+     "p-ls-1963-09-06"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why did the communists let Nehru win?",
+    "a": "They had asked for a motion of their own. Only 36 members stood up for it, too few. J. B. Kripalani found 72 a moment later. After that the communists would not help the others. “We have no faith in you either”, Indrajit Gupta told Kripalani. For four days they attacked the prices, the taxes and the monopolies, and then they did not vote. In Rajkot, wrote Minoo Masani’s party, they had even stood with the Congress. They wanted to be rid of Morarji Desai and S. K. Patil, but not of Nehru. For P. C. Joshi the motion was a “Rightist Offensive”.",
+    "s": [
+     "p-ls-1963-08-13",
+     "p-ls-1963-08-19",
+     "r-swat-nl35",
+     "l-na-pcj63",
+     "n-tm-1963-08-30"
+    ]
+   },
+   {
+    "q": "Did Lohia open the door for the Jana Sangh?",
+    "a": "Many think so today. In 1963 his socialists and the Jana Sangh campaigned together. In 1967 they sat in the same state governments, and in 1977 in one party. “The national rise of the BJP would not have been possible” without the parties that grew out of this front, the journalist Hartosh Singh Bal wrote in 2015. Madhu Limaye had warned against it. Lohia asked him to give the idea a “trial”, and said that time would show who was right. A few months after the first of these governments came to power, he was already disappointed in them. He died in October 1967.",
+    "s": [
+     "l-limaye79",
+     "k-caravan-lohia",
+     "w-lohia",
+     "r-ddu-sarma"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "What did the Right offer to a man with three annas?",
+    "a": "Less than its speeches promised. Minoo Masani said openly that the landless labourer had gained nothing in fifteen years. But his campaign in Rajkot was fought on six issues: taxes, prices, the unready army, collective farming, gold control and corruption. Wages, or a field for those who have none, were not among them. He wanted more money for water, seed and fertiliser. But his party was against {#3-land-for-the-tiller|a limit on how much land one family may own}, the law that was meant to give some of it to the landless.",
+    "s": [
+     "p-ls-1963-08-19",
+     "r-swat-nl35",
+     "r-rajaji-satyam"
+    ]
+   },
+   {
+    "q": "What did the Swatantra Party and the Jana Sangh have in common?",
+    "a": "They had the same opponents, the Congress and the communists. Beyond that Khadilkar of the Congress could not find much. He reminded the House that C. Rajagopalachari was ready to see Kashmir “under joint control or under international authority”. For the Jana Sangh it was a part of India, and nothing else. For Masani the state should keep out of business. U. M. Trivedi of the Jana Sangh was “not averse to nationalisation of any industry for the benefit of the country”. Deendayal Upadhyaya did not hide it. There are “certain basic points to justify separate existence”, he said.",
+    "s": [
+     "p-ls-1963-08-20",
+     "p-ls-1963-08-19",
+     "r-ddu-sarma"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru, 22 August 1963",
+   "t": "He took one reproach to heart. On the road to socialism “we have not gone fast enough”. But without factories of its own, he said, the country could not even defend its freedom. He did not find the four days wasted. “Personally I am grateful for having had this motion of no confidence”, he said at the end, “and I think it has done us some good”.",
+   "s": [
+    "p-ls-1963-08-22"
+   ]
+  },
+  {
+   "who": "J. B. Kripalani, who moved the motion",
+   "t": "“The Government think that the country is rapidly progressing. The people feel depressed.” Villagers had told him that the British had ruled better. “I am ashamed. I want to bury myself in the ground when I hear such things.” That such a government was still “being tolerated” he put down to “universal vote with universal ignorance”.",
+   "s": [
+    "p-ls-1963-08-19",
+    "p-ls-1963-08-22"
+   ]
+  },
+  {
+   "who": "K. Kamaraj, January 1964",
+   "t": "Governing had taken some of its best men away from the party, he told the Congress at Bhubaneshwar. Leaders should change places from time to time. Then “the tendency to form groups” would be “greatly reduced”. One of the twelve, Lal Bahadur Shastri, doubted it from the beginning. The quarrels only moved from the ministries into the party, his biographer says.",
+   "s": [
+    "k-mankekar-lbs"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Three annas, seven and a half, or fifteen?",
+   "t": "Lohia started from a word of the Planning Commission: 60 of 100 families live on 25 rupees a month. Nehru said that he had mixed up a family with one person, and that the sum was “at least five times” higher. “I have not calculated it”, he added. The planning minister came to 7½ annas. Hiren Mukerjee brought a survey that found 6 crore people with five annas or less. Morarka of the Congress found more than seven annas. They did not all count the same thing. Some took families and others heads, some took what people earn and others what they use up.",
+   "s": [
+    "p-ls-1963-08-21",
+    "p-ls-1963-08-22",
+    "p-ls-1963-09-06"
+   ]
+  },
+  {
+   "q": "Did Nehru use the plan to make room for his daughter?",
+   "t": "Many thought so at the time. TIME wrote of a “widespread suspicion”. Others said that it was meant to throw out Morarji Desai and Jagjivan Ram. D. R. Mankekar, who wrote Shastri’s life, tells it in another way. Nehru wanted to keep Shastri, and let him go only because he insisted. When a stroke hit Nehru in January 1964, it was Shastri whom he called back, for he felt that Indira Gandhi was not ready. But some people, Mankekar adds, believed that he meant her to follow him a few years later.",
+   "s": [
+    "n-tm-1963-11-15",
+    "k-mankekar-lbs"
+   ]
+  }
+ ],
+ "people": [
+  "jawaharlal-nehru",
+  "ram-manohar-lohia",
+  "j-b-kripalani",
+  "minoo-masani",
+  "k-kamaraj",
+  "hiren-mukerjee",
+  "a-k-gopalan",
+  "renu-chakravartty",
+  "pc-joshi",
+  "n-g-ranga",
+  "c-rajagopalachari",
+  "k-m-munshi",
+  "deendayal-upadhyaya",
+  "morarji-desai",
+  "lal-bahadur-shastri",
+  "utsa-patnaik",
+  "narendra-modi"
+ ]
+}
