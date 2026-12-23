@@ -4,17 +4,159 @@
  "years": "1942–1947",
  "lead": [
   {
-   "t": "In early 1942 Japan stood at India’s door and Britain needed Indian help. Five and a half years later the British were gone, and one country had become two.",
+   "t": "In early 1942 Japan stood at India’s door, and Britain needed Indian help. {mahatma-gandhi|Gandhi} told the British to go, and the next morning he was in prison. Millions of people in Bengal starved. {subhas-chandra-bose|Subhas Chandra Bose} came with an army from the east.",
    "s": [
     "w-cripps",
+    "w-quit",
+    "w-famine",
+    "w-ina"
+   ]
+  },
+  {
+   "t": "Then the war was over, and everything moved at once. Sailors went on strike, peasants rose, and millions voted. In 1946 the streets of Calcutta were full of dead. One year later the British were gone, and one country had become two.",
+   "s": [
+    "w-navy",
+    "w-telangana",
+    "w-1946",
+    "w-calcutta",
+    "w-partition"
+   ]
+  }
+ ],
+ "story": [
+  {
+   "h": "“Do or die”",
+   "d": "1942",
+   "p": [
+    {
+     "t": "Britain was losing the war in Asia. In March it sent {#1-cripps-mission|Stafford Cripps} with an offer: freedom later, help now. The Congress said no. On 8 August Gandhi asked the British to {#1-quit-india|quit India}. By the next morning the leaders of the Congress were in jail, and the people went on without them. They cut wires, tore up rails and set up governments of their own, as in {#1-satara-parallel-government|Satara}. Not everybody took part. The communists, the Muslim League, the Hindu Mahasabha and the RSS stayed out, each for reasons of its own.",
+     "s": [
+      "w-cripps",
+      "w-quit",
+      "w-cpi",
+      "w-rss",
+      "r-mookerjee",
+      "l-satara"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Hunger, an army, and talk",
+   "d": "1943 to 1945",
+   "p": [
+    {
+     "t": "In 1943 rice cost more in Bengal than poor people could pay, and {#1-bengal-famine|a famine} killed huge numbers. From the east Bose marched with {#1-ina-red-fort|the Indian National Army} and the Japanese against British India, and lost. In the South {#1-dravida-nadu|Periyar} asked for a country for the Dravidians. In Bombay {#1-gandhi-jinnah-simla|Gandhi and Jinnah} talked for about two weeks and parted without a result.",
+     "s": [
+      "w-famine",
+      "w-ina",
+      "w-dravida",
+      "w-rajaji-formula"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The whole country moves",
+   "d": "Winter 1945–46",
+   "p": [
+    {
+     "t": "In the {#1-elections-1945-46|elections} the Congress won most of the general seats and the League most of the Muslim seats. When Bose’s officers stood trial, crowds filled the streets. In February thousands of {#1-naval-mutiny|sailors} took over their ships. {#1-peasant-risings|Peasants} rose in Bengal, Telangana and Travancore, and Kashmir told its ruler {#1-quit-kashmir|to go}.",
+     "s": [
+      "w-1946",
+      "w-trials",
+      "w-navy",
+      "w-telangana",
+      "w-tebhaga",
+      "w-vayalar",
+      "w-abdullah"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One India or two?",
+   "d": "1946",
+   "p": [
+    {
+     "t": "Three ministers from London had a last plan for an undivided India: {#1-cabinet-mission|the Cabinet Mission}. Both parties said yes, and each meant something else. {#1-assam-grouping|Assam} did not want to be put into a group. Then the League called for a day of action. {#1-calcutta-noakhali-bihar|Calcutta} burned, and after it Noakhali and Bihar.",
+     "s": [
+      "w-mission",
+      "w-bordoloi",
+      "w-calcutta",
+      "w-noakhali",
+      "w-bihar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Freedom, and a line on the map",
+   "d": "1947",
+   "p": [
+    {
+     "t": "In March {#1-punjab-unionists|Punjab’s last government of all faiths} fell, and the killing began there. {#1-one-bengal-or-two|Bengal} could have been one country, but it was divided. On 3 June the {#1-road-to-partition|plan for two countries} was made public. {#1-independent-travancore|Travancore} wanted to stand alone and gave up after 42 days. At midnight on 14 August India was free. Three days later people learned {#1-partition-independence|where the border ran}. Millions were already running for their lives.",
+     "s": [
+      "w-khizar",
+      "w-rawalpindi",
+      "w-united-bengal",
+      "w-act",
+      "w-mani",
+      "w-tryst",
+      "w-radcliffe",
+      "w-partition"
+     ]
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "k": "People who had to leave home",
+   "v": "12 to 20 million",
+   "note": "After the Partition of 1947",
+   "s": [
     "w-partition"
    ]
   },
   {
-   "t": "Everyone agrees on the dates. Almost nobody agrees on the meaning. Who won freedom? Who broke the country? Who stood aside? Most quarrels of Indian politics today began in these years.",
+   "k": "Dead in the Bengal famine",
+   "v": "0.8 to 3.8 million",
+   "note": "Estimates lie far apart",
    "s": [
-    "w-partition",
+    "w-famine"
+   ]
+  },
+  {
+   "k": "Arrested after “Quit India”",
+   "v": "Over 100,000",
+   "note": "In 1942 and the months after",
+   "s": [
     "w-quit"
+   ]
+  },
+  {
+   "k": "Joined Bose’s army",
+   "v": "About 43,000",
+   "note": "In two attempts, 1942 and 1943 to 1945",
+   "s": [
+    "w-ina"
+   ]
+  },
+  {
+   "k": "Indians who could vote in 1946",
+   "v": "1 in 10",
+   "note": "The right depended on property and income",
+   "s": [
+    "w-1946"
+   ]
+  },
+  {
+   "k": "Countries in the end",
+   "v": "2",
+   "note": "Pakistan on 14 August 1947, India on 15 August",
+   "s": [
+    "w-partition"
    ]
   }
  ],
@@ -603,36 +745,5 @@
   "punjab-unionists",
   "one-bengal-or-two",
   "independent-travancore"
- ],
- "story": [
-  {
-   "h": "TODO",
-   "p": [
-    {
-     "t": "In early 1942 Japan stood at India’s door and Britain needed Indian help. Five and a half years later the British were gone, and one country had become two.",
-     "s": [
-      "w-cripps",
-      "w-partition"
-     ]
-    },
-    {
-     "t": "Everyone agrees on the dates. Almost nobody agrees on the meaning. Who won freedom? Who broke the country? Who stood aside? Most quarrels of Indian politics today began in these years.",
-     "s": [
-      "w-partition",
-      "w-quit"
-     ]
-    }
-   ]
-  }
- ],
- "numbers": [
-  {
-   "k": "TODO",
-   "v": "1",
-   "s": [
-    "w-cripps",
-    "w-partition"
-   ]
-  }
  ]
 }

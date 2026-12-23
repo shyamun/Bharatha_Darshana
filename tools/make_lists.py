@@ -58,9 +58,14 @@ def build_list():
             acting += in_story(ev["story"])
         for pid in acting:                       # the chapter in which the story first meets a person
             first.setdefault(pid, n)
+    names = {pid: p["name"].split()[-1] for pid, p in read("people.json")["people"].items()}
     for sid in read("states.json")["states"]:
-        for pid in read(f"states/{sid}.json")["people"]:
+        page = read(f"states/{sid}.json")
+        for pid in page["people"]:
             people.setdefault(pid, {}).setdefault("places", []).append(sid)
+            for n in sorted(map(int, page["chapters"])):     # or the facts of the person's own state
+                if names[pid] in " ".join(x["t"] for x in page["chapters"][str(n)]):
+                    first.setdefault(pid, n)
     lines = lambda d: ",\n".join(f"{json.dumps(str(k))}: {json.dumps(v, ensure_ascii=False)}" for k, v in d.items())
     everybody = {pid: {**{k: p[k] for k in ("name", "role", "camp")}, **({"img": {"src": p["img"]["src"]}} if p.get("img") else {}),
                        **({"first": first[pid]} if pid in first else {}), **people.get(pid, {})}
