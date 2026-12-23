@@ -1,0 +1,446 @@
+{
+ "id": "new-map",
+ "chapter": 3,
+ "n": 5,
+ "when": "October 1953 – November 1956",
+ "start": "1953-10-01",
+ "place": "Across India",
+ "touches": [
+  "andhra-pradesh",
+  "telangana",
+  "karnataka",
+  "kerala",
+  "tamil-nadu",
+  "maharashtra",
+  "gujarat",
+  "madhya-pradesh",
+  "punjab",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "Kurnool",
+   "lon": 78.04,
+   "lat": 15.83
+  },
+  {
+   "n": "Hyderabad",
+   "lon": 78.47,
+   "lat": 17.38
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.95
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "The new map",
+ "oneLine": "India still lives inside borders left by the British and the princes. One man fasts to death for a state of his language, and three years later the whole map is drawn again.",
+ "headline": {
+  "left": "Masters of their own homes",
+  "right": "One nation, not fourteen"
+ },
+ "speakers": {
+  "left": "A. K. Gopalan and Hiren Mukerjee, communists in the Lok Sabha. Later: Harkishan Singh Surjeet and Prakash Karat of the CPI(M).",
+  "right": "M. S. Golwalkar of the RSS, and Deendayal Upadhyaya and U. M. Trivedi of the Jana Sangh. Later: L. K. Advani and M. G. Vaidya."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "15 December 1952",
+    "t": "Potti Sriramulu dies in Madras after fasting for eight weeks. He wanted a state for the people who speak Telugu. Riots follow, and four days later Nehru gives in.",
+    "s": [
+     "w-sreeramulu",
+     "w-andhrastate"
+    ]
+   },
+   {
+    "d": "1 October 1953",
+    "t": "Andhra is born, cut out of Madras. It is the first state of free India made for a language. Now others want theirs.",
+    "s": [
+     "w-andhrastate",
+     "w-sreeramulu"
+    ]
+   },
+   {
+    "d": "December 1953",
+    "t": "The government sets up a commission of three: Fazl Ali, H. N. Kunzru and K. M. Panikkar. For over a year they hear parties, newspapers and town councils all over India.",
+    "s": [
+     "w-src",
+     "p-src"
+    ]
+   },
+   {
+    "d": "30 September 1955",
+    "t": "Their report: 16 states in place of 27. Kerala and Karnataka, yes. Hyderabad is to be broken up, but Telangana should wait. No state for Punjabi, none for the Adivasis of Jharkhand, and Bombay stays a state of two languages.",
+    "s": [
+     "p-src"
+    ]
+   },
+   {
+    "d": "14–23 December 1955",
+    "t": "The Lok Sabha debates it for nine days. Nehru is the seventy-first to speak.",
+    "s": [
+     "p-ls-1955-12-14",
+     "p-ls-1955-12-21",
+     "p-ls-1955-12-23"
+    ]
+   },
+   {
+    "d": "9 August 1956",
+    "t": "After months of riots over Bombay, the House puts Gujarat, Maharashtra and the city into one big state, by 241 votes to 40.",
+    "s": [
+     "w-samyukta",
+     "p-ls-1956-08-09",
+     "p-ls-1956-08-10"
+    ]
+   },
+   {
+    "d": "1 November 1956",
+    "t": "The new map: 14 states and 6 territories. The princes who still headed some states lose that office. Bombay is split in 1960, Punjab in 1966.",
+    "s": [
+     "w-sract",
+     "w-bombay",
+     "p-src"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "States on the old map",
+    "v": "27",
+    "note": "Of three different ranks",
+    "s": [
+     "p-src"
+    ]
+   },
+   {
+    "k": "States the commission wanted",
+    "v": "16",
+    "note": "And three areas run from Delhi",
+    "s": [
+     "p-src"
+    ]
+   },
+   {
+    "k": "States on 1 November 1956",
+    "v": "14",
+    "note": "And six areas run from Delhi",
+    "s": [
+     "w-sract"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Bombay city belongs with Maharashtra. The communists said so, and so did N. C. Chatterjee of the Hindu Mahasabha and Deendayal Upadhyaya of the Jana Sangh. Men of both camps are among the 40 who voted no.",
+   "s": [
+    "p-ls-1955-12-23",
+    "p-ls-1955-12-15",
+    "r-ddu-sarma",
+    "p-ls-1956-08-09"
+   ]
+  },
+  {
+   "t": "The Nizam’s old state could not last. The commission found “striking unanimity” among the parties on that.",
+   "s": [
+    "p-src"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Does India need states at all?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1955"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1956"
+     }
+    ],
+    "t": "Yes, said A. K. Gopalan, because people live in them. A Bengali, a Punjabi and a Malayali dress, eat and speak in their own way inside one large common culture. Bengal and Uttar Pradesh had long had one language each. “Has this gone against the unity and security of India?” And a new border was no partition: anyone could still live anywhere. Hiren Mukerjee called it “a most valuable privilege” of every citizen “to live an autonomous life in his own lesser unit”. Five or six big zones might suit the officials. But people “want to be masters of their own homes in their own areas”.",
+    "s": [
+     "p-ls-1955-12-14",
+     "p-ls-1955-12-23",
+     "p-ls-1956-08-10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1955"
+     },
+     {
+      "n": "U. M. Trivedi, Jana Sangh",
+      "w": "1955"
+     }
+    ],
+    "t": "No, wrote M. S. Golwalkar two weeks after the report came out. The leaders were at each other’s throats like “so many wolves growling at one another over a carcass”. The remedy was to “bury deep for good all talk of a federal structure” and to “sweep away” the states: one country, one legislature, one government. U. M. Trivedi of the Jana Sangh told the Lok Sabha that it was almost so already. Under the Constitution the states were “municipalities and nothing else”. If the land must be divided for the sake of work, then “into convenient administrative zones but not on a linguistic basis”.",
+    "s": [
+     "r-golwalkar",
+     "p-ls-1955-12-20"
+    ]
+   }
+  },
+  {
+   "q": "Who decides where a state ends?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party",
+      "w": "1954"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1955"
+     }
+    ],
+    "t": "The people who live there. “Village is to be taken as the unit,” said the Communist Party in 1954. See which language most of a village speaks and which state it touches, then draw the line. Where the figures are doubtful, ask. Hiren Mukerjee wanted to ask even the Santhals whether they would rather live under Bengal or Bihar. But in Bombay, he said, only the rich were being heard: “the Bombay magnates, those who really own Bombay are afraid of the idea of Samyukta Maharashtra”. That was the name for one state of all who speak Marathi, with the city in it.",
+    "s": [
+     "p-cpi-vol7",
+     "p-ls-1955-12-23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1955"
+     },
+     {
+      "n": "The Jana Sangh",
+      "w": "1955"
+     }
+    ],
+    "t": "Parliament, for the whole nation, said Deendayal Upadhyaya. He saw no need to ask the state assemblies. Bombay should go to Maharashtra even if no Maharashtrian lived there, just as Calcutta is part of Bengal. “I am not prepared to accept what the people of those regions say. Should we seek their referendum on such trivial matters?” A state was only an office of one country: “There will be only one administration in the country. If this is not achieved today, it will be achieved tomorrow.” His party welcomed the report, because language was no longer “the only basis”.",
+    "s": [
+     "r-ddu-sarma"
+    ]
+   }
+  },
+  {
+   "q": "Are small states better?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "2004"
+     },
+     {
+      "n": "Prakash Karat, CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "“Small is not essentially beautiful,” said Prakash Karat of the CPI(M) in 2000, when three new states were being cut out of old ones. A big state of one language can stand up to Delhi. A small one has little of its own, so the Centre rules it easily, as in the Northeast, and large companies find it easy prey. Harkishan Singh Surjeet wrote in 2004 that the Left could not break up states that “had materialised after long struggles”. Telangana’s people did want their own, Karat granted. But “the blow it will deal to the democratic, federal structure will be serious”.",
+    "s": [
+     "k-outl-2000",
+     "l-karat-tel",
+     "l-surjeet04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2008"
+     },
+     {
+      "n": "M. G. Vaidya, RSS thinker",
+      "w": "2016"
+     }
+    ],
+    "t": "Often, yes. “Smaller units need not be always harmful,” Golwalkar had written; what he feared was states built on language alone. L. K. Advani was home minister when Chhattisgarh, Uttarakhand and Jharkhand were made in 2000. People wished it, he said, and “governance will be good in small states”. M. G. Vaidya of the RSS wanted more: several states can share one language, as the Hindi states do, and none should have more than three crore people. In 2014 the BJP voted for Telangana. “It was our duty to support it,” said Sushma Swaraj.",
+    "s": [
+     "r-golwalkar",
+     "r-advani-small",
+     "r-vaidya06",
+     "r-vaidya16",
+     "r-swaraj14"
+    ]
+   }
+  },
+  {
+   "q": "Did the new map hold India together?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party",
+      "w": "1954"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1955"
+     },
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "2004"
+     }
+    ],
+    "t": "Yes, say the communists, and they had said it would. In 1954, when the government feared that such states would pull the country apart, the party answered that they would bring “greater unity of India”. What else can unity rest on, asked Hiren Mukerjee, but the wish of different people “to be friendly with one another”? Harkishan Singh Surjeet pointed across the border. Pakistan had pressed down the hopes of its Bengalis, and Bangladesh was born. India gave in to its people and stayed whole. “Real unity can grow only out of diversity,” he wrote, not out of “a contrived unity”.",
+    "s": [
+     "p-cpi-vol7",
+     "p-ls-1955-12-23",
+     "l-surjeet04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "n": "Writer in Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "India was one long before any map, the RSS answers, and has stayed one in spite of this one. The federal system “generates and feeds separatist feelings”, wrote Golwalkar, and “negates the truth of a single nationhood”. On 1 November 2026 the weekly Organiser greeted the birthday of six states with the warnings of Ambedkar. A state of one language makes people feel closer to those who speak like them than to the Union. One strong caste can rule behind the name of a language. U. M. Trivedi had put it simply in 1955: “India has been a whole and we must feel as a whole and as one nation.”",
+    "s": [
+     "r-golwalkar",
+     "r-org-6states",
+     "p-ls-1955-12-20"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "a-k-gopalan",
+    "who": "A. K. Gopalan",
+    "role": "Communist member of Parliament",
+    "when": "14 December 1955",
+    "text": "I would like to point out that redistribution of the States does not mean partition.",
+    "s": [
+     "p-ls-1955-12-14"
+    ]
+   },
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "Communist member of Parliament",
+    "when": "23 December 1955",
+    "text": "It is only on the basis of their desire to be near each other and to be friendly with one another that we can build the India of our desire.",
+    "s": [
+     "p-ls-1955-12-23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "U. M. Trivedi",
+    "role": "Jana Sangh member of Parliament",
+    "when": "20 December 1955",
+    "text": "If we go on dividing India it gives rise to parochial claims that this portion of the territory should come to me, that portion should go to him and that portion must be grabbed by me.",
+    "s": [
+     "p-ls-1955-12-20"
+    ]
+   },
+   {
+    "p": "n-c-chatterjee",
+    "who": "N. C. Chatterjee",
+    "role": "Member of Parliament, Hindu Mahasabha, who did want states by language",
+    "when": "15 December 1955",
+    "text": "There is nothing incompatible — that is my humble submission — between national unity and regional languages and regional cultures.",
+    "s": [
+     "p-ls-1955-12-15"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "A state for every people. Why not for the Adivasis?",
+    "a": "Hiren Mukerjee told the House: “There is no case for a Jharkhand State.” His party offered self-rule for each tribe inside a larger state, since the tribes live mixed with others. The state came in 2000, under a BJP government.",
+    "s": [
+     "p-ls-1955-12-23",
+     "p-cpi-vol7",
+     "r-advani-small"
+    ]
+   },
+   {
+    "q": "Communists fought for one big Telugu state. Did they stand by it?",
+    "a": "Not all of them. In 2013 the CPI(M) was against a separate Telangana and the CPI was for it. The promises made to Telangana had been “by and large, betrayed”, the CPI(M) wrote itself.",
+    "s": [
+     "k-left-tel",
+     "l-pd-tel13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Golwalkar wanted the states swept away. Why does the BJP make new ones?",
+    "a": "The family has made its peace with them. “There is a federal system and it cannot be changed unless you have a two-thirds majority,” said Giriraj Kishore of the VHP in 2000, the year the BJP’s government made three states.",
+    "s": [
+     "k-outl-2000",
+     "r-advani-small"
+    ]
+   },
+   {
+    "q": "Why did the Jana Sangh march for Maharashtra and against a Punjabi state?",
+    "a": "If others got a state by language, said Upadhyaya, Maharashtra was “also justified”. In Punjab his party fought the same demand. The movement there, writes the author of his life, “became an anti-sikh, Hindu movement”.",
+    "s": [
+     "r-ddu-sarma"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru, December 1955",
+   "t": "On states by language: “I dislike that principle absolutely 100 per cent. as it has tended to go.” On the borders: “I find it very difficult to get passionate or excited about it.”",
+   "s": [
+    "p-ls-1955-12-21"
+   ]
+  },
+  {
+   "who": "B. R. Ambedkar, 1955",
+   "t": "He was for states of one language, but not for giants. The north was left whole and the south cut small. The result, he wrote, would be “the consolidation of the North and the balkanisation of the South”.",
+   "s": [
+    "k-amb-ling"
+   ]
+  },
+  {
+   "who": "Jaipal Singh, Jharkhand Party",
+   "t": "Those who wanted Jharkhand had won 52 of the 87 seats there, he said, “and yet we are told in this report that we did not get a majority”.",
+   "s": [
+    "p-ls-1955-12-20"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Telangana want to join Andhra?",
+   "t": "Opinion there “has still to crystallise itself”, wrote the commission. It wanted Telangana to wait until about 1961 and then decide. In the assembly 59 of its members were for the union and 25 against, but no vote was taken. The leaders signed an agreement, and the two were joined at once. In 2014 they parted.",
+   "s": [
+    "p-src",
+    "w-andhrastate"
+   ]
+  }
+ ],
+ "people": [
+  "a-k-gopalan",
+  "hiren-mukerjee",
+  "harkishan-singh-surjeet",
+  "m-s-golwalkar",
+  "deendayal-upadhyaya",
+  "l-k-advani",
+  "n-c-chatterjee",
+  "jawaharlal-nehru",
+  "b-r-ambedkar",
+  "jaipal-singh-munda",
+  "potti-sriramulu"
+ ]
+}

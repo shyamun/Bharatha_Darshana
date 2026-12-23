@@ -1,0 +1,390 @@
+{
+ "id": "hindu-code",
+ "chapter": 3,
+ "n": 4,
+ "when": "September 1951 – December 1956",
+ "start": "1951-09-17",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "west-bengal",
+  "kerala",
+  "uttarakhand"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Ambedkar’s lost bill",
+ "oneLine": "The law minister wants to let a Hindu wife leave her husband and a daughter inherit. Parliament talks his bill to death and he resigns. Four years later it comes back in pieces.",
+ "headline": {
+  "left": "A very small step, but a victory",
+  "right": "Why only the Hindus?"
+ },
+ "speakers": {
+  "left": "Renu Chakravartty, communist member of Parliament from Bengal, and Dr. Rama Rao, her party’s member from Kakinada. Later: Brinda Karat of the CPI(M).",
+  "right": "Syama Prasad Mookerjee, N. C. Chatterjee of the Hindu Mahasabha and U. M. Trivedi of the Jana Sangh. Later: Ram Madhav and Narendra Modi."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "31 August 1948",
+    "t": "B. R. Ambedkar asks the House to take up the Hindu Code: one law on marriage, divorce, property and adoption. It counts Sikhs, Jains and Buddhists as Hindus too.",
+    "s": [
+     "p-ambedkar14",
+     "w-hcb"
+    ]
+   },
+   {
+    "d": "11 December 1949",
+    "t": "The RSS holds a rally against the bill on the Ram Lila ground in Delhi. The monk Karpatri leads the protests in the country.",
+    "s": [
+     "k-atom",
+     "k-caravan-gita"
+    ]
+   },
+   {
+    "d": "17–22 September 1951",
+    "t": "With the first election close, the House goes through the bill clause by clause. After four clauses the government drops it.",
+    "s": [
+     "p-ambedkar14",
+     "k-wire-hcb"
+    ]
+   },
+   {
+    "d": "27 September 1951",
+    "t": "Ambedkar resigns. The bill is one reason. The others are the neglect of the Scheduled Castes and Backward Classes, foreign policy, Kashmir, and his own place in the cabinet.",
+    "s": [
+     "k-wire-hcb",
+     "p-ambedkar14"
+    ]
+   },
+   {
+    "d": "5 May 1955",
+    "t": "The Lok Sabha votes on the Hindu Marriage Bill. A Hindu may have only one wife or husband, and a court can end the marriage.",
+    "s": [
+     "p-ls-1955-05-05",
+     "w-hma"
+    ]
+   },
+   {
+    "d": "8 May 1956",
+    "t": "It passes the Hindu Succession Bill. A daughter inherits from her father, and a widow owns her share outright. Two more laws, on children and adoption, follow the same year.",
+    "s": [
+     "p-ls-1956-05-08",
+     "w-hsa",
+     "w-hma"
+    ]
+   },
+   {
+    "d": "2005",
+    "t": "Only now do daughters get the same right as sons in the property of the joint family.",
+    "s": [
+     "w-hsa"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Clauses passed before the bill was dropped",
+    "v": "4",
+    "note": "In September 1951, by Ambedkar’s count",
+    "s": [
+     "p-ambedkar14"
+    ]
+   },
+   {
+    "k": "Laws made out of the one bill",
+    "v": "4",
+    "note": "Passed in 1955 and 1956",
+    "s": [
+     "w-hma"
+    ]
+   },
+   {
+    "k": "Congress members against it in their own meeting",
+    "v": "20 of 120",
+    "note": "By Ambedkar’s count",
+    "s": [
+     "p-ambedkar14"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "One wife is enough. “Nobody has protested against monogamy,” said N. C. Chatterjee, who fought almost everything else in the bill.",
+   "s": [
+    "p-ls-1955-05-05"
+   ]
+  },
+  {
+   "t": "One civil law for every Indian would be better than one for Hindus. Communists, socialists, the Hindu Mahasabha and the Jana Sangh all said so in these debates.",
+   "s": [
+    "p-ls-1956-05-08",
+    "p-ls-1955-05-02",
+    "p-ls-1955-05-05"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who stopped Ambedkar?",
+   "left": {
+    "by": [
+     {
+      "p": "renu-chakravartty",
+      "w": "1955"
+     },
+     {
+      "n": "The Communist Party",
+      "w": "1953"
+     }
+    ],
+    "t": "The government gave in to the orthodox, said the communists. In 1953 they put it on their list of charges: Nehru’s government “postpones enactment of the Hindu Code Bill”. Renu Chakravartty had met the campaign in her own election. Vote for this woman, people were warned, and she will support the Code. “I said I do support the Hindu Code.” In the seat of N. C. Chatterjee, she told the House, voters heard that under the new law “your son will marry your daughter”. If they knew what the clauses really said, “90 per cent of the people would support it”.",
+    "s": [
+     "p-cpi-vol7",
+     "p-ls-1955-05-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "ram-madhav",
+      "w": "2024"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1951"
+     }
+    ],
+    "t": "Nehru did, by losing his nerve, writes Ram Madhav of the RSS. “I will die or swim with the Hindu Code Bill,” he had promised Ambedkar. Then the wind turned, in Congress as well, and he “developed cold feet”. There was no whip, so members talked until the time was gone. Later he passed the same law in four parts as his own. And was it wrong to resist in 1951? No, said Syama Prasad Mookerjee. A social reform “must have the support of the vast majority of the people of the country”, and the voters had not chosen this Parliament. In a few months they could.",
+    "s": [
+     "r-madhav-hcb",
+     "p-ambedkar14"
+    ]
+   }
+  },
+  {
+   "q": "May a wife leave her husband?",
+   "left": {
+    "by": [
+     {
+      "p": "renu-chakravartty",
+      "w": "1955"
+     }
+    ],
+    "t": "If he deserts her or is cruel to her, yes, said Renu Chakravartty. She told of girls sent back to their parents because the dowry was too small. For years they live there as a burden. “Are you going to say: ‘No; you are doomed for life?’” Even the new bill sent a deserted wife to court twice, with years in between; she “might well be an old lady” before she was free. A court could still order her back to her husband, a “barbaric relic of the past”. As for the defenders of religion: those who talk of it, she said, “do the greatest harm to religion”.",
+    "s": [
+     "p-ls-1955-05-02",
+     "p-ls-1955-05-04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-c-chatterjee",
+      "w": "1955"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1951"
+     }
+    ],
+    "t": "She already can, said N. C. Chatterjee. The Special Marriage Act of 1954 allows divorce, and couples married by the old rites may register under it too. Why then “tamper with sacramental marriages” and wound millions? Mookerjee had said the same. For millions, educated or not, a Hindu marriage cannot be dissolved. “That is a matter of religion: it is not a matter of mere body and flesh.” Let the south go “from divorce to divorce”, he joked, “but why force it on others who do not want it.” And he made an offer: “Pass the entire Hindu Code as it is; only make it optional.”",
+    "s": [
+     "p-ls-1955-04-29",
+     "p-ls-1955-05-05",
+     "p-ambedkar14"
+    ]
+   }
+  },
+  {
+   "q": "Does a daughter get her share?",
+   "left": {
+    "by": [
+     {
+      "p": "renu-chakravartty",
+      "w": "1956"
+     }
+    ],
+    "t": "Less than she was promised, said Renu Chakravartty, and still it was worth having. “The amount that is being given is being lessened daily.” Sons kept their right by birth in the family’s land. A father could will away even the little that was left for his daughter. She was “almost at one” with those who called it “a fraud upon women”. Yet in Malabar women had always held land and “managed well”. So on the last day she voted yes: “a very small step, but it is certainly a victory”. How a woman gets what the law gives her, that “has still to be fought out”.",
+    "s": [
+     "p-ls-1956-05-03",
+     "p-ls-1956-05-08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "U. M. Trivedi, Jana Sangh",
+      "w": "1956"
+     },
+     {
+      "p": "n-c-chatterjee",
+      "w": "1956"
+     }
+    ],
+    "t": "The family comes before the single heir, said the Hindu parties. Land owned in common was to be found “only in this society”, said U. M. Trivedi of the Jana Sangh. A government that talks of socialism now breaks it up into private shares. He asked the House to let the law lie: “Let this be a dead letter.” N. C. Chatterjee had wanted something bolder, one modern rule for all Hindus. This, he said, only “tinkered with the problem”. And the widow lost by it, for twelve heirs now shared at once. “Do not advertise to the world that you have elevated the widow to the highest position.”",
+    "s": [
+     "p-ls-1956-05-08"
+    ]
+   }
+  },
+  {
+   "q": "One law for all Indians?",
+   "left": {
+    "by": [
+     {
+      "n": "Dr. Rama Rao, communist",
+      "w": "1956"
+     },
+     {
+      "n": "Brinda Karat, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "In 1956 the communists hoped so. “We hope that after a few years, we will have one civil code as we have one criminal code,” said Dr. Rama Rao. Today the answer is different. “One law does not equate with gender justice in the Indian context,” writes Brinda Karat. Hindu women, too, are still worse off than Hindu men in their own law. Her party wants more laws that protect all women alike, and reform inside every community together with its women. In 2018 the government’s own Law Commission called a single code “neither necessary nor desirable”. She sees “an electoral agenda to polarise society”.",
+    "s": [
+     "p-ls-1956-05-08",
+     "w-ramarao",
+     "l-karat-ucc"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1951"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "It should have been one law from the start, this side says. “Government dare not touch the Muslim community,” said Mookerjee in 1951. If one wife is right for a Hindu, it is right for every citizen; bring a bill for all, he said, and see who objects. In 1955 N. C. Chatterjee told members that they were breaking their oath to a Constitution that asks for a common code. In 2024 Narendra Modi took it up on the Red Fort. For 75 years the country had lived with a “communal” civil code. Now it needs a secular one: “only then can we eliminate discrimination based on religion”.",
+    "s": [
+     "p-ambedkar14",
+     "p-ls-1955-05-05",
+     "r-modi-ucc"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "renu-chakravartty",
+    "who": "Renu Chakravartty",
+    "role": "Communist member of Parliament, to a member of Karpatri’s party",
+    "when": "May 1956",
+    "text": "I am a communist. But, at the same time, I am as much an embodiment of the old culture as my hon. friend Nand Lal Sharma.",
+    "s": [
+     "p-ls-1956-05-08"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Organiser",
+    "role": "The weekly close to the RSS",
+    "when": "7 December 1949",
+    "text": "We oppose the Hindu Code Bill. We oppose it because it is a derogatory measure based on alien and immoral principles.",
+    "s": [
+     "k-curran"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "How much did it matter to the party?",
+    "a": "In the printed documents of the Communist Party for 1952 to 1956, almost 900 pages, the index names the Hindu Code once. It gets one sentence, between foreign firms and the cost of the army.",
+    "s": [
+     "p-cpi-vol7"
+    ]
+   },
+   {
+    "q": "And the Muslim wife?",
+    "a": "The communists voted for a law that forbids only Hindus to take a second wife. Rama Rao found that Muslim law had been “more progressive” until then. About a man’s right to four wives he said nothing in that speech.",
+    "s": [
+     "p-ls-1956-05-08"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "What did the RSS do in the streets?",
+    "a": "One speaker at its rally called the bill “an atom bomb on Hindu society”. The next day marchers burnt effigies of Nehru and Ambedkar. Ram Madhav’s article blames Congress and Karpatri’s party. The RSS is not mentioned.",
+    "s": [
+     "k-atom",
+     "r-madhav-hcb"
+    ]
+   },
+   {
+    "q": "Did the RSS want one code for all?",
+    "a": "Golwalkar did not. Asked in 1972 if the nation needed it, he said: “I do not think so.” For unity “we need harmony, not uniformity”, and Muslims should reform their customs themselves.",
+    "s": [
+     "k-quint-ucc"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "B. R. Ambedkar, on leaving the cabinet",
+   "t": "To leave the inequality between the sexes as it is and go on passing laws about the economy, he said, is “to build a palace on a dung heap”. The Prime Minister, “although sincere, had not the earnestness and determination required to get the Hindu Code Bill through”.",
+   "s": [
+    "p-ambedkar14"
+   ]
+  },
+  {
+   "who": "J. B. Kripalani, Praja Socialist, May 1955",
+   "t": "“I charge you with communalism because you are bringing forward a law about monogamy only for the Hindu community.” Muslims were ready for it, he told the government, “but you are not brave enough to do it”.",
+   "s": [
+    "p-ls-1955-05-02"
+   ]
+  },
+  {
+   "who": "Jawaharlal Nehru, May 1955",
+   "t": "Leave Manu out of it, he said. It is not fair to call him “as a witness as to what should be done in the present conditions of India”.",
+   "s": [
+    "p-ls-1955-05-05"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why was the bill dropped in 1951?",
+   "t": "For want of time before the election, said Nehru. Ambedkar did not believe it: “other and more powerful members of the Cabinet wanted precedence for their Bills”, and the Chief Whip of Congress was the Code’s “deadliest opponent”.",
+   "s": [
+    "p-ambedkar14"
+   ]
+  },
+  {
+   "q": "Did widows gain or lose?",
+   "t": "Both. A widow now owned her share fully and could sell it or leave it to anyone. But as many as twelve heirs now shared at once, so she could get much less than before, said N. C. Chatterjee.",
+   "s": [
+    "w-hsa",
+    "p-ls-1956-05-08"
+   ]
+  }
+ ],
+ "people": [
+  "b-r-ambedkar",
+  "renu-chakravartty",
+  "syama-prasad-mookerjee",
+  "n-c-chatterjee",
+  "jawaharlal-nehru",
+  "j-b-kripalani",
+  "m-s-golwalkar",
+  "ram-madhav",
+  "narendra-modi",
+  "karpatri",
+  "rajendra-prasad"
+ ]
+}

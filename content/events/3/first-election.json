@@ -1,0 +1,384 @@
+{
+ "id": "first-election",
+ "chapter": 3,
+ "n": 2,
+ "when": "October 1951 – February 1952",
+ "start": "1951-10-21",
+ "place": "All India",
+ "touches": [
+  "himachal-pradesh",
+  "delhi",
+  "maharashtra",
+  "telangana",
+  "kerala",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Chini, the first votes",
+   "lon": 78.26,
+   "lat": 31.53
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.85,
+   "lat": 18.95
+  },
+  {
+   "n": "Nalgonda",
+   "lon": 79.27,
+   "lat": 17.05
+  }
+ ],
+ "title": "The first vote of a free people",
+ "oneLine": "Seventeen crore people, most of whom cannot read, may choose their rulers for the first time. A new party is born for the occasion, and another comes out of jail and hiding.",
+ "headline": {
+  "left": "Congress won the seats, the people had left it",
+  "right": "We began with zero"
+ },
+ "speakers": {
+  "left": "Ajoy Ghosh, general secretary of the Communist Party, S. A. Dange of Bombay and the socialist Jayaprakash Narayan. Later: Sitaram Yechury.",
+  "right": "Syama Prasad Mookerjee, who founded the Jana Sangh, its organiser Balraj Madhok and M. S. Golwalkar of the RSS. Later: J. P. Nadda."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "21 October 1951",
+    "t": "In a school in Delhi Syama Prasad Mookerjee founds the Bharatiya Jana Sangh. The RSS lends it workers, among them Deendayal Upadhyaya. The BJP of today comes from this party.",
+    "s": [
+     "r-madhok-spm",
+     "r-sarma",
+     "w-jana-sangh"
+    ]
+   },
+   {
+    "d": "25 October 1951",
+    "t": "The first votes are cast in Chini, high in the hills of Himachal, before the snow comes. Everybody aged 21 or more may vote. Each candidate has a box with a picture on it, for those who cannot read.",
+    "s": [
+     "w-election51",
+     "k-lhi-election"
+    ]
+   },
+   {
+    "d": "3 January 1952",
+    "t": "Bombay votes. B. R. Ambedkar, who left Nehru’s government in 1951, loses to a Congress man who once worked for him.",
+    "s": [
+     "p-amb-petition",
+     "w-election51"
+    ]
+   },
+   {
+    "d": "February 1952",
+    "t": "The count is over. Congress has 45 votes in every hundred and 364 of the 489 seats. Nehru is the first prime minister whom the people have elected.",
+    "s": [
+     "w-election51"
+    ]
+   },
+   {
+    "d": "In the new House",
+    "t": "The communists and their allies are second with 26 seats. The socialists have many more votes and only 12 seats. The Jana Sangh has 3.",
+    "s": [
+     "k-overstreet",
+     "w-election51",
+     "w-jana-sangh"
+    ]
+   },
+   {
+    "d": "September 1952",
+    "t": "The Socialist Party joins with the party of J. B. Kripalani. The new name is Praja Socialist Party.",
+    "s": [
+     "w-psp",
+     "l-jp-ssd"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "People on the voters’ list",
+    "v": "17.3 crore",
+    "note": "Without Jammu and Kashmir. Fewer than half came to vote",
+    "s": [
+     "w-election51",
+     "k-lhi-election"
+    ]
+   },
+   {
+    "k": "Women left off the list",
+    "v": "28 lakh",
+    "note": "They would only say whose wife or mother they were",
+    "s": [
+     "k-lhi-election"
+    ]
+   },
+   {
+    "k": "Congress seats in Parliament",
+    "v": "364 of 489",
+    "note": "With 45 of every 100 votes",
+    "s": [
+     "w-election51"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Congress won far more seats than its votes were worth, and the state had helped it. The communist Ghosh and Mookerjee, who agreed on nothing else, both said so.",
+   "s": [
+    "l-ghosh-el",
+    "r-madhok-spm"
+   ]
+  },
+  {
+   "t": "It was the largest vote the world had seen, and it was peaceful. Mookerjee thanked the officials who had made it possible.",
+   "s": [
+    "r-madhok-spm",
+    "w-election51"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who really won in 1952?",
+   "left": {
+    "by": [
+     {
+      "p": "ajoy-ghosh",
+      "w": "1952"
+     }
+    ],
+    "t": "Congress won the seats, said Ajoy Ghosh, but it had lost the people. In 1946 it still took eighty or ninety of every hundred votes. Now it took 42, and “an undemocratic electoral system” turned them into three quarters of the seats. The communists had fought with their leaders in jail or in hiding, and they came second. In Telangana, where the army had ruled for three years, Ravi Narayana Reddy got more votes than anybody else in India. Only the quarrels of its opponents had saved Congress, wrote Ghosh. And one name: “Huge pictures of Nehru adorned the walls”, so that nobody would ask what his party had done.",
+    "s": [
+     "l-ghosh-el"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1952"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "We were not beaten, said Syama Prasad Mookerjee, we had only just been born. “We began with zero,” he told his downcast workers, “and we have now got something plus everywhere.” Nehru flew about in government planes and made the new party his chief target. Balraj Madhok remembered how Mookerjee thanked him for being its “honorary publicity Secretary”. Three seats were few. But by its votes the Jana Sangh was now one of four parties that counted all over India. And was the count clean? For weeks the boxes had lain with the officials. “Congress has swept, not the polls but the ballot boxes,” Mookerjee thundered in the House.",
+    "s": [
+     "r-madhok-spm"
+    ]
+   }
+  },
+  {
+   "q": "What was the Jana Sangh for?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party of India",
+      "w": "1952"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2021"
+     }
+    ],
+    "t": "For the old masters, said the communists. In March 1952 their Central Committee put the Jana Sangh, the Hindu Mahasabha and the Ram Rajya Parishad into one drawer: “parties of feudal reaction”. Of the 87 seats they had won in the states, 51 lay in the old lands of the princes, Rajasthan and Madhya Bharat. An alliance was out of the question. Sitaram Yechury came from the other end. To end its ban, the RSS had promised Patel to keep to culture. So it “needed a political arm”, and lent Mookerjee its men. The BJP, he wrote in 2021, is “nothing else but the political arm of the RSS”.",
+    "s": [
+     "p-cpi-vol7",
+     "l-yechury"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1951"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1956"
+     }
+    ],
+    "t": "To stand up to Nehru, said Mookerjee. Congress ruled like a dictator because there was no “well-organised opposition” that could offer “an alternative government”. His party was open to all “irrespective of caste, creed or community”. But it wanted one nation, proud of one culture, and an end to weakness towards Pakistan. The help of the RSS was no secret. “I chose my tried and tested associates,” wrote M. S. Golwalkar, men who “could shoulder the burden of a new party”. Nehru threatened to crush the Jana Sangh. “I say, I will crush this crushing mentality,” Mookerjee called to the crowd in Delhi on its first evening.",
+    "s": [
+     "r-madhok-spm",
+     "r-sarma",
+     "k-aajtak-1956"
+    ]
+   }
+  },
+  {
+   "q": "Is a vote every five years enough?",
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1959"
+     }
+    ],
+    "t": "No, said Jayaprakash Narayan. He had led the socialists into the first election with great hopes and come out with twelve seats. The more elections he saw, the less he believed in them. They cost so much that they put democracy in pawn to “moneyed interests”, he wrote in 1959. They stir “unnecessary passion and excitement”, and the loudest man wins. After polling day the voter has nothing more to say. General elections “should be abolished”. Let the people of a village sit together and decide. Let them choose who sits in the next council, and those choose again, all the way up. Power must grow from below.",
+    "s": [
+     "l-jp-ssd"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "No, said M. S. Golwalkar, not as we do it now. People without schooling and a sense of duty “can easily be swayed by the baser appeals of selfishness”. What counts is the “skill and capacity to manipulate votes”. So a lawyer who knows nothing of farming sits in Parliament for the farmers. Golwalkar wanted some members chosen by district and others by calling, so that farmers would speak for farmers. In the village there should be no contest, but one council on which everybody agrees. That was India’s old way, he held. And one had to form better men first, for no form of government can replace them.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Who defeated Ambedkar?",
+   "left": {
+    "by": [
+     {
+      "p": "s-a-dange",
+      "w": "1952"
+     }
+    ],
+    "t": "His own pride, said the communists. They had asked him “with folded hands” to join their front, S. A. Dange’s lawyer told the judges, and met an “arrogant refusal”. He stood with the socialists instead. Their party saw in him an “opportunist leader”, who had served Nehru and looked to America. Each voter had two papers for two different candidates, because one of the two seats was kept for the Scheduled Castes. Dange asked for both. Nobody is forced to use his vote, said the lawyer. Today writers on the Left add another name. In a letter of January 1952 Ambedkar himself spoke of a plot by “Dange and Savarkar”.",
+    "s": [
+     "p-amb-petition",
+     "p-cpi-vol7",
+     "l-wire-amb",
+     "k-sf-ramesh"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "J. P. Nadda, BJP president",
+      "w": "2024"
+     }
+    ],
+    "t": "Congress did, says this side, and a communist helped. Nehru’s party put up his own former assistant against the maker of the Constitution. In 2024 J. P. Nadda, president of the BJP, told the Rajya Sabha that Congress had driven Ambedkar from the government and then made sure of his defeat. Organiser points to S. A. Dange, whose leaflets, it says, called him a traitor. He lost by some 14,500 votes, and 74,333 were thrown out. For the weekly he is “the first victim of fraud in the history of Indian elections”. In 1954 he stood again, in Bhandara, and again a Congress man beat him.",
+    "s": [
+     "k-sf-ramesh",
+     "r-org-amb52"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "ajoy-ghosh",
+    "who": "Ajoy Ghosh",
+    "role": "General secretary, Communist Party of India",
+    "when": "1952",
+    "text": "The people had had enough of the regime of batons and bullets. They were seeing through the sham independence which the Congress leaders had claimed to have won.",
+    "s": [
+     "l-ghosh-el"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "First president of the Jana Sangh",
+    "when": "21 October 1951",
+    "text": "We have thrown our party open to all citizens of India irrespective of caste, creed or community. … the people must be united by a bond of fellowship and understanding inspired by deep devotion and loyalty to the spirit of a common motherland.",
+    "s": [
+     "r-madhok-spm"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did the communists believe in this Parliament?",
+    "a": "Hardly. In the same manifesto in which they asked for votes, they called for a mass movement to “shatter the very state system”, and for a people’s militia in place of the police.",
+    "s": [
+     "p-cpi-vol7"
+    ]
+   },
+   {
+    "q": "Why did the Left fight itself?",
+    "a": "In seat after seat its parties stood against each other. No true democrat, wrote the communists, “need shed tears over the Socialist Party’s debacle”. The one who gained was Congress.",
+    "s": [
+     "p-cpi-vol7",
+     "l-jp-ssd"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did the RSS’s weekly trust the voters?",
+    "a": "No. Organiser was sure that Nehru “would live to confess the failure of universal adult franchise” in India. Then the poor and the unlettered stood in line in their crores, and did it well.",
+    "s": [
+     "k-wire-sen"
+    ]
+   },
+   {
+    "q": "Who was to be master in the new party?",
+    "a": "Balraj Madhok was there. The leaders of the RSS, he wrote, had a “keen desire to have the real control of the new party”. After Mookerjee’s death in 1953 its men pushed the other politicians aside.",
+    "s": [
+     "r-madhok-spm",
+     "w-jana-sangh"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru, February 1952",
+   "t": "“The so-called illiterate voter has probably taken this election more seriously than many of the literates.” His own doubts about giving everybody a vote, he wrote, were “removed completely”.",
+   "s": [
+    "p-nehru-1952"
+   ]
+  },
+  {
+   "who": "B. R. Ambedkar, January 1952",
+   "t": "How the overwhelming support of Bombay “could have been belied so grossly is really a matter for inquiry”, he said when he had lost. That spring he entered the other house, the Rajya Sabha.",
+   "s": [
+    "p-amb-petition",
+    "w-election51"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Savarkar want him beaten?",
+   "t": "A visitor had told him of a plot by “Dange and Savarkar”, Ambedkar wrote on 18 January 1952. They were angry because he had proposed to divide Kashmir. That is hearsay in a private letter, partly unreadable. Congress holds it up, and men of the BJP doubt it.",
+   "s": [
+    "k-tnm-kharge",
+    "k-sf-ramesh",
+    "l-wire-amb"
+   ]
+  },
+  {
+   "q": "Did the spoilt papers decide it?",
+   "t": "Of the 74,333, more than half lay in Dange’s own box: both papers of one voter, where only one could count. Ambedkar and the socialist Ashok Mehta, who also lost, asked judges to cancel the vote. How those people would have voted without Dange’s advice, nobody can know.",
+   "s": [
+    "p-amb-petition"
+   ]
+  }
+ ],
+ "people": [
+  "syama-prasad-mookerjee",
+  "ajoy-ghosh",
+  "jayaprakash-narayan",
+  "s-a-dange",
+  "b-r-ambedkar",
+  "jawaharlal-nehru",
+  "m-s-golwalkar",
+  "balraj-madhok",
+  "deendayal-upadhyaya",
+  "j-b-kripalani",
+  "ashok-mehta",
+  "sitaram-yechury"
+ ]
+}
