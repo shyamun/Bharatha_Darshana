@@ -40,14 +40,80 @@
  ],
  "title": "The plan and the permit",
  "oneLine": "Nehru plans the whole country in steps of five years. The Left calls it socialism on paper. The Right finds a new voice at eighty: C. Rajagopalachari starts a party against the plan.",
- "headline": {
-  "left": "Socialism on paper",
-  "right": "A car without brakes"
- },
- "speakers": {
-  "left": "Ajoy Ghosh, A. K. Gopalan and S. A. Dange, communists, and in our time Sitaram Yechury and Prabhat Patnaik.",
-  "right": "C. Rajagopalachari and Minoo Masani of Swatantra, Deendayal Upadhyaya, M. S. Golwalkar, and Narendra Modi today."
- },
+ "story": [
+  {
+   "h": "A plan for everything",
+   "d": "1951",
+   "p": [
+    {
+     "t": "{jawaharlal-nehru|Nehru} wanted the state to lead a poor country out of poverty, step by step, by plan. The first plan ran from 1951 to 1956. It put its money into farms, canals and great dams like Bhakra and Hirakud. The rains were good, and the country grew faster than the planners had hoped. A new law said that a large factory needed a licence from the government, to open and to grow.",
+     "s": [
+      "w-plans",
+      "w-licence"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Steel first",
+   "d": "1955 and 1956",
+   "p": [
+    {
+     "t": "At Avadi, near Madras, the Congress named its goal in January 1955: a “socialist pattern of society”. The next year the state took over life insurance. The second plan followed a statistician from Calcutta, P. C. Mahalanobis. He wanted India to build its own machines, so steel came first. The Soviet Union helped to build the mill at Bhilai, West Germany the one at Rourkela, and Britain the one at Durgapur.",
+     "s": [
+      "w-licence",
+      "p-ls-1956-05-23",
+      "w-plans",
+      "w-pcm",
+      "w-bhilai"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The son-in-law asks questions",
+   "d": "16 December 1957",
+   "p": [
+    {
+     "t": "Feroze Gandhi was a member of the Congress and the husband of Nehru’s daughter Indira. In the Lok Sabha he showed how the new state insurance company had bought bad shares from a speculator, Haridas Mundhra, for more than a crore of rupees. It lost most of the money. The finance minister, T. T. Krishnamachari, had to go.",
+     "s": [
+      "p-ls-1957-12-16",
+      "w-mundhra",
+      "w-ttk"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An old man starts again",
+   "d": "Summer 1959",
+   "p": [
+    {
+     "t": "{c-rajagopalachari|C. Rajagopalachari} had been the last governor-general of India and for most of his life a man of the Congress. In June 1959, at eighty, he announced a new party in Madras. It was called Swatantra, “free”. {n-g-ranga|N. G. Ranga} and {minoo-masani|Minoo Masani} joined him. It was against licences, high taxes and {#3-land-for-the-tiller|joint farms}. Nehru laughed at the “ghosts of the last century”.",
+     "s": [
+      "r-masani-raju",
+      "w-rajaji",
+      "w-swatantra",
+      "k-bs-swat"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From plan to market",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In 1962 Swatantra won 18 seats, and in 1967 it was the largest party against the Congress in the Lok Sabha. In 1974 it was dissolved. The licences lasted much longer. Most of them went after 1991. In 2015 {narendra-modi|Narendra Modi} put another body, the NITI Aayog, in the place of the Planning Commission.",
+     "s": [
+      "w-swatantra",
+      "w-licence",
+      "w-plans"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -133,6 +199,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Socialism on paper",
+  "right": "A car without brakes"
+ },
+ "speakers": {
+  "left": "Ajoy Ghosh, A. K. Gopalan and S. A. Dange, communists, and in our time Sitaram Yechury and Prabhat Patnaik.",
+  "right": "C. Rajagopalachari and Minoo Masani of Swatantra, Deendayal Upadhyaya, M. S. Golwalkar, and Narendra Modi today."
  },
  "agree": [
   {

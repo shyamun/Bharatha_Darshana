@@ -37,14 +37,81 @@
  "title": "A prisoner in Kashmir",
  "oneLine": "The founder of the Jana Sangh walks into Kashmir without a permit and dies there as a prisoner. Seven weeks later the man whose government held him is locked up himself.",
  "care": "This page speaks of a death in custody that no court or commission has ever examined. What each side says about it is a belief, not a finding.",
- "headline": {
-  "left": "He played with fire, and still he should not have been in jail",
-  "right": "He gave his life so that Kashmir stayed"
- },
- "speakers": {
-  "left": "Hiren Mukerjee and P. T. Punnoose, communist members of Parliament. Later: Prakash Karat of the CPI(M).",
-  "right": "Syama Prasad Mookerjee, the lawyer N. C. Chatterjee and Balraj Madhok of the Jana Sangh. Later: Atal Bihari Vajpayee and Amit Shah."
- },
+ "story": [
+  {
+   "h": "A state unlike the others",
+   "d": "1947 to 1952",
+   "p": [
+    {
+     "t": "When {#2-kashmir-war|Kashmir joined India}, it gave Delhi a say in only three things: defence, foreign affairs and communications. The other princely states later took over the whole Constitution. Kashmir made a constitution of its own, flew a flag of its own and had a prime minister, {sheikh-abdullah|Sheikh Abdullah}. He had {#2-kashmir-land|given the land of the great lords to the farmers}. But in Jammu, where most people are Hindus, a party called the Praja Parishad wanted to belong to India like everybody else.",
+     "s": [
+      "w-370",
+      "w-praja",
+      "k-jk-land"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A deal and a protest",
+   "d": "July to December 1952",
+   "p": [
+    {
+     "t": "In July {jawaharlal-nehru|Nehru} and Abdullah agreed in Delhi: Kashmir was part of India, but it could keep its flag and choose its own head of state. In November the Praja Parishad began to break the law on purpose, and thousands went to jail. “One constitution, one flag and one premier” was its cry, and {prem-nath-dogra|Prem Nath Dogra} its leader. {syama-prasad-mookerjee|Syama Prasad Mookerjee} and his young party, {#3-first-election|the Jana Sangh}, took its side.",
+     "s": [
+      "p-ls-1952-08-07",
+      "w-370",
+      "w-praja",
+      "r-madhok-spm"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The bridge at Madhopur",
+   "d": "11 May 1953",
+   "p": [
+    {
+     "t": "Nobody could enter Kashmir without a permit from the government. Mookerjee would not ask for one. If Kashmir was a part of India, he said, an Indian needed no paper to go there. On 8 May he left Delhi by train with a few companions, among them a young man named {atal-bihari-vajpayee|Atal Bihari Vajpayee}. Crowds waited for him at the stations. The Indian police let him pass. On the other side of the river the police of Kashmir arrested him and took him to a small cottage above the Dal Lake.",
+     "s": [
+      "r-madhok-spm",
+      "r-roy-spm",
+      "w-mookerjee"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Forty-three days",
+   "d": "23 June 1953",
+   "p": [
+    {
+     "t": "In June he fell ill, with fever and pain. The doctor spoke of pleurisy and gave him an injection that he had not wanted. On the 22nd he was taken to a hospital, and early the next morning he was dead. He was 51. Officially his heart had failed. In Calcutta huge crowds walked behind his body. His mother asked Nehru for an inquiry, and it was never held.",
+     "s": [
+      "r-roy-spm",
+      "w-mookerjee",
+      "p-ls-1953-09-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The jailer in jail",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "By then Abdullah and Nehru had fallen out. His opponents said that Abdullah wanted a country of his own, and he denied it. In the night of 8 August he was dismissed and arrested. {bakshi-ghulam-mohammad|Bakshi Ghulam Mohammad}, his deputy, took over. The case against Abdullah was never decided, and in 1964 it was dropped. The permit was done away with. Kashmir’s special place in the Constitution lasted until 5 August 2019.",
+     "s": [
+      "w-abdullah",
+      "k-tribune-1953",
+      "k-abdullah",
+      "w-mookerjee",
+      "w-370"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -108,7 +175,7 @@
    },
    {
     "k": "People jailed in the protests",
-    "v": "about 10,000",
+    "v": "About 10,000",
     "note": "In Jammu, Punjab and Delhi, by one estimate",
     "s": [
      "w-praja"
@@ -116,13 +183,21 @@
    },
    {
     "k": "Years until the case against Abdullah was dropped",
-    "v": "nearly 11",
+    "v": "Nearly 11",
     "note": "From August 1953 to April 1964",
     "s": [
      "w-abdullah"
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "He played with fire, and still he should not have been in jail",
+  "right": "He gave his life so that Kashmir stayed"
+ },
+ "speakers": {
+  "left": "Hiren Mukerjee and P. T. Punnoose, communist members of Parliament. Later: Prakash Karat of the CPI(M).",
+  "right": "Syama Prasad Mookerjee, the lawyer N. C. Chatterjee and Balraj Madhok of the Jana Sangh. Later: Atal Bihari Vajpayee and Amit Shah."
  },
  "agree": [
   {

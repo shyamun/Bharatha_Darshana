@@ -30,14 +30,88 @@
  ],
  "title": "Two weeklies against the government",
  "oneLine": "A paper close to the communists and a paper close to the RSS are gagged within two days, go to the Supreme Court, and win. A year later Nehru changes the Constitution.",
- "headline": {
-  "left": "They banned the truth about Salem jail",
-  "right": "One man’s temper rewrote the Constitution"
- },
- "speakers": {
-  "left": "Romesh Thapar, editor of the weekly Cross Roads, the socialist Jayaprakash Narayan and Hiren Mukerjee, communist member of Parliament. Later: Sitaram Yechury.",
-  "right": "K. R. Malkani, editor of the weekly Organiser, Syama Prasad Mookerjee and the lawyer N. C. Chatterjee. Later: Arun Jaitley and Narendra Modi."
- },
+ "story": [
+  {
+   "h": "Two papers, two orders",
+   "d": "March 1950",
+   "p": [
+    {
+     "t": "India had been a republic for five weeks, and its {#2-constitution|new Constitution} promised every citizen free speech. On 1 March the government of Madras shut out Cross Roads, an English weekly from Bombay. Its editor, {romesh-thapar|Romesh Thapar}, stood close to the communists. He had attacked the government again and again over the jail of Salem, where a firing on communist prisoners had left 22 dead.",
+     "s": [
+      "k-burra",
+      "k-chandrachud"
+     ]
+    },
+    {
+     "t": "The next day it was the turn of a paper from the other end of politics. Organiser spoke for the RSS, and {k-r-malkani|K. R. Malkani} was its editor. It was writing at length about {#2-bengal-1950|the terror against Hindus in East Bengal}. From now on, said an order from the chief commissioner of Delhi, it had to show a censor whatever it wanted to print on Pakistan and on quarrels between the religions, down to the cartoons.",
+     "s": [
+      "k-burra"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judges say no",
+   "d": "26 May 1950",
+   "p": [
+    {
+     "t": "Both papers went straight to the Supreme Court, and both won on the same day, by five judges to one. A government may limit speech to save the state itself, said the court. The fear of some disorder is not enough.",
+     "s": [
+      "k-chandrachud"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "More laws fall",
+   "d": "1950 and 1951",
+   "p": [
+    {
+     "t": "Judges in other cities followed. And the government lost on more than newspapers. The High Court in Patna struck down the law that took the great estates of Bihar from their landlords. The Supreme Court ended a rule in Madras that shared out college seats and government jobs by caste and community.",
+     "s": [
+      "k-chandrachud",
+      "k-first75",
+      "w-champakam"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Constitution is changed",
+   "d": "May and June 1951",
+   "p": [
+    {
+     "t": "{jawaharlal-nehru|Nehru} did not wait for {#3-first-election|the first election}, which was only months away. On 10 May he brought in a bill to change the Constitution. The state would now be able to limit speech for the sake of public order and of friendship with other countries, and to stop people from calling for crimes. Thirteen land laws were put out of the reach of the courts. And the states could again make special rules for backward classes.",
+     "s": [
+      "w-first-am",
+      "k-chandrachud",
+      "k-first75"
+     ]
+    },
+    {
+     "t": "{syama-prasad-mookerjee|Syama Prasad Mookerjee} led the fight against it in Parliament. The socialist {jayaprakash-narayan|Jayaprakash Narayan} saw no danger to the state that could justify it. {b-r-ambedkar|B. R. Ambedkar}, the law minister, defended the bill. One word was missing in it, members told him: “reasonable”. It was put in, and so the courts could still test whether a limit went too far. On 18 June the change became law.",
+     "s": [
+      "k-lhi-first",
+      "p-ambedkar15",
+      "k-first75",
+      "w-first-am"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The list grows",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Those limits stand in the Constitution to this day. So does the list of laws that began with thirteen. Later governments added many more to it. In 2007 the Supreme Court said that it may test the newer ones all the same.",
+     "s": [
+      "k-first75"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -113,6 +187,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "They banned the truth about Salem jail",
+  "right": "One man’s temper rewrote the Constitution"
+ },
+ "speakers": {
+  "left": "Romesh Thapar, editor of the weekly Cross Roads, the socialist Jayaprakash Narayan and Hiren Mukerjee, communist member of Parliament. Later: Sitaram Yechury.",
+  "right": "K. R. Malkani, editor of the weekly Organiser, Syama Prasad Mookerjee and the lawyer N. C. Chatterjee. Later: Arun Jaitley and Narendra Modi."
  },
  "agree": [
   {

@@ -41,14 +41,89 @@
  ],
  "title": "The new map",
  "oneLine": "India still lives inside borders left by the British and the princes. One man fasts to death for a state of his language, and three years later the whole map is drawn again.",
- "headline": {
-  "left": "Masters of their own homes",
-  "right": "One nation, not fourteen"
- },
- "speakers": {
-  "left": "A. K. Gopalan and Hiren Mukerjee, communists in the Lok Sabha. Later: Harkishan Singh Surjeet and Prakash Karat of the CPI(M).",
-  "right": "M. S. Golwalkar of the RSS, and Deendayal Upadhyaya and U. M. Trivedi of the Jana Sangh. Later: L. K. Advani and M. G. Vaidya."
- },
+ "story": [
+  {
+   "h": "Lines that others had drawn",
+   "d": "Before 1952",
+   "p": [
+    {
+     "t": "India still lived inside the borders of the British and the princes. There were 27 states of three ranks. In Madras alone people spoke Tamil, Telugu, Malayalam and Kannada. In 1920 the Congress had promised a state for every great language. But after Partition {jawaharlal-nehru|Nehru} feared for the unity of the country, and {#2-languages|the promise was put off}.",
+     "s": [
+      "p-src",
+      "w-src",
+      "w-sract"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A man starves for a state",
+   "d": "15 December 1952",
+   "p": [
+    {
+     "t": "In Madras {potti-sriramulu|Potti Sriramulu} stopped eating. He wanted a state for all who spoke Telugu. Week after week the government did nothing. After eight weeks he was dead. Riots broke out in many towns, and the police shot seven people dead. Four days later Nehru gave in. On 1 October 1953 Andhra was born, the first state of free India made for a language.",
+     "s": [
+      "w-sreeramulu",
+      "w-andhrastate"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three men and a map",
+   "d": "1954 and 1955",
+   "p": [
+    {
+     "t": "Now everybody asked for a new border. A commission of three travelled through the country for more than a year. In September 1955 it proposed 16 states. Kerala and Karnataka were to be made, and the state of the Nizam was to be broken up. But Bombay should remain a state of two languages. A state for Punjabi, which many Sikhs wanted, was refused, and so was Jharkhand, which Adivasis had asked for.",
+     "s": [
+      "w-src",
+      "p-src"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The fight for Bombay",
+   "d": "Winter 1955 to summer 1956",
+   "p": [
+    {
+     "t": "The hardest question was who should have Bombay city. In November the police fired on a crowd at Flora Fountain in the middle of the city. By one count 106 people had been shot before the struggle was over. In August 1956 the Lok Sabha put Gujarat, Maharashtra and the city into one big state, by 241 votes to 40.",
+     "s": [
+      "w-samyukta",
+      "p-ls-1956-08-10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The new map",
+   "d": "1 November 1956",
+   "p": [
+    {
+     "t": "On this day the map was redrawn, with 14 states and 6 territories. Each of the four great languages of the south now had a state of its own. The princes who still headed some of the states lost that last office. The division into three ranks was gone.",
+     "s": [
+      "w-sract",
+      "p-src"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The map moves on",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Bombay was split in 1960 after all, and Punjab in 1966. Telangana had been joined to Andhra in 1956, though the commission had wanted it to wait. In 2014 the two parted again.",
+     "s": [
+      "w-bombay",
+      "w-andhrastate",
+      "w-sract",
+      "p-src"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -136,6 +211,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Masters of their own homes",
+  "right": "One nation, not fourteen"
+ },
+ "speakers": {
+  "left": "A. K. Gopalan and Hiren Mukerjee, communists in the Lok Sabha. Later: Harkishan Singh Surjeet and Prakash Karat of the CPI(M).",
+  "right": "M. S. Golwalkar of the RSS, and Deendayal Upadhyaya and U. M. Trivedi of the Jana Sangh. Later: L. K. Advani and M. G. Vaidya."
  },
  "agree": [
   {

@@ -35,14 +35,80 @@
  ],
  "title": "Ambedkar becomes a Buddhist",
  "oneLine": "The man who drafted the Constitution gives up the religion he was born in, and hundreds of thousands go with him. The Right says he never really left. The Left says: read his vows.",
- "headline": {
-  "left": "Read his vows",
-  "right": "The leap fell short"
- },
- "speakers": {
-  "left": "Renu Chakravartty and E. M. S. Namboodiripad, communists, Ram Manohar Lohia, the scholar Anand Teltumbde, and the CPI(M).",
-  "right": "V. D. Savarkar and V. G. Deshpande of the Hindu Mahasabha, and M. S. Golwalkar, Dattopant Thengadi and Balasaheb Deoras of the RSS."
- },
+ "story": [
+  {
+   "h": "A promise at Yeola",
+   "d": "1935",
+   "p": [
+    {
+     "t": "{b-r-ambedkar|B. R. Ambedkar} was born among the Mahars, whom other Hindus would not touch. He became a lawyer and their leader. For five years his people had stood before a temple in Nashik and asked in vain to be let in. In 1935, at Yeola, he made a promise: he had been born a Hindu, but he would not die one. He looked at Islam, at Christianity and at the faith of the Sikhs.",
+     "s": [
+      "w-ambedkar",
+      "k-telt-islam",
+      "k-dh-conv",
+      "w-dalitbud"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Out of power",
+   "d": "1951 to 1956",
+   "p": [
+    {
+     "t": "He had drafted {#2-constitution|the Constitution}, but {#3-hindu-code|his law for Hindu women failed} and he left the cabinet. He lost {#3-first-election|the first election} and tried once more in 1954, again in vain. By now he was a sick man. In these years he wrote his last book, on the Buddha and his teaching.",
+     "s": [
+      "w-ambedkar",
+      "w-election51",
+      "p-ambedkar14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A field in Nagpur",
+   "d": "14 October 1956",
+   "p": [
+    {
+     "t": "On the day when Hindus celebrate Dussehra, hundreds of thousands of his people came to an open field in Nagpur. An old monk from Burma gave the vows of a Buddhist to Ambedkar and his wife. Then Ambedkar turned to the crowd and gave the vows to them, and with them twenty-two of his own. In one of them they gave up the religion they were born in. Two days later some 300,000 more people followed at Chandrapur.",
+     "s": [
+      "w-deeksha",
+      "w-dalitbud",
+      "w-vows",
+      "p-amb-conv"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fifty-three days",
+   "d": "6 December 1956",
+   "p": [
+    {
+     "t": "In November he spoke in Kathmandu on the Buddha and Karl Marx. In the early hours of 6 December he died in his sleep in Delhi. The Lok Sabha closed for the day. {jawaharlal-nehru|Nehru}, communists and men of the Hindu Mahasabha all honoured him there. In Bombay half a million people came to his cremation by the sea.",
+     "s": [
+      "p-amb-bkm",
+      "w-ambedkar",
+      "p-ls-1956-12-06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eighteen times as many",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In 1957 his followers founded the Republican Party, as he had planned. By 1961 India had almost eighteen times as many Buddhists as ten years before. At first Dalits who became Buddhists lost their claim to reserved seats and jobs. Since 1990 they keep it. Great crowds come to the field in Nagpur every year.",
+     "s": [
+      "w-rpi",
+      "w-dalitbud",
+      "w-deeksha"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -102,7 +168,7 @@
   "numbers": [
    {
     "k": "New Buddhists at Nagpur",
-    "v": "about 365,000",
+    "v": "About 365,000",
     "note": "Estimates run from 300,000 to nearly half a million",
     "s": [
      "w-dalitbud",
@@ -127,6 +193,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Read his vows",
+  "right": "The leap fell short"
+ },
+ "speakers": {
+  "left": "Renu Chakravartty and E. M. S. Namboodiripad, communists, Ram Manohar Lohia, the scholar Anand Teltumbde, and the CPI(M).",
+  "right": "V. D. Savarkar and V. G. Deshpande of the Hindu Mahasabha, and M. S. Golwalkar, Dattopant Thengadi and Balasaheb Deoras of the RSS."
  },
  "agree": [
   {

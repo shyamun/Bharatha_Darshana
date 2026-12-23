@@ -37,14 +37,79 @@
  ],
  "title": "The first vote of a free people",
  "oneLine": "Seventeen crore people, most of whom cannot read, may choose their rulers for the first time. A new party is born for the occasion, and another comes out of jail and hiding.",
- "headline": {
-  "left": "Congress won the seats, the people had left it",
-  "right": "We began with zero"
- },
- "speakers": {
-  "left": "Ajoy Ghosh, general secretary of the Communist Party, S. A. Dange of Bombay and the socialist Jayaprakash Narayan. Later: Sitaram Yechury.",
-  "right": "Syama Prasad Mookerjee, who founded the Jana Sangh, its organiser Balraj Madhok and M. S. Golwalkar of the RSS. Later: J. P. Nadda."
- },
+ "story": [
+  {
+   "h": "A list of seventeen crore names",
+   "d": "1950 and 1951",
+   "p": [
+    {
+     "t": "Under the British only people with property or a taxable income could vote. Now every man and woman of 21 had a vote, though only about 18 in 100 Indians could read. Nobody even had a list of who they all were. Sukumar Sen, the first election commissioner, sent people from door to door, and 16,500 clerks typed the names. Some 28 lakh women were left off, because they would only say whose wife or mother they were.",
+     "s": [
+      "k-lhi-election",
+      "w-election51"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Old friends as rivals",
+   "d": "Autumn 1951",
+   "p": [
+    {
+     "t": "The Congress had led the country to freedom. Now men who had worked with it stood against it. {#2-socialists-leave|The socialists} had walked out in 1948. {j-b-kripalani|J. B. Kripalani}, its president in the year of independence, had a party of his own. {b-r-ambedkar|B. R. Ambedkar} had {#3-hindu-code|just left the cabinet}. On 21 October 1951 {syama-prasad-mookerjee|Syama Prasad Mookerjee}, a minister until the year before, founded the Jana Sangh in a girls’ school in Delhi. The RSS lent him workers like {deendayal-upadhyaya|Deendayal Upadhyaya}. The communists, who had {#2-communist-revolt|fought with guns} not long ago, stood for election too.",
+     "s": [
+      "r-madhok-spm",
+      "r-sarma",
+      "w-kripalani",
+      "k-overstreet",
+      "w-election51"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first box",
+   "d": "25 October 1951",
+   "p": [
+    {
+     "t": "At Chini, high in the Himalayas, people voted first, before the winter snow could close the paths. Every candidate had a steel box of his own with a picture on it: two oxen for the Congress, a lamp for the Jana Sangh. So nobody had to read. One factory in Bombay made more than twelve lakh of these boxes.",
+     "s": [
+      "k-lhi-election",
+      "w-election51"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "January and February 1952",
+   "p": [
+    {
+     "t": "Most of the country voted in the first weeks of 1952. The Congress of {jawaharlal-nehru|Nehru} won 364 of the 489 seats, though more than half of the votes had gone to others. The communists and their allies came second with 26 seats and did well in Madras, Hyderabad, West Bengal and Travancore-Cochin. The socialists of {jayaprakash-narayan|Jayaprakash Narayan} had far more votes than they, but only twelve seats. The Jana Sangh had three. In Bombay Ambedkar lost to a Congress man who had once been his assistant.",
+     "s": [
+      "w-election51",
+      "k-overstreet",
+      "w-jana-sangh",
+      "p-amb-petition"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five years later, again",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In September 1952 the socialists and the party of Kripalani joined hands as the Praja Socialist Party. The first Lok Sabha sat for its full five years, and then India voted again. “My respect for him has gone up,” Nehru had written about the voter who could not read.",
+     "s": [
+      "w-psp",
+      "w-election51",
+      "p-nehru-1952"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -124,6 +189,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "Congress won the seats, the people had left it",
+  "right": "We began with zero"
+ },
+ "speakers": {
+  "left": "Ajoy Ghosh, general secretary of the Communist Party, S. A. Dange of Bombay and the socialist Jayaprakash Narayan. Later: Sitaram Yechury.",
+  "right": "Syama Prasad Mookerjee, who founded the Jana Sangh, its organiser Balraj Madhok and M. S. Golwalkar of the RSS. Later: J. P. Nadda."
  },
  "agree": [
   {
