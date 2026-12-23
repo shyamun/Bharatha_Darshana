@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 22 December 2026.
+Last updated: 23 December 2026.
 
 ## 1. What the owner wants
 
@@ -16,7 +16,13 @@ Last updated: 22 December 2026.
 
 ## 2. Where things stand
 
-Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth. The engine is complete for reading: switch, three themes, three layouts, five text sizes, sources, people, states, listen, share, print, offline.
+Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth.
+
+Chapter 2 (1947–1950) is written: thirteen events at the Centre and nine stories from the states. The owner has not commented on it yet.
+
+New work goes on the branch `chapter-2-draft` and is merged to `main`, which is the live site, whenever a piece is finished and tested.
+
+The engine is complete for reading: switch, three themes, three layouts, five text sizes, sources, people, states, listen, share, print, offline.
 
 ## 3. Questions for the owner
 
@@ -31,7 +37,6 @@ Chapter 1 (1942–1947) is written: twelve events at the Centre and seven storie
 
 | | Years | Working title |
 |---|---|---|
-| 2 | 1947–1950 | Making the Union |
 | 3 | 1950–1964 | Nehru's India |
 | 4 | 1964–1975 | From Shastri to Indira |
 | 5 | 1975–1977 | The Emergency |
@@ -45,11 +50,12 @@ Chapter 1 (1942–1947) is written: twelve events at the Centre and seven storie
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
 
-### Chapter 1
+### Chapters 1 and 2
 
-- A historian from each side should read it.
+- A historian from each side should read them.
+- More stories from the states for 1947–1950: Manipur and Tripura, Nagaland, Kerala, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- About half of the people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- A third of the people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### Features that can come later

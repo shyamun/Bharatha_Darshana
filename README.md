@@ -4,7 +4,7 @@
 
 **Read it here: <https://shyamun.github.io/Bharatha_Darshana/>**
 
-> **Draft.** Chapter 1 (1942–1947) is written and checked against the sources listed on each page. It was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
+> **Draft.** Chapters 1 and 2 (1942–1950) are written and checked against the sources listed on each page. It was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
 
 ![The home page on a laptop, with the Left on one side and the Right on the other](docs/pictures/laptop.webp)
 
@@ -14,11 +14,13 @@
 
 ## What is ready
 
-- **Chapter 1, Quit India to Partition**: twelve events at the Centre and seven stories from the states, and a chapter page with the short story, the camps, a table of who stood where, and the dates before 1942.
+- **Chapter 1, Quit India to Partition (1942–1947)**: twelve events at the Centre and seven stories from the states.
+- **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and nine stories from the states.
+- **A page for each chapter** with the short story, the camps, a table of who stood where, and the dates that explain the start.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there.
-- **74 people**, each with one life story that never changes and then how each side sees that person.
-- **More than 350 sources**, each marked as a reference page, a first-hand document, a study, or a writer of the Left or the Right.
-- The other eleven chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
+- **86 people**, each with one life story that never changes and then how each side sees that person.
+- **More than 500 sources**, each marked as a reference page, a first-hand document, a study, or a writer of the Left or the Right.
+- The other ten chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 
@@ -79,8 +81,8 @@ index.html, sw.js, offline-files.js, manifest.webmanifest
 assets/css/app.css        one stylesheet for all layouts and colours
 assets/js/                boot (first paint), settings, place (keeps the reader's place), cite (sources), views/
 content/index.json        the twelve chapters
-content/chapters/1.json   the chapter page
-content/events/1/*.json   one file for each event
+content/chapters/*.json   a page for each chapter
+content/events/*/*.json   one file for each event, in a folder for its chapter
 content/states.json       the states, and content/states/*.json with a page for each
 content/people.json       people and picture credits
 content/sources.json      every source, once

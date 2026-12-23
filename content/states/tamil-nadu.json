@@ -1,11 +1,12 @@
 {
  "id": "tamil-nadu",
  "lead": {
-  "t": "The main quarrel here was not between Left and Right. It was between Congress and a movement that asked whether the south belonged in India at all. Periyar led it. In 1949 his best speaker left him and founded the party that still leads one side of the state’s politics.",
+  "t": "The main quarrel here was not between Left and Right. It was between Congress and a movement that asked whether the south belonged in India at all. Periyar led it. In 1949 his best speaker left him and founded the DMK. The DMK and a party that later split from it governed the state in turns from 1967, until a new party beat both in 2026.",
   "s": [
    "w-tamil-nadu",
    "w-dk",
-   "w-dmk"
+   "w-dmk",
+   "w-tn26"
   ]
  },
  "pins": [
@@ -49,8 +50,9 @@
   "2": [
    {
     "d": "1948",
-    "t": "A new agitation begins against the teaching of Hindi in schools.",
+    "t": "Hindi lessons in schools bring a new agitation. Periyar is arrested in August and again in December, and then calls the protest off.",
     "s": [
+     "w-hindi-tn",
      "w-periyar"
     ]
    },
@@ -68,12 +70,27 @@
      "w-dmk",
      "w-anna"
     ]
+   },
+   {
+    "d": "26 September 1949",
+    "t": "The government of Madras bans the Communist Party.",
+    "s": [
+     "p-madras-ban"
+    ]
+   },
+   {
+    "d": "11 February 1950",
+    "t": "Guards open fire inside Salem jail. Twenty-two communist prisoners die.",
+    "s": [
+     "p-patel9"
+    ]
    }
   ]
  },
  "people": [
   "e-v-ramasamy",
   "c-n-annadurai",
-  "c-rajagopalachari"
+  "c-rajagopalachari",
+  "p-ramamurti"
  ]
 }

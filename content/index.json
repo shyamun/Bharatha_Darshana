@@ -5,7 +5,7 @@
  "wall": {"year": "1947", "left": "Freedom comes, and the poor pay for it", "right": "Freedom comes, with the motherland cut", "event": "1/partition-independence"},
  "chapters": [
   {"n": 1, "years": "1942–1947", "title": "Quit India to Partition", "about": "Quit India, Bose’s army, the Bengal famine, failed talks, riots, and two new countries.", "ready": true},
-  {"n": 2, "years": "1947–1950", "title": "Making the Union", "about": "Princely states, Kashmir, the murder of Gandhi, the RSS ban and the Constitution.", "ready": false},
+  {"n": 2, "years": "1947–1950", "title": "Making the Union", "about": "Princely states, Kashmir, the murder of Gandhi, the RSS ban and the Constitution.", "ready": true},
   {"n": 3, "years": "1950–1964", "title": "Nehru’s India", "about": "The first elections, the Jana Sangh, linguistic states, five-year plans and the war with China.", "ready": false},
   {"n": 4, "years": "1964–1975", "title": "From Shastri to Indira", "about": "Two wars, the Congress split, Naxalbari, Bangladesh and the JP movement.", "ready": false},
   {"n": 5, "years": "1975–1977", "title": "The Emergency", "about": "Twenty-one months with rights suspended, and the election that ended them.", "ready": false},

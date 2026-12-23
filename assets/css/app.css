@@ -440,6 +440,7 @@ main section, .jump + * { scroll-margin-top: calc(var(--bar) + 8px); }
 [data-layout="laptop"][data-side="both"] .row .L { text-align: right; }
 [data-layout="laptop"] .row .L:has(+ .R), [data-layout="laptop"] .row .R { transition: background .15s; }
 [data-layout="laptop"] .row:hover .L { background: var(--L-line); } [data-layout="laptop"] .row:hover .R { background: var(--R-line); }
+[data-layout="laptop"] .camps { --spine: 300px; }
 [data-layout="laptop"] .camps .mid { text-align: left; }
 [data-layout="laptop"] .camps .mid .who-cards { grid-template-columns: 1fr 1fr; }
 [data-layout="laptop"] .outside-camps { padding-top: 2.25rem; }

@@ -25,8 +25,10 @@ export const picture = (person, size = 120) => person.img
   ? `<img src="${esc(person.img.src)}" alt="" width="${size}" height="${Math.round(size * 1.2)}" loading="lazy" decoding="async">`
   : `<span class="letters" aria-hidden="true">${esc(initials(person.name))}</span>`;
 
+// A place where a very long name (Namboodiripad) may be divided with a hyphen when a card is narrow.
+const soft = (name) => name.replace(/\p{L}{12,}/gu, (w) => w.replace(/^(.{6,}?[aeiouy](?:(?:sh|[^aeiouy])(?=[^aeiouyh]h?[aeiouy]))?)(?=[^aeiouyh]h?[aeiouy].)/, '$1\u00AD'));
 export const personCard = (id, person) => `<a class="who-card camp-${person.camp}" href="#person-${id}">
-  <span class="pic">${picture(person)}</span><span class="who-name">${esc(person.name)}</span><span class="who-role">${esc(person.role)}</span></a>`;
+  <span class="pic">${picture(person)}</span><span class="who-name">${esc(soft(person.name))}</span><span class="who-role">${esc(person.role)}</span></a>`;
 
 // Who holds a view: a small picture, the name and the year. A person with a page of their own is a link.
 // people is the short list from content/list.json.
