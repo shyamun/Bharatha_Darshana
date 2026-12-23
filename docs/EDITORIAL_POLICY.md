@@ -1,17 +1,20 @@
 # Editorial policy
 
-Bharatha Darshana tells Indian politics from 1942 to 2026 twice, from the Left and from the Right, over one set of facts. These rules keep that fair. `tools/check_content.py` tests the ones a program can test.
+Bharatha Darshana tells every event of Indian politics from 1942 to 2026 as one story first, for every reader. Then it lets the Left and the Right say what they make of it. These rules keep that fair. `tools/check_content.py` tests the ones a program can test.
 
-## 1. Facts first, and only once
+## 1. The story first
 
-- Dates, numbers, documents and quotes stand in **What happened**, above the tellings. They never change with the switch.
+- The story, the numbers, the days and the people come first on every page, complete, and they never change with the switch.
+- The story takes no side. It does not say what the Left or the Right thinks, and it does not use the words of one side for the deeds of the other. If only one side says something, it belongs further down, in that side's telling.
+- It is told in the order in which it happened, from the background to what came after, in short plain sentences.
+- The switch **Left, Both, Right** stands only below the story. The home page, the states and the list of people have none.
 - When sources give different numbers, print the range and say whose number it is.
 - Every passage has a source. A claim without one is left out, or marked "Not checked yet".
 
 ## 2. Each side at its strongest
 
 - Write each telling the way that side's own thinkers would argue it, from their own books, papers and speeches where possible.
-- A telling may interpret and judge. It may not contradict the facts above it.
+- A telling may interpret and judge. It may not contradict the story above it.
 - Do not mock, and do not hide a weak argument inside the telling. Weak points belong under **Hard questions**.
 
 ## 3. Equal treatment
@@ -40,7 +43,7 @@ Ambedkarite, Dravidian, Sikh, Muslim, tribal, regional and women's voices get th
 
 - Every state and union territory of today has a page, in every chapter, even if there is little to tell.
 - A state's page uses its name and shape of today and says what the place was then.
-- A story from a state is told by the people of that place first. The view from Delhi comes second.
+- A story from a state is told through the people of that place first. The view from Delhi comes second.
 
 ## 7. Violence
 
@@ -57,7 +60,7 @@ Ambedkarite, Dravidian, Sikh, Muslim, tribal, regional and women's voices get th
 
 ## 9. The site does not judge
 
-No page says which side is right. Where both sides agree, the page says so. Where a question is open, it stands under **Still disputed**.
+No page says which side is right. Where a question is open, it stands under **Still disputed**, before the two sides speak. Where both sides agree, the page says so.
 
 ## 10. Sources
 

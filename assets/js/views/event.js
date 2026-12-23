@@ -1,6 +1,6 @@
 // One event, at the Centre or in a state. First the whole story with its numbers and its days, the same for
-// every reader, and what is agreed or still open. Only then the two sides: how the Left, the Right, or both
-// tell it, and what each of them would rather not be asked.
+// every reader, and what nobody knows for sure. Only then the two sides: where they agree, how the Left, the
+// Right, or both tell it, and what each of them would rather not be asked.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { cite, sourceList } from '../cite.js';
@@ -20,8 +20,8 @@ export async function event(n, id) {
   const story = storyText(ev.story);
   const numbers = figures(ev.facts.numbers);
   const days = dayList(ev.facts.steps);
-  const agree = agreed(ev.agree);
   const disputed = ev.disputed.map((d) => `<li><b data-say>${esc(d.q)}</b><p data-say>${esc(d.t)}${cite(d.s)}</p></li>`).join('');
+  const agree = agreed(ev.agree);
 
   const slab = (side) => `<p class="by">${t(`by.${side}`)}</p><p class="headline" data-say>${esc(ev.headline[side])}</p><p class="speakers"><b>${t('ev.speaking')}</b> ${esc(ev.speakers[side])}</p>`;
   const answer = (row, side) => `${tag(side)}${says(row[side].by, people)}${para(row[side])}${flipTo(side)}`;
@@ -53,9 +53,8 @@ export async function event(n, id) {
         <section class="rail" id="numbers" data-keep><h2>${t('ev.numbers')}</h2>${numbers}</section></div>
       <div class="band wash"><div class="flow in"><section class="main" id="days"><h2>${t('ev.days')}</h2>${days}</section>
         <section class="rail" id="people" data-keep><h2>${t('ev.people')}</h2>${whoIsWho(ev.story, people)}</section></div></div>
-      <div class="band in halves" id="open"><section data-keep><h2>${t('ev.agree')}</h2>${agree}</section>
-        <section data-keep><h2>${t('ev.disputed')}</h2><ul class="cards">${disputed}</ul></section></div>
-      ${sides(t('sides.title'), t('sides.text'), `<div id="tellings">${duo('', slab('left'), slab('right'), 'slabs no-mid')}${rows}${voices}${hards}</div>`)}
+      <section class="band" id="open"><div class="in" data-keep><h2>${t('ev.disputed')}</h2><ul class="cards many">${disputed}</ul></div></section>
+      ${sides({ text: t('sides.text'), agree, inside: `<div id="tellings">${duo('', slab('left'), slab('right'), 'slabs no-mid')}${rows}${voices}${hards}</div>` })}
       <section class="band" id="outside"><div class="in" data-keep><h2>${t('ev.outside')}</h2><p class="lede">${t('ev.outside.text')}</p><ul class="cards many">${outside}</ul></div></section>
       ${sourceList()}
       <nav class="pager" aria-label="${t('pager.label')}"><div class="in">

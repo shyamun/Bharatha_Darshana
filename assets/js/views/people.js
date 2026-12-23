@@ -44,7 +44,7 @@ export async function person(id) {
   const bio = para(p.bio, 'lead');          // first, so that the source numbers follow the reading order
   // A view is shown only where a source for it was found. If one side is missing, the page says so.
   const view = (side) => `${tag(side)}${p[side] ? para(p[side]) : `<p class="missing">${t(`people.missing.${side}`)}</p>`}${flipTo(side)}`;
-  const seen = p.left || p.right ? sides(t('people.views'), t(`people.camp.${p.camp}`), duo('', view('left'), view('right'), 'ask no-mid')) : '';
+  const seen = p.left || p.right ? sides({ title: t('people.views'), text: t(`people.camp.${p.camp}`), inside: duo('', view('left'), view('right'), 'ask no-mid') }) : '';
   return {
     title: p.name,
     html: `<article><header class="head person"><div class="in"><div class="portrait">${picture(p, 240)}</div><div class="names">

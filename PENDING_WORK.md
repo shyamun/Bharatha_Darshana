@@ -8,7 +8,7 @@ Last updated: 23 December 2026.
 
 1. The complete political story of India from **1942 to 2026**, not from independence.
 2. History looked at **from both ends**: the narrative of the Left and of the Right, over the same facts.
-3. The **Left / Right switch first** in the top bar, and the theme and device settings right beside it.
+3. **The story first.** Nothing about Left and Right when the app opens. Every event is told completely, with facts, news and numbers. Only below that comes the choice: Left, Right or both. (This replaces the first wish, a Left/Right switch in the top bar.)
 4. **Laptop and Android layouts, and an automatic one.**
 5. One chapter at a time: the owner approves a chapter, then gives directions for the next.
 6. **Names behind every answer.** Each Left and Right answer says which prominent leader or writer held that view. If a leader can be found for both sides, both are named.
@@ -18,9 +18,13 @@ Last updated: 23 December 2026.
 
 Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth.
 
-Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states. The owner has not commented on it yet.
+Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states.
 
-New work goes on the branch `chapter-2-draft` and is merged to `main`, which is the live site, whenever a piece is finished and tested.
+Since version 0.4 every one of these 42 pages, and both chapter pages, open with a story of their own that takes no side.
+
+Chapter 3 (1950–1964) is half written on the branch `chapter-3-draft`: eight of thirteen events at the Centre. They still need their `story`, and the states, the people pages and the chapter page are missing.
+
+New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
 The engine is complete for reading: switch, three themes, three layouts, five text sizes, sources, people, states, listen, share, print, offline.
 
@@ -29,7 +33,7 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 - **Languages.** Only English exists. Hindi, Kannada and others are possible. Which ones, and now or after more chapters?
 - **Reports.** "Report a problem" opens a GitHub form, which needs a GitHub account. The older project Itihāsa sends reports to an email inbox instead. Should this site use the same inbox?
 - **States.** Which states should get more full stories?
-- **Look.** The owner finds the design "somewhat unsatisfying" and wants to come back to it later. What should change: colours, letters, the home page, or the way a page is laid out?
+- **Look.** Is the new order right (story, numbers, days, then the two sides)? What else should change: colours, letters, the home page?
 
 ## 4. To do
 
@@ -58,6 +62,10 @@ From about 1984 on, most people in the story are alive and some cases are still 
 - A third of the people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
+### News of the time
+
+The owner asked for "facts and news". Real newspaper reports of the days could stand between the story and the day-by-day list: paper, date, headline, link. Never invent a headline. Some archives (Papers Past, the New York Times, NLB Singapore) do not allow programs to read them.
+
 ### Features that can come later
 
 - Search
@@ -68,4 +76,4 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 ### Small things in the code
 
-- "Chapters" in the menu opens the home page. It could remember the chapter that was read last.
+- "Story" in the menu opens the home page. It could remember the chapter that was read last.

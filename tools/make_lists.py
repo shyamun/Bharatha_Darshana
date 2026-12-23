@@ -57,7 +57,8 @@ def build_list():
             events[f"{n}-{eid}"] = {**line, "num": {k: num[k] for k in ("k", "v")}, "people": everyone(ev)}
             acting += in_story(ev["story"])
         for pid in acting:                       # the chapter in which the story first meets a person
-            first.setdefault(pid, n)
+            if pid not in chapter["later"]:      # but not somebody who only looks back from later years
+                first.setdefault(pid, n)
     names = {pid: p["name"].split()[-1] for pid, p in read("people.json")["people"].items()}
     for sid in read("states.json")["states"]:
         page = read(f"states/{sid}.json")

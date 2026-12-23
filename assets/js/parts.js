@@ -31,8 +31,9 @@ export const whoIsWho = (story, people) => `<div class="who-cards">${named(story
 
 // ---- the second half: the same facts told by the Left, by the Right, or by both ----
 // The switch stands here and nowhere else. It stays in view while this part is on the screen.
-export const sides = (title, text, inside) => `<section class="sides" id="sides">
+export const sides = ({ title = t('sides.title'), text, agree, inside }) => `<section class="sides" id="sides">
   <div class="in sides-head"><h2>${title}</h2><p class="lede">${text}</p></div>
+  ${agree ? `<div class="in common" id="agree" data-keep><h3>${t('sides.agree')}</h3>${agree}</div>` : ''}
   <div class="choose"><div class="in"><p>${t('side.legend')}</p>${control('side', { cls: 'big' })}</div></div>${inside}</section>`;
 
 const other = { left: 'right', right: 'left' };

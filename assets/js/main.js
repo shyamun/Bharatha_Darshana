@@ -5,7 +5,7 @@ import { $, $$, debounce, getJSON, icon, root, toast } from './util.js';
 import { loadWords, t } from './i18n.js';
 import { control, initSettings, onChange, prefs, setPref } from './settings.js';
 import { initPanels, closePanels } from './panels.js';
-import { initSources, newPage, setSources } from './cite.js';
+import { initSources, newPage, setSources, unfold } from './cite.js';
 import { initListen, showListen, stopListening } from './listen.js';
 import { initOffline } from './offline.js';
 import { REPO } from './parts.js';
@@ -114,7 +114,9 @@ function pageButtons() {
       return;
     }
     const goto = e.target.closest('[data-goto]');
-    if (goto) { document.getElementById(goto.dataset.goto)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); return; }
+    const part = goto && document.getElementById(goto.dataset.goto);
+    if (part) { unfold(part); part.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+    if (goto) return;
     if (e.target.closest('[data-print]')) { window.print(); return; }
     if (e.target.closest('[data-share]')) {
       const link2 = { title: document.title, url: location.href };

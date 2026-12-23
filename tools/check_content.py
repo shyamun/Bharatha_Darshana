@@ -3,9 +3,9 @@
 
     python3 tools/check_content.py
 
-It fails (exit code 1) when a file is broken, a source or link is missing, an
-answer does not say who holds that view, or the Left and the Right are not
-treated equally. Warnings do not fail.
+It fails (exit code 1) when a file is broken, a source or link is missing, a
+story is too short, too long or takes a side, an answer does not say who holds
+that view, or the Left and the Right are not treated equally. Warnings do not fail.
 """
 import json
 import re
@@ -22,6 +22,9 @@ MAX_ROW_GAP = 0.35    # and by at most 35% in any single question
 MIN_ROW, MAX_ROW = 45, 110
 TELLINGS = 4          # questions on a page about the Centre
 STATE_TELLINGS = 3    # a story from a state may have three
+MIN_STORY, MAX_STORY = 230, 450   # words of a story, and it has three to six parts
+LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")   # {person-id|their name} or {#address|words}
+CAMPS = re.compile(r"\b[Tt]he (Left|Right)\b|\b(both|two) camps\b|\bthis side\b|\b[Bb]oth sides (agree|say|claim)\b")
 
 errors, warnings = [], []
 
@@ -89,6 +92,71 @@ def check_block(where, block, keys=("t",), need=True):
     check_sources(where, block.get("s"), need)
 
 
+def opens(address):
+    """Does #address open a page?"""
+    kind, _, rest = address.partition("-")
+    if kind.isdigit():
+        chapter = next((c for c in index.get("chapters", []) if c["n"] == int(kind) and c.get("ready")), None)
+        return bool(chapter) and (CONTENT / "events" / kind / f"{rest}.json").exists()
+    return {"chapter": any(str(c["n"]) == rest and c.get("ready") for c in index.get("chapters", [])),
+            "state": rest in states, "person": rest in people}.get(kind, address in ("home", "states", "people", "about"))
+
+
+def check_neutral(where, text):
+    """The first half of a page belongs to every reader. The two camps are not mentioned there."""
+    said = CAMPS.search(text or "")
+    if said:
+        err(where, f"the story comes before the two sides, but this says '{said[0]}'")
+
+
+def check_told(where, block):
+    """A paragraph of a story: its text, its links and its sources. Returns the number of words."""
+    text = block.get("t") or ""
+    for hash_, target, _ in LINK.findall(text):
+        if hash_ and not opens(target):
+            err(where, f"link to an unknown page '#{target}'")
+        if not hash_ and target not in people:
+            err(where, f"link to an unknown person '{target}'")
+    plain = LINK.sub(r"\3", text)
+    if re.search(r"[{}|]", plain):
+        err(where, f"broken link: {re.search(r'.{0,30}[{}|].{0,30}', plain)[0]}")
+    check_block(where, {**block, "t": plain})
+    check_neutral(where, plain)
+    return words(plain)
+
+
+def check_story(where, story, needs_people=True):
+    """What happened, told once for everybody. It stands before the two sides."""
+    parts = story or []
+    if not 3 <= len(parts) <= 6:
+        err(where, f"needs three to six parts, has {len(parts)}")
+    n = 0
+    for i, part in enumerate(parts):
+        check_text(f"{where}[{i}].h", part.get("h"))
+        check_neutral(f"{where}[{i}].h", part.get("h"))
+        if "d" in part:
+            check_text(f"{where}[{i}].d", part["d"])
+        if not part.get("p"):
+            err(f"{where}[{i}]", "has no text")
+        n += sum(check_told(f"{where}[{i}].p[{j}]", b) for j, b in enumerate(part.get("p", [])))
+    if not MIN_STORY <= n <= MAX_STORY:
+        err(where, f"{n} words, should be {MIN_STORY} to {MAX_STORY}")
+    if needs_people and not any(not h for part in parts for b in part.get("p", []) for h, _, _ in LINK.findall(b.get("t") or "")):
+        err(where, "names nobody. Who is who would be empty")
+    return n
+
+
+def check_numbers(where, numbers, low, high):
+    if not low <= len(numbers) <= high:
+        err(where, f"needs {low} to {high} numbers, has {len(numbers)}")
+    for i, num in enumerate(numbers):
+        check_block(f"{where}[{i}]", num, ("k", "v"))
+        if (num.get("v") or " ")[0].islower():
+            err(f"{where}[{i}].v", "begin with a capital letter")
+        for k in ("k", "note"):
+            check_neutral(f"{where}[{i}].{k}", num.get(k))
+
+
 def check_by(where, by, side):
     """Every answer names the leaders or writers who hold that view, and when they said it."""
     if not by:
@@ -131,10 +199,14 @@ def check_event(path, chapter, local=False):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", ev.get("start", "")):
         err(w, "start must look like 1942-08-08")
 
+    check_neutral(f"{w}.oneLine", ev.get("oneLine"))
+    told = check_story(f"{w}.story", ev.get("story"))
     for i, step in enumerate(ev["facts"]["steps"]):
         check_block(f"{w}.facts.steps[{i}]", step, ("d", "t"))
-    for i, num in enumerate(ev["facts"].get("numbers", [])):
-        check_block(f"{w}.facts.numbers[{i}]", num, ("k", "v"))
+        check_neutral(f"{w}.facts.steps[{i}]", step.get("t"))
+    check_numbers(f"{w}.facts.numbers", ev["facts"].get("numbers", []), 1, 6)
+    if not 0 <= ev["facts"].get("key", 0) < len(ev["facts"].get("numbers", [])):
+        err(w, "facts.key names a number that is not there")
     for i, a in enumerate(ev.get("agree", [])):
         check_block(f"{w}.agree[{i}]", a)
 
@@ -189,7 +261,7 @@ def check_event(path, chapter, local=False):
     for pid in ev.get("people", []):
         if pid not in people:
             err(w, f"unknown person '{pid}'")
-    return {"id": w, "left": total["left"], "right": total["right"],
+    return {"id": w, "story": told, "left": total["left"], "right": total["right"],
             "cl": cites["left"], "cr": cites["right"], "hl": lh, "hr": rh, "n": ev.get("n")}
 
 
@@ -199,10 +271,14 @@ def check_chapter(meta):
     if ch is None:
         return
     w = f"chapter {n}"
-    for i, p in enumerate(ch.get("lead", [])):
-        check_block(f"{w}.lead[{i}]", p)
+    lead = sum(check_told(f"{w}.lead[{i}]", p) for i, p in enumerate(ch.get("lead", [])))
+    if not 50 <= lead <= 130:
+        err(f"{w}.lead", f"{lead} words, should be 50 to 130")
+    told = check_story(f"{w}.story", ch.get("story"), needs_people=False)
+    check_numbers(f"{w}.numbers", ch.get("numbers", []), 4, 6)
     for i, b in enumerate(ch.get("before", [])):
         check_block(f"{w}.before[{i}]", b, ("d", "t"))
+        check_neutral(f"{w}.before[{i}]", b.get("t"))
     for s in SIDES:
         check_block(f"{w}.who.{s}", ch["who"][s])
         for i, p in enumerate(ch["telling"][s]):
@@ -246,10 +322,10 @@ def check_chapter(meta):
                 err(r["id"], f"n is {r['n']}, but it is number {pos} in its list")
             rows += [r] if r else []
     print(f"\nChapter {n}: {meta['title']}")
-    print(f"  {'event':28} {'left':>5} {'right':>5}  {'gap':>4}   sources   hard questions")
-    print(f"  {'(chapter page)':28} {lw:5} {rw:5}  {gap(lw, rw):4.0%}")
+    print(f"  {'event':28} {'story':>5} {'left':>5} {'right':>5}  {'gap':>4}   sources   hard questions")
+    print(f"  {'(chapter page)':28} {told:5} {lw:5} {rw:5}  {gap(lw, rw):4.0%}")
     for r in rows:
-        print(f"  {r['id']:28} {r['left']:5} {r['right']:5}  {gap(r['left'], r['right']):4.0%}"
+        print(f"  {r['id']:28} {r['story']:5} {r['left']:5} {r['right']:5}  {gap(r['left'], r['right']):4.0%}"
               f"   {r['cl']:3}/{r['cr']:<3}   {r['hl']:3}/{r['hr']:<3}")
 
 
@@ -286,11 +362,10 @@ for p in (CONTENT / "states").glob("*.json"):
     if p.stem not in states:
         err(f"state {p.stem}", "is not listed in states.json")
 
-wall = index.get("wall", {})
-wall_event = load(CONTENT / "events" / f"{wall.get('event')}.json") or {}
-for s in SIDES:
-    if wall.get(s) != wall_event.get("headline", {}).get(s):
-        err("index.wall", f"the {s} line differs from the headline of {wall.get('event')}")
+for pid, name in index.get("faces", []):
+    check_text("index.faces", name)
+    if not people.get(pid, {}).get("img"):
+        err("index.faces", f"'{pid}' has no page or no picture")
 
 for pid, p in people.items():
     w = f"person {pid}"

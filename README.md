@@ -1,34 +1,42 @@
 # Bharatha Darshana
 
-**One history, two tellings.** The politics of India from 1942 to 2026, told from the Left and from the Right. The facts stay the same on every page. The reader chooses who tells the story: **Left**, **Right**, or **Both** side by side.
+**The story of Indian politics, 1942 to 2026.** Every event is first told as one story, with its numbers, its days and its people. This part takes no side. Below it stands what the **Left** and the **Right** make of the same facts, and the reader can hear one of them or both.
 
 **Read it here: <https://shyamun.github.io/Bharatha_Darshana/>**
 
 > **Draft.** Chapters 1 and 2 (1942–1950) are written and checked against the sources listed on each page. It was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
 
-![The home page on a laptop, with the Left on one side and the Right on the other](docs/pictures/laptop.webp)
+![The home page on a laptop: the story of each chapter with its numbers](docs/pictures/laptop.webp)
 
-![An event on a laptop: the shared questions stand in the middle, each side answers on its own side](docs/pictures/event.webp)
+![An event on a laptop: first the story and its numbers, further down the Left and the Right on the same questions](docs/pictures/event.webp)
 
-![The phone layout: the home page in the dark theme, then the same question told by the Left and by the Right](docs/pictures/phone.webp)
+![The phone layout: the home page, the story of an event in the dark theme, and the part where the two sides speak](docs/pictures/phone.webp)
 
 ## What is ready
 
 - **Chapter 1, Quit India to Partition (1942–1947)**: twelve events at the Centre and seven stories from the states.
 - **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and ten stories from the states.
-- **A page for each chapter** with the short story, the camps, a table of who stood where, and the dates that explain the start.
+- **A page for each chapter** with the story of its years, the numbers, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there.
-- **86 people**, each with one life story that never changes and then how each side sees that person.
+- **87 people**, each with one life story and then how each side sees that person.
 - **More than 500 sources**, each marked as a reference page, a first-hand document, a study, or a writer of the Left or the Right.
 - The other ten chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 
-1. **What happened**: dates, numbers and the points on which both sides agree. The switch never changes this part.
-2. **Two tellings**: the same questions, answered by each side the way its own thinkers would answer them. Every answer names the leader or writer who held that view, with the year, and there are quotes in each side's own words.
-3. **Hard questions**: two that the Left would rather not be asked, and two for the Right.
-4. **Outside the two camps**: people who do not fit on a line from Left to Right.
-5. **Still disputed**, and a numbered source for every passage.
+First the story, the same for every reader:
+
+1. **The story**: what happened from beginning to end, in four or five short parts.
+2. **The numbers**, **Day by day** and **Who is who**.
+3. **Still disputed**: the points on which historians and witnesses do not agree.
+
+Then the two sides, with the switch **Left, Both, Right**:
+
+4. **Where both sides agree.**
+5. **Two tellings**: the same questions, answered by each side the way its own thinkers would answer them. Every answer names the leader or writer who held that view, with the year, and there are quotes in each side's own words.
+6. **Hard questions**: two that the Left would rather not be asked, and two for the Right.
+
+And at the end **Outside the two camps**, for people who do not fit on a line from Left to Right, and a numbered source for every passage.
 
 The rules behind this are in [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md).
 
@@ -36,8 +44,8 @@ The rules behind this are in [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md
 
 | Switch | Choices | Where |
 |---|---|---|
-| Whose telling | Left, Both, Right | first in the top bar on every page |
-| Colours | Light, Dark, Device | beside it on a laptop; behind the settings button on a phone |
+| Whose telling | Left, Both, Right | below the story, on events, chapters and people. Nowhere else |
+| Colours | Light, Dark, Device | in the top bar on a laptop; behind the settings button on a phone |
 | Layout | Automatic, Laptop, Phone | the same place |
 | Text size | five sizes | settings button |
 
@@ -66,13 +74,13 @@ On Android, open that address in Chrome and choose **Add to Home screen**. After
 ## Before every change
 
 ```sh
-python3 tools/check_content.py       # content: sources, links, equal treatment of both sides
+python3 tools/check_content.py       # content: sources, links, stories that take no side, equal treatment
 python3 tools/make_lists.py          # refresh the lists of events, people and offline files
 node tools/test_app.mjs              # open every page in a real browser, laptop and phone
 python3 tools/check_links.py         # now and then: does every source still open?
 ```
 
-The first one fails when one side gets noticeably more words than the other. How to write a new event is in [CONTRIBUTING.md](CONTRIBUTING.md).
+The first one fails when a story takes a side, or when one side gets noticeably more words than the other. How to write a new event is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How it is organised
 

@@ -1,5 +1,31 @@
 # Changes
 
+## 0.4: The story first (23 December 2026)
+
+The owner asked for this order: first the story with its facts and numbers, complete, and only inside it the Left, the Right or both.
+
+**A new order**
+- The app opens with the story of the years. There is no Left and Right on the home page, on the pages of the states or in the list of people, and no switch in the top bar.
+- Every event opens with **The story**: four or five short parts from the background to what came after. Then come the numbers, the days, who is who and what is still disputed. This half is the same for every reader.
+- Only below it do the two sides speak. The switch **Left, Both, Right** stands there, large, and stays in reach while you read that part. "Where both sides agree" opens it.
+- Chapter pages follow the same order, and life stories come before the views of the two sides.
+
+**New texts**
+- 42 stories: one for each of the 25 events at the Centre and the 17 stories from the states, 250 to 400 words each, with a source for every paragraph and links to people and to other events.
+- A story and six numbers for each chapter. The home page tells them in short.
+- The line under the title of four events was changed, because it leaned to one side.
+
+**Look**
+- White, night blue and violet for the shared half. Red and saffron belong to the two sides only and appear nowhere else.
+- Larger numbers, a figure beside every event in the lists, faces on the first screen.
+- On a phone the list of sources is folded, and long dates stand above their text.
+- The people are grouped by the chapter in which the story first meets them.
+
+**Checks on 23 December 2026**
+- The content checker has new rules: every event has a story with sources and at least one number, its links open, and it does not mention the two camps.
+- The browser test opens every page and fails when a side speaks, or a switch stands, outside its own part.
+- Not done: review by a historian, and a test on a real Android phone.
+
 ## 0.3: Chapter 2, Making the Union (23 December 2026)
 
 **Chapter 2, 1947–1950**

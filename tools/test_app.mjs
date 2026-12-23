@@ -1,7 +1,7 @@
 // Opens the real site in a real browser and checks it the way a reader would use it.
 //
 //   node tools/test_app.mjs                 every test
-//   node tools/test_app.mjs pages offline   only these parts (pages, names, states, switch, layout, panels, offline)
+//   node tools/test_app.mjs pages offline   only these parts (story, pages, names, states, switch, layout, panels, offline)
 //
 // Needs Node 18 or newer and Playwright with Chromium.
 import { createServer } from 'node:http';
@@ -74,7 +74,7 @@ const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...files.flatMap((c) 
 const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'states', 'state-kerala', 'people', persons[5], 'about'];
 
 // What must be true of every page.
-const lookOver = (known) => {
+const lookOver = ([known, name]) => {
   const root = document.documentElement;
   const main = document.querySelector('#main');
   const faults = [];
@@ -101,10 +101,54 @@ const lookOver = (known) => {
   const ids = [...document.querySelectorAll('[id]')].map((e) => e.id);
   const twice = ids.find((id, i) => ids.indexOf(id) !== i);
   if (twice) faults.push(`uses the id "${twice}" twice`);
+  // First the story, the same for everybody. A side may only speak in the part that comes after it.
+  if (/\bTODO\b/.test(text)) faults.push('is not finished');
+  const sides = main.querySelector('#sides');
+  for (const el of document.querySelectorAll('.side, .slab, .flip, .tag, input[data-pref="side"]')) if (!el.closest('#sides')) { faults.push(`lets a side speak outside its part: ${el.outerHTML.slice(0, 80)}`); break; }
+  for (const id of ['story', 'numbers', 'days', 'people', 'open', 'events', 'in-states', 'before']) {
+    const el = main.querySelector(`#${id}`);
+    if (sides && el && !(el.compareDocumentPosition(sides) & Node.DOCUMENT_POSITION_FOLLOWING)) faults.push(`shows the two sides before #${id}`);
+  }
+  const switches = document.querySelectorAll('input[data-pref="side"]').length;
+  if (/^(\d+|chapter)-/.test(name) ? switches !== 3 : !/^person-/.test(name) && (sides || switches)) faults.push(`has ${switches} choices of a side`);
   return faults;
 };
 
 const PARTS = {
+  // The reader's first minutes: the app opens with the story, and every event tells it whole before anything else.
+  async story() {
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go('');
+      const home = await page.evaluate(() => {
+        const main = document.querySelector('#main').cloneNode(true);
+        main.querySelector('.how').remove();             // the only place at the start that explains the two sides
+        return { said: main.textContent.match(/\b(Left|Right)\b/)?.[0], told: [...document.querySelectorAll('.told > li')].map((li) => [li.querySelectorAll('.text p').length, li.querySelectorAll('.figs > div').length]) };
+      });
+      check(!home.said, `${kind}: the start page says "${home.said}" before the story`);
+      check(home.told.length === opened.length && home.told.every(([p, n]) => p > 0 && n === 3), `${kind}: the start page tells every chapter, with three numbers (${JSON.stringify(home.told)})`);
+      await page.locator('.head a.button').click(); await ready(page, 'chapter-1');
+      await page.locator('.head a.button').click(); await ready(page, events[0]);
+      check(true, `${kind}: two taps lead from the start page to the first event`);
+      for (const name of [...events, ...stories]) {
+        await page.to(name);
+        const got = await page.evaluate(() => ({
+          order: [...document.querySelectorAll('#main article [id]')].map((e) => e.id).filter((id) => ['story', 'numbers', 'days', 'people', 'open', 'sides', 'agree', 'tellings', 'outside', 'sources'].includes(id)).join(' '),
+          parts: document.querySelectorAll('#story .part').length,
+          bare: [...document.querySelectorAll('#story p')].filter((p) => p.textContent.length > 60 && !p.querySelector('.cite')).length,
+          numbers: document.querySelectorAll('#numbers .fig').length,
+          who: document.querySelectorAll('#people .who-cards a').length,
+        }));
+        check(got.order === 'story numbers days people open sides agree tellings outside sources' && got.parts >= 3 && !got.bare && got.numbers > 0 && got.who > 0, `${kind} ${name}: the whole story comes first (${JSON.stringify(got)})`);
+      }
+      const link = page.locator('#story a[href^="#"]').first();
+      const to = (await link.getAttribute('href')).slice(1);
+      await link.click(); await ready(page, to);
+      check(true, `${kind}: a name in the story opens its page`);
+      await page.context().close();
+    }));
+  },
+
   // Every page, on both screens: opens, fits, no dead links, every source number is in the list.
   async pages() {
     const walk = async (kind, list, saved = {}) => {
@@ -112,7 +156,7 @@ const PARTS = {
       await page.go(list[0]);
       for (const name of list) {
         await page.to(name);
-        const faults = await page.evaluate(lookOver, ALL);
+        const faults = await page.evaluate(lookOver, [ALL, name]);
         check(!faults.length, `${kind} ${name} ${faults.join('; ')}`);
       }
       await page.context().close();
@@ -187,7 +231,7 @@ const PARTS = {
   async switch() {
     const shows = (page) => page.evaluate(() => {
       const seen = (s) => [...document.querySelectorAll(`#main ${s}`)].map((e) => e.offsetParent !== null);
-      return { left: seen('.side.L'), right: seen('.side.R'), facts: document.querySelector('#facts')?.innerText };
+      return { left: seen('.side.L'), right: seen('.side.R'), facts: ['#story', '#numbers', '#days'].map((s) => document.querySelector(s)?.innerText).join('\n') };
     });
     await Promise.all(['laptop', 'phone', 'tablet'].map(async (kind) => {
       const page = await reader(kind);
@@ -197,10 +241,10 @@ const PARTS = {
       check(both.left.every(Boolean) && both.right.every(Boolean), `${kind}: Both shows both tellings`);
       for (const side of ['left', 'right']) {
         const other = side === 'left' ? 'right' : 'left';
-        await pick(page, 'side', side, '#top');
+        await pick(page, 'side', side, '#sides');
         const now = await shows(page);
         check(now[side].every(Boolean) && !now[other].some(Boolean), `${kind}: ${side} shows only the ${side} telling`);
-        check(now.facts === both.facts, `${kind}: the facts are the same on ${side}`);
+        check(now.facts.length > 1500 && now.facts === both.facts, `${kind}: the story and the facts are the same on ${side}`);
         check(page.url().endsWith(`--${side}`), `${kind}: the address carries ${side}`);
         await page.reload(); await ready(page);
         check(await html(page, 'side') === side, `${kind}: ${side} is kept after reload`);
@@ -216,8 +260,9 @@ const PARTS = {
           check(!covered, `${kind} ${name}: no column lies over another on ${side}`);
         }
         await page.to('people');
-        check(page.url().endsWith(`#people--${side}`), `${kind}: ${side} is kept on the next page`);
+        check(page.url().endsWith('#people'), `${kind}: a page without sides has a plain address`);
         await page.to(events[1]);
+        check(page.url().endsWith(`${events[1]}--${side}`) && await html(page, 'side') === side, `${kind}: ${side} is kept on the next page`);
       }
       await page.context().close();
 
@@ -241,11 +286,13 @@ const PARTS = {
           for (const next of ['right', 'both', 'left']) {
             const moved = await place.evaluate(async ([n, to]) => {
               const h = document.querySelectorAll('.duo.ask .mid h3')[n];
-              const under = document.querySelector('#top').getBoundingClientRect().bottom + 70;
-              window.scrollBy({ top: h.getBoundingClientRect().top - under, behavior: 'instant' });
-              await new Promise((r) => requestAnimationFrame(r));
+              for (let i = 0; i < 2; i++) {               // twice, because the switch only sticks once it is reached
+                const under = document.querySelector('.choose').getBoundingClientRect().bottom + 40;
+                window.scrollBy({ top: h.getBoundingClientRect().top - Math.min(under, 260), behavior: 'instant' });
+                await new Promise((r) => requestAnimationFrame(r));
+              }
               const before = h.getBoundingClientRect().top;
-              document.querySelector(`#top input[data-pref="side"][value="${to}"]`).click();
+              document.querySelector(`#sides input[data-pref="side"][value="${to}"]`).click();
               await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
               return Math.abs(h.getBoundingClientRect().top - before);
             }, [i, next]);
@@ -254,6 +301,20 @@ const PARTS = {
         }
       }
       check(worst < 24, `${kind}: flipping keeps the reader's place (moved ${worst.toFixed(0)}px at worst)`);
+
+      // Reached for the first time, the switch stays under the finger and the telling changes below it.
+      const slip = await place.evaluate(async () => {
+        const bar = document.querySelector('.choose');
+        window.scrollBy({ top: bar.getBoundingClientRect().top - innerHeight / 2, behavior: 'instant' });
+        const tap = async (to) => {
+          const before = bar.getBoundingClientRect().top;
+          document.querySelector(`#sides input[data-pref="side"][value="${to}"]`).click();
+          await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+          return Math.abs(bar.getBoundingClientRect().top - before);
+        };
+        return Math.max(await tap('right'), await tap('both'), await tap('left'));
+      });
+      check(slip < 4, `${kind}: the switch stays where it was tapped (moved ${slip.toFixed(0)}px)`);
 
       // The button inside a telling flips it too.
       await place.locator('.duo.ask .side.L button.flip').nth(1).click();
@@ -265,13 +326,13 @@ const PARTS = {
     // The arrow keys move the switch.
     const keys = await reader('laptop');
     await keys.go(events[0]);
-    await keys.locator('#top input[data-pref="side"][value="both"]').focus();
+    await keys.locator('#sides input[data-pref="side"][value="both"]').focus();
     await keys.keyboard.press('ArrowRight');
     check(await html(keys, 'side') === 'right', 'the arrow keys move the switch');
     // A choice in one tab shows in the other.
     const twin = await keys.context().newPage();
-    await twin.goto(SITE); await ready(twin);
-    await pick(twin, 'side', 'left', '#top');
+    await twin.goto(`${SITE}#${events[1]}`); await ready(twin);
+    await pick(twin, 'side', 'left', '#sides');
     await keys.waitForFunction(() => document.documentElement.dataset.side === 'left', null, { timeout: 3000 }).then(() => check(true), () => check(false, 'another tab follows the choice'));
   },
 
@@ -308,7 +369,7 @@ const PARTS = {
         await settle(page);
         const wide = await page.evaluate(() => [document.documentElement.dataset.layout, document.querySelector('#viewport-meta').content, document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1]);
         check(wide[0] === 'laptop' && wide[1] === 'width=1280' && wide[2], `Laptop on a phone shows the laptop page (${wide})`);
-        for (const name of MAIN) { await page.to(name); const f = await page.evaluate(lookOver, ALL); check(!f.length, `laptop layout on a phone, ${name}: ${f.join('; ')}`); }
+        for (const name of MAIN) { await page.to(name); const f = await page.evaluate(lookOver, [ALL, name]); check(!f.length, `laptop layout on a phone, ${name}: ${f.join('; ')}`); }
       },
       async () => {
         for (const colorScheme of ['light', 'dark']) {
@@ -328,7 +389,7 @@ const PARTS = {
         const page = await start('laptop');
         await page.locator('#top .gear').click();
         const sizes = [];
-        for (const size of ['0.9', '1', '1.12', '1.25', '1.4']) { await pick(page, 'size', size, '#settings'); sizes.push(await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('#facts .steps li')).fontSize))); }
+        for (const size of ['0.9', '1', '1.12', '1.25', '1.4']) { await pick(page, 'size', size, '#settings'); sizes.push(await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('#story p')).fontSize))); }
         check(sizes.every((s, i) => !i || s > sizes[i - 1]), `text grows with each size (${sizes})`);
       },
       async () => {
@@ -337,14 +398,16 @@ const PARTS = {
         for (const mode of ['light', 'dark']) {
           await pick(page, 'theme', mode, '#top');
           const low = await page.evaluate(() => {
-            const css = getComputedStyle(document.documentElement);
-            const light = (name) => {
+            const [root, head] = [document.documentElement, document.querySelector('.head')].map((e) => getComputedStyle(e));
+            const light = (css, name) => {
               const hex = css.getPropertyValue(name).trim().slice(1);
               const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
               return 0.2126 * r + 0.7152 * g + 0.0722 * b;
             };
             const pairs = [['--ink', '--bg'], ['--ink2', '--bg'], ['--ink2', '--wash'], ['--ink', '--wash'], ['--fact', '--bg'], ['--fact', '--wash'], ['--L-on', '--L'], ['--R-on', '--R'], ['--L-text', '--L-wash'], ['--R-text', '--R-wash'], ['--L-text', '--bg'], ['--R-text', '--bg'], ['--ink', '--L-wash'], ['--ink', '--R-wash'], ['--L-text', '--L-line'], ['--R-text', '--R-line'], ['--ink', '--land']];
-            return pairs.map(([a, b]) => { const [x, y] = [light(a), light(b)].sort((p, q) => q - p); return [`${a} on ${b}`, (x + 0.05) / (y + 0.05)]; }).filter(([, ratio]) => !(ratio >= 4.5)).map(([n, ratio]) => `${n} ${ratio.toFixed(2)}`);
+            const band = [['--ink', '--bg'], ['--ink2', '--bg'], ['--fact', '--bg'], ['--ink', '--land'], ['--ink', '--wash']];
+            const ratio = (css, a, b, where) => { const [x, y] = [light(css, a), light(css, b)].sort((p, q) => q - p); return [`${a} on ${b}${where}`, (x + 0.05) / (y + 0.05)]; };
+            return [...pairs.map(([a, b]) => ratio(root, a, b, '')), ...band.map(([a, b]) => ratio(head, a, b, ' in the dark band'))].filter(([, r]) => !(r >= 4.5)).map(([n, r]) => `${n} ${r.toFixed(2)}`);
           });
           check(!low.length, `${mode}: hard to read: ${low.join(', ')}`);
         }
@@ -358,7 +421,7 @@ const PARTS = {
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind);
       await page.go(events[2]);
-      const marker = page.locator('#facts .cite').first();
+      const marker = page.locator('#story .cite').first();
       const count = (await marker.textContent()).split(', ').length;
       await marker.click();
       check(await page.locator('#drawer .src').count() === count, `${kind}: a source number opens its sources`);
@@ -374,10 +437,21 @@ const PARTS = {
       check(!(await page.locator('#settings').isVisible()), `${kind}: a tap outside closes the settings`);
 
       // The links under the title go to their part of the page.
-      await page.locator('.jump button[data-goto="disputed"]').click();
+      await page.locator('.jump button[data-goto="open"]').click();
       await page.waitForTimeout(150);
-      const top = await page.evaluate(() => document.querySelector('#disputed').getBoundingClientRect().top);
+      const top = await page.evaluate(() => document.querySelector('#open').getBoundingClientRect().top);
       check(top > 0 && top < 220, `${kind}: "Still disputed" scrolls to that part (${top.toFixed(0)}px)`);
+
+      // The full list of sources is folded on a phone and open on a laptop. A link to it unfolds it.
+      const folded = () => page.evaluate(() => !document.querySelector('.src-all').open);
+      check(await folded() === (kind === 'phone'), `${kind}: the list of sources starts ${kind === 'phone' ? 'folded' : 'open'}`);
+      if (kind === 'phone') {
+        await page.locator('.src-all summary').click();
+        check(!(await folded()) && await page.locator('#sources .src').first().isVisible(), `${kind}: a tap shows all sources`);
+        await page.locator('.src-all summary').click();
+        await page.locator('.jump button[data-goto="sources"]').click();
+        check(!(await folded()), `${kind}: the link "Sources" unfolds the list`);
+      }
 
       // The back button returns to the same place.
       await page.locator('.pager a.next').scrollIntoViewIfNeeded();
@@ -394,7 +468,8 @@ const PARTS = {
       await page.to('people');
       await page.locator('[data-filter="right"]').click();
       const shown = await page.evaluate(() => [...document.querySelectorAll('[data-camp]')].filter((g) => g.offsetParent).map((g) => g.dataset.camp));
-      check(shown.join() === 'right', `${kind}: the people filter shows one group`);
+      check(shown.length > 5 && shown.every((c) => c === 'right'), `${kind}: the people filter shows one group (${shown.length} people)`);
+      check(await page.evaluate(() => ![...document.querySelectorAll('.people-group')].some((g) => g.offsetParent && ![...g.querySelectorAll('[data-camp]')].some((c) => c.offsetParent))), `${kind}: the filter leaves no empty group`);
       const report = await page.evaluate(async () => { location.hash = '1-quit-india'; await new Promise((r) => setTimeout(r, 400)); return document.querySelector('.page-tools a').href; });
       check(/^https:\/\/github\.com\/[^/]+\/[^/]+\/issues\/new\?title=.*Quit/.test(report), `${kind}: "Report a problem" names the page`);
       await page.context().close();
@@ -430,7 +505,7 @@ const PARTS = {
     const shy = await reader('phone');
     await shy.context().addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }); });
     await shy.go(events[0]);
-    await pick(shy, 'side', 'right', '#top');
+    await pick(shy, 'side', 'right', '#sides');
     check(await html(shy, 'side') === 'right', 'works when the browser blocks saving');
   },
 

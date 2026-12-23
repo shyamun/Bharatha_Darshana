@@ -22,8 +22,9 @@ Use curly quotes (“ ” ’) in the text. Read [docs/EDITORIAL_POLICY.md](docs
 |---|---|
 | `when`, `place`, `title`, `oneLine` | the head of the page |
 | `pins` | places for the map: name, longitude, latitude |
+| `story` | what happened, told once for everybody: four or five parts, 250 to 400 words. Each part has a heading `h`, a date `d` and paragraphs `p`. Write `{person-id\|their name}` to link a person and `{#2-hyderabad\|some words}` to link another page |
+| `facts.steps`, `facts.numbers` | the days, in order, and the numbers. `facts.key` says which number stands beside the event in lists (0 is the first) |
 | `headline`, `speakers` | one line for each side, and who is speaking |
-| `facts.steps`, `facts.numbers` | what happened, in order, and the numbers |
 | `agree` | points on which both sides agree |
 | `tellings` | four questions, each with a `left` and a `right` answer of 45 to 110 words. `by` says who held that view: `{"p": "person-id", "w": "1942"}` for someone with a page, `{"n": "Name", "w": "1942"}` for someone without |
 | `voices` | quotes: who, role, when, exact words, and `p` if the person has a page |
@@ -32,6 +33,8 @@ Use curly quotes (“ ” ’) in the text. Read [docs/EDITORIAL_POLICY.md](docs
 | `outside`, `disputed` | voices outside the two camps, and open questions |
 | `people` | ids from `content/people.json` |
 | `care` | optional note for pages about violence |
+
+The story comes before the two sides on the page. It takes no side and does not mention the Left or the Right. The check fails when it does.
 
 3. Every text has `t` (the text) and `s` (a list of source ids). New sources go into `content/sources.json` once, with a mark: `fact`, `primary`, `study`, `left` or `right`.
 4. Add the event's id to the list `events` in the chapter file, `content/chapters/<n>.json`.
@@ -51,7 +54,7 @@ Add the person to `content/people.json`: name, role, years, camp, and a life sto
 
 ## Add a chapter
 
-Create `content/chapters/<n>.json` and `content/events/<n>/`, then set `"ready": true` for that chapter in `content/index.json`. The home page, the links between chapters and the people pages follow by themselves.
+Create `content/chapters/<n>.json` and `content/events/<n>/`, then set `"ready": true` for that chapter in `content/index.json`. A chapter needs a short `lead`, which also stands on the home page, a `story` that links every event, and six `numbers`, of which the first three stand on the home page. The home page, the links between chapters and the people pages follow by themselves.
 
 ## Add a language
 
