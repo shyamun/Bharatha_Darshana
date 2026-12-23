@@ -1,0 +1,397 @@
+{
+ "id": "bengal-1950",
+ "chapter": 2,
+ "n": 12,
+ "when": "December 1949 – October 1950",
+ "start": "1950-02-10",
+ "place": "Dhaka, Calcutta, Delhi",
+ "touches": [
+  "west-bengal",
+  "assam",
+  "tripura",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Dhaka",
+   "lon": 90.41,
+   "lat": 23.81
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The pact that Mookerjee would not sign",
+ "oneLine": "Hindus are killed and driven out in East Bengal, Muslims are attacked in Calcutta. Nehru makes a pact with Pakistan’s Prime Minister. Syama Prasad Mookerjee leaves the government.",
+ "care": "This page speaks of killings between neighbours. It gives both sides of the border.",
+ "headline": {
+  "left": "The poor of two faiths paid for one line",
+  "right": "A government made peace with those who drove Hindus out"
+ },
+ "speakers": {
+  "left": "Sarat Chandra Bose, who wrote about it to the last hour of his life, the socialist Jayaprakash Narayan and the communist Jyoti Basu. For today: Sitaram Yechury of the CPI(M).",
+  "right": "Syama Prasad Mookerjee, in the speech with which he left the cabinet, and Balraj Madhok, who wrote his life. For today: Amit Shah of the BJP."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "Winter 1949–50",
+    "t": "In East Bengal the police hunt for communists in the districts of Khulna and Rajshahi. The raids turn into attacks on whole villages of Hindus and Santals.",
+    "s": [
+     "w-riots50"
+    ]
+   },
+   {
+    "d": "8 February 1950",
+    "t": "A riot breaks out in Calcutta. Muslims are stabbed, looted and burnt out of their homes.",
+    "s": [
+     "k-calmus"
+    ]
+   },
+   {
+    "d": "10 February 1950",
+    "t": "Killing and looting of Hindus begin in Dhaka and spread to Barisal and other districts.",
+    "s": [
+     "w-riots50"
+    ]
+   },
+   {
+    "d": "21 February 1950",
+    "t": "The day after his death, Sarat Bose’s last article appears. East Bengal, he writes, should join India as a state of its own.",
+    "s": [
+     "l-sarat"
+    ]
+   },
+   {
+    "d": "March 1950",
+    "t": "Nehru sends troops towards the border. There is talk of war.",
+    "s": [
+     "k-scroll-pact"
+    ]
+   },
+   {
+    "d": "1 April 1950",
+    "t": "Syama Prasad Mookerjee hands in his resignation. K. C. Neogy, the other minister from Bengal, goes too.",
+    "s": [
+     "r-madhok-spm",
+     "w-patel"
+    ]
+   },
+   {
+    "d": "8 April 1950",
+    "t": "After six days of talks Nehru and Liaquat Ali Khan sign in Delhi. Each country promises to protect its minorities.",
+    "s": [
+     "w-pact"
+    ]
+   },
+   {
+    "d": "8 October 1950",
+    "t": "Pakistan’s law minister, the Dalit leader Jogendra Nath Mandal, resigns and moves to India.",
+    "s": [
+     "w-mandal"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "People who had come from East Bengal by April 1950",
+    "v": "20 lakh",
+    "note": "Figure of the Chief Minister B. C. Roy, for all the time since 1947",
+    "s": [
+     "w-riots50"
+    ]
+   },
+   {
+    "k": "Muslims who left West Bengal, February to May 1950",
+    "v": "3.6 lakh",
+    "note": "Figure of the government of East Pakistan. Many came back later",
+    "s": [
+     "k-return"
+    ]
+   },
+   {
+    "k": "Calcutta people who wanted India’s army to go in",
+    "v": "87%",
+    "note": "In a poll of March 1950",
+    "s": [
+     "k-scroll-pact"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Hindus were killed and driven out in many places of East Bengal in early 1950.",
+   "s": [
+    "l-sarat",
+    "r-madhok-spm",
+    "w-riots50"
+   ]
+  },
+  {
+   "t": "There were riots on the Indian side too, in Calcutta and in parts of the north.",
+   "s": [
+    "l-sarat",
+    "l-sp-1950",
+    "r-golwalkar",
+    "k-calmus"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who lit the fire?",
+   "left": {
+    "by": [
+     {
+      "p": "sarat-chandra-bose",
+      "w": "1950"
+     },
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1950"
+     }
+    ],
+    "t": "Partition did, and those who preached revenge. On 11 February 1950 Sarat Chandra Bose begged both Bengals to stop. “Retaliation is never a virtue,” he wrote, only a new link “in the chain of vengeance and crime”. He blamed some Calcutta newspapers for stirring people up, and some owners of land and slums for using the riots “to serve their own selfish interests”. In East Bengal it had begun with police raids on poor villages in search of communists. Jayaprakash Narayan told his party that its work for bread and land had stopped, and that standing against the crowd had cost it dearly. The poor of both faiths lost most.",
+    "s": [
+     "l-sarat",
+     "l-sp-1950",
+     "w-riots50"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1950"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "Pakistan did, and not by accident. “The establishment of a homogeneous Islamic State is Pakistan’s creed,” Syama Prasad Mookerjee told Parliament on 19 April 1950. To take the lives and homes of Hindus and Sikhs was “its settled policy”. The people who came over had not run from a rumour, he said. They had wanted to stay, if only they were let live in peace. Balraj Madhok, who wrote his life, calls it a planned massacre with the state behind it. India had riots too, but its governments kept the peace. To say that both countries had failed alike was, for Mookerjee, “a libel on India”.",
+    "s": [
+     "r-madhok-spm"
+    ]
+   }
+  },
+  {
+   "q": "What should India have done?",
+   "left": {
+    "by": [
+     {
+      "p": "sarat-chandra-bose",
+      "w": "1950"
+     }
+    ],
+    "t": "It should not have moved people about like furniture. Many wanted to bring all Hindus out of East Bengal, or to swap them for Muslims. Bose weighed both ideas and refused both. The Punjab had done it in 1947, he wrote, and was left with “numerous problems each of which has defied solution up till now”. Half an hour before he died he put down another plan. Let East Bengal leave Pakistan and join the Indian Union “as a distinct and separate State”. Its Hindus and Muslims were, after all, “bone of bone and flesh of flesh”. He asked for the shared home that Partition had broken.",
+    "s": [
+     "l-sarat"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1950"
+     }
+    ],
+    "t": "It should have acted, not begged. Two agreements had already been signed and broken, Mookerjee said, and one without any penalty “will not offer any solution”. He gave seven reasons against the pact. It made India look as guilty as Pakistan. It told Hindus to trust the very government that had failed them, “adding insult to injury”. Nobody would be punished, and nobody paid for what he had lost. Later he named other ways: an exchange of the minorities, land from Pakistan for the people it had driven out, or an end to the partition of Bengal. He did not believe that Nehru would do any of this, and left.",
+    "s": [
+     "r-madhok-spm",
+     "k-scroll-pact"
+    ]
+   }
+  },
+  {
+   "q": "Did the pact keep its promise?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1998"
+     }
+    ],
+    "t": "It calmed the riots, and then Delhi went back to sleep. Patel, who had disliked the pact, travelled to Calcutta and won people over for it. But the government kept telling itself that the refugees from Bengal would soon go home. So it gave them far less than the Punjabis, and too late. Families took empty land around Calcutta and built colonies on it: 149 by the end of 1950. Communists helped them to organise, and in 1951 they forced the state to change a law that would have thrown them out. “Even after 50 years”, wrote Jyoti Basu, the Congress at the Centre “could not solve this problem”.",
+    "s": [
+     "l-basu-memoir",
+     "k-refcol",
+     "k-scroll-pact"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1950"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "No, and that could be foreseen. Mookerjee told Parliament that there might be some quiet months, and that the next wave might come with the rains. Hindus went on leaving, that year and every year after. The best witness is Pakistan’s own law minister. Jogendra Nath Mandal, a Dalit leader from Barisal, had trusted Jinnah’s state and served it. In October 1950 he gave up his post, wrote of its bias against Hindus and left for India himself. Balraj Madhok counts about nine million Hindus in East Bengal in the 1960s, where there should have been twenty-five. A promise that nobody can enforce, says this side, is only paper.",
+    "s": [
+     "r-madhok-spm",
+     "w-mandal"
+    ]
+   }
+  },
+  {
+   "q": "What does 1950 mean for India today?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2019"
+     }
+    ],
+    "t": "That a refugee is a refugee. In December 2019 Parliament opened a quicker way to citizenship for people from three neighbouring countries, but not for Muslims. Sitaram Yechury did not ask to keep out the Hindus of Bangladesh. He asked to take religion out of the law. “People of all religions must get equal treatment,” he said, and why were only three countries named? Two months earlier he had written that India “rejected the two-nation theory put forth by Savarkar and Jinnah”. The pact of 1950 asked each state to protect all its people. A law that sorts people by faith, says this side, breaks that promise from our end.",
+    "s": [
+     "l-yech-caa",
+     "l-yech-faith",
+     "w-pact"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Amit Shah",
+      "w": "2019"
+     }
+    ],
+    "t": "That an old debt has to be paid. “The Nehru-Liaquat pact failed,” Amit Shah told Parliament in December 2019. “Had the spirit of the pact been followed by Pakistan, there would be no need to bring this bill.” Hindus, Sikhs, Buddhists, Jains, Parsis and Christians had been driven out for their faith, and many still lived in India without papers. Where else should they go? The law takes nothing from anyone, he said: it “has nothing to do with Indian Muslims”. For these people Mookerjee had left the cabinet in 1950. In 2019, says this side, the party that grew from his paid the debt.",
+    "s": [
+     "k-scroll-pact",
+     "r-org-caa",
+     "r-madhok-spm"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "sarat-chandra-bose",
+    "who": "Sarat Chandra Bose",
+    "role": "Editor of “The Nation”, Calcutta",
+    "when": "11 February 1950",
+    "text": "Do not look Delhi way or Karachi way, for light will not come from there. Be guided by the light that is within you.",
+    "s": [
+     "l-sarat"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "In Parliament, on leaving Nehru’s cabinet",
+    "when": "19 April 1950",
+    "text": "I have never felt happy about our attitude towards Pakistan. It has been weak, halting and inconsistent.",
+    "s": [
+     "r-madhok-spm"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Were both sides equally guilty?",
+    "a": "This side likes to speak of two Bengals and two crowds. But by April 1950 about twenty lakh people had come from East Bengal, and the stream did not stop for decades. Whoever says only “both” makes that number disappear.",
+    "s": [
+     "w-riots50",
+     "k-scroll-pact"
+    ]
+   },
+   {
+    "q": "Did you not once ask for the same?",
+    "a": "In 2012 Prakash Karat, then the head of the CPI(M), asked the Prime Minister to give citizenship to the refugees from Bangladesh. In 2019 his party voted against the law. It says that the difference lies in the word religion.",
+    "s": [
+     "k-karat",
+     "l-yech-caa"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "And the Muslims of Calcutta?",
+    "a": "They were attacked from 8 February 1950, while posters in the city asked for “blood for blood”. One of Mookerjee’s seven reasons against the pact was that “Muslims who have gone away will now return”.",
+    "s": [
+     "k-calmus",
+     "r-madhok-spm"
+    ]
+   },
+   {
+    "q": "Who had asked for the line?",
+    "a": "In 1947 Mookerjee had led the demand to divide Bengal, so that Hindus would have a safe home. Three years later he wanted the line undone. The first plan had left out the millions who lived on the other side of it.",
+    "s": [
+     "k-scroll-pact",
+     "w-homeland"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Husan Ara Begum, member of the West Bengal Assembly",
+   "t": "On 7 February 1950 she told the House that the Muslims of Calcutta lived in fear and were leaving their homes. She asked the Chief Minister to protect them. The riot broke out the next day.",
+   "s": [
+    "k-calmus"
+   ]
+  },
+  {
+   "who": "Jogendra Nath Mandal, Dalit leader",
+   "t": "He had feared that Dalits would be ruled by the high castes in India, and stayed with Pakistan for that. In October 1950 he gave up and came to India.",
+   "s": [
+    "w-mandal"
+   ]
+  },
+  {
+   "who": "Jawaharlal Nehru and Vallabhbhai Patel, between the camps",
+   "t": "Nehru had the army ready and chose to talk. Patel disliked the pact and said so in private. Once it was signed, he went to Calcutta to defend it.",
+   "s": [
+    "k-scroll-pact",
+    "w-patel"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people died?",
+   "t": "Nobody counted. One researcher speaks of about 2,500 dead in the district of Barisal. Balraj Madhok writes of more than fifty thousand in all, another author of five lakh. This page found no list behind the higher numbers.",
+   "s": [
+    "w-riots50",
+    "r-madhok-spm"
+   ]
+  },
+  {
+   "q": "Which city began?",
+   "t": "Calcutta burned from 8 February and Dhaka from 10 February. Each crowd said that it was only answering the other. The attacks on villages in Khulna had begun in December 1949.",
+   "s": [
+    "k-calmus",
+    "w-riots50"
+   ]
+  }
+ ],
+ "people": [
+  "sarat-chandra-bose",
+  "jayaprakash-narayan",
+  "jyoti-basu",
+  "syama-prasad-mookerjee",
+  "balraj-madhok",
+  "sitaram-yechury",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "b-c-roy"
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "id": "socialists-leave",
+ "chapter": 2,
+ "n": 7,
+ "when": "March – July 1948",
+ "start": "1948-03-20",
+ "place": "Nashik",
+ "touches": [
+  "maharashtra",
+  "uttar-pradesh",
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Nashik",
+   "lon": 73.79,
+   "lat": 20.0
+  },
+  {
+   "n": "Lucknow",
+   "lon": 80.95,
+   "lat": 26.85
+  },
+  {
+   "n": "Faizabad",
+   "lon": 82.14,
+   "lat": 26.78
+  }
+ ],
+ "title": "The socialists walk out",
+ "oneLine": "For fourteen years they were the young left wing of the Congress. In 1948 the Congress bans parties inside the party, and they leave.",
+ "headline": {
+  "left": "We leave our old home with a heavy heart",
+  "right": "One tree had split into two branches"
+ },
+ "speakers": {
+  "left": "Jayaprakash Narayan, Narendra Deva and Ram Manohar Lohia, who led the socialists. The communist thesis of 1948 under B. T. Ranadive answers them.",
+  "right": "Mookerjee, who was minister for industry, Golwalkar on socialism as an idea, Balraj Madhok, H. V. Seshadri and Narendra Modi."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "February 1947",
+    "t": "The Congress Socialist Party strikes the word “Congress” from its name. People who are not in the Congress may now join it.",
+    "s": [
+     "k-sp-split"
+    ]
+   },
+   {
+    "d": "November 1947",
+    "t": "The Congress needs a new president. Gandhi suggests Jayaprakash Narayan or Narendra Deva. Nehru and Patel do not want them, and Rajendra Prasad gets the post.",
+    "s": [
+     "k-sp-split",
+     "l-ems"
+    ]
+   },
+   {
+    "d": "Early 1948",
+    "t": "The Congress changes its constitution. Whoever belongs to another party can no longer be a member.",
+    "s": [
+     "k-sp-split"
+    ]
+   },
+   {
+    "d": "March 1948",
+    "t": "At Nashik the Socialist Party decides to go its own way. Its members are to give up every seat they won for the Congress.",
+    "s": [
+     "l-jp-ssd",
+     "k-sp-split"
+    ]
+   },
+   {
+    "d": "30 March 1948",
+    "t": "In Lucknow Narendra Deva and eleven others resign from the assembly of the United Provinces and stand for election again as socialists.",
+    "s": [
+     "l-deva-speech"
+    ]
+   },
+   {
+    "d": "Summer 1948",
+    "t": "Narendra Deva loses Faizabad. The Congress has put up a holy man against him, Baba Raghav Das.",
+    "s": [
+     "l-deva-speech",
+     "w-raghav-das"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Years inside the Congress",
+    "v": "14",
+    "note": "1934 to 1948",
+    "s": [
+     "l-jp-ssd"
+    ]
+   },
+   {
+    "k": "Seats given up in Lucknow",
+    "v": "12",
+    "note": "Among them the seat of Narendra Deva",
+    "s": [
+     "l-deva-speech"
+    ]
+   },
+   {
+    "k": "Votes at Faizabad",
+    "v": "4,080 to 5,392",
+    "note": "Narendra Deva against Raghav Das",
+    "s": [
+     "w-raghav-das"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "A free country needs an opposition that is loyal to the country.",
+   "s": [
+    "l-jp-ssd",
+    "r-madhok-spm"
+   ]
+  },
+  {
+   "t": "In many things the Socialist Party and the Congress still thought alike.",
+   "s": [
+    "l-jp-ssd",
+    "r-madhok-spm"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the socialists go?",
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1948"
+     },
+     {
+      "p": "narendra-deva",
+      "w": "1948"
+     }
+    ],
+    "t": "Because they were told to dissolve or leave. The Congress had been a home for everybody who wanted freedom. Once in power it would share its members with nobody. Jayaprakash Narayan used the moment to explain a new idea. Under the British, to be against the Congress had meant to be against the nation. “Now in a free India” people had to learn that it only means to want other policies. Narendra Deva gave up his seat although no law asked him to. “We are leaving today our ancestral house with a sad and a heavy heart,” he said, “but we are not relinquishing our claim to our inheritance.”",
+    "s": [
+     "l-jp-ssd",
+     "l-deva-speech"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     }
+    ],
+    "t": "Because they had seen from the inside what the Congress was turning into. But they never finished the thought, says this side. Narendra Modi likes to recall Ram Manohar Lohia as the man before whom the Congress “trembled with fear”. In 1948 there was no trembling yet. The socialists left with tears and promises. Jayaprakash Narayan still offered to join hands with the Congress against “the forces of communalism”, and that meant the Hindu parties. Balraj Madhok saw little new in them. Their approach to the country’s problems was “very much the same as that of Nehru’s Congress”, he writes. The party was “more or less a wing” of it.",
+    "s": [
+     "r-modi-lohia",
+     "l-jp-ssd",
+     "r-madhok-spm"
+    ]
+   }
+  },
+  {
+   "q": "Who should own the factories?",
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1946"
+     },
+     {
+      "p": "b-t-ranadive",
+      "w": "1948"
+     }
+    ],
+    "t": "The people, through the state. Jayaprakash Narayan had drawn the picture in 1946. Big industry and the banks would belong to the government, with the trade unions at the table. Cooperatives would run the small workshops. Land would go to those who till it, at most thirty acres to a peasant. He also saw the danger. A state that owns everything becomes “an all-powerful tyrant”, as in Russia. To the communists all this was far too tame. The socialists would even pay the owners, their thesis complained, and they spread “the illusion that Socialism may be achieved by constitutional means”. Neither was asked. The mills stayed with the mill owners.",
+    "s": [
+     "l-jp-ssd",
+     "p-cpi-1948"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1948"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Whoever can run them best. Mookerjee was minister for industry in those months. He wanted the state to spend its little money where private business would not go, above all on defence, and to leave room for owners elsewhere. His biographer writes that “loose talk about nationalisation of all industries” frightened capital away. The railway engine works at Chittaranjan and the fertiliser plant at Sindri were planned under him. He wanted workers to share in the profits. Golwalkar went to the root. Socialism “is not a product of this soil”, he wrote. “It is not in our blood and tradition.” Under it people become dead parts of a machine.",
+    "s": [
+     "r-madhok-spm",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Were socialists and communists one family?",
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1948"
+     },
+     {
+      "p": "b-t-ranadive",
+      "w": "1948"
+     }
+    ],
+    "t": "No, and in March 1948 both said so within three weeks. Can there be unity, Jayaprakash Narayan asked at Nashik, “with the fifth columnists of a foreign power”? He pointed to Czechoslovakia, where the communists had just taken the state. Their only interest, he said, was in “creating disturbances”. The thesis of the Communist Party was just as hard on him. Behind his “talk of Socialism” it saw a plan to lead angry young people into a tame party, “His Majesty’s constitutional Opposition”. It hoped to win the ordinary members away from him. Among railwaymen and mill hands the two now fought each other.",
+    "s": [
+     "l-jp-ssd",
+     "p-cpi-1948"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "Near enough, says Golwalkar. For him socialism is “same in content as Communism and differing only in the method of achievement”. One comes with the bullet, the other with the ballot box. The second is more dangerous in India, because people here trust their leaders and may vote their freedom away. In China the landlords went first, then the factory owners, then the small farmers. India, he feared, was going the same way with better manners. Balraj Madhok draws one line between the two parties. The communists were “the agent of Communist Russia”. Of the socialists he only says that they thought too much like Nehru.",
+    "s": [
+     "r-golwalkar",
+     "r-madhok-spm"
+    ]
+   }
+  },
+  {
+   "q": "What came of their step?",
+   "left": {
+    "by": [
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1960"
+     },
+     {
+      "p": "narendra-deva",
+      "w": "later"
+     }
+    ],
+    "t": "India got its first loyal opposition, and it paid at once. Narendra Deva lost his own town. Leaflets had made the vote a fight between Ram and Ravan. “Was it not said against me in the 1948 by-election that I was an atheist?” he asked later. In a state that called itself secular, was that proper? Ram Manohar Lohia looked for the fault at home. Socialists had wanted to enjoy power like the Congress before them, only without its skill. “They have sinned without pleasure,” he wrote. Jayaprakash Narayan regretted something quieter. In all their years in the Congress they had left Gandhi’s work in the villages to others.",
+    "s": [
+     "l-deva-speech",
+     "l-lohia-guilty",
+     "k-nauriya"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     }
+    ],
+    "t": "It left the chair of the opposition half empty, and this side sat down in it. When Mookerjee gave up his ministry in 1950, writes Balraj Madhok, no party could gather “the nationalist opinion in the country”. So he founded one. Later the paths crossed again. In November 1977 Jayaprakash Narayan spoke at a training camp of the RSS in Patna. The people of India, Pakistan and Bangladesh, he told them, “verily belong to one single nation”. H. V. Seshadri quotes it with pride. Lohia, says Narendra Modi, “would have been horrified” to see his followers side by side with the Congress.",
+    "s": [
+     "r-madhok-spm",
+     "r-seshadri",
+     "r-modi-lohia"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "narendra-deva",
+    "who": "Narendra Deva",
+    "role": "Socialist leader, on giving up his seat in Lucknow",
+    "when": "30 March 1948",
+    "text": "Separation is always painful and sad. Our separation from the Congress has been no less painful to us. But in the lives of institutions and individuals there are moments when they have to give up their dearest possessions for the sake of those ideals and objectives which they cherish.",
+    "s": [
+     "l-deva-speech"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "m-s-golwalkar",
+    "who": "M. S. Golwalkar",
+    "role": "Head of the RSS, in “Bunch of Thoughts”",
+    "when": "1966",
+    "text": "If the leader says, “Vote for Socialism”, the people will vote for it. If tomorrow they find that having voted for Socialism their independence is gone, and as individuals they have become only dead parts of a machine, they will take it as an ordinance of fate and submit to it.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did the socialists use Gandhi’s murder?",
+    "a": "A few days after it, Jayaprakash Narayan and Kamaladevi Chattopadhyay wrote a statement that blamed Patel for failing in his duty. Lohia made them change it into a charge against all ministers with too many posts. A secret report on Patel’s desk said that they wanted seats in the cabinet.",
+    "s": [
+     "l-lohia-guilty",
+     "p-patel6"
+    ]
+   },
+   {
+    "q": "Why did so few voters follow them?",
+    "a": "Jayaprakash Narayan gave the answer himself in 1950. Socialists were “busy more with generalities and first principles” than with the daily problems of the people. Whole branches of the party did not know the laws of their own state. In the first general election it won twelve seats.",
+    "s": [
+     "l-sp-1950",
+     "w-sp48"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Where was the opposition from the Right in 1948?",
+    "a": "In the cabinet. Mookerjee sat there until April 1950 and defended Nehru’s policies in Parliament so well that his biographer is proud of it. The Hindu Mahasabha had just stepped back from politics. The first to leave their seats for an opposition were the socialists.",
+    "s": [
+     "r-madhok-spm",
+     "p-patel6",
+     "l-deva-speech"
+    ]
+   },
+   {
+    "q": "Is socialism really so foreign to this side?",
+    "a": "Golwalkar calls it a thought alien to India. But when the BJP was born in 1980, it chose “Gandhian socialism” as its creed. Jayaprakash Narayan had taken his own socialism from the same two teachers, Marx and Gandhi.",
+    "s": [
+     "r-golwalkar",
+     "w-bjp",
+     "l-jp-ssd"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "B. R. Ambedkar",
+   "t": "In Lucknow in April 1948 he told the Scheduled Castes Federation to join neither the Congress nor the socialists. They should form a third party and hold the balance. A camp-follower may be given an office, he said, but “it cannot give power”.",
+   "s": [
+    "p-patel6"
+   ]
+  },
+  {
+   "who": "Jawaharlal Nehru",
+   "t": "The first socialists had founded their group in his name, while he was in jail. He never joined it. He was unhappy to see them go, and in 1953 he tried to win them back.",
+   "s": [
+    "l-deva-speech",
+    "k-nauriya",
+    "w-csp"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Were they pushed, or did they jump?",
+   "t": "The new rule left them no choice, say most accounts. But they had opened their party to outsiders a year earlier, and Aruna Asaf Ali had long pressed for a break. Narendra Deva was against leaving almost to the end.",
+   "s": [
+    "k-sp-split",
+    "k-nauriya"
+   ]
+  }
+ ],
+ "people": [
+  "jayaprakash-narayan",
+  "narendra-deva",
+  "ram-manohar-lohia",
+  "aruna-asaf-ali",
+  "kamaladevi-chattopadhyay",
+  "b-t-ranadive",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "rajendra-prasad",
+  "syama-prasad-mookerjee",
+  "m-s-golwalkar",
+  "balraj-madhok",
+  "h-v-seshadri",
+  "narendra-modi",
+  "b-r-ambedkar"
+ ]
+}

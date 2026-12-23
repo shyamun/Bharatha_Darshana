@@ -1,0 +1,375 @@
+{
+ "id": "rss-ban",
+ "chapter": 2,
+ "n": 5,
+ "when": "February 1948 – July 1949",
+ "start": "1948-02-04",
+ "place": "Nagpur and Delhi",
+ "touches": [
+  "maharashtra",
+  "delhi",
+  "uttar-pradesh",
+  "punjab"
+ ],
+ "pins": [
+  {
+   "n": "Nagpur",
+   "lon": 79.09,
+   "lat": 21.15
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.64
+  },
+  {
+   "n": "Mumbai",
+   "lon": 72.88,
+   "lat": 19.07
+  }
+ ],
+ "title": "The ban on the RSS",
+ "oneLine": "Five days after Gandhi’s murder the RSS is outlawed. Its chief goes to jail twice before a written constitution opens the door again.",
+ "headline": {
+  "left": "A ban that Patel wrote and never quite meant",
+  "right": "Punished for a murder it did not plan"
+ },
+ "speakers": {
+  "left": "Sitaram Yechury, writing in 2021, and the Communist Party’s thesis of March 1948, which was adopted under B. T. Ranadive a month after the ban.",
+  "right": "Mookerjee in his letters to Patel, Golwalkar, who led the RSS, Balraj Madhok, Narendra Modi in 2025, and the weekly Organiser."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "Early January 1948",
+    "t": "Patel calls the men of the RSS patriots who love their country. He wants Congressmen to win them over by love.",
+    "s": [
+     "w-rss"
+    ]
+   },
+   {
+    "d": "4 February 1948",
+    "t": "The government outlaws the RSS. Members, says the order, have taken part in arson, robbery and murder and have collected arms. About 20,000 are arrested in the next months, Golwalkar among the first.",
+    "s": [
+     "k-ban",
+     "w-gandhi-murder",
+     "r-gm-myths"
+    ]
+   },
+   {
+    "d": "27 February 1948",
+    "t": "Patel tells Nehru that the RSS had no part in Gandhi’s murder. It has “other sins and crimes to answer for, but not for this one”.",
+    "s": [
+     "p-patel6"
+    ]
+   },
+   {
+    "d": "11 September 1948",
+    "t": "Golwalkar, set free in August, asks for an end to the ban. Patel answers that the speeches of the RSS were “full of communal poison”.",
+    "s": [
+     "w-rss",
+     "k-ban"
+    ]
+   },
+   {
+    "d": "Winter 1948–49",
+    "t": "Talks fail and Golwalkar is jailed again. All over the country men of the RSS court arrest, more than 77,000 by their own count.",
+    "s": [
+     "k-ban",
+     "w-rss",
+     "r-gm-myths"
+    ]
+   },
+   {
+    "d": "11 July 1949",
+    "t": "The ban is lifted. The RSS now has a written constitution that accepts the Constitution of India and the national flag and rules out violence and secrecy.",
+    "s": [
+     "k-ban",
+     "w-rss"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Arrested in early 1948",
+    "v": "about 20,000",
+    "note": "Most were free again within six months",
+    "s": [
+     "w-gandhi-murder",
+     "p-patel6"
+    ]
+   },
+   {
+    "k": "Courted arrest that winter",
+    "v": "over 77,000",
+    "note": "The count of the RSS itself",
+    "s": [
+     "r-gm-myths"
+    ]
+   },
+   {
+    "k": "Length of the ban",
+    "v": "17 months",
+    "note": "4 February 1948 to 11 July 1949",
+    "s": [
+     "k-ban"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Out of the ban came the wish for a party of its own, the later Jana Sangh.",
+   "s": [
+    "r-madhok-spm",
+    "l-yechury"
+   ]
+  },
+  {
+   "t": "Holding people for months without a trial is wrong in a free country.",
+   "s": [
+    "p-patel6",
+    "r-gm-myths",
+    "p-cpi-1948"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the RSS deserve the ban?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2021"
+     }
+    ],
+    "t": "Yes, and the best witness is Patel, whom the RSS now claims for itself. His order spoke of “undesirable and even dangerous activities”, of arson and murder, and of leaflets that told people to collect firearms. Sitaram Yechury adds what Gandhi’s secretary Pyarelal wrote down. In some places members had been told to turn on their radios that Friday for good news, and sweets were handed round afterwards. In September 1948 Patel wrote to Golwalkar that it is one thing to organise Hindus and quite another to take revenge on “innocent and helpless men, women and children”. No free country can live with a private army inside it.",
+    "s": [
+     "l-yechury",
+     "k-ban",
+     "w-rss"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1948"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "No. It was punished for a murder that it had not planned, and Patel knew that. On 27 February 1948 he wrote to Nehru that the RSS “was not involved in it at all”. Mookerjee told him in July that “no evidence is forthcoming” against the organisation as such, and that its boys were treated “as criminals of the worst type”. In Bombay the courts freed nearly everyone who came before them. Narendra Modi said in 2025 that Golwalkar had been jailed on a false charge. In the autumn of Partition the same young men had guarded refugee camps. By spring they sat in cells.",
+    "s": [
+     "p-patel6",
+     "r-modi-rss"
+    ]
+   }
+  },
+  {
+   "q": "Did the government mean it?",
+   "left": {
+    "by": [
+     {
+      "p": "b-t-ranadive",
+      "w": "1948"
+     }
+    ],
+    "t": "Not really, said the communists. The cabinet had praised the RSS and acted only when crowds filled the streets after the murder. Their thesis called the ban “only a cover” for a policy of “shielding and allying with that organisation and the elements behind it”. What came next seemed to prove the point. Seven weeks later West Bengal outlawed the Communist Party itself, and other provinces jailed its leaders without trial. In October Patel was thinking of easing the ban on the RSS. Even Nehru saw how that would look, if other groups stayed forbidden. The world would say that India was “encouraging certain fascist elements”.",
+    "s": [
+     "p-cpi-1948",
+     "p-wb-ban",
+     "p-patel7"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2019"
+     },
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Far too much, and for the wrong reason, says the weekly Organiser. In its view Nehru saw in Golwalkar a rival, the one man whose crowds could match his own. His letters show the mood. On 26 February 1948, while the police were still at work, he was sure that the murder was “part of a much wider campaign organised chiefly by the RSS”. Patel corrected him the next day. It changed nothing. Golwalkar was held under an old law of the British for keeping people in prison without trial. Before freedom, the weekly recalls, Nehru himself had called it a black law.",
+    "s": [
+     "r-gm-questions",
+     "r-gm-myths",
+     "p-patel6"
+    ]
+   }
+  },
+  {
+   "q": "Who gave way in July 1949?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2021"
+     }
+    ],
+    "t": "The RSS did, on paper. Patel wanted a written constitution, loyalty to the flag and to the Union, and an end to secrecy. He set Golwalkar free, he wrote, only “after I had made him agree”. Sitaram Yechury calls the bargain deceitful. The Sangh promised to stay with culture and to keep out of politics. Two years later it lent its best men to a new party. As for loyalty, this side opens Golwalkar’s own book. There the flag is “just a case of drifting and imitating”, and the Constitution has “absolutely nothing, which can be called our own”.",
+    "s": [
+     "l-yechury",
+     "p-patel9",
+     "r-golwalkar"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "n": "Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "The government did. That winter more than 77,000 men had walked into prison, and still no evidence had turned up. Golwalkar writes that the Sangh was forced to move “in vindication of justice and fairplay”, and that its success proved the strength of its method. The constitution only wrote down how it had always worked. Organiser points to a written answer of September 1949. In it Morarji Desai, home minister of Bombay, told the assembly that the ban had been lifted without conditions and that the RSS had given no undertaking. Patel himself, the weekly adds, was happy when it was over.",
+    "s": [
+     "r-golwalkar",
+     "r-gm-questions",
+     "r-gm-myths"
+    ]
+   }
+  },
+  {
+   "q": "What did the ban do to the RSS?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2021"
+     }
+    ],
+    "t": "It taught the RSS to wear two coats. One is cultural and swears that it has nothing to do with politics. The other is a party. Sitaram Yechury writes that the RSS now “needed a political arm under its leadership and control”. When Mookerjee left the cabinet and wanted a new party, it sent him its workers. The Jana Sangh of 1951 became the BJP, which Yechury calls “nothing else but the political arm of the RSS”. So voters choose the one and are steered by the other. Patel’s bargain was meant to tame the Sangh, this side says. It gave it a second life.",
+    "s": [
+     "l-yechury"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "It made the Sangh think, says Balraj Madhok. The party in power had tried to give it “a death blow”, and ordinary members had no voice in any other party. So its workers began to feel “the urgent need of a political organisation”, though the older men feared that politics would soil their work. What it did not do was make them bitter. Narendra Modi likes to repeat the words of Golwalkar when he came out of jail: “Sometimes the tongue gets caught under the teeth and is crushed. But we do not break the teeth, because both the teeth and the tongue are ours.”",
+    "s": [
+     "r-madhok-spm",
+     "r-modi-rss"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The Communist Party of India",
+    "role": "Political Thesis, Calcutta",
+    "when": "March 1948",
+    "text": "Even the banning of the RSS by the National Government has been done due to the tremendous mass indignation against it and is only a cover for its continued policy of shielding and allying with that organisation and the elements behind it.",
+    "s": [
+     "p-cpi-1948"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "Minister for industry, letter to Sardar Patel",
+    "when": "17 July 1948",
+    "text": "Hindus holding strong views on the need for saving India from passing under Muslim rule or other foreign rule should not be dubbed as fascists or conspirators.",
+    "s": [
+     "p-patel6"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "What is missing when the Left quotes Patel?",
+    "a": "Yechury prints Patel’s order and his words on the Mahasabha. He does not print the sentence just before those words. In it Patel tells Nehru that the RSS “was not involved in it at all”.",
+    "s": [
+     "l-yechury",
+     "p-patel6"
+    ]
+   },
+   {
+    "q": "Is a ban the way to fight an idea?",
+    "a": "In March 1948 the party complained that the ban on the RSS was too soft. Before the month was over it was outlawed itself in West Bengal. The same thesis protests that hundreds of its own people are held without trial. The tool was the same, and it cut both ways.",
+    "s": [
+     "p-cpi-1948",
+     "p-wb-ban"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "What is missing when the Right quotes Patel?",
+    "a": "Organiser prints the words “not involved in it at all”. In the same letter Patel goes on that some in the RSS had welcomed the murder, and that the body had “other sins and crimes to answer for”. He kept the ban for another sixteen months.",
+    "s": [
+     "r-gm-myths",
+     "p-patel6"
+    ]
+   },
+   {
+    "q": "Was the promise to the flag kept?",
+    "a": "The RSS accepted the national flag so that the ban would go. In his book of 1966 Golwalkar still called it an imitation. At its headquarters in Nagpur the RSS raised the tricolour in August 1947 and in January 1950, and then stopped.",
+    "s": [
+     "r-golwalkar",
+     "w-rss"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru",
+   "t": "He thought that the RSS was against “the idea of a secular State” and so struck at the root of the Constitution. The least it could do, he wrote from Paris in October 1948, was to say in public that it gave this up.",
+   "s": [
+    "p-patel7"
+   ]
+  },
+  {
+   "who": "Bhagwan Das",
+   "t": "The scholar of Banaras, a man of the Congress, condemned the way in which members of the RSS were treated. He believed that some of them had once saved the government.",
+   "s": [
+    "p-patel6",
+    "r-seshadri"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the ban lifted with conditions?",
+   "t": "The government’s notice of July 1949 lists what Golwalkar had promised. Two months later the home minister of Bombay told his assembly that there had been no undertaking. Each side quotes the paper that suits it.",
+   "s": [
+    "k-ban",
+    "r-gm-questions"
+   ]
+  }
+ ],
+ "people": [
+  "vallabhbhai-patel",
+  "jawaharlal-nehru",
+  "m-s-golwalkar",
+  "syama-prasad-mookerjee",
+  "b-t-ranadive",
+  "sitaram-yechury",
+  "balraj-madhok",
+  "narendra-modi"
+ ]
+}

@@ -570,8 +570,8 @@
   },
   "p-dhanwantri": {
    "t": "Bleeding Punjab Warns",
-   "by": "Dhanwantri, Communist Party of India",
-   "d": "1947",
+   "by": "Dhanwantri and P. C. Joshi, Communist Party of India",
+   "d": "September 1947",
    "u": "https://www.marxists.org/subject/india/cpi/bleeding-punjab.pdf",
    "k": "primary"
   },
@@ -2461,8 +2461,8 @@
   "l-telangana": {
    "t": "Telangana People’s Struggle and Its Lessons",
    "by": "P. Sundarayya",
-   "d": "1972",
-   "u": "https://www.marxists.org/subject/india/cpi/documents-of-communist-movement/volume-vi-1949-1951.pdf",
+   "d": "December 1972",
+   "u": "https://www.marxists.org/subject/india/cpi(m)/cpim-1972-telengana.pdf",
    "k": "left"
   },
   "r-advani-somnath": {
@@ -2471,6 +2471,720 @@
    "d": "2010",
    "u": "https://www.business-standard.com/article/opinion/-a-book-that-was-to-later-influence-my-politics-110101000016_1.html",
    "k": "right"
+  },
+  "w-cabinet": {
+   "t": "First Nehru ministry",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/First_Nehru_ministry",
+   "k": "fact"
+  },
+  "w-integration": {
+   "t": "Political integration of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Political_integration_of_India",
+   "k": "fact"
+  },
+  "w-unsc47": {
+   "t": "United Nations Security Council Resolution 47",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_47",
+   "k": "fact"
+  },
+  "w-karachi": {
+   "t": "Karachi Agreement",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Karachi_Agreement",
+   "k": "fact"
+  },
+  "w-accession": {
+   "t": "Instrument of Accession (Jammu and Kashmir)",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)",
+   "k": "fact"
+  },
+  "w-hcb": {
+   "t": "Hindu code bills",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Hindu_code_bills",
+   "k": "fact"
+  },
+  "w-kapur": {
+   "t": "Kapur Commission",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Kapur_Commission",
+   "k": "fact"
+  },
+  "w-godse": {
+   "t": "Nathuram Godse",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Nathuram_Godse",
+   "k": "fact"
+  },
+  "w-sp48": {
+   "t": "Socialist Party (India, 1948)",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Socialist_Party_(India,_1948)",
+   "k": "fact"
+  },
+  "w-kmpp": {
+   "t": "Kisan Mazdoor Praja Party",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Kisan_Mazdoor_Praja_Party",
+   "k": "fact"
+  },
+  "w-pact": {
+   "t": "Liaquat–Nehru Pact",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Liaquat–Nehru_Pact",
+   "k": "fact"
+  },
+  "w-somnath": {
+   "t": "Somnath Temple",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Somnath_Temple",
+   "k": "fact"
+  },
+  "w-370": {
+   "t": "Article 370 of the Constitution of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Article_370_of_the_Constitution_of_India",
+   "k": "fact"
+  },
+  "w-nayar": {
+   "t": "K. K. Nayar",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/K._K._Nayar",
+   "k": "fact"
+  },
+  "w-digvijaynath": {
+   "t": "Digvijaynath",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Digvijaynath",
+   "k": "fact"
+  },
+  "w-karpatri": {
+   "t": "Swami Karpatri",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Swami_Karpatri",
+   "k": "fact"
+  },
+  "w-rrp": {
+   "t": "Ram Rajya Parishad",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Ram_Rajya_Parishad",
+   "k": "fact"
+  },
+  "p-cpi-gandhi": {
+   "t": "Homage to Gandhiji on his 79th birthday",
+   "by": "Communist Party of India",
+   "d": "October 1947",
+   "u": "https://www.marxists.org/subject/india/cpi/homage-gandhi.pdf",
+   "k": "primary"
+  },
+  "p-cpi-const": {
+   "t": "Manifesto of the Central Committee on the new Constitution",
+   "by": "Communist Party of India",
+   "d": "1949",
+   "u": "https://www.marxists.org/subject/india/cpi/1949-on-new-constitution.pdf",
+   "k": "primary"
+  },
+  "l-autocracy": {
+   "t": "Down with Autocracy: tasks before the states’ peoples’ movement",
+   "by": "P. C. Joshi and others, Communist Party of India",
+   "d": "1947",
+   "u": "https://www.marxists.org/subject/india/cpi/1948-down-with-autocracy.pdf",
+   "k": "left"
+  },
+  "l-ems-mahatma": {
+   "t": "The Mahatma and the Ism",
+   "by": "E. M. S. Namboodiripad",
+   "d": "1958",
+   "u": "https://archive.org/details/dli.csl.8083",
+   "k": "left"
+  },
+  "p-azad": {
+   "t": "India Wins Freedom",
+   "by": "Abul Kalam Azad",
+   "d": "1959",
+   "u": "https://archive.org/details/AzadIndiaWinsFreedom",
+   "k": "primary"
+  },
+  "r-khare": {
+   "t": "My Political Memoirs, or Autobiography",
+   "by": "N. B. Khare",
+   "d": "1959",
+   "u": "https://archive.org/details/in.ernet.dli.2015.263305",
+   "k": "right"
+  },
+  "r-relief": {
+   "t": "How RSS stood for Hindus and Sikhs when no one else did during the horrors of Partition",
+   "by": "Prasanna Kumar Mohapatra, Organiser",
+   "d": "2022",
+   "u": "https://organiser.org/2022/08/18/91697/bharat/how-rss-stood-for-hindus-and-sikhs-when-no-one-else-did-during-the-horrors-of-partition",
+   "k": "right"
+  },
+  "p-patel5": {
+   "t": "Sardar Patel’s Correspondence 1945–50, volume 5",
+   "by": "edited by Durga Das",
+   "d": "1973",
+   "u": "https://archive.org/details/das-durga-ed-sardar-patels-correspondence",
+   "k": "primary"
+  },
+  "p-patel6": {
+   "t": "Sardar Patel’s Correspondence 1945–50, volume 6",
+   "by": "edited by Durga Das",
+   "d": "1973",
+   "u": "https://archive.org/details/sardar_patels_correspondence_volume6",
+   "k": "primary"
+  },
+  "p-patel7": {
+   "t": "Sardar Patel’s Correspondence 1945–50, volume 7",
+   "by": "edited by Durga Das",
+   "d": "1973",
+   "u": "https://archive.org/details/sardar_patels_correspondence_volume7",
+   "k": "primary"
+  },
+  "p-patel9": {
+   "t": "Sardar Patel’s Correspondence 1945–50, volume 9",
+   "by": "edited by Durga Das",
+   "d": "1974",
+   "u": "https://archive.org/details/sardar_patels_correspondence_volume9",
+   "k": "primary"
+  },
+  "p-patel10": {
+   "t": "Sardar Patel’s Correspondence 1945–50, volume 10",
+   "by": "edited by Durga Das",
+   "d": "1974",
+   "u": "https://archive.org/details/sardar_patels_correspondence_volume10",
+   "k": "primary"
+  },
+  "p-patel2": {
+   "t": "Sardar Patel’s Correspondence 1945–50, volume 2",
+   "by": "edited by Durga Das",
+   "d": "1972",
+   "u": "https://archive.org/details/sardar_patels_correspondence_volume2",
+   "k": "primary"
+  },
+  "r-gm-myths": {
+   "t": "RSS and Mahatma Gandhi’s assassination: myths vs facts",
+   "by": "Organiser",
+   "d": "2025",
+   "u": "https://organiser.org/2025/01/30/275712/bharat/rss-and-mahatma-gandhis-assassination-myths-vs-facts/",
+   "k": "right"
+  },
+  "r-gm-questions": {
+   "t": "Gandhi assassination and Nehru: a few unanswered questions",
+   "by": "Organiser",
+   "d": "2019",
+   "u": "https://organiser.org/2019/01/30/122790/bharat/gandhi-assassination-and-nehru-a-few-unanswered-questions/",
+   "k": "right"
+  },
+  "k-ban": {
+   "t": "When Sardar Patel took on the “forces of hate” and banned the RSS (with the text of the orders of 1948 and 1949)",
+   "by": "The Wire",
+   "d": "2018",
+   "u": "https://m.thewire.in/article/history/sardar-patel-rss-ban-1948",
+   "k": "study"
+  },
+  "l-jp-ssd": {
+   "t": "Socialism, Sarvodaya and Democracy: selected works, with his report to the Socialist Party at Nashik in 1948",
+   "by": "Jayaprakash Narayan, edited by Bimla Prasad",
+   "d": "1964",
+   "u": "https://archive.org/details/in.ernet.dli.2015.461033",
+   "k": "left"
+  },
+  "l-sp-1950": {
+   "t": "Report of the Eighth National Conference of the Socialist Party",
+   "by": "Socialist Party, Madras",
+   "d": "1950",
+   "u": "https://archive.org/details/dli.ernet.52058",
+   "k": "left"
+  },
+  "l-deva-speech": {
+   "t": "Acharya Narendra Deva fought to make socialism integral to the freedom struggle",
+   "by": "Qurban Ali, Janata Weekly",
+   "d": "2025",
+   "u": "https://janataweekly.org/articles/in-memory-of-acharya-narendra-deva-and-sarojini-naidu-2-articles",
+   "k": "left"
+  },
+  "k-sp-split": {
+   "t": "Congress Socialist Party’s separation from the Congress (1946–48)",
+   "by": "Janata Weekly",
+   "d": "",
+   "u": "https://janataweekly.org/articles/congress-socialist-partys-separation-from-the-congress-1946-48",
+   "k": "study"
+  },
+  "k-nauriya": {
+   "t": "The Jawaharlal Nehru and Narendra Deva legacies in the socialist and national movements in India",
+   "by": "Anil Nauriya, Mainstream Weekly",
+   "d": "2023",
+   "u": "https://www.mainstreamweekly.net/article13135.html",
+   "k": "study"
+  },
+  "r-modi-lohia": {
+   "t": "Lohia’s “followers” betraying his principles (Narendra Modi’s article on Lohia’s birthday)",
+   "by": "IANS, Business Standard",
+   "d": "23 March 2019",
+   "u": "https://www.business-standard.com/article/news-ians/lohia-s-followers-betraying-his-principles-modi-119032300258_1.html",
+   "k": "right"
+  },
+  "w-bjp": {
+   "t": "Bharatiya Janata Party",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party",
+   "k": "fact"
+  },
+  "k-overstreet": {
+   "t": "Communism in India",
+   "by": "Gene D. Overstreet and Marshall Windmiller",
+   "d": "1960",
+   "u": "https://archive.org/details/dli.ernet.505652",
+   "k": "study"
+  },
+  "l-joshi-1950": {
+   "t": "Views to Comrades Abroad and B. T. Ranadive",
+   "by": "P. C. Joshi",
+   "d": "1950",
+   "u": "https://www.marxists.org/subject/india/cpi/1950-joshi-views.pdf",
+   "k": "left"
+  },
+  "p-stalin-1951": {
+   "t": "Record of a conversation between Stalin and representatives of the Indian Communist Party",
+   "by": "Wilson Center Digital Archive",
+   "d": "9 February 1951",
+   "u": "https://digitalarchive.wilsoncenter.org/document/113938",
+   "k": "primary"
+  },
+  "w-gopalan": {
+   "t": "A. K. Gopalan v. State of Madras",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/A._K._Gopalan_v._State_of_Madras",
+   "k": "fact"
+  },
+  "r-org-hyd22": {
+   "t": "Hyderabad Liberation Struggle: Clearing the cobwebs of false narrative",
+   "by": "K. Raka Sudhakar Rao, Organiser",
+   "d": "21 September 2022",
+   "u": "https://organiser.org/2022/09/21/94616/bharat/hyderabad-liberation-struggle-clearing-the-cobwebs-of-false-narrative/",
+   "k": "right"
+  },
+  "r-org-hyd25": {
+   "t": "Hyderabad Mukti Sangram: Liberation from intellectual amnesia",
+   "by": "Organiser",
+   "d": "17 September 2025",
+   "u": "https://organiser.org/2025/09/17/316202/bharat/hyderabad-mukti-sangram-liberation-from-intellectual-amnesia/",
+   "k": "right"
+  },
+  "r-org-hyd26": {
+   "t": "Why the communists continued their armed struggle against the Indian Army after Nizam’s surrender",
+   "by": "Duggaraju Srinivasa Rao, Organiser",
+   "d": "17 September 2026",
+   "u": "https://organiser.org/2026/09/17/381099/bharat/hyderabad-liberation-why-the-communists-continued-their-armed-struggle-against-the-indian-army-after-nizams-surrender/",
+   "k": "right"
+  },
+  "r-shah22": {
+   "t": "Amit Shah at the 75th Hyderabad Liberation Day",
+   "by": "Press Information Bureau",
+   "d": "17 September 2022",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1860131",
+   "k": "right"
+  },
+  "l-pd-tel": {
+   "t": "The Glorious Telangana People’s Armed Struggle: Police Action and Withdrawal",
+   "by": "People’s Democracy",
+   "d": "14 June 2020",
+   "u": "https://peoplesdemocracy.in/node/6845",
+   "k": "left"
+  },
+  "l-banerjee-hyd": {
+   "t": "BJP’s Appropriation of the Telangana Liberation Struggle",
+   "by": "Sumanta Banerjee, Mainstream",
+   "d": "28 September 2019",
+   "u": "https://mainstreamweekly.net/article9015.html",
+   "k": "left"
+  },
+  "k-quint-hyd": {
+   "t": "Hyderabad ‘Liberation’ Day? The Price Was 27,000 Massacred",
+   "by": "Abhirup Dam, The Quint",
+   "d": "17 September 2015",
+   "u": "https://www.thequint.com/news/india/integration-of-hyderabad-1948-indias-long-suppressed-massacre",
+   "k": "study"
+  },
+  "k-forum-hyd": {
+   "t": "History of Hyderabad’s Accession Revisited",
+   "by": "Sukumar Muralidharan, The India Forum",
+   "d": "24 March 2025",
+   "u": "https://www.theindiaforum.in/amp/book-reviews/history-hyderabads-accession-revisited-interpretation-or-manipulation",
+   "k": "study"
+  },
+  "k-tnm-dalit": {
+   "t": "Minority alliances, Police Action, and the troubled past of Dalit Razakars in Hyderabad",
+   "by": "Pramod Mandade, The News Minute",
+   "d": "17 September 2023",
+   "u": "https://www.thenewsminute.com/telangana/minority-alliances-police-action-and-the-troubled-past-of-dalit-razakars-in-hyderabad",
+   "k": "study"
+  },
+  "k-southfirst": {
+   "t": "Amit Shah recalls Nizams’ ‘tyranny’ in Telangana, amid Liberation vs Integration debate",
+   "by": "Raj Rayasam, The South First",
+   "d": "17 September 2022",
+   "u": "https://www.thesouthfirst.com/telangana/amit-shah-recalls-nizams-tyranny-in-telangana-amid-liberation-vs-integration-debate/",
+   "k": "study"
+  },
+  "w-shyam": {
+   "t": "B. Shyam Sunder",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/B._Shyam_Sunder",
+   "k": "fact"
+  },
+  "r-munshi-somnath": {
+   "t": "Somnath: The Shrine Eternal",
+   "by": "K. M. Munshi",
+   "d": "With his letter to Nehru of 24 April 1951",
+   "u": "https://archive.org/details/somnath-the-shrine-eternal-kanaiyalal-munshi",
+   "k": "right"
+  },
+  "l-thapar": {
+   "t": "Somanatha and Mahmud",
+   "by": "Romila Thapar, Frontline",
+   "d": "April 1999",
+   "u": "https://franpritchett.com/00islamlinks/txt_thapar_somnath.html",
+   "k": "left"
+  },
+  "l-puniyani": {
+   "t": "Somnath Temple: History as the Political Tool, Yet Again",
+   "by": "Ram Puniyani, Countercurrents",
+   "d": "January 2026",
+   "u": "https://countercurrents.org/2026/01/somnath-temple-history-as-the-political-tool-yet-again/",
+   "k": "left"
+  },
+  "l-cpim-2023": {
+   "t": "CPI(M) refuses to attend Ram temple inauguration",
+   "by": "Statement of the Polit Bureau, printed by The News Minute",
+   "d": "26 December 2023",
+   "u": "https://www.thenewsminute.com/news/cpim-refuses-to-attend-ram-temple-inauguration-says-bjp-made-it-state-sponsored",
+   "k": "left"
+  },
+  "k-nh-letters": {
+   "t": "Nehru’s misgivings on Somnath Temple shared with Dr Rajendra Prasad",
+   "by": "Letters of 1951 chosen by Mridula Mukherjee, National Herald",
+   "d": "5 August 2020",
+   "u": "https://www.nationalheraldindia.com/amp/story/india/insight-nehrus-misgivings-on-somnath-temple-shared-with-dr-rajendra-prasad",
+   "k": "study"
+  },
+  "r-modi-som": {
+   "t": "PM addresses the Somnath Swabhiman Parv in Somnath, Gujarat",
+   "by": "Office of the Prime Minister",
+   "d": "11 January 2026",
+   "u": "https://www.pmindia.gov.in/en/news_updates/pm-addresses-the-somnath-swabhiman-parv-in-somnath-gujarat/",
+   "k": "right"
+  },
+  "r-org-17": {
+   "t": "The 17 letters of Nehru on Somnath",
+   "by": "Shashank Kumar Dwivedi, Organiser",
+   "d": "8 January 2026",
+   "u": "https://organiser.org/2026/01/08/334068/bharat/the-17-letters-of-nehru-on-somnath-how-first-pm-opposed-reconstruction-of-mandir-why-it-still-sparks-debate/amp/",
+   "k": "right"
+  },
+  "p-cad": {
+   "t": "Constituent Assembly Debates",
+   "by": "The Constituent Assembly of India",
+   "d": "9 December 1946 – 24 January 1950",
+   "u": "https://archive.org/details/ConstituentAssemblyDebates9thDecember1946-24thJanuary1950",
+   "k": "primary"
+  },
+  "p-dar": {
+   "t": "Report of the Linguistic Provinces Commission",
+   "by": "S. K. Dar and others",
+   "d": "December 1948",
+   "u": "https://archive.org/details/dli.csl.1231",
+   "k": "primary"
+  },
+  "p-jvp": {
+   "t": "Report of the Linguistic Provinces Committee",
+   "by": "Jawaharlal Nehru, Vallabhbhai Patel, B. Pattabhi Sitaramayya",
+   "d": "1 April 1949",
+   "u": "https://archive.org/details/dli.ministry.21083",
+   "k": "primary"
+  },
+  "r-munshi-ling": {
+   "t": "Linguistic Provinces and the Future of Bombay",
+   "by": "K. M. Munshi",
+   "d": "1948",
+   "u": "https://archive.org/details/in.ernet.dli.2015.54174",
+   "k": "right"
+  },
+  "l-vishala": {
+   "t": "Vishala Andhra",
+   "by": "P. Sundarayya",
+   "d": "1946",
+   "u": "https://www.marxists.org/subject/india/cpi/vishala-andhra.pdf",
+   "k": "left"
+  },
+  "l-yech-hindi": {
+   "t": "RSS ideology is to impose Hindi as national language: Sitaram Yechury",
+   "by": "Deccan Chronicle",
+   "d": "15 September 2019",
+   "u": "https://www.deccanchronicle.com/nation/politics/150919/rss-ideology-is-to-impose-hindi-as-national-language-sitaram-yechury.html",
+   "k": "left"
+  },
+  "r-shah-hindi": {
+   "t": "‘Only Hindi can unite country’: Home Minister Amit Shah declares",
+   "by": "The News Minute, with the text of the message",
+   "d": "14 September 2019",
+   "u": "https://www.thenewsminute.com/news/only-hindi-can-unite-country-home-minister-amit-shah-declares-108882",
+   "k": "right"
+  },
+  "r-rss-lang": {
+   "t": "RSS bats for regional language: primary education should be done in mother tongue",
+   "by": "Oneindia, with the words of Sunil Ambekar",
+   "d": "7 July 2025",
+   "u": "https://www.oneindia.com/india/rss-bats-for-regional-language-primary-education-should-be-done-in-mother-tongue-7794143.html",
+   "k": "right"
+  },
+  "k-amb-ling": {
+   "t": "Thoughts on Linguistic States",
+   "by": "B. R. Ambedkar",
+   "d": "1955",
+   "u": "https://archive.org/download/Ambedkar_CompleteWorks/05B.%20Thoughts%20on%20Linguistic%20States%20PART%20II.pdf",
+   "k": "study"
+  },
+  "k-onevote": {
+   "t": "Language Issues in the Constituent Assembly",
+   "by": "A. Ramasamy, The Modern Rationalist",
+   "d": "2 July 2019",
+   "u": "https://modernrationalist.com/?p=9109",
+   "k": "study"
+  },
+  "w-official": {
+   "t": "Official language of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Official_language_of_India",
+   "k": "fact"
+  },
+  "w-src": {
+   "t": "States Reorganisation Commission",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/States_Reorganisation_Commission",
+   "k": "fact"
+  },
+  "p-ambedkar13": {
+   "t": "Writings and Speeches, volume 13: the Constitution of India",
+   "by": "B. R. Ambedkar",
+   "d": "Speeches of 1948 and 1949",
+   "u": "https://archive.org/details/PARI.dr-babasaheb-ambedkar-vol-13-speeches-from-the-constituent-assembly-debates",
+   "k": "primary"
+  },
+  "k-org-1949": {
+   "t": "77th Constitution Day: RSS mourned its adoption by the Constituent Assembly",
+   "by": "Shamsul Islam, Sabrang India, quoting the article in Organiser of 30 November 1949",
+   "d": "2025",
+   "u": "https://sabrangindia.in/77th-constitution-day-rss-mourned-its-adoption-by-the-constituent-assembly/",
+   "k": "study"
+  },
+  "l-cpim-2025": {
+   "t": "CPI(M) slams RSS proposal to remove ‘socialist’ and ‘secular’ from Constitution",
+   "by": "The Statesman, with the text of the Politburo",
+   "d": "27 June 2025",
+   "u": "https://www.thestatesman.com/india/cpim-slams-rss-proposal-to-remove-socialist-and-secular-from-constitution-1503450459.html",
+   "k": "left"
+  },
+  "r-hosabale": {
+   "t": "Left parties hit out at RSS for call to review ‘socialist’, ‘secular’ in Preamble",
+   "by": "National Herald, with the words of Dattatreya Hosabale",
+   "d": "27 June 2025",
+   "u": "https://www.nationalheraldindia.com/politics/left-parties-hit-out-at-rss-for-call-to-review-socialist-secular-in-preamble",
+   "k": "right"
+  },
+  "r-modi-const": {
+   "t": "On Constitution Day 2025, PM Modi urges citizens to uphold duties and strengthen democracy",
+   "by": "The Statesman",
+   "d": "26 November 2025",
+   "u": "https://www.thestatesman.com/india/constitution-day-2025-pm-modi-letter-duties-democracy-1503517555.html",
+   "k": "right"
+  },
+  "k-saji": {
+   "t": "Kerala minister Saji Cheriyan’s speech on the Constitution",
+   "by": "Onmanorama",
+   "d": "5 July 2022",
+   "u": "https://www.onmanorama.com/news/kerala/2022/07/05/saji-cheriyan-anti-constitution-speech-resignation-sought.amp.html",
+   "k": "fact"
+  },
+  "w-preamble": {
+   "t": "Preamble to the Constitution of India",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Preamble_to_the_Constitution_of_India",
+   "k": "fact"
+  },
+  "w-pres1950": {
+   "t": "1950 Indian presidential election",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/1950_Indian_presidential_election",
+   "k": "fact"
+  },
+  "k-scroll-pact": {
+   "t": "The Nehru-Liaquat Pact failed refugees from Bangladesh – but so would the Citizenship Bill",
+   "by": "Shoaib Daniyal, Scroll",
+   "d": "2019",
+   "u": "https://scroll.in/article/946454/the-nehru-liaquat-pact-failed-refugees-from-bangladesh-but-so-would-the-citizenship-bill",
+   "k": "study"
+  },
+  "l-basu-memoir": {
+   "t": "With the People: memoirs",
+   "by": "Jyoti Basu, CPI(M)",
+   "d": "1998",
+   "u": "https://jyotibasu.net/memoirs",
+   "k": "left"
+  },
+  "k-refcol": {
+   "t": "The refugee colonies of Kolkata",
+   "by": "Anwesha Sengupta, Sahapedia",
+   "d": "",
+   "u": "https://www.sahapedia.org/refugee-colonies-kolkata-history-politics-and-memory",
+   "k": "study"
+  },
+  "k-calmus": {
+   "t": "Becoming a minority community: Calcutta’s Muslims after Partition",
+   "by": "Anwesha Sengupta, The Daily Star",
+   "d": "2022",
+   "u": "https://www.thedailystar.net/views/in-focus/news/calcuttas-muslims-after-partition-2961151",
+   "k": "study"
+  },
+  "k-return": {
+   "t": "Let’s return to our own home: Muslim return migrations in West Bengal, 1947–64",
+   "by": "Nisharuddin Khan, York University",
+   "d": "",
+   "u": "https://yorkspace.library.yorku.ca/bitstreams/87a31666-8a31-4666-8f60-4149ee75abc0/download",
+   "k": "study"
+  },
+  "l-yech-caa": {
+   "t": "CAB is Jinnah’s two-nation theory, strongly oppose it: CPM",
+   "by": "Sitaram Yechury, in The Statesman",
+   "d": "2019",
+   "u": "https://www.thestatesman.com/india/cab-is-jinnahs-two-nation-theory-strongly-oppose-it-cpm-1502831397.html",
+   "k": "left"
+  },
+  "l-yech-faith": {
+   "t": "No law that excludes any faith can exist in India",
+   "by": "Sitaram Yechury, in The Free Press Journal",
+   "d": "2019",
+   "u": "https://www.freepressjournal.in/india/no-law-that-excludes-any-faith-can-exist-in-india-sitaram-yechury",
+   "k": "left"
+  },
+  "k-karat": {
+   "t": "CPI-M batted for CAB in 2012, but opposes it in 2019",
+   "by": "Lokmat Times",
+   "d": "2019",
+   "u": "https://www.lokmattimes.com/national/cpi-m-batted-for-cab-in-2012-but-opposes-it-in-2019/amp/",
+   "k": "study"
+  },
+  "r-org-caa": {
+   "t": "Lok Sabha passes the Citizenship (Amendment) Bill: ten quotes of Amit Shah",
+   "by": "Organiser",
+   "d": "2019",
+   "u": "https://organiser.org/2019/12/10/125726/bharat/lok-sabha-passes-citizenship-amendment-bill/",
+   "k": "right"
+  },
+  "k-lhi-tandon": {
+   "t": "Nehru checkmates Congress’ right turn",
+   "by": "Ashok K. Singh, Live History India",
+   "d": "2021",
+   "u": "https://livehistoryindia.com/story/eras/nehru-checkmates-congress-right-turn",
+   "k": "study"
+  },
+  "k-wire-1946": {
+   "t": "The fabricated feud: deconstructing the myth of the stolen premiership",
+   "by": "P. A. Krishnan, The Wire",
+   "d": "2026",
+   "u": "https://m.thewire.in/article/history/the-fabricated-feud-deconstructing-the-myth-of-the-stolen-premiership",
+   "k": "study"
+  },
+  "k-tnm-1946": {
+   "t": "Was Nehru unanimously elected as India’s first Prime Minister?",
+   "by": "The News Minute",
+   "d": "2015",
+   "u": "https://www.thenewsminute.com/news/was-nehru-unanimously-elected-india-s-first-prime-minister-25400",
+   "k": "study"
+  },
+  "r-modi-2013": {
+   "t": "Patel should have been our first PM: Modi",
+   "by": "Narendra Modi, in Business Standard",
+   "d": "2013",
+   "u": "https://www.business-standard.com/article/news-ians/patel-should-have-been-our-first-pm-modi-113102901000_1.html",
+   "k": "right"
+  },
+  "r-modi-2018": {
+   "t": "Entire Kashmir would have been ours had Sardar Patel been our first PM",
+   "by": "Narendra Modi, in Business Standard",
+   "d": "2018",
+   "u": "https://www.business-standard.com/article/news-ani/pm-invokes-sardar-patel-in-his-lok-sabha-speech-118020700838_1.html",
+   "k": "right"
+  },
+  "r-modi-statue": {
+   "t": "Speech and messages at the opening of the Statue of Unity",
+   "by": "Narendra Modi, PMIndia",
+   "d": "2018",
+   "u": "https://www.pmindia.gov.in/?p=4656611",
+   "k": "right"
+  },
+  "r-org-patel17": {
+   "t": "An ungrateful Congress tried to dump Sardar’s legacy",
+   "by": "Sanjeev Kumar Tiwari, Organiser",
+   "d": "2017",
+   "u": "https://organiser.org/2017/11/06/70587/general/raddc1d88/",
+   "k": "right"
+  },
+  "r-org-patel18": {
+   "t": "Why communists hate Patel",
+   "by": "Organiser",
+   "d": "2018",
+   "u": "https://organiser.org/2018/10/31/121834/bharat/if-we-have-to-build-up-the-nation-communists-would-have-no-place-there-said-sardar-patel-and-that-explains-why-communists-hate-patel/amp/",
+   "k": "right"
+  },
+  "l-reddy-statue": {
+   "t": "Why not a bigger statue of Mahatma Gandhi?",
+   "by": "Suravaram Sudhakar Reddy, CPI, in Outlook",
+   "d": "2018",
+   "u": "https://www.outlookindia.com/national/why-not-a-bigger-statue-of-mahatma-gandhi-cpi-news-319355",
+   "k": "left"
+  },
+  "l-sandosh": {
+   "t": "Sardar Patel was a Congressman (with Amit Shah’s words of the same day)",
+   "by": "P. Sandosh Kumar, CPI, in The Hans India",
+   "d": "2026",
+   "u": "https://www.thehansindia.com/news/cities/new-delhi/sardar-patel-was-a-congressman-internal-differences-have-nothing-to-do-with-bjp-cpi-mp-on-hm-shahs-remark-1137806",
+   "k": "left"
+  },
+  "w-statue": {
+   "t": "Statue of Unity",
+   "by": "Wikipedia",
+   "d": "",
+   "u": "https://en.wikipedia.org/wiki/Statue_of_Unity",
+   "k": "fact"
   }
  }
 }

@@ -1,0 +1,381 @@
+{
+ "id": "somnath",
+ "chapter": 2,
+ "n": 9,
+ "when": "November 1947 – May 1951",
+ "start": "1950-10-01",
+ "place": "Prabhas Patan",
+ "touches": [
+  "gujarat",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Somnath",
+   "lon": 70.4,
+   "lat": 20.89
+  },
+  {
+   "n": "Junagadh",
+   "lon": 70.46,
+   "lat": 21.52
+  }
+ ],
+ "title": "The temple that made a President and a Prime Minister quarrel",
+ "oneLine": "Patel promises to rebuild Somnath, which Mahmud of Ghazni had robbed in 1026. When the President is asked to consecrate it, Nehru objects.",
+ "headline": {
+  "left": "A state must not kneel in anyone’s temple",
+  "right": "A free people may lift up what was thrown down"
+ },
+ "speakers": {
+  "left": "The parties of the Left said little about Somnath at the time, so these voices are later ones: the historian Romila Thapar, Sitaram Yechury of the CPI(M) and the writer Ram Puniyani.",
+  "right": "K. M. Munshi, the minister who led the rebuilding, M. S. Golwalkar of the RSS, and two later leaders of the BJP, L. K. Advani and Narendra Modi."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "13 November 1947",
+    "t": "Four days after Junagadh has come to India, Patel stands in the ruins of Somnath and promises a new temple.",
+    "s": [
+     "r-munshi-somnath",
+     "r-advani-somnath"
+    ]
+   },
+   {
+    "d": "November 1947",
+    "t": "Gandhi gives his blessing, but he wants the people to pay and not the state. Patel agrees.",
+    "s": [
+     "r-munshi-somnath",
+     "l-puniyani"
+    ]
+   },
+   {
+    "d": "October 1950",
+    "t": "The old ruins are pulled down. A mosque that stood there is moved some kilometres away.",
+    "s": [
+     "w-somnath"
+    ]
+   },
+   {
+    "d": "15 December 1950",
+    "t": "Patel dies before the temple is ready.",
+    "s": [
+     "r-munshi-somnath",
+     "w-patel"
+    ]
+   },
+   {
+    "d": "March – April 1951",
+    "t": "President Rajendra Prasad wants to go to the opening. Nehru advises him against it, and argues about it with Munshi in the cabinet.",
+    "s": [
+     "k-nh-letters",
+     "r-munshi-somnath"
+    ]
+   },
+   {
+    "d": "11 May 1951",
+    "t": "Prasad goes, and installs the sacred stone.",
+    "s": [
+     "r-munshi-somnath",
+     "w-somnath"
+    ]
+   },
+   {
+    "d": "January 2026",
+    "t": "A thousand years after the raid, Prime Minister Narendra Modi leads a festival at the temple. The old quarrel starts again.",
+    "s": [
+     "r-modi-som",
+     "r-org-17"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "From the promise to the opening",
+    "v": "3½ years",
+    "note": "13 November 1947 to 11 May 1951",
+    "s": [
+     "r-munshi-somnath"
+    ]
+   },
+   {
+    "k": "Set aside by the state government for the ceremony",
+    "v": "5 lakh rupees",
+    "note": "Nehru found it “almost shocking”. Munshi said that it paid for roads, light, water and doctors",
+    "s": [
+     "k-nh-letters",
+     "r-munshi-somnath"
+    ]
+   },
+   {
+    "k": "Letters by Nehru about Somnath",
+    "v": "17",
+    "note": "Counted by the BJP in 2026",
+    "s": [
+     "r-org-17"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Mahmud of Ghazni robbed the temple in 1026.",
+   "s": [
+    "l-thapar",
+    "r-munshi-somnath"
+   ]
+  },
+  {
+   "t": "Gandhi, Nehru and Patel all accepted that the public should pay for the building, not the government.",
+   "s": [
+    "l-puniyani",
+    "r-advani-somnath",
+    "r-munshi-somnath"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why rebuild Somnath just then?",
+   "left": {
+    "by": [
+     {
+      "n": "Romila Thapar",
+      "w": "1999"
+     }
+    ],
+    "t": "Because an old raid had been turned into a wound of the whole nation. The historian Romila Thapar laid the Sanskrit, Jain, Persian and British texts side by side. Mahmud’s raid was real, and he came for plunder and fame. But life went on. In 1264 a trader from Hormuz built a mosque outside the town, and Hindu notables, even priests, helped him. She found no old text that speaks of a hurt felt by all Hindus. That idea first came up in 1843, in the British Parliament. Munshi took it over in his novels, she writes, and made the temple “the most important symbol of Muslim iconoclasm in India”.",
+    "s": [
+     "l-thapar"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1951"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Because a people that becomes free puts its house in order. Junagadh’s Muslim ruler had just tried to take his Hindu state to Pakistan. Patel saw the broken temple and was deeply moved. For a thousand years, writes K. M. Munshi, Mahmud’s blow had been “burnt into the Collective Sub-conscious of the race as an unforgettable national disaster”. He had carried the place in his heart since his college days. Golwalkar needs one sentence: with the new temple India “re-established that majesty and wiped out the stains of foreign aggression”. Nobody lost anything by it, says this side. A people only took back what was its own.",
+    "s": [
+     "r-munshi-somnath",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Should the President of India have gone?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2023"
+     }
+    ],
+    "t": "Not as President. Nehru, who was no communist, saw the danger. People ask, he wrote in April 1951, “how a secular Government such as ours can associate itself with such a ceremony”. India was hungry that spring, yet a state government spent lakhs on it. In 2023 Sitaram Yechury was invited to the new temple in Ayodhya and stayed away. His party gave the same reason. Religion “is a personal choice”, and the state, “under the Constitution should have no religious affiliation”. A President may pray wherever he likes, says this side. When he consecrates a temple, some citizens must ask whether the state is still theirs.",
+    "s": [
+     "k-nh-letters",
+     "l-cpim-2023"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1951"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2010"
+     }
+    ],
+    "t": "Yes. Rajendra Prasad told Munshi: “I would do the same with a mosque or church if I were invited.” For L. K. Advani this is the core of Indian secularism, the same respect for every faith and not fear of one. No tax paid for the walls, because Gandhi had asked for gifts, and the people gave them. Munshi wrote to Nehru on 24 April 1951: “I cannot value freedom if it deprives us of the Bhagavad Gita or uproots our millions from the faith with which they look upon our temples”. The government itself had started the plan, he reminded him. Why should it hide now?",
+    "s": [
+     "r-advani-somnath",
+     "r-munshi-somnath"
+    ]
+   }
+  },
+  {
+   "q": "Did Nehru try to stop the temple?",
+   "left": {
+    "by": [
+     {
+      "n": "Ram Puniyani",
+      "w": "2026"
+     }
+    ],
+    "t": "“That’s a lie,” writes Ram Puniyani. The plan went through Nehru’s own cabinet. Gandhi, Nehru and Patel were of one mind: no state money. What Nehru disliked was the show, with ambassadors asked for soil and water from all over the world, as if the republic itself were founding a temple. He said so openly. But in March 1951 he also wrote to Prasad: “if you feel that it will not be right for you to refuse the invitation, I would not like to press my point any further.” So speaks a colleague who disagrees, says this side, and not a man at war with Hindus.",
+    "s": [
+     "l-puniyani",
+     "k-nh-letters"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2026"
+     },
+     {
+      "p": "k-m-munshi",
+      "w": "1951"
+     }
+    ],
+    "t": "He tried, and his letters prove it. While Patel lived, writes Munshi, nobody “dared to whisper a word” against the plan. After his death people suddenly called it Hindu revivalism, and Nehru brought that word into the cabinet. To Prasad he wrote: “I do not like the idea of your associating yourself with a spectacular opening of the Somnath Temple.” At Somnath in January 2026 Narendra Modi spoke of attempts to stop Patel and of people “with a colonial mindset” who kept away from their own heritage. Organiser counts seventeen letters against the ceremony. A man who had no objection, says this side, would not have written one.",
+    "s": [
+     "r-munshi-somnath",
+     "k-nh-letters",
+     "r-modi-som",
+     "r-org-17"
+    ]
+   }
+  },
+  {
+   "q": "What did Somnath begin?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2023"
+     },
+     {
+      "n": "Ram Puniyani",
+      "w": "2026"
+     }
+    ],
+    "t": "A road to Ayodhya. In 1990 L. K. Advani chose Somnath as the starting point of his march for a temple in place of the Babri mosque. Two years later a crowd tore the mosque down, and about two thousand people died in the riots. In 2024 a Prime Minister did what Nehru had warned against. The party of Sitaram Yechury spoke of “a state sponsored event”. Ram Puniyani doubts that any house of prayer can be the symbol of a nation. The best of religion is its moral teaching, he says with Gandhi. A raid of a thousand years ago is no reason to hate a neighbour.",
+    "s": [
+     "w-advani",
+     "w-ayodhya",
+     "l-cpim-2023",
+     "l-puniyani"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2026"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2010"
+     }
+    ],
+    "t": "Self-respect. “The history of Somnath is not one of destruction and defeat, but of victory and reconstruction,” said Narendra Modi there in January 2026. Each time the temple fell, somebody built it up again: kings, then the queen Ahilyabai Holkar, and at last a free people. L. K. Advani tells how a novel by Munshi about Somnath stayed with him and shaped his politics. He later started his march of 1990 from its gates. That was no call to hate anyone, says this side. A nation that hides its old wounds does not heal them. One that is at ease with its own faith can respect the faith of others.",
+    "s": [
+     "r-modi-som",
+     "r-advani-somnath",
+     "w-advani"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Romila Thapar",
+    "role": "Historian, essay “Somanatha and Mahmud” in Frontline",
+    "when": "1999",
+    "text": "Munshi made the Somanatha temple the most important symbol of Muslim iconoclasm in India. But prior to this, its significance appears to have been largely regional.",
+    "s": [
+     "l-thapar"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "k-m-munshi",
+    "who": "K. M. Munshi",
+    "role": "Minister in Nehru’s cabinet, letter to Nehru",
+    "when": "24 April 1951",
+    "text": "It is my faith in our past which has given me the strength to work in the present and to look forward to our future.",
+    "s": [
+     "r-munshi-somnath"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why so many words about trade, and so few about the raid?",
+    "a": "Mahmud’s own court writers praised him for breaking the idol. A holy place was wrecked, and its defenders were killed. Whoever listens only to this side hears more about coins, harbours and British debates than about that.",
+    "s": [
+     "l-puniyani",
+     "w-somnath"
+    ]
+   },
+   {
+    "q": "Where was the Left in 1951?",
+    "a": "Today it leans on Nehru’s letters. In the party papers from those years that we could read, Somnath does not appear. The man who spoke up was Nehru, whose freedom the communists had just called a fake.",
+    "s": [
+     "k-nh-letters",
+     "p-cpi-1948"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "What had to go to make room?",
+    "a": "The old stones, which scholars had studied for a century, were pulled down in October 1950. The mosque on the site had to go as well. In the speeches about Somnath neither is mentioned.",
+    "s": [
+     "w-somnath",
+     "r-modi-som"
+    ]
+   },
+   {
+    "q": "Was Nehru really against it from the start?",
+    "a": "In 2010 Advani wrote that Nehru called the cabinet in 1947 and endorsed Patel’s promise. Munshi’s own book gives Nehru credit for judging the critics more coolly in the end. The tale of 2026 leaves that out.",
+    "s": [
+     "r-advani-somnath",
+     "r-munshi-somnath"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mahatma Gandhi",
+   "t": "At his prayer meeting on 28 November 1947 he said that a temple should be paid for by those who want it, and not from the money of a government that belongs to all.",
+   "s": [
+    "l-puniyani",
+    "r-advani-somnath"
+   ]
+  },
+  {
+   "who": "Dalits at the temple gate",
+   "t": "The trust’s rules opened Somnath to all Hindus, and to visitors of other faiths. Munshi wrote to Nehru that some of the orthodox protested against letting Dalits in.",
+   "s": [
+    "r-munshi-somnath"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was there really no public money in it?",
+   "t": "Munshi said that gifts paid for the building. But Prem Nath Bazaz wrote of a deal in Uttar Pradesh by which a few annas on every maund of sugar went to the temple. And the Saurashtra government paid for the arrangements around the ceremony.",
+   "s": [
+    "r-munshi-somnath",
+    "w-somnath",
+    "k-nh-letters"
+   ]
+  }
+ ],
+ "people": [
+  "k-m-munshi",
+  "m-s-golwalkar",
+  "l-k-advani",
+  "narendra-modi",
+  "sitaram-yechury",
+  "rajendra-prasad",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "mahatma-gandhi"
+ ]
+}

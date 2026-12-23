@@ -1,0 +1,388 @@
+{
+ "id": "constitution",
+ "chapter": 2,
+ "n": 11,
+ "when": "November 1948 – January 1950",
+ "start": "1949-11-26",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The book that both ends attacked",
+ "oneLine": "India gives itself a Constitution and a vote for every adult. The communists call it a fraud. The weekly of the RSS finds nothing Indian in it. Today both sides swear by it.",
+ "headline": {
+  "left": "A vote for all, but bread is only a wish",
+  "right": "A borrowed coat for an old nation"
+ },
+ "speakers": {
+  "left": "Jayaprakash Narayan of the Socialist Party, the manifesto of the Communist Party and the economist K. T. Shah. For today: the CPI(M).",
+  "right": "M. S. Golwalkar, V. D. Savarkar, K. M. Munshi, who helped to draft the text, and the weekly Organiser. For today: Dattatreya Hosabale of the RSS and Narendra Modi."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "4 November 1948",
+    "t": "B. R. Ambedkar brings the draft to the Constituent Assembly. The debate takes a year.",
+    "s": [
+     "p-cad",
+     "p-ambedkar13"
+    ]
+   },
+   {
+    "d": "15 November 1948",
+    "t": "K. T. Shah wants India to be called a “Secular, Federal, Socialist Union of States”. Ambedkar is against it, and the Assembly votes it down.",
+    "s": [
+     "p-cad"
+    ]
+   },
+   {
+    "d": "26 November 1949",
+    "t": "The Constitution is adopted. Every adult will have a vote, and untouchability is forbidden.",
+    "s": [
+     "w-constitution",
+     "p-cad"
+    ]
+   },
+   {
+    "d": "30 November 1949",
+    "t": "Organiser, the weekly close to the RSS, writes that there is nothing Indian about it.",
+    "s": [
+     "k-org-1949"
+    ]
+   },
+   {
+    "d": "24 January 1950",
+    "t": "Rajendra Prasad is elected the first President. Nobody stands against him.",
+    "s": [
+     "w-pres1950",
+     "p-cad"
+    ]
+   },
+   {
+    "d": "26 January 1950",
+    "t": "India becomes a republic. The Communist Party calls for strikes and marches against the “slave Constitution”.",
+    "s": [
+     "p-cpi-const",
+     "w-constitution"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Work on the text",
+    "v": "2 years, 11 months, 18 days",
+    "note": "December 1946 to November 1949",
+    "s": [
+     "w-assembly"
+    ]
+   },
+   {
+    "k": "Changes asked for",
+    "v": "7,635",
+    "note": "The Assembly dealt with 2,473 of them",
+    "s": [
+     "w-constitution"
+    ]
+   },
+   {
+    "k": "Articles at the start",
+    "v": "395",
+    "note": "One of the longest constitutions in the world",
+    "s": [
+     "w-constitution"
+    ]
+   },
+   {
+    "k": "Year in which “socialist” and “secular” came into the Preamble",
+    "v": "1976",
+    "note": "During the Emergency",
+    "s": [
+     "w-preamble"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "The Assembly had not been elected by all adults. The provincial assemblies of 1946 had chosen it.",
+   "s": [
+    "l-sp-1950",
+    "w-assembly"
+   ]
+  },
+  {
+   "t": "The words “socialist” and “secular” were not in the Preamble of 1949. They were added in 1976.",
+   "s": [
+    "w-preamble",
+    "r-hosabale"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whose Constitution was it?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party’s paper on the Constitution",
+      "w": "1949"
+     },
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1950"
+     }
+    ],
+    "t": "Not the people’s. The Assembly was chosen by the provincial houses of 1946, and most adults had had no vote for those. The Communist Party saw a deal among capitalists, landlords and princes: “a Constitution embodying the freedom of the free-booters — foreign and Indian”. Jayaprakash Narayan found it fairly democratic and yet dangerous. On the day the republic was born he wrote that it was “a source of the greatest danger to both individual freedom and social freedom”. He wanted “a really representative Constituent Assembly”, elected by every man and woman, to write a better one. Freedom that a few hand down can be taken back by a few.",
+    "s": [
+     "p-cpi-const",
+     "l-sp-1950",
+     "p-cpi-manifesto"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The editors of Organiser",
+      "w": "1949"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Not the nation’s. “The worst about the new Constitution of Bharat is that there is nothing Bhartiya about it,” wrote Organiser four days after the vote. A people with its own thinkers on law and state had copied from London, Washington and Geneva. Golwalkar called the result “a cumbersome and heterogeneous piecing together of various articles from various Constitutions of Western countries”. He asked: “Is there a single word of reference in its guiding principles as to what our national mission is and what our keynote in life is?” His answer was no. A state needs a soul, says this side, and a soul cannot be borrowed.",
+    "s": [
+     "k-org-1949",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "What does it leave out?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party’s paper on the Constitution",
+      "w": "1949"
+     },
+     {
+      "n": "Mukut Bihari Lal, Socialist Party",
+      "w": "1950"
+     }
+    ],
+    "t": "Bread. Work, a living wage, schooling: all that stands only among the “directive principles”, and no court will enforce it. Property is different. The state may not take land or a mill without paying, so the landlord is sure of his money and the tenant of nothing. Mukut Bihari Lal of the Socialist Party missed any word about “the liquidation of capitalism and landlordism”. And the police may still lock a man up without a trial. The communist A. K. Gopalan went to the new Supreme Court about it in 1950 and lost. The vote for all is a great thing, say the socialists. But you cannot eat it.",
+    "s": [
+     "p-cpi-const",
+     "l-sp-1950",
+     "w-gopalan"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1948"
+     },
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1949"
+     }
+    ],
+    "t": "One law for one people. K. M. Munshi asked in 1948 for a common civil code on marriage and inheritance: “We want to divorce religion from personal law.” Hindus would have to give up old rules as well, he said. But the Assembly shrank back and left it as a wish for later. It is still a wish in most of India. Not everything was missed, though. V. D. Savarkar thanked Patel in May 1949 because separate voting lists and reserved seats for religions were gone. That showed “the genuinely national character” of the state. The work stopped halfway, says this side: one citizen, one vote, but not one law.",
+    "s": [
+     "p-cad",
+     "r-statements"
+    ]
+   }
+  },
+  {
+   "q": "Do “socialist” and “secular” belong in the Preamble?",
+   "left": {
+    "by": [
+     {
+      "n": "K. T. Shah",
+      "w": "1948"
+     },
+     {
+      "n": "The CPI(M) Politburo",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, because it says aloud what the republic was meant to be. K. T. Shah asked for these words in 1948. Everybody told him that ours was a secular state, he said. If that is true, why not write it down, “to guard against any possibility of misunderstanding”? When the RSS wanted to look at the words again in 2025, the CPI(M) answered that they reflect “the core values” for which Bhagat Singh and his comrades gave their lives. The whole text breathes them anyway: no state religion, equal rights, wealth for the common good. Who strikes out two words, says this side, wants to strike out more.",
+    "s": [
+     "p-cad",
+     "l-cpim-2025"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Dattatreya Hosabale",
+      "w": "2025"
+     },
+     {
+      "p": "k-m-munshi",
+      "w": "1948"
+     }
+    ],
+    "t": "No, because its makers left them out on purpose. “The Preamble of the Constitution that Baba Saheb Ambedkar made never had these words,” said Dattatreya Hosabale of the RSS in 2025. Ambedkar himself had spoken against them in 1948. How society is run must be settled by each generation, he said, and to fix it in the Constitution would be “destroying democracy altogether”. The words came in 1976, when the opposition sat in jail and no one could object. India respected all faiths long before anyone taught it the word secular, says this side. K. M. Munshi wanted secular laws. He did not need the label for that.",
+    "s": [
+     "r-hosabale",
+     "p-cad",
+     "w-preamble"
+    ]
+   }
+  },
+  {
+   "q": "Who are its guardians today?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M) Politburo",
+      "w": "2025"
+     }
+    ],
+    "t": "Those whom it protects: workers, Dalits, minorities, everyone who lives by a right and not by a favour. The CPI(M) says that the Constitution “embodies the aspirations of countless freedom fighters”. It warns of a Hindu Rashtra that would keep the book and empty it. Its proof is old and in print. The RSS weekly missed Manu in 1949, and Golwalkar found nothing of our own in it. Has any of that been taken back? A party may change its mind, says this side. The communists have done so, stood in every election since 1952 and governed states under this Constitution. They judge others by deeds, not by bows.",
+    "s": [
+     "l-cpim-2025",
+     "k-org-1949",
+     "r-golwalkar"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1950"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "Those who honour it without being asked. Two days before the republic began, V. D. Savarkar told his followers to sink their “petty squabbles” and celebrate. Every loyal citizen, he wrote, must join in “rejoicingly”. Narendra Modi bowed at the door of Parliament in 2014 and raised the Constitution to his forehead in 2019. His government made 26 November Constitution Day. In 2025 he wrote that it lets a man from a poor home rise to the highest office. And who really broke it, asks this side? The Congress did in 1975, when it jailed its opponents and rewrote the Preamble. The RSS was banned and its men jailed.",
+    "s": [
+     "r-statements",
+     "r-modi-const",
+     "w-preamble",
+     "w-rss"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "jayaprakash-narayan",
+    "who": "Jayaprakash Narayan",
+    "role": "Socialist Party, in the weekly Janata",
+    "when": "26 January 1950",
+    "text": "At the earliest opportunity, a really representative Constituent Assembly must be convened to frame a new constitution that may become a fit instrument of social democracy.",
+    "s": [
+     "l-sp-1950"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "m-s-golwalkar",
+    "who": "M. S. Golwalkar",
+    "role": "Head of the RSS, “Bunch of Thoughts”",
+    "when": "1966",
+    "text": "It has absolutely nothing, which can be called our own.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Who wanted to bury it?",
+    "a": "“Announce your decision to bury this Constitution,” the Communist Party told the people for 26 January 1950. In these years it was fighting the new state with rifles in Telangana. Its heirs now call the same text the soul of the republic. They seldom mention the first sentence.",
+    "s": [
+     "p-cpi-const",
+     "l-cpim-2025"
+    ]
+   },
+   {
+    "q": "Is the old thought really gone?",
+    "a": "In July 2022 Saji Cheriyan, a CPI(M) minister in Kerala, said that the Constitution “condones exploitation” and helps to “plunder” the people. He had to resign.",
+    "s": [
+     "k-saji"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Manu or Ambedkar?",
+    "a": "The article of November 1949 did not only miss old Indian ideas. It praised the laws of Manu, which put caste above caste and which Ambedkar had burned in public. Whoever bows to Ambedkar today should say what he thinks of that article.",
+    "s": [
+     "k-org-1949",
+     "w-ambedkar"
+    ]
+   },
+   {
+    "q": "Is it only about two words?",
+    "a": "The Supreme Court ruled in 1994 that secularism is part of the basic structure, with or without the word in the Preamble. If that is accepted, why fight about the label? If it is not, the quarrel is about more than a label.",
+    "s": [
+     "w-preamble"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "B. R. Ambedkar",
+   "t": "“On the 26th of January 1950, we are going to enter into a life of contradictions. In politics we will have equality and in social and economic life we will have inequality.”",
+   "s": [
+    "p-ambedkar13"
+   ]
+  },
+  {
+   "who": "B. Pocker Sahib, Muslim member from Madras",
+   "t": "He spoke against a common civil code in 1948. In a democracy, he said, it is “the duty of the majority to secure the sacred rights of every minority”.",
+   "s": [
+    "p-cad"
+   ]
+  },
+  {
+   "who": "Dalits and Adivasis",
+   "t": "Untouchability became a crime, and seats in Parliament and the assemblies were kept for them. For many this counts more than all the words on either side.",
+   "s": [
+    "w-ambedkar",
+    "p-cad"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who wrote it?",
+   "t": "Most people say Ambedkar. He himself told the Assembly that the credit “does not really belong to me” and “belongs partly to Sir B. N. Rau”, who made the first draft. T. T. Krishnamachari answered that the burden had in truth fallen on Ambedkar alone, because the others on the committee were away, ill or busy.",
+   "s": [
+    "p-ambedkar13",
+    "p-cad"
+   ]
+  }
+ ],
+ "people": [
+  "jayaprakash-narayan",
+  "k-m-munshi",
+  "vinayak-damodar-savarkar",
+  "m-s-golwalkar",
+  "narendra-modi",
+  "b-r-ambedkar",
+  "rajendra-prasad",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "a-k-gopalan"
+ ]
+}

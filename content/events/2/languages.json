@@ -1,0 +1,409 @@
+{
+ "id": "languages",
+ "chapter": 2,
+ "n": 10,
+ "when": "June 1948 – September 1949",
+ "start": "1949-09-14",
+ "place": "New Delhi",
+ "touches": [
+  "tamil-nadu",
+  "andhra-pradesh",
+  "maharashtra",
+  "kerala",
+  "karnataka",
+  "gujarat",
+  "uttar-pradesh",
+  "jharkhand",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Madras",
+   "lon": 80.28,
+   "lat": 13.08
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.88,
+   "lat": 19.08
+  }
+ ],
+ "title": "One country, many languages",
+ "oneLine": "Which language shall the Union speak? And shall every large language get its own state? The answers of 1949 are a truce, and people argue about them to this day.",
+ "headline": {
+  "left": "Unity grows when every tongue is equal",
+  "right": "A nation needs a voice of its own, and one centre"
+ },
+ "speakers": {
+  "left": "The communists P. Sundarayya and E. M. S. Namboodiripad, the Communist Party’s paper of 1949, and Sitaram Yechury of the CPI(M) seventy years later.",
+  "right": "V. D. Savarkar, Syama Prasad Mookerjee, K. M. Munshi and M. S. Golwalkar. For today: Amit Shah of the BJP and Sunil Ambekar of the RSS."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "June 1948",
+    "t": "A commission under the judge S. K. Dar is asked whether new provinces should be drawn by language: Andhra, Kerala, Karnataka, Maharashtra.",
+    "s": [
+     "p-dar",
+     "p-patel7"
+    ]
+   },
+   {
+    "d": "10 December 1948",
+    "t": "Its answer is no. Such provinces are “not in the larger interests of the Indian nation”.",
+    "s": [
+     "p-dar",
+     "w-src"
+    ]
+   },
+   {
+    "d": "1 April 1949",
+    "t": "Nehru, Patel and Pattabhi Sitaramayya look at it again for the Congress. They want to wait some years. But if the people insist, “we, as democrats, have to submit to it”. Andhra should come first.",
+    "s": [
+     "p-jvp"
+    ]
+   },
+   {
+    "d": "12 – 14 September 1949",
+    "t": "The Constituent Assembly argues about the language of the Union for three days.",
+    "s": [
+     "p-cad"
+    ]
+   },
+   {
+    "d": "14 September 1949",
+    "t": "A compromise by K. M. Munshi and N. Gopalaswami Ayyangar is accepted. Hindi in Devanagari script becomes the official language, but English stays for fifteen years.",
+    "s": [
+     "p-cad",
+     "w-hindi-tn"
+    ]
+   },
+   {
+    "d": "1953 and 1956",
+    "t": "What comes later: Andhra is made in 1953, and most of the map is redrawn by language in 1956.",
+    "s": [
+     "w-ap",
+     "l-ems"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "More years for English",
+    "v": "15",
+    "note": "From January 1950. Parliament could prolong it by law, and later did",
+    "s": [
+     "p-cad"
+    ]
+   },
+   {
+    "k": "People who understood Hindi",
+    "v": "14 of 32 crore",
+    "note": "Mookerjee’s figure in the debate",
+    "s": [
+     "p-cad"
+    ]
+   },
+   {
+    "k": "Languages named in the Constitution in 2026",
+    "v": "22",
+    "note": "It speaks of official languages. It names no national language",
+    "s": [
+     "w-official"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Hindi was made the official language of the Union. The Constitution does not call it the national language.",
+   "s": [
+    "p-cad",
+    "w-official"
+   ]
+  },
+  {
+   "t": "The Congress had promised language provinces since 1920 and put them off in 1949.",
+   "s": [
+    "p-jvp",
+    "w-src"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should Hindi be the language of the whole Union?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party’s paper on the Constitution",
+      "w": "1949"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2019"
+     }
+    ],
+    "t": "Not above the others. The Constitution “denies equality of all languages”, wrote the communist paper in 1949. A worker from Andhra, Tamil Nadu or Bengal would have to face the state in a foreign tongue, either English or Hindi, and so his children would stay behind. Who gains? The big trading houses of the north, said the paper. Seventy years later Sitaram Yechury spoke more calmly, but he meant the same. Hindi may grow into a language for talking to each other. “All languages must be treated equally,” he said, and any effort to impose one “will only lead to a negative reaction as it happened in the past”.",
+    "s": [
+     "p-cpi-const",
+     "l-yech-hindi"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1949"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1949"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Yes, because a free nation cannot go on speaking the language of its old masters. V. D. Savarkar sent the Assembly a telegram: let the name of the nation be Bharat, its language Hindi and its script Nagari. Syama Prasad Mookerjee gave a sober reason. He was a proud Bengali and would have liked Sanskrit best. But Hindi is “the one language which is understood by the largest single majority in this country today”. For Golwalkar, to keep English “would be a sign of mental slavery”. Hindi takes nothing from Tamil, he says: “the real enemy of Tamil is not Hindi; rather English is the enemy of both”.",
+    "s": [
+     "r-statements",
+     "p-cad",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Should every large language have its own state?",
+   "left": {
+    "by": [
+     {
+      "p": "p-sundarayya",
+      "w": "1946"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "Yes, or democracy stays a word. A farmer must understand the court, the school and the minister. P. Sundarayya described how the Telugu people had been cut up, “part under imperial Britain and part under the feudal Nizam”. He asked for “a unified Vishala Andhra in a free India”. E. M. S. Namboodiripad wrote for a united Kerala in the same way. The British had drawn their provinces for their own use, he explains, and the princes’ states cut through every language. So the princes had to go first. When they were gone, the map of 1956 followed. It was no ruler’s gift. People had asked for forty years.",
+    "s": [
+     "l-vishala",
+     "l-ems",
+     "w-aikya"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1948"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "No. A state for each language teaches people to feel like a nation of their own. K. M. Munshi coined a word for it, “linguism”, and called it “a form of modern parochial nationalism”. Bombay was his proof. Gujaratis and Marathis had built it together for two hundred years, and now they quarrelled over who owned it. Golwalkar loved the languages, but as one loves clothes. The thought is the same in Sanskrit, Hindi and Tamil, he says, like “a man dressing himself in various beautiful garments”. He wanted no federation at all, but “One Country, One Legislature, One Executive Centre”. Language states only set neighbours against each other.",
+    "s": [
+     "r-munshi-ling",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Why did Nehru and Patel put the promise off?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party’s paper on the Constitution",
+      "w": "1949"
+     }
+    ],
+    "t": "Because it no longer suited them. As long as the Congress needed the masses against the British, it promised them provinces and even arranged its own party by language. Once in power it set up one committee after the other. The communist paper named a hard motive in 1949. The ruling clique refuses such provinces “because it wants to keep the profits from exploitation of these regions for itself”. The local rich, the paper added, wanted them only for a larger share. So neither was a friend of the poor. No committee gave the Telugus their state, says this side. They won it on the streets.",
+    "s": [
+     "p-cpi-const",
+     "p-jvp",
+     "w-sreeramulu"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1948"
+     },
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1948"
+     }
+    ],
+    "t": "Because the house was on fire. “Hyderabad needs months of strong government,” Munshi told the Dar commission in 1948, and “Kashmir is still a battle ground”. Refugees had no roof, and the princes’ states were only just joined. Who starts to move the inner walls at such a time? Syama Prasad Mookerjee warned Patel in July 1948 that “a wave of provincialism” was moving many people, and that it held “the germs of our destruction”. He even wrote: “This will be worse than communalism.” For once this side praises Nehru and Patel. They dared to tell their own party that an old promise had to wait for the nation.",
+    "s": [
+     "r-munshi-ling",
+     "p-patel6"
+    ]
+   }
+  },
+  {
+   "q": "What does the quarrel teach India today?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2019"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "That force from above fails. “RSS ideology is one nation, one language, and one culture, which is not acceptable,” said Sitaram Yechury in 2019, a day after the home minister had praised Hindi as the tie that binds. All the languages listed in the Constitution are national languages, he said. The states drawn by language did not break India, as the men of 1948 had feared. They made it firmer, because a Malayali, a Telugu and a Marathi could now be at home in their own tongue and in India as well. E. M. S. Namboodiripad counts them among the fruits of the freedom struggle.",
+    "s": [
+     "l-yech-hindi",
+     "l-ems"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Amit Shah",
+      "w": "2019"
+     },
+     {
+      "n": "Sunil Ambekar",
+      "w": "2025"
+     }
+    ],
+    "t": "That a nation must not be ashamed of its own voice. “If there is one language that can unite the country, it’s Hindi,” said Amit Shah in 2019, and asked everyone to use the mother tongue more as well. Nobody is to lose a language, says this side. Sunil Ambekar of the RSS put it like this in 2025: “all languages of India are national languages”, and small children should be taught in their own. English still rules courts and offices, though only a thin layer speaks it well. Why is that never called an imposition? The fifteen years ended in 1965, and the master’s tongue is still there.",
+    "s": [
+     "r-shah-hindi",
+     "r-rss-lang"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "p-sundarayya",
+    "who": "P. Sundarayya",
+    "role": "Communist Party of India, booklet “Vishala Andhra”",
+    "when": "1946",
+    "text": "The Communist Party stands for a unified Vishala Andhra in a free India.",
+    "s": [
+     "l-vishala"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "Minister in Nehru’s cabinet, in the Constituent Assembly",
+    "when": "13 September 1949",
+    "text": "Unity in diversity is India’s key-note and must be achieved by a process of understanding and consent.",
+    "s": [
+     "p-cad"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "One India, or a loose bundle?",
+    "a": "The Communist Party’s programme of 1948 gave each “nationality” self-determination, “including the right of secession”. That was one year after Partition. Whoever had read it could well doubt that language states were meant to make India firmer.",
+    "s": [
+     "p-cpi-1948"
+    ]
+   },
+   {
+    "q": "Does one language make one state?",
+    "a": "The Telugus got their large state in 1956, as Sundarayya had dreamed. In 2014 it broke in two. The people of Telangana spoke the same language and still felt pushed aside.",
+    "s": [
+     "w-ap"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did the language states break India?",
+    "a": "Munshi, Mookerjee and Golwalkar all warned of ruin. Seventy years after the new map of 1956 not one of those states has left. The fear was honest, but it was wrong.",
+    "s": [
+     "w-src",
+     "r-munshi-ling",
+     "r-golwalkar"
+    ]
+   },
+   {
+    "q": "One national language, or all of them?",
+    "a": "Savarkar asked for Hindi alone. Amit Shah said that one language should be the mark of the nation. The RSS says it has always held all of them to be national. These cannot all be true at once.",
+    "s": [
+     "r-statements",
+     "r-shah-hindi",
+     "r-rss-lang"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "T. T. Krishnamachari, Madras",
+   "t": "He told the friends of Hindi in the Assembly: “it is up to my friends in U. P. to have a whole-India” or “a Hindi-India. The choice is theirs”.",
+   "s": [
+    "p-cad",
+    "w-hindi-tn"
+   ]
+  },
+  {
+   "who": "Hifzur Rahman, for Urdu",
+   "t": "He asked for Hindustani in both scripts, as Gandhi had wished. Urdu, he said, “is the product of Hindu-Muslim unity”.",
+   "s": [
+    "p-cad"
+   ]
+  },
+  {
+   "who": "Jaipal Singh Munda",
+   "t": "He asked for a place for Mundari, Gondi and Oraon, languages spoken “not by a few, but, literally, by millions”.",
+   "s": [
+    "p-cad"
+   ]
+  },
+  {
+   "who": "Jawaharlal Nehru, between the camps",
+   "t": "He heard in some speeches “a tone of the Hindi-speaking area being the centre of things in India”, with the others as mere fringes. He called that dangerous.",
+   "s": [
+    "p-cad"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Hindi win by one vote?",
+   "t": "B. R. Ambedkar wrote in 1955 that the Congress members voted 78 to 78 and then 78 to 77. Seth Govind Das, a champion of Hindi, also remembered 78 to 77, but as a choice between Hindi and Hindustani, and then a second count of 77 to 77. No minutes of that party meeting are known.",
+   "s": [
+    "k-amb-ling",
+    "k-onevote"
+   ]
+  }
+ ],
+ "people": [
+  "p-sundarayya",
+  "e-m-s-namboodiripad",
+  "sitaram-yechury",
+  "vinayak-damodar-savarkar",
+  "syama-prasad-mookerjee",
+  "k-m-munshi",
+  "m-s-golwalkar",
+  "jaipal-singh-munda",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "b-r-ambedkar"
+ ]
+}

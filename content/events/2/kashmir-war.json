@@ -1,0 +1,419 @@
+{
+ "id": "kashmir-war",
+ "chapter": 2,
+ "n": 3,
+ "when": "October 1947 – July 1949",
+ "start": "1947-10-22",
+ "place": "Srinagar and Jammu",
+ "touches": [
+  "jammu-and-kashmir",
+  "ladakh"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Baramulla",
+   "lon": 74.34,
+   "lat": 34.2
+  },
+  {
+   "n": "Jammu",
+   "lon": 74.86,
+   "lat": 32.73
+  },
+  {
+   "n": "Mirpur",
+   "lon": 73.75,
+   "lat": 33.15
+  },
+  {
+   "n": "Poonch",
+   "lon": 74.09,
+   "lat": 33.77
+  }
+ ],
+ "title": "The first war over Kashmir",
+ "oneLine": "A maharaja hopes to join neither India nor Pakistan. Raiders come over the hills, soldiers fly in, and the line where they stopped still divides his land.",
+ "care": "This page speaks of massacres and of the abduction of women.",
+ "headline": {
+  "left": "Trust the people of Kashmir",
+  "right": "A war stopped before it was won"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad and a communist weekly of January 1950, who both looked to Sheikh Abdullah’s movement, and Abdullah himself as their witness.",
+  "right": "Golwalkar and H. V. Seshadri of the RSS, and Balraj Madhok, who was organising the Sangh in Kashmir when the raiders came and wrote about it from 1949 on."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "22 October 1947",
+    "t": "Thousands of armed tribesmen cross into Kashmir from Pakistan. At Baramulla they rob and kill Hindus, Sikhs, Muslims and Christians alike.",
+    "s": [
+     "w-war47",
+     "k-abdullah"
+    ]
+   },
+   {
+    "d": "26 October 1947",
+    "t": "Hari Singh, who has left Srinagar for Jammu, signs for India. Mountbatten accepts and adds that the people should decide once the raiders are gone.",
+    "s": [
+     "p-menon",
+     "k-abdullah"
+    ]
+   },
+   {
+    "d": "27 October 1947",
+    "t": "The first Indian soldiers land at Srinagar at nine in the morning, with the raiders a short drive away.",
+    "s": [
+     "k-abdullah",
+     "p-menon"
+    ]
+   },
+   {
+    "d": "October – November 1947",
+    "t": "Armed bands and state troops kill tens of thousands of Muslims in Jammu. When Mirpur and Rajouri fall to the other side, Hindus and Sikhs are killed there in great numbers.",
+    "s": [
+     "w-jammu47",
+     "r-madhok-kashmir"
+    ]
+   },
+   {
+    "d": "1 January 1948",
+    "t": "India takes its case to the United Nations. On 21 April the Security Council asks Pakistan to pull its men out, India to cut its troops, and both to prepare a vote.",
+    "s": [
+     "w-unsc47"
+    ]
+   },
+   {
+    "d": "1 January 1949",
+    "t": "The guns stop. On 27 July officers of both armies agree on a cease-fire line at Karachi. The vote is never held.",
+    "s": [
+     "w-war47",
+     "w-karachi"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Indian soldiers killed",
+    "v": "1,104",
+    "note": "3,154 were wounded",
+    "s": [
+     "w-war47"
+    ]
+   },
+   {
+    "k": "Killed on the other side",
+    "v": "about 6,000",
+    "note": "The usual estimate",
+    "s": [
+     "w-war47"
+    ]
+   },
+   {
+    "k": "Muslims killed in Jammu",
+    "v": "20,000 to 100,000",
+    "note": "No count is certain",
+    "s": [
+     "w-jammu47"
+    ]
+   },
+   {
+    "k": "Held by India at the end",
+    "v": "about two thirds",
+    "note": "The valley, Jammu and Ladakh",
+    "s": [
+     "w-war47"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Pakistan stood behind the raiders.",
+   "s": [
+    "p-cpi-kashmir",
+    "k-abdullah",
+    "r-madhok-kashmir"
+   ]
+  },
+  {
+   "t": "Taking the case to the United Nations was a mistake.",
+   "s": [
+    "p-cpi-kashmir",
+    "r-madhok-kashmir"
+   ]
+  },
+  {
+   "t": "In October 1947 the National Conference and its followers stood with India.",
+   "s": [
+    "p-cpi-kashmir",
+    "r-golwalkar"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who saved Srinagar?",
+   "left": {
+    "by": [
+     {
+      "n": "The weekly Crossroads",
+      "w": "1950"
+     },
+     {
+      "p": "sheikh-abdullah",
+      "w": "1993"
+     }
+    ],
+    "t": "Kashmiris did, before one soldier had landed. The maharaja fled to Jammu with his valuables and his officials went after him. Sheikh Abdullah’s National Conference was left to run the city. Its volunteers were Muslims, Hindus and Sikhs, girls as well as boys, and their orders were to guard the houses of the non-Muslims first. At Baramulla the raiders shot one of them, the young Maqbool Sherwani. A communist weekly drew the lesson in 1950. The National Conference had asked for guns for its guards, but Nehru “preferred to send troops but not arms to the people”.",
+    "s": [
+     "k-abdullah",
+     "p-cpi-kashmir"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Patel, Indian soldiers and men of the Sangh. On 17 October 1947, writes H. V. Seshadri, Golwalkar flew to Srinagar at Patel’s wish. He showed the maharaja that an independent Kashmir was a dream, and reported two days later that he was ready to sign. When the attack came, Mountbatten and the British chiefs of staff listed the risks. “But Nehru and Patel stood firm and troops were flown.” Swayamsevaks cleared the snow from the airfield, Seshadri says, “just in time for the Indian planes to land”. Later some of them crept under fire to bring back a chest of ammunition for the troops.",
+    "s": [
+     "r-seshadri"
+    ]
+   }
+  },
+  {
+   "q": "Why go to the United Nations, and why stop?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party",
+      "w": "1948"
+     },
+     {
+      "n": "The weekly Crossroads",
+      "w": "1950"
+     }
+    ],
+    "t": "Because Nehru looked to London and Washington instead of to the people. “Nothing can be more suicidal than reference to the Security Council,” the party’s paper warned in January 1948. It was “a call to imperialist intervention”. The great powers wanted the northern hills as a base against Russia and China, and there the raiders were allowed to stay. The other way was open. Kashmir could be defended only by arming its people, ending the rule of the maharaja and “transferring land to the tillers”. A peasant with a field of his own needs no commission to tell him which side he is on.",
+    "s": [
+     "p-cpi-kashmir"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1963"
+     },
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     }
+    ],
+    "t": "Because Nehru would not listen to his own cabinet. Most ministers were against it, writes Balraj Madhok, and he calls the appeal India’s “second major blunder”. “No self-respecting country would have voluntarily invited the interference of foreign powers” in its own house. The Council then treated the thief and the owner alike. The cease-fire was the next mistake. The army was not given time to clear the state, says Seshadri, and so a third of Kashmir stayed “in the hands of the Pakistani aggressors to this day”. Generals did not lose that land. A peace offer did.",
+    "s": [
+     "r-madhok-kashmir",
+     "r-seshadri"
+    ]
+   }
+  },
+  {
+   "q": "Who should decide the future of Kashmir?",
+   "left": {
+    "by": [
+     {
+      "n": "The weekly Crossroads",
+      "w": "1950"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1977"
+     }
+    ],
+    "t": "The people who live there. India had promised it, and in 1950 the communists still asked for “a really free plebiscite”, after the disarming of the other side and the withdrawal of the Indian troops. Namboodiripad looked back to what had been lost. Kashmir’s movement had stood for land and for equal rights, and people of all faiths had led it. It was a living answer to the two-nation theory. Then the British, the League and “the Hindu communalists all alike” turned it into one more Hindu–Muslim quarrel, and that into a quarrel between two states.",
+    "s": [
+     "p-cpi-kashmir",
+     "l-ems"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "It has been decided, says Golwalkar. Kashmir’s joining was “complete and final” when the maharaja signed and the National Conference endorsed it. To offer a vote after that was to forget what a nation is. “If there is an injury to a limb of the body, then, should that particular limb be asked to decide its fate by itself?” If there must be a vote, let the whole country vote. The one open question for him was when Pakistan would leave the part it had taken. Foreign troops on Indian soil would be a disgrace, he wrote, and more talks a sign of slackening will.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "What happened in Jammu?",
+   "left": {
+    "by": [
+     {
+      "p": "sheikh-abdullah",
+      "w": "1993"
+     },
+     {
+      "n": "Gandhi, as the Left quotes him",
+      "w": "1947"
+     }
+    ],
+    "t": "A massacre with a government behind it. In the autumn of 1947 Muslims of Jammu were told to gather for the journey to Pakistan and were killed on the road. Sheikh Abdullah wrote that it was “organized by the Maharaja”. Gandhi said the same in Delhi on 25 December: “The Maharaja of Kashmir is responsible for what is happening there.” Historians count between 20,000 and 100,000 dead and name men of the RSS among the killers. A state that did this to its own people, the Left says, could not speak for them when it signed a paper that same October.",
+    "s": [
+     "k-abdullah",
+     "w-jammu47"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1949"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1963"
+     }
+    ],
+    "t": "Two massacres, of which the world heard about one. Balraj Madhok was there. “The bloodshed of innocent Hindus and Muslims in whatever part of the country it has taken place is indefensible,” he wrote in 1949. But he accused Sheikh Abdullah of speaking only of the Muslims killed in Jammu and never of Mirpur. Of some 25,000 people in that town, by his count, about two thousand got away. Women were sold in the bazaars of Jhelum and Rawalpindi. Indian troops could have reached the town in time, he says, but Nehru and Abdullah kept them in the valley.",
+    "s": [
+     "r-madhok-divided",
+     "r-madhok-kashmir"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Crossroads",
+    "role": "Communist weekly",
+    "when": "January 1950",
+    "text": "Kashmir could not be defended without arming the people of Kashmir, without overthrowing feudal despotism and without transferring land to the tillers, by abolishing landlordism without compensation.",
+    "s": [
+     "p-cpi-kashmir"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "balraj-madhok",
+    "who": "Balraj Madhok",
+    "role": "On the appeal to the United Nations",
+    "when": "1963",
+    "text": "No self-respecting country would have voluntarily invited the interference of foreign powers through the U.N.O. in an essentially domestic affair like this.",
+    "s": [
+     "r-madhok-kashmir"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did the communists stand by Kashmir, or by Moscow?",
+    "a": "Their paper of 1950 measures almost every step by what it meant for the Soviet Union. It praises the Soviet proposals and asks the people of Kashmir to unite with the camp headed by Moscow. It also turns on Sheikh Abdullah, whom the party had cheered as a hero only three years before.",
+    "s": [
+     "p-cpi-kashmir",
+     "l-autocracy"
+    ]
+   },
+   {
+    "q": "Could volunteers have stopped the raiders?",
+    "a": "The raiders came with lorries and army officers, and the state’s own soldiers had gone over to them or fallen. Abdullah’s guards held the bridges and kept the peace in Srinagar. He himself went to Delhi to ask for troops, and Gandhi agreed that they should go.",
+    "s": [
+     "k-abdullah",
+     "w-war47"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Is Jammu told honestly?",
+    "a": "Madhok condemns the killing of innocents. Then he writes that most of Jammu’s Muslims “migrated to Pakistan”, and that talk of their massacre helped Pakistan’s case. Seshadri’s chapter on Kashmir does not mention Jammu’s Muslims at all. Studies name the state’s own troops and RSS men among the killers.",
+    "s": [
+     "r-madhok-kashmir",
+     "r-seshadri",
+     "w-jammu47"
+    ]
+   },
+   {
+    "q": "Was a vote only Nehru’s weakness?",
+    "a": "The whole cabinet made the offer, Patel included. It was the same rule that India was then holding up to the nawab of Junagadh. V. P. Menon, Patel’s closest helper, wrote that without the invasion India “would have left Kashmir alone”. Even Patel had been ready in June to let the maharaja choose Pakistan.",
+    "s": [
+     "p-menon",
+     "w-junagadh",
+     "r-seshadri"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Pakistan",
+   "t": "Its view is that a Hindu ruler had no right to sign for a land that was mostly Muslim, that Poonch had already risen against him, and that the tribesmen came to help. It has asked for the vote ever since.",
+   "s": [
+    "w-war47",
+    "w-accession"
+   ]
+  },
+  {
+   "who": "Sheikh Abdullah",
+   "t": "He wanted neither maharaja nor Jinnah. “Freedom before accession” had been his slogan. He backed India in October 1947, but wrote later that the step “was ad hoc, and would ultimately be decided by a plebiscite”.",
+   "s": [
+    "k-abdullah"
+   ]
+  },
+  {
+   "who": "Gandhi",
+   "t": "He agreed that soldiers should be sent. He also said that the maharaja should hand all power to the people’s leaders, or go.",
+   "s": [
+    "k-abdullah",
+    "p-pyarelal"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did men of the RSS clear the airfield?",
+   "t": "Seshadri writes that the Srinagar airfield was snowbound in late October and that swayamsevaks cleared it. V. P. Menon flew in on 25 October and describes that day at length. He speaks of volunteers of the National Conference in the streets, and mentions neither snow nor the RSS.",
+   "s": [
+    "r-seshadri",
+    "p-menon"
+   ]
+  },
+  {
+   "q": "Was the paper signed before the troops flew?",
+   "t": "India says that it was, on 26 October. Pakistan and some historians think that the maharaja signed only on the 27th, when the planes were already in the air.",
+   "s": [
+    "w-accession",
+    "p-menon"
+   ]
+  }
+ ],
+ "people": [
+  "hari-singh",
+  "sheikh-abdullah",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "v-p-menon",
+  "lord-mountbatten",
+  "mahatma-gandhi",
+  "e-m-s-namboodiripad",
+  "m-s-golwalkar",
+  "h-v-seshadri",
+  "balraj-madhok"
+ ]
+}

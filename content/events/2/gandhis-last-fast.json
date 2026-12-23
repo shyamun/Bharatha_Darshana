@@ -1,0 +1,396 @@
+{
+ "id": "gandhis-last-fast",
+ "chapter": 2,
+ "n": 4,
+ "when": "January 1948 – November 1949",
+ "start": "1948-01-13",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Pune",
+   "lon": 73.86,
+   "lat": 18.52
+  },
+  {
+   "n": "Mumbai",
+   "lon": 72.88,
+   "lat": 19.07
+  }
+ ],
+ "title": "The last fast and three shots",
+ "oneLine": "At 78 Gandhi stops eating until Delhi is safe for Muslims. He wins. Twelve days later a Hindu editor from Pune shoots him.",
+ "care": "This page speaks of a murder and of the mob attacks that followed it.",
+ "headline": {
+  "left": "Killed because he stood in the way",
+  "right": "The crime of a few, laid on all Hindus"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad, who wrote a book on Gandhi in 1958, the Communist Party’s thesis of March 1948 under B. T. Ranadive, Ram Manohar Lohia and Sitaram Yechury.",
+  "right": "Mookerjee and Golwalkar in their letters of 1948, Savarkar’s biographer Dhananjay Keer, Balraj Madhok, and H. V. Seshadri of the RSS."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "13 January 1948",
+    "t": "Gandhi, 78 years old, stops eating. He wants Muslims to be able to live and move in Delhi without fear.",
+    "s": [
+     "p-pyarelal"
+    ]
+   },
+   {
+    "d": "15 January 1948",
+    "t": "The cabinet gives way on another point too. It releases Rs 55 crore, Pakistan’s share of the old common cash, which it had held back because of the fighting in Kashmir.",
+    "s": [
+     "p-pyarelal",
+     "w-gandhi-murder"
+    ]
+   },
+   {
+    "d": "18 January 1948",
+    "t": "Men of every community sign a pledge to protect the lives, property and faith of Muslims. The Hindu Mahasabha and the RSS are in the room. Azad hands Gandhi a glass of orange juice.",
+    "s": [
+     "p-pyarelal"
+    ]
+   },
+   {
+    "d": "20 January 1948",
+    "t": "A bomb goes off at his prayer meeting. One man is caught, a refugee named Madanlal Pahwa. The others get away.",
+    "s": [
+     "p-pyarelal",
+     "w-gandhi-murder"
+    ]
+   },
+   {
+    "d": "30 January 1948",
+    "t": "Nathuram Godse shoots Gandhi on his way to prayer. He edits a newspaper in Pune, is well known in the Hindu Mahasabha, and was in the RSS in his youth.",
+    "s": [
+     "w-gandhi-murder",
+     "r-keer"
+    ]
+   },
+   {
+    "d": "February 1948",
+    "t": "Because the killer is a Brahmin, crowds attack Brahmin homes in Bombay, Pune and Satara. The police round up more than 25,000 people across the country.",
+    "s": [
+     "p-patel6",
+     "r-keer"
+    ]
+   },
+   {
+    "d": "10 February 1949",
+    "t": "A special court in the Red Fort finds seven men guilty and lets Savarkar go. Two more go free on appeal. Godse and Narayan Apte are hanged on 15 November.",
+    "s": [
+     "r-keer",
+     "w-gandhi-murder"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Held back, then paid",
+    "v": "Rs 55 crore",
+    "note": "Pakistan’s part of the cash of undivided India",
+    "s": [
+     "w-gandhi-murder",
+     "p-pyarelal"
+    ]
+   },
+   {
+    "k": "Arrested after the murder",
+    "v": "over 25,000",
+    "note": "As counted by Savarkar’s biographer",
+    "s": [
+     "r-keer"
+    ]
+   },
+   {
+    "k": "Found guilty",
+    "v": "7 men",
+    "note": "Two were hanged and two were freed on appeal",
+    "s": [
+     "r-keer"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "The murder was a crime against the whole country.",
+   "s": [
+    "r-gm-myths",
+    "l-ems-mahatma",
+    "p-patel6"
+   ]
+  },
+  {
+   "t": "After the bomb of 20 January the police should have been able to stop the next attempt.",
+   "s": [
+    "w-kapur",
+    "r-gm-questions"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did Gandhi stop eating?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1958"
+     }
+    ],
+    "t": "Because free India was hunting its Muslims while his own party looked on. E. M. S. Namboodiripad notes that Gandhi was almost the only Congress leader who called August 1947 a defeat. By January he had two sorrows. One was the hatred in the streets. The other was the rot in the Congress: an old friend wrote to him of factions, and of members busy making money. Namboodiripad, a Marxist, never shared his methods and saw in him the leader of the propertied class. But he gives him this. “To the last ounce of his energy” Gandhi fought “the evil forces of communalism according to his light”.",
+    "s": [
+     "l-ems-mahatma"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-v-seshadri",
+      "w": "1982"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "To bend Patel, says H. V. Seshadri. He calls the fast “clearly a result of an anti-Patel crusade by Azad supported by Nehru”. Patel told Gandhi that the government was already protecting Muslims, and that the fast would blacken the name of the Hindus. Others paid the bill. Refugees who had found a roof in empty mosques were put out into the January cold. And Pakistan got its 55 crores while its men were shooting at Indian soldiers in Kashmir. Mookerjee sat in that cabinet. The payment, writes his biographer Balraj Madhok, convinced him of the “imbecility” of the government he served.",
+    "s": [
+     "r-seshadri",
+     "r-madhok-spm"
+    ]
+   }
+  },
+  {
+   "q": "Who killed Gandhi: ten men, or a way of thinking?",
+   "left": {
+    "by": [
+     {
+      "p": "b-t-ranadive",
+      "w": "1948"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2021"
+     }
+    ],
+    "t": "A way of thinking, armed and fed for years. In March 1948 the thesis of the Communist Party said that the killer came from the RSS, and that Patel himself had praised that body. Even now, it wrote, “every effort is made to screen and protect reaction”, while people who marched against it were arrested and shot at. Sitaram Yechury quotes the government’s own order of 4 February 1948. The “cult of violence” around the Sangh had taken many lives, it said, and “the latest and the most precious to fall was Gandhiji himself”. While he lived there could be no Hindu state. So he had to go.",
+    "s": [
+     "p-cpi-1948",
+     "l-yechury"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1948"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1948"
+     }
+    ],
+    "t": "A handful, and nobody else. Patel told Nehru on 27 February 1948 that the plot was “limited to some ten men” and that “the RSS was not involved in it at all”. Mookerjee begged him not to punish the many for the few: “It will be a blunder not to isolate this group from the rest which is the vast majority.” Golwalkar was in Madras when the news came. He put down his tea. “What a misfortune for the country!” The RSS closed its branches for thirteen days of mourning. To Nehru he called the murder “a treacherous act not merely to an individual but to the whole country”.",
+    "s": [
+     "p-patel6",
+     "r-gm-myths"
+    ]
+   }
+  },
+  {
+   "q": "Did Savarkar know?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2021"
+     }
+    ],
+    "t": "Yes, says this side, and men who knew the file thought so too. Sitaram Yechury quotes the historian Mridula Mukherjee. Savarkar went free because only one of the gang, who had turned witness, spoke against him: “a technical point of criminal law”. Patel, a fine criminal lawyer, had written to Nehru of “a fanatical wing of the Hindu Mahasabha directly under Savarkar” that hatched the plot “and saw it through”. In 1969 Justice Kapur read police statements that the court had never been shown. Together, he found, the facts were “destructive of any theory other than the conspiracy to murder by Savarkar and his group”.",
+    "s": [
+     "l-yechury",
+     "p-patel6",
+     "w-kapur"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1948"
+     },
+     {
+      "p": "dhananjay-keer",
+      "w": "1950"
+     }
+    ],
+    "t": "No, said the court, and that should end the matter. The judge saw “no reason to suppose” that Savarkar “had any hand in what took place at Delhi”. Mookerjee had feared the trial from the start. In May 1948 he asked Patel to make sure that nobody could say later that Savarkar was “being prosecuted on account of his political convictions”. Dhananjay Keer, who wrote his life, adds up what was left of the case: ten thousand letters seized, and not one word against him. An old, sick man spent a year in jail. When Justice Kapur began his work, Savarkar was dead and could not answer.",
+    "s": [
+     "r-keer",
+     "p-patel6",
+     "w-kapur"
+    ]
+   }
+  },
+  {
+   "q": "What did the three shots change?",
+   "left": {
+    "by": [
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1960"
+     },
+     {
+      "p": "b-t-ranadive",
+      "w": "1948"
+     }
+    ],
+    "t": "They took away the last bridge. Ram Manohar Lohia had dared to hope that India and Pakistan would come together again, and “my calculations were based on his continuing presence”. Like millions he had “foolishly expected miracles”. Without Gandhi nobody could call the parties into one room any more, and within two months the socialists had left the Congress. The communists noticed something else. The government used the shock to lock up its critics on the Left as well. The murder, says their thesis, became a means to “strike at the democratic, revolutionary and really anti-communal forces in the country”.",
+    "s": [
+     "l-lohia-guilty",
+     "p-cpi-1948",
+     "w-sp48"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "They turned the tables, says Balraj Madhok, and not in the country’s favour. In January 1948 opinion was moving against softness towards Pakistan, and Gandhi and Nehru stood nearly alone. Overnight Nehru became “the political heir of Gandhiji”, while Patel and Mookerjee were pushed to the edge. The ruling party used the shock, he writes, to put down “all its real or imaginary, actual or potential, rivals”. In Maharashtra whole streets paid for one man because they shared his caste. Patel wrote that this news “distressed me beyond words”. The crime of a few, this side says, silenced Hindu politics for years.",
+    "s": [
+     "r-madhok-spm",
+     "p-patel6"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "e-m-s-namboodiripad",
+    "who": "E. M. S. Namboodiripad",
+    "role": "Communist leader, in “The Mahatma and the Ism”",
+    "when": "1958",
+    "text": "It should further be said to Gandhiji’s credit that he continued up to the last moment of his life and to the last ounce of his energy to fight against the evil forces of communalism according to his light.",
+    "s": [
+     "l-ems-mahatma"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "m-s-golwalkar",
+    "who": "M. S. Golwalkar",
+    "role": "Head of the RSS, letter to Sardar Patel",
+    "when": "early 1948",
+    "text": "Let us shoulder the responsibility that has fallen upon us by the untimely passing away of that great unifier, keeping alive the sacred memories of that soul who had tied diverse natures in a single bond and was leading them all on a single path.",
+    "s": [
+     "r-gm-myths"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Was the killer “a leading organiser of the RSS”?",
+    "a": "The party’s thesis says so as if it were proved. Godse had been in the RSS in his youth and had moved on to the Hindu Mahasabha. Patel told Nehru that the RSS had no part in the plot. The Kapur Commission, so often quoted by this side, found it not proved that the accused were members.",
+    "s": [
+     "p-cpi-1948",
+     "r-keer",
+     "p-patel6",
+     "w-rss"
+    ]
+   },
+   {
+    "q": "Did the party honour Gandhi, or use him?",
+    "a": "In October 1947 it printed a homage to him. Five months later its thesis mocked “Gandhi’s nonviolent India, guarded by the bourgeoisie”, and chose a road that he would have fasted against. In that thesis his death serves mainly as proof against Nehru and Patel.",
+    "s": [
+     "p-cpi-gandhi",
+     "p-cpi-1948"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Who filled the air with hatred?",
+    "a": "Patel did not think that the RSS had planned the murder. But he wrote to Mookerjee that the RSS and the Mahasabha had created an atmosphere “in which such a ghastly tragedy became possible”. Three days before the shots, Mahasabha speakers in Delhi made speeches for which they were later tried. Some members handed out sweets afterwards.",
+    "s": [
+     "p-patel6"
+    ]
+   },
+   {
+    "q": "Does the verdict answer everything?",
+    "a": "In March 1948 Savarkar’s own bodyguard and his secretary made statements to the Bombay police. The trial court never saw them. Justice Kapur did, and came to the opposite view. A court’s verdict weighs more than a commission’s report. Still, whoever quotes the one should mention the other.",
+    "s": [
+     "w-kapur"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Muslims of Delhi",
+   "t": "Zakir Husain, who had nearly been lynched in Punjab the year before, wrote to Gandhi during the fast. He was “overwhelmed with shame” that free India had nothing to offer him “but bitterness and distress”.",
+   "s": [
+    "p-pyarelal"
+   ]
+  },
+  {
+   "who": "Jawaharlal Nehru",
+   "t": "He spoke on the radio that night. “The light has gone out of our lives, and there is darkness everywhere.”",
+   "s": [
+    "w-gandhi-murder"
+   ]
+  },
+  {
+   "who": "Non-Brahmins of Maharashtra",
+   "t": "The premier, B. G. Kher, told Patel that the attacks on Brahmin homes had older roots. The majority had long felt kept down by a few families, and the murder gave that anger a target. He did not mean it as an excuse.",
+   "s": [
+    "p-patel6"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the 55 crores cost Gandhi his life?",
+   "t": "Godse and his friends were furious about the payment, and it is often given as the reason. But they had ordered weapons on 10 January, two days before he announced the fast. Godse had already led men against him in 1944.",
+   "s": [
+    "p-pyarelal",
+    "w-gandhi-murder"
+   ]
+  }
+ ],
+ "people": [
+  "mahatma-gandhi",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "abul-kalam-azad",
+  "rajendra-prasad",
+  "syama-prasad-mookerjee",
+  "m-s-golwalkar",
+  "vinayak-damodar-savarkar",
+  "dhananjay-keer",
+  "h-v-seshadri",
+  "balraj-madhok",
+  "e-m-s-namboodiripad",
+  "b-t-ranadive",
+  "ram-manohar-lohia",
+  "sitaram-yechury"
+ ]
+}

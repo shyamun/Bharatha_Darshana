@@ -1,0 +1,407 @@
+{
+ "id": "communist-revolt",
+ "chapter": 2,
+ "n": 6,
+ "when": "February 1948 – October 1951",
+ "start": "1948-02-28",
+ "place": "Calcutta",
+ "touches": [
+  "west-bengal",
+  "telangana",
+  "andhra-pradesh",
+  "tamil-nadu",
+  "kerala",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Cuddalore",
+   "lon": 79.77,
+   "lat": 11.75
+  },
+  {
+   "n": "Warangal",
+   "lon": 79.59,
+   "lat": 17.97
+  }
+ ],
+ "title": "The party that declared war on Nehru",
+ "oneLine": "Half a year after independence the Communist Party calls the new freedom a fake and tries to start a revolution. The state answers with jail.",
+ "care": "This page speaks of political killings and of prisoners shot in jail.",
+ "headline": {
+  "left": "We were right about the hunger, wrong about the hour",
+  "right": "An army inside the country that took its orders abroad"
+ },
+ "speakers": {
+  "left": "The Communist Party’s own voices, which disagree: B. T. Ranadive, who led the revolt, P. C. Joshi, whom he threw out, and A. K. Gopalan, who sat in jail through it all.",
+  "right": "K. M. Munshi, India’s agent in Hyderabad in 1948, Mookerjee in the cabinet, Golwalkar and Balraj Madhok."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "28 February – 6 March 1948",
+    "t": "The party meets in Calcutta. P. C. Joshi, who wanted to support Nehru, is voted out. B. T. Ranadive takes over and points to the peasants of Telangana as the model for all India.",
+    "s": [
+     "k-overstreet"
+    ]
+   },
+   {
+    "d": "Late March 1948",
+    "t": "West Bengal outlaws the party. In one week leaders are arrested from Bombay to Madras.",
+    "s": [
+     "k-overstreet",
+     "p-wb-ban"
+    ]
+   },
+   {
+    "d": "9 March 1949",
+    "t": "The party calls a strike on all the railways of India. The trains run.",
+    "s": [
+     "l-joshi-1950",
+     "k-overstreet"
+    ]
+   },
+   {
+    "d": "1949",
+    "t": "Bombs are thrown at buses and trams in Calcutta. In the jails prisoners riot and fast, and warders shoot. Madras and Hyderabad outlaw the party as well.",
+    "s": [
+     "k-overstreet",
+     "l-akg"
+    ]
+   },
+   {
+    "d": "1950",
+    "t": "A. K. Gopalan takes the law on detention without trial to the new Supreme Court. The court lets the law stand, all but one clause.",
+    "s": [
+     "w-gopalan",
+     "l-akg"
+    ]
+   },
+   {
+    "d": "Mid-1950",
+    "t": "Ranadive loses his post. Moscow’s press had praised the Chinese way, through the villages, and not his way through the cities.",
+    "s": [
+     "k-overstreet"
+    ]
+   },
+   {
+    "d": "February 1951",
+    "t": "Four Indian leaders travel to Moscow in secret. Stalin tells them that Nehru’s government is no puppet.",
+    "s": [
+     "p-stalin-1951"
+    ]
+   },
+   {
+    "d": "October 1951",
+    "t": "The party calls off the fight in Telangana and turns to the elections.",
+    "s": [
+     "w-telangana"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Delegates in Calcutta",
+    "v": "632",
+    "note": "Of 75 expected from Telangana only four or five got through",
+    "s": [
+     "k-overstreet"
+    ]
+   },
+   {
+    "k": "Gopalan in prison",
+    "v": "4 years",
+    "note": "December 1947 to 1951, under Congress governments",
+    "s": [
+     "l-akg"
+    ]
+   },
+   {
+    "k": "Seats in the first Parliament",
+    "v": "26",
+    "note": "With its allies, the largest group of the opposition",
+    "s": [
+     "k-overstreet"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Telangana was a real rising of real peasants, whatever one thinks of the party.",
+   "s": [
+    "r-munshi",
+    "l-akg",
+    "p-cpi-1948"
+   ]
+  },
+  {
+   "t": "The great revolution in the cities never came.",
+   "s": [
+    "l-joshi-1950",
+    "r-madhok-spm",
+    "k-overstreet"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the communists turn against the new government?",
+   "left": {
+    "by": [
+     {
+      "p": "b-t-ranadive",
+      "w": "1948"
+     }
+    ],
+    "t": "Because to them it was a cheat. The British had shared power with Indian mill owners and landlords so that they could stay on behind the curtain. “What the Mountbatten Plan has given to the people is not real but fake independence,” says the thesis of 1948. Prices rose, strikers were shot at, and the princes kept their palaces. In Telangana, though, peasants had driven out the landlords and shared the land. B. T. Ranadive wanted all of India to follow. When the arrests began he denied that the party was collecting arms. Either the government must change its policy, he wrote, “or the government itself must change”.",
+    "s": [
+     "p-cpi-1948",
+     "k-overstreet"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1957"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Because others told them to. K. M. Munshi was India’s agent in Hyderabad then. He points to a youth conference in Calcutta in February 1948, where guests from half of Asia met. After it communists in Burma, Malaya, Indonesia and India took up arms. In Hyderabad the party suddenly had the same enemy as the Razakars, the Nizam’s militia. Both “were agreed on one point: the Nehru Government was the enemy”. Golwalkar did not blame orders alone. Communism is “a sworn enemy of democratic procedure”, he writes, and it takes root only where people have lost their own faith.",
+    "s": [
+     "r-munshi",
+     "k-overstreet",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to lock them up without a trial?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1973"
+     }
+    ],
+    "t": "No. A. K. Gopalan had once been president of the Congress in Kerala. On 15 August 1947 he carried the national flag round a prison yard. Weeks later an Indian court still tried him for stirring up enmity against the British Emperor. In December he was jailed again, for more than three years, without a trial. In Cuddalore jail police fired at prisoners, and three died. He went to the new Supreme Court and lost. When the High Court in Madras at last set him free, he was arrested again at its door. “I had been imprisoned by Indians,” he writes, “by the Congress Government, not by the British.”",
+    "s": [
+     "l-akg",
+     "w-gopalan"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1948"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "A state that is attacked must defend itself. In July 1948 Mookerjee asked Patel for “clear and emphatic directions”. There could be no compromise with communists: “Unless they are put down completely in every sphere of activity, specially labour, we shall have to face disastrous consequences.” The police had found the party’s own papers. One wanted to “set fire to the whole of Bengal”. Another taught how to raid police stations. Nehru, no friend of the Right, spoke of “murders, arson, and looting”. A party that lives by the “cult of the bullet and the bomb”, as Balraj Madhok calls it, cannot claim rights that it means to abolish.",
+    "s": [
+     "p-patel6",
+     "k-overstreet",
+     "r-madhok-spm"
+    ]
+   }
+  },
+  {
+   "q": "Did the people rise?",
+   "left": {
+    "by": [
+     {
+      "p": "pc-joshi",
+      "w": "1950"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1973"
+     }
+    ],
+    "t": "No, and nobody said so more bitterly than P. C. Joshi. Thrown out of the party, he wrote to comrades abroad in January 1950. The railway strike had been “a complete fiasco”. A call to the jute mills of Bengal: “Not one factory responded.” The leaders had swung from one end of the pendulum to the other. A. K. Gopalan judges more gently. The party had made mistakes, but it had stood with the poor when it was dangerous to do so. In the villages of Telangana, Andhra and Kerala people remembered that. When they could vote at last, they voted for it.",
+    "s": [
+     "l-joshi-1950",
+     "l-akg"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "No, because Indians do not want a revolution made in Moscow. The party’s “cult of the bullet and the bomb”, writes Balraj Madhok, had cut it off from the public. It acted “as the agent of Communist Russia” and so could not speak for the nation. That left an empty place in Parliament, which a national party had to fill. Golwalkar warns against joy at the wrong moment. A party like this lives on despair. Leaders who keep promising higher incomes and cannot deliver them are doing its work. They think that they can beat communism with its own slogans, he writes, and they only make it “more respectable”.",
+    "s": [
+     "r-madhok-spm",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Why did they stop?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1973"
+     },
+     {
+      "p": "pc-joshi",
+      "w": "1950"
+     }
+    ],
+    "t": "Because they learned, at a terrible price. The party’s third congress looked at “the shortcomings and mistakes of 1948-50”, as Gopalan puts it, and chose the vote. P. C. Joshi had seen it earlier, that “headlong drive towards crude Leftism”. But the villages had not fought for nothing, says this side. Since Telangana nobody could forget the question of the land. The communists came out of hiding, fought the first general election and became the strongest group of the opposition. In 1957 E. M. S. Namboodiripad, who had spent these years in hiding, formed a government in Kerala by the ballot box.",
+    "s": [
+     "l-akg",
+     "l-joshi-1950",
+     "k-overstreet",
+     "l-yechury",
+     "w-ems"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-m-munshi",
+      "w": "1957"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Because the army came, and because Moscow changed its mind. K. M. Munshi counts the cost: in three districts of Hyderabad order returned only in 1952. Papers from Moscow, opened since, tell the rest. In February 1951 Stalin informed four Indian leaders that Nehru was no puppet and “has his own roots among the population”. Any Indian voter could have told them that. This side needs no better proof of where the party looked for orders. Golwalkar saw no change of heart in the turn to elections either. The bullet had been put away, he warned, but in a trusting country the ballot box could do the same work.",
+    "s": [
+     "r-munshi",
+     "p-stalin-1951",
+     "r-golwalkar"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "pc-joshi",
+    "who": "P. C. Joshi",
+    "role": "Former leader of the Communist Party, letter to comrades abroad",
+    "when": "13 January 1950",
+    "text": "We gave the call for an All-India Railwaymens Strike on 9th March, 1949 and it was a complete fiasco, it remained a call on paper, unanswered by any section of Railwaymen, even our followers.",
+    "s": [
+     "l-joshi-1950"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "Minister for industry, letter to Sardar Patel",
+    "when": "17 July 1948",
+    "text": "There can and should be no compromise with Communists. Unless they are put down completely in every sphere of activity, specially labour, we shall have to face disastrous consequences.",
+    "s": [
+     "p-patel6"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "What about the people whom the party killed?",
+    "a": "Its fighters did not only take land. A party estimate of 1950, quoted by Munshi, speaks of more than 3,000 people murdered in the villages of Telangana. Stalin himself warned the Indian leaders that too many of their papers leaned towards “individual terror”.",
+    "s": [
+     "r-munshi",
+     "p-stalin-1951"
+    ]
+   },
+   {
+    "q": "Who decided for the Indian party?",
+    "a": "In 1948 it listened to guests from Yugoslavia. In 1950 an article in Moscow’s paper was enough to bring its leader down. In 1951 four men went to Stalin and brought back a new line. For a party that called Nehru’s freedom a fake, that is a hard thing to explain.",
+    "s": [
+     "k-overstreet",
+     "p-stalin-1951"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "One rule for friends, another for enemies?",
+    "a": "In July 1948 Mookerjee wanted the communists “put down completely”. In the same letter he complained that members of the RSS were held without proof. Both sat in the same jails under the same laws. Few on either side stood up for the prisoners of the other.",
+    "s": [
+     "p-patel6",
+     "l-akg"
+    ]
+   },
+   {
+    "q": "Was it really all made in Moscow?",
+    "a": "The peasants of Telangana had risen in 1946 against forced labour and unpaid levies, two years before the congress in Calcutta. Munshi himself writes of “absentee landlordism, rackrenting, serfdom, forced labour” on the estates of the Nizam’s lords.",
+    "s": [
+     "w-telangana",
+     "r-munshi"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru",
+   "t": "He had once been the hero of these young communists. In 1949 he accused them of wanting to starve the country by stopping the trains. Yet he never outlawed the party in all of India and left that to the provinces.",
+   "s": [
+    "k-overstreet"
+   ]
+  },
+  {
+   "who": "Jayaprakash Narayan",
+   "t": "As president of the railwaymen he settled with the government and called off the strike of 1949. The communists called him bought. He asked his socialists to be on their guard against them.",
+   "s": [
+    "k-overstreet",
+    "l-jp-ssd"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Moscow order the risings of 1948?",
+   "t": "Munshi is sure that a plan was made in Calcutta. The American scholars Overstreet and Windmiller found much speculation about orders from Moscow, and no clear proof. The guests who pushed hardest came from Yugoslavia, which Moscow expelled from its camp a few months later.",
+   "s": [
+    "r-munshi",
+    "k-overstreet"
+   ]
+  }
+ ],
+ "people": [
+  "b-t-ranadive",
+  "pc-joshi",
+  "a-k-gopalan",
+  "jyoti-basu",
+  "e-m-s-namboodiripad",
+  "bhowani-sen",
+  "p-krishna-pillai",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "k-m-munshi",
+  "syama-prasad-mookerjee",
+  "m-s-golwalkar",
+  "balraj-madhok",
+  "jayaprakash-narayan"
+ ]
+}
