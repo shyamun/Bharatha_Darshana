@@ -42,14 +42,94 @@
  ],
  "title": "Quit India",
  "oneLine": "Gandhi says “Do or Die”. By morning the leaders are in jail and the people carry on without them.",
- "headline": {
-  "left": "The people rise without their leaders",
-  "right": "A brave rising, called without a plan"
- },
- "speakers": {
-  "left": "Two camps that disagreed in 1942. Jayaprakash Narayan, Lohia and Aruna Asaf Ali led the underground. P. C. Joshi’s Communist Party opposed the movement.",
-  "right": "Savarkar and Mookerjee of the Hindu Mahasabha, who stayed out and said why, and Narendra Modi and RSS writers, who honour the volunteers who joined on their own."
- },
+ "story": [
+  {
+   "h": "No more waiting",
+   "d": "Summer 1942",
+   "p": [
+    {
+     "t": "After {#1-cripps-mission|Cripps} had failed, {mahatma-gandhi|Gandhi} decided that the British must leave now, war or no war. On 14 July the Congress Working Committee met at Wardha and demanded the end of British rule. Some disagreed. {c-rajagopalachari|Rajagopalachari} had already left the Congress. He warned that no new government could work without an agreement with the Muslim League.",
+     "s": [
+      "w-quit",
+      "w-rajaji",
+      "r-mookerjee"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Do or Die",
+   "d": "8 and 9 August 1942",
+   "p": [
+    {
+     "t": "On 8 August the All-India Congress Committee met at Gowalia Tank in Bombay and passed the Quit India resolution. Gandhi gave the people a short message: “Do or Die”. He asked for a struggle without violence. The government did not wait for it to begin. Within hours nearly all the leaders of the Congress were in prison without trial, and most of them stayed there until the war was over.",
+     "s": [
+      "w-quit",
+      "p-gandhi-1942"
+     ]
+    },
+    {
+     "t": "In the morning {aruna-asaf-ali|Aruna Asaf Ali} raised the flag on the same ground. Then she went into hiding and helped to lead a movement that had lost its leaders.",
+     "s": [
+      "w-quit",
+      "w-aruna"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A rising without leaders",
+   "d": "August and September 1942",
+   "p": [
+    {
+     "t": "People carried on by themselves. Workers struck. Crowds cut telegraph wires and attacked railway stations, post offices and police posts. {usha-mehta|Usha Mehta} and her friends ran a secret radio station. In Ballia, Satara, Talcher and Tamluk people set up governments of their own for a time.",
+     "s": [
+      "w-quit",
+      "w-usha"
+     ]
+    },
+    {
+     "t": "The state answered with 57 battalions of soldiers, over 100,000 arrests, heavy fines and gunfire. At Chimur the police fired on a crowd, and the crowd then killed a magistrate and three other officials. The soldiers who came afterwards assaulted the villagers and raped women.",
+     "s": [
+      "w-quit",
+      "k-chimur"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not everyone joined",
+   "d": "Those who stayed away",
+   "p": [
+    {
+     "t": "The Muslim League, the Hindu Mahasabha, the Communist Party, the Akali Dal and the princes stayed out or opposed the movement, each for its own reasons. The RSS did not take part as an organisation. {b-r-ambedkar|Ambedkar}, who sat in the Viceroy’s council, called the movement irresponsible.",
+     "s": [
+      "w-quit",
+      "w-cpi",
+      "w-rss",
+      "w-ambedkar",
+      "r-opindia-1942",
+      "r-mookerjee"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three years of silence",
+   "d": "After the rising",
+   "p": [
+    {
+     "t": "By the end of the year the open revolt was broken. Gandhi’s wife Kasturba and his secretary Mahadev Desai died in detention. He himself was freed in May 1944 because he was ill. While the Congress sat in jail, the Muslim League grew. The Viceroy, Linlithgow, had called the movement “by far the most serious rebellion since 1857”.",
+     "s": [
+      "w-quit",
+      "p-cpi-welcome",
+      "w-partition",
+      "r-mookerjee"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -138,6 +218,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The people rise without their leaders",
+  "right": "A brave rising, called without a plan"
+ },
+ "speakers": {
+  "left": "Two camps that disagreed in 1942. Jayaprakash Narayan, Lohia and Aruna Asaf Ali led the underground. P. C. Joshi’s Communist Party opposed the movement.",
+  "right": "Savarkar and Mookerjee of the Hindu Mahasabha, who stayed out and said why, and Narendra Modi and RSS writers, who honour the volunteers who joined on their own."
  },
  "agree": [
   {

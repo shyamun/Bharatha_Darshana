@@ -80,7 +80,16 @@
     ]
    }
   ],
-  "numbers": []
+  "numbers": [
+   {
+    "k": "TODO",
+    "v": "1",
+    "s": [
+     "w-mission",
+     "p-commons-mission"
+    ]
+   }
+  ]
  },
  "agree": [
   {
@@ -370,5 +379,20 @@
   "syama-prasad-mookerjee",
   "h-v-seshadri",
   "jaswant-singh"
+ ],
+ "story": [
+  {
+   "h": "TODO",
+   "d": "March – July 1946",
+   "p": [
+    {
+     "t": "One last plan for a single, loose India. Both sides say yes, and within weeks it is dead.",
+     "s": [
+      "w-mission",
+      "p-commons-mission"
+     ]
+    }
+   ]
+  }
  ]
 }

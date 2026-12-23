@@ -72,7 +72,16 @@
     ]
    }
   ],
-  "numbers": []
+  "numbers": [
+   {
+    "k": "TODO",
+    "v": "1",
+    "s": [
+     "w-rajaji-formula",
+     "p-cpi-welcome"
+    ]
+   }
+  ]
  },
  "agree": [
   {
@@ -345,5 +354,20 @@
   "e-m-s-namboodiripad",
   "syama-prasad-mookerjee",
   "h-v-seshadri"
+ ],
+ "story": [
+  {
+   "h": "TODO",
+   "d": "1944 – July 1945",
+   "p": [
+    {
+     "t": "Three attempts at a deal between Congress and the League. All three fail, and Jinnah comes out stronger.",
+     "s": [
+      "w-rajaji-formula",
+      "p-cpi-welcome"
+     ]
+    }
+   ]
+  }
  ]
 }

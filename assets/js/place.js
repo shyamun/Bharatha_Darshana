@@ -2,37 +2,48 @@
 // layout, bigger text). Without this, flipping from Left to Right would lose the reader's place.
 import { $, $$ } from './util.js';
 
-const headerBottom = () => ($('#top')?.getBoundingClientRect().bottom || 0);
+const box = (el) => el.getBoundingClientRect();
+const sticks = (el) => el && getComputedStyle(el).position === 'sticky';
 
-// The smallest block that crosses the line where the eye is, just under the header.
+// The lower edge of the bars that lie over the page: the header on a laptop, the switch where it stands.
+const header = () => (sticks($('#top')) ? box($('#top')).bottom : 0);
+const stuck = (bar) => sticks(bar) && box(bar).top <= header() + 1 && box(bar).bottom > 0;
+export const covered = () => Math.max(header(), ...$$('.jump, .choose').filter(stuck).map((bar) => box(bar).bottom));
+
+// The smallest block that crosses the line where the eye is, just under those bars.
 function blockAt(line) {
   let best = null;
   for (const el of $$('#main [data-keep]')) {
-    const box = el.getBoundingClientRect();
-    if (!box.height) continue;
-    if (box.top <= line && box.bottom > line) { if (!best || box.height <= best.height) best = { el, height: box.height }; }
-    else if (!best && box.top > line) { best = { el, height: box.height }; break; }
+    const { top, bottom, height } = box(el);
+    if (!height) continue;
+    if (top <= line && bottom > line) { if (!best || height <= best.height) best = { el, height }; }
+    else if (!best && top > line) { best = { el, height }; break; }
   }
   return best?.el || null;
 }
 
+// from: the control that was used. A switch that has not reached the top yet stays where it is, so the
+// reader sees the telling change right under it.
+function anchor(from) {
+  const bar = from?.closest?.('.choose');
+  if (bar && !stuck(bar)) return bar;
+  if (!bar && from?.closest?.('[data-keep]')) return from.closest('[data-keep]');
+  return window.scrollY < 40 ? null : blockAt(covered() + 60);
+}
+
 export function keepPlace(change, from) {
-  const bottom = headerBottom();
-  const atTop = window.scrollY < 40;
-  const start = from?.closest?.('[data-keep]') || (atTop ? null : blockAt(bottom + 60));
   // The block and the ones around it. If the change hides the block, the next one out is used.
   const chain = [];
-  for (let el = start; el; el = el.parentElement?.closest('[data-keep]')) chain.push({ el, top: el.getBoundingClientRect().top });
+  for (let el = anchor(from); el; el = el.parentElement?.closest('[data-keep]')) chain.push({ el, top: box(el).top });
   change();
-  const kept = chain.find(({ el }) => el.getBoundingClientRect().height > 0);
+  const kept = chain.find(({ el }) => box(el).height > 0);
   if (!kept) return;
   const { el: block, top: before } = kept;
-  const box = () => block.getBoundingClientRect();
-  // If the block became much shorter and slid away above, start it just under the header instead.
+  // If the block became much shorter and slid away above, start it just under the bars instead.
   let target = before;
-  if (target + box().height < bottom + 80) target = bottom + 12;
+  if (target + box(block).height < covered() + 80) target = covered() + 12;
   for (let i = 0; i < 4; i++) {
-    const move = box().top - target;
+    const move = box(block).top - target;
     if (Math.abs(move) < 1) break;
     window.scrollBy({ top: move, behavior: 'instant' });
   }

@@ -2,18 +2,45 @@
 import { esc, icon } from './util.js';
 import { t } from './i18n.js';
 import { cite } from './cite.js';
+import { control } from './settings.js';
 
 export const REPO = 'https://github.com/shyamun/Bharatha_Darshana';
 
 // A sentence or paragraph with its source numbers. data-say marks what "Listen" reads.
-export const para = (block, cls = '') => `<p${cls ? ` class="${cls}"` : ''} data-say>${esc(block.t)}${cite(block.s)}</p>`;
+export const para = (block, cls = '') => `<p${cls ? ` class="${cls}"` : ''} data-say>${rich(block.t)}${cite(block.s)}</p>`;
+
+// Shared text can hold links: {person-id|their name} opens a person, {#address|words} opens any page.
+const LINK = /\{(#?)([a-z0-9-]+)\|([^{}]+)\}/g;
+export const rich = (text) => esc(text).replace(LINK, (all, page, to, words) => `<a class="name" href="#${page ? to : `person-${to}`}">${words}</a>`);
+const named = (story) => [...new Set(story.flatMap((part) => part.p.flatMap((b) => [...b.t.matchAll(LINK)].filter((m) => !m[1]).map((m) => m[2]))))];
+
+// ---- the first half of a page, the same for every reader: the story, the numbers, the days ----
+export const storyText = (parts) => parts.map((part) => `<section class="part" data-keep>
+  <header>${part.d ? `<p class="date">${esc(part.d)}</p>` : ''}<h3 data-say>${esc(part.h)}</h3></header>
+  <div>${part.p.map((b) => para(b)).join('')}</div></section>`).join('');
+
+export const figures = (items, sources = true) => `<dl class="figs">${items.map((x) => `<div><dt>${esc(x.k)}</dt>
+  <dd class="fig">${esc(x.v)}${sources ? cite(x.s) : ''}</dd>${x.note ? `<dd class="note">${esc(x.note)}</dd>` : ''}</div>`).join('')}</dl>`;
+
+export const dayList = (steps) => `<ol class="steps">${steps.map((s) => `<li data-keep><b class="date">${esc(s.d)}</b><span data-say>${esc(s.t)}${cite(s.s)}</span></li>`).join('')}</ol>`;
+
+export const agreed = (items) => `<ul class="agree">${items.map((a) => `<li data-say>${esc(a.t)}${cite(a.s)}</li>`).join('')}</ul>`;
+
+// Who is who in a story: the people its text names, in the order in which they come.
+export const whoIsWho = (story, people) => `<div class="who-cards">${named(story).map((id) => personCard(id, people[id])).join('')}</div>`;
+
+// ---- the second half: the same facts told by the Left, by the Right, or by both ----
+// The switch stands here and nowhere else. It stays in view while this part is on the screen.
+export const sides = (title, text, inside) => `<section class="sides" id="sides">
+  <div class="in sides-head"><h2>${title}</h2><p class="lede">${text}</p></div>
+  <div class="choose"><div class="in"><p>${t('side.legend')}</p>${control('side', { cls: 'big' })}</div></div>${inside}</section>`;
 
 const other = { left: 'right', right: 'left' };
 export const tag = (side) => `<span class="tag tag-${side}">${t(`side.${side}`)}</span>`;
 export const flipTo = (side) => `<button type="button" class="flip flip-${other[side]}" data-flip="${other[side]}">${icon('flip')}<span>${t(`flip.${other[side]}`)}</span></button>`;
 
-// The basic shape of the whole site: the shared part in the middle, the Left on the left, the Right on
-// the right. On a phone the three are stacked. The stylesheet hides a side when only one is chosen.
+// The shape of everything in that part: the question in the middle, the Left on the left, the Right on the
+// right. On a phone the three are stacked. The stylesheet hides a side when only one is chosen.
 export function duo(middle, left, right, cls = '') {
   return `<div class="duo ${cls}" data-keep><div class="mid">${middle}</div>
     <div class="side L" data-keep><div>${left}</div></div>
@@ -45,11 +72,10 @@ export const quote = (v, people) => {
   return `<figure class="quote"><blockquote data-say>${esc(v.text)}${cite(v.s)}</blockquote><figcaption>${person ? `<a href="#person-${v.p}">${mini(person)}${who}</a>` : who}</figcaption></figure>`;
 };
 
-// One row in a list of events: the shared part in the middle, a headline on each side.
-export const eventRow = (key, e, above = '') => duo(
-  `<p class="when">${above ? `<b class="place">${esc(above)}</b>` : ''}${esc(e.when)}</p><h3><a href="#${key}">${esc(e.title)}</a></h3><p class="line">${esc(e.oneLine)}</p>`,
-  `${tag('left')}<p class="headline">${esc(e.headline.left)}</p>`,
-  `${tag('right')}<p class="headline">${esc(e.headline.right)}</p>`, 'row');
+// One line in a list of events: when, what happened, and one number that sticks.
+export const eventRow = (key, e, above = '') => `<li class="row" data-keep><p class="when">${above ? `<b class="place">${esc(above)}</b>` : ''}${esc(e.when)}</p>
+  <div><h3><a href="#${key}">${esc(e.title)}</a></h3><p class="line">${esc(e.oneLine)}</p></div>
+  ${e.num ? `<p class="one-fig"><b>${esc(e.num.v)}</b> ${esc(e.num.k)}</p>` : ''}</li>`;
 
 function reportLink(name) {
   const body = `${t('report.page')}: ${name}\n${t('report.wrong')}:\n\n${t('report.source')}:\n`;

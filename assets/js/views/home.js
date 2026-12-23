@@ -1,33 +1,31 @@
-// Home: the painted wall that shows the idea, the choice of side, how to read, the chapters and the states.
+// Home: the story itself, one chapter after the other with its numbers, then the states. The two sides are
+// not offered here. They come inside every story, after it has been told.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
-import { control } from '../settings.js';
-import { draftNote } from '../parts.js';
+import { mapFigure } from '../map.js';
+import { draftNote, figures, picture, rich } from '../parts.js';
 
 export async function home() {
-  const index = await content('index');
-  const { wall } = index;
-  const paint = (side) => `<div class="paint paint-${side}" aria-hidden="true"><b><span>${wall.year.slice(0, 2)}</span><span>${wall.year.slice(2)}</span></b></div>`;
-  const say = (side) => `<p class="say say-${side}"><span>${t(`wall.${side}`)}</span><q>${esc(wall[side])}</q></p>`;
-  const chapters = index.chapters.map((c) => {
-    const inside = `<span class="years">${esc(c.years)}</span><span class="ch-title">${esc(c.title)}</span><span class="ch-about">${esc(c.about)}</span>`;
-    return c.ready
-      ? `<li class="ready"><a href="#chapter-${c.n}">${inside}<span class="go">${t('home.open')}${icon('next')}</span></a></li>`
-      : `<li><div>${inside}<span class="later">${t('home.later')}</span></div></li>`;
-  }).join('');
-  const ready = index.chapters.filter((c) => c.ready).length;
-  const steps = ['facts', 'telling', 'hard', 'dispute'].map((k) => `<li><b>${t(`how.${k}`)}</b> ${t(`how.${k}.text`)}</li>`).join('');
+  const [index, { people, chapters: told }, { states }] = await Promise.all([content('index'), content('list'), content('states')]);
+  const faces = index.faces.map(([id, name]) => `<li><a href="#person-${id}"><span class="pic">${picture(people[id])}</span>${esc(name)}</a></li>`).join('');
+  const ready = index.chapters.filter((c) => c.ready);
+  const story = ready.map((c) => `<li data-keep><header><p class="years">${esc(c.years)}</p><h3><a href="#chapter-${c.n}">${esc(c.title)}</a></h3></header>
+    <div class="text">${told[c.n].lead.map((p) => `<p>${rich(p)}</p>`).join('')}<a class="button" href="#chapter-${c.n}">${t('home.open')}${icon('next')}</a></div>
+    ${figures(told[c.n].numbers, false)}</li>`).join('');
+  const soon = index.chapters.filter((c) => !c.ready).map((c) => `<li><span class="years">${esc(c.years)}</span><div><b>${esc(c.title)}</b><p>${esc(c.about)}</p></div></li>`).join('');
+  const pins = Object.entries(states).map(([id, s]) => ({ ...s.pin, n: s.code, label: s.name, href: `#state-${id}` }));
+  const map = await mapFigure(pins, { caption: t('states.map'), whole: true });
+  const steps = ['story', 'numbers', 'open', 'sides'].map((k) => `<li><b>${t(`how.${k}`)}</b> ${t(`how.${k}.text`)}</li>`).join('');
 
   return {
     title: '',
-    html: `<section class="hero">
-      <div class="in hero-head"><h1 tabindex="-1">${t('home.title')}</h1><p>${t('home.lead')}</p></div>
-      <div class="wall" data-keep>${paint('left')}${paint('right')}<i class="edge edge-left"></i><i class="edge edge-right"></i>${say('left')}${say('right')}</div>
-      <div class="in choose"><div class="choose-side"><p>${t('home.choose')}</p>${control('side', { cls: 'big' })}</div>
-        <a class="button" href="#chapter-1">${t('home.start')}${icon('next')}</a></div></section>
+    html: `<header class="head hero"><div class="in"><div><h1 tabindex="-1">${t('home.title')}</h1><p class="span">${esc(index.span)}</p></div>
+        <div><p class="lead">${t('home.lead')}</p><a class="button" href="#chapter-1">${t('home.start')}${icon('next')}</a></div></div>
+        <ul class="faces in" aria-label="${t('home.faces')}">${faces}</ul></header>
       ${draftNote()}
-      <section class="band how"><div class="in"><h2>${t('how.title')}</h2><ul>${steps}</ul></div></section>
-      <section class="band chapters" id="chapters"><div class="in"><h2>${t('home.chapters')}</h2><p class="lede">${t(ready > 1 ? 'home.chapters.many' : 'home.chapters.one', { n: ready })}</p><ol>${chapters}</ol></div></section>
-      <section class="band to-states"><div class="in"><h2>${t('home.states')}</h2><p class="lede">${t('home.states.text')}</p><a class="button" href="#states">${t('home.states.open')}${icon('next')}</a></div></section>`,
+      <section class="band" id="chapters"><div class="in"><h2>${t('home.story')}</h2><p class="lede">${t(ready.length > 1 ? 'home.chapters.many' : 'home.chapters.one', { n: ready.length })}</p><ol class="told">${story}</ol></div></section>
+      ${soon ? `<section class="band wash" id="soon"><div class="in"><h2>${t('home.soon')}</h2><ol class="soon">${soon}</ol></div></section>` : ''}
+      <section class="band" id="places"><div class="in to-states"><div><h2>${t('home.states')}</h2><p class="lede">${t('home.states.text')}</p><a class="button" href="#states">${t('home.states.open')}${icon('next')}</a></div>${map}</div></section>
+      <section class="band wash how"><div class="in"><h2>${t('how.title')}</h2><ol>${steps}</ol></div></section>`,
   };
 }

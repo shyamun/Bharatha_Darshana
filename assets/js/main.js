@@ -38,7 +38,7 @@ function drawFrame() {
   const links = (withIcons) => MENU.map(([name, href, pic]) => `<a href="${href}" data-nav="${name}">${withIcons ? icon(pic) : ''}<span>${t(`nav.${name}`)}</span></a>`).join('');
   $('#top').innerHTML = `<a class="brand" href="#home"><img src="assets/img/icons/icon.svg" alt="" width="36" height="36"><span>${t('app.name')}</span></a>
     <nav class="menu" aria-label="${t('nav.label')}">${links(false)}</nav>
-    <div class="tools">${control('side')}<div class="inline">${control('theme', { style: 'icons' })}${control('view', { style: 'icons' })}</div>
+    <div class="tools"><div class="inline">${control('theme', { style: 'icons' })}${control('view', { style: 'icons' })}</div>
       <button type="button" class="round gear" data-panel="settings" aria-controls="settings" aria-expanded="false" aria-label="${t('settings.title')}">${icon('gear')}</button></div>`;
   $('#dock').setAttribute('aria-label', t('nav.label'));
   $('#dock').innerHTML = links(true);
@@ -55,10 +55,10 @@ let shown = null;
 let clicked = false;
 let drawing = 0;
 
-// The address keeps the chosen side, so a copied link opens the same telling.
+// On a page with the two sides the address keeps the chosen one, so a copied link opens the same telling.
 // Addresses written here are marked as ours, so the back button does not undo a later choice.
 function writeAddress() {
-  const want = `#${address() || 'home'}${prefs.side === 'both' ? '' : `--${prefs.side}`}`;
+  const want = `#${address() || 'home'}${prefs.side === 'both' || !$('#sides') ? '' : `--${prefs.side}`}`;
   if (location.hash === want && history.state?.ours) return;
   try { history.replaceState({ ours: true }, '', want); } catch (e) { /* not allowed in some previews */ }
 }

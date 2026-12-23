@@ -557,5 +557,39 @@
   "kharsawan-1948",
   "dmk-1949",
   "manipur-1949"
+ ],
+ "story": [
+  {
+   "h": "TODO",
+   "p": [
+    {
+     "t": "In August 1947 India was free, but it was not yet one country. More than five hundred princes still ruled their own lands, millions of refugees were on the road, and nobody had written down how India would be governed.",
+     "s": [
+      "w-integration",
+      "w-partition",
+      "w-assembly"
+     ]
+    },
+    {
+     "t": "Three years later there was one Union, one Constitution and a vote for every adult. On the way Gandhi was murdered, a war was fought over Kashmir, and Patel died. Who made this Union? Who was pushed out of it? Was it a new beginning, or the old order under a new flag?",
+     "s": [
+      "w-constitution",
+      "w-war47",
+      "w-patel"
+     ]
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "k": "TODO",
+   "v": "1",
+   "s": [
+    "w-integration",
+    "w-partition",
+    "w-assembly"
+   ]
+  }
  ]
 }

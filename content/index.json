@@ -1,8 +1,7 @@
 {
  "title": "Bharatha Darshana",
- "tagline": "One history, two tellings",
  "span": "1942 – 2026",
- "wall": {"year": "1947", "left": "Freedom comes, and the poor pay for it", "right": "Freedom comes, with the motherland cut", "event": "1/partition-independence"},
+ "faces": [["mahatma-gandhi", "Gandhi"], ["aruna-asaf-ali", "Aruna Asaf Ali"], ["subhas-chandra-bose", "Bose"], ["muhammad-ali-jinnah", "Jinnah"], ["vinayak-damodar-savarkar", "Savarkar"], ["jawaharlal-nehru", "Nehru"], ["vallabhbhai-patel", "Patel"], ["b-r-ambedkar", "Ambedkar"], ["jayaprakash-narayan", "J. P. Narayan"], ["m-s-golwalkar", "Golwalkar"], ["e-v-ramasamy", "Periyar"], ["kamaladevi-chattopadhyay", "Kamaladevi"]],
  "chapters": [
   {"n": 1, "years": "1942–1947", "title": "Quit India to Partition", "about": "Quit India, Bose’s army, the Bengal famine, failed talks, riots, and two new countries.", "ready": true},
   {"n": 2, "years": "1947–1950", "title": "Making the Union", "about": "Princely states, Kashmir, the murder of Gandhi, the RSS ban and the Constitution.", "ready": true},

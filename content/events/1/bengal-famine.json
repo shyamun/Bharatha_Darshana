@@ -22,14 +22,66 @@
  ],
  "title": "The Bengal famine",
  "oneLine": "Up to 3.8 million people die while a war is being won in their name.",
- "headline": {
-  "left": "The poor are made to pay for the war",
-  "right": "Misrule in London, and misrule in Calcutta"
- },
- "speakers": {
-  "left": "Bhowani Sen, who led Bengal’s communists, P. C. Joshi and Jyoti Basu, and the economist Utsa Patnaik, who studied the famine later.",
-  "right": "Syama Prasad Mookerjee, who organised relief and attacked the government, and nationalist writers after him."
- },
+ "story": [
+  {
+   "h": "The rice stops coming",
+   "d": "Spring 1942",
+   "p": [
+    {
+     "t": "Bengal lived on rice. When Japan took Burma, the rice from there stopped coming, and hundreds of thousands of refugees came instead. The government in Calcutta and Delhi feared a Japanese landing. It removed rice from the coast and took away about 45,000 boats, so that an enemy could not use them. Now the fishermen and boatmen could not use them either.",
+     "s": [
+      "w-famine"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Storm and prices",
+   "d": "October 1942 to March 1943",
+   "p": [
+    {
+     "t": "In October 1942 a cyclone struck the coast and killed about 14,500 people. Then a disease ate into the rice crop. Other provinces kept their grain behind trade barriers. From December the War Cabinet in London refused or cut one request after another to ship food to India. In March 1943 Bengal gave up its price controls. A maund of rice had cost about 6 rupees in Calcutta in January 1942. By October 1943 it cost 40.",
+     "s": [
+      "w-famine",
+      "l-patnaik"
+     ]
+    },
+    {
+     "t": "In the middle of this the government of the province changed. The Governor made {fazlul-huq|Fazlul Huq} sign a letter of resignation, and in April 1943 a Muslim League ministry took over. {hs-suhrawardy|H. S. Suhrawardy} was put in charge of civil supplies.",
+     "s": [
+      "w-huq",
+      "r-mookerjee",
+      "w-suhrawardy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Dying on the streets of Calcutta",
+   "d": "Summer and autumn 1943",
+   "p": [
+    {
+     "t": "Poor families from the villages walked to Calcutta and died on its streets. The censors did not even allow the word “famine”. On 22 August 1943 The Statesman printed photographs of the starving, and the news went round the world. Gruel kitchens had just opened, but the food was thin and sometimes rotten. In October a new Viceroy, {lord-wavell|Lord Wavell}, sent the army to move food and relief.",
+     "s": [
+      "w-famine",
+      "w-wavell"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The dead and the question",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Farm workers, fishermen and boatmen died first. Hunger killed, and so did malaria and other diseases that came with it. The official inquiry spoke of about 1.5 million dead. Today the estimates run from 0.8 to 3.8 million. The government never officially declared a famine. Who was to blame is still argued over: the war, the weather, the traders, the ministry in Calcutta or the cabinet in London.",
+     "s": [
+      "w-famine"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -120,6 +172,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "The poor are made to pay for the war",
+  "right": "Misrule in London, and misrule in Calcutta"
+ },
+ "speakers": {
+  "left": "Bhowani Sen, who led Bengal’s communists, P. C. Joshi and Jyoti Basu, and the economist Utsa Patnaik, who studied the famine later.",
+  "right": "Syama Prasad Mookerjee, who organised relief and attacked the government, and nationalist writers after him."
  },
  "agree": [
   {

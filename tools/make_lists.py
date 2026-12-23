@@ -3,8 +3,8 @@
 
     python3 tools/make_lists.py
 
-content/list.json   a short line for every event, state story and person, so that a page can show
-                    them without loading every file, and knows where each person appears.
+content/list.json   a short line for every chapter, event, state story and person, so that a page can
+                    show them without loading every file, and knows where each person appears.
 offline-files.js    every file the reader needs, for offline reading (used by sw.js). Its version is
                     made from the files themselves, so readers get the new copy as soon as anything
                     changes.
@@ -13,6 +13,7 @@ Run it before each commit, after changing any text, picture or code.
 """
 import hashlib
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,32 +27,45 @@ def read(path):
     return json.loads((CONTENT / path).read_text(encoding="utf-8"))
 
 
+def in_story(parts):
+    """The people whose names are links in a story: {person-id|their name}."""
+    return re.findall(r"\{([a-z0-9-]+)\|", " ".join(b["t"] for part in parts for b in part["p"]))
+
+
 def everyone(ev):
-    """The people of an event: those listed, then anyone else it names as a speaker."""
-    ids = list(ev["people"])
+    """The people of an event: those listed or named in the story, then anyone else who speaks about it."""
+    ids = list(ev["people"]) + in_story(ev["story"])
     ids += [b["p"] for row in ev["tellings"] for s in SIDES for b in row[s].get("by", []) if "p" in b]
     ids += [v["p"] for s in SIDES for v in ev["voices"][s] if "p" in v]
     return list(dict.fromkeys(ids))
 
 
 def build_list():
-    events, people = {}, {}
+    events, people, chapters, first = {}, {}, {}, {}
     for meta in read("index.json")["chapters"]:
         if not meta["ready"]:
             continue
         n = meta["n"]
         chapter = read(f"chapters/{n}.json")
+        chapters[n] = {"lead": [p["t"] for p in chapter["lead"]],
+                       "numbers": [{k: x[k] for k in ("k", "v", "note") if x.get(k)} for x in chapter["numbers"][:3]]}
+        acting = list(chapter["cast"])
         for eid in chapter["events"] + chapter["states"]:
             ev = read(f"events/{n}/{eid}.json")
-            line = {"c": n, **{k: ev[k] for k in ("state", "touches", "when", "title", "oneLine", "headline", "pins") if ev.get(k)}}
-            events[f"{n}-{eid}"] = {**line, "people": everyone(ev)}
-    for pid, p in read("people.json")["people"].items():
-        people[pid] = {**{k: p[k] for k in ("name", "role", "camp")}, **({"img": {"src": p["img"]["src"]}} if p.get("img") else {})}
+            line = {"c": n, **{k: ev[k] for k in ("state", "touches", "when", "title", "oneLine", "pins") if ev.get(k)}}
+            num = ev["facts"]["numbers"][ev["facts"].get("key", 0)]
+            events[f"{n}-{eid}"] = {**line, "num": {k: num[k] for k in ("k", "v")}, "people": everyone(ev)}
+            acting += in_story(ev["story"])
+        for pid in acting:                       # the chapter in which the story first meets a person
+            first.setdefault(pid, n)
     for sid in read("states.json")["states"]:
         for pid in read(f"states/{sid}.json")["people"]:
-            people[pid].setdefault("places", []).append(sid)
-    lines = lambda d: ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in d.items())
-    return f'{{"events": {{\n{lines(events)}\n}}, "people": {{\n{lines(people)}\n}}}}\n'
+            people.setdefault(pid, {}).setdefault("places", []).append(sid)
+    lines = lambda d: ",\n".join(f"{json.dumps(str(k))}: {json.dumps(v, ensure_ascii=False)}" for k, v in d.items())
+    everybody = {pid: {**{k: p[k] for k in ("name", "role", "camp")}, **({"img": {"src": p["img"]["src"]}} if p.get("img") else {}),
+                       **({"first": first[pid]} if pid in first else {}), **people.get(pid, {})}
+                 for pid, p in read("people.json")["people"].items()}
+    return f'{{"chapters": {{\n{lines(chapters)}\n}}, "events": {{\n{lines(events)}\n}}, "people": {{\n{lines(everybody)}\n}}}}\n'
 
 
 def main():

@@ -31,14 +31,77 @@
  ],
  "title": "Bose’s army and the Red Fort trials",
  "oneLine": "An army of Indian prisoners marches with Japan and loses. Its trial in Delhi shakes the Raj.",
- "headline": {
-  "left": "A trial unites the streets against the empire",
-  "right": "The army that really frightened the British"
- },
- "speakers": {
-  "left": "P. C. Joshi’s communists, who first attacked Bose and later defended his soldiers; Jayaprakash Narayan, who stood up for him; and Lakshmi Sahgal of the INA itself.",
-  "right": "Savarkar, who asked for a general amnesty for Bose’s men, H. V. Seshadri of the RSS, and Narendra Modi, who put up Bose’s statue in Delhi."
- },
+ "story": [
+  {
+   "h": "An army of prisoners",
+   "d": "1942 to 1943",
+   "p": [
+    {
+     "t": "When Singapore fell, nearly 45,000 Indian soldiers became prisoners of Japan. Captain Mohan Singh formed the first Indian National Army from such men. By December 1942 he had quarrelled with the Japanese, and his army broke up.",
+     "s": [
+      "w-ina"
+     ]
+    },
+    {
+     "t": "{subhas-chandra-bose|Subhas Chandra Bose} gave it a second life. He had slipped out of Calcutta in January 1941, asked Hitler’s Germany for help, and then travelled to Asia by submarine. On 4 July 1943 he took command in Singapore. Indian families in Malaya and Burma joined too, and {lakshmi-sahgal|Lakshmi Sahgal} led a regiment of women. In October Bose announced a free Indian government and declared war on Britain and the United States.",
+     "s": [
+      "w-bose",
+      "w-ina",
+      "w-azadhind"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "To Imphal and back",
+   "d": "1944 to 1945",
+   "p": [
+    {
+     "t": "In 1944 his men marched with the Japanese towards Imphal and Kohima. At Moirang they raised their flag on Indian soil. Then the campaign failed. The long retreat brought hunger and death. In August 1945 Japan was beaten, and Bose was reported dead after an air crash in Taiwan. Many Indians refused to believe it.",
+     "s": [
+      "w-ina",
+      "w-azadhind",
+      "w-bose"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three officers in the Red Fort",
+   "d": "November 1945 to January 1946",
+   "p": [
+    {
+     "t": "The British now held about 16,000 men of this army. They put three officers on public trial in the Red Fort of Delhi: Shah Nawaz Khan, Prem Sahgal and Gurbaksh Singh Dhillon, a Muslim, a Hindu and a Sikh. The Congress formed a defence committee, with {jawaharlal-nehru|Nehru} on it, and Bhulabhai Desai led the case. The League asked for their release too. For a short time the flags of the two parties flew together.",
+     "s": [
+      "w-ina",
+      "w-trials",
+      "k-trial"
+     ]
+    },
+    {
+     "t": "On 3 January 1946 the court found all three guilty and sentenced them to transportation for life. The army chief, Auchinleck, cancelled the sentence.",
+     "s": [
+      "w-trials",
+      "k-trial"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Heroes without a post",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Six weeks later sailors rose in {#1-naval-mutiny|Bombay}, and one of their demands was freedom for the prisoners of the INA. But when India was free, it did not take Bose’s soldiers back into its army.",
+     "s": [
+      "w-navy",
+      "w-ina",
+      "r-women"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -121,6 +184,14 @@
     ]
    }
   ]
+ },
+ "headline": {
+  "left": "A trial unites the streets against the empire",
+  "right": "The army that really frightened the British"
+ },
+ "speakers": {
+  "left": "P. C. Joshi’s communists, who first attacked Bose and later defended his soldiers; Jayaprakash Narayan, who stood up for him; and Lakshmi Sahgal of the INA itself.",
+  "right": "Savarkar, who asked for a general amnesty for Bose’s men, H. V. Seshadri of the RSS, and Narendra Modi, who put up Bose’s statue in Delhi."
  },
  "agree": [
   {

@@ -17,14 +17,81 @@
  ],
  "title": "The Cripps Mission",
  "oneLine": "With Japan at the door, a British minister offers freedom after the war, and lets any province stay out.",
- "headline": {
-  "left": "A failing empire offers a promise for later",
-  "right": "The first official door to Pakistan is opened"
- },
- "speakers": {
-  "left": "Ram Manohar Lohia and Jayaprakash Narayan, socialists, and P. C. Joshi’s Communist Party. They saw an empire buying time.",
-  "right": "Savarkar and Mookerjee of the Hindu Mahasabha, and later H. V. Seshadri of the RSS. They saw the break-up of India put on paper."
- },
+ "story": [
+  {
+   "h": "War at the door",
+   "d": "Before March 1942",
+   "p": [
+    {
+     "t": "When Britain went to war in September 1939, the Viceroy took India in without asking any Indian leader. The Congress governments in the provinces resigned in protest, and for two years nothing moved. Then Japan entered the war. On 15 February 1942 Singapore fell, the worst British defeat of the war. Rangoon came next. At least half a million refugees from Burma reached India, and Japanese bombs fell on Indian coastal cities.",
+     "s": [
+      "w-quit",
+      "w-deliverance",
+      "w-cripps",
+      "w-famine",
+      "r-mookerjee"
+     ]
+    },
+    {
+     "t": "Britain now needed Indian soldiers and a quiet India behind the front. Its ally, President Roosevelt, pressed it to offer something. On 9 March Churchill’s War Cabinet agreed to send a minister.",
+     "s": [
+      "w-cripps"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man with the offer",
+   "d": "22 March 1942",
+   "p": [
+    {
+     "t": "{stafford-cripps|Sir Stafford Cripps} was a Labour politician and a friend of {jawaharlal-nehru|Nehru}. He landed in Delhi on 22 March and tried to talk with everyone. Among his visitors was a party from Madras with {e-v-ramasamy|Periyar}, who asked for a separate Dravidian country. Cripps told them that only a vote in Madras could decide that.",
+     "s": [
+      "w-cripps",
+      "w-dravida"
+     ]
+    },
+    {
+     "t": "His offer had a tomorrow and a today. Tomorrow, after the war, India would be a dominion, free even to leave the Commonwealth. Indians would write their own constitution, and any province that did not like it could stay out. Today, while the war lasted, Britain would keep control of defence.",
+     "s": [
+      "w-cripps"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Everyone says no",
+   "d": "April 1942",
+   "p": [
+    {
+     "t": "The Congress wanted a real government at once and a real say in defence. {muhammad-ali-jinnah|Jinnah} of the Muslim League liked the door that was left open for provinces to leave. But the offer did not clearly promise Pakistan, so he refused as well. The Hindu Mahasabha of {vinayak-damodar-savarkar|Savarkar} condemned that same door, because it could cut up the country.",
+     "s": [
+      "w-cripps",
+      "r-keer"
+     ]
+    },
+    {
+     "t": "Cripps had also said more than London had agreed to. He had spoken of a government that would work like a cabinet. The Viceroy, Lord Linlithgow, and Churchill did not stand behind him. In early April the talks broke down.",
+     "s": [
+      "w-cripps"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What stayed",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Nothing was signed, but two ideas stayed. Britain had said aloud that Indians would decide their own future after the war. And a province might go its own way. Four months later Gandhi asked the British to {#1-quit-india|quit India}.",
+     "s": [
+      "w-cripps",
+      "w-quit"
+     ]
+    }
+   ]
+  }
+ ],
  "facts": {
   "steps": [
    {
@@ -72,7 +139,41 @@
     ]
    }
   ],
-  "numbers": []
+  "numbers": [
+   {
+    "k": "Refugees from Burma who reached India",
+    "v": "at least 500,000",
+    "note": "Tens of thousands died on the way",
+    "s": [
+     "w-famine"
+    ]
+   },
+   {
+    "k": "From the cabinet’s decision to the landing in Delhi",
+    "v": "13 days",
+    "note": "9 to 22 March 1942",
+    "s": [
+     "w-cripps"
+    ]
+   },
+   {
+    "k": "From this offer to independence",
+    "v": "5 years",
+    "note": "March 1942 to August 1947",
+    "s": [
+     "w-cripps",
+     "w-act"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A failing empire offers a promise for later",
+  "right": "The first official door to Pakistan is opened"
+ },
+ "speakers": {
+  "left": "Ram Manohar Lohia and Jayaprakash Narayan, socialists, and P. C. Joshi’s Communist Party. They saw an empire buying time.",
+  "right": "Savarkar and Mookerjee of the Hindu Mahasabha, and later H. V. Seshadri of the RSS. They saw the break-up of India put on paper."
  },
  "agree": [
   {

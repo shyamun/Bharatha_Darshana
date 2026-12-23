@@ -1,10 +1,10 @@
-// A chapter: opening, the events at the Centre, the stories from the states, the short telling, who stands
-// where on the line, the table of positions, background, common ground and sources.
+// A chapter. First the story of these years with its numbers, the events at the Centre and in the states,
+// and the background. Only then the two sides: the short telling, who belongs where, and who wanted what.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { cite, sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
-import { draftNote, duo, eventRow, flipTo, jump, pageTools, para, personCard } from '../parts.js';
+import { agreed, draftNote, duo, eventRow, figures, flipTo, jump, pageTools, para, personCard, sides, storyText } from '../parts.js';
 
 const MARK = {
   yes: '<circle cx="8" cy="8" r="6" fill="currentColor"/>',
@@ -20,19 +20,23 @@ export async function chapter(n) {
   const centre = ch.events.map(find);
   const local = ch.states.map(find);
   const map = await mapFigure(centre.flatMap(([, e]) => e.pins), { caption: t('map.chapter'), whole: true });
+
+  // The pieces are made in reading order, because that is how the sources get their numbers.
+  const lead = ch.lead.map((p) => para(p, 'lead')).join('');
+  const story = storyText(ch.story);
+  const numbers = figures(ch.numbers);
+  const before = ch.before.map((b) => `<li><b>${esc(b.d)}</b><span data-say>${esc(b.t)}${cite(b.s)}</span></li>`).join('');
+  const agree = agreed(ch.agree);
+
+  const telling = (side) => `<p class="by">${t(`by.${side}`)}</p>${ch.telling[side].map((p) => para(p)).join('')}${flipTo(side)}`;
+  const short = duo('', telling('left'), telling('right'), 'short no-mid');
   const cards = (ids) => `<div class="who-cards">${ids.map((id) => personCard(id, people[id])).join('')}</div>`;
   const camp = (...names) => cards(ch.cast.filter((id) => names.includes(people[id].camp)));
-
-  const before = ch.before.map((b) => `<li><b>${esc(b.d)}</b><span data-say>${esc(b.t)}${cite(b.s)}</span></li>`).join('');
-  const who = duo(`<h3>${t('ch.centre')}</h3>${para(ch.who.centre)}${camp('centre')}`,
-    `<h3>${t('ch.left')}</h3>${para(ch.who.left)}${camp('left')}`,
-    `<h3>${t('ch.right')}</h3>${para(ch.who.right)}${camp('right')}`, 'camps');
-  const outside = `<div class="in outside-camps" data-keep><h3>${t('ch.outside')}</h3>${para(ch.who.outside)}${camp('outside', 'british')}</div>
-    <div class="in outside-camps" data-keep><h3>${t('ch.later')}</h3><p>${t('ch.later.text')}</p>${cards(ch.later)}</div>`;
-  const telling = (side) => `<p class="by">${t(`by.${side}`)}</p>${ch.telling[side].map((p) => para(p)).join('')}${flipTo(side)}`;
-
-  const rows = centre.map(([key, e]) => eventRow(key, e)).join('');
-  const stories = local.map(([key, e]) => eventRow(key, e, states[e.state].name)).join('');
+  const who = duo(`<h4>${t('ch.centre')}</h4>${para(ch.who.centre)}${camp('centre')}`,
+    `<h4>${t('ch.left')}</h4>${para(ch.who.left)}${camp('left')}`,
+    `<h4>${t('ch.right')}</h4>${para(ch.who.right)}${camp('right')}`, 'camps');
+  const others = `<div class="in outside-camps" data-keep><h4>${t('ch.outside')}</h4>${para(ch.who.outside)}${camp('outside', 'british')}</div>
+    <div class="in outside-camps" data-keep><h4>${t('ch.later')}</h4><p>${t('ch.later.text')}</p>${cards(ch.later)}</div>`;
 
   let last = '';
   const stands = ch.stands.rows.map((r) => {
@@ -42,7 +46,6 @@ export async function chapter(n) {
   }).join('');
   const used = new Set(ch.stands.rows.flatMap((r) => r.cells.map((c) => c.v)));
   const legend = ['yes', 'no', 'mixed', 'none'].filter((v) => used.has(v)).map((v) => `<span>${mark(v)}${t(`stand.${v}`)}</span>`).join('');
-  const agree = ch.agree.map((a) => `<li data-say>${esc(a.t)}${cite(a.s)}</li>`).join('');
   const next = index.chapters.find((c) => c.n === n + 1);
 
   return {
@@ -51,22 +54,22 @@ export async function chapter(n) {
       <header class="head"><div class="in"><div class="head-text">
         <p class="crumbs"><a href="#home">${t('nav.home')}</a> <span>${t('ch.of', { n, all: index.chapters.length })}</span></p>
         <h1 tabindex="-1">${esc(ch.title)}</h1><p class="years">${esc(ch.years)}</p>
-        ${ch.lead.map((p) => para(p, 'lead')).join('')}
+        ${lead}
         <a class="button" href="#${n}-${ch.events[0]}">${t('ch.start')}${icon('next')}</a>${pageTools(`${t('ch.word')} ${n}: ${ch.title}`)}</div>${map}</div></header>
       ${draftNote()}
-      ${jump([['events', t('ch.events')], ['in-states', t('ch.states')], ['short', t('ch.short')], ['who', t('ch.who')], ['stands', t('ch.stands')], ['before', t('ch.before')], ['agree', t('ch.agree')], ['sources', t('sources.title')]])}
-      <section class="wide" id="events"><div class="in sec-head"><h2>${t('ch.events')}</h2><p class="lede">${t('ch.events.text')}</p></div>${rows}</section>
-      <section class="wide" id="in-states"><div class="in sec-head"><h2>${t('ch.states')}</h2><p class="lede">${t('ch.states.text')} <a href="#states">${t('ch.states.all')}</a></p></div>${stories}</section>
-      <section class="wide" id="short"><div class="in sec-head"><h2>${t('ch.short')}</h2><p class="lede">${t('ch.short.text')}</p></div>
-        ${duo('', telling('left'), telling('right'), 'story no-mid')}</section>
-      <section class="wide" id="who"><div class="in sec-head"><h2>${t('ch.who')}</h2><p class="lede">${t('ch.who.text')}</p></div>${who}${outside}</section>
-      <section class="band" id="stands"><div class="in" data-keep><h2>${t('ch.stands')}</h2><p class="lede">${t('ch.stands.text')}</p>
-        <p class="legend">${legend}</p>
-        <table class="stands"><thead><tr><th scope="col">${t('ch.group')}</th>${ch.stands.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${stands}</tbody></table></div></section>
-      <section class="band" id="before"><div class="in" data-keep><h2>${t('ch.before')}</h2><p class="lede">${t('ch.before.text')}</p><ol class="before">${before}</ol></div></section>
-      <section class="band" id="agree"><div class="in" data-keep><h2>${t('ch.agree')}</h2><ul class="agree">${agree}</ul></div></section>
+      ${jump([['story', t('ev.story')], ['events', t('ch.events')], ['in-states', t('ch.states')], ['before', t('ch.before')], ['agree', t('ch.agree')], ['sides', t('sides.short')], ['sources', t('sources.title')]])}
+      <div class="band flow in"><section class="main story" id="story"><h2>${t('ch.story')}</h2>${story}</section>
+        <section class="rail" id="numbers" data-keep><h2>${t('ev.numbers')}</h2>${numbers}</section></div>
+      <section class="band wash" id="events"><div class="in"><h2>${t('ch.events')}</h2><p class="lede">${t('ch.events.text')}</p><ol class="rows">${centre.map(([key, e]) => eventRow(key, e)).join('')}</ol></div></section>
+      <section class="band" id="in-states"><div class="in"><h2>${t('ch.states')}</h2><p class="lede">${t('ch.states.text')} <a href="#states">${t('ch.states.all')}</a></p><ol class="rows">${local.map(([key, e]) => eventRow(key, e, states[e.state].name)).join('')}</ol></div></section>
+      <section class="band wash" id="before"><div class="in" data-keep><h2>${t('ch.before')}</h2><p class="lede">${t('ch.before.text')}</p><ol class="before">${before}</ol></div></section>
+      <section class="band" id="agree"><div class="in" data-keep><h2>${t('ch.agree')}</h2>${agree}</div></section>
+      ${sides(t('sides.title'), t('ch.sides.text'), `<div id="short">${short}</div>
+        <div class="in sec-head" id="who"><h3>${t('ch.who')}</h3><p class="lede">${t('ch.who.text')}</p></div>${who}${others}
+        <div class="band" id="stands"><div class="in" data-keep><h3>${t('ch.stands')}</h3><p class="lede">${t('ch.stands.text')}</p><p class="legend">${legend}</p>
+          <table class="stands"><thead><tr><th scope="col">${t('ch.group')}</th>${ch.stands.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${stands}</tbody></table></div></div>`)}
       ${sourceList()}
-      <nav class="pager" aria-label="${t('pager.label')}"><div class="in"><a class="next" href="#${n}-${ch.events[0]}"><span>${t('pager.first')}</span><b>${esc(centre[0][1].title)}</b>${icon('next')}</a>
+      <nav class="pager" aria-label="${t('pager.label')}"><div class="in"><a class="next" href="#${n}-${ch.events[0]}">${icon('next')}<span>${t('pager.first')}</span><b>${esc(centre[0][1].title)}</b><small>${esc(centre[0][1].when)}</small></a>
         ${next ? `<p>${t(next.ready ? 'pager.after' : 'pager.soon', { title: next.title, years: next.years })}</p>` : ''}</div></nav>
     </article>`,
   };

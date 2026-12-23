@@ -2,9 +2,9 @@
 // chapter, the full stories, and the national events that touched it.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
-import { cite, sourceList } from '../cite.js';
+import { sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
-import { draftNote, eventRow, jump, pageTools, para, personCard } from '../parts.js';
+import { dayList, draftNote, eventRow, jump, pageTools, para, personCard } from '../parts.js';
 
 const storiesOf = (events, id) => Object.entries(events).filter(([, e]) => e.state === id);
 
@@ -16,7 +16,7 @@ export async function states() {
     const s = all[id];
     const told = storiesOf(events, id);
     return `<li><a href="#state-${id}"><b class="code">${s.code}</b><span class="state-name">${esc(s.name)}</span>
-      <span class="was">${esc(s.was)}</span>${told.map(([, e]) => `<span class="told">${icon('book')}${esc(e.title)}</span>`).join('')}</a></li>`;
+      <span class="was">${esc(s.was)}</span>${told.map(([, e]) => `<span class="told-line">${icon('book')}${esc(e.title)}</span>`).join('')}</a></li>`;
   };
   const groups = regions.map((r) => `<section class="band region" id="region-${r.id}"><div class="in"><h2>${esc(r.name)}</h2><ul class="state-list">${r.states.map(card).join('')}</ul></div></section>`).join('');
   return {
@@ -35,13 +35,13 @@ export async function state(id) {
   const lead = para(page.lead, 'lead');          // first, so that the source numbers follow the reading order
   const ready = index.chapters.filter((c) => c.ready && page.chapters[c.n]);
   const parts = ready.map((c) => {
-    const steps = page.chapters[c.n].map((x) => `<li data-keep><b class="date">${esc(x.d)}</b><span data-say>${esc(x.t)}${cite(x.s)}</span></li>`).join('');
+    const steps = dayList(page.chapters[c.n]);
     const stories = storiesOf(events, id).filter(([, e]) => e.c === c.n).map(([key, e]) => eventRow(key, e)).join('');
     const near = Object.entries(events).filter(([, e]) => e.c === c.n && e.touches?.includes(id))
       .map(([key, e]) => `<li><a href="#${key}"><span class="when">${esc(e.when)}</span><b>${esc(e.title)}</b>${icon('next')}</a></li>`).join('');
     return `<section class="band" id="years-${c.n}"><div class="in"><h2>${esc(c.years)}</h2><p class="lede"><a href="#chapter-${c.n}">${t('ch.word')} ${c.n}: ${esc(c.title)}</a></p>
-      <div class="state-cols${near ? '' : ' one'}"><ol class="steps">${steps}</ol>${near ? `<div class="near"><h3>${t('state.near')}</h3><ul class="links">${near}</ul></div>` : ''}</div></div></section>
-      ${stories ? `<section class="wide state-story"><div class="in sec-head"><h3>${t('state.story')}</h3></div>${stories}</section>` : `<div class="in"><p class="no-story">${t('state.nostory')}</p></div>`}`;
+      ${stories ? `<div class="state-story"><h3>${t('state.story')}</h3><ol class="rows">${stories}</ol></div>` : ''}
+      <div class="flow${near ? '' : ' one'}"><div class="main">${steps}${stories ? '' : `<p class="no-story">${t('state.nostory')}</p>`}</div>${near ? `<div class="rail near"><h3>${t('state.near')}</h3><ul class="links">${near}</ul></div>` : ''}</div></div></section>`;
   }).join('');
   const who = page.people?.length ? `<section class="band" id="people"><div class="in"><h2>${t('state.people')}</h2><div class="who-cards">${page.people.map((p) => personCard(p, people[p])).join('')}</div></div></section>` : '';
   return {

@@ -10,7 +10,7 @@ export async function about() {
   const credits = Object.values(people).filter((p) => p.img).map((p) => `<li><a href="${esc(p.img.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>: ${esc(p.img.credit)}, ${esc(p.img.license)}</li>`).join('');
   return {
     title: t('nav.about'),
-    html: `<section class="band"><div class="in"><h1 tabindex="-1">${t('about.title')}</h1><p class="lead">${t('about.lead')}</p>${pageTools(t('nav.about'))}</div></section>
+    html: `<header class="head"><div class="in one"><div class="head-text"><h1 tabindex="-1">${t('about.title')}</h1><p class="lead">${t('about.lead')}</p>${pageTools(t('nav.about'))}</div></div></header>
       ${draftNote()}<div class="in about">${text}<section id="pictures"><h2>${t('about.pictures')}</h2><p>${t('about.pictures.text')}</p><ul class="credits">${credits}</ul></section></div>`,
   };
 }
