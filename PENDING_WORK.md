@@ -22,7 +22,7 @@ Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten storie
 
 Since version 0.4 every one of these 42 pages, and both chapter pages, open with a story of their own that takes no side. Since version 0.5 newspaper reports of the time stand inside 41 of these stories.
 
-Chapter 3 (1950–1964) is being written. Nine of thirteen events at the Centre are in `content/events/3/`, hidden until the chapter is marked ready. Eight of them are complete, with their story and 27 newspaper reports; the ninth, Tibet in 1959, still needs both. Still missing are four events (the war with China, the first no-confidence motion, the split of the Communist Party, the death of Nehru), the stories from the states, facts for every state, some twenty people pages and the chapter page.
+Chapter 3 (1950–1964) is being written on the branch `chapter-3-part-2`. Ten of thirteen events at the Centre are in `content/events/3/`, each with its story and in all 36 newspaper reports. They stay hidden until the chapter is marked ready. Still missing are three events (the first no-confidence motion, the split of the Communist Party, the death of Nehru), the stories from the states, facts for every state, some twenty people pages and the chapter page.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 

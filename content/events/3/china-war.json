@@ -1,0 +1,641 @@
+{
+ "id": "china-war",
+ "chapter": 3,
+ "n": 10,
+ "when": "October and November 1962",
+ "start": "1962-10-20",
+ "place": "Ladakh and the North-East Frontier",
+ "touches": [
+  "ladakh",
+  "arunachal-pradesh",
+  "assam",
+  "delhi",
+  "rajasthan",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Aksai Chin",
+   "lon": 79.5,
+   "lat": 35.1
+  },
+  {
+   "n": "Rezang La",
+   "lon": 78.85,
+   "lat": 33.42
+  },
+  {
+   "n": "Tawang",
+   "lon": 91.87,
+   "lat": 27.59
+  },
+  {
+   "n": "Bomdila",
+   "lon": 92.42,
+   "lat": 27.26
+  },
+  {
+   "n": "Tezpur",
+   "lon": 92.8,
+   "lat": 26.63
+  },
+  {
+   "n": "Deoli",
+   "lon": 75.38,
+   "lat": 25.76
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "The war with China",
+ "oneLine": "India and China quarrel over a frozen border. In October 1962 China attacks, beats the Indian army within a month, and stops by itself. Nehru’s trust in China is gone, and so is his defence minister. Hundreds of communists sit in jail.",
+ "story": [
+  {
+   "h": "A road through the cold desert",
+   "d": "1957 to 1959",
+   "p": [
+    {
+     "t": "In the far corner of Ladakh lies Aksai Chin, a cold plateau where hardly anyone can live. India counted it as its own. In 1957 it learned that China had built a road through it. {jawaharlal-nehru|Nehru} wrote letters to Peking and hoped for a friendly answer. Then came {#3-tibet-1959|the rising in Tibet}, and shots were fired on the border. In October 1959 ten Indian policemen died at the Kongka Pass. Parliament was furious. The defence minister, {v-k-krishna-menon|V. K. Krishna Menon}, should go, some members said.",
+     "s": [
+      "w-aksai",
+      "w-sinobord",
+      "w-kongka",
+      "p-ls-1959-11-26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The offer",
+   "d": "April 1960",
+   "p": [
+    {
+     "t": "China’s prime minister, Chou En-lai, came to Delhi. China could live with the border that the British had drawn in the east, the McMahon Line. In return India should give up Aksai Chin. Nehru refused. A crowd stood before his house, and he promised it that not an inch would be given to China. From December 1961 Indian soldiers were sent “as far forward as possible”. They set up small posts, some of them behind the Chinese ones.",
+     "s": [
+      "k-mankekar",
+      "w-sinowar",
+      "w-sinobord"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The attack",
+   "d": "20 October 1962",
+   "p": [
+    {
+     "t": "China struck in the east and in Ladakh on the same day. At Dhola two Indian battalions had food for three days, fifty rounds for each man, and summer uniforms. Tawang was lost. The country was shaken, and it stood together. Men offered to join the army, and old quarrels were put off. Krishna Menon had to go. The Communist Party condemned China’s attack, but many of its members, {a-k-gopalan|A. K. Gopalan} among them, were locked up without trial.",
+     "s": [
+      "w-sinowar",
+      "k-mankekar",
+      "n-ew-1962-10-27",
+      "n-ew-1962-11-17",
+      "p-cpi-vol9"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The second blow",
+   "d": "14 to 21 November 1962",
+   "p": [
+    {
+     "t": "On 14 November Parliament vowed to drive the enemy out. On that day the fighting began again. At Rezang La in Ladakh Major Shaitan Singh fell with most of his company. In the east the Chinese came over mountain trails and cut the roads. Se La and Bomdila were lost, and the people of Tezpur had to flee. Nehru wrote twice to President Kennedy and asked for fighter planes. Then China declared that it would stop, and in December its troops went back over the mountains.",
+     "s": [
+      "p-ls-1962-11-14",
+      "w-sinowar",
+      "w-rezang"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The wound",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "China kept Aksai Chin, and no border has been agreed to this day. The army looked into the defeat, but its report is still secret. About 3,000 Indians of Chinese origin, old people and children too, were taken from their homes to a camp at Deoli in Rajasthan. No court had tried them, and the last came out in 1967. In Madras the DMK of {c-n-annadurai|C. N. Annadurai} gave up its call for a country of its own. India began to build a much larger army.",
+     "s": [
+      "w-aksai",
+      "w-sinobord",
+      "w-hbb",
+      "w-deoli",
+      "k-caravan-deoli",
+      "w-dravida",
+      "w-sinowar"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-ew-1959-09-12"
+   ],
+   "from": "Leading article",
+   "h": "India And China",
+   "t": [
+    "Mr Chou En-Lai’s latest communication to the Indian Prime Minister is a disappointing and disturbing document which must compel us to take a more serious view of the border violations. … It is important, therefore, that while India should be quite firm about the statement of its case on the border issue, there should be no wild talk about any alleged Chinese intentions of invading India, or indeed of invading Bhutan or Sikkim."
+   ],
+   "note": {
+    "t": "Three years later Chinese troops came over the mountains.",
+    "s": [
+     "w-sinowar"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-ew-1960-04-30"
+   ],
+   "from": "Leading article",
+   "h": "Mr Chou’s Visit – And After",
+   "t": [
+    "The Nehru-Chou talks on the border question must be counted a great success – for the Chinese. India has gained nothing from them and has made, in fact, at least two serious losses. … Evidently, we were polite to the point of such weakness that we missed to impress the Chinese with what was, from our standpoint, the most vital aspect of the question."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-ew-1962-10-27"
+   ],
+   "from": "Leading article",
+   "h": "Defeat Chinese Aggression",
+   "t": [
+    "The latest phase of the Chinese aggression has shocked the Indian people as nothing else had ever done. And they have reacted in the only manner in which a free people can react in a situation of grave threat to the nation. … The separationist DMK has formally called off all its activities in view of this national crisis."
+   ],
+   "front": 1
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-ew-1962-11-17"
+   ],
+   "from": "In and around Lok Sabha",
+   "h": "Yesterday’s Defence Minister",
+   "t": [
+    "If the Prime Minister had been younger and stronger; if the Chinese had not attacked; if our armies had not suffered large casualties; if, in fact, all these factors had not combined, Krishna Menon would have continued as the Defence Minister. … Today he is a lonely, unwanted man."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-ew-1962-11-24"
+   ],
+   "from": "Capital View, by Romesh Thapar",
+   "h": "Crisis Comes To A Head",
+   "t": [
+    "… we have suffered major military reverses, and these have set in motion forces which are now beginning to agitate and organise for the removal of the Prime Minister who is described as paralysed by his delusions about non-alignment. … At this critical juncture, however, the Peking adventurers have ordered a cease-fire and given notice that they will withdraw unilaterally twenty kilometers … behind lines of ‘actual control’"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1957",
+    "t": "India learns that China has built a road through Aksai Chin, a cold and empty plateau that India counts as part of Ladakh. In 1958 the road is printed on Chinese maps.",
+    "s": [
+     "w-sinobord"
+    ]
+   },
+   {
+    "d": "August to October 1959",
+    "t": "Shots on the border. An Indian soldier dies at Longju in the east, and ten policemen at the Kongka Pass in Ladakh. Nehru lets the public read the letters between Delhi and Peking.",
+    "s": [
+     "w-longju",
+     "w-kongka"
+    ]
+   },
+   {
+    "d": "19 to 25 April 1960",
+    "t": "China’s prime minister, Chou En-lai, comes to Delhi. China could live with the McMahon Line in the east if India gives up Aksai Chin. Nehru says no.",
+    "s": [
+     "w-sinobord",
+     "w-sinowar",
+     "k-mankekar"
+    ]
+   },
+   {
+    "d": "5 December 1961",
+    "t": "The Indian army is ordered to go “as far forward as possible” and to set up new posts, some of them behind the Chinese ones.",
+    "s": [
+     "w-sinowar"
+    ]
+   },
+   {
+    "d": "20 October 1962",
+    "t": "China attacks in the east and in Ladakh at the same time. On 26 October the President proclaims an emergency. On 7 November V. K. Krishna Menon loses his office.",
+    "s": [
+     "w-sinowar",
+     "p-ls-1962-11-08",
+     "n-ew-1962-11-17"
+    ]
+   },
+   {
+    "d": "14 to 21 November 1962",
+    "t": "The fighting starts again. Se La and Bomdila fall, and Tezpur is emptied. Then China declares that it will cease fire, and from 1 December its troops go back.",
+    "s": [
+     "w-sinowar"
+    ]
+   },
+   {
+    "d": "10 December 1962",
+    "t": "Six countries of Asia and Africa meet in Colombo and suggest how talks could begin. No treaty follows. The border has not been agreed to this day.",
+    "s": [
+     "w-sinowar",
+     "w-sinobord"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Indian soldiers killed",
+    "v": "1,383",
+    "note": "Another 1,696 were missing, and 3,968 were taken prisoner",
+    "s": [
+     "w-sinowar"
+    ]
+   },
+   {
+    "k": "Chinese soldiers killed",
+    "v": "722",
+    "note": "China’s own number. India believes that there were many more",
+    "s": [
+     "w-sinowar"
+    ]
+   },
+   {
+    "k": "Indians of Chinese origin in the camp at Deoli",
+    "v": "3,000",
+    "note": "No court had tried them. The last were freed in 1967",
+    "s": [
+     "w-deoli",
+     "k-caravan-deoli"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Defend the land, but keep out of blocs",
+  "right": "We trusted China more than our own strength"
+ },
+ "speakers": {
+  "left": "S. A. Dange and Hiren Mukerjee of the Communist Party, E. M. S. Namboodiripad, A. K. Gopalan, the defence minister V. K. Krishna Menon, and D. Raja of the CPI.",
+  "right": "Atal Bihari Vajpayee and U. M. Trivedi of the Jana Sangh, Minoo Masani, N. G. Ranga and C. Rajagopalachari of the Swatantra Party, old RSS men, and S. Jaishankar of the BJP."
+ },
+ "agree": [
+  {
+   "t": "The land had to be defended. On 14 November 1962 all members of the Lok Sabha stood up, the communists too. They vowed “to drive out the aggressor from the sacred soil of India, however long and hard the struggle may be”.",
+   "s": [
+    "p-ls-1962-11-14"
+   ]
+  },
+  {
+   "t": "The soldiers were brave, but badly equipped. The Swatantra leader Minoo Masani said so while they fought. A few months later the Communist Party, too, spoke of “some serious deficiencies in our national defence”.",
+   "s": [
+    "r-swat-china62",
+    "p-cpi-vol9"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Could a deal have saved the peace?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party",
+      "w": "1960"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1965"
+     }
+    ],
+    "t": "Yes, said the communists. In April 1960 Chou En-lai came to Delhi, and they put their hopes in the talks. “Powerful forces in the country, backed by the reactionary press” had spared no effort to stop the meeting, their leaders wrote. When the talks failed, they asked for more talks. In 1965 E. M. S. Namboodiripad pointed to a weekly that now said it openly. China had once been ready to accept the McMahon Line in the east if it could keep Aksai Chin, and “India had then said ‘No’”. The quarrel “cannot be solved by military means”, he wrote. Each side has to give a little.",
+    "s": [
+     "p-cpi-vol8",
+     "l-ems-rethink"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1959"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1959"
+     }
+    ],
+    "t": "No, said the Right. Kneeling before an aggressor does not still his hunger, it makes it grow, Atal Bihari Vajpayee told the Lok Sabha in November 1959 (our translation). India had given up Tibet for the sake of peace, and now the same army stood at its door. The time for a bargain was long past, said Minoo Masani: “when you sold out Tibet, should you not have asked in return for a guarantee” of India’s own frontiers? In February 1960 the Jana Sangh marched in Delhi against the invitation to Chou. During the visit a crowd stood before Nehru’s house, and he promised not to give an inch.",
+    "s": [
+     "p-ls-1959-11-26",
+     "p-ls-1959-11-25",
+     "k-wire-js60",
+     "k-mankekar"
+    ]
+   }
+  },
+  {
+   "q": "Who left the soldiers unprepared?",
+   "left": {
+    "by": [
+     {
+      "p": "v-k-krishna-menon",
+      "w": "1965"
+     },
+     {
+      "p": "s-a-dange",
+      "w": "1959"
+     },
+     {
+      "n": "The Communist Party",
+      "w": "1963"
+     }
+    ],
+    "t": "Not Krishna Menon alone, said the Left. In 1959 he had wanted twice as many officers, he told the writer D. R. Mankekar, but the generals and Morarji Desai, the finance minister, were against it. Under him the defence factories came to make seven times as much as before. That was just why the Right attacked him, S. A. Dange had said in 1959. Such gentlemen want the country “to be strong only in words”. But “it is only the country which can build heavy industries that can defend itself”. When Menon fell, the Communist Party saw the “forces of Right reaction” at work, and America behind them.",
+    "s": [
+     "k-mankekar",
+     "p-ls-1959-11-25",
+     "p-cpi-vol9"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "minoo-masani",
+      "w": "1962"
+     },
+     {
+      "p": "n-g-ranga",
+      "w": "1962"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1959"
+     }
+    ],
+    "t": "Nehru and Krishna Menon, said the Right. “Our soldiers today at the front lack equipment, they lack woollen clothing, adequate rations”, Minoo Masani told a meeting in Bombay on 31 October 1962. N. G. Ranga told the Lok Sabha that many thousands had died “for want of ordinary, elementary weapons which the Chinese had in plenty”. The warning was three years old. With an enemy knocking at the border it was immoral not to keep a large army, Atal Bihari Vajpayee had said in 1959, and the defence minister was guilty of it (our translation). He should resign. It took a defeat to make Nehru part with him.",
+    "s": [
+     "r-swat-china62",
+     "p-ls-1962-11-08",
+     "p-ls-1959-11-26"
+    ]
+   }
+  },
+  {
+   "q": "Should India have turned to the West?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1962"
+     },
+     {
+      "n": "The Communist Party",
+      "w": "1962"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1965"
+     }
+    ],
+    "t": "No, said the communists. “Non-alignment is something which has not dropped from the skies”, said Hiren Mukerjee. India had learned it in its fight for freedom, and it “cannot be at the mercy of any one camp”. His party had nothing against buying arms from any country “on a commercial basis”, but it wanted no foreign soldiers. For E. M. S. Namboodiripad even that went too far. Imperialist “aid”, he wrote in 1965, would be “the beginning of the end of national sovereignty”. The socialists of Ram Manohar Lohia saw it the other way. India should take arms “at any terms from any country”, they proposed in the Lok Sabha.",
+    "s": [
+     "p-ls-1962-11-08",
+     "p-cpi-vol9",
+     "l-ems-rethink"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-g-ranga",
+      "w": "1962"
+     },
+     {
+      "p": "c-rajagopalachari",
+      "w": "1962"
+     },
+     {
+      "n": "S. Jaishankar, BJP",
+      "w": "2024"
+     }
+    ],
+    "t": "Yes, said the Swatantra Party. Non-alignment “has not served us”, said N. G. Ranga. “The sooner we get rid of it, the better.” “We must stop distrusting the West or being afraid of it”, said C. Rajagopalachari, and he did not mean only for this war. The Jana Sangh went more slowly. Non-alignment was no mistake, it said at the end of 1962, but Nehru had forgotten that it needs a strong army. In April 1963 it, too, asked for “a new alignment” against Peking. S. Jaishankar of the BJP, the foreign minister, spoke in 2024 of the “very ingrained hostility towards the United States” in Nehru’s time.",
+    "s": [
+     "p-ls-1962-11-08",
+     "r-swat-china62",
+     "k-sagar-hn",
+     "k-outl-jai24"
+    ]
+   }
+  },
+  {
+   "q": "Who stood with the country?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1962"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1973"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1965"
+     },
+     {
+      "n": "D. Raja, CPI",
+      "w": "2020"
+     }
+    ],
+    "t": "We did, say the communists. On 2 November 1962 their council called China’s crossing of the border “aggression and violation of our territory” and asked every member to help the defence. “Our behaviour will be the answer”, Hiren Mukerjee told those who doubted it. But about a thousand comrades went to jail, and no court had tried them. A. K. Gopalan was one of them. That they had “favoured China” was “absurd propaganda”, he wrote. That they had welcomed its army “as liberators” was made up, wrote E. M. S. Namboodiripad. “When the war broke out, we were with the country”, D. Raja of the CPI said in 2020.",
+    "s": [
+     "p-cpi-vol9",
+     "p-ls-1962-11-08",
+     "l-akg",
+     "l-ems-rethink",
+     "l-raja20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "U. M. Trivedi, Jana Sangh",
+      "w": "1962"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1962"
+     },
+     {
+      "n": "Old RSS men in Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "We did, says the Right, and it doubts the communists. U. M. Trivedi of the Jana Sangh promised the government “full co-operation”. But love of one’s own country, he said, does not go with “the conception of a foreign land being one’s fatherland”. Minoo Masani called the communists a “fifth column” that would “stab us in the back”. His party wanted theirs banned. Old RSS men remember how they brought fruit to the soldiers’ trains and kheer, a milk pudding, to the bunkers. In January 1963 they marched in the Republic Day parade. Nehru’s government “respected the patriotic spirit of the RSS workers”, one of them said.",
+    "s": [
+     "p-ls-1962-11-08",
+     "r-swat-china62",
+     "r-org-rss63"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "Communist Party, in the Lok Sabha",
+    "when": "8 November 1962",
+    "text": "Non-alignment is an ideal which has gripped us, because it has been implicit in the best aspects of our history.",
+    "s": [
+     "p-ls-1962-11-08"
+    ]
+   },
+   {
+    "who": "The Communist Party",
+    "role": "Resolution of its National Council in Delhi",
+    "when": "2 November 1962",
+    "text": "The National Council of the Communist Party of India never expected a socialist country like China to settle a border dispute with India by force of arms",
+    "s": [
+     "p-cpi-vol9"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "c-rajagopalachari",
+    "who": "C. Rajagopalachari",
+    "role": "Swatantra Party, to the Hindustan Times",
+    "when": "November 1962",
+    "text": "The Prime Minister thinks Mr. Menon is worth his weight in gold, but sometimes in critical times like these, gold has to be buried in the earth.",
+    "s": [
+     "r-swat-china62"
+    ]
+   },
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (our translation from Hindi)",
+    "when": "26 November 1959",
+    "text": "Instead of trusting in our own strength, we put more trust in China’s friendship.",
+    "s": [
+     "p-ls-1959-11-26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why was a comrade punished for wanting to give blood to the soldiers?",
+    "a": "V. S. Achuthanandan sat in jail in Trivandrum with other communists during the war. People called them agents of China. To prove them wrong, he proposed to give blood for the soldiers, and to send them the money saved on prison food. The party’s committee in the jail said no, and one meeting ended in a scuffle. In December 1965 the party moved him down from its central committee. “His move amounted to helping the government which then tried to wreck the communist party”, an old leader, M. M. Lawrence, said in 2009. “Hence, that action was anti-party.” By then Achuthanandan was chief minister of Kerala.",
+    "s": [
+     "k-ie-vs62",
+     "k-mano-vs"
+    ]
+   },
+   {
+    "q": "If socialist countries want peace, why did one attack?",
+    "a": "For years the party had taught that danger comes from America. In May 1959 it called the friendship with China a “bulwark of freedom and world peace”. When the guns spoke, its council had no answer, only surprise. China had “most grossly violated the common understanding in the communist world”, it wrote. But this paragraph was left out of the text that the newspapers received. Even so not everyone agreed. Some leaders opposed the resolution, and two years later they founded a party of their own, the CPI(M).",
+    "s": [
+     "p-cpi-vol8",
+     "p-cpi-vol9",
+     "l-ems-rethink",
+     "w-cpi"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did Nehru really invite the RSS to the parade of 1963?",
+    "a": "RSS writers say so to this day. Its men marched “at the invitation of the Pt Nehru Government”, says Organiser. Nehru told it in another way, one day after the parade. Some Congressmen had come to him, because the RSS was calling men in uniform from other towns. “I cannot stop the RSS from coming in, it is wrong to prevent anything”, he had answered. He thought that they were about 2,000. That year the parade was mostly a march of citizens, for the army was at the border. More than 100,000 people walked in it, a newspaper wrote.",
+    "s": [
+     "r-org-rss63",
+     "k-trib-rss63",
+     "k-caravan-rss63"
+    ]
+   },
+   {
+    "q": "Had the Right warned against non-alignment before the war?",
+    "a": "Hardly. In November 1959 Atal Bihari Vajpayee told the Lok Sabha that no sensible man wanted India to join a bloc or to call in foreign troops. “So there is no question of questioning the non-alignment policy”, Minoo Masani had said the day before. The Swatantra Party changed its mind in 1960. When the war came, its plans ran far ahead of India’s strength. C. Rajagopalachari wanted to strike China’s bases behind the front, and Masani wanted to ask Chiang Kai-shek in Taiwan to attack the mainland.",
+    "s": [
+     "p-ls-1959-11-26",
+     "p-ls-1959-11-25",
+     "r-swat-china62"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru, 8 November 1962",
+   "t": "He asked the Lok Sabha not to hunt for someone to blame. “We are all to blame in a sense.” The arms from the West came “without any strings”, he said, so India could keep its policy of non-alignment, “which we value”. Two weeks before he had said that India had been “living in an artificial atmosphere of our own creation”.",
+   "s": [
+    "p-ls-1962-11-08",
+    "r-rajaji-emerg62",
+    "k-mankekar"
+   ]
+  },
+  {
+   "who": "J. B. Kripalani, 25 November 1959",
+   "t": "The old Gandhian answered those who called every critic a warmonger. “We are not against neutrality; we are against passivity.” He knew of no responsible man “who has talked of war with China”. What he asked was that the Chinese should be stopped, and that the land they had taken should be cleared.",
+   "s": [
+    "p-ls-1959-11-25"
+   ]
+  },
+  {
+   "who": "K. Manoharan of the DMK, 9 November 1962",
+   "t": "His party had asked for a country of its own in the south. Now it offered Nehru “unqualified, unconditional support”. It would lay down its agitation, he told the Lok Sabha, “till the naked Chinese imperialism vacates from Indian territory”.",
+   "s": [
+    "p-ls-1962-11-09",
+    "w-dravida"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why did China attack?",
+   "t": "China said that India had pushed its posts into Chinese land and was stirring up Tibet. The American scholar John Garver finds that Peking judged India’s moves on the border mostly right, and India’s plans in Tibet mostly wrong. Many in India answer that China’s road through Aksai Chin came first, in secret. D. R. Mankekar thinks that Peking made up its mind to humble India after the talks of 1960. Mao is said to have hoped that one good blow would bring thirty years of peace.",
+   "s": [
+    "w-sinowar",
+    "w-sinobord",
+    "k-mankekar"
+   ]
+  },
+  {
+   "q": "What is in the secret report?",
+   "t": "After the war two officers, T. B. Henderson Brooks and P. S. Bhagat, looked into the defeat for the army. Their report is still locked away. Governments of the Congress and of the BJP have both refused to open it. In 2014 the journalist Neville Maxwell put a part of it on the internet. It is hard on the army’s top command, whose orders it calls unsound. What the politicians had told the generals, the two officers were not allowed to ask.",
+   "s": [
+    "w-hbb"
+   ]
+  }
+ ],
+ "people": [
+  "jawaharlal-nehru",
+  "v-k-krishna-menon",
+  "s-a-dange",
+  "hiren-mukerjee",
+  "e-m-s-namboodiripad",
+  "a-k-gopalan",
+  "c-rajagopalachari",
+  "minoo-masani",
+  "n-g-ranga",
+  "atal-bihari-vajpayee",
+  "j-b-kripalani",
+  "c-n-annadurai"
+ ]
+}
