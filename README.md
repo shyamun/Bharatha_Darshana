@@ -8,7 +8,9 @@
 
 ![The home page on a laptop: the story of each chapter with its numbers](docs/pictures/laptop.webp)
 
-![An event on a laptop: first the story and its numbers, further down the Left and the Right on the same questions](docs/pictures/event.webp)
+![An event on a laptop opens with its story and its numbers](docs/pictures/event.webp)
+
+![Further down on the same page: the switch, and what the Left and the Right say](docs/pictures/sides.webp)
 
 ![The phone layout: the home page, the story of an event in the dark theme, and the part where the two sides speak](docs/pictures/phone.webp)
 
