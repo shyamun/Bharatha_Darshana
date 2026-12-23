@@ -1,0 +1,371 @@
+{
+ "id": "two-weeklies",
+ "chapter": 3,
+ "n": 1,
+ "when": "March 1950 – June 1951",
+ "start": "1950-03-01",
+ "place": "Delhi, Madras and Bombay",
+ "touches": [
+  "delhi",
+  "tamil-nadu",
+  "maharashtra",
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.85,
+   "lat": 18.95
+  },
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  }
+ ],
+ "title": "Two weeklies against the government",
+ "oneLine": "A paper close to the communists and a paper close to the RSS are gagged within two days, go to the Supreme Court, and win. A year later Nehru changes the Constitution.",
+ "headline": {
+  "left": "They banned the truth about Salem jail",
+  "right": "One man’s temper rewrote the Constitution"
+ },
+ "speakers": {
+  "left": "Romesh Thapar, editor of the weekly Cross Roads, the socialist Jayaprakash Narayan and Hiren Mukerjee, communist member of Parliament. Later: Sitaram Yechury.",
+  "right": "K. R. Malkani, editor of the weekly Organiser, Syama Prasad Mookerjee and the lawyer N. C. Chatterjee. Later: Arun Jaitley and Narendra Modi."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "1 March 1950",
+    "t": "Madras bans the Bombay weekly Cross Roads. It has written about the police firing on communist prisoners in Salem jail, which killed 22.",
+    "s": [
+     "k-burra"
+    ]
+   },
+   {
+    "d": "2 March 1950",
+    "t": "Delhi orders Organiser, the weekly close to the RSS, to show a censor everything it wants to print about Pakistan and about relations between communities.",
+    "s": [
+     "k-burra"
+    ]
+   },
+   {
+    "d": "26 May 1950",
+    "t": "By five votes to one the Supreme Court strikes down both orders. The Constitution lets a government limit speech to protect the state itself, it says, but not merely to keep public order.",
+    "s": [
+     "k-chandrachud",
+     "w-first-am"
+    ]
+   },
+   {
+    "d": "Early 1951",
+    "t": "More laws fall. The High Court in Patna strikes down the law that ends the great estates in Bihar. The Supreme Court strikes down the rule by which Madras shares out college seats among communities.",
+    "s": [
+     "k-first75",
+     "w-champakam"
+    ]
+   },
+   {
+    "d": "May 1951",
+    "t": "Nehru brings a bill to change the Constitution on all three points: speech, land, and help for backward classes.",
+    "s": [
+     "w-first-am",
+     "k-lhi-first"
+    ]
+   },
+   {
+    "d": "18 June 1951",
+    "t": "The First Amendment is law. A government may now limit speech for public order, for good relations with other states, and to stop calls to crime. The limits must be reasonable.",
+    "s": [
+     "k-chandrachud",
+     "w-first-am"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Judges who sided with the two papers",
+    "v": "5 of 6",
+    "note": "Justice Fazl Ali disagreed in both cases",
+    "s": [
+     "k-chandrachud"
+    ]
+   },
+   {
+    "k": "Months until the Constitution was changed",
+    "v": "17",
+    "note": "From 26 January 1950 to 18 June 1951",
+    "s": [
+     "k-chandrachud"
+    ]
+   },
+   {
+    "k": "Land laws put out of the courts’ reach",
+    "v": "13",
+    "note": "In a new list at the end of the Constitution",
+    "s": [
+     "k-first75"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "The two weeklies agreed on nothing else, but on this they used nearly the same words: a government must not decide what a paper may print.",
+   "s": [
+    "k-burra"
+   ]
+  },
+  {
+   "t": "Nehru should not have cut into free speech before the people had elected a Parliament. Jayaprakash and Mookerjee both said so.",
+   "s": [
+    "k-lhi-first",
+    "r-modi-24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who may stop a newspaper?",
+   "left": {
+    "by": [
+     {
+      "p": "romesh-thapar",
+      "w": "1950"
+     }
+    ],
+    "t": "Nobody, said Romesh Thapar, and least of all the people it writes about. Cross Roads had told how the police of Madras shot 22 prisoners dead in Salem jail. The answer was a ban. To the paper that proved only that the leaders of Congress feared the truth. Thapar knew the game. In 1949 Morarji Desai had asked him for an apology in Bombay. He gave none and was banned. “They Shall Not Gag Us” was the title of his next editorial. Now he asked his readers for rupees for a “Fighting Fund” and went to the Supreme Court. He saw a choice “between People’s Democracy and Congress fascism”.",
+    "s": [
+     "k-burra"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "k-r-malkani",
+      "w": "1950"
+     }
+    ],
+    "t": "Not the government, said K. R. Malkani, the young editor of Organiser. His weekly printed cries for help from the Hindus of East Bengal and called Delhi’s policy idiotic. Now a censor had to see such lines first. “Facts are sacred,” the paper answered. Whoever does not want ugly facts in print should stop them from happening. “Surely the Government does not hope to extinguish a volcano by squatting the more tightly” on it. One page came out empty but for the censor’s order. When the court had ruled, Malkani spoke of a “Magna Carta” for the whole press, and thanked his “Bombay contemporary” too.",
+    "s": [
+     "k-burra",
+     "r-org-soldier"
+    ]
+   }
+  },
+  {
+   "q": "Why did Nehru change the Constitution?",
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1951"
+     }
+    ],
+    "t": "To gag his critics, said the socialists. The government spoke of danger. Jayaprakash Narayan looked for it. “Except those in power, no one else in the country seems to be aware of any threat to the security of the state,” he said, “and yet these crippling amendments are sought to be made in the name of this danger.” The first election was a few months away. This Parliament had never been chosen by ordinary voters. And what came back to life were press laws that the British had made against the freedom movement. New land laws were wanted by almost everybody. Why did free speech have to pay for them?",
+    "s": [
+     "k-lhi-first",
+     "k-burra-seminar"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1951"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "To silence one man above all, this side says. Syama Prasad Mookerjee spoke of an undivided India and against the pact with Pakistan. In the House he led the resistance himself. “The much-hated emergency laws will become good laws,” he warned. He asked Nehru to think of the day after him: “But supposing some other party comes into authority? What is the precedent you are laying down?” In 2024 Narendra Modi told the Lok Sabha that Nehru had got “through the back door” what he could not get in the Constituent Assembly, although Rajendra Prasad, Kripalani and Jayaprakash had told him to stop. “That was a sin.”",
+    "s": [
+     "p-ambedkar15",
+     "k-lhi-first",
+     "r-jaitley18",
+     "r-modi-24"
+    ]
+   }
+  },
+  {
+   "q": "Who comes first, the owner or the tiller?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1955"
+     }
+    ],
+    "t": "The tiller, said the communists. In 1951 thirteen land laws were put out of the reach of the courts, and in 1955 Nehru went further. Hiren Mukerjee welcomed it. The Constitution had been “hammered out after the transfer of power”, as part of a compromise. It could be changed. N. C. Chatterjee had just defended property in the name of the common man. Mukerjee answered with the Bible: “the voice was the voice of Jacob but the hands were the hands of Esau.” This was “the last-ditch fight of big money”. What angered his party was that landlords were paid at all: four hundred crores.",
+    "s": [
+     "p-ls-1955-03-14",
+     "k-first75",
+     "p-cpi-vol7"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-c-chatterjee",
+      "w": "1955"
+     }
+    ],
+    "t": "The Constitution comes first, said N. C. Chatterjee of the Hindu Mahasabha, the lawyer who had won the Organiser case. In 1955 he spoke against letting every state take property and set the price itself. It was a “paradox”, he said, that a republic in its fifth year was at its fourth amendment, and this one would “destroy the sanctity of private property”. Basic rights had been lifted out of politics, so that “no power on earth can at all tamper with those rights”. He reminded the House of the two weeklies. The judges who now protected owners had also saved the press. Weaken them, and who protects you?",
+    "s": [
+     "p-ls-1955-03-14",
+     "k-burra"
+    ]
+   }
+  },
+  {
+   "q": "Who threatens free speech today?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2023"
+     }
+    ],
+    "t": "Those in power now, said Sitaram Yechury. In October 2023 the police of Delhi searched the homes of journalists who worked for the website NewsClick, and came to his own door too. “This is an attack on press freedom and the fundamental right to freedom of expression,” he said. He named others that had been raided before: Newslaundry, The Wire, the BBC. In 1951 Mookerjee had asked what would happen if another party inherited Nehru’s tools. The question has changed sides, two historians note. Today his old opponents put it to a government that honours him as its founder.",
+    "s": [
+     "l-yech-press",
+     "k-lhi-first"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Arun Jaitley, BJP",
+      "w": "2018"
+     }
+    ],
+    "t": "The law is upside down, wrote Arun Jaitley, then a minister in Delhi. Nehru’s intolerance of one critic had left India with a rule that the Constitution did not have at first: nothing that might harm “friendly relations with foreign states”. A mere speech for a united India could be made a crime. Limits that protect the unity of the country he found “understandable”. Yet “we have applied a different yardstick to those who want to dismember India”, he wrote, with an eye on the “Tukde Tukde” quarrel at Jawaharlal Nehru University. The patriot is muzzled, he meant, and the wrecker goes free.",
+    "s": [
+     "r-jaitley18"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "romesh-thapar",
+    "who": "Romesh Thapar",
+    "role": "Editor of Cross Roads",
+    "when": "December 1949",
+    "text": "At a time when the Congress-capitalist alliance is attempting to stifle all democratic and free opinion, the struggle for the freedom of the Press assumes a new and immediate urgency.",
+    "s": [
+     "k-burra"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "k-r-malkani",
+    "who": "K. R. Malkani",
+    "role": "Editor of Organiser",
+    "when": "June 1950",
+    "text": "Democracy lives, so long as press lives to inform, instruct, and organise public opinion. If free press goes democracy too goes even as the day passes with the setting of the sun.",
+    "s": [
+     "k-burra"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did the Left stand up for Organiser?",
+    "a": "Neither weekly mentioned the other’s case until both were won. The one who then said thank you was Malkani, not Thapar.",
+    "s": [
+     "k-burra"
+    ]
+   },
+   {
+    "q": "And when the Left governs?",
+    "a": "In November 2020 the government of Pinarayi Vijayan in Kerala made it a crime, with up to three years in jail, to post things that defame. Within days of protest it gave the law up. It went against the party’s ideals, said Yechury.",
+    "s": [
+     "k-118a"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Were those only facts?",
+    "a": "Organiser asked, as a question, if a train had come in with nobody in it but blood and broken bangles. The same issue called followers of the League “wolves in sheep-skin” who must be shown the way out. Delhi had been declared “dangerously disturbed”.",
+    "s": [
+     "k-burra",
+     "k-chandrachud"
+    ]
+   },
+   {
+    "q": "Has the BJP taken the muzzle off?",
+    "a": "No. Jaitley believed that the rule on friendly states might not survive a challenge in court. The governments he sat in left it where it was.",
+    "s": [
+     "r-jaitley18",
+     "w-first-am"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "B. R. Ambedkar, law minister, May 1951",
+   "t": "As the courts read it, he told the House, any person would be “free to preach murder”, and Parliament could make no law against it. He complained that judges and lawyers made “a matter of fun” of the state’s duties to the poor.",
+   "s": [
+    "p-ambedkar15"
+   ]
+  },
+  {
+   "who": "J. B. Kripalani, Congress president in 1947",
+   "t": "Breaking bad laws had been the whole of our struggle, he said. With words like “incitement to an offence”, even satyagraha could be forbidden.",
+   "s": [
+    "k-burra-seminar"
+   ]
+  },
+  {
+   "who": "C. Rajagopalachari, home minister",
+   "t": "Whoever breaks a law for his conscience must take the penalty, he answered. You do not learn to ride on a wooden horse: “It must be a real horse; it must kick and throw out.”",
+   "s": [
+    "k-burra-seminar"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it all about Mookerjee?",
+   "t": "Jaitley puts Nehru’s quarrel with him in the centre. The lawyer Abhinav Chandrachud names three reasons: the two judgments, the speeches against the pact with Pakistan, and a judge in Patna who had written that the Constitution protects even a call to murder.",
+   "s": [
+    "r-jaitley18",
+    "k-chandrachud"
+   ]
+  },
+  {
+   "q": "Was Cross Roads a party paper?",
+   "t": "Not officially. The party’s own paper was banned, and the weekly stood very close to it. Romesh Thapar and his wife Raj were never members, she wrote later.",
+   "s": [
+    "k-burra"
+   ]
+  }
+ ],
+ "people": [
+  "romesh-thapar",
+  "k-r-malkani",
+  "jayaprakash-narayan",
+  "syama-prasad-mookerjee",
+  "n-c-chatterjee",
+  "hiren-mukerjee",
+  "jawaharlal-nehru",
+  "b-r-ambedkar",
+  "j-b-kripalani",
+  "c-rajagopalachari",
+  "sitaram-yechury",
+  "narendra-modi"
+ ]
+}
