@@ -1,0 +1,445 @@
+{
+ "id": "land-for-the-tiller",
+ "chapter": 3,
+ "n": 6,
+ "when": "1950 – 1959",
+ "start": "1951-04-18",
+ "place": "Villages across India",
+ "touches": [
+  "telangana",
+  "uttar-pradesh",
+  "bihar",
+  "rajasthan",
+  "maharashtra",
+  "karnataka",
+  "kerala",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Pochampally",
+   "lon": 78.82,
+   "lat": 17.35
+  },
+  {
+   "n": "Gaya",
+   "lon": 85.0,
+   "lat": 24.8
+  },
+  {
+   "n": "Nagpur",
+   "lon": 79.09,
+   "lat": 21.15
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Land for the tiller",
+ "oneLine": "The old landlords lose their rents. A disciple of Gandhi walks from village to village and asks the rich for land. Then Nehru wants farmers to plough together, and his own party will not follow him.",
+ "headline": {
+  "left": "Reformed out of their fields",
+  "right": "No super-landlord in Delhi"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad and T. Nagi Reddy, communists, and Jayaprakash Narayan, the socialist who joined Vinoba.",
+  "right": "Deendayal Upadhyaya of the Jana Sangh, M. S. Golwalkar of the RSS, Minoo Masani and C. Rajagopalachari."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "1950–1952",
+    "t": "State after state ends the zamindars and jagirdars, who collected rent between the farmer and the government. The first amendment of 1951 keeps these laws out of the courts. The old owners are paid for what they lose.",
+    "s": [
+     "w-landreform",
+     "w-first-am",
+     "l-ems-peas3"
+    ]
+   },
+   {
+    "d": "18 April 1951",
+    "t": "In Pochampally, Telangana, where communists had fought the landlords, forty Dalit families ask Vinoba Bhave for land. Vinoba puts the question to the village. Ramachandra Reddy offers 100 acres. So Vinoba walks on and asks everywhere.",
+    "s": [
+     "w-bhoodan",
+     "k-cholkar"
+    ]
+   },
+   {
+    "d": "1952",
+    "t": "Rajasthan ends its jagirs. Six of the eight Jana Sangh members of the assembly walk out of the party rather than vote for the law.",
+    "s": [
+     "k-rawal",
+     "r-gupta-shekh"
+    ]
+   },
+   {
+    "d": "April 1954",
+    "t": "At Bodh Gaya Jayaprakash Narayan gives his life to Vinoba’s movement. By then 28 lakh acres have been promised and 56,000 handed out.",
+    "s": [
+     "k-cholkar",
+     "l-jp-ssd"
+    ]
+   },
+   {
+    "d": "September 1957",
+    "t": "The President, Nehru and nearly all the country’s top leaders meet Vinoba at Yelwal in Karnataka. They praise his new idea: villages that own all their land together.",
+    "s": [
+     "k-cholkar"
+    ]
+   },
+   {
+    "d": "January 1959",
+    "t": "The Congress meets at Nagpur. It wants a limit on how much land a family may own. And it names its goal: fields pooled “for joint cultivation”.",
+    "s": [
+     "p-ls-1959-02-16",
+     "p-ls-1959-03-28"
+    ]
+   },
+   {
+    "d": "February–March 1959",
+    "t": "Minoo Masani warns the Lok Sabha of “civil war and bloodshed”. Nehru answers that nobody will be forced. On 28 March the House votes for joint farms, but only where people set them up “voluntarily”. No law ever follows.",
+    "s": [
+     "p-ls-1959-02-16",
+     "p-ls-1959-02-19",
+     "p-ls-1959-03-28",
+     "r-masani-raju"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "To be paid to old landlords",
+    "v": "₹414 crore",
+    "note": "In seven states, by a count of 1953",
+    "s": [
+     "l-ems-peas3"
+    ]
+   },
+   {
+    "k": "Land promised to Vinoba by 1962",
+    "v": "41.6 lakh acres",
+    "note": "11.2 lakh of them handed out by then",
+    "s": [
+     "k-cholkar"
+    ]
+   },
+   {
+    "k": "Land of the biggest farmers",
+    "v": "34.4%",
+    "note": "Held by 4.5% of all cultivators, Parliament heard in 1959",
+    "s": [
+     "p-ls-1959-03-28"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "The rent collectors had to go. Communists, socialists, Nehru’s government and Deendayal Upadhyaya of the Jana Sangh all said so.",
+   "s": [
+    "l-ems-peas",
+    "w-landreform",
+    "r-ddu-sarma"
+   ]
+  },
+  {
+   "t": "Farmers cannot be ordered to work together. Masani said it, Nehru promised it, and T. Nagi Reddy told the House that it needs “enthusiasm” and “even self-interest”.",
+   "s": [
+    "p-ls-1959-02-16",
+    "p-ls-1959-02-19",
+    "p-ls-1959-03-28"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the landlords really lose their land?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1954"
+     },
+     {
+      "n": "The Communist Party",
+      "w": "1954"
+     }
+    ],
+    "t": "Not the best of it, said the communists. The law took away their right to collect rent. But they were paid hundreds of crores for that, and they could keep the fields they called their own farm. So they threw out the people who had ploughed those fields, often before the law came into force. “Tens of thousands of peasants are thus driven out of their lands,” wrote E. M. S. Namboodiripad in 1954, “precisely because of those very measures of land reform”. His party did admit one gain. The landlord’s grip on water, forest and grazing land had been broken, and the village could breathe a little.",
+    "s": [
+     "l-ems-peas",
+     "l-ems-peas3",
+     "p-cpi-vol7"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1953"
+     },
+     {
+      "n": "Bhairon Singh Shekhawat, Jana Sangh",
+      "w": "1952"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "They did, and rightly, said Deendayal Upadhyaya. Some claimed that the RSS wanted to protect landlords. Would “the millions of the country’s youth” work day and night, he asked, “in order to preserve a handful of Zamindars?” In 1953 he held that the old owners were owed no payment, only help to start again. In Rajasthan his party lost six of its eight members in the assembly over this. Bhairon Singh Shekhawat, a Rajput, stayed and voted for the law. M. S. Golwalkar of the RSS was less pleased. He later counted the end of the landlords among the steps by which India was “following the Chinese line”.",
+    "s": [
+     "r-ddu-sarma",
+     "r-gupta-shekh",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Can land be given out of love?",
+   "left": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1957"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1954"
+     }
+    ],
+    "t": "The Left split over this. Jayaprakash Narayan, the socialist, went to Gaya in Bihar and was given nearly seven thousand acres in a week, most of it by small farmers. He saw in it “the germ of total agrarian revolution”, without the hatred that force leaves behind, and he gave up party politics for it. E. M. S. Namboodiripad saw a trick of those in power. The poor were being told that they “should not ask for land legislation” but wait for gifts. His party called the faith in such gifts “a fetter to slow down the process of mass awakening”. The landless needed a law, and their own strength.",
+    "s": [
+     "l-jp-ssd",
+     "l-ems-peas",
+     "p-cpi-vol7"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Beware of the slogan inside the gift, wrote M. S. Golwalkar. Some hoped that Vinoba would take the wind out of the communists’ sails. “On the contrary,” he wrote. The movement repeats their cry of land to the tiller, and some of its people even warn the rich that communists will come if they do not give. The masses may then say: “We would rather prefer the blunt Communists. They are at least honest and bold.” What the poor miss most, he thought, is respect. A rickshaw puller who earns more than a clerk is called “fellow”, and the clerk “Babuji”. Only a shared faith can heal that.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "Should farmers plough together?",
+   "left": {
+    "by": [
+     {
+      "n": "T. Nagi Reddy, Communist Party",
+      "w": "1959"
+     }
+    ],
+    "t": "Yes, but share out the land first, T. Nagi Reddy told the Lok Sabha. His Communist Party believed “in larger farms and mechanisation of production”. Why then did it want land given to the poor? Because only “this measure of social justice” could wake up a village and make people willing to work side by side. As things stood, most cooperative societies were run “by landlords, by money-lenders in the village and traders”. Pool the fields under such men and nothing good would come of it. And who suddenly praised the small farm? The very people “who believe in monopoly control of the largest industrial enterprises”.",
+    "s": [
+     "p-ls-1959-03-28"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Minoo Masani, independent member",
+      "w": "1959"
+     },
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1959"
+     }
+    ],
+    "t": "Never, said Minoo Masani. A farmer who pools his land is left with “a scrap of paper” that says he once owned it. Poland and Yugoslavia had tried it and given the land back. Whoever thinks that peasants will “become landless serfs again” for a super-landlord in Delhi, he told the House, “is living in a fool’s paradise”. Force would bring civil war. Deendayal Upadhyaya called the plan undesirable and unnecessary. It had failed in Russia, he said, which was “importing wheat from America”. N. G. Ranga left the Congress over it. Before the year was out he, Masani and C. Rajagopalachari had a party of their own, Swatantra.",
+    "s": [
+     "p-ls-1959-02-16",
+     "r-ddu-sarma",
+     "r-masani-raju",
+     "w-ranga"
+    ]
+   }
+  },
+  {
+   "q": "How much land is enough for one family?",
+   "left": {
+    "by": [
+     {
+      "n": "T. Nagi Reddy, Communist Party",
+      "w": "1959"
+     },
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1950s"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1959"
+     }
+    ],
+    "t": "There must be a limit, said the whole Left. The zamindars were gone, but fewer than five in a hundred cultivators still held more than a third of the land, T. Nagi Reddy told Parliament in 1959, while two thirds of them shared less than 15 per cent. Ram Manohar Lohia wanted no farming family to own more than thirty acres. In Kerala the ministry of E. M. S. Namboodiripad passed a limit into law in June 1959. The Congress there, he wrote, asked that landlords first be given time to sell, “thus defeating the very purpose”. Seven weeks later Delhi dismissed his ministry.",
+    "s": [
+     "p-ls-1959-03-28",
+     "k-jaff-silent",
+     "l-ems-28"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "c-rajagopalachari",
+      "w": "1959"
+     }
+    ],
+    "t": "That is not for a government to say, answered C. Rajagopalachari. “Where in the wide world except in India are statesmen employed in curbing incentive, or putting a ceiling on the ownership of land,” he asked after the Nagpur session. England had none, nor Denmark, nor Germany. Some owners only complained about what would be done with their fields afterwards. That was like a robbed woman arguing that her jewels should not be melted down. The wrong lies in the robbery. “It is easy to raise votes on hatred,” he wrote, “but that is not good government nor the way to raise prosperity”.",
+    "s": [
+     "r-rajaji-satyam"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "T. Nagi Reddy",
+    "role": "Communist member of Parliament from Anantapur",
+    "when": "28 March 1959",
+    "text": "Unless we create a kind of enthusiasm, a kind of enthusiastic atmosphere in the villages through this measure of social justice, there is no possibility of creating co-operation for further progress.",
+    "s": [
+     "p-ls-1959-03-28"
+    ]
+   },
+   {
+    "p": "jayaprakash-narayan",
+    "who": "Jayaprakash Narayan",
+    "role": "Socialist leader who joined Vinoba",
+    "when": "1957",
+    "text": "In the beautiful revolution of gramdan, ownership was not abolished by force of any kind, but freely surrendered to the community.",
+    "s": [
+     "l-jp-ssd"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "minoo-masani",
+    "who": "Minoo Masani",
+    "role": "Independent member of Parliament from Ranchi",
+    "when": "16 February 1959",
+    "text": "If it is made, it can only be by threats, by coercion, and I do not hesitate to say that if a serious attempt is made, it will unfortunately lead to civil war and bloodshed and the death of thousands of people in this country.",
+    "s": [
+     "p-ls-1959-02-16"
+    ]
+   },
+   {
+    "p": "m-s-golwalkar",
+    "who": "M. S. Golwalkar",
+    "role": "Head of the RSS",
+    "when": "1966",
+    "text": "In fact, to work merely with a view to counteracting Communism is always dangerous.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "You wanted land for the tiller. Why did communist countries take it from him again?",
+    "a": "T. Nagi Reddy believed that history moves towards big farms, by consent. But China’s communes of 1958, pushed through by the party, are widely blamed for a famine in which millions died. Reports of it came out only later.",
+    "s": [
+     "p-ls-1959-03-28",
+     "w-chinafamine"
+    ]
+   },
+   {
+    "q": "You mocked Vinoba. How much land did you hand out yourselves?",
+    "a": "In 1959, almost none: Kerala’s law came weeks before the ministry fell. Later the Left’s record grew. In West Bengal, from 1978 on, Left governments wrote down the rights of about fifteen lakh sharecroppers.",
+    "s": [
+     "l-ems-28",
+     "w-barga"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If you stood with the tiller, why was your party full of landlords?",
+    "a": "In Rajasthan it was, and most of them left over the law of 1952. Deendayal Upadhyaya said openly that parties “have tried to drag in former rulers, nawabs and Jagirdars” to win votes. He wanted ability to count, not birth.",
+    "s": [
+     "r-gupta-shekh",
+     "r-ddu-sarma"
+    ]
+   },
+   {
+    "q": "You warned of civil war. Did anyone ever lose a field to a joint farm?",
+    "a": "No. Nehru had ruled out force from the start, and the plan was never carried out. Masani’s side takes that as proof that the warning worked: most of the Congress did not want it either.",
+    "s": [
+     "p-ls-1959-02-19",
+     "r-masani-raju"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru, 19 February 1959",
+   "t": "“I shall go from field to field and peasant to peasant begging them to agree to it.” If they did not agree, he said, he could not do it. A month later he called a joint Hindu family a cooperative too: “make the whole village into a family”.",
+   "s": [
+    "p-ls-1959-02-19",
+    "p-ls-1959-03-28"
+   ]
+  },
+  {
+   "who": "Vinoba Bhave, about 1953",
+   "t": "Asked why he did not press for a law, Vinoba answered: “Is it because of legislation that mothers suckle their children?” He wanted to build a power “different from the authority of the State”.",
+   "s": [
+    "l-ems-peas"
+   ]
+  },
+  {
+   "who": "Charan Singh, 1959",
+   "t": "The Congress minister who had ended the landlords of Uttar Pradesh fought Nehru’s plan inside the party. A farmer works hard because “he is his own master”. In a pool “he will become one of the many”. Twenty years later Charan Singh was prime minister.",
+   "s": [
+    "k-jaff-silent",
+    "w-charan"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much land really changed hands?",
+   "t": "Vinoba’s people count about 25 lakh acres given out to this day, of the more than 41 lakh promised. The laws that limit how much a family may own have moved about 50 lakh acres. Owners kept much more by writing it in the names of children and relatives. Nobody knows how much.",
+   "s": [
+    "k-cholkar",
+    "p-cpi-vol7",
+    "w-landreform"
+   ]
+  },
+  {
+   "q": "Would joint farms have grown more food?",
+   "t": "Both sides read out harvests in Parliament. Masani said that every country that tried had failed. Nehru named some 1,300 such societies in India, a few of them successful. The experiment was never made on a scale that could settle it.",
+   "s": [
+    "p-ls-1959-02-16",
+    "p-ls-1959-02-19"
+   ]
+  }
+ ],
+ "people": [
+  "vinoba-bhave",
+  "e-m-s-namboodiripad",
+  "jayaprakash-narayan",
+  "ram-manohar-lohia",
+  "deendayal-upadhyaya",
+  "m-s-golwalkar",
+  "minoo-masani",
+  "c-rajagopalachari",
+  "n-g-ranga",
+  "charan-singh",
+  "jawaharlal-nehru"
+ ]
+}

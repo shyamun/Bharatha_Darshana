@@ -1,0 +1,452 @@
+{
+ "id": "ambedkar-buddha",
+ "chapter": 3,
+ "n": 8,
+ "when": "14 October 1956",
+ "start": "1956-10-14",
+ "place": "Nagpur, Maharashtra",
+ "touches": [
+  "maharashtra",
+  "delhi",
+  "uttar-pradesh",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Nagpur",
+   "lon": 79.09,
+   "lat": 21.15
+  },
+  {
+   "n": "Chandrapur",
+   "lon": 79.3,
+   "lat": 19.96
+  },
+  {
+   "n": "Yeola",
+   "lon": 74.49,
+   "lat": 20.04
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Ambedkar becomes a Buddhist",
+ "oneLine": "The man who drafted the Constitution gives up the religion he was born in, and hundreds of thousands go with him. The Right says he never really left. The Left says: read his vows.",
+ "headline": {
+  "left": "Read his vows",
+  "right": "The leap fell short"
+ },
+ "speakers": {
+  "left": "Renu Chakravartty and E. M. S. Namboodiripad, communists, Ram Manohar Lohia, the scholar Anand Teltumbde, and the CPI(M).",
+  "right": "V. D. Savarkar and V. G. Deshpande of the Hindu Mahasabha, and M. S. Golwalkar, Dattopant Thengadi and Balasaheb Deoras of the RSS."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "13 October 1935",
+    "t": "At Yeola, in today’s Maharashtra, B. R. Ambedkar declares that he was born a Hindu but will not die one. He thinks about Islam, Christianity and the Sikh faith. In the end he chooses the Buddha.",
+    "s": [
+     "k-dh-conv",
+     "k-telt-islam"
+    ]
+   },
+   {
+    "d": "14 October 1956",
+    "t": "In Nagpur the Burmese monk Chandramani gives the vows of a Buddhist to Ambedkar and his wife. Then Ambedkar gives them to a crowd of about 365,000 and adds twenty-two vows of his own.",
+    "s": [
+     "w-deeksha",
+     "w-dalitbud",
+     "w-vows"
+    ]
+   },
+   {
+    "d": "16 October 1956",
+    "t": "At Chandrapur about 300,000 more people follow him.",
+    "s": [
+     "w-dalitbud"
+    ]
+   },
+   {
+    "d": "November 1956",
+    "t": "About two weeks before his death he speaks in Kathmandu, Nepal, on the Buddha and Karl Marx.",
+    "s": [
+     "k-leaflet-bkm",
+     "p-amb-bkm"
+    ]
+   },
+   {
+    "d": "6 December 1956",
+    "t": "Ambedkar dies in Delhi, 53 days after Nagpur. The Lok Sabha closes for the day in his honour.",
+    "s": [
+     "p-ls-1956-12-06"
+    ]
+   },
+   {
+    "d": "3 October 1957",
+    "t": "His followers start the Republican Party of India, which he had planned.",
+    "s": [
+     "w-rpi"
+    ]
+   },
+   {
+    "d": "1990",
+    "t": "Dalits who became Buddhists are counted among the Scheduled Castes again, with the same reserved seats and jobs.",
+    "s": [
+     "w-dalitbud"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "New Buddhists at Nagpur",
+    "v": "about 365,000",
+    "note": "Estimates run from 300,000 to nearly half a million",
+    "s": [
+     "w-dalitbud",
+     "p-anna-conv"
+    ]
+   },
+   {
+    "k": "From his conversion to his death",
+    "v": "53 days",
+    "note": "14 October to 6 December 1956",
+    "s": [
+     "w-dalitbud",
+     "p-ls-1956-12-06"
+    ]
+   },
+   {
+    "k": "Growth in the number of Buddhists",
+    "v": "1,697%",
+    "note": "From the census of 1951 to that of 1961",
+    "s": [
+     "w-dalitbud"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "His anger had a cause. The communist Renu Chakravartty spoke of “our oppressive social system”. On the same day V. G. Deshpande of the Hindu Mahasabha spoke of the sins of caste Hindus.",
+   "s": [
+    "p-ls-1956-12-06"
+   ]
+  },
+  {
+   "t": "He was a maker of the Constitution. Chakravartty, Deshpande and Nehru all said so in the Lok Sabha on the day he died.",
+   "s": [
+    "p-ls-1956-12-06"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who drove Ambedkar out?",
+   "left": {
+    "by": [
+     {
+      "p": "renu-chakravartty",
+      "w": "1956"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1979"
+     },
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1957"
+     }
+    ],
+    "t": "The whole order of caste, said the communists. On the day he died Renu Chakravartty told the Lok Sabha that he had made people see “the disabilities suffered by a section of our people owing to our oppressive social system”. E. M. S. Namboodiripad, himself born a Brahmin, wrote in 1979 that caste is “the very citadel” of India’s old culture. Until it is broken there can be no secular democracy, “not to speak of socialism”. The socialist Ram Manohar Lohia mourned “a man of integrity, courage and independence”. He found him bitter too, but wrote that he could understand “the agony of the last 5000 years”.",
+    "s": [
+     "p-ls-1956-12-06",
+     "l-ems-caste",
+     "k-yy-seminar"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "V. G. Deshpande, Hindu Mahasabha",
+      "w": "1956"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "about 1970"
+     },
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1956"
+     }
+    ],
+    "t": "We did, said a voice from the Hindu Mahasabha. V. G. Deshpande spoke in Hindi on that same day. Ambedkar, he said, was a great leader of Hindu society. He had struck it hard, but only because caste Hindus had sinned against his people. M. S. Golwalkar of the RSS later blamed a false belief. People took untouchability for religion, and even holy men “mistook the custom for Dharma”. V. D. Savarkar was harsher. He had worked against untouchability himself, yet he wrote that Ambedkar was “burning with Hindu hatred”. The step showed “immature wisdom and pure misdirection”.",
+    "s": [
+     "p-ls-1956-12-06",
+     "r-golwalkar",
+     "k-jaff-amb"
+    ]
+   }
+  },
+  {
+   "q": "Did he really leave the Hindu fold?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M) Polit Bureau",
+      "w": "2001"
+     }
+    ],
+    "t": "Yes, says the Left, and he locked the door behind him. The vows he wrote for Nagpur leave no doubt: “I renounce Hinduism”. To call the Buddha a form of Vishnu is “sheer madness and false propaganda”. In November 2001 the police forbade a big rally in Delhi, because many Dalits were to become Buddhists there. The CPI(M) protested: “Conversion to any religion voluntarily is a right given to citizens in the Constitution.” The minorities commission did not even seem to count Buddhists as a minority, it said. And for the government of that day “only conversions by the Vishwa Hindu Parishad are valid”.",
+    "s": [
+     "w-vows",
+     "r-swa-ambsav",
+     "l-cpim-conv01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1956"
+     },
+     {
+      "p": "balasaheb-deoras",
+      "w": "1974"
+     },
+     {
+      "n": "Sameer Prashanth Rao, Swarajya",
+      "w": "2026"
+     }
+    ],
+    "t": "No, wrote V. D. Savarkar two weeks after Nagpur. For him every faith born in India was part of one Hindu family. Buddhism was “a non-Vedic sect within the circle of Hinduism”. “Your transgressive leap has fallen into the boundaries of Hinduism, doctor.” So Ambedkar, too, “will have to die as a Hindu”. Balasaheb Deoras of the RSS made the same point from the law in 1974. The Hindu Code, which Ambedkar himself had shaped, “was applicable to Sanatanis, Lingayats, Arya Samajists, Jains, Sikhs and Buddhists”. Not everyone on the Right agrees today. A writer in Swarajya calls the new faith “a rival political project”, made to replace Hinduism.",
+    "s": [
+     "k-jaff-amb",
+     "r-deoras",
+     "r-swa-ambsav"
+    ]
+   }
+  },
+  {
+   "q": "Buddha or Marx?",
+   "left": {
+    "by": [
+     {
+      "n": "Anand Teltumbde, scholar",
+      "w": "2012"
+     }
+    ],
+    "t": "He stood closer to Marx than people think, says the scholar Anand Teltumbde. Two weeks before his death Ambedkar set the two teachers side by side. He kept four of Marx’s ideas as “a residue of fire, small but still very important”. One was that private property “brings power to one class and sorrow to another”. He even welcomed the Russian Revolution “because it aims to produce equality”. So he chose the Buddha, writes Teltumbde, as a road that agreed with Marxism, “minus the violence and dictatorship”. Teltumbde blames the communists for the long quarrel: “the folly of embracing Marx and jettisoning Ambedkar still persists”.",
+    "s": [
+     "l-telt-red",
+     "p-amb-bkm"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "dattopant-thengadi",
+      "w": "1956"
+     },
+     {
+      "n": "Organiser",
+      "w": "2023"
+     }
+    ],
+    "t": "The Buddha against Marx, says the RSS. Its organiser Dattopant Thengadi knew Ambedkar and later wrote down a talk from the days before Nagpur. People who wake up angry become “fodder for communism”, Ambedkar told him. “I have to give a direction to the society before I die”. And then: “between Scheduled Castes and Communism, Ambedkar is the barrier”. For the upper castes, he said, that barrier was Golwalkar. The weekly Organiser recalls that he once called India’s communists “mostly a bunch of Brahmin boys”. And his essay on Marx ends with the words: “Communism can give one but not all.” It promises equality, but not liberty or fraternity.",
+    "s": [
+     "r-thengadi",
+     "r-org-beware",
+     "p-amb-bkm"
+    ]
+   }
+  },
+  {
+   "q": "What ends untouchability?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M) convention on Dalits",
+      "w": "2006"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1979"
+     },
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1955"
+     }
+    ],
+    "t": "Land, wages and struggle, says the Left. A new faith alone will not do it. The CPI(M)’s convention on Dalits in 2006 honoured Ambedkar and other reformers. But their movement, it said, “did not address the crucial issue of radical land reforms”. More than eight in ten Scheduled Caste homes had no land. E. M. S. Namboodiripad had written that the fight for socialism “cannot be separated from the struggle against caste society”. Ram Manohar Lohia wanted those at the bottom to lead everybody. He had asked Ambedkar to become “a leader not alone of the scheduled castes, but also of the Indian people”.",
+    "s": [
+     "l-cpim-dalits",
+     "l-ems-caste",
+     "k-yy-seminar"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1956"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "about 1970"
+     },
+     {
+      "p": "balasaheb-deoras",
+      "w": "1974"
+     }
+    ],
+    "t": "A change of heart inside one Hindu family, says the RSS. Savarkar had warned the new Buddhists: back in their huts they would find “that merely by becoming Buddhists, their untouchability has not ended”. Golwalkar was proud of a meeting at Udupi in 1969. There the heads of many Hindu orders told all Hindus to keep “the spirit of unity and equality”. He called it a victory “of the true spirit of Dharma over a garbled custom”. Force, he said, would only do harm. Balasaheb Deoras, who led the RSS after him, went further in 1974. Untouchability must be “thrown out lock, stock and barrel”.",
+    "s": [
+     "k-jaff-amb",
+     "r-golwalkar",
+     "r-deoras"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "renu-chakravartty",
+    "who": "Renu Chakravartty",
+    "role": "Communist member for Basirhat, West Bengal",
+    "when": "6 December 1956",
+    "text": "Personally I feel that, although we have passed the Hindu Code Bill in parts, the principles which Dr Ambedkar had embodied in his original draft were wiser in many aspects.",
+    "s": [
+     "p-ls-1956-12-06"
+    ]
+   },
+   {
+    "p": "ram-manohar-lohia",
+    "who": "Ram Manohar Lohia",
+    "role": "Socialist leader, in a letter",
+    "when": "1 July 1957",
+    "text": "Dr Ambedkar was to me, a great man in Indian politics, and apart from Gandhiji, as great as the greatest of caste Hindus.",
+    "s": [
+     "k-yy-seminar"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "V. G. Deshpande",
+    "role": "Hindu Mahasabha, member for Guna (spoken in Hindi, our translation)",
+    "when": "6 December 1956",
+    "text": "Caste Hindus have committed many sins against the caste in which Dr Ambedkar was born. … This too, I believe, is the fruit of our sins.",
+    "s": [
+     "p-ls-1956-12-06"
+    ]
+   },
+   {
+    "p": "balasaheb-deoras",
+    "who": "Balasaheb Deoras",
+    "role": "Head of the RSS, in Pune",
+    "when": "8 May 1974",
+    "text": "If untouchability is not wrong, then nothing in the world is wrong!",
+    "s": [
+     "r-deoras"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why did the communists call him a tool of empire?",
+    "a": "In March 1952 the Central Committee wrote that the Scheduled Castes had been misled by “their pro-imperialist and opportunist leader, Dr. Ambedkar”. It said that he had backed the British until 1947 and put American aid above friendship with China. Four years later hundreds of thousands followed him, not the party. Teltumbde says the communists saw his movement “as dividing their proletariat”, and never asked why caste already divided it.",
+    "s": [
+     "p-cpi-vol7",
+     "l-telt-red"
+    ]
+   },
+   {
+    "q": "Why did the first Dalit reach the top of the CPI(M) only in 2022?",
+    "a": "The party was founded in 1964. Ram Chandra Dome, a doctor and seven times a member of Parliament, joined its Polit Bureau fifty-eight years later. He called it “a natural process of electing leaders”, since hundreds of Dalits had worked in the party before him. Namboodiripad’s own history of the freedom struggle calls the uplift of the Harijans a “mundane issue” that led people away from the great goal.",
+    "s": [
+     "k-dome22",
+     "l-ems"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Was untouchability “literally dead” in 1956?",
+    "a": "Savarkar wrote so in the same article: “today untouchability is literally dead in most of India”. One year before, Parliament had to make it a crime by law. In 1989 it had to pass a much harder law, against killings and attacks. Golwalkar himself told of a village in Rajasthan where a Dalit youth was “beaten to death because he grew moustaches”.",
+    "s": [
+     "k-jaff-amb",
+     "w-atroc",
+     "r-golwalkar"
+    ]
+   },
+   {
+    "q": "Does the BJP accept the twenty-two vows?",
+    "a": "In March 2025 Narendra Modi wrote in the visitors’ book at Nagpur that one can feel Ambedkar’s “principles of social harmony, equality and justice” there. But in October 2022 a Delhi minister, Rajendra Pal Gautam, joined a crowd that repeated the vows, and the BJP asked for his resignation. Its MP Manoj Tiwari saw an attempt to spread hatred. Gautam replied that the same vows stand written at the Nagpur memorial, which BJP leaders visit. He resigned all the same.",
+    "s": [
+     "r-modi-deeksha",
+     "k-gautam22"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "B. R. Ambedkar, 15 October 1956",
+   "t": "The day after, he spoke for about two hours. “I am happy; I am ecstatic! I have left hell”. He asked people to come with open eyes: “I do not want any blind followers.” Food alone is not enough, he said. A buffalo needs fodder, but a man also has a mind, and “both have to be cared for”.",
+   "s": [
+    "p-amb-conv"
+   ]
+  },
+  {
+   "who": "C. N. Annadurai, 21 October 1956",
+   "t": "The founder of the DMK was one of the few party leaders who cheered. On one day and in one place, he wrote, “over three hundred thousand men, women and children abandoned one religion for another”. It must have sent “a shiver down the spine of the protectors of the Hindu religion”.",
+   "s": [
+    "p-anna-conv"
+   ]
+  },
+  {
+   "who": "Jawaharlal Nehru, 6 December 1956",
+   "t": "In the Lok Sabha the Prime Minister called him “a symbol of the revolt against all the oppressive features of Hindu society”. He had sometimes used words that hurt people. “But, let us forget that.” The main thing was that “he rebelled against something against which all ought to rebel”.",
+   "s": [
+    "p-ls-1956-12-06"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people became Buddhists that day?",
+   "t": "The number given most often is 365,000. Annadurai wrote of three hundred thousand in the same month. Others say nearly half a million. All of them are estimates of a crowd. What came after is clear from the census: in 1961 India had almost eighteen times as many Buddhists as in 1951.",
+   "s": [
+    "w-dalitbud",
+    "p-anna-conv"
+   ]
+  },
+  {
+   "q": "Did Ambedkar call himself the barrier against communism?",
+   "t": "We know the sentence only from Dattopant Thengadi, who printed it later in a book of his own. We found it in none of Ambedkar’s writings that we read. His essay on Marx does show that he rejected force and one-party rule. It also shows that he shared some of Marx’s aims.",
+   "s": [
+    "r-thengadi",
+    "p-amb-bkm"
+   ]
+  }
+ ],
+ "people": [
+  "b-r-ambedkar",
+  "jawaharlal-nehru",
+  "vinayak-damodar-savarkar",
+  "m-s-golwalkar",
+  "ram-manohar-lohia",
+  "e-m-s-namboodiripad",
+  "renu-chakravartty",
+  "dattopant-thengadi",
+  "balasaheb-deoras",
+  "c-n-annadurai",
+  "narendra-modi"
+ ]
+}

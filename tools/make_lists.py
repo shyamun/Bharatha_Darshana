@@ -7,7 +7,7 @@ content/list.json   a short line for every chapter, event, state story and perso
                     show them without loading every file, and knows where each person appears.
 offline-files.js    every file the reader needs, for offline reading (used by sw.js). Its version is
                     made from the files themselves, so readers get the new copy as soon as anything
-                    changes.
+                    changes. Drafts of a chapter that is not ready yet are left out.
 
 Run it before each commit, after changing any text, picture or code.
 """
@@ -76,8 +76,10 @@ def build_list():
 
 def main():
     (CONTENT / "list.json").write_text(build_list(), encoding="utf-8")
+    drafts = [x for c in read("index.json")["chapters"] if not c["ready"] for x in (f"content/events/{c['n']}/", f"content/chapters/{c['n']}.json")]
     files = [p for p in sorted(ROOT.rglob("*")) if p.is_file() and p.suffix in KEEP and p.name not in SKIP
-             and p.relative_to(ROOT).parts[0] in {"assets", "content", "data", "index.html", "manifest.webmanifest"}]
+             and p.relative_to(ROOT).parts[0] in {"assets", "content", "data", "index.html", "manifest.webmanifest"}
+             and not p.relative_to(ROOT).as_posix().startswith(tuple(drafts))]
     digest = hashlib.sha256()
     for p in files:
         digest.update(p.relative_to(ROOT).as_posix().encode() + p.read_bytes())

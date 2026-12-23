@@ -329,10 +329,25 @@ def check_chapter(meta):
               f"   {r['cl']:3}/{r['cr']:<3}   {r['hl']:3}/{r['hr']:<3}")
 
 
+def cited(data):
+    """Every source id anywhere in a file."""
+    if isinstance(data, list):
+        return [i for x in data for i in cited(x)]
+    if isinstance(data, dict):
+        return [i for k, x in data.items() for i in (x if k == "s" and isinstance(x, list) else cited(x))]
+    return []
+
+
 for meta in index.get("chapters", []):
     check_text(f"index.chapter {meta.get('n')}", meta.get("title"))
     if meta.get("ready"):
         check_chapter(meta)
+        continue
+    drafts = sorted((CONTENT / "events" / str(meta.get("n"))).glob("*.json"))      # not shown to readers yet
+    for path in drafts:
+        check_sources(f"draft {path.stem}", cited(load(path)))
+    if drafts:
+        print(f"\nChapter {meta['n']}: {meta['title']}, {len(drafts)} events in draft, not checked and not shown yet")
 
 listed = [sid for r in places.get("regions", []) for sid in r["states"]]
 if sorted(listed) != sorted(states):

@@ -1,0 +1,407 @@
+{
+ "id": "mookerjee-kashmir",
+ "chapter": 3,
+ "n": 3,
+ "when": "June 1952 – August 1953",
+ "start": "1952-06-26",
+ "place": "Jammu, Srinagar and Delhi",
+ "touches": [
+  "jammu-and-kashmir",
+  "ladakh",
+  "delhi",
+  "punjab",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Jammu",
+   "lon": 74.86,
+   "lat": 32.73
+  },
+  {
+   "n": "The bridge at Madhopur",
+   "lon": 75.6,
+   "lat": 32.37
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "A prisoner in Kashmir",
+ "oneLine": "The founder of the Jana Sangh walks into Kashmir without a permit and dies there as a prisoner. Seven weeks later the man whose government held him is locked up himself.",
+ "care": "This page speaks of a death in custody that no court or commission has ever examined. What each side says about it is a belief, not a finding.",
+ "headline": {
+  "left": "He played with fire, and still he should not have been in jail",
+  "right": "He gave his life so that Kashmir stayed"
+ },
+ "speakers": {
+  "left": "Hiren Mukerjee and P. T. Punnoose, communist members of Parliament. Later: Prakash Karat of the CPI(M).",
+  "right": "Syama Prasad Mookerjee, the lawyer N. C. Chatterjee and Balraj Madhok of the Jana Sangh. Later: Atal Bihari Vajpayee and Amit Shah."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "June 1952",
+    "t": "The assembly of Jammu and Kashmir decides to end the rule of the maharajas for good. The state has a flag of its own beside India’s. In Delhi Parliament argues about both.",
+    "s": [
+     "p-ls-1952-06-26",
+     "w-370"
+    ]
+   },
+   {
+    "d": "July 1952",
+    "t": "Nehru and Sheikh Abdullah agree in Delhi: Kashmir belongs to India, chooses its own head of state and keeps its flag and special rights.",
+    "s": [
+     "p-ls-1952-08-07",
+     "w-370"
+    ]
+   },
+   {
+    "d": "November 1952",
+    "t": "In Jammu the Praja Parishad breaks the law on purpose, for “one constitution, one flag and one premier”. The jails fill up. In December the Jana Sangh decides to join in.",
+    "s": [
+     "w-praja",
+     "r-madhok-spm"
+    ]
+   },
+   {
+    "d": "11 May 1953",
+    "t": "Mookerjee crosses the bridge at Madhopur without a permit. The police of the state arrest him on the other side and take him to a cottage near Srinagar.",
+    "s": [
+     "r-madhok-spm",
+     "w-mookerjee"
+    ]
+   },
+   {
+    "d": "23 June 1953",
+    "t": "He dies in a hospital in Srinagar, aged 51, after a heart attack. He has been held for 43 days without trial. In Calcutta huge crowds walk behind his body.",
+    "s": [
+     "w-mookerjee",
+     "r-roy-spm",
+     "p-ls-1953-09-18"
+    ]
+   },
+   {
+    "d": "8–9 August 1953",
+    "t": "Karan Singh, the head of state, dismisses Sheikh Abdullah, who is arrested in the night. Bakshi Ghulam Mohammad takes his place.",
+    "s": [
+     "w-abdullah",
+     "k-tribune-1953"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Days Mookerjee was held",
+    "v": "43",
+    "note": "From 11 May to 23 June 1953, without trial",
+    "s": [
+     "w-mookerjee"
+    ]
+   },
+   {
+    "k": "People jailed in the protests",
+    "v": "about 10,000",
+    "note": "In Jammu, Punjab and Delhi, by one estimate",
+    "s": [
+     "w-praja"
+    ]
+   },
+   {
+    "k": "Years until the case against Abdullah was dropped",
+    "v": "nearly 11",
+    "note": "From August 1953 to April 1964",
+    "s": [
+     "w-abdullah"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Nobody should be locked up without trial. The communist Hiren Mukerjee said it of Mookerjee as clearly as N. C. Chatterjee did.",
+   "s": [
+    "p-ls-1953-09-18"
+   ]
+  },
+  {
+   "t": "Both sides were glad when Sheikh Abdullah was arrested, each for its own reason.",
+   "s": [
+    "k-tribune-1953"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "One flag or two?",
+   "left": {
+    "by": [
+     {
+      "n": "P. T. Punnoose, communist",
+      "w": "1952"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1952"
+     }
+    ],
+    "t": "Let Kashmir have its own, said P. T. Punnoose, a communist from Kerala. Mysore had one, and so had Travancore, he told a surprised House. “But these are flags of the royal families.” Kashmir’s “is a flag chosen by the people”. What a people wants was to him “thousand times more precious” than any rule in a constitution. Hiren Mukerjee went further. Kashmir “is now showing the way to the rest of India”: it had sent its king away and given land to the poor without paying the lords. Should Delhi break its word now and “push the people of Kashmir into the arms of the religious fanatics”?",
+    "s": [
+     "p-ls-1952-06-26",
+     "p-ls-1952-08-07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1952"
+     },
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "One, said Syama Prasad Mookerjee. “It is not a question of parity. It is a question of using one flag for the whole of India”. Some 497 other princely states had taken the whole Constitution, and Sheikh Abdullah had sat in the Assembly that wrote it. “If it is good enough for all of them, why should it not be good enough for him in Kashmir?” And a second head of government: “How can you have two Prime Ministers”? He would accept the plan for a time, he offered, if Abdullah bowed to the Parliament in Delhi. No mere slogan, Amit Shah told the same House in 2023.",
+    "s": [
+     "r-madhok-spm",
+     "p-ls-1952-08-07",
+     "r-shah-23"
+    ]
+   }
+  },
+  {
+   "q": "Why did Mookerjee go to Jammu?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1953"
+     }
+    ],
+    "t": "To light a fire all over India, said Hiren Mukerjee. In front of him lay the movement’s nine demands. In them “there is not a single reference to the living conditions of the people of Kashmir”, he told the House, nor to the land reform. What they did ask was that all of India’s Constitution should apply at once. But then the old lords would have to be paid, and the peasants might lose their new fields. He saw “wolves in sheep’s clothing” who would be out of work if people stopped hating each other. The movement was “basically reactionary”, and every patriot had a duty to oppose it.",
+    "s": [
+     "p-ls-1953-03-25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "syama-prasad-mookerjee",
+      "w": "1953"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "To make peace, and to see for himself. In Jammu people were fighting “for their legitimate rights, and everyone in authority refuses to talk to them”, he told the House in March 1953. Four, five, six times he had asked for talks. “I will have nothing to do with evil,” the Prime Minister called out. So he went. The permit was there to stop “foreigners and particularly Pakistani agents”, he told reporters on the way, not a member of Parliament. Balraj Madhok, who rode with him, remembered his telegram to Abdullah. He hoped for a “peaceful settlement”. His visit, came the answer, was “inopportune”.",
+    "s": [
+     "p-ls-1953-03-25",
+     "r-madhok-spm"
+    ]
+   }
+  },
+  {
+   "q": "How did Mookerjee die?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1953"
+     }
+    ],
+    "t": "As the victim of a state that jails people without trial, said Hiren Mukerjee, though he had fought the man’s ideas harder than anyone on the government’s benches. The patient had told his doctors of old heart trouble. They knew better. No one had “the simple courtesy” to ask B. C. Roy in Calcutta, who had treated him for years. The medical side must have “a thorough investigation”. He did not say that the doctors had meant it. And he reminded the House of others: prisoners shot in Salem and Calcutta, for whom nobody had held a debate. This death must not be “exploited for communal reactionary purposes”.",
+    "s": [
+     "p-ls-1953-09-18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-c-chatterjee",
+      "w": "1953"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2004"
+     }
+    ],
+    "t": "Far from his family, “behind the prison bars”, said N. C. Chatterjee, and only a public inquiry could tell why. India’s own officials had let him cross the bridge, and beyond it no Supreme Court could free him. A note in Mookerjee’s hand called this a “conspiracy”. He was given a drug that he had said he could not bear. A hearing was just over, and his lawyer expected him free the next day. His mother begged Nehru for an inquiry; he saw no mystery. Organiser wrote that he was “medically murdered”. Atal Bihari Vajpayee, once his companion, spoke in 2004 of a “Nehru conspiracy”.",
+    "s": [
+     "p-ls-1953-09-18",
+     "r-roy-spm",
+     "r-org-spm53",
+     "w-mookerjee"
+    ]
+   }
+  },
+  {
+   "q": "Who brought down Sheikh Abdullah?",
+   "left": {
+    "by": [
+     {
+      "n": "The Communist Party",
+      "w": "1953"
+     },
+     {
+      "n": "Prakash Karat, CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "Abdullah himself, and America, said the communists in 1953. After a visit by the American politician Adlai Stevenson he “fell in line with American intrigues and came out for an independent Kashmir”. They stood behind Bakshi. In the House Hiren Mukerjee told Delhi to hold the new man to his promises to the poor, and to send the UN’s observers home. The CPI(M) of today tells it differently. “From 1953 onwards”, wrote Prakash Karat in 2019, one government after another in Delhi “took steps to erode the autonomy” that Kashmir had been promised. The long jailing of Abdullah made people bitter, and elections were faked.",
+    "s": [
+     "k-tribune-1953",
+     "p-ls-1953-09-17",
+     "l-karat-19",
+     "l-cpim-kash10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-c-chatterjee",
+      "w": "1953"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1963"
+     }
+    ],
+    "t": "His own ambition, wrote Balraj Madhok, who had taught in Srinagar. First the communists gave him the idea of an independent Kashmir. Then he leaned on the West, above all on America, “to achieve the same end”. The revolt of Jammu and “Dr. Mookerji’s martyrdom” made him desperate, and before he could act he was dismissed. “This is the first right step in the right direction,” said N. C. Chatterjee, now president of the Hindu Mahasabha. For years this side had been called communal for its warnings about Abdullah. Now Nehru’s own men arrested him. The communists, Madhok noted, celebrated as if it were their victory.",
+    "s": [
+     "r-madhok-kashmir",
+     "k-tribune-1953"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "Communist member of Parliament, on his dead opponent",
+    "when": "September 1953",
+    "text": "I had my fundamental differences. Personally, we have been friends. … But that is no reason for me to keep quiet today.",
+    "s": [
+     "p-ls-1953-09-18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "syama-prasad-mookerjee",
+    "who": "Syama Prasad Mookerjee",
+    "role": "President of the Jana Sangh",
+    "when": "June 1952",
+    "text": "Is Kashmir going to be a republic within a republic? Are we thinking of another sovereign parliament within the four corners of India barring this sovereign parliament?",
+    "s": [
+     "p-ls-1952-06-26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Wrong for Mookerjee, right for Abdullah?",
+    "a": "Hiren Mukerjee condemned jail without trial in September 1953. A month before, his party had cheered when Abdullah was arrested. He, too, sat without a verdict, for most of eleven years.",
+    "s": [
+     "p-ls-1953-09-18",
+     "k-tribune-1953",
+     "w-abdullah"
+    ]
+   },
+   {
+    "q": "Had Jammu nothing to complain of?",
+    "a": "The party spoke of “extreme reaction”. But Abdullah’s party had taken every seat in Jammu without a contest, and thousands went to jail. Later the CPI(M) itself asked for self-rule for Jammu and Ladakh within the state.",
+    "s": [
+     "p-cpi-vol7",
+     "w-praja",
+     "l-cpim-kash10"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Had he not agreed to it himself?",
+    "a": "Mookerjee sat in the cabinet that took Kashmir to the United Nations, and he was still there when the Assembly passed the special article in October 1949. That he had been a party to the first, he said, was “an obvious fact”.",
+    "s": [
+     "p-ls-1952-08-07",
+     "w-370"
+    ]
+   },
+   {
+    "q": "Did the movement bring Kashmir closer?",
+    "a": "It frightened the valley. Maulana Masuodi of Abdullah’s party named it as one source of the leader’s despair. The man who had kept Kashmir from Pakistan in 1947 ended in an Indian jail.",
+    "s": [
+     "p-ls-1953-09-17"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru, March 1953",
+   "t": "“I am not going to hold on by force of arms against the wish of Kashmir,” he told the House. If the movement in Jammu won, “it means a black night for India”.",
+   "s": [
+    "p-ls-1953-03-25"
+   ]
+  },
+  {
+   "who": "Sheikh Abdullah, in his memoirs",
+   "t": "“From the start, I was not in favour of detaining him in Srinagar.” His home minister Bakshi had his own reasons, he writes, “plus the nod from Delhi”. He says he asked for an inquiry, and no one listened.",
+   "s": [
+    "k-abdullah"
+   ]
+  },
+  {
+   "who": "Ram Manohar Lohia, August 1953",
+   "t": "He asked only if Hindus and Muslims were becoming one nation. An independent Kashmir would be a “breeding ground and clearing house of international intrigues”.",
+   "s": [
+    "k-tribune-1953"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it murder?",
+   "t": "Officially it was a heart attack. Friends pointed to the wrong drug, the late doctors and the papers that were held back. No inquiry was ever held. In 2021 the High Court in Calcutta refused one: after so long, neither records nor witnesses might be left.",
+   "s": [
+    "w-mookerjee",
+    "r-roy-spm",
+    "k-bb-spm21"
+   ]
+  },
+  {
+   "q": "Did Abdullah want to leave India?",
+   "t": "His opponents were sure of it. He denied it. Nehru told his chief of intelligence that there was no other way than to remove him, Abdullah writes. The charge of plotting with Pakistan was dropped in 1964.",
+   "s": [
+    "k-tribune-1953",
+    "k-abdullah",
+    "w-abdullah"
+   ]
+  }
+ ],
+ "people": [
+  "syama-prasad-mookerjee",
+  "hiren-mukerjee",
+  "n-c-chatterjee",
+  "sheikh-abdullah",
+  "jawaharlal-nehru",
+  "bakshi-ghulam-mohammad",
+  "balraj-madhok",
+  "prem-nath-dogra",
+  "atal-bihari-vajpayee",
+  "ram-manohar-lohia",
+  "amit-shah"
+ ]
+}
