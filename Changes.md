@@ -19,7 +19,11 @@
 - Tamil Nadu's page has the ban on the Communist Party and the shooting in Salem jail.
 
 **Checks on 23 December 2026**
-- CHECKS
+- Content checker: no errors. The two sides are at most 7% apart in length on every page of both chapters.
+- 609 checks in a real browser, at laptop and phone size: all passed.
+- 600 of 602 source addresses opened. The servers of the other two, an archive of Parliament and the Wilson Center, did not answer that day.
+- The quotations of Chapter 2 were compared with the books and pages that they come from.
+- Not done: review by a historian, and a test on a real Android phone.
 
 ## 0.2: Names behind every answer, and the states (22 December 2026)
 
