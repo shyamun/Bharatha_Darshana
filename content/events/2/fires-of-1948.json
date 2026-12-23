@@ -1,0 +1,359 @@
+{
+ "id": "fires-of-1948",
+ "chapter": 2,
+ "n": 7,
+ "when": "February 1948",
+ "start": "1948-01-31",
+ "place": "Satara, Sangli, Kolhapur, Pune",
+ "state": "maharashtra",
+ "touches": [
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Pune",
+   "lon": 73.86,
+   "lat": 18.52
+  },
+  {
+   "n": "Satara",
+   "lon": 74.0,
+   "lat": 17.68
+  },
+  {
+   "n": "Sangli",
+   "lon": 74.57,
+   "lat": 16.85
+  },
+  {
+   "n": "Kolhapur",
+   "lon": 74.24,
+   "lat": 16.7
+  }
+ ],
+ "title": "The burning houses",
+ "oneLine": "The man who shot Gandhi was a Brahmin from Pune. In the days that follow, crowds go from village to village in western Maharashtra and set fire to the houses of Brahmins who had nothing to do with it.",
+ "care": "This page is about killing and arson against people because of their caste.",
+ "headline": {
+  "left": "An old anger found a spark",
+  "right": "A whole caste was punished"
+ },
+ "speakers": {
+  "left": "Keshavrao Jedhe and Shankarrao More, who founded the Peasants and Workers Party in 1948, and B. T. Ranadive’s Communist Party. For today: the writer Anand Teltumbde.",
+  "right": "Dhananjay Keer, the biographer of Savarkar. For today: Suyash on the website OpIndia and Ajay Date, who wrote a book about the fires."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "31 January 1948",
+    "t": "In Bombay some 500 men storm Savarkar’s house. Police come in time. The crowd then stones his brother Narayanrao, who is badly hurt.",
+    "s": [
+     "r-keer"
+    ]
+   },
+   {
+    "d": "1 February 1948",
+    "t": "In Satara a crowd politely asks a family to step outside, then burns the house and breaks up the printing press next door.",
+    "s": [
+     "p-kolhatkar"
+    ]
+   },
+   {
+    "d": "First weeks of February 1948",
+    "t": "Fires in Satara, Sangli, Kolhapur, Belgaum and Nagpur. Hundreds are arrested.",
+    "s": [
+     "w-mh-brahmin",
+     "w-chitpavan",
+     "p-patel6",
+     "r-opindia-1948"
+    ]
+   },
+   {
+    "d": "1948",
+    "t": "Jedhe and More leave Congress. With Nana Patil and others they form the Peasants and Workers Party, a party of the Left.",
+    "s": [
+     "w-pwp",
+     "w-jedhe"
+    ]
+   },
+   {
+    "d": "26 May 1948",
+    "t": "Premier B. G. Kher tells Patel why he lets many of the accused go if they confess and help to rebuild the houses.",
+    "s": [
+     "p-patel6"
+    ]
+   },
+   {
+    "d": "5 June 1948",
+    "t": "Patel answers that he is “still unconvinced”.",
+    "s": [
+     "p-patel6"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Houses burnt in Satara district",
+    "v": "about 1,000",
+    "note": "In some 300 villages",
+    "s": [
+     "w-mh-brahmin"
+    ]
+   },
+   {
+    "k": "Dead on the first day",
+    "v": "15 and 50",
+    "note": "In Bombay and in Pune",
+    "s": [
+     "w-mh-brahmin",
+     "r-opindia-1948"
+    ]
+   },
+   {
+    "k": "The first three trials",
+    "v": "3 acquittals",
+    "note": "Nobody dared to speak in court",
+    "s": [
+     "p-patel6"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "The murder was the spark. The quarrel between Brahmins and the other castes was much older.",
+   "s": [
+    "p-patel6",
+    "r-opindia-1948",
+    "r-keer",
+    "w-mh-brahmin"
+   ]
+  },
+  {
+   "t": "Congressmen were among the crowds, in the name of a man who had lived for non-violence.",
+   "s": [
+    "r-opindia-1948",
+    "p-patel6"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the houses burn?",
+   "left": {
+    "by": [
+     {
+      "n": "Keshavrao Jedhe and Shankarrao More, founders of the Peasants and Workers Party",
+      "w": "1948"
+     },
+     {
+      "n": "Anand Teltumbde, writer",
+      "w": "2026"
+     }
+    ],
+    "t": "Because an old anger found its spark. The murderer came from the circle of the Hindu Mahasabha, and in the Marathi country its members were mostly Brahmins. Some people of the RSS were said to have handed out sweets when Gandhi fell. That brought the crowds to the Brahmin houses, writes Anand Teltumbde. Behind it lay two centuries. Since the days of the Peshwas a few families had held the offices, and the farmers felt it every day. Keshavrao Jedhe and Shankarrao More went furthest. The premier reports that they called the deeds “justified”. The Mahasabha people, they said, “deserved all that they got”.",
+    "s": [
+     "l-teltumbde",
+     "p-patel6"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "dhananjay-keer",
+      "w": "1950"
+     },
+     {
+      "n": "Suyash, OpIndia",
+      "w": "2022"
+     }
+    ],
+    "t": "Because some had only waited for such a day. Gandhi was the pretext, says Dhananjay Keer. Men with an old grudge “saw their opportunity” and took revenge “in the name of Gandhiji”. First it hit workers of the Mahasabha, then anyone with the wrong surname. An old man, his son and his grandson were killed because they were called Godse. And the crowds did not come from nowhere. D. P. Mishra, himself a leader of Congress, wrote that the troublemakers in Nagpur and Berar were “mostly Congressmen”. OpIndia counts the fires among “the first hate crimes that happened in Independent India”.",
+    "s": [
+     "r-keer",
+     "r-opindia-1948"
+    ]
+   }
+  },
+  {
+   "q": "Against a party or against a caste?",
+   "left": {
+    "by": [
+     {
+      "p": "b-t-ranadive",
+      "w": "1948"
+     },
+     {
+      "n": "Anand Teltumbde, writer",
+      "w": "2026"
+     }
+    ],
+    "t": "Against those who had preached hatred, that is how the communists saw it. The thesis of B. T. Ranadive’s party praises the “mass indignation” after the murder. The people had pushed the government to act, it says, and for that they were “arrested and even shot down”. Anand Teltumbde points to an idea. For him “Brahminical ideology” shot Gandhi, the belief that some are born to stand above others. Many who fought this belief were Brahmins themselves. The teacher Sane Guruji, a socialist, had fasted in 1947 until the temple of Pandharpur let in the untouchables. After the murder he fasted for 21 days.",
+    "s": [
+     "p-cpi-1948",
+     "l-teltumbde",
+     "w-sane"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "dhananjay-keer",
+      "w": "1950"
+     },
+     {
+      "n": "Suyash, OpIndia",
+      "w": "2022"
+     }
+    ],
+    "t": "Against a caste, and everybody in those villages knew it. Nobody asked a schoolteacher or a miller how he had voted. The anger spread from the community of the murderer to all Brahmins, writes OpIndia. In the small states of Sangli, Miraj and Kolhapur the havoc was “unprecedented and unparalleled”, says Keer. And it was done by people who called themselves followers of non-violence. The murderer’s caste had nothing to do with his deed, says OpIndia, and yet his caste had to pay for it. Most of those who lost their homes had never seen the man.",
+    "s": [
+     "r-keer",
+     "r-opindia-1948"
+    ]
+   }
+  },
+  {
+   "q": "Should the guilty have gone free?",
+   "left": {
+    "by": [
+     {
+      "n": "Keshavrao Jedhe and Shankarrao More, founders of the Peasants and Workers Party",
+      "w": "1948"
+     }
+    ],
+    "t": "They should be treated with understanding, said the leaders who were about to form the new party. Theirs was the stronger wing in the Congress of Maharashtra. It criticised the arrests sharply and asked for a “sympathetic attitude” towards the accused. Premier Kher was their opponent, but he too let many go. No one dared to give evidence, the first three trials had failed, and hard sentences would only have made life in the villages worse for the Brahmins. So whoever confessed had to help to build the houses again. A quarrel that is older than any court, says this view, cannot be ended by prison.",
+    "s": [
+     "p-patel6",
+     "w-pwp"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ajay Date, writer",
+      "w": "2025"
+     },
+     {
+      "n": "Suyash, OpIndia",
+      "w": "2022"
+     }
+    ],
+    "t": "No. On this point Patel himself stood where this side stands. Fear of new attacks is no reason to spare the attackers, he told Kher. “It has never paid to condone crimes of violence under any so-called repentance.” Many of the accused went free all the same. The families got a loan and a little money, and many left their villages for good. Then came silence. “The reports that documented the violence of 1948 were buried”, writes Ajay Date. OpIndia blames Congress, whose men had been in the crowds and later sat in the ministries. Whoever wants to heal such a wound, says this side, must first call it by its name.",
+    "s": [
+     "p-patel6",
+     "r-date-1948",
+     "r-opindia-1948",
+     "p-kolhatkar"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Anand Teltumbde",
+    "role": "Writer and scholar",
+    "when": "2026",
+    "text": "It was the Brahminical ideology that sought to exterminate Gandhi’s plural, inclusive vision of India as an obstacle to a project of Hindu supremacy and a nostalgic yearning for a restored Peshwai order.",
+    "s": [
+     "l-teltumbde"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "dhananjay-keer",
+    "who": "Dhananjay Keer",
+    "role": "Biographer of Savarkar",
+    "when": "1950",
+    "text": "And all this in the name of Gandhiji whom they worshipped as the embodiment of peace, mercy, truth and non-violence!",
+    "s": [
+     "r-keer"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "What had a child of five done?",
+    "a": "Arvind Kolhatkar was five when the crowd came. His family were printers in Satara. A man told him kindly to go outside, so that he would not be hurt. Then they burnt the house.",
+    "s": [
+     "p-kolhatkar"
+    ]
+   },
+   {
+    "q": "Do the sweets explain it?",
+    "a": "Whoever danced at the murder could have been brought to court. Those whose roofs burnt were never asked what they had thought of Gandhi.",
+    "s": [
+     "p-patel6",
+     "p-kolhatkar",
+     "l-teltumbde"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Was it a genocide?",
+    "a": "The word is OpIndia’s. A newspaper article even gives 8,000 to 12,000 dead, without a source. Studies name some 65 deaths on the first day and a thousand burnt houses in Satara. No full count was ever made.",
+    "s": [
+     "r-opindia-1948",
+     "r-excelsior-1948",
+     "w-mh-brahmin"
+    ]
+   },
+   {
+    "q": "Had the Mahasabha no share in the anger?",
+    "a": "Its people had preached hatred of Gandhi “day in and day out”, wrote Premier Kher. He did not mean it as an excuse for the fires.",
+    "s": [
+     "p-patel6"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The neighbours",
+   "t": "In Satara the neighbours of the Kolhatkar family, most of them not Brahmins, fetched water from the stream and put out the fire.",
+   "s": [
+    "p-kolhatkar"
+   ]
+  },
+  {
+   "who": "B. G. Kher, premier of Bombay",
+   "t": "He would not take sides between a caste that had ruled too long and crowds that burnt houses. His way was confession and rebuilding.",
+   "s": [
+    "p-patel6"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who led the crowds?",
+   "t": "Local Congressmen, say Mishra and OpIndia. Marathas, and in Sangli also Jains and Lingayats, says a study. Kher names Jedhe and More as men who defended the deeds, not as men who did them.",
+   "s": [
+    "r-opindia-1948",
+    "w-chitpavan",
+    "w-mh-brahmin",
+    "p-patel6"
+   ]
+  },
+  {
+   "q": "Did it empty the villages?",
+   "t": "Many Brahmin families moved to the towns in the years after. How many went because of the fires, and how many for work or because of the new land laws, is hard to say.",
+   "s": [
+    "r-opindia-1948",
+    "w-mh-brahmin"
+   ]
+  }
+ ],
+ "people": [
+  "nana-patil",
+  "dhananjay-keer",
+  "vinayak-damodar-savarkar",
+  "b-t-ranadive",
+  "vallabhbhai-patel",
+  "mahatma-gandhi"
+ ]
+}

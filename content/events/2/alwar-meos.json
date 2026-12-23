@@ -1,0 +1,363 @@
+{
+ "id": "alwar-meos",
+ "chapter": 2,
+ "n": 6,
+ "when": "1947 – 1950",
+ "start": "1947-08-25",
+ "place": "Alwar and Bharatpur",
+ "state": "rajasthan",
+ "touches": [
+  "rajasthan",
+  "haryana"
+ ],
+ "pins": [
+  {
+   "n": "Alwar",
+   "lon": 76.62,
+   "lat": 27.56
+  },
+  {
+   "n": "Bharatpur",
+   "lon": 77.49,
+   "lat": 27.22
+  },
+  {
+   "n": "Ghasera",
+   "lon": 77.08,
+   "lat": 28.14
+  }
+ ],
+ "title": "Driven out of Alwar",
+ "oneLine": "The Meos are Muslim farmers who keep many Hindu customs. In the summer of 1947 they are driven out of two princely states. Two men stand against each other in this story: a communist whose grandfather came from Alwar, and the premier of Alwar.",
+ "care": "This page is about killings between neighbours, and about people who were made to change their faith.",
+ "headline": {
+  "left": "The palace cleared the land",
+  "right": "A revolt was put down"
+ },
+ "speakers": {
+  "left": "Kunwar Mohammad Ashraf, communist and historian, whose family came from Alwar. With him P. C. Joshi and B. T. Ranadive, who led the Communist Party before and after December 1947.",
+  "right": "N. B. Khare, premier of Alwar in 1947 and later president of the Hindu Mahasabha. With him V. D. Savarkar and M. S. Golwalkar."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "January 1933",
+    "t": "Meo farmers of Alwar rise against heavy taxes. Soldiers shoot more than thirty of them. The British take the state away from its ruler.",
+    "s": [
+     "k-alwar-wire",
+     "k-ashraf-wire"
+    ]
+   },
+   {
+    "d": "April 1947",
+    "t": "N. B. Khare, once a Congress premier, becomes premier of Alwar. Fighting between Meos and Hindus has already begun in the next district.",
+    "s": [
+     "r-khare",
+     "k-alwar-wire"
+    ]
+   },
+   {
+    "d": "July – August 1947",
+    "t": "Villages burn on both sides. Then the army and armed bands drive the Meos out of Alwar and Bharatpur.",
+    "s": [
+     "r-khare",
+     "k-mewat-scroll"
+    ]
+   },
+   {
+    "d": "19 December 1947",
+    "t": "Gandhi comes to the village of Ghasera and asks the Meos to stay in India.",
+    "s": [
+     "k-mewat-gandhi",
+     "w-meo"
+    ]
+   },
+   {
+    "d": "7 February 1948",
+    "t": "A week after Gandhi’s murder Delhi takes over Alwar. Its ruler and Khare must stay in Delhi. An inquiry later clears both.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
+    "d": "June 1948",
+    "t": "Vinoba Bhave asks for land for the Meos before the rains come. A committee is set up.",
+    "s": [
+     "p-patel6"
+    ]
+   },
+   {
+    "d": "March 1948 – May 1949",
+    "t": "Alwar and Bharatpur become part of the Matsya Union, and then of Rajasthan.",
+    "s": [
+     "w-matsya",
+     "p-menon"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Muslims in Alwar",
+    "v": "26 % → 6 %",
+    "note": "From the census of 1941 to the census of 1951",
+    "s": [
+     "k-mewat-scroll",
+     "k-alwar-wire"
+    ]
+   },
+   {
+    "k": "Muslims in Bharatpur",
+    "v": "19 % → 6 %",
+    "note": "In the same ten years",
+    "s": [
+     "k-mewat-scroll",
+     "k-alwar-wire"
+    ]
+   },
+   {
+    "k": "Made Hindus in Alwar",
+    "v": "40,000 – 45,000",
+    "note": "The estimate of N. B. Khare himself",
+    "s": [
+     "r-khare"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "Hindu and Muslim customs lived side by side among the Meos. Both sides tell this, each for its own reason.",
+   "s": [
+    "k-ashraf-wire",
+    "r-org-mewat"
+   ]
+  },
+  {
+   "t": "Delhi took over Alwar because of Gandhi’s murder, not because of the dead villages.",
+   "s": [
+    "p-menon",
+    "r-khare",
+    "k-mewat-scroll"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What happened in the summer of 1947?",
+   "left": {
+    "by": [
+     {
+      "p": "pc-joshi",
+      "w": "1947"
+     },
+     {
+      "p": "k-m-ashraf",
+      "w": "1947"
+     }
+    ],
+    "t": "The palace cleared the land. K. M. Ashraf had helped the Meo farmers in 1933, when Hindus and Muslims of one clan stood together against the taxes. In 1947 he wanted a province there without princes. The rulers turned this into a war of religion. In Alwar “they are provoking communal riots to disrupt the people’s movement”, wrote P. C. Joshi’s party early that year. Then came the soldiers, and with them bands armed by the state. An officer told a historian decades later: “We killed every man.” Those who changed their faith could stay. This was no riot, says this side, it was planned.",
+    "s": [
+     "l-autocracy",
+     "k-ashraf-dawn",
+     "k-mewat-scroll"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-b-khare",
+      "w": "1947"
+     },
+     {
+      "p": "vinayak-damodar-savarkar",
+      "w": "1947"
+     }
+    ],
+    "t": "A revolt was put down. N. B. Khare lists it day by day in his memoirs. Meos and men of the Muslim League wanted a “Meostan” that would have belonged to Pakistan. Meos in the army and the police changed sides. They looted Tijara, burned villages and broke an idol. Only then, he writes, did the Hindus forget “their differences” and strike back. The state itself gave “equal protection to all wherever it was necessary and possible”. Savarkar said it more loudly. Hindus and Sikhs had risen “in Bharatpur, in Alwar, in Patiala and in Delhi itself”, and only this had saved the capital.",
+    "s": [
+     "r-khare",
+     "r-statements",
+     "r-org-mewat"
+    ]
+   }
+  },
+  {
+   "q": "Did Delhi do right?",
+   "left": {
+    "by": [
+     {
+      "p": "b-t-ranadive",
+      "w": "1948"
+     }
+    ],
+    "t": "It looked away for as long as it could. The Political Thesis of B. T. Ranadive’s party accuses Patel by name. His “praise of the openly communal Princes” had made the killers bold, it says. In November 1947 Nehru wanted to send such rulers no more arms and petrol. Patel asked for “caution and tact”. Only when Gandhi was dead did Delhi act within days. And then it asked who had helped the murderer, not who had burned the villages. The rulers kept their titles and got a pension. For the dead of Alwar and Bharatpur nobody ever stood in court.",
+    "s": [
+     "p-cpi-1948",
+     "k-alwar-wire",
+     "k-mewat-scroll"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-b-khare",
+      "w": "1948"
+     }
+    ],
+    "t": "It punished a man without proof. N. B. Khare was in Delhi as a member of the Constituent Assembly when he was told that he had lost his office and must not leave the city. Police read through the letters in his house. In March the inquiry cleared the ruler, but his premier was still left under suspicion. Khare prints the words of a lawyer: “illegal, mean and cruel”. He saw the revenge of a Congress that had thrown him out ten years before. And he had a question. From East Punjab far more Muslims had been driven away. Why was only Alwar to blame?",
+    "s": [
+     "r-khare",
+     "p-menon"
+    ]
+   }
+  },
+  {
+   "q": "Should the Meos have come home?",
+   "left": {
+    "by": [
+     {
+      "p": "k-m-ashraf",
+      "w": "1947"
+     },
+     {
+      "p": "pc-joshi",
+      "w": "1947"
+     }
+    ],
+    "t": "Of course, it was their home. When the Meos asked P. C. Joshi for help, he is said to have answered that only Gandhi could bring peace. Ashraf, too, spoke to Gandhi for them, and Gandhi went to their villages. Ashraf paid for it. Accused of stirring up riots, he left for Pakistan, was jailed there as a communist, and then was not allowed back into India for years. Many Meos did return. About two thirds of their land was gone. In 1950 Patel still scolded Rajasthan because more had come than were on the list. Is a farmer an intruder on his own field, asks this side?",
+    "s": [
+     "k-mewat-gandhi",
+     "k-ashraf-dawn",
+     "k-alwar-wire",
+     "p-patel9"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "p": "n-b-khare",
+      "w": "1948"
+     }
+    ],
+    "t": "It was a danger. M. S. Golwalkar calls it a “time-bomb”. Patel, he writes, had wanted no unbroken belt of Muslim villages between Pakistan and Uttar Pradesh. Then Vinoba Bhave pressed the government, and the Meos were settled again at the gates of Delhi. Patel’s own letters say much the same. The Meos had “started trouble” and “committed serious atrocities”, he wrote, and people had not forgotten it. And who was living on the empty fields? Hindus and Sikhs who had lost everything in Pakistan. To bring back the one, says this side, Delhi would have had to drive out the other a second time.",
+    "s": [
+     "r-golwalkar",
+     "p-patel6",
+     "r-khare"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "b-t-ranadive",
+    "who": "The Communist Party of India",
+    "role": "Political Thesis of the second congress",
+    "when": "February 1948",
+    "text": "Thus for the Government, the oppression of the minorities is a conscious and deliberate policy.",
+    "s": [
+     "p-cpi-1948"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "n-b-khare",
+    "who": "N. B. Khare",
+    "role": "Premier of Alwar in 1947, in his memoirs",
+    "when": "1959",
+    "text": "If the East Punjab Government was not blameworthy for the migration of Muslims from there, why should the Alwar State alone be blamed for the same thing.",
+    "s": [
+     "r-khare"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did Ashraf open the door to Pakistan himself?",
+    "a": "He led a meeting that asked for a land of the Meos from Mehrauli near Delhi to Bandikui. His friends say he meant a province in India. But his party spoke at that time for the right of Muslim regions to leave.",
+    "s": [
+     "r-khare",
+     "k-ashraf-dawn"
+    ]
+   },
+   {
+    "q": "What about the Hindus of Tijara?",
+    "a": "Khare and Patel both write of killings by Meos before the great hunt began. The accounts on this side say little about them.",
+    "s": [
+     "r-khare",
+     "p-patel6"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "What did Khare himself make of the result?",
+    "a": "“Today there is not a single Muslim in the whole of the Alwar State”, he wrote. The Meo question had been “solved at least for the time being”.",
+    "s": [
+     "r-khare"
+    ]
+   },
+   {
+    "q": "Did 40,000 people change their faith freely?",
+    "a": "In 1948 Vinoba Bhave found that more than 20,000 of them called themselves Muslims again. They had been forced, they said.",
+    "s": [
+     "p-patel6"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mahatma Gandhi",
+   "t": "He saw the Meos in a camp in Delhi in September. In December he told them that they were the backbone of the country. Their village keeps the day every year. A song of the Meo women says that with the bullet in his chest their trust was gone.",
+   "s": [
+    "p-pyarelal",
+    "k-mewat-gandhi"
+   ]
+  },
+  {
+   "who": "Vinoba Bhave",
+   "t": "Gandhi’s follower went to the refugees. Without land before the rains, he told Rajendra Prasad, they would lose this harvest too.",
+   "s": [
+    "p-patel6"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many died?",
+   "t": "Nobody counted. One historian names 30,000 dead in Bharatpur alone, another estimate is 82,000 for both states. Khare says that both sides lost people and gives no number.",
+   "s": [
+    "k-mewat-gandhi",
+    "k-alwar-wire",
+    "r-khare"
+   ]
+  },
+  {
+   "q": "Did the order come from Patel?",
+   "t": "An old officer of Alwar claimed so in 1993. No paper shows it. In October 1947 Patel had warned both rulers to keep the peace.",
+   "s": [
+    "k-mewat-scroll",
+    "p-menon"
+   ]
+  }
+ ],
+ "people": [
+  "k-m-ashraf",
+  "n-b-khare",
+  "b-t-ranadive",
+  "pc-joshi",
+  "m-s-golwalkar",
+  "vinayak-damodar-savarkar",
+  "mahatma-gandhi",
+  "vallabhbhai-patel"
+ ]
+}

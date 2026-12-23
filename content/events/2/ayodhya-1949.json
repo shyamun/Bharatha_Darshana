@@ -1,0 +1,354 @@
+{
+ "id": "ayodhya-1949",
+ "chapter": 2,
+ "n": 5,
+ "when": "December 1949",
+ "start": "1949-12-22",
+ "place": "Ayodhya",
+ "state": "uttar-pradesh",
+ "touches": [
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Ayodhya",
+   "lon": 82.2,
+   "lat": 26.8
+  }
+ ],
+ "title": "The night of 22 December",
+ "oneLine": "In Ayodhya stands a mosque from the time of Babur. Many Hindus believe that the god Ram was born on this ground. One winter night idols are carried inside, and nobody carries them out again.",
+ "care": "This page is about 1949. The mosque was destroyed in 1992, the Supreme Court decided in 2019, and a temple stands there now. Those years get pages of their own.",
+ "headline": {
+  "left": "A mosque was taken by night",
+  "right": "Ram came back to his birthplace"
+ },
+ "speakers": {
+  "left": "Sitaram Yechury, who led the CPI(M) from 2015 to 2024, and the Polit Bureau of his party, after the judgment of 2019.",
+  "right": "Mahant Digvijaynath, leader of the Hindu Mahasabha in the province, and K. K. Nayar, the magistrate on the spot. For today: Narendra Modi, the weekly Organiser and the magazine Swarajya."
+ },
+ "facts": {
+  "steps": [
+   {
+    "d": "October 1949",
+    "t": "Hindus ask to build a large temple beside the mosque. A local magistrate reports that “permission can be given”.",
+    "s": [
+     "r-org-nair"
+    ]
+   },
+   {
+    "d": "December 1949",
+    "t": "For nine days the life of Ram is recited outside the mosque. The police chief warns of a break-in. K. K. Nayar, the district magistrate, writes that there is nothing to fear.",
+    "s": [
+     "w-ayodhya",
+     "k-ay-court",
+     "p-sc-2019"
+    ]
+   },
+   {
+    "d": "16 December 1949",
+    "t": "The last Friday prayer in the mosque.",
+    "s": [
+     "p-sc-2019"
+    ]
+   },
+   {
+    "d": "Night of 22 – 23 December 1949",
+    "t": "Fifty to sixty people break the locks and place idols under the central dome.",
+    "s": [
+     "p-sc-2019",
+     "k-ay-court"
+    ]
+   },
+   {
+    "d": "26 December 1949",
+    "t": "Nehru telegraphs to Premier Pant that a “dangerous example” is being set. Nayar refuses to have the idols taken out.",
+    "s": [
+     "k-ay-quint",
+     "k-ay-nehru",
+     "k-ay-court"
+    ]
+   },
+   {
+    "d": "29 December 1949",
+    "t": "The inner part is locked and put under a receiver. Priests may serve the idols. Muslims may not come in.",
+    "s": [
+     "p-sc-2019",
+     "k-ay-court",
+     "w-ayodhya"
+    ]
+   },
+   {
+    "d": "16 January 1950",
+    "t": "Gopal Singh Visharad goes to court for the right to worship there. It is the first of five cases.",
+    "s": [
+     "k-ay-court"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "People who broke in",
+    "v": "50 – 60",
+    "note": "The police report of that morning gives three names",
+    "s": [
+     "p-sc-2019",
+     "k-ay-quint"
+    ]
+   },
+   {
+    "k": "From the first case to the last judgment",
+    "v": "69 years",
+    "note": "January 1950 to November 2019",
+    "s": [
+     "k-ay-court",
+     "p-sc-2019"
+    ]
+   },
+   {
+    "k": "Akshay Brahmachari’s second fast",
+    "v": "32 days",
+    "note": "A Congressman who starved himself for the mosque in 1950",
+    "s": [
+     "k-akshay"
+    ]
+   }
+  ]
+ },
+ "agree": [
+  {
+   "t": "It was no miracle. Those who celebrate the day every year say themselves that it was planned.",
+   "s": [
+    "r-swa-ayodhya",
+    "k-ay-quint"
+   ]
+  },
+  {
+   "t": "Without K. K. Nayar the idols would not have stayed. One side blames him for it, the other honours him.",
+   "s": [
+    "r-org-nair",
+    "k-ay-nehru"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What happened in that night?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2019"
+     },
+     {
+      "n": "The CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "A crime, and the highest court says so. The locks were broken. The man who called to prayer was beaten and ran for his life. In the morning people were told of a miracle. Seventy years later the Supreme Court wrote that the Muslims were put out “not through any lawful authority”, but by an act “calculated to deprive them of their place of worship”. For Sitaram Yechury’s party this is the heart of the matter. If a house of prayer can be taken by night, with a false miracle, whose house is safe? And who protects the few when the officer of the law stands with the many?",
+    "s": [
+     "p-sc-2019",
+     "k-ay-night",
+     "l-cpim-ayodhya"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mahant Digvijaynath, Hindu Mahasabha",
+      "w": "1949"
+     },
+     {
+      "n": "Swati Goel Sharma, Swarajya",
+      "w": "2024"
+     }
+    ],
+    "t": "Ram came back to the place of his birth. For more than a hundred years holy men had prayed on a platform outside, because the building of Babur’s general stood where they believed Ram was born. British courts had turned them away. Now India was free, and nobody would be shot any more for reciting the Ramcharitmanas. Mahant Digvijaynath of Gorakhpur brought volunteers, writes Organiser. The holy men acted before the new Constitution could freeze everything as it was. That it was planned is no secret, says this side. The town has kept the day as a feast every year since 1950.",
+    "s": [
+     "r-swa-ayodhya",
+     "r-org-digvijay",
+     "w-ayodhya"
+    ]
+   }
+  },
+  {
+   "q": "Why did the idols stay?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "Because those who had to act did not want to. Nehru wrote and telegraphed, but Premier Pant put him off. The magistrate K. K. Nayar simply refused, and later he sat in Parliament for the Jana Sangh. The state shut out the Muslims, who had done nothing, and let priests serve the idols. So a break-in was rewarded, says this side. Patel wrote that such a dispute could not be solved by force, yet force had already won. What could have been put right in one morning became a wound for generations.",
+    "s": [
+     "k-ay-nehru",
+     "k-ay-court",
+     "w-nayar",
+     "l-cpim-ayodhya"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "K. K. Nayar, district magistrate",
+      "w": "1949"
+     },
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "Because one officer listened to his conscience. To take the idols out, K. K. Nayar replied, would bring suffering “to many innocent lives”. He could not find “any Hindu even among Congressmen” who would do it. Organiser honours him: he defended the right of Hindus to worship and paid with his career. And he was not alone, says this side. Pant hesitated because he knew his people. Patel saw “a great deal of sentiment” behind the move, and wanted an agreement with the Muslims instead of a police action. Only Nehru treated the faith of millions as a danger.",
+    "s": [
+     "k-ay-nehru",
+     "k-ay-night",
+     "r-org-nair"
+    ]
+   }
+  },
+  {
+   "q": "What did the judges of 2019 say?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2019"
+     },
+     {
+      "n": "The CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "That it was wrong, and that the other side may keep the place. The CPI(M) put its answer into four words: “Verdict Delivered; Not Justice”. The judges called 1949 and 1992 serious violations of the law. They found that the Muslims had never given up their mosque. They wrote that nobody can win land in court by “faith and belief”. And in the end, says the party, faith won all the same. The party wants the men of 1992 punished. And it misses a firm word from the judges for the mosques of Kashi and Mathura, which others have long had their eyes on.",
+    "s": [
+     "l-cpim-ayodhya",
+     "p-sc-2019"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2020"
+     }
+    ],
+    "t": "That the place belongs to Ram. All five judges found that the claim of the Hindus stood on the better footing. They had prayed in the outer yard without a break. Below the mosque lay an older building, and it was not a Muslim one. The Muslims were given land for a new mosque. Narendra Modi asked both sides to look forward: “If there is even a trace of bitterness in anyone’s mind, it is time to bid farewell to such a spirit.” A year later he laid the first stone of the temple. The long “chain of destruction and resurrection” was over, he said.",
+    "s": [
+     "p-sc-2019",
+     "r-modi-ay19",
+     "r-modi-ay20"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The Polit Bureau of the CPI(M)",
+    "role": "Statement read by Sitaram Yechury",
+    "when": "November 2019",
+    "text": "The verdict states that the desecration of the mosque in December 1949 by the illegal placing of idols within the mosque was also a grave violation of law. Yet, the entire disputed site has been handed over to the violators of law.",
+    "s": [
+     "l-cpim-ayodhya"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Leader of the temple movement, in the memoirs",
+    "when": "2008",
+    "text": "If Muslims are entitled to an Islamic atmosphere in Mecca, and if Christians are entitled to a Christian atmosphere in the Vatican, why is it wrong for the Hindus to expect a Hindu atmosphere in Ayodhya?",
+    "s": [
+     "w-ayodhya"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Who of you stood up for the mosque in 1949?",
+    "a": "The man who fasted for it was Akshay Brahmachari, a Congressman and follower of Gandhi. The communists were at war with the new state in those months. The sources used here show no protest of theirs.",
+    "s": [
+     "k-akshay",
+     "p-cpi-1948"
+    ]
+   },
+   {
+    "q": "Did the court have no reason?",
+    "a": "For the time before 1857 the judges found more proof of Hindu prayer on the spot than of Muslim prayer. The party answers that missing papers prove nothing.",
+    "s": [
+     "p-sc-2019",
+     "l-cpim-ayodhya"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the claim was just, why at night and with a miracle?",
+    "a": "The planners wanted people to believe that the god had come by himself. Believers walked there from the villages because of it. Only much later did the organisers speak openly.",
+    "s": [
+     "r-swa-ayodhya",
+     "k-ay-quint"
+    ]
+   },
+   {
+    "q": "What did Digvijaynath want for the Muslims?",
+    "a": "In 1952 he told The Statesman that his party would take away their vote for five to ten years, until they had proved their loyalty. In January 1948 he had stirred up a crowd against Gandhi, three days before the murder.",
+    "s": [
+     "w-digvijaynath"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Akshay Brahmachari, Congress secretary at Faizabad",
+   "t": "He was beaten and driven from his house because he had spoken up for the Muslims. He fasted twice in 1950. His own government promised much and changed nothing.",
+   "s": [
+    "k-akshay"
+   ]
+  },
+  {
+   "who": "Hashim Ansari, a tailor of Ayodhya",
+   "t": "He was arrested when he tried to pray in the mosque in December 1949. He fought for it in court for decades and stayed on friendly terms with the holy man on the other side.",
+   "s": [
+    "r-swa-ayodhya",
+    "r-org-digvijay"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who carried the idols in?",
+   "t": "The police named Abhiram Das and two others. A witness says that K. K. Nayar stood nearby before dawn. Ramchandra Das Paramhans later claimed the deed for himself.",
+   "s": [
+    "k-ay-quint",
+    "k-ay-night",
+    "r-org-digvijay"
+   ]
+  },
+  {
+   "q": "Was a temple torn down for the mosque?",
+   "t": "An older building lay below it. Whether it was destroyed to make room, the diggers left “unanswered”, noted the court.",
+   "s": [
+    "p-sc-2019"
+   ]
+  }
+ ],
+ "people": [
+  "sitaram-yechury",
+  "narendra-modi",
+  "l-k-advani",
+  "govind-ballabh-pant",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel"
+ ]
+}
