@@ -754,11 +754,11 @@
   },
   "pc-joshi": {
    "name": "P. C. Joshi",
-   "role": "General secretary, Communist Party",
+   "role": "Communist leader, general secretary 1935–1947",
    "life": "1907–1980",
    "camp": "left",
    "bio": {
-    "t": "He led the Communist Party from 1935 to the end of 1947, through the people’s war line, the famine relief work and the elections of 1946. In 1948 the party put B. T. Ranadive in his place, and in December 1949 it threw him out. It took him back in 1951.",
+    "t": "He led the Communist Party from 1935 to the end of 1947, through the people’s war line, the famine relief work and the elections of 1946. In 1948 the party put B. T. Ranadive in his place, and in December 1949 it threw him out. It took him back in 1951, and later made him editor of its weekly, New Age.",
     "s": [
      "l-joshi-1950",
      "w-joshi",
@@ -3453,6 +3453,70 @@
     "s": [
      "r-golwalkar",
      "r-modi-megh22"
+    ]
+   }
+  },
+  "frank-anthony": {
+   "name": "Frank Anthony",
+   "role": "Speaker of the Anglo-Indians, lawyer, founder of schools",
+   "life": "1908–1993",
+   "camp": "outside",
+   "bio": {
+    "t": "Born in Jabalpur, and a barrister trained in London. From 1942 he led the All India Anglo-Indian Association. He was against Partition, for it would only make the troubles of the minorities worse. He sat in the Constituent Assembly. Two seats in the Lok Sabha were set apart for his small community, and one of them was his in eight of the first ten Lok Sabhas. Six schools carry his name. Since 2020 the two seats no longer exist.",
+    "s": [
+     "w-anthony"
+    ]
+   }
+  },
+  "kailash-nath-katju": {
+   "name": "Kailash Nath Katju",
+   "role": "Lawyer, Home Minister of India, chief minister of Madhya Pradesh",
+   "life": "1887–1968",
+   "camp": "centre",
+   "bio": {
+    "t": "Born in Jaora, in a family of Kashmiri Pandits. As a lawyer in Allahabad he defended the accused of the Meerut Conspiracy Case and later the officers of the Indian National Army at the Red Fort. The British jailed him twice. After independence he was governor of Orissa and of West Bengal, then Law Minister, Home Minister and Defence Minister under Nehru. From January 1957 to March 1962 he was chief minister of Madhya Pradesh. The riots of Jabalpur fell in his time.",
+    "s": [
+     "w-katju",
+     "k-sciencespo-riots"
+    ]
+   },
+   "left": {
+    "t": "After the riots the Praja Socialists of the state asked “that the Katju Government should resign”. P. C. Joshi reported it in New Age and thought little of it. His own charge went to the Congress in Jabalpur: it had “left the local officials to do what they liked”.",
+    "s": [
+     "l-na-jab-mar61"
+    ]
+   },
+   "right": {
+    "t": "Atal Bihari Vajpayee called him as a witness in August 1961. As Home Minister, he told the Lok Sabha, Katju had asked in an article that places of worship be given back to those who had first prayed there. Half a year later a man of the Jana Sangh, Laxminarayan Pandey, beat Katju at the polls by a small margin.",
+    "s": [
+     "p-ls-1961-08-30",
+     "k-sharma69"
+    ]
+   }
+  },
+  "hifzur-rahman": {
+   "name": "Hifzur Rahman Seoharwi",
+   "role": "Islamic scholar, head of the Jamiat Ulama-e-Hind, Congress member of Parliament",
+   "life": "1900–1962",
+   "camp": "centre",
+   "bio": {
+    "t": "Maulana Hifzur Rahman was born in Seohara in the United Provinces and studied at Deoband. He fought British rule for 25 years and spent eight of them in jail. In 1942 he became general secretary of the Jamiat Ulama-e-Hind, a union of Muslim scholars. He was against Partition. From 1952 he sat in the Lok Sabha for the Congress, elected in Amroha. After the riots of Jabalpur he told the House that the majority itself ought to speak up for the minorities. As it did not, he had to.",
+    "s": [
+     "w-hifzur",
+     "p-ls-1961-02-21"
+    ]
+   }
+  },
+  "govind-das": {
+   "name": "Seth Govind Das",
+   "role": "Congress member for Jabalpur, writer, champion of Hindi",
+   "life": "1896–1974",
+   "camp": "centre",
+   "bio": {
+    "t": "He came from one of the great merchant families of Jabalpur, which was loyal to the British. In 1920 he followed Gandhi and later spent eight years in jail. He wrote more than a hundred plays, most of them in Hindi, and wanted Hindi as the language of all India. He spoke for Jabalpur in the Lok Sabha until his death. After the riots of 1961 he said there that peace is first of all the duty of the Hindus, because they are the majority.",
+    "s": [
+     "w-govinddas",
+     "p-ls-1961-02-21"
     ]
    }
   }

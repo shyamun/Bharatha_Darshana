@@ -6,7 +6,9 @@
 - Four new people: S. M. Joshi, P. K. Atre, Indulal Yagnik and Yashwantrao Chavan. S. A. Dange now has a view from each side.
 - **Assam, 1960–1961: “Whose tongue in Assam?”.** The law that made Assamese the official language, the eight days of July 1960 in which the huts of Bengalis burnt, the eleven people whom the police shot at Silchar, and the hills that wanted to leave. Five newspaper reports, two of them from opposite sides of the quarrel in the same issue. Both sides speak on four questions: one language for a state of many, who lit the fire, why eleven had to die, and who is a stranger in Assam.
 - Three new people for it: the poet and socialist Hem Barua, Chief Minister Bimala Prasad Chaliha, and Williamson Sangma, who led the hills to Meghalaya.
-- Fourteen more portraits, all free to use: 73 of 121 people have one.
+- **Madhya Pradesh, 1961: “Our health is not good”.** The riot of Jabalpur, the neighbours who saved each other, the three days in Parliament, and the law of August 1961 against stirring up hatred. Both sides speak on four questions: what turned a crime into a riot, who failed to stop it, whether there is one communalism or two, and whether a law can stop a riot. The page names neither the victim of the crime nor the family.
+- Four new people for it: Frank Anthony, Kailash Nath Katju, Maulana Hifzur Rahman and Seth Govind Das.
+- Fourteen more portraits, all free to use: 73 of 125 people have one.
 
 ## 0.6: Chapter 3, Nehru's India (24 December 2026)
 

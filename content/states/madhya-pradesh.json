@@ -100,14 +100,28 @@
    },
    {
     "d": "February 1961",
-    "t": "Riots in Jabalpur after a newspaper report about a crime. Officially 55 people die, most of them Muslims. Others count over 200. Nehru is bitter about the leaders of his own party there, who had stayed at home.",
+    "t": "Riots in Jabalpur after a newspaper report about a crime. Officially 55 people die, most of them Muslims. Others count over 200. A judge is asked to find out why.",
     "s": [
-     "w-jabalpur"
+     "w-jabalpur",
+     "k-sciencespo-riots",
+     "k-lawcomm-coi"
+    ]
+   },
+   {
+    "d": "February 1962",
+    "t": "Election. The Congress wins 142 of 288 seats and stays the largest party. The Jana Sangh rises from 10 seats to 41. Chief Minister Katju loses his own seat.",
+    "s": [
+     "w-mp57",
+     "w-mp62",
+     "k-sharma69"
     ]
    }
   ]
  },
  "people": [
-  "atal-bihari-vajpayee"
+  "atal-bihari-vajpayee",
+  "kailash-nath-katju",
+  "govind-das",
+  "frank-anthony"
  ]
 }
