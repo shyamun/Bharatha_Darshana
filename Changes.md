@@ -4,7 +4,9 @@
 
 - **Maharashtra and Gujarat, 1955–1960: “Two brothers, one city”.** How the big state of Bombay broke in two, with eight newspaper reports from the first plan to the paper forts of April 1960. Both sides speak on four questions: whose city Bombay is, who is to blame for the dead, whose front the Samiti was, and whether one brother must pay for the other. C. D. Deshmukh, M. S. Aney and Valvi, a member for the Adivasis, stand outside the two camps.
 - Four new people: S. M. Joshi, P. K. Atre, Indulal Yagnik and Yashwantrao Chavan. S. A. Dange now has a view from each side.
-- Fourteen more portraits, all free to use: 73 of 118 people have one.
+- **Assam, 1960–1961: “Whose tongue in Assam?”.** The law that made Assamese the official language, the eight days of July 1960 in which the huts of Bengalis burnt, the eleven people whom the police shot at Silchar, and the hills that wanted to leave. Five newspaper reports, two of them from opposite sides of the quarrel in the same issue. Both sides speak on four questions: one language for a state of many, who lit the fire, why eleven had to die, and who is a stranger in Assam.
+- Three new people for it: the poet and socialist Hem Barua, Chief Minister Bimala Prasad Chaliha, and Williamson Sangma, who led the hills to Meghalaya.
+- Fourteen more portraits, all free to use: 73 of 121 people have one.
 
 ## 0.6: Chapter 3, Nehru's India (24 December 2026)
 

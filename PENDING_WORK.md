@@ -20,9 +20,9 @@ Chapter 1 (1942–1947) is written: twelve events at the Centre and seven storie
 
 Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states.
 
-Chapter 3 (1950–1964) is written: thirteen events at the Centre and six stories from the states (Madras 1953, Andhra 1955, Madhya Pradesh 1956, Kerala 1959, West Bengal 1959, Bombay 1960). It is open since version 0.6.
+Chapter 3 (1950–1964) is written: thirteen events at the Centre and seven stories from the states (Madras 1953, Andhra 1955, Madhya Pradesh 1956, Kerala 1959, West Bengal 1959, Bombay 1960, Assam 1960). It is open since version 0.6.
 
-Every one of these 61 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all of these stories but one (Ayodhya 1949). All 36 states and union territories have facts for each of the three chapters.
+Every one of these 62 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all of these stories but one (Ayodhya 1949). All 36 states and union territories have facts for each of the three chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -55,10 +55,9 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 ### Chapter 3
 
-Five more stories from the states, one after the other. The facts are on the pages of the states already.
+Four more stories from the states, one after the other. The facts are on the pages of the states already.
 
 - Punjab: the language quarrel and the fasts, 1955–1961
-- Assam: the language law of 1960 and the shooting at Silchar in 1961
 - Madhya Pradesh: the riot of Jabalpur, 1961
 - Goa: the march of 1955 and the army in 1961
 - Nagaland: the road to the sixteenth state, 1957–1963
@@ -70,7 +69,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Kerala, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 45 of the 118 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 48 of the 121 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

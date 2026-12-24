@@ -93,25 +93,29 @@
   ],
   "3": [
    {
-    "d": "July – September 1960",
-    "t": "The quarrel about the official language turns violent. Bengalis are driven from their homes. Around 50,000 flee to West Bengal.",
+    "d": "July 1960",
+    "t": "The quarrel about the official language turns violent. In eight days 8,000 or 9,000 huts of Bengalis burn. Tens of thousands flee, many of them to West Bengal.",
     "s": [
-     "w-bongal"
+     "p-ls-1960-09-01",
+     "p-ls-1960-09-03",
+     "k-sen-assam60"
     ]
    },
    {
     "d": "24 October 1960",
-    "t": "The assembly makes Assamese the official language of the state.",
+    "t": "The assembly makes Assamese the official language of the state, with English for the time being.",
     "s": [
-     "w-silchar",
+     "w-asmov",
      "w-wasangma"
     ]
    },
    {
     "d": "19 May 1961",
-    "t": "At the railway station of Silchar police shoot at people who demand a place for Bengali. Eleven die. Afterwards Bengali becomes official in the Barak Valley.",
+    "t": "At the railway station of Silchar the police shoot at people who demand a place for Bengali. Eleven die. In October Bengali becomes the language of the offices in Cachar.",
     "s": [
-     "w-silchar"
+     "w-silchar",
+     "k-bhatt-assam12",
+     "w-asmov"
     ]
    },
    {
@@ -124,6 +128,8 @@
   ]
  },
  "people": [
-  "gopinath-bordoloi"
+  "gopinath-bordoloi",
+  "hem-barua",
+  "b-p-chaliha"
  ]
 }
