@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 23 December 2026.
+Last updated: 24 December 2026.
 
 ## 1. What the owner wants
 
@@ -20,9 +20,9 @@ Chapter 1 (1942–1947) is written: twelve events at the Centre and seven storie
 
 Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states.
 
-Since version 0.4 every one of these 42 pages, and both chapter pages, open with a story of their own that takes no side. Since version 0.5 newspaper reports of the time stand inside 41 of these stories.
+Chapter 3 (1950–1964) is written: thirteen events at the Centre and five stories from the states (Madras 1953, Andhra 1955, Madhya Pradesh 1956, Kerala 1959, West Bengal 1959). It is open since version 0.6.
 
-Chapter 3 (1950–1964) is being written on the branch `chapter-3-part-2`. All thirteen events at the Centre are in `content/events/3/`, each with its story and in all 51 newspaper reports. Of the stories from the states, five are written: Kerala 1957–1959 with six reports, the food march of Calcutta in 1959 with four, the three-hour schools of Madras in 1953–1954 with four, Andhra 1953–1955 with six, and Madhya Pradesh 1954–1956 with three. They stay hidden until the chapter is marked ready. All 36 states and union territories have their facts for 1950–1964, 131 in all, each with its source. Still missing are twenty-seven people pages and the chapter page, and after the opening six more stories from the states.
+Every one of these 60 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all of these stories but one (Ayodhya 1949). All 36 states and union territories have facts for each of the three chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -41,7 +41,6 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 | | Years | Working title |
 |---|---|---|
-| 3 | 1950–1964 | Nehru's India |
 | 4 | 1964–1975 | From Shastri to Indira |
 | 5 | 1975–1977 | The Emergency |
 | 6 | 1977–1984 | Janata, Punjab and Blue Star |
@@ -54,17 +53,30 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
 
-### Chapters 1 and 2
+### Chapter 3
+
+Six more stories from the states, one after the other. The facts are on the pages of the states already.
+
+- Maharashtra and Gujarat: the fight for Bombay, 1956–1960
+- Punjab: the language quarrel and the fasts, 1955–1961
+- Assam: the language law of 1960 and the shooting at Silchar in 1961
+- Madhya Pradesh: the riot of Jabalpur, 1961
+- Goa: the march of 1955 and the army in 1961
+- Nagaland: the road to the sixteenth state, 1957–1963
+
+Also: the position of the Republican Party on joint farming (one empty cell in the table of the chapter page), and pictures for people who have none.
+
+### Chapters 1 to 3
 
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Kerala, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- A third of the people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- Almost half of the people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time
 
-All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, because its issues from 1942 to 1950 are free to read in the Internet Archive. Chapter 3 adds The Economic Weekly of Bombay for the years in which no free issue of the Chronicle was found, and TIME of New York for 1963, a year that is missing in both. What is missing:
+All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, because its issues from 1942 to 1950 are free to read in the Internet Archive. Chapter 3 adds The Economic Weekly of Bombay and TIME of New York for the years in which no free issue of the Chronicle was found. What is missing:
 
 - A report on the night of 22 December 1949 in Ayodhya. None was found in the Chronicle.
 - Other papers of those years, so that not only a paper near the Congress speaks: Dawn, People's War, Organiser, the papers of Madras, Lahore and Calcutta.

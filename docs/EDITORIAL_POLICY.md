@@ -33,7 +33,7 @@ Bharatha Darshana tells every event of Indian politics from 1942 to 2026 as one 
 - When no leader's view can be found, say so. Never give a person a view without a source, and never make up a quote.
 - If one camp disagreed inside itself, name both voices.
 
-In Chapter 1 the Left means Congress Socialists, communists and unions; the Right means the Hindu Mahasabha, the RSS and writers near them. Later chapters must say again what the words mean in their years.
+In Chapter 1 the Left means Congress Socialists, communists and unions; the Right means the Hindu Mahasabha, the RSS and writers near them. In Chapter 3 the Right also means the Jana Sangh and, from 1959, the Swatantra Party, which wanted less government. Every chapter page says again what the words mean in its years.
 
 ## 5. Not everyone stands on the line
 

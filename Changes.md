@@ -1,18 +1,21 @@
 # Changes
 
-## In preparation: Chapter 3, Nehru's India (hidden)
+## 0.6: Chapter 3, Nehru's India (24 December 2026)
 
-Readers do not see any of this yet. The chapter opens when it is complete.
-
-- All thirteen events at the Centre are written, 1950 to 1965: the two banned weeklies, the first election, Mookerjee and Kashmir, the Hindu Code, the new map, land, the plans and the Swatantra Party, Ambedkar's conversion, the Dalai Lama's flight, the war with China, the summer of 1963 with Lohia's three annas and the first no-confidence motion, the split of the Communist Party, and the death of Nehru.
-- Each has its story, told before any side, and together they have 51 newspaper reports of the time. Seven of them come from a third paper, TIME of New York.
-- From the states: Kerala 1957–1959, the first communist government voted in by a large state, and how it was sent home. Six newspaper reports.
-- From the states: West Bengal 1959, price control, missing rice and the food march of Calcutta. Four newspaper reports.
-- From the states: Madras 1953–1954, the schools of three hours a day, “kula kalvi”, and the fall of C. Rajagopalachari. Four newspaper reports.
-- From the states: Andhra 1953–1955, a capital and a government decided by one vote, and the election the communists lost. Six newspaper reports.
-- From the states: Madhya Pradesh 1954–1956, the ninety-nine questions of the Niyogi committee about missionaries and conversion. Three newspaper reports.
+**Chapter 3, 1950–1964**
+- Thirteen events at the Centre: the two weeklies that beat the government in court, the first election, Mookerjee's death in Kashmir, Ambedkar's Hindu Code, the new map, land for the tiller, the plans and the Swatantra Party, Ambedkar's conversion, the flight of the Dalai Lama, the war with China, the summer of 1963 with Lohia's three annas, the split of the Communist Party, and the death of Nehru.
+- Five stories from the states: the three-hour schools of Madras, the first government of Andhra that fell by one vote, the ninety-nine questions about missionaries in Madhya Pradesh, the communist government of Kerala and how Delhi sent it home, and the food march of Calcutta.
+- A chapter page like the others: the story of these years, six numbers, nine headlines, both sides in short, and a table of who stood where on joint farming, on Kerala and on weapons from the West.
 - All 36 states and union territories have facts for these years, 131 in all, each with a date and a source, and nineteen new places on the map.
-- A second paper can speak now: The Economic Weekly, for the years in which no free issue of The Bombay Chronicle was found. The app names every paper on the page of the chapter and on the home page.
+- 27 new people, from Atal Bihari Vajpayee and Deendayal Upadhyaya to Ajoy Ghosh and Hiren Mukerjee, and a longer page for C. Rajagopalachari.
+
+**News**
+- 74 more newspaper reports, 140 in all. Two more papers speak now: The Economic Weekly of Bombay and TIME of New York, for years in which no free issue of The Bombay Chronicle was found. Every page with a report says where its papers stood.
+
+**Behind the texts**
+- Many answers in this chapter rest on the printed debates of the Lok Sabha. The Hindi, Tamil and Telugu speeches are translated or retold, and the page says so.
+- The Swatantra Party of 1959 speaks for the Right, next to the Jana Sangh, the RSS and the Hindu Mahasabha. Where they disagreed with each other, both are named.
+- Not done: six more stories from the states, a review by a historian, and a test on a real Android phone. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## 0.5: The news of the time (23 December 2026)
 

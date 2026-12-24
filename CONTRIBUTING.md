@@ -62,7 +62,7 @@ The report goes into the list `news` of the event:
 | `note` | optional: what we know better today, with sources |
 | `front` | 1 shows the headline on the page of the chapter, 2 on the start page as well. Three, six or nine headlines for each chapter, three of them with a 2 |
 
-A new paper needs an entry in `papers` in `content/index.json` that says where it stood. Its short name is the second part of the source id: `bc` for The Bombay Chronicle, `ew` for The Economic Weekly. When two reports come from the same issue but from different pages, the id of the second one ends with its page, for example `n-bc-1951-06-03-p5`.
+A new paper needs an entry in `papers` in `content/index.json` that says where it stood. Its short name is the second part of the source id: `bc` for The Bombay Chronicle, `ew` for The Economic Weekly, `tm` for TIME. A paper without printed page numbers in its archive has `"noPage": true` there. When two reports come from the same issue but from different pages, the id of the second one ends with its page, for example `n-bc-1951-06-03-p5`.
 
 ## Write a story from a state
 

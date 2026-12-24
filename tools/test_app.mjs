@@ -26,6 +26,14 @@ await new Promise((done) => server.listen(0, '127.0.0.1', done));
 const SITE = `http://127.0.0.1:${server.address().port}/`;
 const browser = await chromium.launch();
 
+// The papers that the stories quote: where the link to the printed page leads, and how the page is named. TIME gives no page numbers.
+const PAPERS = {
+  bc: { link: /^https:\/\/archive\.org\/details\//, about: /^(The Bombay Chronicle( Weekly)?|Sunday Chronicle) \d+ \w+ 19\d\d (front page|pages? \d+( and \d+)?|page [IVX]+( of the news section)?)$/ },
+  ew: { link: /^https:\/\/www\.epw\.in\/journal\//, about: /^The Economic Weekly \d+ \w+ 19\d\d pages? \d+( and \d+)?$/ },
+  tm: { link: /^https:\/\/time\.com\/archive\//, about: /^TIME \d+ \w+ 19\d\d$/ },
+};
+const paperOf = (report) => report.s[0].split('-')[1];
+
 let passed = 0;
 const failed = [];
 const check = (ok, what) => { if (ok) passed += 1; else { failed.push(what); console.log(`  FAILED  ${what}`); } };
@@ -151,6 +159,7 @@ const PARTS = {
   },
 
   // What a paper printed at the time: every report stands in its part of the story, word for word, with its printed page.
+  // Every paper that a story quotes is explained once below its first report.
   async news() {
     const told = Object.fromEntries(await Promise.all(every.map(async (name) => [name, (await read(`content/events/${name[0]}/${name.slice(2)}.json`)).news || []])));
     check(Object.values(told).flat().length > 60, 'there are reports of the time');
@@ -174,9 +183,9 @@ const PARTS = {
         const right = seen.reports.length === news.length && news.every((n, i) => {
           const r = seen.reports[i];
           return r.at === n.at && r.h === n.h && r.words.join('|') === n.t.join('|') && r.note === !!n.note && r.ours === n.t.join('').split('[').length - 1
-            && r.fits && /^https:\/\/(archive\.org\/details|www\.epw\.in\/journal)\//.test(r.link) && /^(The Bombay Chronicle( Weekly)?|Sunday Chronicle|The Economic Weekly) \d+ \w+ 19\d\d (front page|pages? \d+( and \d+)?)$/.test(r.about);
+            && r.fits && PAPERS[paperOf(n)].link.test(r.link) && PAPERS[paperOf(n)].about.test(r.about);
         });
-        check(right && seen.told === (news.length ? 1 : 0), `${kind} ${name}: the reports of the time are shown as printed (${JSON.stringify(seen).slice(0, 400)})`);
+        check(right && seen.told === new Set(news.map(paperOf)).size, `${kind} ${name}: the reports of the time are shown as printed (${JSON.stringify(seen).slice(0, 400)})`);
       }
       // The headlines on the page of the chapter and on the start page open their stories.
       for (const n of opened) {
