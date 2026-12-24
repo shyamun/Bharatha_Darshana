@@ -23,6 +23,11 @@
    "n": "Cooch Behar",
    "lon": 89.45,
    "lat": 26.32
+  },
+  {
+   "n": "Durgapur",
+   "lon": 87.31,
+   "lat": 23.52
   }
  ],
  "chapters": {
@@ -94,6 +99,45 @@
     "t": "After riots in East Pakistan, Hindus arrive by the hundred thousand. There are riots against Muslims in Calcutta and Howrah too.",
     "s": [
      "w-riots50"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "1 November 1956",
+    "t": "Purulia and a strip of land near Islampur come over from Bihar.",
+    "s": [
+     "w-sract",
+     "w-purulia"
+    ]
+   },
+   {
+    "d": "1957",
+    "t": "The Congress wins 152 of the 252 seats. The communists are second with 46. The Jana Sangh and the Hindu Mahasabha lose all their seats.",
+    "s": [
+     "w-wb57"
+    ]
+   },
+   {
+    "d": "1959",
+    "t": "At Durgapur a steel plant starts work, built with help from Britain.",
+    "s": [
+     "w-durgapur"
+    ]
+   },
+   {
+    "d": "1 July 1962",
+    "t": "Bidhan Chandra Roy dies on his eightieth birthday. Prafulla Chandra Sen follows him.",
+    "s": [
+     "w-bcroy",
+     "w-pcsen"
+    ]
+   },
+   {
+    "d": "January 1964",
+    "t": "Hindus flee from riots in East Pakistan. In Calcutta mobs attack Muslims for four days, until the army stops them. TIME reports 200 dead and 73,000 homeless.",
+    "s": [
+     "k-time-jan64"
     ]
    }
   ]

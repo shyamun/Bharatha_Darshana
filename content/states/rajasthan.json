@@ -28,6 +28,16 @@
    "n": "Jaisalmer",
    "lon": 70.9,
    "lat": 26.91
+  },
+  {
+   "n": "Nagaur",
+   "lon": 73.74,
+   "lat": 27.2
+  },
+  {
+   "n": "Deoli",
+   "lon": 75.38,
+   "lat": 25.77
   }
  ],
  "chapters": {
@@ -78,6 +88,52 @@
     "s": [
      "w-rajasthan",
      "w-hiralal"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "February 1952",
+    "t": "The first election. The Congress wins only a slim majority. The Ram Rajya Parishad, a party of Hindu tradition, is the main opposition.",
+    "s": [
+     "w-raj52"
+    ]
+   },
+   {
+    "d": "13 November 1954",
+    "t": "Mohan Lal Sukhadia becomes chief minister at 38. With one short break he stays until 1971.",
+    "s": [
+     "w-sukhadia"
+    ]
+   },
+   {
+    "d": "1 November 1956",
+    "t": "Ajmer and Abu Road join Rajasthan.",
+    "s": [
+     "w-raj52"
+    ]
+   },
+   {
+    "d": "2 October 1959",
+    "t": "At Nagaur Nehru opens the new village councils. The system is called panchayati raj.",
+    "s": [
+     "w-panchayat"
+    ]
+   },
+   {
+    "d": "1962",
+    "t": "Gayatri Devi, Maharani of Jaipur, wins a seat in Parliament for the Swatantra Party. In the state assembly the party comes second with 36 seats.",
+    "s": [
+     "w-gayatri",
+     "w-raj62"
+    ]
+   },
+   {
+    "d": "End of 1962",
+    "t": "During the war with China some 3,000 Indians of Chinese origin are locked up without trial in a camp at Deoli. The last of them leave in 1967.",
+    "s": [
+     "w-deoli",
+     "k-caravan-deoli"
     ]
    }
   ]

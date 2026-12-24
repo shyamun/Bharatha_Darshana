@@ -22,6 +22,16 @@
    "n": "Shillong",
    "lon": 91.88,
    "lat": 25.57
+  },
+  {
+   "n": "Silchar",
+   "lon": 92.8,
+   "lat": 24.83
+  },
+  {
+   "n": "Tezpur",
+   "lon": 92.79,
+   "lat": 26.63
   }
  ],
  "chapters": {
@@ -78,6 +88,37 @@
     "t": "One of the strongest earthquakes ever measured kills more than 1,500 people in Assam.",
     "s": [
      "w-quake"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "July – September 1960",
+    "t": "The quarrel about the official language turns violent. Bengalis are driven from their homes. Around 50,000 flee to West Bengal.",
+    "s": [
+     "w-bongal"
+    ]
+   },
+   {
+    "d": "24 October 1960",
+    "t": "The assembly makes Assamese the official language of the state.",
+    "s": [
+     "w-silchar",
+     "w-wasangma"
+    ]
+   },
+   {
+    "d": "19 May 1961",
+    "t": "At the railway station of Silchar police shoot at people who demand a place for Bengali. Eleven die. Afterwards Bengali becomes official in the Barak Valley.",
+    "s": [
+     "w-silchar"
+    ]
+   },
+   {
+    "d": "November 1962",
+    "t": "Chinese troops come close to Tezpur. The town is emptied.",
+    "s": [
+     "w-sinowar"
     ]
    }
   ]

@@ -18,6 +18,11 @@
    "n": "Kurnool",
    "lon": 78.04,
    "lat": 15.83
+  },
+  {
+   "n": "Nagarjuna Sagar",
+   "lon": 79.31,
+   "lat": 16.57
   }
  ],
  "chapters": {
@@ -59,6 +64,45 @@
     "s": [
      "p-madras-ban",
      "w-telangana"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "15 December 1952",
+    "t": "Potti Sriramulu dies in Madras after fasting for eight weeks for a Telugu state.",
+    "s": [
+     "w-sreeramulu"
+    ]
+   },
+   {
+    "d": "1 October 1953",
+    "t": "Andhra State is born, with Kurnool as its capital.",
+    "s": [
+     "w-andhrastate",
+     "w-ap"
+    ]
+   },
+   {
+    "d": "1955",
+    "t": "Work begins on the Nagarjuna Sagar dam across the Krishna. It is finished in 1967.",
+    "s": [
+     "w-nagarjuna"
+    ]
+   },
+   {
+    "d": "1 November 1956",
+    "t": "Andhra and Telangana join. Neelam Sanjiva Reddy is the first chief minister of Andhra Pradesh.",
+    "s": [
+     "w-sanjiva",
+     "w-ap"
+    ]
+   },
+   {
+    "d": "11 January 1960",
+    "t": "Damodaram Sanjivayya takes over. He is the first Dalit to lead an Indian state.",
+    "s": [
+     "w-sanjivayya"
     ]
    }
   ]

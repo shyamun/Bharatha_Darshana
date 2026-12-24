@@ -25,6 +25,11 @@
    "n": "Nagpur",
    "lon": 79.09,
    "lat": 21.15
+  },
+  {
+   "n": "Pune",
+   "lon": 73.86,
+   "lat": 18.52
   }
  ],
  "chapters": {
@@ -80,6 +85,44 @@
     "t": "Kolhapur is merged with Bombay.",
     "s": [
      "p-menon"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "From November 1955",
+    "t": "Police shoot at crowds who want a Marathi state with Bombay in it. In the whole movement 106 people are shot.",
+    "s": [
+     "w-samy-mov"
+    ]
+   },
+   {
+    "d": "1957",
+    "t": "An alliance against the Congress, the Samyukta Maharashtra Samiti, wins 101 seats in the assembly, twelve of them in Bombay.",
+    "s": [
+     "w-samyukta"
+    ]
+   },
+   {
+    "d": "1 May 1960",
+    "t": "Maharashtra becomes a state, and Bombay is its capital. Yashwantrao Chavan is chief minister.",
+    "s": [
+     "w-chavan",
+     "w-bombay"
+    ]
+   },
+   {
+    "d": "12 July 1961",
+    "t": "The new Panshet dam breaks and floods Pune. About a thousand people die.",
+    "s": [
+     "w-panshet"
+    ]
+   },
+   {
+    "d": "November 1962",
+    "t": "After the defeat against China Chavan goes to Delhi as Defence Minister.",
+    "s": [
+     "w-chavan"
     ]
    }
   ]

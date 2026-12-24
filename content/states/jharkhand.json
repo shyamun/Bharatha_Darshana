@@ -17,6 +17,11 @@
    "n": "Kharsawan",
    "lon": 85.83,
    "lat": 22.79
+  },
+  {
+   "n": "Tilaiya",
+   "lon": 85.52,
+   "lat": 24.32
   }
  ],
  "chapters": {
@@ -58,6 +63,37 @@
     "s": [
      "w-jaipal",
      "w-jkp"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "1952",
+    "t": "The Jharkhand Party wins 34 seats in the first election and becomes the main opposition in Bihar.",
+    "s": [
+     "w-jh-party"
+    ]
+   },
+   {
+    "d": "1953 – 1957",
+    "t": "The Damodar Valley Corporation opens its dams at Tilaiya, Konar and Maithon.",
+    "s": [
+     "w-dvc"
+    ]
+   },
+   {
+    "d": "1955",
+    "t": "The party asks the commission on states for Jharkhand. The answer is no.",
+    "s": [
+     "w-jh-party",
+     "p-src"
+    ]
+   },
+   {
+    "d": "1963",
+    "t": "Jaipal Singh Munda takes his party into the Congress. Many followers are against it, and new parties split off.",
+    "s": [
+     "w-jh-party"
     ]
    }
   ]

@@ -18,6 +18,11 @@
    "n": "Khonoma",
    "lon": 94.02,
    "lat": 25.65
+  },
+  {
+   "n": "Mokokchung",
+   "lon": 94.52,
+   "lat": 26.32
   }
  ],
  "chapters": {
@@ -59,6 +64,46 @@
     "s": [
      "w-nnc",
      "w-phizo"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "16 May 1951",
+    "t": "The Naga National Council holds a vote of its own. It reports 99.9 per cent for independence. India does not accept it, and nobody knows for certain who took part.",
+    "s": [
+     "w-nnc"
+    ]
+   },
+   {
+    "d": "1956",
+    "t": "In January the hills are put under the army. In March Phizo sets up a Naga government. A long war has begun.",
+    "s": [
+     "w-nnc",
+     "w-phizo"
+    ]
+   },
+   {
+    "d": "11 September 1958",
+    "t": "Parliament’s Armed Forces (Special Powers) Act gives soldiers in the Naga Hills the right to search and arrest without a warrant.",
+    "s": [
+     "w-afspa"
+    ]
+   },
+   {
+    "d": "July 1960",
+    "t": "Nagas who want peace talk with Nehru about a state inside India. Their president, Imkongliba Ao, is murdered in August 1961.",
+    "s": [
+     "w-npc",
+     "w-imkongliba"
+    ]
+   },
+   {
+    "d": "1 December 1963",
+    "t": "Nagaland becomes the sixteenth state of India. P. Shilu Ao is its first chief minister.",
+    "s": [
+     "w-nagaland",
+     "w-shilu"
     ]
    }
   ]

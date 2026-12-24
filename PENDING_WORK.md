@@ -22,7 +22,7 @@ Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten storie
 
 Since version 0.4 every one of these 42 pages, and both chapter pages, open with a story of their own that takes no side. Since version 0.5 newspaper reports of the time stand inside 41 of these stories.
 
-Chapter 3 (1950–1964) is being written on the branch `chapter-3-part-2`. All thirteen events at the Centre are in `content/events/3/`, each with its story and in all 51 newspaper reports. Of the stories from the states, five are written: Kerala 1957–1959 with six reports, the food march of Calcutta in 1959 with four, the three-hour schools of Madras in 1953–1954 with four, Andhra 1953–1955 with six, and Madhya Pradesh 1954–1956 with three. They stay hidden until the chapter is marked ready. Still missing are the other stories from the states, facts for every state, some twenty-five people pages and the chapter page.
+Chapter 3 (1950–1964) is being written on the branch `chapter-3-part-2`. All thirteen events at the Centre are in `content/events/3/`, each with its story and in all 51 newspaper reports. Of the stories from the states, five are written: Kerala 1957–1959 with six reports, the food march of Calcutta in 1959 with four, the three-hour schools of Madras in 1953–1954 with four, Andhra 1953–1955 with six, and Madhya Pradesh 1954–1956 with three. They stay hidden until the chapter is marked ready. All 36 states and union territories have their facts for 1950–1964, 131 in all, each with its source. Still missing are twenty-seven people pages and the chapter page, and after the opening six more stories from the states.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 

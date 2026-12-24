@@ -23,6 +23,16 @@
    "n": "Mathili",
    "lon": 82.2,
    "lat": 18.55
+  },
+  {
+   "n": "Hirakud",
+   "lon": 83.87,
+   "lat": 21.53
+  },
+  {
+   "n": "Rourkela",
+   "lon": 84.85,
+   "lat": 22.26
   }
  ],
  "chapters": {
@@ -85,6 +95,36 @@
     "t": "Mayurbhanj, the largest of them, joins too.",
     "s": [
      "p-menon"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "13 January 1957",
+    "t": "Nehru opens the Hirakud dam. For its sake nearly 22,000 families have had to leave their homes.",
+    "s": [
+     "w-hirakud"
+    ]
+   },
+   {
+    "d": "3 February 1959",
+    "t": "The steel plant at Rourkela is opened, built with West German firms. It stands on land that belonged to Adivasis.",
+    "s": [
+     "w-rourkela"
+    ]
+   },
+   {
+    "d": "22 May 1959",
+    "t": "The Congress and the Ganatantra Parishad, led by former princes, form a government together. It falls in February 1961.",
+    "s": [
+     "w-ganatantra"
+    ]
+   },
+   {
+    "d": "23 June 1961",
+    "t": "Biju Patnaik, a pilot and owner of factories, becomes chief minister. He gives up the office in October 1963 under the Kamaraj Plan.",
+    "s": [
+     "w-biju"
     ]
    }
   ]

@@ -17,6 +17,11 @@
    "n": "Walong",
    "lon": 97.02,
    "lat": 28.13
+  },
+  {
+   "n": "Bomdila",
+   "lon": 92.42,
+   "lat": 27.26
   }
  ],
  "chapters": {
@@ -49,6 +54,39 @@
     "t": "The great earthquake has its centre in the Mishmi Hills.",
     "s": [
      "w-quake"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "February 1951",
+    "t": "Ralengnao Khathing of Manipur marches to Tawang with a small escort and takes it over for India. Until then officials from Tibet had ruled there.",
+    "s": [
+     "w-arunachal-h",
+     "w-tawang"
+    ]
+   },
+   {
+    "d": "1954",
+    "t": "The hills get the name North-East Frontier Agency. Delhi runs them through its foreign ministry until 1965.",
+    "s": [
+     "w-nefa"
+    ]
+   },
+   {
+    "d": "End of March 1959",
+    "t": "The Dalai Lama crosses into India here on his flight from Lhasa.",
+    "s": [
+     "w-dalai"
+    ]
+   },
+   {
+    "d": "October – November 1962",
+    "t": "China’s army takes most of these hills. At Walong Indian soldiers strike back, but their ammunition runs out. Then China withdraws.",
+    "s": [
+     "w-arunachal-h",
+     "w-walong",
+     "w-sinowar"
     ]
    }
   ]

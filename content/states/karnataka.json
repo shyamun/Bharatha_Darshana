@@ -23,6 +23,11 @@
    "n": "Haveri",
    "lon": 75.4,
    "lat": 14.79
+  },
+  {
+   "n": "Hubli",
+   "lon": 75.12,
+   "lat": 15.36
   }
  ],
  "chapters": {
@@ -71,6 +76,30 @@
     "s": [
      "w-mysore",
      "w-mysore-state"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "January 1953",
+    "t": "The Congress supports a state for Telugu but not yet one for Kannada. A. J. Doddameti, a member of the Bombay assembly, resigns and fasts. In Hubli there are riots.",
+    "s": [
+     "w-unification"
+    ]
+   },
+   {
+    "d": "1956",
+    "t": "In Bangalore the Vidhana Soudha is finished, the great stone house of the assembly. More than 5,000 people have worked on it. Some of them were prisoners, who were set free afterwards.",
+    "s": [
+     "w-vidhana"
+    ]
+   },
+   {
+    "d": "1 November 1956",
+    "t": "The Kannada-speaking lands become one state under the name of Mysore. S. Nijalingappa leads it. Since 1973 it is called Karnataka.",
+    "s": [
+     "w-karnataka",
+     "w-nijalingappa"
     ]
    }
   ]

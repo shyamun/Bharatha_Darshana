@@ -19,6 +19,11 @@
    "n": "Bihta",
    "lon": 84.87,
    "lat": 25.56
+  },
+  {
+   "n": "Bodh Gaya",
+   "lon": 84.99,
+   "lat": 24.7
   }
  ],
  "chapters": {
@@ -66,6 +71,38 @@
     "t": "Swami Sahajanand, the monk who built the peasant movement, dies at Muzaffarpur.",
     "s": [
      "w-sahajanand"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "April 1954",
+    "t": "At Bodh Gaya Jayaprakash Narayan gives his life to Vinoba Bhave’s movement, which asks landowners to give land away.",
+    "s": [
+     "k-cholkar",
+     "l-jp-ssd"
+    ]
+   },
+   {
+    "d": "1 November 1956",
+    "t": "Bihar loses Purulia and a strip in the north-east to West Bengal.",
+    "s": [
+     "w-sract",
+     "w-purulia"
+    ]
+   },
+   {
+    "d": "31 January 1961",
+    "t": "Shri Krishna Sinha dies in Patna. He had led Bihar since 1946.",
+    "s": [
+     "w-sk-sinha"
+    ]
+   },
+   {
+    "d": "28 February 1963",
+    "t": "Rajendra Prasad, the first President of India, dies in Patna.",
+    "s": [
+     "w-rprasad"
     ]
    }
   ]

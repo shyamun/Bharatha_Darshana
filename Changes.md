@@ -11,6 +11,7 @@ Readers do not see any of this yet. The chapter opens when it is complete.
 - From the states: Madras 1953–1954, the schools of three hours a day, “kula kalvi”, and the fall of C. Rajagopalachari. Four newspaper reports.
 - From the states: Andhra 1953–1955, a capital and a government decided by one vote, and the election the communists lost. Six newspaper reports.
 - From the states: Madhya Pradesh 1954–1956, the ninety-nine questions of the Niyogi committee about missionaries and conversion. Three newspaper reports.
+- All 36 states and union territories have facts for these years, 131 in all, each with a date and a source, and nineteen new places on the map.
 - A second paper can speak now: The Economic Weekly, for the years in which no free issue of The Bombay Chronicle was found. The app names every paper on the page of the chapter and on the home page.
 
 ## 0.5: The news of the time (23 December 2026)

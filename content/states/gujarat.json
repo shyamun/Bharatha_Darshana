@@ -28,6 +28,11 @@
    "n": "Bhuj",
    "lon": 69.67,
    "lat": 23.25
+  },
+  {
+   "n": "Ahmedabad",
+   "lon": 72.58,
+   "lat": 23.03
   }
  ],
  "chapters": {
@@ -86,6 +91,37 @@
     "s": [
      "w-saurashtra",
      "p-menon"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "8 August 1956",
+    "t": "In Ahmedabad the police shoot at students who want a state of their own. Between five and eight of them die.",
+    "s": [
+     "w-mahagujarat"
+    ]
+   },
+   {
+    "d": "1957",
+    "t": "Indulal Yagnik, the leader of the movement for Gujarat, wins the Lok Sabha seat of Ahmedabad.",
+    "s": [
+     "w-yagnik"
+    ]
+   },
+   {
+    "d": "1 May 1960",
+    "t": "Gujarat becomes a state. Its first chief minister is Jivraj Mehta, who was once Gandhi’s doctor.",
+    "s": [
+     "w-gujarat",
+     "w-jivraj"
+    ]
+   },
+   {
+    "d": "5 April 1961",
+    "t": "Nehru lays the first stone for a dam on the Narmada. It is opened only in 2017.",
+    "s": [
+     "w-sardarsarovar"
     ]
    }
   ]

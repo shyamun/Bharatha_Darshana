@@ -22,6 +22,11 @@
    "n": "Rewa",
    "lon": 81.3,
    "lat": 24.53
+  },
+  {
+   "n": "Jabalpur",
+   "lon": 79.95,
+   "lat": 23.17
   }
  ],
  "chapters": {
@@ -73,6 +78,31 @@
     "s": [
      "p-menon",
      "w-bhopal"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "1 November 1956",
+    "t": "Madhya Bharat, Vindhya Pradesh and Bhopal become part of Madhya Pradesh. Nagpur goes to Bombay. Bhopal is the new capital.",
+    "s": [
+     "w-mp",
+     "w-sract"
+    ]
+   },
+   {
+    "d": "31 December 1956",
+    "t": "Ravi Shankar Shukla dies after two months as chief minister of the new state. Kailash Nath Katju comes from Delhi to take his place.",
+    "s": [
+     "w-shukla",
+     "w-katju"
+    ]
+   },
+   {
+    "d": "February 1961",
+    "t": "Riots in Jabalpur after a newspaper report about a crime. Officially 55 people die, most of them Muslims. Others count over 200. Nehru is bitter about the leaders of his own party there, who had stayed at home.",
+    "s": [
+     "w-jabalpur"
     ]
    }
   ]

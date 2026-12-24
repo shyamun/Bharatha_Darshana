@@ -17,6 +17,11 @@
    "n": "Jagdalpur, Bastar",
    "lon": 82.03,
    "lat": 19.08
+  },
+  {
+   "n": "Bhilai",
+   "lon": 81.38,
+   "lat": 21.19
   }
  ],
  "chapters": {
@@ -50,6 +55,30 @@
     "s": [
      "p-menon",
      "w-bastar"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "1955 – 1959",
+    "t": "At Bhilai a steel plant is built with help from the Soviet Union. It starts work in 1959.",
+    "s": [
+     "w-bhilai"
+    ]
+   },
+   {
+    "d": "1 November 1956",
+    "t": "The new Madhya Pradesh keeps Chhattisgarh. Khubchand Baghel, a doctor who sits in the assembly, speaks for a state of its own.",
+    "s": [
+     "w-sract",
+     "w-baghel"
+    ]
+   },
+   {
+    "d": "September 1958",
+    "t": "The Centre starts the Dandakaranya project. Refugees from East Pakistan are to get land in the forests here and in Orissa.",
+    "s": [
+     "w-dandak"
     ]
    }
   ]

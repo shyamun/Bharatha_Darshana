@@ -16,6 +16,11 @@
    "n": "Kargil",
    "lon": 76.13,
    "lat": 34.56
+  },
+  {
+   "n": "Rezang La",
+   "lon": 78.8,
+   "lat": 33.42
   }
  ],
  "chapters": {
@@ -49,6 +54,36 @@
     "t": "China closes the border between Nubra and Xinjiang. The old trade across the mountains ends.",
     "s": [
      "w-ladakh"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "d": "1957",
+    "t": "Delhi learns that China has built a road across Aksai Chin, a high desert that India counts as part of Ladakh.",
+    "s": [
+     "w-aksai"
+    ]
+   },
+   {
+    "d": "October 1959",
+    "t": "An Indian police patrol meets Chinese troops near the Kongka Pass. Ten policemen die and ten are taken prisoner.",
+    "s": [
+     "w-kongka"
+    ]
+   },
+   {
+    "d": "1962",
+    "t": "The monk Kushok Bakula Rinpoche lets the army turn part of his Pethub monastery into a hospital.",
+    "s": [
+     "w-bakula"
+    ]
+   },
+   {
+    "d": "18 November 1962",
+    "t": "At Rezang La a company of the Kumaon Regiment under Major Shaitan Singh defends its post against the Chinese. Singh dies and receives the Param Vir Chakra, India’s highest medal for bravery.",
+    "s": [
+     "w-rezang"
     ]
    }
   ]
