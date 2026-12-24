@@ -150,7 +150,7 @@ const PARTS = {
         }));
         check(got.order === 'story numbers days people open sides agree tellings outside sources' && got.parts >= 3 && !got.bare && got.numbers > 0 && got.who > 0, `${kind} ${name}: the whole story comes first (${JSON.stringify(got)})`);
       }
-      const link = page.locator('#story a[href^="#"]').first();
+      const link = page.locator('#story a[href^="#person-"]').first();   // a name, not the number of a source
       const to = (await link.getAttribute('href')).slice(1);
       await link.click(); await ready(page, to);
       check(true, `${kind}: a name in the story opens its page`);

@@ -1,5 +1,11 @@
 # Changes
 
+## 0.7: More stories from the states (from 24 December 2026)
+
+- **Maharashtra and Gujarat, 1955–1960: “Two brothers, one city”.** How the big state of Bombay broke in two, with eight newspaper reports from the first plan to the paper forts of April 1960. Both sides speak on four questions: whose city Bombay is, who is to blame for the dead, whose front the Samiti was, and whether one brother must pay for the other. C. D. Deshmukh, M. S. Aney and Valvi, a member for the Adivasis, stand outside the two camps.
+- Four new people: S. M. Joshi, P. K. Atre, Indulal Yagnik and Yashwantrao Chavan. S. A. Dange now has a view from each side.
+- Fourteen more portraits, all free to use: 73 of 118 people have one.
+
 ## 0.6: Chapter 3, Nehru's India (24 December 2026)
 
 **Chapter 3, 1950–1964**
