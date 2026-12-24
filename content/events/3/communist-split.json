@@ -1,0 +1,642 @@
+{
+ "id": "communist-split",
+ "chapter": 3,
+ "n": 12,
+ "when": "April 1964 to March 1965",
+ "start": "1964-04-11",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "andhra-pradesh",
+  "west-bengal",
+  "kerala",
+  "maharashtra",
+  "tamil-nadu",
+  "punjab",
+  "tripura"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Vijayawada",
+   "lon": 80.65,
+   "lat": 16.51
+  },
+  {
+   "n": "Tenali",
+   "lon": 80.64,
+   "lat": 16.24
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.85,
+   "lat": 18.95
+  },
+  {
+   "n": "Trivandrum",
+   "lon": 76.95,
+   "lat": 8.52
+  }
+ ],
+ "title": "The comrades part ways",
+ "oneLine": "On 11 April 1964 thirty-two leaders walk out of the council of the Communist Party. By the end of the year India has two communist parties, and about 900 members of one of them are in jail without a trial.",
+ "story": [
+  {
+   "h": "Friend or enemy?",
+   "d": "1947 to 1961",
+   "p": [
+    {
+     "t": "Since 1947 the Communist Party had argued about one question: was the Congress a friend or an enemy? In 1948 it {#2-communist-revolt|called for a rising}, and a few years later it turned to elections. In April 1961 it met in Vijayawada. One wing, around {s-a-dange|S. A. Dange}, wanted to work with the better part of the Congress. The other, with {b-t-ranadive|B. T. Ranadive} and {p-sundarayya|P. Sundarayya}, wanted to fight it. {e-m-s-namboodiripad|E. M. S. Namboodiripad} stood in between. A guest from Moscow, Mikhail Suslov, held them together.",
+     "s": [
+      "w-cpisplit"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "War and jail",
+   "d": "October and November 1962",
+   "p": [
+    {
+     "t": "Then {#3-china-war|China attacked}, and China was a communist country. The party’s council condemned the attack, but almost a third of its members voted against the text. On 22 November the government arrested about 1,000 leftists, most of them from the wing that wanted to fight the Congress. Many sat in jail for a year. Dange’s friends had given the police their names, some of them said. While they were away, his wing took over the party in Punjab and West Bengal.",
+     "s": [
+      "w-cpisplit"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Letters from an archive",
+   "d": "7 March 1964",
+   "p": [
+    {
+     "t": "A journalist found four old letters in the National Archives. They bore Dange’s name and the year 1924, when the British held him in prison. The writer offered them his services if they let him go. The Current, a Bombay weekly that fought the communists, printed them on 7 March. A forgery, said the leaders of the party. The other wing wanted an inquiry, and wanted Dange to leave the chair while the letters were discussed.",
+     "s": [
+      "w-cpisplit",
+      "l-cpi-sec64"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“You get out”",
+   "d": "9 to 11 April 1964",
+   "p": [
+    {
+     "t": "Dange stayed in the chair. “I will not vacate, you get out”, he shouted, so twelve members of the executive wrote. Two days later, on 11 April, the council met in New Delhi. Of the 65 members in the room 32 stood up and left, among them Sundarayya, Namboodiripad, {jyoti-basu|Jyoti Basu} and {a-k-gopalan|A. K. Gopalan}. They gathered at Gopalan’s house. The others suspended them. In July the thirty-two called a meeting in Tenali and in autumn a congress in Calcutta. In December the others met in Bombay. Now there were two parties with one name.",
+     "s": [
+      "l-cpi-32",
+      "w-cpisplit",
+      "l-cpi-splitters"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two parties",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "On 30 December 1964 the police came again. The left party worked for Peking, said the Home Minister, and about 900 of its members went to jail without a trial. In March 1965 Kerala voted, and it won more seats than anyone else. For this vote it had to take a new name, Communist Party of India (Marxist). From 1977 it governed West Bengal for 34 years. In Kerala the two parties have stood together since 1980. In May 2026 they lost that state too, and for the first time since 1977 no state had a communist government.",
+     "s": [
+      "p-ls-1965-03-11",
+      "w-kerala65",
+      "w-cpisplit",
+      "w-leftfront",
+      "w-ldf",
+      "k-dc-kerala26",
+      "k-dh-kerala26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-ew-1964-04-04"
+   ],
+   "from": "Leading article",
+   "h": "Comrades No More",
+   "t": [
+    "… it will in fact be the communists who will be fighting the other communists; and there could be no nastier battle. … Developments over the last few days indicate that the split in the Communist Party of India is almost inevitable. … And yet this is the party which till the other day was known for its iron cohesion and rigorous internal discipline."
+   ],
+   "front": 1
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-ew-1964-04-18"
+   ],
+   "from": "From a special correspondent",
+   "h": "Rift in the Andhra Communist Party",
+   "t": [
+    "The Communist party in India appears to be so deeply divided now that the prospects of its being able to function as a homogeneous party in the near future are very dim. … The faction led by Sundarayya and Basavapunniah openly accused the Rajasekhara Reddi-Rajeswara Rao faction of being soft to the Congress party and the Congress Government."
+   ],
+   "note": {
+    "t": "Rajeswara Rao’s side stayed, and he led it from December 1964 on.",
+    "s": [
+     "w-cpisplit"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1964-09-04"
+   ],
+   "h": "A Feeling of Drift",
+   "t": [
+    "The demonstrators were under orders of the pro-Russian wing of India’s divided Communist Party, which for the present is as dedicated to nonviolence as the pro-Peking wing is committed to violence. … The police contented themselves with arresting 11,000 demonstrators, including the top pro-Russian leader, S. A. Dange, and most were sentenced to only a week in prison."
+   ],
+   "note": {
+    "t": "They had marched against the price of food. The other party denied that it had any plans for violence.",
+    "s": [
+     "l-cpim-voice"
+    ]
+   }
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-ew-1965-01-02"
+   ],
+   "from": "Weekly note",
+   "h": "Left Communists in Jail",
+   "t": [
+    "… by timing the arrests within days of the adjournment of Parliament, the Government has laid itself open to the charge that it had sought to avoid having to explain its action in Parliament. … Nanda has denied that narrow considerations of party advantage in the elections had anything to do with the arrests. This may be the truth. Yet the elections in Kerala may have influenced the Government’s decision."
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-ew-1965-03-06"
+   ],
+   "from": "Leading article",
+   "h": "Left Communists after Kerala Election",
+   "t": [
+    "Before the election the Home Minister had often expressed the confident hope that the people of Kerala would reject the Left Communists and thus vindicate the Government’s punitive actions against them. … will he exploit the immunity granted by the Emergency and the Defence of India Rules to ignore public opinion so unequivocally expressed?"
+   ],
+   "note": {
+    "t": "Not all votes had been counted yet. In the end the left party had 40 seats and the Congress 36.",
+    "s": [
+     "w-kerala65"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "April 1961",
+    "t": "The party congress in Vijayawada almost breaks up. One wing wants to work with the better part of the Congress, the other wants to fight it. A guest from Moscow, Mikhail Suslov, holds them together.",
+    "s": [
+     "w-cpisplit"
+    ]
+   },
+   {
+    "d": "November 1962",
+    "t": "War with China. The council condemns the Chinese attack, but almost a third of its members vote against the text. Three weeks later about 1,000 leftists are arrested, most of them from the wing that wants to fight the Congress.",
+    "s": [
+     "w-cpisplit"
+    ]
+   },
+   {
+    "d": "7 March 1964",
+    "t": "The Bombay weekly The Current prints four letters from the National Archives. In 1924, they seem to show, S. A. Dange offered his services to the British from prison. “No such letters were ever written”, says the party’s leadership.",
+    "s": [
+     "w-cpisplit",
+     "l-cpi-sec64"
+    ]
+   },
+   {
+    "d": "11 April 1964",
+    "t": "Thirty-two of the 65 council members in the room walk out. A few days later the others suspend them.",
+    "s": [
+     "w-cpisplit",
+     "l-cpi-splitters"
+    ]
+   },
+   {
+    "d": "July to December 1964",
+    "t": "The left wing meets in Tenali and holds its own congress in Calcutta, with P. Sundarayya as its leader. The others hold theirs in Bombay. Both call themselves the Communist Party of India.",
+    "s": [
+     "w-cpisplit",
+     "l-cpim-prog64",
+     "l-cpi7-pol"
+    ]
+   },
+   {
+    "d": "30 December 1964",
+    "t": "About 900 members of the left party are arrested under the emergency rules of the war. The Home Minister, Gulzarilal Nanda, says that they work for Peking. There will be no trial.",
+    "s": [
+     "p-ls-1965-03-11",
+     "p-ls-1965-03-12",
+     "n-ew-1965-01-02"
+    ]
+   },
+   {
+    "d": "March 1965",
+    "t": "Kerala votes, and the left party wins the most seats, many of them for people in jail. No one finds a majority, and Delhi goes on governing the state.",
+    "s": [
+     "w-kerala65",
+     "n-ew-1965-03-06",
+     "p-ls-1965-03-11"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Council members who walked out on 11 April 1964",
+    "v": "32",
+    "note": "Of the 65 who were in the room",
+    "s": [
+     "w-cpisplit",
+     "l-cpi-splitters"
+    ]
+   },
+   {
+    "k": "Members of the left party arrested on 30 December 1964",
+    "v": "About 900",
+    "note": "Under the emergency rules of the war of 1962, without a trial",
+    "s": [
+     "p-ls-1965-03-11"
+    ]
+   },
+   {
+    "k": "Seats of the left party in Kerala, March 1965",
+    "v": "40 of 133",
+    "note": "The Congress won 36, the other communist party 3",
+    "s": [
+     "w-kerala65"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A quarrel about the Congress, answered with jail",
+  "right": "Two parties, and both of them look abroad"
+ },
+ "speakers": {
+  "left": "P. Sundarayya, M. Basavapunniah and Jyoti Basu of those who walked out, S. A. Dange and Hiren Mukerjee of those who stayed, the socialist Madhu Limaye, and M. A. Baby, Sitaram Yechury and D. Raja of the two parties today.",
+  "right": "P. K. Deo of the Swatantra Party, Hukam Chand Kachhavaiya of the Jana Sangh, M. S. Golwalkar of the RSS, N. C. Chatterjee, once president of the Hindu Mahasabha, Narendra Modi of the BJP, and writers in Organiser and Freedom First."
+ },
+ "agree": [
+  {
+   "t": "Into court, or out of jail. P. K. Deo of the Swatantra Party wanted the communists banned, but not “kept behind bars merely by executive fiat”. Hiren Mukerjee of the CPI asked the Home Minister: “Could there not be one prosecution?”",
+   "s": [
+    "p-ls-1965-03-12"
+   ]
+  },
+  {
+   "t": "The police cannot defeat an idea. Only “a right and positive faith” can, wrote M. S. Golwalkar of the RSS. The Communist Party “can never be crushed” by repression, wrote its comrades in Delhi.",
+   "s": [
+    "r-golwalkar",
+    "l-cpim-voice"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the party break?",
+   "left": {
+    "by": [
+     {
+      "p": "p-sundarayya",
+      "w": "1964"
+     },
+     {
+      "n": "M. Basavapunniah, Communist Party",
+      "w": "1963"
+     },
+     {
+      "p": "s-a-dange",
+      "w": "1963"
+     }
+    ],
+    "t": "Over the Congress, said those who walked out. S. A. Dange’s people were “tailing behind the bourgeoisie”, wrote the thirty-two, among them P. Sundarayya and Jyoti Basu. The quarrel was older than the one between Moscow and Peking, said M. Basavapunniah. It went back to 1947. Those who stayed turned it round. Whoever fights the Congress and nothing else ends in “unprincipled alliances” with the Muslim League, the DMK or the Swatantra Party, the council warned. For Dange it was China’s party that stood against the whole communist world. The walk-out, said the council, was part of “a worldwide move to divide and split”.",
+    "s": [
+     "l-cpi-appeal",
+     "l-cpi-17",
+     "l-cpi-splitters",
+     "l-dange63"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "P. K. Deo, Swatantra Party",
+      "w": "1965"
+     },
+     {
+      "n": "Ratan Sharda in Organiser",
+      "w": "2016"
+     },
+     {
+      "n": "M. D. Kini in Freedom First",
+      "w": "1963"
+     }
+    ],
+    "t": "Over Russia and China, said the Right. “It is only a reflection of some difference of opinion between Russia and China”, P. K. Deo of the Swatantra Party told the Lok Sabha. “There is no patriotic urge.” He trusted neither half. They were like Siamese twins: “if one is beaten, the other at once cries”. For M. D. Kini, in the liberal monthly Freedom First, communism was a church, and it was breaking in two like the Christian church five hundred years before. Ratan Sharda of Organiser does see a difference. One half supported China’s attack, he writes, and the other took a “more sober approach”.",
+    "s": [
+     "p-ls-1965-03-11",
+     "r-ff-sep63",
+     "r-org-decline16"
+    ]
+   }
+  },
+  {
+   "q": "Did their orders come from abroad?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1965"
+     },
+     {
+      "p": "s-a-dange",
+      "w": "1963"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1965"
+     }
+    ],
+    "t": "No, answered Jyoti Basu. “We do not agree with Chinese or Soviet Communist Parties on all issues”, he wrote to the Home Minister. But ideas may cross a border. “… since when has it become a crime to adopt ideas and institutions from outside India if they are conducive to our interests?” The tricolour and Parliament had not come down from the Ramayana either, he added. S. A. Dange hid his side less. The Soviet party was the “vanguard” of the communist world, he wrote. And the money from Peking? Hiren Mukerjee asked for proof. Congress people had borrowed from the Bank of China too, he said.",
+    "s": [
+     "l-cpim-voice",
+     "l-basu-pd65",
+     "l-dange63",
+     "p-ls-1965-03-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "P. K. Deo, Swatantra Party",
+      "w": "1965"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     },
+     {
+      "n": "Writers in Organiser",
+      "w": "2018"
+     }
+    ],
+    "t": "Yes, said the Right, and not only since 1964. The communists “always look to Russia and China for their inspiration and finance”, said P. K. Deo. M. S. Golwalkar found the idea itself foreign: “socialism is not a product of this soil. It is not in our blood and tradition.” Organiser compares two movements born in 1925. One “began as an appendage of the international Communist movement”, it writes, the other, the RSS, as “an indigenous Bharatiya movement”. The name alone gives it away, says the paper. It is not called Indian Communist Party, but Communist Party of India, one branch of many.",
+    "s": [
+     "p-ls-1965-03-11",
+     "r-golwalkar",
+     "r-org-two18"
+    ]
+   }
+  },
+  {
+   "q": "Should they have been locked up without trial?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1965"
+     },
+     {
+      "n": "Madhu Limaye, socialist",
+      "w": "1965"
+     },
+     {
+      "p": "jyoti-basu",
+      "w": "1965"
+     }
+    ],
+    "t": "No, said all of the Left, rivals too. Between the two parties lay “very serious and basic differences”, said Hiren Mukerjee, but “with all our strength, we condemn this flagrant misuse of power against them”. Do not “give them a bad name and hang them”. In its booklet of 45 pages the government had dug up a mountain, said the socialist Madhu Limaye, and found a mouse, and a dead one (our translation). Jyoti Basu wanted a judge: “I challenge the Home Minister to prove to the satisfaction of a Court of law that a single circular or document as alleged by him has been issued by our Party leaders”.",
+    "s": [
+     "p-ls-1965-03-11",
+     "l-cpim-voice"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Hukam Chand Kachhavaiya, Jana Sangh",
+      "w": "1965"
+     },
+     {
+      "n": "P. K. Deo, Swatantra Party",
+      "w": "1965"
+     },
+     {
+      "p": "n-c-chatterjee",
+      "w": "1965"
+     }
+    ],
+    "t": "Not like this, said the Right, but part of it was glad of the blow. Hukam Chand Kachhavaiya thanked the minister in the name of the Jana Sangh. The whole party should be outlawed, he said. Yet its people belonged before a judge: by locking them up “you have made heroes and leaders of them” (our translation). P. K. Deo asked for a ban too, but A. K. Gopalan “should be properly tried in a court of law”. N. C. Chatterjee, once president of the Hindu Mahasabha, had won his seat with communist support. He could not believe that Gopalan was “guilty of any treasonable or any traitorous activity”.",
+    "s": [
+     "p-ls-1965-03-11",
+     "w-ncchatterjee"
+    ]
+   }
+  },
+  {
+   "q": "Why is the Left so small today?",
+   "left": {
+    "by": [
+     {
+      "n": "M. A. Baby, CPI(M)",
+      "w": "2026"
+     },
+     {
+      "n": "D. Raja, CPI",
+      "w": "2016"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2022"
+     }
+    ],
+    "t": "Its leaders look at themselves first. In May 2026 the CPI(M) lost Kerala, the last state with a Left government. “The party will undergo self-scrutiny”, said its general secretary, M. A. Baby. What it had corrected before was not enough: “This time we will go further.” But Delhi had also tried to “financially strangulate” Kerala, he said. D. Raja of the CPI wants to undo 1964. “I don’t think those issues remain today”, he said of the old quarrels. “Coming together, becoming one entity is our wish”. Sitaram Yechury of the CPI(M) was more careful, and spoke of “the working together of the Left Parties”.",
+    "s": [
+     "l-baby26",
+     "l-raja16",
+     "l-kannur22",
+     "k-dc-kerala26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Lakshmi Ranjith in Organiser",
+      "w": "2026"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Because it never belonged here, says the Right. “For the first time in 50 years, there is not a single Communist-ruled state government in India”, wrote Lakshmi Ranjith in Organiser after the vote in Kerala. It was the “funeral” of an ideology “that never reconciled itself with the aspirations of a modern, Hindu-rooted India”. Narendra Modi sees no principle left in it. “The Congress and the Communists are each other’s enemies in Kerala, but in other states, they are BFFs”, he said in 2024, best friends forever. M. S. Golwalkar had not hoped for votes or police. Only faith, he wrote, makes people “rise above the base appeal of Communism”.",
+    "s": [
+     "r-org-kerala26",
+     "r-modi-bff24",
+     "r-golwalkar"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "Communist Party, in the Lok Sabha",
+    "when": "11 March 1965",
+    "text": "But let him remember that when the bell of repression tolls, it also tolls for thee of the Swatantra party!",
+    "s": [
+     "p-ls-1965-03-11"
+    ]
+   },
+   {
+    "p": "jyoti-basu",
+    "who": "Jyoti Basu",
+    "role": "The left party, in his answer to the Home Minister",
+    "when": "12 January 1965",
+    "text": "According to us revolution is not meant for import or export.",
+    "s": [
+     "l-cpim-voice"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "P. K. Deo",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "11 March 1965",
+    "text": "I am sure if China and Russia join hands tomorrow, these two parties will immediately form into one party.",
+    "s": [
+     "p-ls-1965-03-11"
+    ]
+   },
+   {
+    "p": "m-s-golwalkar",
+    "who": "M. S. Golwalkar",
+    "role": "Head of the RSS, in Bunch of Thoughts",
+    "when": "1966",
+    "text": "Communism takes root only where faith is shattered.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Were the Dange letters really forged?",
+    "a": "Nobody could prove it. “The real truth is that no such letters were ever written”, the party’s leaders said at once. But they had been found in the National Archives. So the party asked seven of its own. Five called the letters “not likely to be genuine”. Two, Bhupesh Gupta and Sohan Singh Josh, wrote that “it does not stand proved that any of the four ‘Dange letters’ is forged”, though they would not call them genuine either. All seven found no proof that S. A. Dange had ever been a British agent. When they were ready, in December 1964, the party was already two parties.",
+    "s": [
+     "l-cpi-sec64",
+     "l-cpi7-dange",
+     "w-cpisplit"
+    ]
+   },
+   {
+    "q": "Why did a picture of Mao hang in Tenali?",
+    "a": "In July 1964, less than two years after the war with China, the left wing met under a large portrait of Mao, next to Marx and Lenin. Some comrades had put it up “without taking into consideration all aspects of the question”, Jyoti Basu explained later. The leaders decided not to do it again. But he did not hide what he thought of the man, “a great Marxist leader who has achieved revolution in his own country”. The new programme promised “peaceful means”. A few lines on it said that rulers never give up power “voluntarily”, and that the party must be ready for “all contingencies”.",
+    "s": [
+     "w-cpisplit",
+     "l-cpim-voice",
+     "l-cpim-prog64"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did the Jana Sangh govern with the communists?",
+    "a": "Yes, from 1967. In Uttar Pradesh its 98 members and 14 of the CPI backed the same chief minister, and in Bihar they joined hands too. “But we are all children of Bharat Mata”, wrote Organiser. “This is pragmatism and not opportunism”, said Atal Bihari Vajpayee. Deendayal Upadhyaya would work even with the left communists, if it served the people. Balraj Madhok, of the same party, later spoke of a “great loss”. We know these words from a paper of the rival Swatantra Party. It collected them to show that the Jana Sangh was not really against the communists at all.",
+    "s": [
+     "w-svd",
+     "r-swat-js70"
+    ]
+   },
+   {
+    "q": "May one ban a party for what it thinks?",
+    "a": "The Swatantra Party stood for freedom from the state. Yet P. K. Deo had asked for years that the communists be banned. Hukam Chand Kachhavaiya of the Jana Sangh likened them to bedbugs and mosquitoes that need DDT (our translation). In the same speech he complained that workers of his own party sat in jail under the same rules. The RSS itself {#2-rss-ban|had been banned in 1948}. Deendayal Upadhyaya warned in 1967 of people “who see a Communist hand behind every agitation”. The communists were no better: in December 1964 the CPI asked for a ban on the RSS.",
+    "s": [
+     "p-ls-1965-03-11",
+     "r-ddu-sarma",
+     "l-cpi7-pol"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Gulzarilal Nanda, the Home Minister, 12 March 1965",
+   "t": "It was done “out of painful necessity, to protect the vital interests of the nation”. He did not want a trial. This was “a big party, a big force”, and in court “lawyers will go on arguing and they will go on doing their job”. Had they blown up any bridges? “… we did not allow them to go to that extent”. He hoped for “an Indian Communist Party, shorn of its foreign nexus”.",
+   "s": [
+    "p-ls-1965-03-12"
+   ]
+  },
+  {
+   "who": "The Supreme Court, 23 July 1964",
+   "t": "In Tripura 68 people had been locked up under the emergency rules of the war. Those still in jail went to court, among them Biren Dutta, a member of the Lok Sabha. The order to keep them there was not clear, the judges found, and it had to be. “After all, the liberty of the citizen is in question”. They were “to be set at liberty at once”. Within a month they were arrested again, a left communist told the House.",
+   "s": [
+    "p-sc-biren",
+    "p-ls-1965-03-11"
+   ]
+  },
+  {
+   "who": "Hari Vishnu Kamath of the Praja Socialists, 11 March 1965",
+   "t": "Maybe the left communists are “agents of China”, he said. “But is it not the pot calling the kettle black?” Until August 1962 the Congress itself had followed “more or less the same policy” on China as the communists. When his own party warned of the danger, it was called a party of “war mongers”.",
+   "s": [
+    "p-ls-1965-03-11"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Moscow and Peking, or the Congress?",
+   "t": "Did the party break because the communist world was breaking? Many think so, and part of the CPI has said so ever since. Many scholars look closer to home. Thomas Nossiter finds the “fundamental cleavage” older than the rupture between Moscow and Peking. The question was what to do about Nehru, and whether one can change India by its Constitution. A study of 1965 follows the quarrel back to the founding of the party. Others say that the world, the country and the states cannot be taken apart here. The thirty-two admitted that they did not agree on everything either: “We do have our differences among ourselves.”",
+   "s": [
+    "w-cpisplit",
+    "l-cpi-appeal"
+   ]
+  },
+  {
+   "q": "Which half was larger?",
+   "t": "Each said that it was. The left party counted 104,421 members at its congress in Calcutta, 60 of 100 of the old party. The other counted 107,763 and said that only 30 of 100 had gone. The American State Department guessed at 70,000 for the left party and 55,000 for the other. In the Lok Sabha it was the other way round: 18 members stayed, 11 went, and three could not decide.",
+   "s": [
+    "w-cpisplit"
+   ]
+  }
+ ],
+ "people": [
+  "s-a-dange",
+  "p-sundarayya",
+  "jyoti-basu",
+  "e-m-s-namboodiripad",
+  "a-k-gopalan",
+  "hiren-mukerjee",
+  "sitaram-yechury",
+  "m-s-golwalkar",
+  "n-c-chatterjee",
+  "deendayal-upadhyaya",
+  "atal-bihari-vajpayee",
+  "balraj-madhok",
+  "narendra-modi"
+ ]
+}

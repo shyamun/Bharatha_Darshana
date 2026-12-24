@@ -175,8 +175,12 @@ def check_news(ev):
         check_sources(at, item["s"])
         if issue[1] not in papers:
             err(at, f"index.json does not say which paper '{issue[1]}' is and where it stood")
-        if not sources.get(sid, {}).get("d", "").startswith(f"{make_lists.day(issue[2])}, "):
-            err(at, f"source {sid} needs its date and page, like '{make_lists.day(issue[2])}, front page'")
+        said, printed = sources.get(sid, {}).get("d", ""), make_lists.day(issue[2])
+        if papers.get(issue[1], {}).get("noPage"):       # an archive that gives the text but not the page
+            if said != printed:
+                err(at, f"source {sid} needs its date, like '{printed}'")
+        elif not said.startswith(f"{printed}, "):
+            err(at, f"source {sid} needs its date and page, like '{printed}, front page'")
         if sources.get(sid, {}).get("k") != "news":
             err(at, f"source {sid} needs the mark news")
         if not 1 <= item.get("at", 0) <= len(ev.get("story") or []):

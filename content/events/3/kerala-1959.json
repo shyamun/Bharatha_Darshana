@@ -1,0 +1,629 @@
+{
+ "id": "kerala-1959",
+ "chapter": 3,
+ "n": 1,
+ "state": "kerala",
+ "when": "1957 – 1959",
+ "start": "1957-04-05",
+ "place": "Trivandrum",
+ "touches": [
+  "kerala",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Trivandrum",
+   "lon": 76.95,
+   "lat": 8.52
+  },
+  {
+   "n": "Angamaly",
+   "lon": 76.39,
+   "lat": 10.2
+  },
+  {
+   "n": "Trichur",
+   "lon": 76.21,
+   "lat": 10.52
+  },
+  {
+   "n": "Changanacherry",
+   "lon": 76.54,
+   "lat": 9.45
+  }
+ ],
+ "title": "Twenty-eight months",
+ "oneLine": "In 1957 Kerala votes the communists into power. They touch the land and the schools. Two years later great crowds are in the streets against them, and Delhi sends them home.",
+ "story": [
+  {
+   "h": "The communists win",
+   "d": "Spring 1957",
+   "p": [
+    {
+     "t": "Kerala is a new state. It was put together in November 1956, when {#3-new-map|the map of India was drawn again by language}. In March 1957 it votes for the first time. The Congress has more votes, 38 of 100 against 35. But the communists win 60 of the 126 seats, and five independents support them.",
+     "s": [
+      "w-kerala57",
+      "l-karat-ems17"
+     ]
+    },
+    {
+     "t": "On 5 April {e-m-s-namboodiripad|E. M. S. Namboodiripad} becomes chief minister. Nowhere has a communist party come to power by itself in free elections before.",
+     "s": [
+      "l-karat-ems17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Police, schools, land",
+   "d": "April 1957 – June 1959",
+   "p": [
+    {
+     "t": "The first order says that no tenant may be driven off the land. The police are told to stay out of strikes.",
+     "s": [
+      "l-karat-ems17",
+      "p-ls-1959-08-19"
+     ]
+    },
+    {
+     "t": "Then come two laws. Many schools belong to churches and caste societies. Now the state pays their teachers, and managers may hire only from a list that it has approved. If a school breaks the rules, the state can take it over. The Supreme Court finds that some clauses hurt the rights of minorities. They are changed, and in February 1959 the law is signed.",
+     "s": [
+      "w-vimochana",
+      "k-lhi-ems"
+     ]
+    },
+    {
+     "t": "The land law is passed on 10 June 1959. Tenants may buy the land they farm. A family of five may keep 15 acres of good rice land, and no more.",
+     "s": [
+      "w-vimochana",
+      "l-ems-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The struggle in the streets",
+   "d": "June – July 1959",
+   "p": [
+    {
+     "t": "The Catholic clergy and the Nair Service Society of Mannath Padmanabhan have been rivals for decades. Now they march together. The Congress, the Praja Socialists and the Muslim League join them. They call it the “liberation struggle”. Schools close, crowds block the offices. On 13 June the police fire at Angamaly, and seven people die. By the end of July at least 15 have been shot dead, and thousands are in jail.",
+     "s": [
+      "w-vimochana",
+      "k-lhi-ems",
+      "l-ems-28",
+      "n-ew-1959-06-27"
+     ]
+    },
+    {
+     "t": "{jawaharlal-nehru|Nehru} comes for three days and sees “thick walls of hatred everywhere”. His daughter {indira-gandhi|Indira Gandhi} is president of the Congress now. He advises the communists to resign and to call an election. On 14 July their party says no.",
+     "s": [
+      "p-ls-1959-08-19",
+      "k-lhi-ems",
+      "l-basu-memoir"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Dismissed",
+   "d": "31 July 1959",
+   "p": [
+    {
+     "t": "The President dismisses the government, though it still has its majority. The assembly is dissolved, and Delhi rules Kerala. In August Parliament debates it for three days. {s-a-dange|S. A. Dange} and {a-k-gopalan|A. K. Gopalan} speak for the communists, {atal-bihari-vajpayee|Atal Bihari Vajpayee} and {minoo-masani|Minoo Masani} against them. The vote is 270 to 38.",
+     "s": [
+      "w-vimochana",
+      "p-ls-1959-08-17",
+      "p-ls-1959-08-19",
+      "p-ls-1959-08-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Afterwards",
+   "d": "1960 and after",
+   "p": [
+    {
+     "t": "In February 1960, 86 of 100 voters go to the polls. The Congress, the Praja Socialists and the Muslim League stand together and win 94 seats. The communists win 29, though they have a million more votes than before. The school law is softened. The land law falls in court and comes back in 1963, weaker.",
+     "s": [
+      "w-kerala60",
+      "n-ew-1960-02-13",
+      "w-vimochana"
+     ]
+    },
+    {
+     "t": "In 1967 E. M. S. Namboodiripad is chief minister again. President’s rule has been used 134 times by now. In 1994 the Supreme Court set limits to it.",
+     "s": [
+      "w-ems",
+      "w-presrule"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-ew-1957-03-30"
+   ],
+   "from": "Leading article",
+   "h": "Question Mark Over Kerala",
+   "t": [
+    "The tiny State of Kerala is making history. For the first time in any country, Communists have been voted to power through the democratic electoral process of the ballot box. … There is no reason for panic."
+   ],
+   "note": {
+    "t": "One tiny country had been earlier. In San Marino, communists and socialists were voted in together in 1945.",
+    "s": [
+     "l-karat-ems17"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-ew-1957-04-13"
+   ],
+   "from": "Leading article",
+   "h": "Kerala Policy Statement",
+   "t": [
+    "There is nothing new or revolutionary; such statements could have come from any Congress Government. The only difference is—and this will worry those who do not like the Communist way of thinking—that Communists will try to carry out the programme outlined in the policy statement; they may hasten the pace."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-ew-1959-06-13"
+   ],
+   "from": "Weekly note",
+   "h": "Threat to Democracy In Kerala",
+   "t": [
+    "The threat to democracy in Kerala is real. It has not come from Communists; but from communalists headed by the Catholics. Political parties like the Congress and the P S P have become the camp-followers of the latter, however strongly the leaders of those parties outside the State may deny the charge."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-ew-1959-06-27"
+   ],
+   "from": "From a correspondent in Trichur",
+   "h": "Situation in Kerala",
+   "t": [
+    "One reads the newspapers and gets the impression that the whole place is aflame. But here in Trichur—and this is supposed to be one of the centres of this mass upsurge—there is hardly anything happening.",
+    "… If they are so sure of popular support, why this shooting, instead of hose pipes; police methods instead of political techniques for dealing with opposition?"
+   ],
+   "note": {
+    "t": "“They” are the communists. The writer blames the Congress as well.",
+    "s": [
+     "n-ew-1959-06-27"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1959-08-10"
+   ],
+   "h": "Crackdown in Kerala",
+   "t": [
+    "As India’s only Communist-run state … Kerala should have been a show place for Asia’s Reds. Instead, it seemed to violate almost every promise that a workers’ paradise is supposed to offer.",
+    "… On four separate occasions, the police fired into crowds. They killed 15 people, slapped 10,000 Gandhi-style demonstrators in jail."
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-ew-1960-02-13"
+   ],
+   "from": "Leading article",
+   "h": "Kerala at the Crossroads",
+   "t": [
+    "The results of the election reveal that the Communists have been able to strengthen their mass base and poll a little over a million votes more than in 1957.",
+    "… It is the claim of the Communists that they were only implementing Nehru’s economic policies which the Congress had failed to do. Basically, they are right. But, they made two mistakes in implementing them. First, they were in a hurry …"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 April 1957",
+    "t": "E. M. S. Namboodiripad becomes chief minister. The communists have 60 of 126 seats, and five independents support them.",
+    "s": [
+     "w-kerala57",
+     "l-karat-ems17"
+    ]
+   },
+   {
+    "d": "April 1957",
+    "t": "Their first act: no landlord may drive a tenant out. In July the police are told to keep out of strikes.",
+    "s": [
+     "l-karat-ems17",
+     "p-ls-1959-08-19"
+    ]
+   },
+   {
+    "d": "February 1959",
+    "t": "The school law comes into force, after a long fight before the Supreme Court. The state pays the teachers of private schools and has a say in who is hired.",
+    "s": [
+     "w-vimochana",
+     "l-karat-ems17"
+    ]
+   },
+   {
+    "d": "10 June 1959",
+    "t": "The assembly passes the land law. Two days later the opposition begins its struggle in the streets.",
+    "s": [
+     "l-ems-28"
+    ]
+   },
+   {
+    "d": "13 June 1959",
+    "t": "At Angamaly the police fire on a crowd. Seven people die.",
+    "s": [
+     "w-vimochana"
+    ]
+   },
+   {
+    "d": "31 July 1959",
+    "t": "The President dismisses the government and dissolves the assembly.",
+    "s": [
+     "w-vimochana",
+     "n-tm-1959-08-10"
+    ]
+   },
+   {
+    "d": "1 February 1960",
+    "t": "Kerala votes again. The Congress, the Praja Socialists and the Muslim League stand together and win.",
+    "s": [
+     "w-kerala60"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the communists in 1957 and in 1960",
+    "v": "60, then 29",
+    "note": "Of 126. Yet their share of the votes rose from 35 to 39 percent",
+    "s": [
+     "w-kerala57",
+     "w-kerala60"
+    ]
+   },
+   {
+    "k": "People shot dead by the police in the summer of 1959",
+    "v": "15 or more",
+    "note": "One account says at least 20",
+    "s": [
+     "w-vimochana",
+     "k-lhi-ems"
+    ]
+   },
+   {
+    "k": "Voters who went to the polls in 1960",
+    "v": "86 of 100",
+    "note": "In 1957 it had been 65",
+    "s": [
+     "w-kerala60"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Dismissed for what they did for the poor",
+  "right": "A government that had put its party above the law"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad, the chief minister, S. A. Dange and A. K. Gopalan of the Communist Party, Braj Raj Singh of Lohia’s Socialist Party. Later: Prakash Karat of the CPI(M).",
+  "right": "Atal Bihari Vajpayee of the Jana Sangh, Minoo Masani and C. Rajagopalachari of the Swatantra Party, P. K. Deo of Orissa and M. S. Golwalkar, head of the RSS. Later: writers in Organiser."
+ },
+ "agree": [
+  {
+   "t": "The Congress had only itself to blame for 1957. People were “disgusted with the corruption of the Congress party”, said S. A. Dange. The root cause was “the unpopularity earned by the party that had been in office”, wrote C. Rajagopalachari.",
+   "s": [
+    "p-ls-1959-08-17",
+    "r-rajaji-satyam"
+   ]
+  },
+  {
+   "t": "E. M. S. Namboodiripad was an honest man. C. Rajagopalachari, no friend of his party, called him “a man of character” in public.",
+   "s": [
+    "r-rajaji-satyam"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to dismiss them?",
+   "left": {
+    "by": [
+     {
+      "p": "s-a-dange",
+      "w": "1959"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1959"
+     },
+     {
+      "n": "Braj Raj Singh, Socialist Party",
+      "w": "1959"
+     }
+    ],
+    "t": "No, said the communists. They still had their majority. “It is alleged”, the Governor’s report said again and again. Was it not his duty to find out what was true, asked A. K. Gopalan. The other side would not even talk, said S. A. Dange: “On bended knees they would go to the British Governor for a conference, but with us poor people, no conference.” The Left was split. The Praja Socialists had marched against them. Braj Raj Singh of Lohia’s Socialists was for the protest but against Delhi. One more week, he said, and they would have fallen by themselves. Now they were martyrs.",
+    "s": [
+     "p-ls-1959-08-17",
+     "p-ls-1959-08-19",
+     "p-ls-1959-08-20",
+     "w-vimochana"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1959"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1959"
+     },
+     {
+      "p": "c-rajagopalachari",
+      "w": "1959"
+     }
+    ],
+    "t": "The Right was split. Atal Bihari Vajpayee praised the act and blamed only the delay. Between a party and a government there runs a line, he said, like the one that Lakshmana drew to protect Sita. In Kerala it had been wiped out. Minoo Masani voted for it as well, but he wished that something like a court had looked into it first. And the sharpest enemy of communism in the country called it wrong. “I do not like the Communist Party but this is not the way to deal with it”, wrote C. Rajagopalachari. The Congress was “laying the axe at the root of parliamentary democracy”.",
+    "s": [
+     "p-ls-1959-08-20",
+     "p-ls-1959-08-17",
+     "r-rajaji-satyam"
+    ]
+   }
+  },
+  {
+   "q": "Whose side were the police on?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1959"
+     },
+     {
+      "p": "s-a-dange",
+      "w": "1959"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1959"
+     }
+    ],
+    "t": "On nobody’s side, for once. “… it is not the job of the police to suppress the trade union, peasant and other mass activities”, wrote E. M. S. Namboodiripad. They should catch those who commit “ordinary crimes”. Elsewhere the owner calls, and the police clear the strikers away. “For whom is there insecurity?”, asked S. A. Dange. “For the exploiters who want to suppress the workers?” A. K. Gopalan turned the charge around: “The policy was not to crush democracy. The policy was to crush bureaucracy, the bureaucracy which only helped the vested interests”. Equality before the law had now reached the poor as well.",
+    "s": [
+     "l-ems-28",
+     "p-ls-1959-08-17",
+     "p-ls-1959-08-19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1959"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1959"
+     }
+    ],
+    "t": "On the side of one party, said Atal Bihari Vajpayee, who had travelled through Kerala that summer. Where workers did not follow the communists, the fine new rule was put on the shelf, and the police stepped in. One of them told him that he had been woken at night and shown a knife: join our union, or do not sleep on this pavement again. Party cells held courts of their own and sent out summons. Minoo Masani spoke of “a subdued terror against all who would not line up with them”. Only the Constitution stood between Kerala and the fate of Hungary and Tibet.",
+    "s": [
+     "p-ls-1959-08-20",
+     "p-ls-1959-08-17"
+    ]
+   }
+  },
+  {
+   "q": "Was it a rising of the people?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1959"
+     },
+     {
+      "n": "Prakash Karat, CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "It was made from above, say the communists. The Nair leader Mannath Padmanabhan and the Christian clergy had been “king-makers” for thirty years, wrote E. M. S. Namboodiripad, and always against each other. When nobody asked them any more, they “joined hands”. Their unity had one idea only: “keep the Communists out”. Prakash Karat lists what was attacked: “government schools, cooperative-run toddy shops, state transport buses”. And he sees a foreign hand. An American ambassador, he recalls, admitted later that the CIA had paid the Congress to fight the communists, “the first time for Kerala”.",
+    "s": [
+     "l-ems-28",
+     "l-karat-ems17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1959"
+     },
+     {
+      "n": "Organiser on Mannath Padmanabhan",
+      "w": "2021"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1966"
+     }
+    ],
+    "t": "Yes, said Atal Bihari Vajpayee. The people rose first, and the parties came later. Had they stayed away, the flood would have carried them off too. Organiser honours Mannath Padmanabhan, who led them, as “the Hindu reformer who brought down the first Communist Govt in Kerala”. But the head of the RSS himself was uneasy. Christian leaders had said that Kerala should be ruled “either by the Catholics or by the Communists”, wrote M. S. Golwalkar. And for the Muslim League the struggle was “a golden opportunity to come out in the open”.",
+    "s": [
+     "p-ls-1959-08-20",
+     "r-org-mannath",
+     "r-golwalkar"
+    ]
+   }
+  },
+  {
+   "q": "What is left of it today?",
+   "left": {
+    "by": [
+     {
+      "n": "Prakash Karat, CPI(M)",
+      "w": "2017"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1959"
+     }
+    ],
+    "t": "The land, says Prakash Karat. The government fell, but its ideas became the guide for those who came later. It “unleashed the powerful currents of agrarian reform and democratic transformation, the impact of which is still felt in our country today”. E. M. S. Namboodiripad had put the question behind it in one line: “will the cultivator be allowed to keep to himself, and enjoy, the fruits of his labour”, or must he hand over the greater part? Minimum wages, paid holidays, a say for the villages: later governments built on that. It was not even socialism, Karat adds. The Congress itself had once promised it.",
+    "s": [
+     "l-karat-ems17",
+     "l-ems-28"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Lakshmi Ranjith in Organiser",
+      "w": "2026"
+     },
+     {
+      "p": "c-rajagopalachari",
+      "w": "1959"
+     }
+    ],
+    "t": "A story that has come to its end, writes Lakshmi Ranjith in Organiser. In May 2026 the communists lost Kerala, their last state. The land that chose them first “has now democratically voted that experiment to its probable end”, and the BJP won three seats. C. Rajagopalachari drew another lesson, in the middle of the storm. The new laws of the Congress “do not differ much from what the Kerala Government’s bills propose”, he wrote. In 1957 people had not chosen a doctrine. They had looked at the men, and had trusted the communists more. That was a lesson for “every party and India as a whole”.",
+    "s": [
+     "r-org-kerala26",
+     "r-rajaji-satyam"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "s-a-dange",
+    "who": "S. A. Dange",
+    "role": "Communist Party, in the Lok Sabha",
+    "when": "17 August 1959",
+    "text": "We have become so untouchable that they will not even sit round the table with us.",
+    "s": [
+     "p-ls-1959-08-17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "c-rajagopalachari",
+    "who": "C. Rajagopalachari",
+    "role": "Swatantra Party, in Swarajya",
+    "when": "11 July 1959",
+    "text": "But, living in a glass house, we should not encourage stone-throwing, however useful that tactic may be in the immediate context.",
+    "s": [
+     "r-rajaji-satyam"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why did their police shoot?",
+    "a": "They had promised another kind of police. Yet 15 people or more were shot, among them a pregnant woman. A mob had tried to storm a police station, said the government, and it offered an enquiry. “If they are so sure of popular support, why this shooting, instead of hose pipes”, asked The Economic Weekly, which was no enemy of theirs.",
+    "s": [
+     "w-vimochana",
+     "p-ls-1959-08-17",
+     "n-ew-1959-06-27"
+    ]
+   },
+   {
+    "q": "Why did they not ask the voters?",
+    "a": "Nehru advised them to resign and call an election. The council of the CPI said no in July 1959. They held on to a thin majority, though in 1957 only 35 of 100 voters had been for them. In 1960 it was 39, and the others together had more.",
+    "s": [
+     "k-lhi-ems",
+     "l-basu-memoir",
+     "w-kerala57",
+     "w-kerala60"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did the struggle bring the Muslim League back?",
+    "a": "It did help. The League marched with Mannath Padmanabhan, whom Organiser honours as a unifier of Hindus. In 1960 it was a partner of the Congress and won 11 seats. M. S. Golwalkar called the vote “a windfall for them”.",
+    "s": [
+     "w-vimochana",
+     "r-org-mannath",
+     "w-kerala60",
+     "r-golwalkar"
+    ]
+   },
+   {
+    "q": "Could it hit others too?",
+    "a": "P. K. Deo of Orissa saw it at once. “I simply shudder to think” that a government with a majority could be dismissed, he said. Article 356 has been used 134 times by now, against parties of every colour. In 1994 the Supreme Court set limits to it.",
+    "s": [
+     "p-ls-1959-08-19",
+     "w-presrule"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru, 19 August 1959",
+   "t": "He had been in Kerala for three days in June. “I have seldom seen any place so thick with hatred and incipient violence; it is amazing; it was a case of thick walls of hatred everywhere”. A struggle like that was not satyagraha, he said, whatever name one gave it. His own party had taken part in it.",
+   "s": [
+    "p-ls-1959-08-19"
+   ]
+  },
+  {
+   "who": "Feroze Gandhi, Congress member and husband of Indira Gandhi",
+   "t": "He was furious with his party and with his wife. “Has the Congress fallen so low that we are going to be dictated by the communal elements, by leaders of caste? In Kerala you have forged the instrument of your destruction.”",
+   "s": [
+    "k-lhi-ems"
+   ]
+  },
+  {
+   "who": "J. B. Kripalani, Praja Socialist Party, 17 August 1959",
+   "t": "He defended the people in the streets. Gandhi had taught India to disobey, and no one could take that away again, not even in a free country. Now the communists had been given “the crown of thorn of martyrdom”, he mocked. What were they crying for?",
+   "s": [
+    "p-ls-1959-08-17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who wanted it, Nehru or his daughter?",
+   "t": "Indira Gandhi had been president of the Congress for a few months. “I intend to fight the communists and throw them out”, she is said to have declared in April. In June The Economic Weekly still quoted her: “I am not saying that the State Government has to go”. TIME wrote that Nehru had “so long dreaded” the decision and that she had no such doubts. He took it on himself. In Parliament he defended it for more than an hour.",
+   "s": [
+    "k-lhi-ems",
+    "k-ew-nehrutask",
+    "n-tm-1959-08-10",
+    "p-ls-1959-08-19"
+   ]
+  },
+  {
+   "q": "Did American money help?",
+   "t": "Daniel Moynihan, ambassador in the 1970s, wrote that the CIA had given money to the Congress against the communists in Kerala. Ellsworth Bunker, the ambassador of 1959, said in an interview that his country had helped, because Moscow was helping the other side. Indira Gandhi called it “malicious, motivated and absolutely baseless”. How much it was, and whether it changed anything, nobody has shown.",
+   "s": [
+    "k-lhi-ems",
+    "w-vimochana"
+   ]
+  }
+ ],
+ "people": [
+  "e-m-s-namboodiripad",
+  "jawaharlal-nehru",
+  "indira-gandhi",
+  "s-a-dange",
+  "a-k-gopalan",
+  "atal-bihari-vajpayee",
+  "minoo-masani",
+  "c-rajagopalachari",
+  "m-s-golwalkar",
+  "j-b-kripalani"
+ ]
+}

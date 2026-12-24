@@ -1,0 +1,526 @@
+{
+ "id": "bengal-food-1959",
+ "chapter": 3,
+ "n": 2,
+ "state": "west-bengal",
+ "when": "1959",
+ "start": "1959-08-31",
+ "place": "Calcutta",
+ "touches": [
+  "west-bengal",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Midnapore",
+   "lon": 87.32,
+   "lat": 22.42
+  }
+ ],
+ "title": "A handful of rice",
+ "oneLine": "West Bengal, 1959. The state fixes the price of rice, and the rice disappears. A march for food in Calcutta ends in days of fire and police bullets.",
+ "story": [
+  {
+   "h": "Never enough rice",
+   "d": "Before 1959",
+   "p": [
+    {
+     "t": "Bengal has a bitter memory. In 1942 the state fixed the price of rice, and rice vanished. In March 1943 it freed the price, and the price shot up. Two million people or more died in {#1-bengal-famine|the famine}.",
+     "s": [
+      "w-famine"
+     ]
+    },
+    {
+     "t": "Partition cut the west of Bengal off from the rice fields of the east, and refugees keep coming. By 1958 the state is several lakh tons short (1 lakh = 100,000). In Calcutta a maund of rice, 37 kilos, costs under 24 rupees in June and 27 in September. At the end of the year the communists and other left parties form a committee against high prices and hunger.",
+     "s": [
+      "p-ls-1959-08-21",
+      "w-foodmovement"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The rice disappears",
+   "d": "January – June 1959",
+   "p": [
+    {
+     "t": "On 1 January 1959 the Congress government of {b-c-roy|Bidhan Chandra Roy} fixes the price of rice and paddy. The mills must sell a quarter of their rice to the state. By May the shops are empty, and rice is sold in secret for more. On 23 June the order is withdrawn. Women and children come to Calcutta to beg.",
+     "s": [
+      "p-ls-1959-08-21"
+     ]
+    },
+    {
+     "t": "In Parliament {renu-chakravartty|Renu Chakravartty}, a communist, blames the traders and the food minister of the state, Prafulla Chandra Sen. A member of the Congress answers that the left parties themselves had asked for controls.",
+     "s": [
+      "p-ls-1959-08-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The march",
+   "d": "20 – 31 August 1959",
+   "p": [
+    {
+     "t": "The committee calls for a new movement from 20 August. The police are faster. From the night before they arrest its leaders, and {jyoti-basu|Jyoti Basu} goes into hiding. On 31 August a huge crowd meets in the middle of Calcutta, three lakh people by his account, and sets out for the offices of the government. The police attack the march with sticks. Many are killed or hurt.",
+     "s": [
+      "l-basu-memoir",
+      "w-foodmovement"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fire in Calcutta and Howrah",
+   "d": "1 – 4 September 1959",
+   "p": [
+    {
+     "t": "The next day the students strike, and the police shoot. Buses, milk vans and ambulances burn. In Howrah a policeman is killed with a sword. The army comes. On 3 September a general strike closes the city.",
+     "s": [
+      "l-basu-memoir",
+      "p-ls-1959-09-04"
+     ]
+    },
+    {
+     "t": "On the 4th Parliament is in uproar. {hiren-mukerjee|Hiren Mukerjee} of the Communist Party speaks of 27 dead in two days. {jawaharlal-nehru|Nehru} tells how the policeman died: “utter, naked brutality”. Prices are falling, he says, so why does nobody call the movement off?",
+     "s": [
+      "p-ls-1959-09-04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Afterwards",
+   "d": "After 1959",
+   "p": [
+    {
+     "t": "On 26 September the committee ends the movement. The chief minister refuses a judicial inquiry. Since then 31 August is the day of the food martyrs for the left parties.",
+     "s": [
+      "l-basu-memoir",
+      "l-pd-food20"
+     ]
+    },
+    {
+     "t": "In 1966 there is a second movement for food. In 1967 the Congress loses the state, and from 1977 the communists and their allies rule it for 34 years, most of them under Jyoti Basu. In 2026 the BJP wins West Bengal for the first time.",
+     "s": [
+      "l-basu-memoir",
+      "w-basu",
+      "w-leftfront",
+      "w-wb26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-ew-1959-06-20"
+   ],
+   "from": "Leading article",
+   "h": "West Bengal’s Chronic Problem",
+   "t": [
+    "But whatever the criterion applied, and however controversial the political views on the subject, there can be no two opinions that food administration in the unhappy state of West Bengal has failed, and failed miserably. … scarcity in the district adjacent to Calcutta has reached the point where the hungry and the destitutes have started trekking to the city in search of food."
+   ]
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-ew-1959-07-04-p859"
+   ],
+   "from": "Weekly note",
+   "h": "West Bengal Food Crisis",
+   "t": [
+    "Why did the Government of West Bengal initiate food control in the first instance when it had neither administrative capacity nor the desire to enforce such control?"
+   ],
+   "note": {
+    "t": "The paper gives two answers: hypocrisy, or a favour to the rice mills and big traders whose support the government needed.",
+    "s": [
+     "n-ew-1959-07-04"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-ew-1959-09-12-p1260"
+   ],
+   "from": "Calcutta Diary",
+   "h": "Things Fall Apart: the Centre . . .",
+   "t": [
+    "It was quite simple really. Some tramway goomties were burnt down, two or three vans (including a couple of ambulances) consigned to the flames; a few cases of the police firing on riotous crowds, with about ten persons killed; and public transport paralysed. … By the time the movement got moving … prices were in fact falling. As the ‘Statesman’ wrote, there was by then no famine to resist."
+   ],
+   "note": {
+    "t": "The writer sees faults on all sides and calls the government the weaker one. Goomties are small sheds.",
+    "s": [
+     "n-ew-1959-09-12"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1959-09-14"
+   ],
+   "h": "One of Those Weeks",
+   "t": [
+    "In Calcutta, India’s largest city …, Communist-led food riots raged into their fifth day as howling mobs stoned the police, burned ambulances, sacked food stores and police stations. By week’s end 27 rioters had been shot dead, and only the arrival of Indian army troops restored peace to the city."
+   ],
+   "note": {
+    "t": "TIME calls all the dead rioters. A boy of seven and a man of 78 in his own house were among them, Parliament was told.",
+    "s": [
+     "p-ls-1959-09-04"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 January 1959",
+    "t": "The state fixes the price of rice and paddy. Rice mills must sell a quarter of their rice to the government.",
+    "s": [
+     "p-ls-1959-08-21"
+    ]
+   },
+   {
+    "d": "23 June 1959",
+    "t": "The order is withdrawn. Rice had vanished from the market.",
+    "s": [
+     "p-ls-1959-08-21"
+    ]
+   },
+   {
+    "d": "25 June 1959",
+    "t": "A first general strike against the food policy. The Praja Socialists stay away.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   },
+   {
+    "d": "19 August 1959",
+    "t": "At midnight the police begin to arrest leaders of the left parties. A new movement was to start the next day.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   },
+   {
+    "d": "31 August 1959",
+    "t": "Great crowds march through Calcutta. The police break up the march.",
+    "s": [
+     "l-basu-memoir",
+     "w-foodmovement"
+    ]
+   },
+   {
+    "d": "1 – 3 September 1959",
+    "t": "Students strike, the police shoot, buses, milk vans and ambulances burn. The army goes to Howrah. A general strike closes the city.",
+    "s": [
+     "l-basu-memoir",
+     "p-ls-1959-09-04"
+    ]
+   },
+   {
+    "d": "26 September 1959",
+    "t": "The committee ends the movement and lays the stone for a column to the dead.",
+    "s": [
+     "l-pd-food20",
+     "l-basu-memoir"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "People killed",
+    "v": "39 or 80",
+    "note": "The lower number is in the encyclopedia, the higher one in Jyoti Basu’s memoirs",
+    "s": [
+     "w-foodmovement",
+     "l-basu-memoir"
+    ]
+   },
+   {
+    "k": "People arrested",
+    "v": "12,845",
+    "note": "About 250 of them were leaders of left parties",
+    "s": [
+     "w-foodmovement"
+    ]
+   },
+   {
+    "k": "Tons of rice that the state had bought by June 1959",
+    "v": "48,000",
+    "note": "It had wanted 100,000, said Renu Chakravartty in Parliament",
+    "s": [
+     "p-ls-1959-08-21"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "They asked for rice and were given bullets",
+  "right": "First the controls emptied the shops, then the street burned"
+ },
+ "speakers": {
+  "left": "Renu Chakravartty, Hiren Mukerjee, Muhammed Elias and Jyoti Basu of the Communist Party. Later: Biman Bose of the CPI(M).",
+  "right": "C. Rajagopalachari and Minoo Masani of the Swatantra Party. Later: Swapan Dasgupta and Narendra Modi of the BJP."
+ },
+ "agree": [
+  {
+   "t": "The price control of 1959 failed. “In May rice goes underground”, said Renu Chakravartty. The food minister in Delhi had found that it could not succeed, wrote C. Rajagopalachari.",
+   "s": [
+    "p-ls-1959-08-21",
+    "r-rajaji-satyam"
+   ]
+  },
+  {
+   "t": "The land reform of the later Left governments helped the poor. Swapan Dasgupta, today of the BJP, grants it too: safe fields for sharecroppers “did lead to the empowerment of the poor”.",
+   "s": [
+    "r-dasgupta11",
+    "w-barga"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the rice vanish?",
+   "left": {
+    "by": [
+     {
+      "p": "renu-chakravartty",
+      "w": "1959"
+     }
+    ],
+    "t": "Because the government served the traders, said Renu Chakravartty. The harvest had been a record, and yet “we see more scarcity, higher prices and greater starvation”. The order on prices came when the poor farmer had already sold his crop. No lowest price was fixed for him, and the big dealers could go on buying. When the order fell, she called it a victory for the wholesale traders “and for the policies of the Swatantra Party”: now people would believe that a state cannot trade in grain. It can, she said, if it buys in time, pays fairly and is hard on hoarders.",
+    "s": [
+     "p-ls-1959-08-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "c-rajagopalachari",
+      "w": "1959"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1959"
+     }
+    ],
+    "t": "Because the state had laid its hand on the trade, said C. Rajagopalachari. In August Food Minister Ajit Prasad Jain resigned. For him that was “a convincing proof”: the man in charge had found that state trading needs controls everywhere. And controls bring back “all the annoyance, corruption and misery” of the ration years. He had shown another way. In June 1952, as chief minister of Madras, he ended rationing and price control at one stroke. A state monopoly in grain, Minoo Masani had said, was “calculated seriously to injure food production”.",
+    "s": [
+     "r-rajaji-satyam",
+     "w-rajaji",
+     "r-ff-sep59"
+    ]
+   }
+  },
+  {
+   "q": "A march for rice or for power?",
+   "left": {
+    "by": [
+     {
+      "n": "Muhammed Elias, Communist Party",
+      "w": "1959"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1959"
+     },
+     {
+      "p": "jyoti-basu",
+      "w": "1998"
+     }
+    ],
+    "t": "For rice, said Muhammed Elias, who sat in Parliament for Howrah. In Kerala the leaders of the crowd had wanted to overthrow a government. “Here they have only demanded a handful of rice.” Hiren Mukerjee said that the movement had been “completely decapitated”: its leaders were locked up without trial before the great march, and nobody was left to lead it. Twenty-seven people were dead, and the prime minister spoke of one policeman. He feared a “vendetta” until Kerala had voted again. Jyoti Basu, who had gone into hiding, wrote later: “The people wanted food; what they got instead were teargas and bullets.”",
+    "s": [
+     "p-ls-1959-09-04",
+     "l-basu-memoir"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "c-rajagopalachari",
+      "w": "1959"
+     },
+     {
+      "n": "Swapan Dasgupta, BJP",
+      "w": "2011"
+     }
+    ],
+    "t": "The street was the wrong place in either case, by the rule of C. Rajagopalachari. Seven weeks before, with Kerala in mind, he had written against “violent and intimidatory demonstrations” against a lawful government. Where the laws have faults, one must change the laws. Swapan Dasgupta, now of the BJP, looks at the men behind the march. Many leaders of the communists came from good families, he writes, but they “wanted to turn the world upside down” and gave offence on purpose. And there were the refugees from East Pakistan, pushed to the edge of a rich city, “with disastrous consequences for the settled order”.",
+    "s": [
+     "r-rajaji-satyam",
+     "r-dasgupta11"
+    ]
+   }
+  },
+  {
+   "q": "What did the marches leave behind?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1998"
+     },
+     {
+      "n": "Biman Bose, CPI(M)",
+      "w": "2014"
+     }
+    ],
+    "t": "A Left that could govern. The movement “will be written in golden letters”, says Jyoti Basu. The parties of the Left had learned to act together. In 1967 they helped to throw out the Congress, and from 1977 he was chief minister for twenty-three years. Their land reform gave sharecroppers a safe place on their fields. Biman Bose had taken part in the food movement as a student. At the memorial in 2014 he said that food had been scarce in 1959, and that things “improved radically under Left Front rule”. Every 31 August the Left lays flowers there.",
+    "s": [
+     "l-basu-memoir",
+     "w-basu",
+     "w-leftfront",
+     "w-barga",
+     "l-cpim14",
+     "w-biman"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Swapan Dasgupta, BJP",
+      "w": "2011"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2021"
+     }
+    ],
+    "t": "A habit of unrest, says Swapan Dasgupta. He grants the land reform. But militant unions set off “the nervous flight of capital from 1967”. While the rest of India grew, Bengal had the freedom to “play street cricket during enforced bandh holidays”, on days when everything had to close. In 2021 the Left fought the election beside the Congress, whose police had fired in 1959. “Opportunistic”, Narendra Modi called that in Calcutta. In 2026 the BJP won the state for the first time, and Swapan Dasgupta became its finance minister.",
+    "s": [
+     "r-dasgupta11",
+     "k-gulf-modi21",
+     "w-wb26",
+     "w-swapan"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "Communist Party, in the Lok Sabha",
+    "when": "4 September 1959",
+    "text": "… in Calcutta there is agony, there is distress, there is torture and if we in Delhi sit and do nothing because a policeman has been killed in gruesome circumstances, … then I say good-bye to all hopes of democracy and progress under the leadership of the Prime Minister.",
+    "s": [
+     "p-ls-1959-09-04"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "c-rajagopalachari",
+    "who": "C. Rajagopalachari",
+    "role": "Swatantra Party, in Swarajya",
+    "when": "5 September 1959",
+    "text": "The official machine is getting bigger and bigger and more and more a complete regulating authority over private life and endeavour. The State swells and the people shrink, to use the words of a great historian of the past.",
+    "s": [
+     "r-rajaji-satyam"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Were prices not falling already?",
+    "a": "The government said so. So did a writer in The Economic Weekly who was in the city: “there was by then no famine to resist”. Renu Chakravartty asked back why the prices fell only now, “after the Famine Resistance Committee has come into the field”. A few days before, they had still been going up. And one or two rupees less did not help the villages.",
+    "s": [
+     "p-ls-1959-08-21",
+     "p-ls-1959-09-04",
+     "n-ew-1959-09-12"
+    ]
+   },
+   {
+    "q": "Who burned the ambulances?",
+    "a": "Crowds did, and milk vans and buses too. A policeman was killed with a sword. Hiren Mukerjee called that “very regrettable and gruesome”. The police had been shooting out of ambulances, said Muhammed Elias, and the mayor had promised an enquiry. With the leaders in jail, others took over the movement. Nehru asked why those who were free did not call it off.",
+    "s": [
+     "p-ls-1959-09-04"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Who feeds the poor when prices are free?",
+    "a": "In March 1943 Bengal dropped its price control. The price of rice shot up, and two million people or more died in the famine. C. Rajagopalachari trusted in two things: a farmer who may earn will grow more, and until then a “moral drive for private charitable movements” helps the poor. High taxes, he wrote, had dried up the sources of such giving.",
+    "s": [
+     "w-famine",
+     "r-rajaji-satyam"
+    ]
+   },
+   {
+    "q": "Was it only the unions that drove industry away?",
+    "a": "Bengal had other troubles too. In 1952 Delhi began to make coal and steel cost the same all over India, so that its mines were no advantage any more. Swapan Dasgupta does not accept excuses. There was no ill will against Bengalis, he writes. They did well elsewhere in India: “The problem was Bengal.”",
+    "s": [
+     "w-freight",
+     "r-dasgupta11"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jawaharlal Nehru, 1959",
+   "t": "The prime minister said that the reason for the movement “no longer exists”, for food was now less short. Until three days before, the chief minister had not let the police carry firearms. Nobody could like what had happened. But the way in which a policeman had been killed was “utter, naked brutality”.",
+   "s": [
+    "p-ls-1959-09-04"
+   ]
+  },
+  {
+   "who": "Mahavir Tyagi, Congress, 1959",
+   "t": "A member of the ruling party was “really angry” with it. The state should take over the grain trade completely, or leave it alone: “let the natural forces do it themselves”. A law that nobody can carry out, he warned, teaches people to disregard every law.",
+   "s": [
+    "p-ls-1959-08-21"
+   ]
+  },
+  {
+   "who": "The Praja Socialists, 1959",
+   "t": "They were in opposition too, but they would not march with the communists. They opposed the strike of 25 June. On 21 September, writes Jyoti Basu, they and the Congress refused a minute of silence for the dead.",
+   "s": [
+    "l-basu-memoir"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people died?",
+   "t": "Hiren Mukerjee spoke of 27 by 4 September, and TIME gave the same number. The encyclopedia has 39 in all, Jyoti Basu 80 and 200 missing, a page of his party from 2014 more than 130. The chief minister refused a judicial inquiry, so nobody has settled it.",
+   "s": [
+    "p-ls-1959-09-04",
+    "n-tm-1959-09-14",
+    "w-foodmovement",
+    "l-basu-memoir",
+    "l-cpim14"
+   ]
+  },
+  {
+   "q": "How much rice was missing?",
+   "t": "In January the state said that it was 7 lakh tons short, in August 15 lakh (1 lakh = 100,000). Its own offices counted in different ways. Delhi spoke of a record harvest.",
+   "s": [
+    "p-ls-1959-08-21"
+   ]
+  }
+ ],
+ "people": [
+  "renu-chakravartty",
+  "hiren-mukerjee",
+  "jyoti-basu",
+  "c-rajagopalachari",
+  "minoo-masani",
+  "narendra-modi",
+  "jawaharlal-nehru",
+  "b-c-roy"
+ ]
+}
