@@ -489,26 +489,31 @@
   },
   "c-rajagopalachari": {
    "name": "C. Rajagopalachari",
-   "role": "Congress leader from Madras",
+   "role": "Congress leader from Madras, founder of the Swatantra Party",
    "life": "1878–1972",
    "camp": "centre",
    "bio": {
-    "t": "He left Congress over Quit India and in 1944 offered the formula that accepted a vote on separation. He was the first senior Congress leader to do so. In June 1948 he followed Mountbatten as Governor-General, the only Indian who ever held that post. With the republic of 1950 it came to an end.",
+    "t": "He left the Congress over Quit India and in 1944 offered the formula that accepted a vote on separation. In 1948 he followed Mountbatten as Governor-General, the only Indian who ever held that post. From 1952 to 1954 he was chief minister of Madras. In 1959, at eighty, he founded the Swatantra Party to fight Nehru’s socialism.",
     "s": [
      "w-rajaji",
+     "w-swatantra",
      "w-rajaji-formula"
     ]
    },
    "left": {
-    "t": "A conservative with a clear mind. On economics the Left was his opponent. On talking to the League in 1944 it stood close to him, because it too wanted a common front.",
+    "t": "A conservative with a clear mind. In 1944 the Left stood close to him, because it too wanted to talk to the League. In Madras it fought him: over the school of three hours, and because he had come into office “by the back door”, without an election.",
     "s": [
+     "p-mla-1953-07-29",
+     "w-rajaji",
      "w-rajaji-formula",
      "p-cpi-pakistan"
     ]
    },
    "right": {
-    "t": "For the Mahasabha he was the man who gave Pakistan its first Congress signature. Others on the Right now call him far-sighted, since a country with a strong centre came out of it.",
+    "t": "For the Mahasabha he was the man who gave Pakistan its first Congress signature. Later he founded a party of the Right himself. In 2019 Narendra Modi claimed him: “Today we are fulfilling the dreams of Rajaji.”",
     "s": [
+     "r-modi-rajaji",
+     "w-swatantra",
      "r-keer",
      "r-patel"
     ]
@@ -2474,6 +2479,711 @@
     "s": [
      "r-sanajaoba",
      "w-sanajaoba"
+    ]
+   }
+  },
+  "ajoy-ghosh": {
+   "name": "Ajoy Ghosh",
+   "role": "General secretary of the Communist Party, 1951–62",
+   "life": "1909–1962",
+   "camp": "left",
+   "bio": {
+    "t": "A doctor’s son who grew up in Kanpur and joined the revolutionaries around Bhagat Singh. He was tried with them in Lahore and went free for want of proof. Arrested again in 1931, he met communists in prison and became one. From 1951 until his death he led the party and stood between its two wings.",
+    "s": [
+     "w-ajoy",
+     "l-mohit-ghosh09"
+    ]
+   },
+   "left": {
+    "t": "Mohit Sen, who worked under him in the CPI, counted him “among the tallest of these noble souls” who had built the party. Under Ghosh the communists put down their guns and went into elections.",
+    "s": [
+     "l-mohit-ghosh09",
+     "l-ghosh-el",
+     "w-cpi"
+    ]
+   },
+   "right": {
+    "t": "In 1956 the liberal monthly Freedom First got hold of a speech he had made behind closed doors. Stalin’s mistakes were small ones, he had said there. His party stayed “tied to the apron strings of Moscow”, it wrote.",
+    "s": [
+     "r-ff-oct56"
+    ]
+   }
+  },
+  "ashok-mehta": {
+   "name": "Asoka Mehta",
+   "role": "Socialist leader, later in the Planning Commission",
+   "life": "1911–1984",
+   "camp": "left",
+   "bio": {
+    "t": "The son of a Gujarati writer, born in Bhavnagar. He went to jail for freedom, organised workers in Bombay and helped to found the Congress Socialist Party. He led the Praja Socialists until 1963. Then he took a post in Nehru’s Planning Commission. His party expelled him, and he joined the Congress.",
+    "s": [
+     "w-asoka"
+    ]
+   },
+   "left": {
+    "t": "The communists did not forget a picture he had used. The Congress was a “leaky boat” and they were a “crocodile”, he had said at Madras. A boat you mend, a crocodile you shoot, noted E. M. S. Namboodiripad.",
+    "s": [
+     "p-cpi-vol7"
+    ]
+   },
+   "right": {
+    "t": "On China the Right was glad of him. In 1961 N. G. Ranga told the Lok Sabha that Mehta had met the communist S. A. Dange “effectively”. His ideas on defence were “good enough”, though they did not go far enough.",
+    "s": [
+     "p-ls-1961-02-21"
+    ]
+   }
+  },
+  "harkishan-singh-surjeet": {
+   "name": "Harkishan Singh Surjeet",
+   "role": "Punjab communist, later general secretary of the CPI(M)",
+   "life": "1916–2008",
+   "camp": "left",
+   "bio": {
+    "t": "From a village near Jalandhar. At sixteen he raised the tricolour over the court of Hoshiarpur and was sent to a school for young offenders. He built up the farmers’ movement and the Communist Party in Punjab. From 1992 to 2005 he led the CPI(M). He wore the turban of a Sikh and did not believe in God.",
+    "s": [
+     "w-surjeet"
+    ]
+   },
+   "left": {
+    "t": "When he died, his party called him “a master tactician who could translate the party’s political line into practice”. His was “a lifelong fight against communalism”, it said. After the elections of 1996 and 2004 he helped to bring many parties together.",
+    "s": [
+     "k-trib-surjeet08",
+     "w-surjeet"
+    ]
+   },
+   "right": {
+    "t": "Atal Bihari Vajpayee paid his respects to an old opponent: Surjeet “had been fighting his ideological battle throughout his life”. Organiser asks why the Left has shrunk to almost nothing in the Punjab that gave it so “tall” a leader.",
+    "s": [
+     "r-abv-surjeet08",
+     "r-org-leftout"
+    ]
+   }
+  },
+  "hiren-mukerjee": {
+   "name": "Hiren Mukerjee",
+   "role": "Communist orator in the Lok Sabha, 1952–77",
+   "life": "1907–2004",
+   "camp": "left",
+   "bio": {
+    "t": "He studied at Oxford, became a barrister and taught history in Calcutta. He joined the Communist Party in 1936, when it was banned. Calcutta sent him to the Lok Sabha five times. In 1977 he lost, because his party had supported the Emergency. He wrote a book about Nehru, The Gentle Colossus.",
+    "s": [
+     "w-hiren",
+     "k-wire-hiren25"
+    ]
+   },
+   "left": {
+    "t": "In 1952 the communists made him a deputy leader of their group in the Lok Sabha. When he took part in a debate, Nehru would leave his office and come over to hear him, writes Qurban Ali in The Wire.",
+    "s": [
+     "l-basu-memoir",
+     "k-wire-hiren25"
+    ]
+   },
+   "right": {
+    "t": "N. C. Chatterjee answered him hotly on Jammu in 1953: “What is the communalism there? They are fighting for integration”. On hunger N. G. Ranga agreed with him ten years later. Many people would be glad to live on leavings.",
+    "s": [
+     "p-ls-1953-03-25",
+     "p-ls-1963-09-06"
+    ]
+   }
+  },
+  "renu-chakravartty": {
+   "name": "Renu Chakravartty",
+   "role": "Communist member of the Lok Sabha, women’s leader",
+   "life": "1917–1994",
+   "camp": "left",
+   "bio": {
+    "t": "A niece of B. C. Roy, the Congress chief minister of West Bengal. She became a communist while she studied at Cambridge. In Bengal she helped to build a women’s movement, and in 1948 she had to live in hiding. She sat in the Lok Sabha from 1952 to 1967.",
+    "s": [
+     "w-renu"
+    ]
+   },
+   "left": {
+    "t": "Jyoti Basu names her and Hiren Mukerjee as the two deputy leaders of the communists in the first Lok Sabha. When the party split in 1964, she stayed with the old one, the CPI. In 1967 a man of the new one, the CPI(M), took her seat.",
+    "s": [
+     "l-basu-memoir",
+     "w-renu"
+    ]
+   },
+   "right": {
+    "t": "On family law the Right was against her. For the rights of Parliament it could stand with her. “I support the suggestion made by Shrimati Renu Chakravartty”, said N. C. Chatterjee in 1956, when the government wanted to change the timetable.",
+    "s": [
+     "p-ls-1956-12-07",
+     "p-ls-1955-05-05"
+    ]
+   }
+  },
+  "romesh-thapar": {
+   "name": "Romesh Thapar",
+   "role": "Editor of Cross Roads, founder of Seminar",
+   "life": "1922–1987",
+   "camp": "left",
+   "bio": {
+    "t": "Born in Lahore, the son of an army doctor. He wrote for The Times of India in Bombay and in 1949 started a weekly of his own, Cross Roads. It was close to the communists. When Madras kept it out in 1950, he went to the Supreme Court and won. In 1959 he founded the monthly Seminar.",
+    "s": [
+     "w-thapar",
+     "k-burra"
+    ]
+   },
+   "left": {
+    "t": "Early in 1950 his paper attacked the government of Madras, because 22 communist prisoners had been shot dead in Salem jail. When Madras shut it out, Cross Roads called that “a fascist attack”. It asked its readers for money and went to court.",
+    "s": [
+     "k-burra"
+    ]
+   },
+   "right": {
+    "t": "K. R. Malkani of Organiser had gone to the same court from the other side. When both had won, he named “our Bombay contemporary” beside his own paper. That the two had won this freedom for the whole press was to him “a source of gratification”.",
+    "s": [
+     "k-burra"
+    ]
+   }
+  },
+  "v-k-krishna-menon": {
+   "name": "V. K. Krishna Menon",
+   "role": "Defence minister, 1957–62",
+   "life": "1896–1974",
+   "camp": "left",
+   "bio": {
+    "t": "A lawyer from Kerala who spent half his life in London. There he led the India League and edited the first Pelican Books. After 1947 he was India’s High Commissioner and then its voice at the United Nations. He became defence minister in 1957. He belonged to the Congress, but his friends stood on the Left. The defeat of 1962 ended his career.",
+    "s": [
+     "w-menon"
+    ]
+   },
+   "left": {
+    "t": "As a student in London Jyoti Basu worked with him, and it was Menon who took him to Nehru. In 1963 the CPI said that “forces of Right reaction”, inspired by America, had brought about his fall.",
+    "s": [
+     "l-basu-memoir",
+     "p-cpi-vol9"
+    ]
+   },
+   "right": {
+    "t": "“The Prime Minister thinks Mr. Menon is worth his weight in gold”, said C. Rajagopalachari in November 1962. But in bad times “gold has to be buried in the earth”. That Menon had to go he called a triumph for democracy.",
+    "s": [
+     "r-swat-china62"
+    ]
+   }
+  },
+  "rahul-sankrityayan": {
+   "name": "Rahul Sankrityayan",
+   "role": "Scholar, traveller and communist",
+   "life": "1893–1963",
+   "camp": "left",
+   "bio": {
+    "t": "Born Kedarnath Pandey in a village of Azamgarh. He was a Hindu monk, then a preacher of the Arya Samaj, then a Buddhist monk and at last a communist. Four times he went to Tibet and brought home old Sanskrit books that India had lost. He wrote about his travels in Hindi.",
+    "s": [
+     "w-rahul",
+     "k-saha-rahul"
+    ]
+   },
+   "left": {
+    "t": "He helped to found the Communist Party in Bihar. Later it expelled him, because he wanted Hindi as the language of the whole country. In 1959 its weekly printed him all the same: in Tibet, which he knew, “serfdom prevailed”, he wrote.",
+    "s": [
+     "w-rahul",
+     "k-saha-rahul",
+     "l-rahul-tibet"
+    ]
+   }
+  },
+  "atal-bihari-vajpayee": {
+   "name": "Atal Bihari Vajpayee",
+   "role": "Jana Sangh leader, later Prime Minister",
+   "life": "1924–2018",
+   "camp": "right",
+   "bio": {
+    "t": "A teacher’s son from Gwalior, a poet and a journalist. The RSS lent him to the new Jana Sangh in 1951, and he became an aide of S. P. Mookerjee. In 1957 Balrampur sent him to the Lok Sabha. His speeches impressed even Nehru. He was Prime Minister for some days in 1996 and then from 1998 to 2004.",
+    "s": [
+     "w-vajpayee"
+    ]
+   },
+   "left": {
+    "t": "“As a political leader he commanded respect of all sections”, said the CPI(M) when he died. The communist Hiren Mukerjee had felt “much affection” for him. After the riots in Gujarat in 2002 he could no longer write to him, he said.",
+    "s": [
+     "l-cpim-abv18",
+     "k-wire-hiren25"
+    ]
+   },
+   "right": {
+    "t": "He gave his life to build a strong, prosperous and self-reliant India, wrote Narendra Modi in Hindi on what would have been his hundredth birthday. What Vajpayee saw and wanted, he added, still gives the country strength.",
+    "s": [
+     "r-modi-abv24"
+    ]
+   }
+  },
+  "balasaheb-deoras": {
+   "name": "Balasaheb Deoras",
+   "role": "Head of the RSS, 1973–94",
+   "life": "1915–1996",
+   "camp": "right",
+   "bio": {
+    "t": "His real name was Madhukar Dattatraya Deoras. He came from Nagpur, studied law and was with the RSS from its first years. In 1973 he followed M. S. Golwalkar as its head. In 1974 he said in Pune: “If untouchability is not wrong, nothing in the world is wrong”. He spent the Emergency in prison.",
+    "s": [
+     "w-deoras",
+     "r-deoras"
+    ]
+   },
+   "left": {
+    "t": "The CPI(M) holds his letters from prison to Indira Gandhi against him. Her speech in defence of the Emergency had been “suitable for the occasion and well balanced”, says the first of them. For the party that was an “abject surrender”.",
+    "s": [
+     "l-cpim-emer25"
+    ]
+   },
+   "right": {
+    "t": "Organiser has printed the letters too, and reads them otherwise. They were written “in the spirit of Gandhian dialogue”. He told her what the RSS does, and that people who think differently can live together in a democracy.",
+    "s": [
+     "r-org-deoras18"
+    ]
+   }
+  },
+  "dattopant-thengadi": {
+   "name": "Dattopant Thengadi",
+   "role": "Founder of the Bharatiya Mazdoor Sangh",
+   "life": "1920–2004",
+   "camp": "right",
+   "bio": {
+    "t": "A lawyer from Arvi near Wardha and a full-time worker of the RSS until his death. He first learned the work of a union in the INTUC, which was close to the Congress. In 1955 he founded the Bharatiya Mazdoor Sangh, and later a union of farmers. He refused the Padma Bhushan.",
+    "s": [
+     "w-thengadi",
+     "r-org-theng26"
+    ]
+   },
+   "left": {
+    "t": "For the left unions the Sangh’s union is the one that stays away when others strike. In 2016 it did what “its mentor and parent organisation, the RSS” wanted, wrote People’s Democracy, the weekly of the CPI(M).",
+    "s": [
+     "l-pd-bms16"
+    ]
+   },
+   "right": {
+    "t": "He did not believe in a war of classes, writes Organiser. He saw an “Industrial Family” of workers and owners. Instead of 1 May he gave the workers the feast of Vishwakarma, the god of craftsmen, on 17 September.",
+    "s": [
+     "r-org-theng26"
+    ]
+   }
+  },
+  "deendayal-upadhyaya": {
+   "name": "Deendayal Upadhyaya",
+   "role": "Thinker and general secretary of the Jana Sangh",
+   "life": "1916–1968",
+   "camp": "right",
+   "bio": {
+    "t": "Both his parents were dead when he was eight, and an uncle brought him up. He gave his life to the RSS and was general secretary of the Jana Sangh for some fifteen years. His lectures on “Integral Humanism” date from 1965. In February 1968 he was found dead beside the railway at Mughalsarai. Thieves had pushed him from the train, an inquiry found.",
+    "s": [
+     "w-ddu"
+    ]
+   },
+   "left": {
+    "t": "He “dressed popular prejudices” in “the cloak of what he calls the Bharatiya culture”, wrote Ajaz Ashraf in Scroll in 2015. People’s Democracy warns of a sentence of his: the state can only be “a Dharma Rajya (rule of Dharma) and nothing else”.",
+    "s": [
+     "l-scroll-ddu15",
+     "l-pd-ddu26"
+    ]
+   },
+   "right": {
+    "t": "S. P. Mookerjee saw him at work at the first congress of the party. “If I get two Deendayals, I can change the contours of Indian politics”, he is said to have remarked. The BJP has made “Integral Humanism” its creed.",
+    "s": [
+     "r-ddu-sarma",
+     "w-ddu"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/deendayal-upadhyaya.webp",
+    "credit": "India Post, Government of India",
+    "license": "GODL-India",
+    "url": "https://commons.wikimedia.org/wiki/File:Deendayal_Upadhyaya_2018_stamp_of_India_(cropped).jpg"
+   }
+  },
+  "k-r-malkani": {
+   "name": "K. R. Malkani",
+   "role": "Editor of Organiser",
+   "life": "1921–2003",
+   "camp": "right",
+   "bio": {
+    "t": "Born in Hyderabad in Sindh. From 1948 he edited Organiser, the weekly close to the RSS, and he took its case against the censor to the Supreme Court. He is thought to have been the first man arrested in the Emergency. He was later a vice-president of the BJP and Lieutenant Governor of Puducherry.",
+    "s": [
+     "w-malkani",
+     "k-burra",
+     "r-org-malkani18"
+    ]
+   },
+   "left": {
+    "t": "“This was no liberal, but an implacable Hindu fundamentalist”, wrote the journalist P. Sainath in 2023. But he also called him a man of letters: Malkani had counted Tipu Sultan among India’s heroes.",
+    "s": [
+     "l-sainath-tipu23"
+    ]
+   },
+   "right": {
+    "t": "When the censor came in 1950, he “didn’t budge an inch”, writes Organiser. It remembers him as “the voice of free and fearless journalism”, a man who went to jail in the Emergency.",
+    "s": [
+     "r-org-soldier",
+     "r-org-malkani18"
+    ]
+   }
+  },
+  "karpatri": {
+   "name": "Swami Karpatri",
+   "role": "Monk, founder of the Ram Rajya Parishad",
+   "life": "1907–1982",
+   "camp": "right",
+   "bio": {
+    "t": "Born Har Narayan Ojha in a village of Uttar Pradesh. He left home at nineteen and became a monk. His name says that he took his food in his cupped hands. In 1948 he founded a party for the rule of the old holy law. It won three seats in 1952. He fought the Hindu Code Bill and the killing of cows.",
+    "s": [
+     "w-karpatri"
+    ]
+   },
+   "left": {
+    "t": "In 1952 Ajoy Ghosh put parties like his together under one heading: “Hindu and Sikh communal reaction led by the Princes and feudal landlords”. They did best in the lands of the princes, he wrote, and failed where the Left was strong.",
+    "s": [
+     "l-ghosh-el"
+    ]
+   },
+   "right": {
+    "t": "The Right was not of one mind about him. S. P. Mookerjee met him in 1951 to talk about joint candidates. Bhairon Singh Shekhawat of the Jana Sangh wanted nothing to do with a man who “openly advocated the practice of chaturvarna”, the four old classes.",
+    "s": [
+     "r-madhok-spm",
+     "r-gupta-shekh"
+    ]
+   }
+  },
+  "minoo-masani": {
+   "name": "Minoo Masani",
+   "role": "Socialist who became a founder of the Swatantra Party",
+   "life": "1905–1998",
+   "camp": "right",
+   "bio": {
+    "t": "From a Parsi family of Bombay. In 1934 he helped to found the Congress Socialist Party. Stalin’s trials turned him away from socialism. He was mayor of Bombay, sat in the Constituent Assembly and started the monthly Freedom First. In 1959 he founded the Swatantra Party with C. Rajagopalachari and N. G. Ranga, and he became its voice in the Lok Sabha.",
+    "s": [
+     "w-masani",
+     "r-masani-raju",
+     "w-swatantra"
+    ]
+   },
+   "left": {
+    "t": "The socialist Nath Pai praised his brilliance, his learning and his eloquence in 1961. Even so, he said, Masani was “completely out of tune with what the People of India think”. E. M. S. Namboodiripad had called him a leader of “the reactionary group of American agents”.",
+    "s": [
+     "p-ls-1961-12-07",
+     "p-cpi-vol7"
+    ]
+   },
+   "right": {
+    "t": "C. Rajagopalachari begged him to build the party. How can it grow “unless you throw yourself into this responsibility” with courage and tact? The Jana Sangh broke with him over Kashmir, where he wanted talks. “We do not need any sermonising”, said Deendayal Upadhyaya.",
+    "s": [
+     "r-masani-raju",
+     "r-ddu-sarma"
+    ]
+   }
+  },
+  "n-g-ranga": {
+   "name": "N. G. Ranga",
+   "role": "Farmers’ leader, first president of the Swatantra Party",
+   "life": "1900–1995",
+   "camp": "right",
+   "bio": {
+    "t": "A farmer’s son from Nidubrolu in Andhra who studied at Oxford. In the 1930s he led the peasants of Andhra and later the All India Kisan Sabha. He had been a Marxist, until Stalin took the farmers’ land. When Nehru wanted joint farming, he left the Congress and became the first president of the Swatantra Party. He sat in Parliament until 1991.",
+    "s": [
+     "w-ranga",
+     "r-masani-raju"
+    ]
+   },
+   "left": {
+    "t": "When he led the Kisan Sabha, 15,000 peasants came to hear him in one village of Malabar, A. K. Gopalan remembered. In Andhra P. Sundarayya met him as an enemy who called the communists traitors. “It did not cut any ice”, he wrote.",
+    "s": [
+     "l-akg",
+     "l-sundarayya"
+    ]
+   },
+   "right": {
+    "t": "“The mantra of self-employment given by Acharya Ranga is what the Indian word swatantra expresses”, wrote C. Rajagopalachari. It means the life of a man who works for himself, he explained, free from the meddling of “ignorant officialdom”.",
+    "s": [
+     "r-rajaji-satyam"
+    ]
+   }
+  },
+  "charan-singh": {
+   "name": "Charan Singh",
+   "role": "Farmers’ leader from Uttar Pradesh, later Prime Minister",
+   "life": "1902–1987",
+   "camp": "centre",
+   "bio": {
+    "t": "A farmer’s son and a lawyer from the west of Uttar Pradesh. As a minister of the Congress he wrote the law that ended the landlords there. In 1959 he spoke openly against Nehru’s plan for joint farms. In 1967 he left the Congress and became chief minister. From July 1979 to January 1980 he was Prime Minister.",
+    "s": [
+     "w-charan",
+     "k-jaff-silent"
+    ]
+   },
+   "left": {
+    "t": "His law helped the better-off peasants most, said the communists in 1956. The farmers’ union of the CPI(M) still honours “a renowned anti-feudal farmer leader”. But a Bharat Ratna for him just before the election of 2024 was the “height of hypocrisy”, it said.",
+    "s": [
+     "p-cpi-vol7",
+     "l-aiks-charan24"
+    ]
+   },
+   "right": {
+    "t": "Against joint farming Minoo Masani called him as his best witness in 1959. Charan Singh knew the subject “much better than anybody else”, he told the Lok Sabha. Narendra Modi’s government gave him the Bharat Ratna, India’s highest honour, in 2024.",
+    "s": [
+     "p-ls-1959-02-16",
+     "r-modi-charan24"
+    ]
+   }
+  },
+  "gulzarilal-nanda": {
+   "name": "Gulzarilal Nanda",
+   "role": "Planning and home minister, twice acting Prime Minister",
+   "life": "1898–1998",
+   "camp": "centre",
+   "bio": {
+    "t": "Born in Sialkot. He joined Gandhi in 1921 and worked for the textile workers’ union of Ahmedabad. Under Nehru he was in charge of planning and labour, and from August 1963 of the police. When Nehru died, he was Prime Minister for thirteen days, and in January 1966, when Shastri died, for thirteen more.",
+    "s": [
+     "w-nanda"
+    ]
+   },
+   "left": {
+    "t": "At the end of 1964 his ministry had hundreds of communists of the left wing arrested. A. K. Gopalan, who was one of them, called him the “shameless agent” of the landlords and of rich houses like Birla and Tata.",
+    "s": [
+     "l-akg",
+     "p-ls-1965-03-11"
+    ]
+   },
+   "right": {
+    "t": "In 1964 U. M. Trivedi of the Jana Sangh wished him “god-speed” in his fight against corruption. The arrests without trial were too much for N. C. Chatterjee. “This is a wonderful display of ministerial responsibility”, he mocked.",
+    "s": [
+     "p-ls-1964-04-13",
+     "p-ls-1965-03-11"
+    ]
+   }
+  },
+  "indira-gandhi": {
+   "name": "Indira Gandhi",
+   "role": "Congress president in 1959, minister in 1964, later Prime Minister",
+   "life": "1917–1984",
+   "camp": "centre",
+   "bio": {
+    "t": "Nehru’s only child. She kept house for him when he was Prime Minister and travelled with him. In 1959 she was president of the Congress for a year. After his death Shastri made her minister for information. In January 1966 she became Prime Minister. The next chapters are about what she did then.",
+    "s": [
+     "w-indira"
+    ]
+   },
+   "left": {
+    "t": "Jyoti Basu had met her in London, at meetings for India’s freedom. In 1959 she was on the other side. “We all know how tirelessly Prime Minister Nehru and his daughter tried” to keep the communists out in Kerala, he wrote.",
+    "s": [
+     "l-basu-memoir"
+    ]
+   },
+   "right": {
+    "t": "For the Right she stands for the rule of one family. Yet Organiser grants that Nehru “had not nominated Indira Gandhi as his successor”. Narendra Modi says that she “nurtured the seed” her father had sown: changing the Constitution whenever it was in the way.",
+    "s": [
+     "r-org-dynast07",
+     "r-modi-24"
+    ]
+   }
+  },
+  "k-kamaraj": {
+   "name": "K. Kamaraj",
+   "role": "Chief minister of Madras, then president of the Congress",
+   "life": "1903–1975",
+   "camp": "centre",
+   "bio": {
+    "t": "He left school at twelve to work in a cloth shop. He went to jail for freedom many times. As chief minister of Madras from 1954 to 1963 he made schooling free and gave poor children a meal. Then he stepped down to work for the party, and asked others to do the same. As its president he helped to choose the next two Prime Ministers.",
+    "s": [
+     "w-kamaraj"
+    ]
+   },
+   "left": {
+    "t": "In 1956 many in the Congress wanted one big state for the whole south, against the plan of a separate Kerala. But they were afraid of the people, wrote A. K. Gopalan, and Kamaraj “fought shy of speaking out boldly”.",
+    "s": [
+     "l-akg"
+    ]
+   },
+   "right": {
+    "t": "“It is putting the party before the State”, said Minoo Masani in 1963 about the Kamaraj Plan. Today the Right honours the man. “His noble ideals and emphasis on social justice inspire everyone”, wrote Narendra Modi in 2025.",
+    "s": [
+     "p-ls-1963-08-19",
+     "r-modi-kamaraj25"
+    ]
+   }
+  },
+  "lal-bahadur-shastri": {
+   "name": "Lal Bahadur Shastri",
+   "role": "Home minister, then Prime Minister after Nehru",
+   "life": "1904–1966",
+   "camp": "centre",
+   "bio": {
+    "t": "A teacher’s son from Mughalsarai who gave up the name of his caste. As railway minister he resigned in 1956 after a train had crashed at Ariyalur. He was home minister from 1961 until the Kamaraj Plan. In June 1964 he followed Nehru. He led India through the war of 1965 and died in Tashkent the day after he had signed the peace.",
+    "s": [
+     "w-shastri",
+     "r-ddu-sarma"
+    ]
+   },
+   "left": {
+    "t": "From him the left communists heard the same words as from the Jana Sangh, wrote A. K. Gopalan: “Chinese fifth column”. But when Gopalan wrote to him from jail, Shastri passed the letter on, and Gopalan’s wife was allowed to live with him in his cell.",
+    "s": [
+     "l-akg"
+    ]
+   },
+   "right": {
+    "t": "Deendayal Upadhyaya praised him for meeting force with force in 1965, and opposed his journey to Tashkent. Narendra Modi took up his call from the Red Fort in 2014: “Jai Jawan, Jai Kisan”, hail the soldier, hail the farmer.",
+    "s": [
+     "r-ddu-sarma",
+     "r-modi-redfort14"
+    ]
+   }
+  },
+  "morarji-desai": {
+   "name": "Morarji Desai",
+   "role": "Chief minister of Bombay, finance minister, later Prime Minister",
+   "life": "1896–1995",
+   "camp": "centre",
+   "bio": {
+    "t": "A civil servant from Gujarat who left the service in 1930 and joined Gandhi. He was chief minister of Bombay from 1952 to 1956 and Nehru’s finance minister from 1958. In 1963 he had to go under the Kamaraj Plan. In 1977 he became the first Prime Minister who did not come from the ruling Congress.",
+    "s": [
+     "w-morarji"
+    ]
+   },
+   "left": {
+    "t": "In 1956 A. K. Gopalan saw donkeys in the streets of Ahmedabad with “Morarji Murdabad” written on them, down with Morarji. When he lost his office in 1963, P. C. Joshi wrote: “Morarji is gone, his reactionary policies must also go.”",
+    "s": [
+     "l-akg",
+     "l-na-pcj63"
+    ]
+   },
+   "right": {
+    "t": "“A stalwart of Indian politics and a beacon of integrity and simplicity”, wrote Narendra Modi in 2024. Savarkar’s biographer Dhananjay Keer praised him as well: after Gandhi’s murder he had put down the riots in Bombay with a firm hand.",
+    "s": [
+     "r-modi-morarji24",
+     "r-keer"
+    ]
+   }
+  },
+  "vinoba-bhave": {
+   "name": "Vinoba Bhave",
+   "role": "Gandhi’s disciple, who walked for gifts of land",
+   "life": "1895–1982",
+   "camp": "centre",
+   "bio": {
+    "t": "As a young man he threw his school papers into a fire and went to Gandhi. In 1940 Gandhi chose him to be the first to protest alone against the war. From 1951 he walked through India for thirteen years and asked the rich to give land to the poor. In 1975 he called the Emergency a time for discipline.",
+    "s": [
+     "w-vinoba",
+     "w-bhoodan"
+    ]
+   },
+   "left": {
+    "t": "E. M. S. Namboodiripad knew that many took him for Gandhi’s true successor. But he mocked “this changer of hearts”. The landlords he wanted to win by kindness, without a law. Against drink he wanted a law, and a strict one.",
+    "s": [
+     "l-ems-mahatma",
+     "l-ems-peas"
+    ]
+   },
+   "right": {
+    "t": "M. S. Golwalkar feared that his gifts of land would become “an indirect sanction for Communism”. Narendra Modi sees it differently. Vinoba’s life was “devoted to popularising Gandhian ideals and empowering the marginalised”, he wrote in 2025.",
+    "s": [
+     "r-golwalkar",
+     "r-modi-vinoba25"
+    ]
+   }
+  },
+  "bakshi-ghulam-mohammad": {
+   "name": "Bakshi Ghulam Mohammad",
+   "role": "Prime Minister of Kashmir, 1953–63",
+   "life": "1907–1972",
+   "camp": "outside",
+   "bio": {
+    "t": "From a poor family in Srinagar. He left school after the eighth class, taught in mission schools in Skardu and Leh and worked for Gandhi’s spinners. He helped to found the National Conference and became Sheikh Abdullah’s deputy. In August 1953 Abdullah was arrested, and Bakshi took his place. He held it for ten years. In 1967 he beat the Congress and went to the Lok Sabha.",
+    "s": [
+     "w-bakshi"
+    ]
+   },
+   "left": {
+    "t": "The communists stood behind him in 1953. In the Lok Sabha Hiren Mukerjee asked Delhi to hold him to what he had promised the poor. He took up his complaint too: foreign observers were “playing havoc with the destinies of the people of Kashmir”.",
+    "s": [
+     "k-tribune-1953",
+     "p-ls-1953-09-17"
+    ]
+   },
+   "right": {
+    "t": "Balraj Madhok had known him in Srinagar and thought little of him. He had joined the communists’ friends “like a true opportunist”, he wrote. But Bakshi did say what Madhok wanted to hear: Kashmir’s place in India was “full, final and irrevocable”.",
+    "s": [
+     "r-madhok-kashmir"
+    ]
+   }
+  },
+  "dalai-lama": {
+   "name": "The 14th Dalai Lama",
+   "role": "Spiritual leader of Tibet, in India since 1959",
+   "life": "Born 1935",
+   "camp": "outside",
+   "bio": {
+    "t": "He was born in a farmer’s family in Amdo and chosen as a small child. In March 1959 he fled from Lhasa over the mountains, and India gave him asylum. He has lived in Dharamshala since then. In 1989 he received the Nobel Peace Prize.",
+    "s": [
+     "w-dalai"
+    ]
+   },
+   "left": {
+    "t": "Tibet is part of China, says the CPI(M). In 2008 its general secretary Prakash Karat asked for talks between the Dalai Lama’s men and Peking: such questions “have to be solved in a democratic manner”.",
+    "s": [
+     "l-karat-tib08"
+    ]
+   },
+   "right": {
+    "t": "M. S. Golwalkar wanted him to form a government in exile and declare Tibet free. In 2025 Narendra Modi wished him well on his ninetieth birthday: “an enduring symbol of love, compassion, patience and moral discipline”.",
+    "s": [
+     "r-golwalkar",
+     "k-wire-dl90"
+    ]
+   }
+  },
+  "j-b-kripalani": {
+   "name": "J. B. Kripalani",
+   "role": "Gandhian, Congress president in 1947, later in opposition",
+   "life": "1888–1982",
+   "camp": "outside",
+   "bio": {
+    "t": "A teacher from Hyderabad in Sindh who joined Gandhi. For years he was general secretary of the Congress, and in 1947 its president. He resigned, because the government did not ask the party. In 1951 he started a party of his own, which soon joined the socialists. In 1963 he moved the first motion of no confidence against Nehru.",
+    "s": [
+     "w-kripalani",
+     "p-ls-1963-08-19"
+    ]
+   },
+   "left": {
+    "t": "India and China will never go to war as long as Nehru leads the country, S. A. Dange told the Lok Sabha in 1959, “and not Mr. Masani or Kripalani or any Jan Sangh leader”. In 1963 the communists did not vote for his motion.",
+    "s": [
+     "p-ls-1959-11-25",
+     "p-ls-1963-08-22",
+     "k-prs-noconf"
+    ]
+   },
+   "right": {
+    "t": "In 1963 the Jana Sangh was glad of his victory at Amroha. He was one of four who stood for the whole opposition. Narendra Modi named him in 2024 among the elders who had warned Nehru in 1951 not to cut free speech.",
+    "s": [
+     "r-ddu-sarma",
+     "r-modi-24"
+    ]
+   },
+   "img": {
+    "src": "assets/img/people/j-b-kripalani.webp",
+    "credit": "India Post, Government of India",
+    "license": "GODL-India",
+    "url": "https://commons.wikimedia.org/wiki/File:Acharya_Kripalani_1989_stamp_of_India.jpg"
+   }
+  },
+  "potti-sriramulu": {
+   "name": "Potti Sriramulu",
+   "role": "Gandhian who fasted to death for Andhra",
+   "life": "1901–1952",
+   "camp": "outside",
+   "bio": {
+    "t": "He was a sanitary engineer of the railways in Bombay. When his wife and his newborn child had died, he gave up the post and joined Gandhi. He was jailed for freedom, and he fasted so that Dalits might enter the temples of Nellore. On 19 October 1952 he began to fast for an Andhra state. He died in Madras on 15 December.",
+    "s": [
+     "w-sreeramulu"
+    ]
+   },
+   "left": {
+    "t": "“Nothing but the death of that courageous campaigner who had worked for the Congress all his life was able to open the eyes of the Congress”, wrote A. K. Gopalan. For the CPI(M) his martyrdom “galvanised the movement for Vishalandhra”, one Telugu state.",
+    "s": [
+     "l-akg",
+     "l-pd-tel13"
+    ]
+   },
+   "right": {
+    "t": "S. P. Mookerjee had asked in time for a fair decision about the states, writes Balraj Madhok. His words “fell on deaf ears”. The men in power let things drift, until Sriramulu’s martyrdom and the unrest after it “forced their hands”.",
+    "s": [
+     "r-madhok-spm"
     ]
    }
   }
