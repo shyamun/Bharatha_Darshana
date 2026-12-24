@@ -29,7 +29,7 @@ function cutting(n) {
   return `<figure class="cutting" data-keep><figcaption data-say><b>${esc(paper.t)}</b> <span>${esc(day)}</span> <span>${esc(page)}</span></figcaption>
     <blockquote><h4 data-say>${esc(n.h)}</h4>${n.sub ? `<p class="deck">${esc(n.sub)}</p>` : ''}${text}</blockquote>
     ${n.note ? `<p class="note" data-say><b>${t('news.note')}</b> ${esc(n.note.t)}${cite(n.note.s)}</p>` : ''}
-    <a class="printed" href="${esc(paper.u)}" target="_blank" rel="noopener">${t('news.page')}${icon('out')}</a></figure>`;
+    <a class="printed" href="${esc(paper.u)}" target="_blank" rel="noopener">${t(page ? 'news.page' : 'news.whole')}${icon('out')}</a></figure>`;
 }
 
 // The names of the papers a list of headlines comes from.
