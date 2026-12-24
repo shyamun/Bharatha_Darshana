@@ -9,6 +9,7 @@ Readers do not see any of this yet. The chapter opens when it is complete.
 - From the states: Kerala 1957–1959, the first communist government voted in by a large state, and how it was sent home. Six newspaper reports.
 - From the states: West Bengal 1959, price control, missing rice and the food march of Calcutta. Four newspaper reports.
 - From the states: Madras 1953–1954, the schools of three hours a day, “kula kalvi”, and the fall of C. Rajagopalachari. Four newspaper reports.
+- From the states: Andhra 1953–1955, a capital and a government decided by one vote, and the election the communists lost. Six newspaper reports.
 - A second paper can speak now: The Economic Weekly, for the years in which no free issue of The Bombay Chronicle was found. The app names every paper on the page of the chapter and on the home page.
 
 ## 0.5: The news of the time (23 December 2026)
