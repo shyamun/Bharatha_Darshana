@@ -1,0 +1,460 @@
+{
+ "id": "haryana-1967",
+ "chapter": 4,
+ "n": 5,
+ "state": "haryana",
+ "when": "November 1966 to May 1968",
+ "start": "1967-03-10",
+ "place": "Chandigarh",
+ "touches": [
+  "haryana",
+  "punjab",
+  "chandigarh",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Chandigarh",
+   "lon": 76.78,
+   "lat": 30.73
+  },
+  {
+   "n": "Hodal",
+   "lon": 77.37,
+   "lat": 27.89
+  }
+ ],
+ "title": "Aya Ram, Gaya Ram",
+ "oneLine": "Haryana is one year old when 44 of its 81 lawmakers change sides, one of them three times in two weeks. India laughs, and gets a new word for an old trade.",
+ "story": [
+  {
+   "h": "A new state",
+   "d": "1 November 1966",
+   "p": [
+    {
+     "t": "The old Punjab is divided. In the north-west people speak Punjabi, in the south-east Hindi. So Haryana is born, a land of farmers and soldiers, with few canals and little industry. Both states want Chandigarh, the new city of {jawaharlal-nehru|Nehru}, and both get it as their capital. An old man will starve himself to death for it in 1969, and it changes nothing.",
+     "s": [
+      "w-haryana",
+      "k-tri-haryana",
+      "w-pheruman"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twelve days",
+   "d": "March 1967",
+   "p": [
+    {
+     "t": "In February 1967 the Congress wins 48 of 81 seats. Its government lives for less than two weeks. Then a group walks out of the party. Rao Birendra Singh forms a new government. Every minister in it has changed sides.",
+     "s": [
+      "k-tri-haryana",
+      "w-hr67"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three times in two weeks",
+   "d": "Summer and autumn 1967",
+   "p": [
+    {
+     "t": "Gaya Lal, member for Hassanpur, leaves the Congress, goes back, and is gone again nine hours later. Rao Birendra Singh takes him by the hand before the press: this Gaya Ram, “gone Ram”, is now Aya Ram, “come Ram”. In the Lok Sabha a member from Rohtak names the price in Hindi: twenty thousand rupees for an Aya Ram, forty thousand for a Gaya Ram.",
+     "s": [
+      "w-gayalal",
+      "k-tri-haryana",
+      "p-ls-1967-11-24f"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Governor counts",
+   "d": "November 1967 to May 1968",
+   "p": [
+    {
+     "t": "The chief minister still has 40 of the 78 members who can vote. But nobody knows for how long. In November the Governor sends the government home, and Delhi rules Haryana. In May 1968 the people vote again. The Congress wins 48 seats once more. A little-known lawyer named Bansi Lal becomes chief minister and stays for seven years.",
+     "s": [
+      "p-ls-1967-12-23h",
+      "k-tri-haryana",
+      "w-hr68"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The law",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "A committee is set up in 1968, and it writes a report. In 1980 a chief minister of Haryana goes over to the Congress with almost his whole party in one day. In 1985 Parliament makes a law: who leaves his party loses his seat, unless many leave together. Since then they leave together.",
+     "s": [
+      "w-gayalal",
+      "w-antidef",
+      "w-bhajanlal"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 November 1966",
+    "t": "Haryana becomes a state.",
+    "s": [
+     "w-haryana"
+    ]
+   },
+   {
+    "d": "March 1967",
+    "t": "The first elected government falls after twelve days.",
+    "s": [
+     "k-tri-haryana"
+    ]
+   },
+   {
+    "d": "24 November and 8 December 1967",
+    "t": "The Lok Sabha debates members who cross the floor.",
+    "s": [
+     "p-ls-1967-11-24f",
+     "p-ls-1967-12-08f"
+    ]
+   },
+   {
+    "d": "November 1967",
+    "t": "Haryana comes under the rule of Delhi.",
+    "s": [
+     "p-ls-1967-12-23h"
+    ]
+   },
+   {
+    "d": "May 1968",
+    "t": "New election. Bansi Lal becomes chief minister.",
+    "s": [
+     "k-tri-haryana"
+    ]
+   },
+   {
+    "d": "1985",
+    "t": "A law against changing sides.",
+    "s": [
+     "w-gayalal"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Members who changed sides in 1967",
+    "v": "44 of 81",
+    "note": "34 once, 4 twice, 3 three times, 2 four times, one five times",
+    "s": [
+     "k-tri-haryana"
+    ]
+   },
+   {
+    "k": "Seats of the Congress in 1967 and in 1968",
+    "v": "48 and 48",
+    "note": "Of 81",
+    "s": [
+     "k-tri-haryana",
+     "w-hr67"
+    ]
+   },
+   {
+    "k": "Members behind the government when it was dismissed",
+    "v": "40 of 78",
+    "note": "As the Governor wrote",
+    "s": [
+     "p-ls-1967-12-23h"
+    ]
+   },
+   {
+    "k": "Price of a change of sides",
+    "v": "20,000 to 40,000 rupees",
+    "note": "As a member of the Congress told the Lok Sabha",
+    "s": [
+     "p-ls-1967-11-24f"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Give the voters the right to call them back",
+  "right": "Let them go back to the voters"
+ },
+ "speakers": {
+  "left": "Madhu Limaye, socialist, and K. Ramani and E. K. Nayanar of the CPI(M), in the Lok Sabha. Later: the CPI(M)’s weekly People’s Democracy, in 2022.",
+  "right": "Srichand Goel of the Jana Sangh, P. K. Deo of the Swatantra Party and Prakash Vir Shastri, an independent. Later: the weekly Organiser, in 2020."
+ },
+ "agree": [
+  {
+   "t": "To sell a seat is a shame. Nobody in the Lok Sabha defended it in 1967.",
+   "s": [
+    "p-ls-1967-11-24f",
+    "p-ls-1967-12-08f"
+   ]
+  },
+  {
+   "t": "The Congress had begun it. For years it had taken in members of other parties, and it complained only when its own members left. Madhu Limaye and Prakash Vir Shastri said the same.",
+   "s": [
+    "p-ls-1967-12-08f"
+   ]
+  },
+  {
+   "t": "The assembly itself should have voted. The Jana Sangh, the Swatantra Party, the socialists and a member of the CPI spoke against the rule of Delhi in Haryana.",
+   "s": [
+    "p-ls-1967-12-23h",
+    "p-ls-1967-12-23i"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is it always wrong to change sides?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-limaye",
+      "w": "1967"
+     },
+     {
+      "n": "K. Ramani",
+      "w": "1967"
+     }
+    ],
+    "t": "Not always, said Madhu Limaye. “I do not consider it a good thing”, he said in Hindi. But a man may also leave a party because it has betrayed its aims. The Congress had tempted people for years, with a post here and a car there. It cried out only now that it was losing. K. Ramani of the CPI(M) made a clear cut: “Our party did not accept this floor-crossing.” Who crosses over to become a minister is corrupt. “They actually want to cling to power”, he said of the men in Delhi.",
+    "s": [
+     "p-ls-1967-12-08f"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Srichand Goel",
+      "w": "1967"
+     },
+     {
+      "n": "Prakash Vir Shastri",
+      "w": "1967"
+     }
+    ],
+    "t": "It depends on how he does it, said the Right. Srichand Goel of the Jana Sangh praised a member from Haryana who had given up his seat before he changed his party, and then asked the voters again. This is the honest way. Prakash Vir Shastri named the man, Hardwari Lal, and wanted to make a custom of it: “Go back into the ring of the elections.” One who has lost his way in the morning and comes home in the evening is not lost, says an old proverb. But the Congress paid for the way home, said Goel.",
+    "s": [
+     "p-ls-1967-11-24f",
+     "p-ls-1967-12-08f"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to send the government home?",
+   "left": {
+    "by": [
+     {
+      "n": "Ram Avtar Shastri",
+      "w": "1967"
+     },
+     {
+      "n": "Maharaj Singh Bharti",
+      "w": "1967"
+     }
+    ],
+    "t": "No, said the Left, though one of its men saw a use in it. Ram Avtar Shastri of the CPI, a member from Patna, said in Hindi that the Congress was making an end of democracy wherever others governed. First it buys people, then it complains that they can be bought. Maharaj Singh Bharti, a socialist from Meerut, thought of the villages. Haryana had no power station and no dam of its own. If Delhi wanted to govern, let it build them. And then the people should vote, and quickly.",
+    "s": [
+     "p-ls-1967-12-23i",
+     "p-ls-1967-12-23h"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "P. K. Deo",
+      "w": "1967"
+     },
+     {
+      "n": "Srichand Goel",
+      "w": "1967"
+     }
+    ],
+    "t": "No, said the Right. The chief minister had 40 of 78 behind him. A governor may not guess, he must call the assembly and let it count, said P. K. Deo. “Haryana is a very bad precedent. By this way, we are murdering democracy.” Rao Birendra Singh had been no worse than others, and in some states a government with a handful of friends was left in peace. Srichand Goel asked for an election in May. A committee of 45 in Delhi, he said, is no parliament for a people.",
+    "s": [
+     "p-ls-1967-12-23h"
+    ]
+   }
+  },
+  {
+   "q": "Can a law stop it?",
+   "left": {
+    "by": [
+     {
+      "n": "E. K. Nayanar",
+      "w": "1967"
+     },
+     {
+      "n": "K. Ramani",
+      "w": "1967"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "Not a law that ties the hands of members, said the Left in 1967. It “will come in conflict with the Constitution”, warned E. K. Nayanar. K. Ramani had a better idea: “The people must have the right to recall.” Whoever betrays his voters should be called home by them. The Congress never took it up. In 2022 the weekly of the CPI(M) said of the BJP what K. Ramani had said of the Congress, and more. It no longer needs only “horse-trading using huge amounts of money”. It sends the investigators.",
+    "s": [
+     "p-ls-1967-11-24f",
+     "p-ls-1967-12-08f",
+     "l-pd-onep22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prakash Vir Shastri",
+      "w": "1967"
+     },
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "Custom is better than law, said Prakash Vir Shastri in 1967. A free man must be able to leave a party that he thinks wrong. N. G. Ranga warned that the small groups in the House would suffer most. Today the Right looks at the law of 1985 with mixed feelings. Organiser asked in 2020 whether the Speakers of the assemblies can judge in such cases. They belong to a party themselves. It counts about 2,000 changes of side in India between 1967 and 1972, in the great days of Indira Gandhi.",
+    "s": [
+     "p-ls-1967-12-08f",
+     "p-ls-1967-11-24f",
+     "r-org-defect20"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "K. Ramani",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "8 December 1967",
+    "text": "The people must have the right to recall.",
+    "s": [
+     "p-ls-1967-12-08f"
+    ]
+   },
+   {
+    "who": "E. K. Nayanar",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "24 November 1967",
+    "text": "This resolution, in my opinion, will come in conflict with the Constitution.",
+    "s": [
+     "p-ls-1967-11-24f"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "P. K. Deo",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "23 December 1967",
+    "text": "Haryana is a very bad precedent. By this way, we are murdering democracy",
+    "s": [
+     "p-ls-1967-12-23h"
+    ]
+   },
+   {
+    "p": "n-g-ranga",
+    "who": "N. G. Ranga",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "24 November 1967",
+    "text": "While dismissing ministers you will be dismissing minorities in the legislature.",
+    "s": [
+     "p-ls-1967-11-24f"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 1967 you sat in governments made by men who had changed sides. Was that clean?",
+    "a": "Not quite. In Bihar, in Uttar Pradesh and in Bengal the new governments of 1967 stood on groups that had just left the Congress. Socialists sat in them, the CPI too, and in Bengal the CPI(M). They called these men brave. When the same men went back a few months later, they called them bought. Madhu Limaye saw the danger, and for this reason he asked for a code of honour for everybody.",
+    "s": [
+     "p-ls-1967-12-08f",
+     "w-ge67"
+    ]
+   },
+   {
+    "q": "Why did the Left never win in Haryana?",
+    "a": "In Haryana the big caste of the Jats and the leaders of families decide elections. The Left spoke of classes to people who thought in villages and clans. In 1967 neither the CPI nor the CPI(M) nor the socialists won a single seat there. K. Ramani could speak with clean hands about Haryana. Nobody had tried to buy his party.",
+    "s": [
+     "w-haryana",
+     "w-hr67",
+     "p-ls-1967-12-08f"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Jana Sangh spoke for clean hands. And the BJP today?",
+    "a": "The BJP has governed Haryana since 2014. In several states it came to power because members of other parties left them in groups, as in Karnataka in 2019 and in Madhya Pradesh in 2020. The law allows it if enough go together, or if they give up their seats first. Srichand Goel had praised just this second way in 1967. He had not said what should happen if a ministry waits for them after the new election.",
+    "s": [
+     "p-ls-1967-11-24f",
+     "w-antidef",
+     "l-pd-onep22"
+    ]
+   },
+   {
+    "q": "Did the Jana Sangh not gain from the men who came over?",
+    "a": "It did, in other states. In Madhya Pradesh, Bihar and Uttar Pradesh it sat in governments that lived from people who had left the Congress. In Haryana it had won twelve seats and stood outside most of the time. Its leaders said that one must use every means against a party that had ruled for twenty years. The voters of Haryana saw it differently. In 1968 they gave the Congress its 48 seats back.",
+    "s": [
+     "w-hr67",
+     "w-hr68",
+     "w-ge67"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Randhir Singh of the Congress, member for Rohtak",
+   "t": "He told the price of an Aya Ram and of a Gaya Ram, and he supported the rule of Delhi: the people wanted to be rid of both.",
+   "s": [
+    "p-ls-1967-11-24f",
+    "p-ls-1967-12-23h"
+   ]
+  },
+  {
+   "who": "Y. B. Chavan, home minister, 8 December 1967",
+   "t": "{yashwantrao-chavan|He} wanted all parties at one table. But he would not agree to a rule that hit only one side.",
+   "s": [
+    "p-ls-1967-12-08f"
+   ]
+  },
+  {
+   "who": "Darshan Singh Pheruman, a Sikh leader",
+   "t": "He fasted for 74 days, so that Punjab might get Chandigarh, and died on 27 October 1969.",
+   "s": [
+    "w-pheruman"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who was the first Aya Ram?",
+   "t": "Most say Gaya Lal of Hassanpur. In a study of those years the champion is another man, who changed sides five times.",
+   "s": [
+    "w-gayalal",
+    "k-tri-haryana"
+   ]
+  },
+  {
+   "q": "Did the Governor act for the Congress?",
+   "t": "P. K. Deo thought so. A member of the Congress congratulated the Governor for “saving Indian democracy”.",
+   "s": [
+    "p-ls-1967-12-23h"
+   ]
+  }
+ ],
+ "people": [
+  "madhu-limaye",
+  "n-g-ranga",
+  "yashwantrao-chavan",
+  "jawaharlal-nehru"
+ ]
+}
