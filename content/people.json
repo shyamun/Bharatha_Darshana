@@ -2124,10 +2124,25 @@
    "life": "1904–1990",
    "camp": "outside",
    "bio": {
-    "t": "He came from Khonoma, a village that had held out against the British in 1880. He declared the Nagas independent on 14 August 1947, a day before India. From 1949 he led the Naga National Council, and he died in exile in London.",
+    "t": "He came from Khonoma, a village that had held out against the British in 1880. During the war he went with the Japanese in Burma. He declared the Nagas independent on 14 August 1947, a day before India. From 1949 he led the Naga National Council. On the day of its own vote in May 1951 he said: “We do not want to mix freedom, and our independence, with human blood.” Five years later he led a rebel government, and the hills were at war. At the end of 1956 he slipped away to East Pakistan, in 1960 he reached London. He never came home alive. In May 1990 he was buried at Kohima.",
     "s": [
      "w-phizo",
-     "w-nnc"
+     "w-nnc",
+     "k-mor-pleb14"
+    ]
+   },
+   "left": {
+    "t": "In 1956 the socialist Rishang Keishing urged Nehru to talk to him. Phizo and his friends were still “the men whose voice is heard, and who have an unchallengeable following”. Six years later another socialist, Hem Barua, heard from Phizo in London only a “campaign of slander and calumny against this country”.",
+    "s": [
+     "p-ls-1956-08-23",
+     "p-ls-1962-08-28"
+    ]
+   },
+   "right": {
+    "t": "“We are not here to satisfy the whims of Mr. Phizo”, said U. M. Trivedi of the Jana Sangh in August 1962. For M. S. Golwalkar of the RSS he was “the rebel Naga leader”, who got away “with the help of Pakistan” and made “statements damaging our reputation” from London.",
+    "s": [
+     "p-ls-1962-08-28",
+     "r-golwalkar"
     ]
    }
   },
@@ -3755,6 +3770,239 @@
     "s": [
      "k-dh-bandodkar25",
      "k-hans-bandodkar21"
+    ]
+   }
+  },
+  "rishang-keishing": {
+   "name": "Rishang Keishing",
+   "role": "First Naga in the Lok Sabha, socialist, later chief minister of Manipur",
+   "life": "1920–2017",
+   "camp": "left",
+   "bio": {
+    "t": "A Tangkhul Naga from the hills of Manipur, and the first headmaster of a high school in Ukhrul. In Calcutta the socialists had won him over, Jayaprakash Narayan above all. In 1952 he was elected to the first Lok Sabha. In a corridor of Parliament he stopped Nehru and asked him to talk with Phizo. “Panditji was angry”, he remembered sixty years later. In the 1960s he joined the Congress. Between 1980 and 1997 he led the government of Manipur three times. Armed Nagas tried to kill him more than once. When he left Parliament in 2014, at 93, he was its oldest member.",
+    "s": [
+     "w-keishing",
+     "k-dh-rishang12",
+     "k-mor-rishang05"
+    ]
+   },
+   "left": {
+    "t": "“It may be recalled”, says a text in Ram Manohar Lohia’s book on the northern borders, that the first Naga in free India’s Parliament “was the Socialist” Keishing. A note of the editor adds drily that he “has now joined the Congress Party”.",
+    "s": [
+     "l-lohia-china"
+    ]
+   },
+   "right": {
+    "t": "When he died in August 2017, Narendra Modi wrote that this “leaves a great void in the politics of the Northeast, a region he served with great diligence”. It was praise for a man who had sat with the socialists first and with the Congress for the rest of his life.",
+    "s": [
+     "r-modi-keishing17",
+     "w-keishing"
+    ]
+   }
+  },
+  "h-v-kamath": {
+   "name": "H. V. Kamath",
+   "role": "Praja Socialist, one of the authors of the Constitution",
+   "life": "1907–1982",
+   "camp": "left",
+   "bio": {
+    "t": "Hari Vishnu Kamath was born in Mangalore. In 1938 he passed into the Indian Civil Service, the small corps that ran the country for the British. He gave up the post, joined the Forward Bloc of Subhas Chandra Bose and went to prison. He sat in the assembly that wrote the Constitution. Hoshangabad sent him to the Lok Sabha three times, twice as a Praja Socialist and in 1977 for the Janata Party. He knew the rules of the House by heart. “Shri Kamath has quoted it so many times”, said the Speaker about one of them in 1962.",
+    "s": [
+     "w-hvkamath",
+     "w-constitution",
+     "p-ls-1962-08-28"
+    ]
+   },
+   "left": {
+    "t": "On the opposition benches they teased him about his past. “He was a member of the bureaucracy”, said his party colleague Asoka Mehta in July 1955. “He was a misfit there and is proving to be a misfit here too”, added S. S. More from Sholapur. “Not quite as bad as you!”, Kamath called back.",
+    "s": [
+     "p-ls-1955-07-28"
+    ]
+   },
+   "right": {
+    "t": "Balraj Madhok of the Jana Sangh counts him among “the independent-minded Congress-men” who cheered Syama Prasad Mookerjee in 1950 for leaving the cabinet. Six years later U. M. Trivedi remarked in Parliament that he was all alone in the Jana Sangh. “Shining in solitary splendour, I said”, Kamath threw in.",
+    "s": [
+     "r-madhok-spm",
+     "p-ls-1956-05-25"
+    ]
+   }
+  },
+  "p-k-deo": {
+   "name": "P. K. Deo",
+   "role": "Last ruler of Kalahandi, Swatantra leader in the Lok Sabha",
+   "life": "1919–2001",
+   "camp": "right",
+   "bio": {
+    "t": "Pratap Keshari Deo was the last ruler of Kalahandi, a princely state in the west of Orissa. In 1948 the state was merged, and the prince became a politician. In the Orissa assembly he was deputy leader of the opposition. Then Kalahandi sent him to the Lok Sabha, first for the Ganatantra Parishad, the party of former princes and landlords, later for the Swatantra Party. For his hills he asked for a dam on the Indravati and for a railway. In 1963 he and the socialist Hem Barua brought charges against the oil minister K. D. Malaviya, who resigned and called them false. He also founded a society to study the old remains of Kalahandi.",
+    "s": [
+     "w-pkdeo",
+     "w-ganatantra",
+     "p-ls-1963-08-20"
+    ]
+   },
+   "left": {
+    "t": "In March 1965 he pressed for a ban on the Communist Party. Hiren Mukerjee rose at once. “In his delightful innocence of political thought and of history, Shri Deo has given us a delectable mishmash of ignorance and malice.” The next day Deo hit back with a line of Goldsmith: “even though vanquished he could argue still”.",
+    "s": [
+     "p-ls-1965-03-11",
+     "p-ls-1965-03-12"
+    ]
+   },
+   "right": {
+    "t": "Shortly before the war with China in 1962 he asked the government to send the Chinese embassy home. Nehru found this “bordering on war-mongering”, N. G. Ranga told Parliament in November. By then the Chinese had come over the mountains. For Ranga his friend’s advice had been “wise counsels”.",
+    "s": [
+     "p-ls-1962-11-08"
+    ]
+   }
+  },
+  "surendra-mohanty": {
+   "name": "Surendra Mohanty",
+   "role": "Odia writer, Ganatantra Parishad member of Parliament",
+   "life": "1922–1990",
+   "camp": "right",
+   "bio": {
+    "t": "Born in a village in the district of Cuttack. He wrote about fifty books in Odia: novels, short stories, travels and lives of others. The best known, Nila Saila, is set in the Orissa of the 1730s. India’s academy of letters gave him its award for it. From 1952 he sat in the Rajya Sabha. In 1957 Dhenkanal elected him to the Lok Sabha for the Ganatantra Parishad, the party of former princes and landlords. In 1971 he came back for the Utkal Congress. He was also the first editor of the newspaper The Sambad.",
+    "s": [
+     "w-smohanty",
+     "w-ganatantra"
+    ]
+   }
+  },
+  "imkongliba-ao": {
+   "name": "Imkongliba Ao",
+   "role": "Doctor, president of the Naga People’s Convention",
+   "life": "Died 1961",
+   "camp": "outside",
+   "bio": {
+    "t": "A doctor with a clinic at Mokokchung. “He had opposed Government vigorously”, Nehru said of him, and then he found that this brought no good to the Nagas. From August 1957 he led the Naga People’s Convention, which wanted a state inside India. In July 1960 he brought its sixteen points to Delhi. On 22 August 1961 he was shot on the way from his house to the clinic. Two days later he was dead, before the state was born. Every August Nagaland remembers him.",
+    "s": [
+     "w-imkongliba",
+     "w-npc",
+     "p-ls-1961-08-25",
+     "p-ls-1962-08-28"
+    ]
+   },
+   "left": {
+    "t": "The socialist Hem Barua mourned him in Parliament: “We could not protect him; we did not offer him protection.” A year later he said that Ao had “died so that Nagaland might live”. New Age, the weekly of the communists, wrote of a “dastardly murder”.",
+    "s": [
+     "p-ls-1961-08-25",
+     "p-ls-1962-08-28",
+     "l-na-naga-oct61"
+    ]
+   },
+   "right": {
+    "t": "P. K. Deo of the Swatantra Party called him “that patriot Dr. Ao”. In 2021 the governor R. N. Ravi, sent to Kohima by Narendra Modi’s government, went further: Ao was “the Founding Father of Nagaland”. He had “pulled the Nagas out of a bloody chaos”.",
+    "s": [
+     "p-ls-1962-08-28",
+     "r-ravi-ao21"
+    ]
+   }
+  },
+  "p-shilu-ao": {
+   "name": "P. Shilu Ao",
+   "role": "First chief minister of Nagaland, 1963–1966",
+   "life": "1916–1988",
+   "camp": "outside",
+   "bio": {
+    "t": "Born in the village of Longjang near Mokokchung. He began as a village teacher on ten rupees a month. Later he was a headmaster, a pastor at Kohima and a magistrate in the service of Assam. In 1960 he gave up his post and joined the Naga People’s Convention. From 1961 he led the council that prepared the new state, and on 1 December 1963 he became its chief minister. Many who wanted independence called him a stooge of Delhi. Once he escaped an attempt on his life. In August 1966 the assembly voted him out.",
+    "s": [
+     "w-shilu"
+    ]
+   },
+   "left": {
+    "t": "In April 1964 the communist Hiren Mukerjee spoke up for him in the Lok Sabha: “We have full trust in Mr. Ao, who is running the administration there”. The government should rely on “your people on the spot, men like Mr. Ao”, and go on with the talks for peace.",
+    "s": [
+     "p-ls-1964-04-10"
+    ]
+   }
+  },
+  "t-sakhrie": {
+   "name": "T. Sakhrie",
+   "role": "Secretary of the Naga National Council",
+   "life": "1908–1956",
+   "camp": "outside",
+   "bio": {
+    "t": "Theyiechüthie Sakhrie came from Khonoma, the village of Phizo, but from another clan. As secretary of the Naga National Council he signed its letter of February 1947 to the British and to India’s leaders. For the vote of 1951 he had the papers printed in Imphal and sent to the villages rolled in bamboo. After the crowd at Kohima had walked away from Nehru in 1953, he wrote: “They were prepared to listen to him if he was prepared to listen to them.” He wanted to talk, not to fight, and so he fell out with Phizo. In January 1956 he was murdered, it is said on Phizo’s orders.",
+    "s": [
+     "w-sakhrie",
+     "w-nnc",
+     "p-ls-1956-08-23"
+    ]
+   }
+  },
+  "michael-scott": {
+   "name": "Michael Scott",
+   "role": "Anglican priest from England, friend of Phizo",
+   "life": "1907–1983",
+   "camp": "outside",
+   "bio": {
+    "t": "In 1946 this English priest took part in a protest of Indians in South Africa. He was the first white man to go to jail there for resisting the race laws. For many years he spoke at the United Nations for the people of Namibia, and he helped to found the Africa Bureau in London. He also took part in the protests against the atom bomb. In 1960 he helped Phizo to get to London. In 1964 he was one of the three members of a peace mission to the Nagas, and in September the guns fell silent. Two years later India sent him out of the country.",
+    "s": [
+     "w-mscott",
+     "w-phizo"
+    ]
+   },
+   "left": {
+    "t": "The communist Hiren Mukerjee warned Parliament in April 1964 of this “friend and protector of Mr. Phizo”: “This sort of a do-gooder, maybe whatever he is, is no friend of India.” People like him “might be wolves in sheep’s clothing”. For the peace efforts themselves he had good wishes.",
+    "s": [
+     "p-ls-1964-04-10"
+    ]
+   },
+   "right": {
+    "t": "He “abetted” Phizo “at making various statements damaging our reputation”, wrote M. S. Golwalkar of the RSS. And now, he added in anger, the leaders of India had “included that gentleman Michael Scott in the ‘peace mission’”. To shine as peacemakers they would pay even with a part of the country.",
+    "s": [
+     "r-golwalkar"
+    ]
+   }
+  },
+  "verrier-elwin": {
+   "name": "Verrier Elwin",
+   "role": "Anthropologist, Nehru’s adviser on the hill peoples",
+   "life": "1902–1964",
+   "camp": "outside",
+   "bio": {
+    "t": "The son of an English bishop. In 1927 he came to India as a missionary, but he left the Church and stood with Gandhi, who looked on him as a son. With his friend Shamrao Hivale he spent some twenty years among the Gonds and Baigas in the forests of central India. He studied their life and fought for their rights. After independence he became an Indian. From 1954 he advised the government on the peoples of the north-east and preached what he called “Mr Nehru’s Gospel for tribes”. His life story won a great prize after his death.",
+    "s": [
+     "w-elwin"
+    ]
+   },
+   "left": {
+    "t": "Ram Manohar Lohia called him “an ex-padre with very peculiar notions”. With Nehru, he wrote in July 1959, this man had thought up “a national park theory” for the peoples on the north-eastern border. It “more or less treats them like the Gir lions and isolates them even more from the outside world”.",
+    "s": [
+     "l-lohia-china"
+    ]
+   },
+   "right": {
+    "t": "The report of 1956 on the missionaries, which M. S. Golwalkar liked to cite, used him as a witness. Closing off the tribal lands, Elwin had written in 1944, had only encouraged “proselytising Missions”. In Mandla he had seen priests win converts “on an unprecedented scale”.",
+    "s": [
+     "p-niyogi",
+     "r-golwalkar"
+    ]
+   }
+  },
+  "rungsung-suisa": {
+   "name": "Rungsung Suisa",
+   "role": "Congress member for the hills of Manipur, later a go-between",
+   "life": "1907–1971",
+   "camp": "outside",
+   "bio": {
+    "t": "A Tangkhul Naga from Somdal near Ukhrul, known as “Uncle Suisa”. He was one of the first young men of the Manipur hills to finish school. In 1957 he was elected to the Lok Sabha for the Congress. When Parliament gave the soldiers special powers in 1958, he pleaded: “Feed them, do something good for them, instead of killing them”. In 1962 he was locked up for about a year. Later he stood with the Naga National Council. In 1966 he proposed a middle way: the Nagas free at home, but defence and foreign affairs shared with India. Phizo turned it down.",
+    "s": [
+     "w-suisa",
+     "p-ls-1958-08-18"
+    ]
+   }
+  },
+  "s-c-jamir": {
+   "name": "S. C. Jamir",
+   "role": "Congress politician, chief minister of Nagaland four times",
+   "life": "Born 1931",
+   "camp": "centre",
+   "bio": {
+    "t": "Born in Ungma near Mokokchung. As a young man he was joint secretary of the Naga People’s Convention and signed the sixteen points. In 1962 he spoke for the new state in the Lok Sabha, “with fire”, as Nehru said, whose parliamentary secretary he was. Between 1980 and 2003 he was chief minister of Nagaland four times. Later he was governor of Goa, Maharashtra, Gujarat and Odisha.",
+    "s": [
+     "w-scjamir",
+     "w-npc",
+     "p-ls-1962-08-28"
     ]
    }
   }

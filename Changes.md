@@ -12,7 +12,10 @@
 - Three new people for it: Partap Singh Kairon, Sant Fateh Singh and Sardar Hukam Singh. The page of Master Tara Singh now goes on after 1947.
 - **Goa, 1955–1963: “Fourteen years, thirty-six hours”.** The marchers without weapons on 15 August 1955, the long wait, the army’s day and a half in December 1961, and the first election in Goa. Seven newspaper reports, from Lohia’s “invasion” of 1946 to the Christmas dance of 1961. Both sides speak on four questions: unarmed marchers or soldiers, why it took fourteen years, whether December 1961 was the right moment, and who freed Goa. Nehru, the Goan T. B. Cunha, J. B. Kripalani, and Salazar with his governor stand outside the two camps.
 - Six new people for it: N. G. Goray, Nath Pai, Jagannathrao Joshi, U. M. Trivedi, T. B. Cunha and Dayanand Bandodkar. U. M. Trivedi and N. G. Goray are now linked wherever they speak in Chapter 3.
-- Fourteen more portraits, all free to use: 73 of 134 people have one.
+- **Nagaland, 1951–1963: “Sixteen points, the sixteenth state”.** The Nagas’ own vote of 1951, the war in the hills, the doctor who led the talks and was shot, and the day in August 1962 on which the Lok Sabha voted on the new state and on its name. Eight newspaper reports. Both sides speak on four questions: a people of its own or a part of India, whether soldiers can win the hills, whether the missionaries were behind the revolt, and whether the new state was wisdom or weakness. Phizo, his opponent T. Sakhrie, Jaipal Singh, the Naga member Rungsung Suisa and Nehru stand outside the two camps. The page also says how things stand in 2026.
+- Eleven new people for it: Rishang Keishing, H. V. Kamath, P. K. Deo, Surendra Mohanty, Imkongliba Ao, P. Shilu Ao, T. Sakhrie, Michael Scott, Verrier Elwin, Rungsung Suisa and S. C. Jamir. The page of A. Z. Phizo now goes on after 1947.
+- With this story Chapter 3 is complete: thirteen events at the Centre and eleven stories from the states.
+- Fourteen more portraits, all free to use: 73 of 145 people have one.
 
 ## 0.6: Chapter 3, Nehru's India (24 December 2026)
 

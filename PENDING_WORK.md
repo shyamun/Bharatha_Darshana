@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 24 December 2026.
+Last updated: 25 December 2026.
 
 ## 1. What the owner wants
 
@@ -20,9 +20,9 @@ Chapter 1 (1942–1947) is written: twelve events at the Centre and seven storie
 
 Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states.
 
-Chapter 3 (1950–1964) is written: thirteen events at the Centre and ten stories from the states (Madras 1953, Andhra 1955, Madhya Pradesh 1956, Kerala 1959, West Bengal 1959, Bombay 1960, Assam 1960, Jabalpur 1961, Punjab 1961, Goa 1961). It is open since version 0.6.
+Chapter 3 (1950–1964) is written: thirteen events at the Centre and eleven stories from the states (Madras 1953, Andhra 1955, Madhya Pradesh 1956, Kerala 1959, West Bengal 1959, Bombay 1960, Assam 1960, Jabalpur 1961, Punjab 1961, Goa 1961, Nagaland 1963). It is open since version 0.6.
 
-Every one of these 65 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all of these stories but one (Ayodhya 1949). All 36 states and union territories have facts for each of the three chapters.
+Every one of these 66 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all of these stories but one (Ayodhya 1949). All 36 states and union territories have facts for each of the three chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -55,9 +55,7 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 ### Chapter 3
 
-One more story from the states. The facts are on the pages of the states already.
-
-- Nagaland: the road to the sixteenth state, 1957–1963
+All planned stories are written.
 
 Also: the position of the Republican Party on joint farming (one empty cell in the table of the chapter page), and pictures for people who have none.
 
@@ -66,7 +64,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Kerala, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 61 of the 134 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 72 of the 145 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

@@ -70,9 +70,17 @@
   "3": [
    {
     "d": "16 May 1951",
-    "t": "The Naga National Council holds a vote of its own. It reports 99.9 per cent for independence. India does not accept it, and nobody knows for certain who took part.",
+    "t": "The Naga National Council begins a vote of its own. It reports 99.9 per cent for independence. India does not accept it, and nobody knows for certain who took part.",
     "s": [
      "w-nnc"
+    ]
+   },
+   {
+    "d": "30 March 1953",
+    "t": "Nehru comes to Kohima. The Nagas may not read their address to him, and thousands walk away.",
+    "s": [
+     "w-nnc",
+     "p-ls-1956-08-23"
     ]
    },
    {
@@ -92,10 +100,17 @@
    },
    {
     "d": "July 1960",
-    "t": "Nagas who want peace talk with Nehru about a state inside India. Their president, Imkongliba Ao, is murdered in August 1961.",
+    "t": "Nagas who want peace agree with Nehru on a state inside India. Their president, Imkongliba Ao, is murdered in August 1961.",
     "s": [
      "w-npc",
      "w-imkongliba"
+    ]
+   },
+   {
+    "d": "28 August 1962",
+    "t": "The Lok Sabha changes the Constitution for the new state, by 313 votes to 5.",
+    "s": [
+     "p-ls-1962-08-28"
     ]
    },
    {
@@ -105,11 +120,24 @@
      "w-nagaland",
      "w-shilu"
     ]
+   },
+   {
+    "d": "January 1964",
+    "t": "The new state elects its first assembly. No party is registered, so all candidates stand as independents.",
+    "s": [
+     "w-nagavote64"
+    ]
    }
   ]
  },
  "people": [
   "angami-zapu-phizo",
-  "jaipal-singh-munda"
+  "jaipal-singh-munda",
+  "imkongliba-ao",
+  "p-shilu-ao",
+  "t-sakhrie",
+  "s-c-jamir",
+  "michael-scott",
+  "verrier-elwin"
  ]
 }
