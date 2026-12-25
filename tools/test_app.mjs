@@ -29,7 +29,8 @@ const browser = await chromium.launch();
 // The papers that the stories quote: where the link to the printed page leads, and how the page is named. TIME gives no page numbers.
 const PAPERS = {
   bc: { link: /^https:\/\/archive\.org\/details\//, about: /^(The Bombay Chronicle( Weekly)?|Sunday Chronicle) \d+ \w+ 19\d\d (front page|pages? \d+( and \d+)?|page [IVX]+( of the news section)?)$/ },
-  ew: { link: /^https:\/\/www\.epw\.in\/journal\//, about: /^The Economic Weekly \d+ \w+ 19\d\d pages? \d+( and \d+)?$/ },
+  ew: { link: /^https:\/\/www\.epw\.in\/journal\//, about: /^The Economic Weekly (\d+ )?\w+ 19\d\d pages? \d+( and \d+)?$/ },
+  mr: { link: /^https:\/\/archive\.org\/details\//, about: /^The Modern Review \w+ 19\d\d pages? \d+( and \d+)?$/ },
   tm: { link: /^https:\/\/time\.com\/archive\//, about: /^TIME \d+ \w+ 19\d\d$/ },
 };
 const paperOf = (report) => report.s[0].split('-')[1];

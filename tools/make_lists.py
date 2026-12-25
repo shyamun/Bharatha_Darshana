@@ -55,6 +55,7 @@ def everyone(ev):
 
 def build_list():
     events, people, chapters, first = {}, {}, {}, {}
+    papers = read("sources.json")["sources"]
     for meta in read("index.json")["chapters"]:
         if not meta["ready"]:
             continue
@@ -70,7 +71,7 @@ def build_list():
             num = ev["facts"]["numbers"][ev["facts"].get("key", 0)]
             events[f"{n}-{eid}"] = {**line, "num": {k: num[k] for k in ("k", "v")}, "people": everyone(ev)}
             acting += in_story(ev["story"])
-            front += [(date, {"e": eid, "d": day(date), **{k: x[k] for k in ("h", "sub") if x.get(k)}, "paper": paper, **({"home": True} if x["front"] == 2 else {})})
+            front += [(date, {"e": eid, "d": papers[x["s"][0]]["d"].split(", ")[0], **{k: x[k] for k in ("h", "sub") if x.get(k)}, "paper": paper, **({"home": True} if x["front"] == 2 else {})})
                       for x in ev.get("news", []) if x.get("front") for paper, date in [issue(x["s"][0])]]
         chapters[n]["front"] = [line for _, line in sorted(front, key=lambda x: x[0])]
         for pid in acting:                       # the chapter in which the story first meets a person

@@ -184,7 +184,7 @@ def check_news(ev):
         if papers.get(issue[1], {}).get("noPage"):       # an archive that gives the text but not the page
             if said != printed:
                 err(at, f"source {sid} needs its date, like '{printed}'")
-        elif not said.startswith(f"{printed}, "):
+        elif not said.startswith((f"{printed}, ", f"{printed[2:]}, ") if printed.startswith("1 ") else f"{printed}, "):   # a monthly has no day
             err(at, f"source {sid} needs its date and page, like '{printed}, front page'")
         if sources.get(sid, {}).get("k") != "news":
             err(at, f"source {sid} needs the mark news")
