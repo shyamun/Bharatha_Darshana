@@ -1,0 +1,458 @@
+{
+ "id": "mizo-hills-1966",
+ "chapter": 4,
+ "n": 1,
+ "state": "mizoram",
+ "when": "February 1966 to June 1986",
+ "start": "1966-02-28",
+ "place": "Aizawl",
+ "touches": [
+  "mizoram",
+  "assam",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Aizawl",
+   "lon": 92.72,
+   "lat": 23.73
+  },
+  {
+   "n": "Lunglei",
+   "lon": 92.73,
+   "lat": 22.88
+  }
+ ],
+ "title": "Fire over Aizawl",
+ "oneLine": "A famine makes a relief committee, the committee makes a party, and the party makes a war. In March 1966 aeroplanes of India attack a town in India.",
+ "care": "Delhi spoke of “hostiles” and the fighters of a war for freedom. The story says “rebels”. We name leaders and speakers, and none of the dead.",
+ "story": [
+  {
+   "h": "The bamboo flowers",
+   "d": "1959 to 1965",
+   "p": [
+    {
+     "t": "About every fifty years the bamboo in the Mizo Hills flowers. Then come the rats, and after them hunger. In 1959 the hills belong to Assam. The people warn of the famine, and feel that nobody listens. A clerk named {laldenga|Laldenga} founds a group that carries rice to the villages. In October 1961 it becomes the Mizo National Front. It wants a country of its own.",
+     "s": [
+      "w-mnfup",
+      "w-laldenga"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One night in February",
+   "d": "28 February to 3 March 1966",
+   "p": [
+    {
+     "t": "On the night of 28 February 1966 the rebels strike in many places at once. They empty the treasury in Aizawl and take rifles. On 1 March Laldenga declares the hills independent. On 3 March the Lok Sabha debates it. Nobody there wants to let the hills go. But G. G. Swell, a member from the hills of Assam, says to the government: “You have taught us to be independent”.",
+     "s": [
+      "w-mnfup",
+      "p-ls-1966-03-03m"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Aeroplanes",
+   "d": "4 to 13 March 1966",
+   "p": [
+    {
+     "t": "The soldiers cannot get through. On 5 March fighter planes shoot at Aizawl, and the centre of the town burns. People flee into the hills. Asked by a newspaper, {indira-gandhi|Indira Gandhi} says that the planes were sent “to drop men and supplies”. On 25 March {gulzarilal-nanda|Gulzarilal Nanda} tells the Lok Sabha that things are quickly getting better. In the pages of that debate the bombs do not appear.",
+     "s": [
+      "w-aizawl66",
+      "w-mnfup",
+      "p-ls-1966-03-25m"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Villages behind fences",
+   "d": "1967 to 1970",
+   "p": [
+    {
+     "t": "To cut the rebels off from food, the army moves the people. Small villages are emptied and often burned. Their people must live in large camps along the road, under guard. By 1970 more than 2,30,000 people have been moved, that is four of every five.",
+     "s": [
+      "w-mnfup",
+      "l-sen-mizo26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A peace that held",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In 1972 the hills leave Assam and become a territory of their own. {laldenga|Laldenga} lives in Pakistan and later in London. On 30 June 1986 he signs a peace, and the rebels lay down their arms. He becomes chief minister, and in February 1987 Mizoram becomes a state. It has been one of the most peaceful of the north-east since. In 2023 {narendra-modi|Narendra Modi} speaks of the bombs in Parliament.",
+     "s": [
+      "w-mnfup",
+      "w-laldenga",
+      "k-tri-mizo23"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1959",
+    "t": "Hunger in the Mizo Hills after the bamboo has flowered.",
+    "s": [
+     "w-mnfup"
+    ]
+   },
+   {
+    "d": "22 October 1961",
+    "t": "Laldenga founds the Mizo National Front.",
+    "s": [
+     "w-laldenga"
+    ]
+   },
+   {
+    "d": "28 February 1966",
+    "t": "The rising begins.",
+    "s": [
+     "w-mnfup"
+    ]
+   },
+   {
+    "d": "5 March 1966",
+    "t": "Planes of the Indian Air Force attack Aizawl.",
+    "s": [
+     "w-aizawl66"
+    ]
+   },
+   {
+    "d": "25 March 1966",
+    "t": "The home minister reports to the Lok Sabha.",
+    "s": [
+     "p-ls-1966-03-25m"
+    ]
+   },
+   {
+    "d": "January 1967",
+    "t": "The first villages are moved.",
+    "s": [
+     "w-mnfup"
+    ]
+   },
+   {
+    "d": "30 June 1986",
+    "t": "The peace of Mizoram is signed.",
+    "s": [
+     "w-mnfup"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "People in the Mizo Hills in 1966",
+    "v": "About 2,66,000",
+    "note": "As Fakhruddin Ali Ahmed told the House",
+    "s": [
+     "p-ls-1966-03-03m"
+    ]
+   },
+   {
+    "k": "Killed by the bombs on Aizawl",
+    "v": "13",
+    "note": "As the historian J. V. Hluna counted",
+    "s": [
+     "w-aizawl66"
+    ]
+   },
+   {
+    "k": "Dead of the rising",
+    "v": "59 and 95",
+    "note": "Soldiers and police, and rebels",
+    "s": [
+     "w-mnfup"
+    ]
+   },
+   {
+    "k": "People moved to new villages",
+    "v": "2,36,162",
+    "note": "By 1970",
+    "s": [
+     "w-mnfup"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "First hunger, then guns, then bombs",
+  "right": "Never again should Delhi bomb its own"
+ },
+ "speakers": {
+  "left": "Hiren Mukerjee of the CPI, the socialists Ram Manohar Lohia and Madhu Limaye, and S. M. Banerjee, a union man from Kanpur. Today: Arup Kumar Sen in Mainstream.",
+  "right": "N. G. Ranga of the Swatantra Party and Prakash Vir Shastri, an independent of the Arya Samaj. Today: Narendra Modi and Richa Kapoor in the weekly Organiser."
+ },
+ "agree": [
+  {
+   "t": "The hills are a part of India. On 3 March 1966 nobody in the Lok Sabha spoke for letting them go.",
+   "s": [
+    "p-ls-1966-03-03m"
+   ]
+  },
+  {
+   "t": "The hill people had been neglected. Hiren Mukerjee and N. G. Ranga both told the government that it had waited too long and offered too little.",
+   "s": [
+    "p-ls-1966-03-03m"
+   ]
+  },
+  {
+   "t": "The bombs of March 1966 were wrong. Today writers on both sides say so.",
+   "s": [
+    "l-sen-mizo26",
+    "r-org-aizawl23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the Mizos rise?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1966"
+     },
+     {
+      "p": "madhu-limaye",
+      "w": "1966"
+     },
+     {
+      "n": "S. M. Banerjee",
+      "w": "1966"
+     }
+    ],
+    "t": "Because nobody had cared for them, said the Left. They were “simple-hearted and genuine people”, said Hiren Mukerjee, and would have taken “your hand of friendship”. But Delhi only knew “postponement of these problems”. When the shooting was over, Madhu Limaye asked for roads and drinking water. S. M. Banerjee asked whether the government had put down the complaints together with the rebels. The home minister answered: “This revolt has nothing to do with grievances.” For the Left that was just the mistake.",
+    "s": [
+     "p-ls-1966-03-03m",
+     "p-ls-1966-03-25m"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-g-ranga",
+      "w": "1966"
+     },
+     {
+      "n": "Prakash Vir Shastri",
+      "w": "1966"
+     }
+    ],
+    "t": "The Right had two answers. N. G. Ranga had been in the hills with a group of members and had written a report. “Government have not implemented the advice that we have given”, he said. The people had never been brought close to the rest of India. They needed “the fullest possible autonomy”. Prakash Vir Shastri saw something else: a government that had closed its eyes. He wanted the National Front banned. If one gave way now, the same would happen “in NEFA, Manipur, and Tripura”.",
+    "s": [
+     "p-ls-1966-03-03m"
+    ]
+   }
+  },
+  {
+   "q": "How should a state answer such a rising?",
+   "left": {
+    "by": [
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1966"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1966"
+     }
+    ],
+    "t": "By looking closely, said the Left. The home minister had said that places were now “cleared” of Mizos. Ram Manohar Lohia jumped up. One must always keep apart the Mizo who rebels and the Mizo who loves India, he said in Hindi. The Speaker found that the paper said “armed Mizos”. Lohia did not let go: those who are faithful to the government are often dull, he said, and the rebels have fire. Why was that so? Hiren Mukerjee wanted “imaginative policies” for all the hill peoples, and not one more commission.",
+    "s": [
+     "p-ls-1966-03-25m",
+     "p-ls-1966-03-03m"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prakash Vir Shastri",
+      "w": "1966"
+     },
+     {
+      "p": "n-g-ranga",
+      "w": "1966"
+     }
+    ],
+    "t": "Hard, said one voice of the Right, and with care, said the other. Prakash Vir Shastri wanted the feeling of separation pressed down with all strength, before it spread. N. G. Ranga warned against just this. “We are a civilised nation. Therefore, we do not believe in genocide.” He reminded the House of “our miserable experience in Nagaland”, where the army had been fighting for ten years. “Let us invite them into our comradeship”, he said. That speech was given on 3 March. Two days later the planes came.",
+    "s": [
+     "p-ls-1966-03-03m"
+    ]
+   }
+  },
+  {
+   "q": "Who must answer for the bombs on Aizawl?",
+   "left": {
+    "by": [
+     {
+      "n": "Arup Kumar Sen",
+      "w": "2026"
+     }
+    ],
+    "t": "The state, whoever leads it, says the Left. In Mainstream Arup Kumar Sen calls the reports of that time “prose of counter-insurgency”. It was written on “the bare bodies of the people of Mizoram”. He lets a witness speak: women and children “watched and wept as homes and businesses went up in flames”. Worse than the bombs were the years behind fences, when whole villages lost their fields. The bombs had driven the Mizos away from India, he quotes a historian, and not brought them closer.",
+    "s": [
+     "l-sen-mizo26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2023"
+     },
+     {
+      "n": "Richa Kapoor",
+      "w": "2023"
+     }
+    ],
+    "t": "The Congress, says the Right. “Who was ruling then? Indira Gandhi”, Narendra Modi told the Lok Sabha in August 2023. “Were the people of Mizoram not the citizens of my country?” Organiser spoke of “atrocities” and of “houses, schools, churches” in ashes. The day was well chosen. The opposition had moved against Modi because of the violence in Manipur, the state next door, and because he had been silent about it so long. He answered with the year 1966.",
+    "s": [
+     "k-tri-mizo23",
+     "r-org-aizawl23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "CPI, in the Lok Sabha",
+    "when": "3 March 1966",
+    "text": "If you go forward and offer them your hand of friendship, they would grasp it.",
+    "s": [
+     "p-ls-1966-03-03m"
+    ]
+   },
+   {
+    "who": "Arup Kumar Sen",
+    "role": "Writer, in Mainstream",
+    "when": "12 December 2026",
+    "text": "the bare bodies of the people of Mizoram",
+    "s": [
+     "l-sen-mizo26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "n-g-ranga",
+    "who": "N. G. Ranga",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "3 March 1966",
+    "text": "No civilised nation can do it. We are a civilised nation. Therefore, we do not believe in genocide.",
+    "s": [
+     "p-ls-1966-03-03m"
+    ]
+   },
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "BJP, Prime Minister",
+    "when": "August 2023",
+    "text": "Were the people of Mizoram not the citizens of my country?",
+    "s": [
+     "k-tri-mizo23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did you ask about the bombs when it counted?",
+    "a": "Not on 25 March 1966. {hiren-mukerjee|Hiren Mukerjee} found that two ministers did not say the same thing. {ram-manohar-lohia|Lohia} fought over a word. But in that debate nobody asked about the aeroplanes. Did they not know, or did they not dare in time of danger? The page does not tell. The first who spoke openly were two men from the hills in the assembly of Assam. They had picked up pieces of the bombs.",
+    "s": [
+     "p-ls-1966-03-25m",
+     "w-aizawl66"
+    ]
+   },
+   {
+    "q": "Would talks have been enough?",
+    "a": "Hardly in that week. The rebels had taken a treasury and hundreds of rifles, and burned the houses of Mizos who were against them. Pakistan helped them. No government would have waited. But the peace of 1986 gave them much of what men like {n-g-ranga|Ranga} and Mukerjee had asked for in 1966: a state of their own inside India. Between the two lie twenty years.",
+    "s": [
+     "w-mnfup",
+     "p-ls-1966-03-03m"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "You blame Indira Gandhi. Did your own side not call for a hard hand?",
+    "a": "One part did. Prakash Vir Shastri wanted the rising put down with all force, on 3 March 1966. The Jana Sangh had asked for the same in Nagaland for years. The Congress replied to Modi in 2023 that it had been an “extraordinarily tough decision”, and that the same Prime Minister had begun the talks that led to peace. Organiser goes far in its praise today. It writes that the National Front “was never a militant outfit”. That is wrong.",
+    "s": [
+     "p-ls-1966-03-03m",
+     "k-tri-mizo23",
+     "r-org-aizawl23"
+    ]
+   },
+   {
+    "q": "Why does Mizoram matter to you only when you need it?",
+    "a": "The people there ask this too. A minister of Mizoram wanted an apology and money for the victims, and a word from the government of today. Modi spoke of their pain, but he spoke to the Congress. He did not say sorry in the name of the state, although he has led it since 2014. A Mizo writer answered that those who care for his people should first look at Manipur.",
+    "s": [
+     "k-mex-aizawl23",
+     "k-emojo-mizo23"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "G. G. Swell, member for the hills of Assam",
+   "t": "He held the government “entirely responsible”. His people wanted a hill state inside India. They “would prefer dying to living as slaves”, he said.",
+   "s": [
+    "p-ls-1966-03-03m"
+   ]
+  },
+  {
+   "who": "Hem Barua, socialist from Assam",
+   "t": "{hem-barua|He} warned against both weakness and blindness: “If India dies, who lives? India must live.”",
+   "s": [
+    "p-ls-1966-03-03m"
+   ]
+  },
+  {
+   "who": "Jairam Ramesh of the Congress, August 2023",
+   "t": "Modi had torn a decision out of its time, he said.",
+   "s": [
+    "k-tri-mizo23"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What did the planes do?",
+   "t": "Indira Gandhi spoke of men and supplies. The government of Assam denied the attack at first. Historians and witnesses describe shooting and fire bombs, and no one doubts it today.",
+   "s": [
+    "w-aizawl66"
+   ]
+  },
+  {
+   "q": "How many died?",
+   "t": "Thirteen in the bombing itself, by the count of one historian. Nobody counted those who died in the camps and forests.",
+   "s": [
+    "w-aizawl66"
+   ]
+  }
+ ],
+ "people": [
+  "laldenga",
+  "gulzarilal-nanda",
+  "indira-gandhi",
+  "hiren-mukerjee",
+  "ram-manohar-lohia",
+  "madhu-limaye",
+  "n-g-ranga",
+  "hem-barua",
+  "narendra-modi"
+ ]
+}

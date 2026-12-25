@@ -23,7 +23,8 @@
 - **Tamil Nadu 1967.** Annadurai, a new name for the state, and Kilvenmani: the first story from the states in Chapter 4.
 - **West Bengal 1967 to 1970.** Two united fronts, the gherao, hidden land, and a chief minister who fasts against his own government.
 - **Maharashtra 1966 to 1970.** The Shiv Sena, the riots of February 1969 and the end of the red unions in Bombay.
-- 43 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-six new people.
+- **Mizoram 1966.** The famine, the rising, the bombs on Aizawl and the peace of 1986.
+- 43 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-seven new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
 ## 0.7: More stories from the states (from 24 December 2026)
