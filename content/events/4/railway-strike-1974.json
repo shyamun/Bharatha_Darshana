@@ -1,0 +1,552 @@
+{
+ "id": "railway-strike-1974",
+ "chapter": 4,
+ "n": 13,
+ "when": "2 to 27 May 1974",
+ "start": "1974-05-08",
+ "place": "All over India",
+ "touches": [
+  "uttar-pradesh",
+  "delhi",
+  "maharashtra",
+  "west-bengal",
+  "bihar",
+  "tamil-nadu",
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "Lucknow",
+   "lon": 80.95,
+   "lat": 26.85
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.93
+  },
+  {
+   "n": "Santragachi",
+   "lon": 88.27,
+   "lat": 22.58
+  },
+  {
+   "n": "Madras",
+   "lon": 80.28,
+   "lat": 13.09
+  }
+ ],
+ "title": "Twenty days without trains",
+ "oneLine": "In May 1974 about seventeen lakh railway workers stop work. The government answers with police, soldiers and prison. Was the strike a right, or a blow against a poor country?",
+ "story": [
+  {
+   "h": "Always on duty",
+   "d": "1973 and before",
+   "p": [
+    {
+     "t": "The railways are the biggest employer in India. The men who drive the engines have a rule against them. Their work counts as “continuous”, so they may be kept on duty for days. In 1974 the lowest railway wage is 210 rupees a month. In other works of the state it is 350, {atal-bihari-vajpayee|Atal Bihari Vajpayee} tells the Lok Sabha. Prices have never risen so fast since freedom, he says.",
+     "s": [
+      "w-railstrike",
+      "n-tm-1974-05-20",
+      "p-ls-1974-05-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One committee",
+   "d": "February to April 1974",
+   "p": [
+    {
+     "t": "On 27 February more than a hundred unions meet in Delhi. Communists and socialists sit down with the Bharatiya Mazdoor Sangh, the union that is close to the RSS. {george-fernandes|George Fernandes} leads their committee. They ask for a day of eight hours, for the wages of other state works and for a bonus of one month’s pay. In April they talk with the ministry. They also set a date: 8 May.",
+     "s": [
+      "k-caravan-rail26",
+      "k-aifap-rail24",
+      "r-bms-history",
+      "p-ls-1974-05-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Before dawn",
+   "d": "2 May 1974",
+   "p": [
+    {
+     "t": "The talks are still going on. On 2 May, before dawn, the police arrest Fernandes at the railway station of Lucknow. Other leaders are caught in many towns on the same day. One of them dies in jail of a heart attack. In Bombay the men stop work at once.",
+     "s": [
+      "k-caravan-rail26",
+      "k-aifap-rail24",
+      "n-tm-1974-05-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty days",
+   "d": "8 to 27 May 1974",
+   "p": [
+    {
+     "t": "From 8 May most trains stand still. The government brings in soldiers of the Territorial Army to run some of them. It uses the laws that allow prison without trial. Families are driven out of their railway homes. On 9 May the Lok Sabha debates until the early hours whether the government should go. {indira-gandhi|Indira Gandhi} wins the vote. Amnesty International later counts about 30,000 people in detention. On 27 May the committee gives up. It has got nothing.",
+     "s": [
+      "w-railstrike",
+      "w-georgef",
+      "k-caravan-rail26",
+      "n-tm-1974-05-20",
+      "p-ls-1974-05-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The way back",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "About five and a half lakh people lose rights that came with their years of service. Thousands lose their work. In 1977, after the Emergency, a socialist who had spoken for them becomes minister for railways: {madhu-dandavate|Madhu Dandavate}. Within six weeks he takes back those who were still out, except those who are accused of murder. Fernandes becomes a minister too. From 1998 he is the minister of defence, in the government of Vajpayee.",
+     "s": [
+      "p-ls-1974-07-30",
+      "p-ls-1977-06-14",
+      "p-railbudget77",
+      "w-georgef"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1974-05-20"
+   ],
+   "h": "India: Strangulating Strike",
+   "t": [
+    "Though the government claimed that no more than 8% of the work force responded to Fernandes’ call, militiamen had to be mobilized to man emergency rail services.",
+    "Most experts feel the economy cannot tolerate a strike for more than ten days."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 February 1974",
+    "t": "More than a hundred unions form one committee.",
+    "s": [
+     "k-aifap-rail24"
+    ]
+   },
+   {
+    "d": "12 April 1974",
+    "t": "The first talk with the government ends after sixty minutes.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   },
+   {
+    "d": "2 May 1974",
+    "t": "George Fernandes and other leaders are arrested.",
+    "s": [
+     "k-caravan-rail26"
+    ]
+   },
+   {
+    "d": "8 May 1974",
+    "t": "The strike begins all over India.",
+    "s": [
+     "w-railstrike"
+    ]
+   },
+   {
+    "d": "9 May 1974",
+    "t": "The government survives a vote of no confidence.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   },
+   {
+    "d": "27 May 1974",
+    "t": "The committee calls the strike off.",
+    "s": [
+     "w-railstrike"
+    ]
+   },
+   {
+    "d": "June 1977",
+    "t": "The Janata government takes the dismissed workers back.",
+    "s": [
+     "p-railbudget77",
+     "p-ls-1977-06-14"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Workers on strike",
+    "v": "About 17 lakh",
+    "note": "Seven in ten of the permanent workers. The government spoke of 8 in a hundred",
+    "s": [
+     "w-railstrike",
+     "n-tm-1974-05-20"
+    ]
+   },
+   {
+    "k": "Days",
+    "v": "20",
+    "note": "8 to 27 May 1974",
+    "s": [
+     "w-railstrike"
+    ]
+   },
+   {
+    "k": "Detained",
+    "v": "About 30,000",
+    "note": "As Amnesty International reported",
+    "s": [
+     "w-georgef"
+    ]
+   },
+   {
+    "k": "Workers whose years of service were cut",
+    "v": "About 5.5 lakh",
+    "note": "As the minister told the Lok Sabha in July 1974",
+    "s": [
+     "p-ls-1974-07-30"
+    ]
+   },
+   {
+    "k": "What a bonus of 8.33 per cent would have cost",
+    "v": "40 crore rupees a year",
+    "note": "Counted by Indrajit Gupta",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "To strike is a right",
+  "right": "A strike that the government provoked"
+ },
+ "speakers": {
+  "left": "Samar Mukherjee of the CPI(M), who opened the debate of 9 May 1974, Indrajit Gupta of the CPI and George Fernandes of the socialists. Later: the CITU, the union close to the CPI(M).",
+  "right": "Atal Bihari Vajpayee of the Jana Sangh and Piloo Mody of the Swatantra Party. Then and later: the Bharatiya Mazdoor Sangh (BMS), the union close to the RSS."
+ },
+ "agree": [
+  {
+   "t": "The railwaymen had good reasons. Even {indira-gandhi|Indira Gandhi} said that she was “genuinely concerned about the interests of railway workers”.",
+   "s": [
+    "p-ls-1974-05-09"
+   ]
+  },
+  {
+   "t": "The leaders should have been set free, and the talks should have gone on. {indrajit-gupta|Indrajit Gupta}, {atal-bihari-vajpayee|Vajpayee} and {piloo-mody|Piloo Mody} asked for the same thing on the same evening.",
+   "s": [
+    "p-ls-1974-05-09"
+   ]
+  },
+  {
+   "t": "On 9 May 1974 communists, socialists, Jana Sangh and Swatantra Party stood together against the government. A year later many of them met again in jail.",
+   "s": [
+    "p-ls-1974-05-09",
+    "w-georgef"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the railwaymen have a right to strike?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1974"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1974"
+     }
+    ],
+    "t": "Of course, said the Left. “Is not the right to strike a fundamental right enshrined in our Constitution?”, asked Samar Mukherjee of the CPI(M). British miners had struck for weeks in the winter, said Indrajit Gupta of the CPI. Had anybody shot them, or put them in jail? The men wanted no miracle. A bonus of one month’s pay would cost 40 crore rupees a year. “It is not a question of Alladdin’s Lamp”, he said. No worker was “such a fool” as to think that he would get all he asked for. But one had to sit down and talk.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     },
+     {
+      "p": "piloo-mody",
+      "w": "1974"
+     }
+    ],
+    "t": "Yes, said the Right too. The right to work has a twin, the right not to work, said Atal Bihari Vajpayee in Hindi. The slogan “Garibi hatao” had raised great hopes. What was against the nation when men now asked for them? “The right to strike is a fundamental right”, said Piloo Mody of the Swatantra Party. But he added a thought of his own. If a state cannot do without a service, it may buy that right from its workers, with extra pay and with a fair court for their troubles. It cannot simply take it.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   }
+  },
+  {
+   "q": "Why did the government arrest the leaders in the middle of the talks?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1974"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1974"
+     }
+    ],
+    "t": "It wanted a fight, said the Left. Samar Mukherjee had sat at the table himself. The deputy minister had invited them to dinner and offered to talk until the early morning. “By that time the list of persons to be arrested had been prepared.” For Indrajit Gupta the men “have not declared war against the Government but Government has declared war against them”. And for whom? “They are trying to prove to somebody or other that we know how to get tough with labour, how to break their backs.” He looked towards big business, and towards America.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     },
+     {
+      "p": "piloo-mody",
+      "w": "1974"
+     }
+    ],
+    "t": "To humble the workers, said the Right. In the government’s head sat the idea that labour had grown too proud and needed the stick, said Atal Bihari Vajpayee in Hindi. Not even the British had jailed our leaders in the middle of talks. Did it want to see the railwaymen on their knees, with a straw in their mouths? Piloo Mody saw less a plan than a muddle. One deputy minister had a death in the family, and for a week nobody could take his place. “This can only happen in India”, he sighed, “and it can only happen with this Government.”",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   }
+  },
+  {
+   "q": "Why did the strike fail?",
+   "left": {
+    "by": [
+     {
+      "p": "george-fernandes",
+      "w": "1974"
+     },
+     {
+      "n": "Asis Ranjan Sengupta in Frontier",
+      "w": "2016"
+     }
+    ],
+    "t": "Because the front broke, says the Left, and it quarrels about it until today. George Fernandes said that the strike ended when those who led it “had started speaking in different voices”. Whose voices? Asis Ranjan Sengupta, writing in the Calcutta weekly Frontier, names the CPI, a friend of Indira Gandhi in those years. Its leadership “played a very negative role”, he claims, and in Kerala its own chief minister let strikers be arrested. Only the CPI(M) gave “unconditional and all out support”. The workers on the tracks had been ready to go on.",
+    "s": [
+     "w-georgef",
+     "l-frontier-rail16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "piloo-mody",
+      "w": "1974"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     },
+     {
+      "n": "The BMS",
+      "w": "today"
+     }
+    ],
+    "t": "Because a state can starve anybody, said the Right. “Suppose the strike fizzles out as it is bound to”, warned Piloo Mody on the second day. “Government can squeeze out or starve out any strike. There is nothing great in doing something like that.” Atal Bihari Vajpayee expected that force would win after some days, and that the whole economy would pay for it. The union close to the RSS had joined the strike. It writes today that it was “very particular that there will not be any destruction to National property”.",
+    "s": [
+     "p-ls-1974-05-09",
+     "r-bms-history"
+    ]
+   }
+  },
+  {
+   "q": "And who speaks for the workers today?",
+   "left": {
+    "by": [
+     {
+      "n": "The CITU",
+      "w": "2025–26"
+     }
+    ],
+    "t": "Those who still strike, says the Left. In 2025 and 2026 the government of Narendra Modi put four new labour codes into force. The new law “cripples the right to strike by imposing various conditions”, writes the CITU, the union close to the CPI(M). It calls the codes “a blueprint to impose conditions of virtual slavery on the working people”. In February 2026 it struck against them, together with other unions and with farmers. For the CITU it is the old question of 1974: may those who work say no?",
+    "s": [
+     "l-citu-codes25",
+     "l-citu-codes26",
+     "k-bs-strike26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The BMS",
+      "w": "2026"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1960"
+     }
+    ],
+    "t": "Those who keep politics out, says the Right. The BMS stayed away from that strike. It had been called “with political motives”, it wrote, and “political interests must be kept away from the labour sector”. It welcomes the new codes and wants changes in two of them. The right itself is not in doubt. The BMS likes to quote M. S. Golwalkar of the RSS from 1960: “the right to strike from work is inherent in the right to work.” The government says the same, but asks for “mandatory 14 days notice”.",
+    "s": [
+     "r-bms-feb26",
+     "r-saji-thengadi",
+     "p-labourfaq26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Samar Mukherjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "9 May 1974",
+    "text": "Why is the opposition so much united today? It is much of their contribution and not so much of our contribution. And the more they behave in this way, the more people will be united against them.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   },
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "9 May 1974",
+    "text": "If you go on crucifying the workers by repression, you may succeed in breaking the strike. … I want to know, if you succeed in suppressing the strike by force, after the strike is over, you have to run these Railways. With whom?",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "9 May 1974",
+    "text": "It has never happened before that talks were going on and the main leaders were seized and locked up in jail. This is the first time.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   },
+   {
+    "p": "piloo-mody",
+    "who": "Piloo Mody",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "9 May 1974",
+    "text": "You must first release these leaders, so that you can talk with somebody. Secondly, start talking to them, without any pre-condition. Instead of us sitting round the clock here and debating the issue, you should have been sitting night after night negotiating with them.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Without trains there is no coal and no grain. Did the strike not hit the poor first?",
+    "a": "It did, and {indira-gandhi|Indira Gandhi} said so. She spoke of the jobless, “whose voice cannot be heard so loudly”. {indrajit-gupta|Indrajit Gupta} answered with numbers. The railways carried coal, ore and sugar cane for big business at less than cost, he said. There was money, if one wanted to find it. And he agreed that every day was too much. That was why the government had to talk at once. All the same, in a hungry year seventeen lakh workers with a wage pulled a brake that a landless family could not pull.",
+    "s": [
+     "p-ls-1974-05-09"
+    ]
+   },
+   {
+    "q": "The CPI had stood by Indira Gandhi for years, and soon did so again. Whose side was it on?",
+    "a": "On both, and that was its trouble. On 9 May 1974 {indrajit-gupta|Indrajit Gupta} attacked her as sharply as anybody. {piloo-mody|Piloo Mody} made fun of him: this was “a sort of love affair abruptly brought to an end”. It was not quite the end. In 1975 the CPI supported the Emergency, and many voters did not forgive it. The CPI(M) and the socialists went to jail instead. That is one reason why the two communist parties still remember May 1974 in two different ways.",
+    "s": [
+     "p-ls-1974-05-09",
+     "w-indrajit",
+     "l-frontier-rail16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "In 1974 you stood with the strikers. Why does a BJP government now make striking harder?",
+    "a": "It says that it does not. The right “remains intact”, writes the labour ministry, only a notice of fourteen days is needed now, everywhere. For railwaymen a notice was needed in 1974 too. The BMS agrees with most of the new law. {piloo-mody|Piloo Mody} might have asked what the workers get in return for waiting. It is also true that the view changes with the seat. In 1974 {atal-bihari-vajpayee|Vajpayee} spoke from the opposition, and a strike against {indira-gandhi|Indira Gandhi} was a strike he could understand.",
+    "s": [
+     "p-labourfaq26",
+     "r-bms-feb26",
+     "p-ls-1974-05-09"
+    ]
+   },
+   {
+    "q": "Was it about the workers at all, or about bringing her down?",
+    "a": "The Congress was sure of the second. A. P. Sharma, who led a rival union, called the strike political and said that people should hang their heads in shame. {atal-bihari-vajpayee|Vajpayee} spoke of wages, of working hours and of waste in the railways, with figures from a committee in which he had sat. His point was that the strike could have been avoided. But nobody in the opposition was sorry to see the government in trouble. The Jana Sangh and the socialists soon marched together with Jayaprakash Narayan. In May 1974 they had found out that they could.",
+    "s": [
+     "p-ls-1974-05-09",
+     "w-biharmov"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, Prime Minister, 9 May 1974",
+   "t": "“In fact, we are for strikes if they are legitimate strikes. But there comes a time in the life of a nation when other things are more important and urgent and it is such a time today.”",
+   "s": [
+    "p-ls-1974-05-09"
+   ]
+  },
+  {
+   "who": "A. P. Sharma, Congress, leader of another railway union, 9 May 1974",
+   "t": "“In any civilised system, people should hang their heads with shame instead of coming and pleading that it is not a politically motivated movement.”",
+   "s": [
+    "p-ls-1974-05-09"
+   ]
+  },
+  {
+   "who": "Ranabir Samaddar, scholar from Calcutta, 2017",
+   "t": "In the files of the union he found hundreds of answers from George Fernandes to men who had lost their work. In none of them did Fernandes say that the common committee would never meet again.",
+   "s": [
+    "k-samaddar-rail17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many were on strike?",
+   "t": "No more than 8 in a hundred, said the government at first. Seven in ten, say most histories. A week into it, TIME wrote that militiamen had to run emergency trains.",
+   "s": [
+    "n-tm-1974-05-20",
+    "w-railstrike"
+   ]
+  },
+  {
+   "q": "How many were arrested?",
+   "t": "Newspapers wrote of more than 6,000 by the first day. Amnesty International reported about 30,000. Writers on the Left give 50,000. No list was ever printed that we could find.",
+   "s": [
+    "p-ls-1974-05-09",
+    "w-georgef",
+    "l-frontier-rail16"
+   ]
+  },
+  {
+   "q": "Who broke off the talks?",
+   "t": "The arrests did, said the whole opposition. {indira-gandhi|Indira Gandhi} said that they came “at a very late stage”. If there had been “even a one per cent chance” to avoid the strike, she would not have acted.",
+   "s": [
+    "p-ls-1974-05-09"
+   ]
+  }
+ ],
+ "people": [
+  "george-fernandes",
+  "indira-gandhi",
+  "madhu-dandavate",
+  "indrajit-gupta",
+  "atal-bihari-vajpayee",
+  "piloo-mody",
+  "dattopant-thengadi",
+  "m-s-golwalkar"
+ ]
+}
