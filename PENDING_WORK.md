@@ -53,15 +53,15 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
 
-### Chapter 4 (being written, not open yet)
+### Chapter 4 (open, still being written)
 
-Files stand in `content/events/4/`, the chapter is still `"ready": false`. Work goes on in the branch `claude/chapter-4-part-2`.
+Chapter 4 carries `"growing": true` in `content/index.json`. That shows the note “Still being written” on the chapter page and on the home page. Take it out when all stories are in.
 
-Finished drafts at the Centre: Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967.
+Finished at the Centre: Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967. Finished too: the chapter page and the facts for all 36 states.
 
 Next, in this order:
 
-1. Facts from 1964 to 1975 for all 36 states, and the chapter page. Then the chapter can open early, with a note that more is being written.
+1. Views from each side for George Fernandes and Vijaya Raje Scindia, and what the DMK said about the American wheat (one empty cell in the table).
 2. At the Centre: Naxalbari 1967, the new seeds, the banks and the split of the Congress 1969, the princes 1971, “Garibi hatao” 1971, Bangladesh 1971, Simla 1972, the judges 1973, the railway strike 1974, Pokhran 1974, the movement of Jayaprakash Narayan up to 12 June 1975.
 3. From the states: Tamil Nadu, West Bengal, Kerala, Shiv Sena, Haryana, Mizoram, Telangana and Andhra, Gujarat, Bastar, Karnataka, Meghalaya, Sikkim, Kashmir, Chipko.
 
@@ -76,7 +76,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Kerala, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 72 of the 145 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 83 of the 156 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

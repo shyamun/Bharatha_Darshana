@@ -4,7 +4,7 @@
 
 **Read it here: <https://shyamun.github.io/Bharatha_Darshana/>**
 
-> **Draft.** Chapters 1 to 3 (1942–1964) are written and checked against the sources listed on each page. It was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
+> **Draft.** Chapters 1 to 3 (1942–1964) are written and checked against the sources listed on each page. Chapter 4 (1964–1975) is open, but its stories are still being written. The site was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
 
 ![The home page on a laptop: the story of each chapter with its numbers and the headlines of those years](docs/pictures/laptop.webp)
 
@@ -19,12 +19,13 @@
 - **Chapter 1, Quit India to Partition (1942–1947)**: twelve events at the Centre and seven stories from the states.
 - **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and ten stories from the states.
 - **Chapter 3, Nehru’s India (1950–1964)**: thirteen events at the Centre and eleven stories from the states.
-- **175 newspaper reports of the time**, word for word and with a link to each printed page. They come from 166 issues of three papers: The Bombay Chronicle, The Economic Weekly and TIME.
+- **Chapter 4, From Shastri to Indira (1964–1975)**: still being written. The chapter page, the facts for every state and the first five stories (Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967) are ready.
+- **196 newspaper reports of the time**, word for word and with a link to each printed page. They come from 187 issues of four papers: The Bombay Chronicle, The Economic Weekly, The Modern Review and TIME.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **145 people**, each with one life story and then how each side sees that person.
-- **1,450 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
-- The other nine chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
+- **156 people**, each with one life story and then how each side sees that person.
+- **1,700 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- The other eight chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 

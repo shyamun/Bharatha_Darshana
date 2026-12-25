@@ -58,13 +58,13 @@ export async function chapter(n) {
         <h1 tabindex="-1">${esc(ch.title)}</h1><p class="years">${esc(ch.years)}</p>
         ${lead}
         <a class="button" href="#${n}-${ch.events[0]}">${t('ch.start')}${icon('next')}</a>${pageTools(`${t('ch.word')} ${n}: ${ch.title}`)}</div>${map}</div></header>
-      ${draftNote()}
+      ${draftNote()}${index.chapters.find((c) => c.n === n).growing ? `<p class="draft"><b>${t('ch.growing.word')}</b> ${t('ch.growing.text', { ready: centre.length + local.length })}</p>` : ''}
       ${jump([['story', t('ev.story')], ...(front.length ? [['front', t('ch.front')]] : []), ['events', t('ch.events')], ['in-states', t('ch.states')], ['before', t('ch.before')], ['sides', t('sides.short')], ['sources', t('sources.title')]])}
       <div class="band flow in"><section class="main story" id="story"><h2>${t('ch.story')}</h2>${story}</section>
         <section class="rail" id="numbers" data-keep><h2>${t('ev.numbers')}</h2>${numbers}</section></div>
       ${front.length ? `<section class="band papers" id="front"><div class="in" data-keep><h2>${t('ch.front')}</h2><p class="lede">${t('ch.front.text', { papers: papersOf(front, index.papers) })}</p>${headlines(n, front)}</div></section>` : ''}
       <section class="band wash" id="events"><div class="in"><h2>${t('ch.events')}</h2><p class="lede">${t('ch.events.text')}</p><ol class="rows">${centre.map(([key, e]) => eventRow(key, e)).join('')}</ol></div></section>
-      <section class="band" id="in-states"><div class="in"><h2>${t('ch.states')}</h2><p class="lede">${t('ch.states.text')} <a href="#states">${t('ch.states.all')}</a></p><ol class="rows">${local.map(([key, e]) => eventRow(key, e, states[e.state].name)).join('')}</ol></div></section>
+      <section class="band" id="in-states"><div class="in"><h2>${t('ch.states')}</h2><p class="lede">${t(local.length ? 'ch.states.text' : 'ch.states.soon')} <a href="#states">${t('ch.states.all')}</a></p>${local.length ? `<ol class="rows">${local.map(([key, e]) => eventRow(key, e, states[e.state].name)).join('')}</ol>` : ''}</div></section>
       <section class="band wash" id="before"><div class="in" data-keep><h2>${t('ch.before')}</h2><p class="lede">${t('ch.before.text')}</p><ol class="before">${before}</ol></div></section>
       ${sides({ text: t('ch.sides.text'), agree, inside: `<div id="short">${short}</div>
         <div class="in sec-head" id="who"><h3>${t('ch.who')}</h3><p class="lede">${t('ch.who.text')}</p></div>${who}${others}

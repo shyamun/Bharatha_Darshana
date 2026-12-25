@@ -1,5 +1,17 @@
 # Changes
 
+## 0.8: Chapter 4 opens early (from 25 December 2026)
+
+**Chapter 4, From Shastri to Indira, 1964–1975 (still being written)**
+- The chapter page: the story of these years, six numbers, three headlines, both sides in short, and a table of who stood where on Hindi, on the American wheat and on the governments of 1967. A note at the top says that more stories follow.
+- **1965: Hindi and English.** The fire in Madras, Shastri’s promise and the law of 1967.
+- **1965: The war with Pakistan** and the peace of Tashkent.
+- **1966: Hunger.** Two failed harvests, the ships with American wheat, and the fall of the rupee.
+- **1966: The march for the cow** to the gates of Parliament, the shooting, and the long argument about a law. Both sides speak on four questions.
+- **1967: The election** in which the Congress lost half of India.
+- 21 newspaper reports, among them the first ones from The Modern Review of Calcutta. Eleven new people.
+- Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
+
 ## 0.7: More stories from the states (from 24 December 2026)
 
 - **Maharashtra and Gujarat, 1955–1960: “Two brothers, one city”.** How the big state of Bombay broke in two, with eight newspaper reports from the first plan to the paper forts of April 1960. Both sides speak on four questions: whose city Bombay is, who is to blame for the dead, whose front the Samiti was, and whether one brother must pay for the other. C. D. Deshmukh, M. S. Aney and Valvi, a member for the Adivasis, stand outside the two camps.

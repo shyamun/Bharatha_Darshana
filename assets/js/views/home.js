@@ -9,6 +9,8 @@ export async function home() {
   const [index, { people, chapters: told }, { states }] = await Promise.all([content('index'), content('list'), content('states')]);
   const faces = index.faces.map(([id, name]) => `<li><a href="#person-${id}"><span class="pic">${picture(people[id])}</span>${esc(name)}</a></li>`).join('');
   const ready = index.chapters.filter((c) => c.ready);
+  const growing = ready.filter((c) => c.growing);
+  const whole = ready.length - growing.length;
   const papers = (n) => {
     const list = told[n].front.filter((f) => f.home);
     return list.length ? `<div class="papers"><p><b>${t('home.papers')}</b> <span>${papersOf(list, index.papers)}</span></p>${headlines(n, list, false)}</div>` : '';
@@ -28,7 +30,7 @@ export async function home() {
         <div><p class="lead">${t('home.lead')}</p><a class="button" href="#chapter-1">${t('home.start')}${icon('next')}</a></div></div>
         <ul class="faces in" aria-label="${t('home.faces')}">${faces}</ul></header>
       ${draftNote()}
-      <section class="band" id="chapters"><div class="in"><h2>${t('home.story')}</h2><p class="lede">${t(ready.length > 1 ? 'home.chapters.many' : 'home.chapters.one', { n: ready.length })}</p><ol class="told">${story}</ol></div></section>
+      <section class="band" id="chapters"><div class="in"><h2>${t('home.story')}</h2><p class="lede">${t(whole > 1 ? 'home.chapters.many' : 'home.chapters.one', { n: whole })}${growing.map((c) => ` ${t('home.chapters.growing', { n: c.n })}`).join('')}</p><ol class="told">${story}</ol></div></section>
       ${soon ? `<section class="band wash" id="soon"><div class="in"><h2>${t('home.soon')}</h2><ol class="soon">${soon}</ol></div></section>` : ''}
       <section class="band" id="places"><div class="in to-states"><div><h2>${t('home.states')}</h2><p class="lede">${t('home.states.text')}</p><a class="button" href="#states">${t('home.states.open')}${icon('next')}</a></div>${map}</div></section>
       <section class="band wash how"><div class="in"><h2>${t('how.title')}</h2><ol>${steps}</ol></div></section>`,
