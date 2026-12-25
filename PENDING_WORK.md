@@ -53,15 +53,16 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
 
-### Chapter 4 (open, still being written)
+### Chapter 4
 
-Chapter 4 carries `"growing": true` in `content/index.json`. That shows the note “Still being written” on the chapter page and on the home page. Take it out when all stories are in.
+All planned stories are written: sixteen events at the Centre and fifteen stories from the states.
 
-Finished: the Mizo Hills 1966, Hindi 1965, Bastar 1966, the war of 1965, hunger 1966, the Shiv Sena 1966, the cow march of 1966, Kerala 1967 to 1970, Tamil Nadu 1967, the election of 1967, Haryana 1967, Naxalbari 1967, the new seeds 1968, West Bengal 1967 to 1970, the banks and the split of the Congress 1969, Telangana 1969 to 1973, “Garibi hatao” 1971, Ahmedabad 1969, Meghalaya 1970 and 1972, the war for Bangladesh 1971, Karnataka 1972 to 1975, the princes 1971, Sikkim 1973 to 1975, Simla 1972, Chipko 1973 to 1981, the judges of 1973, the railway strike of 1974, Nav Nirman 1974, The Kashmir accord 1975, the nuclear test at Pokhran 1974, the movement of Jayaprakash Narayan 1974 to 1975. Finished too: the chapter page and the facts for all 36 states.
+Also open:
 
-Next, in this order:
-
-1. Views from each side for George Fernandes and Vijaya Raje Scindia, and what the DMK said about the American wheat (one empty cell in the table).
+- The state stories have no newspaper reports of the time yet, apart from Sikkim. The Economic Weekly and The Modern Review of those years are the first places to look.
+- Pictures for people who have none.
+- Views from each side for Kanu Sanyal and V. V. Giri.
+- A look at every page in a real browser, on a laptop and on a phone, and the nine test parts in `tools/test_app.mjs`.
 
 ### Chapter 3
 
