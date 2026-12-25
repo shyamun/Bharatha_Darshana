@@ -57,12 +57,12 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 Chapter 4 carries `"growing": true` in `content/index.json`. That shows the note “Still being written” on the chapter page and on the home page. Take it out when all stories are in.
 
-Finished: Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967, Naxalbari 1967, the banks and the split of the Congress 1969, “Garibi hatao” 1971, the war for Bangladesh 1971, the princes 1971, Simla 1972, the judges of 1973, the railway strike of 1974, the nuclear test at Pokhran 1974. Finished too: the chapter page and the facts for all 36 states.
+Finished: Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967, Naxalbari 1967, the banks and the split of the Congress 1969, “Garibi hatao” 1971, the war for Bangladesh 1971, the princes 1971, Simla 1972, the judges of 1973, the railway strike of 1974, the nuclear test at Pokhran 1974, the movement of Jayaprakash Narayan 1974 to 1975. Finished too: the chapter page and the facts for all 36 states.
 
 Next, in this order:
 
 1. Views from each side for George Fernandes and Vijaya Raje Scindia, and what the DMK said about the American wheat (one empty cell in the table).
-2. At the Centre: the new seeds, the movement of Jayaprakash Narayan up to 12 June 1975.
+2. At the Centre: the new seeds.
 3. From the states: Tamil Nadu, West Bengal, Kerala, Shiv Sena, Haryana, Mizoram, Telangana and Andhra, Gujarat, Bastar, Karnataka, Meghalaya, Sikkim, Kashmir, Chipko.
 
 ### Chapter 3
@@ -76,7 +76,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Kerala, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 95 of the 168 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 96 of the 169 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

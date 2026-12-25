@@ -1,0 +1,526 @@
+{
+ "id": "total-revolution-1974",
+ "chapter": 4,
+ "n": 15,
+ "when": "March 1974 to June 1975",
+ "start": "1974-03-18",
+ "place": "Patna, Bihar",
+ "touches": [
+  "bihar",
+  "gujarat",
+  "delhi",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.61
+  },
+  {
+   "n": "Gaya",
+   "lon": 85.0,
+   "lat": 24.79
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.23,
+   "lat": 28.64
+  },
+  {
+   "n": "Allahabad",
+   "lon": 81.85,
+   "lat": 25.43
+  }
+ ],
+ "title": "An old man calls it a revolution",
+ "oneLine": "Students in Bihar are angry about prices and corruption. They ask Jayaprakash Narayan to lead them. He wants to change everything. May a crowd send home a parliament?",
+ "story": [
+  {
+   "h": "Students and prices",
+   "d": "Winter 1973 to 1974",
+   "p": [
+    {
+     "t": "Food is dear, and work is hard to find. In Gujarat students bring down the government of the state in February 1974. In Bihar students found a committee in the same month. The young men of the RSS family and young socialists sit in it together. Its president is Lalu Prasad Yadav. On 18 March they surround the assembly in Patna. There is fire in the streets, and the police shoot. Three students die.",
+     "s": [
+      "w-biharmov",
+      "w-navnirman"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "They need somebody",
+   "d": "March to June 1974",
+   "p": [
+    {
+     "t": "They go to {jayaprakash-narayan|Jayaprakash Narayan}. He is seventy-one. In 1942 he was the hero of the underground. For twenty years he has walked through villages and stayed away from parties. He says yes, if they stay peaceful. In April the police shoot in Gaya too. On 5 June he speaks to a huge crowd in Patna. The assembly must go, he says. But that is only the start: “This is a revolution. A total revolution.”",
+     "s": [
+      "w-biharmov",
+      "w-jp",
+      "n-tm-1975-07-14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The fourth of November",
+   "d": "October to November 1974",
+   "p": [
+    {
+     "t": "For three days in October nothing moves in Bihar. On 4 November the government turns Patna into a fortress. A plane flies circles over the roads. He walks into the city all the same. Police swing their sticks, and men throw themselves over him: Nanaji Deshmukh of the Jana Sangh and Lakhan Lal Kapur of the socialists. A week later the CPI brings its own crowd to Patna, against him.",
+     "s": [
+      "p-ls-1974-11-11",
+      "w-biharmov"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "To Delhi",
+   "d": "March to June 1975",
+   "p": [
+    {
+     "t": "Now he goes to the whole country. On 6 March 1975 lakhs of people walk with him to Parliament. {morarji-desai|Morarji Desai} fasts until {indira-gandhi|Indira Gandhi} lets Gujarat vote. Then comes 12 June. In Allahabad Judge Sinha declares her own election of 1971 void, because officers of the state had helped her. On the same day the votes of Gujarat are counted, and her party has lost.",
+     "s": [
+      "p-ls-1975-03-14",
+      "w-navnirman",
+      "w-rajnarain"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And then",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "On 25 June 1975 she declares an Emergency. He is arrested that night, with thousands of others. His kidneys fail in prison. In 1977 the parties that he has brought together beat her and form a government. They quarrel, and it breaks in two years. He dies in October 1979. The students of 1974 rule Bihar for decades, on opposite sides: Lalu Prasad Yadav with the Congress, others with the BJP. That is a story for the next chapters.",
+     "s": [
+      "w-biharmov",
+      "w-jp"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1975-07-14"
+   ],
+   "h": "The World: J.P.: India’s Aging Revolutionary",
+   "t": [
+    "If the agitation succeeds, it will engulf the whole nation within a year. This is a revolution. A total revolution."
+   ],
+   "note": {
+    "t": "His words come from July 1974. TIME printed them a year later, when he was already in prison.",
+    "s": [
+     "n-tm-1975-07-14"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "9 February 1974",
+    "t": "The chief minister of Gujarat gives up after weeks of student protest.",
+    "s": [
+     "w-navnirman"
+    ]
+   },
+   {
+    "d": "18 March 1974",
+    "t": "Students surround the assembly in Patna. Three die.",
+    "s": [
+     "w-biharmov"
+    ]
+   },
+   {
+    "d": "5 June 1974",
+    "t": "Jayaprakash Narayan calls for a total revolution.",
+    "s": [
+     "w-biharmov",
+     "k-outlook-echoes98"
+    ]
+   },
+   {
+    "d": "3 to 5 October 1974",
+    "t": "Bihar stands still for three days.",
+    "s": [
+     "w-biharmov"
+    ]
+   },
+   {
+    "d": "4 November 1974",
+    "t": "The march into Patna.",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   },
+   {
+    "d": "6 March 1975",
+    "t": "The march to Parliament in Delhi.",
+    "s": [
+     "p-ls-1975-03-14"
+    ]
+   },
+   {
+    "d": "12 June 1975",
+    "t": "A judge in Allahabad declares the election of Indira Gandhi void. Her party loses Gujarat.",
+    "s": [
+     "w-rajnarain",
+     "w-navnirman"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Members of the Bihar assembly who gave up their seats",
+    "v": "42 of 318",
+    "note": "33 of them from the opposition",
+    "s": [
+     "w-biharmov"
+    ]
+   },
+   {
+    "k": "Agitators arrested by 1 July 1974",
+    "v": "1,600",
+    "note": "And 65 student leaders",
+    "s": [
+     "w-biharmov"
+    ]
+   },
+   {
+    "k": "People on the march of 6 March 1975",
+    "v": "2 to 15 lakh",
+    "note": "2 lakh said a Congress member, 15 lakh Piloo Mody, 4 lakh the newspapers",
+    "s": [
+     "p-ls-1975-03-14"
+    ]
+   },
+   {
+    "k": "Seats of the Congress in Gujarat, June 1975",
+    "v": "75 of 182",
+    "note": "The united opposition won 88",
+    "s": [
+     "w-navnirman"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A people’s movement, or a cloak for the RSS?",
+  "right": "The voice of the nation against a deaf government"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta of the CPI, against the movement, and Samar Mukherjee of the CPI(M), for it with a warning. Also P. Sundarayya and M. A. Baby of the CPI(M).",
+  "right": "Atal Bihari Vajpayee of the Jana Sangh, and Shyamnandan Mishra of the Congress (O), who marched in Patna. Later: Organiser and Narendra Modi."
+ },
+ "agree": [
+  {
+   "t": "The people of Bihar had good reasons to be angry: prices, hunger and no work. Samar Mukherjee and {atal-bihari-vajpayee|Vajpayee} said so, and so did the young Congress member Priya Ranjan Das Munsi.",
+   "s": [
+    "p-ls-1974-11-11"
+   ]
+  },
+  {
+   "t": "The police of Bihar beat too quickly. {indrajit-gupta|Indrajit Gupta}, who was against the movement, said that every such excess must be “exposed and condemned”.",
+   "s": [
+    "p-ls-1974-11-11"
+   ]
+  },
+  {
+   "t": "Nobody doubted that {jayaprakash-narayan|Jayaprakash Narayan} himself was honest. Even his critics spoke of those “who are using him”.",
+   "s": [
+    "p-ls-1974-11-11"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whose movement was it?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1974"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1974"
+     }
+    ],
+    "t": "Here the two communist parties answered against each other. “This is a genuine people’s movement”, said Samar Mukherjee of the CPI(M). Some forces wanted to push it to the right, so one had to bring in the workers and the poor peasants. Indrajit Gupta of the CPI saw only those forces: the RSS, the Shiv Sena, Masani and Palkhivala, and the traders of Bihar. “The people supporting the movement are the headquarters of hoarders.” They used the old man “as a figure-head, as a smoke-screen”. The poorest of Bihar, the Harijans and the Adivasis, were against it, he said.",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     }
+    ],
+    "t": "The people’s, said the Right. Young men who had studied walked from door to door and found no work, said Atal Bihari Vajpayee in Hindi. If a fire broke out in their hearts, they were not to blame. This was not the magic of one man, and it was no plot of reactionaries. Jayaprakash Narayan had become the sign of a longing for deep change. Did he want a post? Nehru had offered him one, and he had set his conditions and stayed out. If he led only reactionaries, why not fight him with arguments? Why the police, why planes in the sky?",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   }
+  },
+  {
+   "q": "May the street send an elected assembly home?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1974"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1974"
+     }
+    ],
+    "t": "Samar Mukherjee said yes. The people have no right to call back a member who betrays them. “When you have denied that right to them, they have the moral right to raise the demand that this Ministry should go.” Indrajit Gupta said no. Members were taken “by the scruff of their necks” and forced to sign that they give up their seats. “If it applies to some people at some time, it will apply to everybody, everywhere.” In Patna some had already shouted that the Lok Sabha would be next. His party had marched for the opposite: the assembly should meet and work.",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     }
+    ],
+    "t": "Yes, said the Right, and nobody knew it better than Indira Gandhi. In 1959 she herself had led the Congress against {#3-kerala-1959|the elected communists of Kerala}, Atal Bihari Vajpayee reminded the House. Then her party had written that a government which has lost the people must go. Was there one yardstick for her and another one for Jayaprakash Narayan? She closed assemblies whenever she liked. “The people are greater than the Prime Minister.” If she doubted what they thought, she could ask them. “We do not want this to be decided in the streets”, he said in Hindi.",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   }
+  },
+  {
+   "q": "Was it a mistake to take the RSS along?",
+   "left": {
+    "by": [
+     {
+      "p": "p-sundarayya",
+      "w": "1975"
+     },
+     {
+      "n": "M. A. Baby",
+      "w": "2025"
+     }
+    ],
+    "t": "A great one, thought P. Sundarayya. He led the CPI(M), and in 1975 he gave up this post. Leading comrades wanted to act together with the Bihar movement, and later with the “pro-imperialist Jana Sangh”, which had the “para-military fascist” RSS as its core. That would cut the party off from its friends, he wrote. The majority did not follow him. M. A. Baby, who leads the party now, points to another paper. From his prison the head of the RSS wrote to Indira Gandhi. The government had connected the RSS with the movement in Bihar “without any reason”, it says there.",
+    "s": [
+     "l-sundarayya-res75",
+     "l-baby-emer25",
+     "r-org-deoras18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2026"
+     },
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1975"
+     }
+    ],
+    "t": "No, says the Right, and it lets the old socialist answer himself. On 5 March 1975 he was a guest at the yearly meeting of the Jana Sangh. A member of the CPI read his words to the Lok Sabha nine days later: “If Jan Sangh and RSS are fascists, I am also a fascist.” In 1948 the same man had wanted the RSS forbidden. Now he had seen its people take the blows of the police beside him. Organiser still prints another sentence of his: “If RSS is not revolutionary then nothing can be a revolution.”",
+    "s": [
+     "p-ls-1975-03-14",
+     "p-ls-1974-11-11",
+     "r-org-matrix26",
+     "k-caravan-left24"
+    ]
+   }
+  },
+  {
+   "q": "What was the “total revolution”?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1974"
+     },
+     {
+      "n": "The CPI",
+      "w": "1975"
+     }
+    ],
+    "t": "A dangerous dream, said the CPI. Behind it Indrajit Gupta heard an old idea of Jayaprakash Narayan: a democracy without parties. “Somebody has to run the Government.” Where parties are forbidden, there comes the rule of one party, of one man or of the army. In 1960, a newspaper wrote, he had praised Ayub Khan of Pakistan for such a plan. And who would pay for it in “a fully class society of exploiters and exploited”? In February 1975 the congress of the CPI called the movement fascist. Four months later the CPI stood on the side of the Emergency.",
+    "s": [
+     "p-ls-1974-11-11",
+     "l-jhaveri-cpi75",
+     "w-indrajit"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "A cleaning of the house, says the Right. Atal Bihari Vajpayee counted what the movement had won in a few months: the government itself now spoke of a new kind of schooling and of better rules for elections. Before, nobody had listened. Only about its own corrupt ministers it was still silent. All the parties together would rule in such a democracy, he called out. For Narendra Modi, Jayaprakash Narayan is one of India’s “most fearless voices of conscience”. Every year on 11 October he honours him.",
+    "s": [
+     "p-ls-1974-11-11",
+     "r-modi-jp25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "11 November 1974",
+    "text": "Certainly, I do not believe for a single minute that this movement would help in mitigating the hardship of the people, either in respect of high prices or inflation, or unemployment or corruption.",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   },
+   {
+    "who": "Samar Mukherjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "11 November 1974",
+    "text": "We want to radicalise the movement. We want that the peasantry, particularly poor peasantry, the working class, the employees and others should be involved in the movement.",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "11 November 1974",
+    "text": "If the Prime Minister has the right to dissolve the Lok Sabha, then the people also have the right to demand the dissolution of an assembly. The people are greater than the Prime Minister.",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   },
+   {
+    "who": "Shyamnandan Mishra",
+    "role": "Congress (O), in the Lok Sabha",
+    "when": "11 November 1974",
+    "text": "Call Jayaprakash Narayan by any name you like; call him a fascist, call him a CIA agent, to your heart’s content, but he is enthroned in the hearts of the millions of the people of this country.",
+    "s": [
+     "p-ls-1974-11-11"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI saw fascism in Patna. Did it not come from Delhi?",
+    "a": "The Emergency came from Delhi, seven months after this debate, and the CPI supported it. In the election of 1977 it lost most of its seats, and in 1978 its own congress condemned what it had done. {indrajit-gupta|Indrajit Gupta} had asked good questions about crowds that force a member to sign. But he looked at the wrong place. The danger did not come from the old man who called for a revolution. It came from the government that locked him up. Samar Mukherjee of the CPI(M) had pointed there on the same evening. He spoke of a “semi-fascist terror” under the Congress in West Bengal.",
+    "s": [
+     "p-ls-1974-11-11",
+     "w-indrajit",
+     "l-kodoth18"
+    ]
+   },
+   {
+    "q": "Did the Left not open the door for the RSS?",
+    "a": "Some of it says so itself. {p-sundarayya|P. Sundarayya} warned his party in 1975 and gave up its highest post. Socialists went further than the communists: they marched, went to jail and founded a party together with the Jana Sangh. In 1948 the RSS had been banned, in 1977 its friends sat in the government of India. Others answer that nobody asks the man beside him for his party card when both are beaten. Without this alliance, they say, there would have been no free election in 1977.",
+    "s": [
+     "l-sundarayya-res75",
+     "k-caravan-left24",
+     "w-biharmov"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "He told the police not to obey. Is that not a call to mutiny?",
+    "a": "Indira Gandhi used exactly this as her reason. In Delhi Jayaprakash Narayan asked soldiers and policemen not to follow orders that are against the law and against their conscience. His friends say that this is written in every good book on duty. His critics say: if every policeman decides for himself, there is no law any more. {indrajit-gupta|Indrajit Gupta} had been uneasy long before, when he read that the army’s sympathy should shift “to our side”. Any government would ask the same question again, whatever its colour.",
+    "s": [
+     "w-jp",
+     "p-ls-1974-11-11"
+    ]
+   },
+   {
+    "q": "What happened to the “total revolution” when you came to power?",
+    "a": "Little. The Janata government of 1977 had two ministers from the Jana Sangh, {atal-bihari-vajpayee|Vajpayee} and L. K. Advani. It gave back the freedoms, and that was much. But the new schools, the clean elections and the end of caste did not come. The parties fought each other, and in 1979 it was over. Jayaprakash Narayan died that autumn, a sad man. The BJP honours him today above all as the enemy of {indira-gandhi|Indira Gandhi}. What he wanted for the villages and the landless is heard less often.",
+    "s": [
+     "w-jp",
+     "w-biharmov",
+     "r-modi-jp25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, quoted by Vajpayee, November 1974",
+   "t": "“The doctrine of mass action is incompatible with the spirit of representative Government.”",
+   "s": [
+    "p-ls-1974-11-11"
+   ]
+  },
+  {
+   "who": "Priya Ranjan Das Munsi, Congress, 11 November 1974",
+   "t": "He was young, and he agreed that the people suffered. But “the democratic institutions will be changed by another democratic institution but not by mob rule or by show of strength”.",
+   "s": [
+    "p-ls-1974-11-11"
+   ]
+  },
+  {
+   "who": "Shyamnandan Mishra, who walked beside him, 11 November 1974",
+   "t": "The Prime Minister had gone shopping on the day of the march, he said. “All the shutters were down on that day, and it was only the government shops which were kept open.”",
+   "s": [
+    "p-ls-1974-11-11"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the police hit him?",
+   "t": "A Congress member quoted a newspaper of 9 November: Jayaprakash Narayan himself had said that no stick had been raised against him. Shyamnandan Mishra answered that such a man does not complain. Without the friends who took the blows, he “would have been fatally wounded”.",
+   "s": [
+    "p-ls-1974-11-11"
+   ]
+  },
+  {
+   "q": "How big was the march to Parliament?",
+   "t": "Fifteen lakh, said {piloo-mody|Piloo Mody}. Newspapers wrote of four. A Congress member wanted to accept two.",
+   "s": [
+    "p-ls-1975-03-14"
+   ]
+  },
+  {
+   "q": "Who paid for it?",
+   "t": "A Congress member spoke of five crore rupees from the chambers of commerce. {indrajit-gupta|Indrajit Gupta} said that Jayaprakash Narayan stayed in Delhi with a newspaper owner. He had answered that Gandhi, too, had been a guest of Birla. No proof of the five crore was given.",
+   "s": [
+    "p-ls-1974-11-11"
+   ]
+  }
+ ],
+ "people": [
+  "jayaprakash-narayan",
+  "indira-gandhi",
+  "indrajit-gupta",
+  "p-sundarayya",
+  "atal-bihari-vajpayee",
+  "morarji-desai",
+  "nanaji-deshmukh",
+  "narendra-modi",
+  "piloo-mody"
+ ]
+}
