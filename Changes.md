@@ -30,6 +30,7 @@
 - **Kerala 1967 to 1970.** Seven parties, the new district of Malappuram and the land law.
 - **Gujarat twice.** The riots of Ahmedabad in 1969, and the students’ movement Nav Nirman of 1974.
 - **Sikkim 1973 to 1975.** The kingdom that became the 22nd state, with the two debates in Parliament read page by page.
+- **The Kashmir accord 1975.** Sheikh Abdullah and Indira Gandhi, with the debate in Parliament.
 - 46 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-eight new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
