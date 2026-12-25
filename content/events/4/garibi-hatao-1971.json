@@ -1,0 +1,585 @@
+{
+ "id": "garibi-hatao-1971",
+ "chapter": 4,
+ "n": 8,
+ "when": "December 1970 to March 1971",
+ "start": "1971-03-01",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "maharashtra",
+  "gujarat",
+  "uttar-pradesh",
+  "west-bengal",
+  "tamil-nadu",
+  "madhya-pradesh",
+  "rajasthan",
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Rajkot",
+   "lon": 70.8,
+   "lat": 22.3
+  },
+  {
+   "n": "Gwalior",
+   "lon": 78.18,
+   "lat": 26.22
+  },
+  {
+   "n": "Rae Bareli",
+   "lon": 81.24,
+   "lat": 26.23
+  }
+ ],
+ "title": "Two words against four parties",
+ "oneLine": "Four parties join to remove Indira Gandhi. She answers with two words: Garibi hatao, remove poverty. In March 1971 she wins two seats out of three.",
+ "story": [
+  {
+   "h": "A year too early",
+   "d": "December 1970",
+   "p": [
+    {
+     "t": "Since {#4-fourteen-banks-1969|the split of 1969} {indira-gandhi|Indira Gandhi} has governed with the votes of others. She wants to end the money that the former princes still get. The upper house says no, and in December 1970 so does the Supreme Court. The next election is due in 1972. She does not wait. On 27 December President Giri dissolves the Lok Sabha.",
+     "s": [
+      "w-ge71",
+      "w-privypurse"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four against one",
+   "d": "January 1971",
+   "p": [
+    {
+     "t": "The Congress of the old leaders, the Jana Sangh and two other parties make a front. {minoo-masani|Minoo Masani} of the Swatantra Party wants a common programme first. On 3 January he walks out, an angry man. Some days later his party joins after all, under protest. What holds the four together is a cry: Indira hatao, remove Indira!",
+     "s": [
+      "n-nh-1971-01-04",
+      "r-swat-cpb71",
+      "w-galliance71"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Garibi hatao!",
+   "d": "January to March 1971",
+   "p": [
+    {
+     "t": "She turns the cry around. They say: remove Indira. She says: remove poverty! With it she speaks past the big men of the villages and castes, straight to the poorest. The voting lasts from 1 to 10 March. More than half of all voters come. Her Congress wins 352 of 521 seats. The old leaders keep 16, the Jana Sangh 22, the Swatantra Party 8.",
+     "s": [
+      "w-garibi",
+      "w-galliance71",
+      "w-ge71"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Beaten men",
+   "d": "March 1971",
+   "p": [
+    {
+     "t": "Masani has lost his own seat at Rajkot. The Jana Sangh worked against him, he says, though it stood in the same front. In West Bengal the CPI(M) becomes the largest party. Some of the losers cannot believe the numbers. They say that the ballot papers were treated with chemicals. {balraj-madhok|Balraj Madhok} of the Jana Sangh takes it to court. The judges find nothing.",
+     "s": [
+      "k-bjyoti-masani71",
+      "l-biswas-emer05",
+      "p-sc-madhok72",
+      "k-dh-ink24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What became of the two words",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "With her majority she changes the Constitution and ends the money of the princes. Then come {#4-bangladesh-1971|a war}, failed rains and high prices. In 1973 and 1974 about 55 of every hundred Indians are poor, by the government’s own count. Twenty years later it is 36. In June 1975 a judge finds that she broke the rules at Rae Bareli in this very election. The two words are still thrown at each other in Parliament.",
+     "s": [
+      "w-privypurse",
+      "k-es99-poverty",
+      "w-rajnarain",
+      "r-modi-jumla24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-nh-1971-01-04"
+   ],
+   "h": "Grand alliance collapses",
+   "t": [
+    "Mr. Masani walked out of Mr. Nijalingappa’s residence where the parleys were held, an angry man, half an hour before the scheduled press conference."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-hindu-1971-03-12"
+   ],
+   "from": "Gwalior, March 11",
+   "h": "Personal Image of Mrs. Gandhi",
+   "t": [
+    "He attributed the Ruling Congress victory to “greater resources, solid Muslim support and, to some extent the personal image of Mrs. Gandhi.”"
+   ],
+   "note": {
+    "t": "“He” is Atal Bihari Vajpayee. He had just won the seat of Gwalior.",
+    "s": [
+     "n-hindu-1971-03-12"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-toi-1971-03-31"
+   ],
+   "h": "Masani challenges new Congress claim",
+   "t": [
+    "In other words, out of four people one had voted for the new Congress, one for other parties and two had not voted at all."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 September 1970",
+    "t": "The bill to end the money of the princes fails in the Rajya Sabha.",
+    "s": [
+     "w-privypurse"
+    ]
+   },
+   {
+    "d": "27 December 1970",
+    "t": "The Lok Sabha is dissolved, a year before its time.",
+    "s": [
+     "w-ge71"
+    ]
+   },
+   {
+    "d": "3 January 1971",
+    "t": "Minoo Masani walks out of the talks for a common front.",
+    "s": [
+     "n-nh-1971-01-04"
+    ]
+   },
+   {
+    "d": "1 to 10 March 1971",
+    "t": "India votes.",
+    "s": [
+     "w-ge71"
+    ]
+   },
+   {
+    "d": "30 March 1971",
+    "t": "The law minister calls the story of the ink “fantastic”.",
+    "s": [
+     "p-ls-ink71"
+    ]
+   },
+   {
+    "d": "December 1971",
+    "t": "The Constitution is changed. The former princes lose their money and titles.",
+    "s": [
+     "w-privypurse"
+    ]
+   },
+   {
+    "d": "21 August 1972",
+    "t": "The Supreme Court turns down Balraj Madhok’s case about the ballot papers.",
+    "s": [
+     "p-sc-madhok72"
+    ]
+   },
+   {
+    "d": "12 June 1975",
+    "t": "A judge in Allahabad declares Indira Gandhi’s own election of 1971 void.",
+    "s": [
+     "w-rajnarain"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of Indira Gandhi’s Congress",
+    "v": "352 of 521",
+    "note": "It had held 283 before the split",
+    "s": [
+     "w-ge71"
+    ]
+   },
+   {
+    "k": "Its share of the votes",
+    "v": "43.7 in a hundred",
+    "s": [
+     "w-ge71"
+    ]
+   },
+   {
+    "k": "Voters who came",
+    "v": "55 in a hundred",
+    "note": "Six fewer than in 1967",
+    "s": [
+     "w-ge71"
+    ]
+   },
+   {
+    "k": "Votes for one seat",
+    "v": "180,144 and 553,683",
+    "note": "For the Congress and for the Swatantra Party, by the count of the latter",
+    "s": [
+     "r-swat-cpb71"
+    ]
+   },
+   {
+    "k": "Poor people in 1973–74",
+    "v": "54.9 in a hundred",
+    "note": "321 million people, by the Planning Commission",
+    "s": [
+     "k-es99-poverty"
+    ]
+   },
+   {
+    "k": "Poor people in 1993–94",
+    "v": "36 in a hundred",
+    "note": "Still 320 million people",
+    "s": [
+     "k-es99-poverty"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The people gave notice, and she did not listen",
+  "right": "A slogan wins votes, it does not fill plates"
+ },
+ "speakers": {
+  "left": "A. K. Gopalan of the CPI(M), Indrajit Gupta and S. G. Sardesai of the CPI. Later: Anil Biswas and Prabhat Patnaik in the paper of the CPI(M).",
+  "right": "Atal Bihari Vajpayee of the Jana Sangh and Minoo Masani of the Swatantra Party. Later: Narendra Modi of the BJP."
+ },
+ "agree": [
+  {
+   "t": "The vote had to be accepted. {minoo-masani|Masani} said on the day after the count that the voters had given “a decisive vote of confidence in the Prime Minister and her party”. {indrajit-gupta|Indrajit Gupta} congratulated her in the House.",
+   "s": [
+    "n-hindu-1971-03-12",
+    "p-ls-1971-03-31"
+   ]
+  },
+  {
+   "t": "A cry was not enough. {a-k-gopalan|A. K. Gopalan} of the CPI(M) spoke of “empty promises”, {atal-bihari-vajpayee|Vajpayee} of the Jana Sangh of a slogan.",
+   "s": [
+    "p-ls-1971-03-30",
+    "p-ls-1971-03-31"
+   ]
+  },
+  {
+   "t": "The state should help those who find no work. Gopalan asked for 50 rupees a month. Vajpayee wanted to write the right to work into the Constitution.",
+   "s": [
+    "p-ls-1971-03-30",
+    "p-ls-1971-03-31"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did she win?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1971"
+     },
+     {
+      "n": "S. G. Sardesai",
+      "w": "1971"
+     }
+    ],
+    "t": "Because the poor wanted change, said the Left. Indrajit Gupta called the vote “a notice served by the people on this new Government”. They wanted “no more promises or assurances but action”. He was glad that “the most extreme reaction” had been beaten. But only at the polls: its hold on the economy was as strong as before. His comrade S. G. Sardesai saw the “healthy instinct and sense of realism of the masses” at work. It was “not a vote for a party, as such, in the traditional sense”, he wrote.",
+    "s": [
+     "p-ls-1971-03-31",
+     "l-sardesai71"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1971"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1971"
+     }
+    ],
+    "t": "Because she had more of everything, said the Right. Atal Bihari Vajpayee named “greater resources, solid Muslim support” and, a little, her own image. Never before had the means of the state, the radio and money been so misused in an election, he told the House in Hindi. Minoo Masani also blamed his own side. The front had offered no “credible alternative”. In many places it was “the kiss of death” for his candidates. And the wave was smaller than it looked: of four Indians one had voted for her, one against her, and two had stayed at home.",
+    "s": [
+     "n-hindu-1971-03-12",
+     "n-toi-1971-03-31",
+     "p-ls-1971-03-31"
+    ]
+   }
+  },
+  {
+   "q": "Was there a plan behind the slogan?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1971"
+     }
+    ],
+    "t": "No, said A. K. Gopalan of the CPI(M). In 23 years the Congress had served “the monopolists, the landlords and the bureaucrats”, and nothing was to change. “The Indira Government has come out with a slogan, garibi hatao, but in practice, the result of the policy followed is: garibon ko hatao.” Not poverty would be removed, but the poor. 57 lakh more people looked for work every year, and she promised five lakh jobs. People in Kerala knew such promises. For a shipyard that never came they had launched a boat of paper, on its tenth birthday.",
+    "s": [
+     "p-ls-1971-03-30"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1971"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1971"
+     }
+    ],
+    "t": "No, said Atal Bihari Vajpayee as well. It is easy to win an election with the cry of Garibi hatao, he told the House in Hindi. To remove poverty with a cry is not possible. Had her own party not wanted it for 23 years? Was it a new discovery? The budget held 50 crore rupees for new jobs. That would hardly pay for making the plan. Minoo Masani saw a crisis coming in two years, “when the cheers had died down, the garlands had shrivelled and the expectations of the people had turned sour”. What India needed was the opposite of the last twenty years.",
+    "s": [
+     "p-ls-1971-03-31",
+     "n-toi-1971-03-31"
+    ]
+   }
+  },
+  {
+   "q": "What did the great majority give her the right to do?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1971"
+     },
+     {
+      "n": "Anil Biswas",
+      "w": "2005"
+     }
+    ],
+    "t": "To put Parliament above the judges, said Indrajit Gupta. The court had driven the price of the fourteen banks up to more than 80 crore rupees. How could one end poverty in that way? “After the elections, with this massive vote and mandate given by the people, all these barriers must be broken.” But not to break the rules, says the CPI(M) today. Anil Biswas wrote in 2005 that she was “posing as a ‘socialist’”. In Bengal, where his party had won the most seats in 1971, she had used “reckless counter-democratic ploys”.",
+    "s": [
+     "p-ls-1971-03-31",
+     "l-biswas-emer05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "minoo-masani",
+      "w": "1971"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1971"
+     }
+    ],
+    "t": "To govern, but not to rewrite the Constitution, said the Swatantra Party. Not even one in four voters had chosen her. The claim of such a mandate was “unfounded and belied by the figures of voting”. The new House was “grossly distorted by an absurd over-representation of the ruling Party”. In most countries she would have needed partners, wrote Minoo Masani’s board. Atal Bihari Vajpayee was not against every change. For a right to work he would vote. But he asked for three election commissioners in place of one, and a radio that belonged to no party.",
+    "s": [
+     "r-swat-cpb71",
+     "p-ls-1971-03-31"
+    ]
+   }
+  },
+  {
+   "q": "Did poverty go?",
+   "left": {
+    "by": [
+     {
+      "n": "Prabhat Patnaik",
+      "w": "2023"
+     },
+     {
+      "n": "Anil Biswas",
+      "w": "2005"
+     }
+    ],
+    "t": "No, but the promise was right, says the Left. “Of course, she did not do it”, writes Prabhat Patnaik. Yet people blamed her for that, and not for the promise. Today the rich call every such promise “populism”, and he finds that wrong. Amartya Sen once reckoned that five rupees in a hundred of the nation’s income would have been enough. For Anil Biswas the slogan was only noise. In the ten years before the Emergency, he wrote, the number of the poor grew “at an alarming rate”.",
+    "s": [
+     "l-patnaik-pop23",
+     "l-biswas-emer05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Narendra Modi",
+      "w": "2024"
+     }
+    ],
+    "t": "No, and it was never meant to, says the BJP. In December 2024 Narendra Modi called Garibi hatao “the biggest ‘jumla’ in India”, an empty phrase, “used by four generations”. “It was a ‘jumla’ which helped them politically, but did not help the poor.” In November 2026 he told people at Vaishali in Bihar that his own government had lifted “50 crore people out of poverty in just 12 years”. He named free grain, houses and free medical treatment. The effort that it takes “was never made” before, he said a month later in Varanasi.",
+    "s": [
+     "r-modi-jumla24",
+     "r-modi-vaishali26",
+     "k-fpj-varanasi26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "a-k-gopalan",
+    "who": "A. K. Gopalan",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "30 March 1971",
+    "text": "Yes, the masses also want swift and radical changes; if we delay, the masses will take their own course, whether peaceful or non-peaceful.",
+    "s": [
+     "p-ls-1971-03-30"
+    ]
+   },
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "31 March 1971",
+    "text": "It is a clear notice that the people want now no more promises or assurances but action.",
+    "s": [
+     "p-ls-1971-03-31"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "31 March 1971",
+    "text": "It is easy to win an election with the cry of “Garibi hatao”. But it is not possible to remove poverty with a cry.",
+    "s": [
+     "p-ls-1971-03-31"
+    ]
+   },
+   {
+    "p": "minoo-masani",
+    "who": "Minoo Masani",
+    "role": "Swatantra Party, to the press in New Delhi",
+    "when": "20 March 1971",
+    "text": "The Jana Sangh scuttled my election and many Congress (O) leaders betrayed me.",
+    "s": [
+     "k-bjyoti-masani71"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "You were glad about her victory. Did you help a strong ruler to power?",
+    "a": "The CPI did. In May 1971 S. G. Sardesai wrote that his party’s line had “proved correct”. The parties of the right were beaten, and one had to push the Congress forward. He saw the danger too: inside it “the pressure of monopoly and landed interests” was “bound to grow”. Four years later the CPI stood by {indira-gandhi|Indira Gandhi} in the Emergency, and in 1977 the voters punished it. The CPI(M) had warned of her from the start. {a-k-gopalan|A. K. Gopalan} spoke in March 1971 of the police battalions that she was raising.",
+    "s": [
+     "l-sardesai71",
+     "w-indrajit",
+     "p-ls-1971-03-30"
+    ]
+   },
+   {
+    "q": "The share of the poor did fall. Why do you say that she failed?",
+    "a": "The first official count is that of 1973 and 1974: 54.9 of every hundred Indians were poor. Four years later it was 51.3, in 1983 it was 44.5. So the share fell, though slowly. But India grew so fast that the number of poor people stayed the same, at about 32 crore, for twenty years. For the years before 1973 the table says nothing. Anil Biswas’s sentence about an “alarming rate” cannot be checked with it. Prabhat Patnaik asks another question: why did it take so long, when it could have been paid for?",
+    "s": [
+     "k-es99-poverty",
+     "l-biswas-emer05",
+     "l-patnaik-pop23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Were the ballot papers really treated with chemicals?",
+    "a": "No. {balraj-madhok|Balraj Madhok} said so in court: marks for his party would fade, and marks for the Congress had been printed in secret. Judges looked at the papers. In August 1972 the Supreme Court found the story “absolutely without any foundation”. The law minister had called it “so fantastic” that no expert was needed. {minoo-masani|Minoo Masani}’s party only wrote that it was “intrigued” by the “incredibly huge majorities”. {atal-bihari-vajpayee|Vajpayee} did not speak of ink on 31 March. He complained about faulty lists of voters.",
+    "s": [
+     "p-sc-madhok72",
+     "p-ls-ink71",
+     "r-swat-cpb71",
+     "p-ls-1971-03-31"
+    ]
+   },
+   {
+    "q": "What did you offer the poor, besides “remove Indira”?",
+    "a": "Not much together, as {minoo-masani|Minoo Masani} himself said. He never liked the cry. He blamed the defeat on “the absence of a common programme”. {atal-bihari-vajpayee|Vajpayee} had thought that they could do without. “A common programme is needed only for an alternative Government”, the National Herald quotes him in January 1971. Alone each party had ideas. The Swatantra Party wanted stable prices and less state. The Jana Sangh spoke in Parliament of a right to work, and of a lowest and a highest income. The voters heard it after the election.",
+    "s": [
+     "r-swat-cpb71",
+     "n-nh-1971-01-04",
+     "n-hindu-1971-03-12",
+     "p-ls-1971-03-31"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "A. C. George, Congress, 30 March 1971",
+   "t": "To those who spoke of a conspiracy: “It is only a conspiracy of the poor villagers, millions and millions, who conspired in a very mute language in the lowest voice possible”.",
+   "s": [
+    "p-ls-1971-03-30"
+   ]
+  },
+  {
+   "who": "H. R. Gokhale, minister of law, 30 March 1971",
+   "t": "On the ink: “The charge is so fantastic that we do not regard that any chemical examination or expert opinion is necessary.”",
+   "s": [
+    "p-ls-ink71"
+   ]
+  },
+  {
+   "who": "Rajendra Pal Gautam, Congress, December 2026",
+   "t": "To Narendra Modi: “if people have truly moved out of poverty, why are you still distributing these supplies?” He meant the free grain.",
+   "s": [
+    "k-fpj-varanasi26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How large was the wave?",
+   "t": "She had 43.7 in a hundred of the votes that were cast, and two seats of every three. {minoo-masani|Masani} counted those who stayed at home as well, and came to one Indian in four.",
+   "s": [
+    "w-ge71",
+    "n-toi-1971-03-31"
+   ]
+  },
+  {
+   "q": "Did Muslims decide the election?",
+   "t": "{atal-bihari-vajpayee|Vajpayee} named “solid Muslim support” as one reason. Nobody counted the votes by religion in 1971. It is an opinion.",
+   "s": [
+    "n-hindu-1971-03-12"
+   ]
+  },
+  {
+   "q": "How many people have left poverty?",
+   "t": "It depends on the line that one draws. The old counts asked what a person eats. Newer ones also ask for a school, a toilet and a bank account. So the numbers of 1974 and of 2026 cannot simply be put side by side.",
+   "s": [
+    "k-es99-poverty",
+    "k-fpj-varanasi26"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "a-k-gopalan",
+  "indrajit-gupta",
+  "atal-bihari-vajpayee",
+  "minoo-masani",
+  "balraj-madhok",
+  "v-v-giri"
+ ]
+}
