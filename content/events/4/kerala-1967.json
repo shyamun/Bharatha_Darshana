@@ -1,0 +1,436 @@
+{
+ "id": "kerala-1967",
+ "chapter": 4,
+ "n": 4,
+ "state": "kerala",
+ "when": "March 1967 to January 1970",
+ "start": "1967-03-06",
+ "place": "Trivandrum",
+ "touches": [
+  "kerala",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Trivandrum",
+   "lon": 76.95,
+   "lat": 8.52
+  },
+  {
+   "n": "Malappuram",
+   "lon": 76.07,
+   "lat": 11.05
+  },
+  {
+   "n": "Calicut",
+   "lon": 75.78,
+   "lat": 11.25
+  }
+ ],
+ "title": "Seven parties, one new district",
+ "oneLine": "The communists come back to power in Kerala, this time with the party of the Muslims. They quarrel, they fall, and in between they change the map and the land.",
+ "story": [
+  {
+   "h": "Everybody against one",
+   "d": "February and March 1967",
+   "p": [
+    {
+     "t": "In 1959 {#3-kerala-1959|crowds and the Congress had chased the communists from office}. Now the tables turn. Seven parties stand together, the CPI(M), the CPI, the socialists and the Muslim League among them. They win 113 of 133 seats. The Congress keeps nine. On 6 March 1967 {e-m-s-namboodiripad|E. M. S. Namboodiripad} is chief minister again. For the first time the Muslim League has ministers.",
+     "s": [
+      "w-kerala67",
+      "w-ems2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rice and quarrels",
+   "d": "1967 to 1969",
+   "p": [
+    {
+     "t": "Kerala grows too little rice, and Delhi sends less than it needs. The CPI(M) governs and marches at the same time, against the government in Delhi. The CPI tells it to choose. Soon the partners accuse each other of taking money. {#4-naxalbari-1967|Young people with other ideas} attack police stations in the hills.",
+     "s": [
+      "l-ems-kerala84",
+      "w-kerala67"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Malappuram",
+   "d": "16 June 1969",
+   "p": [
+    {
+     "t": "The Muslim League wants a district in the poorest part of Malabar, where most people are Muslims. The government says yes. On 16 June 1969 Malappuram is born, with 14 lakh people. K. Kelappan, the old Gandhian, is against it, and so are the Congress and the Jana Sangh. Volunteers come from all India and let themselves be arrested. In Delhi a minister tells Parliament that the state did it for administrative reasons.",
+     "s": [
+      "k-tsf-malap",
+      "r-org-malabar13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The land and the fall",
+   "d": "October 1969 to January 1970",
+   "p": [
+    {
+     "t": "In October 1969 the assembly passes a law: who works on rented land shall own it, and no family may keep more than 15 acres. A week later the front breaks. The CPI, the League and others walk out. C. Achutha Menon of the CPI becomes chief minister, and the Congress helps him from outside. On 1 January 1970 the law comes into force.",
+     "s": [
+      "l-ems-kerala84",
+      "k-mano-land20",
+      "w-kerala67"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who did it?",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "There are no more landlords and tenants in Kerala. But the big tea and rubber estates were left out, and many Dalits got only the ground under their huts. From 1980 on, two fronts take turns. Both communist parties sit in one of them, and the League in the other. In January 2020, fifty years after the law, they still quarrel about whose work it was.",
+     "s": [
+      "k-mano-land20",
+      "w-ems"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "6 March 1967",
+    "t": "E. M. S. Namboodiripad becomes chief minister again.",
+    "s": [
+     "w-kerala67"
+    ]
+   },
+   {
+    "d": "December 1967",
+    "t": "The Jana Sangh meets in Calicut. Deendayal Upadhyaya is its president.",
+    "s": [
+     "r-ddu-calicut67"
+    ]
+   },
+   {
+    "d": "16 June 1969",
+    "t": "The district of Malappuram is formed.",
+    "s": [
+     "k-tsf-malap"
+    ]
+   },
+   {
+    "d": "October 1969",
+    "t": "The land law is passed. The government falls.",
+    "s": [
+     "l-ems-kerala84",
+     "w-kerala67"
+    ]
+   },
+   {
+    "d": "1 November 1969",
+    "t": "C. Achutha Menon of the CPI becomes chief minister.",
+    "s": [
+     "w-kerala67"
+    ]
+   },
+   {
+    "d": "1 January 1970",
+    "t": "The land law comes into force.",
+    "s": [
+     "k-mano-land20"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the seven parties",
+    "v": "113 of 133",
+    "note": "CPI(M) 52, CPI 19, socialists 19, League 14",
+    "s": [
+     "w-kerala67"
+    ]
+   },
+   {
+    "k": "People in the new district",
+    "v": "14 lakh",
+    "note": "In four taluks",
+    "s": [
+     "k-tsf-malap"
+    ]
+   },
+   {
+    "k": "Most land that a family may keep",
+    "v": "15 acres",
+    "note": "Estates were left out",
+    "s": [
+     "k-mano-land20"
+    ]
+   },
+   {
+    "k": "Land that was really given out",
+    "v": "25,000 hectares",
+    "note": "Of 7.8 lakh that a study of 1959 had counted",
+    "s": [
+     "k-mano-land20"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The land to those who work on it",
+  "right": "A district for a religion"
+ },
+ "speakers": {
+  "left": "E. M. S. Namboodiripad of the CPI(M) and A. K. Gopalan, then head of his party in the state. Later: Ajayakumar Kodoth in Mainstream, who defends the CPI.",
+  "right": "The Jana Sangh in 1969. Later: T. Satisan in Organiser in 2013 and 2026, and Kummanam Rajasekharan of the BJP in Kerala, in October 2026."
+ },
+ "agree": [
+  {
+   "t": "The part of Malabar around Malappuram was poor and badly governed. K. Kelappan, who fought the new district, said so too.",
+   "s": [
+    "k-tsf-malap"
+   ]
+  },
+  {
+   "t": "The land law left out the poorest. Critics on both sides say today that Dalits and Adivasis got little of the land.",
+   "s": [
+    "k-mano-land20",
+    "r-org-land26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the new district right?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1969"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1969"
+     }
+    ],
+    "t": "Yes, said the CPI(M). It had nothing to do with religion. The offices were far away, in Calicut and Palghat, and nobody there had ever cared much for these villages. A. K. Gopalan explained this in an open letter to an old friend, which began: “My dear Kelappettan”. The government was only making good what had been neglected for a hundred years, he wrote. E. M. S. Namboodiripad called it a matter of administration. But critics asked why the League had been so happy about it.",
+    "s": [
+     "k-tsf-malap"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The Jana Sangh",
+      "w": "1969"
+     },
+     {
+      "n": "T. Satisan",
+      "w": "2013"
+     }
+    ],
+    "t": "No, said the Jana Sangh. Its pamphlet asked: “Malappuram or Mopalstan?” The word was meant to sound like Pakistan. India had been divided once because people drew lines by religion. Now a communist government was doing it again “at the behest” of the Muslim League, as T. Satisan writes in Organiser. “Hundreds of Jan Sangh leaders and workers from over the country came to Kerala to agitate and court arrest.” It did not help, for in Kerala the party was still very small.",
+    "s": [
+     "k-tsf-malap",
+     "r-org-malabar13"
+    ]
+   }
+  },
+  {
+   "q": "Who broke the front of the seven?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1984"
+     },
+     {
+      "n": "Ajayakumar Kodoth",
+      "w": "2015"
+     }
+    ],
+    "t": "The two communist parties answer differently. The CPI and others “collaborated with the Congress in toppling the CPI(M)-led united front”, wrote E. M. S. Namboodiripad in 1984. They wanted to govern, not to struggle. In Mainstream Ajayakumar Kodoth sees it the other way round. All partners except the CPI(M) wanted C. Achutha Menon. He led “a Congress-Communist partnership that became a model for the entire country”. In 1978 the CPI itself found that it had gone wrong in some of this.",
+    "s": [
+     "l-ems-kerala84",
+     "l-kodoth15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1967"
+     },
+     {
+      "n": "T. Satisan",
+      "w": "2026"
+     }
+    ],
+    "t": "It could not hold, says the Right, because only office kept it together. In December 1967 Deendayal Upadhyaya spoke in Calicut. All over India “various non-Congress parties came together to form coalition governments”, he said, and he was glad of it. His own party sat in some of them. But in Kerala the price had been paid to the Muslim League, says T. Satisan. For him the lesson has lasted. The League learned that whoever wants to govern Kerala must give it something.",
+    "s": [
+     "r-ddu-calicut67",
+     "r-org-malap26"
+    ]
+   }
+  },
+  {
+   "q": "Did the land go to those who worked on it?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1984"
+     }
+    ],
+    "t": "It did, says the CPI(M), and it had to be fought for. The law was passed a week before the government had to go. The new rulers were in no hurry. So the tenants and the people in the huts said that they would treat it as law “whether the president gives his assent or not”. From 1 January 1970 they put up fences around their piece of ground. In 2020 chief minister Pinarayi Vijayan honoured this law and did not mention C. Achutha Menon. The paper of the CPI called it “an intentional blackout of a historical truth”.",
+    "s": [
+     "l-ems-kerala84",
+     "k-mano-land20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kummanam Rajasekharan",
+      "w": "2026"
+     }
+    ],
+    "t": "Not to those at the very bottom, says the BJP. “Keralam’s Land Reforms Act is obsolete and should be reformed”, said Kummanam Rajasekharan in October 2026. “About three and a half lakh Keralites are landless.” And yet there are five and a half lakh hectares whose old leases have run out. He charges the government of the state with losing such cases in court on purpose. Two fronts have governed by turns for more than forty years. Both should be asked why so many Dalits and Adivasis still have no ground of their own. The party wants to build a memorial to the Dalit leader Ayyankali.",
+    "s": [
+     "r-org-land26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "e-m-s-namboodiripad",
+    "who": "E. M. S. Namboodiripad",
+    "role": "CPI(M), in his book on Kerala",
+    "when": "1984",
+    "text": "the CPI, the RSP and a section of the Socialists collaborated with the Congress in toppling the CPI(M)-led united front",
+    "s": [
+     "l-ems-kerala84"
+    ]
+   },
+   {
+    "who": "Janayugam",
+    "role": "Paper of the CPI",
+    "when": "January 2020",
+    "text": "an intentional blackout of a historical truth",
+    "s": [
+     "k-mano-land20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "T. Satisan",
+    "role": "Writer, in Organiser",
+    "when": "31 August 2013",
+    "text": "RSS and Jan Sangh took the lead roles to campaign against the ‘Communal District’.",
+    "s": [
+     "r-org-malabar13"
+    ]
+   },
+   {
+    "p": "deendayal-upadhyaya",
+    "who": "Deendayal Upadhyaya",
+    "role": "President of the Jana Sangh, in Calicut",
+    "when": "December 1967",
+    "text": "We are meeting today in Kerala, this land hallowed by Bhagwan Parashuram’s tapas.",
+    "s": [
+     "r-ddu-calicut67"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 1959 the League marched against you. Why did you make it a minister in 1967?",
+    "a": "Because without it the Congress would have stayed. {e-m-s-namboodiripad|E. M. S. Namboodiripad} knew well that the League had been in the struggle against him. He counted on the Muslim poor, who voted for the League and worked on rented land. Two years later the League was among those who left him. Organiser holds this alliance against his party to this day. The question whether a party of a religion can be a friend of a party without one has never been settled in Kerala.",
+    "s": [
+     "l-ems-kerala84",
+     "w-kerala67",
+     "r-org-malap26"
+    ]
+   },
+   {
+    "q": "Half a century of Left governments: why do Dalits still wait for land?",
+    "a": "Because the law gave the land to the tenant, and the Dalit was not even that. He was a labourer. He got the ground under his hut, some cents of it. The estates were left out, so that work and exports would not suffer. Of 7.8 lakh hectares that might have been given out, 25,000 were. The economist M. A. Oommen has pointed this out for decades. The Left answers that nowhere else in India was so much done.",
+    "s": [
+     "k-mano-land20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Is Malappuram a danger, after more than fifty years?",
+    "a": "It has been a district like others for more than fifty years, and people of all religions live there. The Jana Sangh had spoken of a new Pakistan. That did not come, and the Muslim League swears on the Constitution like every other party. Organiser still finds the district dangerous, above all when the League wants to divide it into two. Those who want the division say that more than forty lakh people need offices closer to their homes.",
+    "s": [
+     "k-tsf-malap",
+     "r-org-malap26"
+    ]
+   },
+   {
+    "q": "You speak for the landless today. What did you say in 1970?",
+    "a": "Little that we could find. The Jana Sangh and the Swatantra Party had not one seat in Kerala. The Swatantra Party was against taking land by law anywhere in India, in the name of the peasant’s property. That Dalits and Adivasis went away with empty hands was first said by scholars and by the movements of the landless themselves. The BJP took it up later, and it is right in this.",
+    "s": [
+     "w-kerala67",
+     "r-swat-man67",
+     "k-mano-land20"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "K. Kelappan, Gandhian, 1969",
+   "t": "He answered A. K. Gopalan in the press: “My dear younger brother”. He was for everything that helped the region, and against everything that parted people by religion.",
+   "s": [
+    "k-tsf-malap"
+   ]
+  },
+  {
+   "who": "K. R. Gouri, minister for revenue, January 1968",
+   "t": "She told the assembly that the Muslim League had made no official request for a district. Only some letters had come.",
+   "s": [
+    "k-tsf-malap"
+   ]
+  },
+  {
+   "who": "Vidya Charan Shukla, minister in Delhi, July 1969",
+   "t": "The district had been formed for reasons of administration, and it was a matter for the state.",
+   "s": [
+    "k-tsf-malap"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who gave the land?",
+   "t": "The law was passed under E. M. S. Namboodiripad and carried out under C. Achutha Menon. Each party tells the half that is its own.",
+   "s": [
+    "k-mano-land20",
+    "l-ems-kerala84",
+    "l-kodoth15"
+   ]
+  },
+  {
+   "q": "Did the League ask for the district?",
+   "t": "It demanded it in public in 1968. The government said that it had not acted because of that.",
+   "s": [
+    "k-tsf-malap"
+   ]
+  }
+ ],
+ "people": [
+  "e-m-s-namboodiripad",
+  "a-k-gopalan",
+  "deendayal-upadhyaya"
+ ]
+}
