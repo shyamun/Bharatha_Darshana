@@ -21,7 +21,8 @@
 - **1974–75: An old man calls it a revolution.** Jayaprakash Narayan and the students of Bihar, up to 12 June 1975. The two communist parties were on opposite sides.
 - **1968: The new seeds.** The short wheat from Mexico, full schools and the dead of Kilvenmani. Four questions: seeds or land, whose revolution, what it did to the soil, what the farmer needs today.
 - **Tamil Nadu 1967.** Annadurai, a new name for the state, and Kilvenmani: the first story from the states in Chapter 4.
-- 40 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-five new people.
+- **West Bengal 1967 to 1970.** Two united fronts, the gherao, hidden land, and a chief minister who fasts against his own government.
+- 42 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-five new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
 ## 0.7: More stories from the states (from 24 December 2026)

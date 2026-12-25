@@ -57,12 +57,12 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 Chapter 4 carries `"growing": true` in `content/index.json`. That shows the note “Still being written” on the chapter page and on the home page. Take it out when all stories are in.
 
-Finished: Tamil Nadu 1967, Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967, Naxalbari 1967, the new seeds 1968, the banks and the split of the Congress 1969, “Garibi hatao” 1971, the war for Bangladesh 1971, the princes 1971, Simla 1972, the judges of 1973, the railway strike of 1974, the nuclear test at Pokhran 1974, the movement of Jayaprakash Narayan 1974 to 1975. Finished too: the chapter page and the facts for all 36 states.
+Finished: Tamil Nadu 1967, Hindi 1965, West Bengal 1967 to 1970, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967, Naxalbari 1967, the new seeds 1968, the banks and the split of the Congress 1969, “Garibi hatao” 1971, the war for Bangladesh 1971, the princes 1971, Simla 1972, the judges of 1973, the railway strike of 1974, the nuclear test at Pokhran 1974, the movement of Jayaprakash Narayan 1974 to 1975. Finished too: the chapter page and the facts for all 36 states.
 
 Next, in this order:
 
 1. Views from each side for George Fernandes and Vijaya Raje Scindia, and what the DMK said about the American wheat (one empty cell in the table).
-2. From the states: West Bengal, Kerala, Shiv Sena, Haryana, Mizoram, Telangana and Andhra, Gujarat, Bastar, Karnataka, Meghalaya, Sikkim, Kashmir, Chipko.
+2. From the states: Kerala, Shiv Sena, Haryana, Mizoram, Telangana and Andhra, Gujarat, Bastar, Karnataka, Meghalaya, Sikkim, Kashmir, Chipko.
 
 ### Chapter 3
 
