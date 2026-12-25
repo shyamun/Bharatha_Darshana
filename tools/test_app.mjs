@@ -92,6 +92,8 @@ const lookOver = ([known, name]) => {
   if (!document.title || document.title.includes('undefined')) faults.push('has no title');
   const text = document.body.innerText;
   for (const bad of ['undefined', 'NaN', '[object', 'null,']) if (text.includes(bad)) faults.push(`shows "${bad}"`);
+  const code = main.innerText.match(/.{0,20}\{#?[a-z0-9-]+\|.{0,20}/);
+  if (code) faults.push(`shows the code of a link: ${code[0]}`);
   const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|draft|jump|about|error)\.[a-z]+(\.[a-z]+)*\b/g);
   if (raw && raw.some((w) => !/\.(com|in|org)$/.test(w))) faults.push(`shows a word key: ${raw[0]}`);
   for (const img of main.querySelectorAll('img')) { img.loading = 'eager'; if (!img.getAttribute('src')) faults.push('has a picture without a file'); }

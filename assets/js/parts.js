@@ -9,7 +9,8 @@ export const REPO = 'https://github.com/shyamun/Bharatha_Darshana';
 // A sentence or paragraph with its source numbers. data-say marks what "Listen" reads.
 export const para = (block, cls = '') => `<p${cls ? ` class="${cls}"` : ''} data-say>${rich(block.t)}${cite(block.s)}</p>`;
 
-// Shared text can hold links: {person-id|their name} opens a person, {#address|words} opens any page.
+// Text can hold links: {person-id|their name} opens a person, {#address|words} opens any page. The checker knows where
+// links are shown (stories, answers, hard questions, disputed, outside, agreed) and refuses them anywhere else.
 const LINK = /\{(#?)([a-z0-9-]+)\|([^{}]+)\}/g;
 export const rich = (text) => esc(text).replace(LINK, (all, page, to, words) => `<a class="name" href="#${page ? to : `person-${to}`}">${words}</a>`);
 const named = (story) => [...new Set(story.flatMap((part) => part.p.flatMap((b) => [...b.t.matchAll(LINK)].filter((m) => !m[1]).map((m) => m[2]))))];
@@ -49,7 +50,7 @@ export const figures = (items, sources = true) => `<dl class="figs">${items.map(
 
 export const dayList = (steps) => `<ol class="steps">${steps.map((s) => `<li data-keep><b class="date">${esc(s.d)}</b><span data-say>${esc(s.t)}${cite(s.s)}</span></li>`).join('')}</ol>`;
 
-export const agreed = (items) => `<ul class="agree">${items.map((a) => `<li data-say>${esc(a.t)}${cite(a.s)}</li>`).join('')}</ul>`;
+export const agreed = (items) => `<ul class="agree">${items.map((a) => `<li data-say>${rich(a.t)}${cite(a.s)}</li>`).join('')}</ul>`;
 
 // Who is who in a story: the people its text names, in the order in which they come.
 export const whoIsWho = (story, people) => `<div class="who-cards">${named(story).map((id) => personCard(id, people[id])).join('')}</div>`;
@@ -79,7 +80,7 @@ export const picture = (person, size = 120) => person.img
   : `<span class="letters" aria-hidden="true">${esc(initials(person.name))}</span>`;
 
 // A place where a very long name (Namboodiripad) may be divided with a hyphen when a card is narrow.
-const soft = (name) => name.replace(/\p{L}{12,}/gu, (w) => w.replace(/^(.{6,}?[aeiouy](?:(?:sh|[^aeiouy])(?=[^aeiouyh]h?[aeiouy]))?)(?=[^aeiouyh]h?[aeiouy].)/, '$1\u00AD'));
+const soft = (name) => name.replace(/\p{L}{11,}/gu, (w) => w.replace(/^(.{6,}?[aeiouy](?:(?:sh|[^aeiouy])(?=[^aeiouyh]h?[aeiouy]))?)(?=[^aeiouyh]h?[aeiouy].)/, '$1\u00AD'));
 export const personCard = (id, person) => `<a class="who-card camp-${person.camp}" href="#person-${id}">
   <span class="pic">${picture(person)}</span><span class="who-name">${esc(soft(person.name))}</span><span class="who-role">${esc(person.role)}</span></a>`;
 

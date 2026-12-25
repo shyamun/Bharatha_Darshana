@@ -16,6 +16,7 @@
 - Eleven new people for it: Rishang Keishing, H. V. Kamath, P. K. Deo, Surendra Mohanty, Imkongliba Ao, P. Shilu Ao, T. Sakhrie, Michael Scott, Verrier Elwin, Rungsung Suisa and S. C. Jamir. The page of A. Z. Phizo now goes on after 1947.
 - With this story Chapter 3 is complete: thirteen events at the Centre and eleven stories from the states.
 - Fourteen more portraits, all free to use: 73 of 145 people have one.
+- Fixed: in six “hard questions” of Chapter 3 the code of a link stood in the text. They are links now, the checker refuses such code where no link can be shown, and the browser test looks for it on every page.
 
 ## 0.6: Chapter 3, Nehru's India (24 December 2026)
 

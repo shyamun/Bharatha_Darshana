@@ -86,11 +86,14 @@ def check_text(where, text):
         err(where, f"double space: {text[:50]}")
     if re.search(r"\b(TODO|TBD|FIXME|XXX)\b", text):
         err(where, "unfinished text")
+    if re.search(r"[{}|]", text):
+        err(where, f"broken link, or a link where the page shows none: {re.search(r'.{0,30}[{}|].{0,30}', text)[0]}")
 
 
-def check_block(where, block, keys=("t",), need=True):
+def check_block(where, block, keys=("t",), need=True, links=False):
+    """links: the page shows the links in this text."""
     for k in keys:
-        check_text(f"{where}.{k}", block.get(k))
+        check_text(f"{where}.{k}", unlinked(f"{where}.{k}", block.get(k)) if links else block.get(k))
     check_sources(where, block.get("s"), need)
 
 
@@ -111,17 +114,19 @@ def check_neutral(where, text):
         err(where, f"the story comes before the two sides, but this says '{said[0]}'")
 
 
-def check_told(where, block):
-    """A paragraph of a story: its text, its links and its sources. Returns the number of words."""
-    text = block.get("t") or ""
-    for hash_, target, _ in LINK.findall(text):
+def unlinked(where, text):
+    """The text as a reader sees it. Every link in it has to open a page."""
+    for hash_, target, _ in LINK.findall(text or ""):
         if hash_ and not opens(target):
             err(where, f"link to an unknown page '#{target}'")
         if not hash_ and target not in people:
             err(where, f"link to an unknown person '{target}'")
-    plain = LINK.sub(r"\3", text)
-    if re.search(r"[{}|]", plain):
-        err(where, f"broken link: {re.search(r'.{0,30}[{}|].{0,30}', plain)[0]}")
+    return LINK.sub(r"\3", text or "")
+
+
+def check_told(where, block):
+    """A paragraph of a story: its text, its links and its sources. Returns the number of words."""
+    plain = unlinked(where, block.get("t"))
     check_block(where, {**block, "t": plain})
     check_neutral(where, plain)
     return words(plain)
@@ -260,7 +265,7 @@ def check_event(path, chapter, local=False):
     if not 0 <= ev["facts"].get("key", 0) < len(ev["facts"].get("numbers", [])):
         err(w, "facts.key names a number that is not there")
     for i, a in enumerate(ev.get("agree", [])):
-        check_block(f"{w}.agree[{i}]", a)
+        check_block(f"{w}.agree[{i}]", a, links=True)
 
     total = {s: 0 for s in SIDES}
     cites = {s: 0 for s in SIDES}
@@ -276,7 +281,7 @@ def check_event(path, chapter, local=False):
         at = f"{w}.tellings[{i}]"
         check_text(f"{at}.q", row.get("q"))
         for s in SIDES:
-            check_block(f"{at}.{s}", row[s])
+            check_block(f"{at}.{s}", row[s], links=True)
             check_by(f"{at}.{s}", row[s].get("by"), s)
             n = words(row[s]["t"])
             total[s] += n
@@ -291,7 +296,7 @@ def check_event(path, chapter, local=False):
             err(w, f"{group}: left has {len(a)}, right has {len(b)}")
         for s in SIDES:
             for i, item in enumerate(ev[group][s]):
-                check_block(f"{w}.{group}.{s}[{i}]", item, keys)
+                check_block(f"{w}.{group}.{s}[{i}]", item, keys, links=group == "hard")
                 if "p" in item and item["p"] not in people:
                     err(f"{w}.{group}.{s}[{i}]", f"unknown person '{item['p']}'")
     lh = sum(words(h["a"]) for h in ev["hard"]["left"])
@@ -305,9 +310,9 @@ def check_event(path, chapter, local=False):
         warn(w, f"citations uneven: left {cites['left']}, right {cites['right']}")
 
     for i, o in enumerate(ev.get("outside", [])):
-        check_block(f"{w}.outside[{i}]", o, ("who", "t"))
+        check_block(f"{w}.outside[{i}]", o, ("who", "t"), links=True)
     for i, d in enumerate(ev.get("disputed", [])):
-        check_block(f"{w}.disputed[{i}]", d, ("q", "t"))
+        check_block(f"{w}.disputed[{i}]", d, ("q", "t"), links=True)
     if not ev.get("disputed"):
         err(w, "say what is still disputed")
     for pid in ev.get("people", []):
