@@ -29,7 +29,8 @@
 - **Haryana 1967.** Aya Ram, Gaya Ram: a state one year old and 44 of 81 lawmakers who change sides.
 - **Kerala 1967 to 1970.** Seven parties, the new district of Malappuram and the land law.
 - **Gujarat twice.** The riots of Ahmedabad in 1969, and the students’ movement Nav Nirman of 1974.
-- 43 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-eight new people.
+- **Sikkim 1973 to 1975.** The kingdom that became the 22nd state, with the two debates in Parliament read page by page.
+- 46 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-eight new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
 ## 0.7: More stories from the states (from 24 December 2026)

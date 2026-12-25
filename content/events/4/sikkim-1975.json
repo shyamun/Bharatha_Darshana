@@ -1,0 +1,493 @@
+{
+ "id": "sikkim-1975",
+ "chapter": 4,
+ "n": 10,
+ "state": "sikkim",
+ "when": "April 1973 to May 1975",
+ "start": "1973-04-08",
+ "place": "Gangtok",
+ "touches": [
+  "sikkim",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Gangtok",
+   "lon": 88.61,
+   "lat": 27.33
+  },
+  {
+   "n": "Nathu La",
+   "lon": 88.83,
+   "lat": 27.39
+  }
+ ],
+ "title": "The kingdom that became a state",
+ "oneLine": "High in the mountains a king has to go. His people come to India, or India comes to them: that is what the quarrel is about.",
+ "story": [
+  {
+   "h": "A small kingdom",
+   "d": "Until 1973",
+   "p": [
+    {
+     "t": "Sikkim lies between Nepal, Tibet and Bhutan. It has a king, the Chogyal, and since 1950 a treaty: India looks after defence, roads and foreign affairs. In 1967 Indian and Chinese soldiers fight at the pass of Nathu La. Three in four people are of Nepali descent. The Bhutias and Lepchas are fewer, but by the rules of the vote they have as many seats.",
+     "s": [
+      "w-sikkim",
+      "w-nathula",
+      "n-mr-1973-05-01-p326",
+      "n-tm-1973-04-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Crowds before the palace",
+   "d": "April 1973",
+   "p": [
+    {
+     "t": "After an election in which the king’s party wins, thousands march on the palace. They want one vote for each person, and a constitution. The Chogyal calls Delhi for help. Indian soldiers restore quiet, and an Indian officer takes over the administration. In May three sides sign: the king, the parties and India. The king keeps his name and little else.",
+     "s": [
+      "n-tm-1973-04-23",
+      "k-trib-sidhu25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Halfway in",
+   "d": "April to September 1974",
+   "p": [
+    {
+     "t": "In a new election the Sikkim National Congress of Kazi Lhendup Dorjee takes all seats but one or two. Its assembly asks for closer ties with India. In September Parliament invents something new. Sikkim becomes an ‘associate state’ and sends two members to Delhi. The Chogyal protests before the whole world.",
+     "s": [
+      "k-trib-sidhu25",
+      "p-ls-1974-09-04s",
+      "n-tm-1975-05-05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seven days",
+   "d": "9 to 16 April 1975",
+   "p": [
+    {
+     "t": "Indian soldiers disarm the guards of the palace. The assembly votes to abolish the king and to join India. Four days later the people are asked: 59,637 say yes, 1,496 say no. In Delhi 299 members vote for it and eleven against. On 16 May 1975 Sikkim is the 22nd state.",
+     "s": [
+      "k-trib-sidhu25",
+      "w-sikkimref",
+      "p-ls-1975-04-23s"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The king and his country",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "The last Chogyal died in 1982 in a hospital in New York. China recognised Sikkim as a part of India only after 2003. The old laws of the kingdom, the one on land among them, stayed in force. In 1978 the prime minister of India himself, {morarji-desai|Morarji Desai}, said that the way it had been done was not right. In 2025 the state celebrated its fiftieth birthday.",
+     "s": [
+      "w-chogyal",
+      "w-sikkim",
+      "p-ls-1978-03-10s",
+      "p-ls-1975-04-23s"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1973-04-23"
+   ],
+   "h": "Sikkim: Alarums in Cloudland",
+   "t": [
+    "Today, Indian troops patrol his capital and his dreams of paradise look dark."
+   ],
+   "note": {
+    "t": "The magazine looked at the king and his American wife, Hope Cooke. It also reported that the king’s sister blamed Indian agents for the unrest.",
+    "s": [
+     "n-tm-1973-04-23"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-mr-1973-05-01-p326"
+   ],
+   "from": "Notes of the editor",
+   "h": "Sikkim",
+   "t": [
+    "The grievances of the people of Sikkim must be removed so that their political rights could be in keeping with modern standards political freedom.",
+    "Modern man enjoys various constitutional rights and freedoms and these have become customary in all countries. It should be the same in Sikkim."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1975-05-05"
+   ],
+   "h": "Sikkim: Fairy Tale’s End",
+   "t": [
+    "Last week India’s Parliament voted to make Sikkim India’s 22nd state."
+   ],
+   "note": {
+    "t": "The magazine called the result of the vote suspiciously clear.",
+    "s": [
+     "n-tm-1975-05-05"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "8 May 1973",
+    "t": "The king, three parties and India sign an agreement.",
+    "s": [
+     "k-trib-sidhu25"
+    ]
+   },
+   {
+    "d": "April 1974",
+    "t": "The Sikkim National Congress wins nearly all seats.",
+    "s": [
+     "k-trib-sidhu25"
+    ]
+   },
+   {
+    "d": "4 September 1974",
+    "t": "The Lok Sabha makes Sikkim an associate state.",
+    "s": [
+     "p-ls-1974-09-04s"
+    ]
+   },
+   {
+    "d": "10 April 1975",
+    "t": "The assembly of Sikkim abolishes the king.",
+    "s": [
+     "k-trib-sidhu25"
+    ]
+   },
+   {
+    "d": "14 April 1975",
+    "t": "The people vote.",
+    "s": [
+     "w-sikkimref"
+    ]
+   },
+   {
+    "d": "16 May 1975",
+    "t": "Sikkim is a state of India.",
+    "s": [
+     "k-trib-sidhu25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Yes, 14 April 1975",
+    "v": "59,637",
+    "note": "No: 1,496. About 63 of 100 voted",
+    "s": [
+     "w-sikkimref"
+    ]
+   },
+   {
+    "k": "For it in the Lok Sabha",
+    "v": "299",
+    "note": "Against: 11, all of the CPI(M)",
+    "s": [
+     "p-ls-1975-04-23s"
+    ]
+   },
+   {
+    "k": "Seats of the winners in 1974",
+    "v": "31 of 32",
+    "note": "TIME wrote of 30",
+    "s": [
+     "k-trib-sidhu25",
+     "n-tm-1975-05-05"
+    ]
+   },
+   {
+    "k": "People in Sikkim",
+    "v": "About 2 lakh",
+    "note": "Three in four of Nepali descent",
+    "s": [
+     "n-tm-1975-05-05"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Not our land to take",
+  "right": "Coming home, but by halves"
+ },
+ "speakers": {
+  "left": "Samar Mukherjee of the CPI(M), Hiren Mukerjee and Indrajit Gupta of the CPI, in Parliament in 1974 and 1975. Later: NewsClick in 2018.",
+  "right": "Jagannathrao Joshi of the Jana Sangh and P. K. Deo of the Swatantra Party in Parliament in 1974 and 1975. Later: Anupam Kumar Singh in OpIndia in 2022."
+ },
+ "agree": [
+  {
+   "t": "The rule of the Chogyal had to end. All parties said so.",
+   "s": [
+    "p-ls-1974-09-04s",
+    "p-ls-1975-04-23s"
+   ]
+  },
+  {
+   "t": "The governor of Sikkim got more power than any other governor. The CPI(M), the CPI and the Jana Sangh were all against it.",
+   "s": [
+    "p-ls-1975-04-23s"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did India swallow Sikkim?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1974"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1974"
+     }
+    ],
+    "t": "Here the Left was divided. Samar Mukherjee spoke for the CPI(M): “The identity of Sikkim is traditional. It is not a part of India.” Sikkim had “virtually become a colony of India”, he said. All eleven votes against it in 1975 came from his party. The CPI voted for it. Hiren Mukerjee was glad: Sikkim was “no longer a protectorate but is a State associated on terms of freedom with our country”. He recalled an old verse that calls all land south of the Himalayas India.",
+    "s": [
+     "p-ls-1974-09-04s",
+     "p-ls-1975-04-23s"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1974"
+     },
+     {
+      "p": "p-k-deo",
+      "w": "1974"
+     }
+    ],
+    "t": "No, said the Right. “Can you blame this Government of annexation of territory? It is a travesty of truth”, said Jagannathrao Joshi. The Jana Sangh would welcome every step that brought Sikkim nearer. P. K. Deo, once a prince himself, had sat with the father of the Chogyal in the Chamber of Princes. For him it was the same work that Sardar Patel had done with Junagadh and Travancore. Only the word ‘associate’ he did not like: Sikkim should come in as the 22nd state, or not at all.",
+    "s": [
+     "p-ls-1974-09-04s"
+    ]
+   }
+  },
+  {
+   "q": "Did the people want it?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1975"
+     },
+     {
+      "n": "NewsClick",
+      "w": "2018"
+     }
+    ],
+    "t": "They wanted to be rid of the king, said the CPI(M), and that is something else. Samar Mukherjee had read that the vote was held under the eyes of three and a half battalions of police from Delhi. People had asked for “full autonomy”, he said, and got an Indian officer above their assembly. NewsClick wrote in 2018: “If it is not outright annexation, it comes close to it.” It leans on reports that agents of India had prepared the movement and that members were told how to vote.",
+    "s": [
+     "p-ls-1974-09-04s",
+     "p-ls-1975-04-23s",
+     "l-newsclick-sik18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Anupam Kumar Singh",
+      "w": "2022"
+     },
+     {
+      "p": "p-k-deo",
+      "w": "1974"
+     }
+    ],
+    "t": "Yes, and they had waited long enough, says the Right. “The Sikkimese began protests against the Chogyals”, writes Anupam Kumar Singh, and more than 97 of 100 voters said yes. The king and his American wife had stood in the way. He even finds the mistake in the other direction. Nehru had left Sikkim outside in 1950. With Sardar Patel’s way, it “would have become a part of India 25 years ago”. P. K. Deo too asked in 1974 why one should do by halves what the people of Sikkim wanted whole.",
+    "s": [
+     "r-opi-sik22",
+     "p-ls-1974-09-04s"
+    ]
+   }
+  },
+  {
+   "q": "What must be protected in Sikkim?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1975"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1975"
+     }
+    ],
+    "t": "The land and the assembly, said the Left. By an old law no outsider could buy land from Bhutias and Lepchas. “So the flood-gates are open for big business”, feared Samar Mukherjee. In Kashmir there was protection against that, and here none. Indrajit Gupta voted for the state, but the special powers of the governor were for him “a retrograde provision”. A country does not grow together by law alone, he said. It needs a union of hearts.",
+    "s": [
+     "p-ls-1975-04-23s"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1974"
+     },
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1975"
+     }
+    ],
+    "t": "The unity of the country, said the Right, and equal rights in it. Jagannathrao Joshi warned the government in 1974: “Let there not be a big-brother attitude.” The people of Sikkim should be proud to sit in this Parliament. In 1975 he too asked why this governor alone should have more power than others. If Delhi takes over whenever there is trouble, people will feel cheated. But whoever wants Sikkim nearer must not let Kashmir drift away, he said. Article 370 should go.",
+    "s": [
+     "p-ls-1974-09-04s",
+     "p-ls-1975-04-23s"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Samar Mukherjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "4 September 1974",
+    "text": "The identity of Sikkim is traditional. It is not a part of India.",
+    "s": [
+     "p-ls-1974-09-04s"
+    ]
+   },
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "CPI, in the Lok Sabha",
+    "when": "4 September 1974",
+    "text": "We are happy because Sikkim is no longer a protectorate but is a State associated on terms of freedom with our country.",
+    "s": [
+     "p-ls-1974-09-04s"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "jagannathrao-joshi",
+    "who": "Jagannathrao Joshi",
+    "role": "Jana Sangh, in the Lok Sabha",
+    "when": "4 September 1974",
+    "text": "Can you blame this Government of annexation of territory? It is a travesty of truth.",
+    "s": [
+     "p-ls-1974-09-04s"
+    ]
+   },
+   {
+    "p": "p-k-deo",
+    "who": "P. K. Deo",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "4 September 1974",
+    "text": "I cannot reconcile to the idea that it can become an Associate State.",
+    "s": [
+     "p-ls-1974-09-04s"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "You defended a kingdom’s ‘identity’. Since when does a communist fight for a throne?",
+    "a": "He did not. Samar Mukherjee said in the same speech: “Our main demand is that the institution of Chogyal should come to an end.” He wanted the people of Sikkim to rule themselves, with only defence and foreign affairs in Indian hands. But the assembly that they had elected asked to join India, and the vote was very clear. The CPI(M) had no good answer to that. No party of the Left asks today for Sikkim to leave.",
+    "s": [
+     "p-ls-1974-09-04s",
+     "p-ls-1975-04-23s",
+     "w-sikkimref"
+    ]
+   },
+   {
+    "q": "China was against it as well. Did you speak for Beijing?",
+    "a": "That was thrown at Samar Mukherjee across the benches. He answered that Tibet and Sikkim could not be compared, and that he knew that China was against it. The CPI(M) of those years did not take orders from Beijing, which had supported {#4-naxalbari-1967|its rivals in Naxalbari}. But it was slow to criticise China, and it never asked in this debate what had become of the people of Tibet. That made it easy for the others.",
+    "s": [
+     "p-ls-1975-04-23s"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Your own government said in 1978 that it was done in the wrong way. Were you silent?",
+    "a": "In 1978 {morarji-desai|Morarji Desai} was prime minister, and the men of the Jana Sangh sat in his cabinet. He said: “the manner of merger was not desirable.” Even good aims should not be reached “in a manner which would arouse needless criticism and suspicion”. It could not be undone, he added. The Congress left the hall in protest. We found no word from his ministers of the Jana Sangh in that debate. Their party had welcomed the merger in 1974 and 1975.",
+    "s": [
+     "p-ls-1978-03-10s",
+     "p-ls-1974-09-04s"
+    ]
+   },
+   {
+    "q": "A vote prepared in four days, with the army in the country: would you accept that from another state?",
+    "a": "Hardly. Writers who know Sikkim have asked how people in far valleys could be told, vote and be counted in so few days. India itself has always refused a vote in Kashmir as long as soldiers of Pakistan stand there. The Right answers that Sikkim had elected its assembly a year before, freely and under the eyes of the Election Commission, and that this assembly asked first. That is true. But it answers only half of the question.",
+    "s": [
+     "w-sikkimref",
+     "k-trib-sidhu25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Chogyal, Palden Thondup Namgyal",
+   "t": "He called the vote “illegal and unconstitutional”. He had trusted the treaty of 1950.",
+   "s": [
+    "w-sikkimref"
+   ]
+  },
+  {
+   "who": "Indira Gandhi, prime minister",
+   "t": "For {indira-gandhi|her} it was the wish of the people. To China she answered that it should look at Tibet.",
+   "s": [
+    "w-sikkimref",
+    "n-tm-1975-05-05"
+   ]
+  },
+  {
+   "who": "K. Hanumanthaiya, Congress member, April 1975",
+   "t": "The government had been too slow, he said. The people of Sikkim had been ahead of it at every step.",
+   "s": [
+    "p-ls-1975-04-23s"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the vote free?",
+   "t": "About 63 of 100 went to vote, and 97 of 100 of them said yes. The Chogyal’s friends said that most voters were not from Sikkim. The journalist Sunanda Datta-Ray doubted that it could be done in so few days.",
+   "s": [
+    "w-sikkimref"
+   ]
+  },
+  {
+   "q": "Who began it, the people or the secret service?",
+   "t": "There were real protests, and there was a secret operation. G. B. S. Sidhu, who took part in it, has written about it himself.",
+   "s": [
+    "k-trib-sidhu25"
+   ]
+  }
+ ],
+ "people": [
+  "jagannathrao-joshi",
+  "p-k-deo",
+  "hiren-mukerjee",
+  "indrajit-gupta",
+  "morarji-desai",
+  "indira-gandhi"
+ ]
+}
