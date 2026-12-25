@@ -33,6 +33,7 @@
 - **The Kashmir accord 1975.** Sheikh Abdullah and Indira Gandhi, with the debate in Parliament.
 - **Chipko 1973 to 1981.** Ten ash trees, the women of Reni, and who has the forest now.
 - **Meghalaya 1970 and 1972.** The state inside a state, and how the hills got a whole one without violence.
+- **Karnataka 1972 to 1975.** The new name, land to the tiller, and the Havanur report.
 - 46 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-eight new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
