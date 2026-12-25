@@ -390,11 +390,12 @@
    "life": "1902–1979",
    "camp": "left",
    "bio": {
-    "t": "He climbed over the wall of Hazaribagh jail in 1942 to join the underground. In June 1947 he clashed with Nehru and Patel over Partition. In March 1948 he led the socialists out of the Congress and into the opposition.",
+    "t": "He climbed over the wall of Hazaribagh jail in 1942 to join the underground. In June 1947 he clashed with Nehru and Patel over Partition. In March 1948 he led the socialists out of the Congress and into the opposition. Later he followed Vinoba Bhave. When the army took Goa in 1961, he called the cause just and was sad about the force.",
     "s": [
      "l-jp-ssd",
      "w-jp",
-     "k-aicc"
+     "k-aicc",
+     "l-jp-goa62"
     ]
    },
    "left": {
@@ -424,13 +425,14 @@
    "life": "1910–1967",
    "camp": "left",
    "bio": {
-    "t": "He worked with the secret Congress Radio in 1942 and was jailed until 1946. In September 1947 he went through the Muslim quarters of Delhi for Gandhi. He left the Congress with the socialists in 1948, and later wrote “Guilty Men of India’s Partition”.",
+    "t": "He worked with the secret Congress Radio in 1942 and was jailed until 1946. Two months later he spoke at Margao against Portuguese rule, and Goa put him out. In September 1947 he went through the Muslim quarters of Delhi for Gandhi. He left the Congress with the socialists in 1948, and later wrote “Guilty Men of India’s Partition”.",
     "s": [
      "l-lohia-guilty",
      "w-sp48",
      "w-lohia",
      "w-usha",
-     "l-lohia-partition"
+     "l-lohia-partition",
+     "w-goa-movement"
     ]
    },
    "left": {
@@ -2667,9 +2669,10 @@
    "life": "1896–1974",
    "camp": "left",
    "bio": {
-    "t": "A lawyer from Kerala who spent half his life in London. There he led the India League and edited the first Pelican Books. After 1947 he was India’s High Commissioner and then its voice at the United Nations. He became defence minister in 1957. He belonged to the Congress, but his friends stood on the Left. The defeat of 1962 ended his career.",
+    "t": "A lawyer from Kerala who spent half his life in London. There he led the India League and edited the first Pelican Books. After 1947 he was India’s High Commissioner and then its voice at the United Nations. He became defence minister in 1957. He belonged to the Congress, but his friends stood on the Left. In December 1961 he sent the army into Goa. The defeat of 1962 ended his career.",
     "s": [
-     "w-menon"
+     "w-menon",
+     "w-goa61"
     ]
    },
    "left": {
@@ -3224,10 +3227,11 @@
    "life": "1888–1982",
    "camp": "outside",
    "bio": {
-    "t": "A teacher from Hyderabad in Sindh who joined Gandhi. For years he was general secretary of the Congress, and in 1947 its president. He resigned, because the government did not ask the party. In 1951 he started a party of his own, which soon joined the socialists. In 1963 he moved the first motion of no confidence against Nehru.",
+    "t": "A teacher from Hyderabad in Sindh who joined Gandhi. For years he was general secretary of the Congress, and in 1947 its president. He resigned, because the government did not ask the party. In 1951 he started a party of his own, which soon joined the socialists. In 1955 he asked for the army to free Goa. In 1963 he moved the first motion of no confidence against Nehru.",
     "s": [
      "w-kripalani",
-     "p-ls-1963-08-19"
+     "p-ls-1963-08-19",
+     "k-ew-goalast55"
     ]
    },
    "left": {
@@ -3607,6 +3611,150 @@
     "s": [
      "w-hukam",
      "p-suba-report"
+    ]
+   }
+  },
+  "n-g-goray": {
+   "name": "N. G. Goray",
+   "role": "Praja Socialist leader and Marathi writer",
+   "life": "1907–1993",
+   "camp": "left",
+   "bio": {
+    "t": "Born in Hindale on the Konkan coast, he studied law in Pune and joined the struggle against the British. In 1942 they locked him up. On 18 May 1955 he led the first group from India into Goa. The police fired at it, and the Portuguese held him in prison. From 1957 to 1962 he sat in the Lok Sabha. In August 1959 his question there brought out that China had built a road through Ladakh. Later he was mayor of Pune, and High Commissioner in London. He wrote more than 25 books and put Nehru’s life story into Marathi.",
+    "s": [
+     "w-goray",
+     "p-ls-1955-07-25",
+     "k-mankekar"
+    ]
+   },
+   "left": {
+    "t": "In 1963 the communist S. A. Dange named him first among those who had “suffered prison terms” for Goa. That was high praise from a rival. Two years before, Indrajit Gupta had complained in Parliament that Goray had come to Calcutta to speak against him. “I am sorry for the voters”, Goray called back.",
+    "s": [
+     "l-na-goa-dec63",
+     "p-cpi-vol9"
+    ]
+   }
+  },
+  "nath-pai": {
+   "name": "Nath Pai",
+   "role": "Praja Socialist leader",
+   "life": "1922–1971",
+   "camp": "left",
+   "bio": {
+    "t": "The youngest son of a postmaster in Vengurla, close to Goa. In 1942 he and his friends raided a police station in Belgaum. He was beaten and spent 19 months in prison. In London he became a barrister, and in 1954 the president of the world’s young socialists. From 1957 the voters of Rajapur sent him to Parliament three times. Nehru, whom he often attacked, called him a “gentleman politician”. He dreamed of a railway along the Konkan coast. In January 1971 he fell down after a speech in Belgaum and died the next day, 48 years old.",
+    "s": [
+     "k-wire-nathpai",
+     "w-nathpai"
+    ]
+   },
+   "left": {
+    "t": "In 1967 the Supreme Court told Parliament that it could not touch the fundamental rights, and property was one of them. He brought in a bill to win that power back for the people’s house. Would it open the door to a dictator? No, he said. India stays free “because my countrymen are committed to democracy”, and “not because of the charity or interpretation of a court”.",
+    "s": [
+     "k-wire-nathpai"
+    ]
+   },
+   "right": {
+    "t": "In December 1961 Minoo Masani asked for patience over Goa. Nath Pai told him that he was “completely out of tune with what the People of India think”. Freedom First looked hard at the great strike of government workers that he had helped to lead in 1960. Its causes were “legitimate and genuine issues”. But all its leaders were politicians, and that changed what it was.",
+    "s": [
+     "p-ls-1961-12-07",
+     "r-ff-strike60"
+    ]
+   }
+  },
+  "jagannathrao-joshi": {
+   "name": "Jagannathrao Joshi",
+   "role": "RSS worker, leader of the Jana Sangh and the BJP",
+   "life": "1920–1991",
+   "camp": "right",
+   "bio": {
+    "t": "Born in Nargund in Karnataka, he went to school and college in Pune and gave his life to the RSS and the Jana Sangh. In June 1955 he led a group of the Jana Sangh into Goa. The Portuguese fired at it and put him into Fort Aguada. In 1967 and 1971 voters in Madhya Pradesh sent him to the Lok Sabha, later he sat in the other house. He spoke Kannada, Marathi, Hindi and English with equal ease. They called him Karnataka Kesari, the lion of Karnataka.",
+    "s": [
+     "w-jnjoshi",
+     "p-ls-1955-07-25",
+     "r-org-joshi10"
+    ]
+   },
+   "right": {
+    "t": "Ramachandra Gowda, a BJP minister in Karnataka, had known him for fifty years. His roar, he wrote in 2010, could be heard “from Kutch to Kamrup and from Kashmir to Kanyakumari”. The judge in Goa had asked why he came without a permit. “I have come to Goa to ask why you … have come to Goa”, Joshi is said to have answered.",
+    "s": [
+     "r-org-joshi10"
+    ]
+   }
+  },
+  "u-m-trivedi": {
+   "name": "U. M. Trivedi",
+   "role": "Lawyer, one of the first three Jana Sangh members of the Lok Sabha",
+   "life": "1904–1984",
+   "camp": "right",
+   "bio": {
+    "t": "Umashankar Muljibhai Trivedi was born in Malvan in Gujarat. He became a barrister in London and worked at the High Court in Rangoon. In 1951 he left the Congress for the new Jana Sangh. A year later he won Chittor in Rajasthan, against a man who had been chief minister. In June 1953 he argued before the court in Srinagar for the release of Syama Prasad Mookerjee. In the evening he left him “weak but cheerful”. The judge was to speak the next day, but in the night Mookerjee died. From 1962 to 1967 he sat for Mandsaur. In 1966 he was among the leaders of the protest for a ban on killing cows.",
+    "s": [
+     "w-umtrivedi",
+     "r-madhok-spm"
+    ]
+   },
+   "left": {
+    "t": "He and the communists seldom agreed. Yet in July 1955 both A. K. Gopalan and he were ready to use force for Goa. In November 1962, with the Chinese in the mountains, he doubted that the communists stood with India. Love of one’s country, he told them, does not go with “the conception of a foreign land being one’s fatherland”.",
+    "s": [
+     "p-ls-1955-07-26",
+     "p-ls-1962-11-08"
+    ]
+   },
+   "right": {
+    "t": "In the first election the Jana Sangh was beaten almost everywhere. Balraj Madhok spoke of “a debacle”. Only Mookerjee, Trivedi and one other man got into the Lok Sabha. After Mookerjee’s death Trivedi spoke there for the young party: on Goa, on the new map of India, on the law for Hindu families.",
+    "s": [
+     "r-madhok-spm",
+     "w-umtrivedi",
+     "p-ls-1955-07-26",
+     "p-ls-1955-12-20",
+     "p-ls-1956-05-03"
+    ]
+   }
+  },
+  "t-b-cunha": {
+   "name": "T. B. Cunha",
+   "role": "Goan writer and freedom fighter",
+   "life": "1891–1958",
+   "camp": "outside",
+   "bio": {
+    "t": "Tristão de Bragança Cunha was born in Chandor in Goa. In Paris he became an engineer, shared a flat with Ho Chi Minh and wrote a life of Gandhi in French. In 1928 he founded a Congress for Goa. In July 1946 the Portuguese arrested him, soon after Ram Manohar Lohia had spoken at Margao. An army court gave him eight years, and they took him to a fortress in Portugal. In 1953 he fled by way of Paris to Bombay and edited the paper Free Goa. He did not live to see Goa free. Jayaprakash Narayan helped to carry him to the fire.",
+    "s": [
+     "w-cunha",
+     "l-na-cunha61"
+    ]
+   },
+   "left": {
+    "t": "In 1961 A. S. R. Chari reviewed his collected writings for the communists’ New Age, under the title “Patriot’s life story”. Near the end, he wrote, Cunha was “very much shocked by the utter inaction of the Government of India”. The book carries a message from Nehru: among the many who suffered for Goa, Cunha’s is “a name that stands out”.",
+    "s": [
+     "l-na-cunha61"
+    ]
+   }
+  },
+  "dayanand-bandodkar": {
+   "name": "Dayanand Bandodkar",
+   "role": "First chief minister of Goa, 1963–66 and 1967–73",
+   "life": "1911–1973",
+   "camp": "outside",
+   "bio": {
+    "t": "Born in Pernem in the north of Goa, into one of the lower castes. He left school early, made his money with mines and gave much of it away. In 1963 he founded the Maharashtrawadi Gomantak Party. It wanted Goa to join Maharashtra, and it won the first election. In December 1966 he stepped down, so that the people could vote freely on that wish. They said no, and soon after elected him again. He opened schools in the villages and protected tenants. Some, even in his own party, found him too much of a ruler. He died in office.",
+    "s": [
+     "w-bandodkar",
+     "k-hans-bandodkar21",
+     "k-goan-bandodkar25"
+    ]
+   },
+   "left": {
+    "t": "S. A. Dange was glad of his victory in 1963. The wish to join Maharashtra was “quite natural and inevitable”, he wrote, and the vote was “a political vote”, not one of Hindus against Christians. The government should “stop being pig-headed”, said the headline of his article. In 1967 the voters decided otherwise.",
+    "s": [
+     "l-na-goa-dec63",
+     "w-goapoll"
+    ]
+   },
+   "right": {
+    "t": "In January 2025 the head of a small Goan party said that he had had an “allergy” to Goa’s own identity. Pramod Sawant, the BJP’s chief minister, defended him: “Bhausaheb was a towering figure who tirelessly championed Goa’s identity and development.” Bhausaheb, elder brother, is what people called him.",
+    "s": [
+     "k-dh-bandodkar25",
+     "k-hans-bandodkar21"
     ]
    }
   }

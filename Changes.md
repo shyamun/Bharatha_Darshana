@@ -10,7 +10,9 @@
 - Four new people for it: Frank Anthony, Kailash Nath Katju, Maulana Hifzur Rahman and Seth Govind Das.
 - **Punjab, 1955–1962: “A vow at the Golden Temple”.** The demand for a state of the Punjabi language, the full jails of 1960, the two fasts, and the old leader who had to clean shoes because he broke his vow. Six newspaper reports. Both sides speak on four questions: whether a right demand was in the wrong hands, whether a hungry man may force a government, whether the hand of the state was too hard, and how foes became partners. Four voices stand outside the two camps, two of them from the Akali Dal.
 - Three new people for it: Partap Singh Kairon, Sant Fateh Singh and Sardar Hukam Singh. The page of Master Tara Singh now goes on after 1947.
-- Fourteen more portraits, all free to use: 73 of 128 people have one.
+- **Goa, 1955–1963: “Fourteen years, thirty-six hours”.** The marchers without weapons on 15 August 1955, the long wait, the army’s day and a half in December 1961, and the first election in Goa. Seven newspaper reports, from Lohia’s “invasion” of 1946 to the Christmas dance of 1961. Both sides speak on four questions: unarmed marchers or soldiers, why it took fourteen years, whether December 1961 was the right moment, and who freed Goa. Nehru, the Goan T. B. Cunha, J. B. Kripalani, and Salazar with his governor stand outside the two camps.
+- Six new people for it: N. G. Goray, Nath Pai, Jagannathrao Joshi, U. M. Trivedi, T. B. Cunha and Dayanand Bandodkar. U. M. Trivedi and N. G. Goray are now linked wherever they speak in Chapter 3.
+- Fourteen more portraits, all free to use: 73 of 134 people have one.
 
 ## 0.6: Chapter 3, Nehru's India (24 December 2026)
 
