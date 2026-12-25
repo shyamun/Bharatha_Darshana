@@ -1,0 +1,434 @@
+{
+ "id": "chipko-1973",
+ "chapter": 4,
+ "n": 11,
+ "state": "uttarakhand",
+ "when": "April 1973 to 1981",
+ "start": "1973-04-24",
+ "place": "Reni, in the hills of Uttar Pradesh",
+ "touches": [
+  "uttar-pradesh",
+  "uttarakhand"
+ ],
+ "pins": [
+  {
+   "n": "Reni",
+   "lon": 79.69,
+   "lat": 30.49
+  },
+  {
+   "n": "Gopeshwar",
+   "lon": 79.33,
+   "lat": 30.41
+  }
+ ],
+ "title": "“This forest is our mother’s house”",
+ "oneLine": "Village women stand before the trees, and the men with the axes go home. The world learns a Hindi word: chipko, hold on tight.",
+ "story": [
+  {
+   "h": "Ten ash trees",
+   "d": "1970 to 1973",
+   "p": [
+    {
+     "t": "In 1970 a flood tears away villages on the Alaknanda. People in the hills begin to ask: does the water come so fast because the forests above are gone? In Gopeshwar the Gandhian Chandi Prasad Bhatt and his friends run a small workshop for farm tools. They ask the forest office for ten ash trees and get none. A maker of tennis rackets from the plains gets 300.",
+     "s": [
+      "w-chipko"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Mandal",
+   "d": "24 April 1973",
+   "p": [
+    {
+     "t": "About a hundred villagers meet the woodcutters at Mandal, with drums. They will hold the trees in their arms, they say, if anyone strikes. The men of the company leave without a tree. Later the order is taken from them.",
+     "s": [
+      "w-chipko",
+      "k-dte-chipko"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Reni",
+   "d": "26 March 1974",
+   "p": [
+    {
+     "t": "High up, near Tibet, the government has sold 2,500 trees near the village of Reni. The men have been called to town, for money that is owed to them for land. Only women are there. A girl sees the woodcutters coming. Gaura Devi, about fifty years old, goes with some 27 women and girls and stands before them. A forest guard with a gun threatens her. “Here, shoot me and cut down my maika”, she says. Maika means the house of one’s mother. They watch all night. After some days the men leave.",
+     "s": [
+      "k-trib-pathak25",
+      "w-chipko",
+      "w-gauradevi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The committee",
+   "d": "1974 to 1981",
+   "p": [
+    {
+     "t": "Chief minister H. N. Bahuguna sends experts. They find that the village is right, and forbid cutting there for ten years. The word travels from valley to valley. Sunderlal Bahuguna walks thousands of kilometres along the mountains to tell of it. In 1980 {indira-gandhi|Indira Gandhi} stops the cutting of living trees in the high hills for fifteen years.",
+     "s": [
+      "w-chipko",
+      "w-gauradevi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who has the forest now?",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In 1993 a reporter came to Reni. The village had no school, and the people were not allowed into the forest that they had saved. Gaura Devi had died poor in 1991. In 2000 the hills became a state of their own, today’s Uttarakhand. In 2021 a flood came down past Reni, and in 2025 the state honoured Gaura Devi after her death.",
+     "s": [
+      "k-dte-reni93",
+      "w-gauradevi",
+      "k-trib-raini21"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "July 1970",
+    "t": "A great flood on the Alaknanda.",
+    "s": [
+     "w-chipko"
+    ]
+   },
+   {
+    "d": "24 April 1973",
+    "t": "Villagers stop the woodcutters at Mandal.",
+    "s": [
+     "w-chipko"
+    ]
+   },
+   {
+    "d": "26 March 1974",
+    "t": "The women of Reni stand before the trees.",
+    "s": [
+     "k-trib-pathak25"
+    ]
+   },
+   {
+    "d": "1980",
+    "t": "No green tree may be cut in the high hills for fifteen years.",
+    "s": [
+     "w-chipko"
+    ]
+   },
+   {
+    "d": "1981 to 1983",
+    "t": "Sunderlal Bahuguna walks along the Himalayas.",
+    "s": [
+     "w-chipko"
+    ]
+   },
+   {
+    "d": "4 July 1991",
+    "t": "Gaura Devi dies.",
+    "s": [
+     "w-gauradevi"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Ash trees that the workshop asked for",
+    "v": "10",
+    "note": "The makers of tennis rackets got 300",
+    "s": [
+     "w-chipko"
+    ]
+   },
+   {
+    "k": "Trees sold near Reni",
+    "v": "2,500",
+    "note": "They were not cut",
+    "s": [
+     "w-chipko"
+    ]
+   },
+   {
+    "k": "Women and girls with Gaura Devi",
+    "v": "About 27",
+    "note": "Twenty women and seven girls",
+    "s": [
+     "k-trib-pathak25"
+    ]
+   },
+   {
+    "k": "Forest saved after the report",
+    "v": "1,150 sq km",
+    "note": "No cutting for ten years",
+    "s": [
+     "w-gauradevi"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A fight for bread and wood",
+  "right": "The land of the gods wakes up"
+ },
+ "speakers": {
+  "left": "Govind Singh Rawat of the CPI, head of the block of Joshimath in 1974. Later: Sarosh Ali, Vidya Bhushan Rawat and Bharat Dogra in Countercurrents, 2016 and 2022.",
+  "right": "Little from the time itself. Later: Panchjanya, the Hindi weekly close to the RSS, in 2023, and Organiser in 2006."
+ },
+ "agree": [
+  {
+   "t": "The women of Reni were brave, and they were right.",
+   "s": [
+    "l-cc-fables16",
+    "r-panch-chipko23"
+   ]
+  },
+  {
+   "t": "Contractors from outside earned, and the hills got the floods.",
+   "s": [
+    "l-cc-dogra22",
+    "r-panch-chipko23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was Chipko about?",
+   "left": {
+    "by": [
+     {
+      "n": "Vidya Bhushan Rawat",
+      "w": "2022"
+     },
+     {
+      "n": "Sarosh Ali",
+      "w": "2016"
+     }
+    ],
+    "t": "Not about nature alone, says the Left, but about rights. People wanted wood for their ploughs and grass for their cows. “The fact of the matter was a movement for ‘resource right’”, writes Vidya Bhushan Rawat. The world has made a fairy tale of it, with women who embrace trees. Sarosh Ali calls such stories fables. In 1974 the block of Joshimath was headed by a communist, Govind Singh Rawat. He had gone from village to village and warned of the woodcutters. Hardly any book names him.",
+    "s": [
+     "l-cc-helang22",
+     "l-cc-fables16",
+     "k-dte-reni93"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Panchjanya",
+      "w": "2023"
+     }
+    ],
+    "t": "It was about a holy land, says the Right. Uttarakhand is the land of gods, and its people have always known how to fight for what is theirs, writes Panchjanya. It tells of the women, who called the forest their mother’s house and said to the woodcutters: “Brothers, this forest belongs to us and to you.” The first blow of the axe should fall on their own bodies. Nobody needed a party for that. From this village a new care for forests went out into the whole world. Gaura Devi, it is told, called the forest a god.",
+    "s": [
+     "r-panch-chipko23",
+     "w-gauradevi"
+    ]
+   }
+  },
+  {
+   "q": "What did the people get from it?",
+   "left": {
+    "by": [
+     {
+      "n": "Sarosh Ali",
+      "w": "2016"
+     },
+     {
+      "n": "Vidya Bhushan Rawat",
+      "w": "2022"
+     }
+    ],
+    "t": "A law that shut them out, says the Left. The state stopped the contractors, and then it also stopped the villagers. “People lost their ‘traditional’ and ‘natural’ rights over the forest”, writes Vidya Bhushan Rawat. Herders could no longer drive their animals to the high meadows, writes Sarosh Ali, and children went hungry. For Gaura Devi there was a prize, but no help when she was ill. So forests need protection together with those who live from them, and not against them.",
+    "s": [
+     "l-cc-helang22",
+     "l-cc-fables16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Panchjanya",
+      "w": "2023"
+     }
+    ],
+    "t": "Living forests and a great name, says the Right. The woods of Reni are still green, writes Panchjanya, and the valleys behind them were saved. The movement brought forth leaders whom the world honours: Gaura Devi, Chandi Prasad Bhatt, Sunderlal Bahuguna. But the work is not done. Trees go on falling, and great dams are a danger to the hills. Organiser asked in 2006 why the prizes went to one man, and what became of the woman “who had actually initiated the movement”.",
+    "s": [
+     "r-panch-chipko23",
+     "r-org-tehri06"
+    ]
+   }
+  },
+  {
+   "q": "Dams and roads: progress for the hills?",
+   "left": {
+    "by": [
+     {
+      "n": "Vidya Bhushan Rawat",
+      "w": "2022"
+     },
+     {
+      "n": "Bharat Dogra",
+      "w": "2022"
+     }
+    ],
+    "t": "Not as long as others decide, says the Left. In July 2022 guards of a dam company stopped women in Helang, near Joshimath, who were carrying grass home. The police kept them for six hours and made them pay 250 rupees each. For Vidya Bhushan Rawat this was the old quarrel again: outsiders take the land, and those who live on it are punished. Bharat Dogra recalls that Chipko was also about the pay of forest workers and about Dalits. Only together did they stop the contractors.",
+    "s": [
+     "l-cc-helang22",
+     "l-cc-dogra22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2006"
+     },
+     {
+      "n": "The VHP",
+      "w": "1996"
+     }
+    ],
+    "t": "Here the Right is divided. The great dam at Tehri grew under many governments, and Organiser defended it in 2006. Experts had looked at the danger of earthquakes, and Delhi would get light. But in the years before, the RSS and the VHP had campaigned against the same dam, often beside Sunderlal Bahuguna. The scholar Mukul Sharma has described how the water of the Ganga became a matter of faith there. Panchjanya too warns of great dams.",
+    "s": [
+     "r-org-tehri06",
+     "s-sem-sharma02",
+     "r-panch-chipko23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Vidya Bhushan Rawat",
+    "role": "Writer, in Countercurrents",
+    "when": "2 August 2022",
+    "text": "The fact of the matter was a movement for ‘resource right’.",
+    "s": [
+     "l-cc-helang22"
+    ]
+   },
+   {
+    "who": "Bharat Dogra",
+    "role": "Writer, in Countercurrents",
+    "when": "27 December 2022",
+    "text": "Village women suddenly found themselves in Tehri jail.",
+    "s": [
+     "l-cc-dogra22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Panchjanya",
+    "role": "Hindi weekly close to the RSS",
+    "when": "26 March 2023",
+    "text": "Brothers, this forest belongs to us and to you. (The women of Reni, in Hindi.)",
+    "s": [
+     "r-panch-chipko23"
+    ]
+   },
+   {
+    "who": "Organiser",
+    "role": "Weekly close to the RSS",
+    "when": "13 August 2006",
+    "text": "Who had actually initiated the movement?",
+    "s": [
+     "r-org-tehri06"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If it was a struggle for rights, why did your parties leave it to Gandhians?",
+    "a": "Not all did. Govind Singh Rawat was a man of the CPI, and Bharat Dogra writes that communists helped to rouse the villages. But the party in Delhi thought of factories, and its best strength was in towns and plains. As a cause of the whole party it never took up Chipko. The Left discovered it later, when it was famous, and complains since then that others tell the story.",
+    "s": [
+     "k-dte-reni93",
+     "l-cc-dogra22",
+     "l-cc-fables16"
+    ]
+   },
+   {
+    "q": "Would there be a forest at Reni today if everyone had been allowed to cut?",
+    "a": "Perhaps not. The ban of 1980 is blamed by the Left for many ills, but trees did come back in many valleys. The villagers answer that they never wanted to clear the forest. They wanted dry wood, herbs and grass, as their grandmothers did. In 1993 somebody had a contract for 84 dry trees near Reni, while the women were not allowed to pick herbs. It is this that they call unjust.",
+    "s": [
+     "k-dte-reni93",
+     "k-dte-chipko",
+     "w-chipko"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Your parties have governed Uttarakhand for many years. Why are the women of Helang in the story of the Left and not in yours?",
+    "a": "In 2022 the BJP governed in Dehradun and in Delhi. After a call to march to Helang officials visited the family and spoke of protecting forests. Panchjanya tells of Reni in 1974 and of its brave women, and it warns in general of dams. But we found nothing in it about the women who had to pay for a bundle of grass. Heroes are easier to praise when the government of the time was another’s.",
+    "s": [
+     "l-cc-helang22",
+     "r-panch-chipko23"
+    ]
+   },
+   {
+    "q": "Is the forest holy only when no dam is planned?",
+    "a": "The Right has given both answers. The VHP campaigned against the dam at Tehri, for the purity of the Ganga. For Organiser the same dam was clean power for Delhi once it was built. Critics like Mukul Sharma say that faith was used against the dam as long as it brought followers. Sunderlal Bahuguna himself fasted against it until he was an old man.",
+    "s": [
+     "s-sem-sharma02",
+     "r-org-tehri06"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Chandi Prasad Bhatt, Gandhian from Gopeshwar",
+   "t": "“No woman ever had to hug a tree to protect it”, he said later. The threat was enough.",
+   "s": [
+    "k-dte-chipko"
+   ]
+  },
+  {
+   "who": "Sunderlal Bahuguna, Gandhian from Tehri",
+   "t": "“Development is the major cause of ecological destruction.” For him people had to learn to need less.",
+   "s": [
+    "k-dte-chipko"
+   ]
+  },
+  {
+   "who": "Gayatri Devi, from the village of Doongri-Paintoli",
+   "t": "“Earlier, we could fight the contractors, but now the sarkar and the Van Nigam are the biggest contractors.” The Van Nigam is the forest company of the state.",
+   "s": [
+    "k-dte-chipko"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "On which day did the women of Reni stand up?",
+   "t": "The historian Shekhar Pathak and Panchjanya say 26 March 1974, others 25 March.",
+   "s": [
+    "k-trib-pathak25",
+    "r-panch-chipko23",
+    "w-gauradevi"
+   ]
+  },
+  {
+   "q": "Did they really hug the trees?",
+   "t": "Gaura Devi’s women blocked the way and spoke. Some tell that they held the trunks, Bhatt says that it was never needed.",
+   "s": [
+    "k-trib-pathak25",
+    "k-dte-chipko",
+    "l-cc-fables16"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi"
+ ]
+}
