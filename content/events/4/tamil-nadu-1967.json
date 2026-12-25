@@ -1,0 +1,463 @@
+{
+ "id": "tamil-nadu-1967",
+ "chapter": 4,
+ "n": 1,
+ "state": "tamil-nadu",
+ "when": "March 1967 to February 1969",
+ "start": "1967-03-06",
+ "place": "Madras",
+ "touches": [
+  "tamil-nadu",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  },
+  {
+   "n": "Kilvenmani",
+   "lon": 79.75,
+   "lat": 10.68
+  },
+  {
+   "n": "Virudhunagar",
+   "lon": 77.96,
+   "lat": 9.58
+  }
+ ],
+ "title": "Madras becomes Tamil Nadu",
+ "oneLine": "A writer of plays sends the Congress home and gives his state its own name. He governs for less than two years. The Congress has never come back to power there.",
+ "care": "This page touches the burning of labourers’ families at Kilvenmani on 25 December 1968. We do not name the dead.",
+ "story": [
+  {
+   "h": "A student beats the king-maker",
+   "d": "February and March 1967",
+   "p": [
+    {
+     "t": "The anger over {#4-hindi-1965|Hindi} is two years old. {c-n-annadurai|C. N. Annadurai}, whom everybody calls Anna, elder brother, brings the enemies of the Congress together. Even {c-rajagopalachari|C. Rajagopalachari} is with him, and so are the CPI(M) and the Muslim League. His DMK wins 137 of 234 seats. {k-kamaraj|K. Kamaraj}, who helped to choose two Prime Ministers, loses at home to a student leader.",
+     "s": [
+      "w-madras67b",
+      "w-hindi-tn"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rice, weddings and two languages",
+   "d": "1967 to 1968",
+   "p": [
+    {
+     "t": "On 6 March 1967 Anna takes his oath. He had promised three measures of rice for a rupee. He can give one, and not for long. But a wedding without a priest is now a wedding before the law. That is what {e-v-ramasamy|Periyar}, his old teacher, had fought for. In the schools of the state there will be Tamil and English, and no Hindi. The old dream of a Dravidian country of its own he had given up after the war with China.",
+     "s": [
+      "w-madras67b",
+      "w-anna"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What is in a name?",
+   "d": "July 1967 to January 1969",
+   "p": [
+    {
+     "t": "A man had fasted to death in 1956 for the name Tamil Nadu. In July 1967 the assembly votes for it without one voice against. On 22 November 1968 the Lok Sabha agrees too. “A new history begins with a new name”, says home minister {yashwantrao-chavan|Y. B. Chavan}. On 14 January 1969 Madras State is Tamil Nadu.",
+     "s": [
+      "p-ls-1968-11-21n",
+      "p-ls-1968-11-22n",
+      "w-anna"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hut in Kilvenmani",
+   "d": "25 December 1968",
+   "p": [
+    {
+     "t": "Three weeks before the new name, the state shows an old face. In the rice land of Tanjore labourers strike for a little more paddy. Landowners’ men burn a hut, and 44 people die in it. Anna sends two ministers and promises to act. A commission sets a wage for the whole district, and a law follows. {#4-new-seeds-1968|No one is punished} in the end.",
+     "s": [
+      "w-kilvenmani",
+      "l-gr-thanjavur"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two parties, one root",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Anna dies of cancer on 3 February 1969. He is 59. The crowd at his funeral is so great that it gets into the Guinness Book of Records. M. Karunanidhi comes after him. In 1972 the film star M. G. Ramachandran leaves the DMK and founds a party with Anna’s name in it. For more than half a century the two take turns. In May 2026 a new party wins the most seats. It was founded by a film star again.",
+     "s": [
+      "w-anna",
+      "w-aiadmk",
+      "w-tn26"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "6 March 1967",
+    "t": "C. N. Annadurai becomes chief minister of Madras.",
+    "s": [
+     "w-madras67b"
+    ]
+   },
+   {
+    "d": "July 1967",
+    "t": "The assembly votes for the name Tamil Nadu.",
+    "s": [
+     "p-ls-1968-11-21n"
+    ]
+   },
+   {
+    "d": "January 1968",
+    "t": "Madras holds a World Tamil Conference.",
+    "s": [
+     "w-anna"
+    ]
+   },
+   {
+    "d": "22 November 1968",
+    "t": "The Lok Sabha passes the law on the new name.",
+    "s": [
+     "p-ls-1968-11-22n"
+    ]
+   },
+   {
+    "d": "25 December 1968",
+    "t": "Kilvenmani: 44 people are burned to death.",
+    "s": [
+     "w-kilvenmani"
+    ]
+   },
+   {
+    "d": "14 January 1969",
+    "t": "Madras State becomes Tamil Nadu.",
+    "s": [
+     "w-anna"
+    ]
+   },
+   {
+    "d": "3 February 1969",
+    "t": "C. N. Annadurai dies.",
+    "s": [
+     "w-anna"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the DMK and of the Congress",
+    "v": "137 and 51",
+    "note": "Of 234, in 1967",
+    "s": [
+     "w-madras67b"
+    ]
+   },
+   {
+    "k": "Votes of the DMK and of the Congress",
+    "v": "40.7 and 41.1 per cent",
+    "note": "The loser had a few more votes",
+    "s": [
+     "w-madras67b"
+    ]
+   },
+   {
+    "k": "Rice for one rupee",
+    "v": "3 measures",
+    "note": "Promised. One was given, for a time",
+    "s": [
+     "w-madras67b",
+     "w-anna"
+    ]
+   },
+   {
+    "k": "A day’s pay in the harvest of Tanjore",
+    "v": "6 litres of paddy",
+    "note": "What the red union asked for",
+    "s": [
+     "l-gr-thanjavur"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "One master went, the landlord stayed",
+  "right": "A door that Rajaji opened"
+ },
+ "speakers": {
+  "left": "Hiren Mukerjee of the CPI and Nambiar of the CPI(M), both in the Lok Sabha. Later: Sitaram Yechury, G. Ramakrishnan and U. Vasuki of the CPI(M).",
+  "right": "C. Rajagopalachari of the Swatantra Party and Jagannathrao Joshi of the Jana Sangh. Later: Balbir Punj of the BJP and two writers in Organiser."
+ },
+ "agree": [
+  {
+   "t": "The name was right. Hiren Mukerjee of the CPI and Jagannathrao Joshi of the Jana Sangh both spoke for it, and both wanted Indian names for other states as well.",
+   "s": [
+    "p-ls-1968-11-22n"
+   ]
+  },
+  {
+   "t": "The Congress had been too sure of itself. The Swatantra Party and the CPI(M) stood in one front to end its rule in Madras.",
+   "s": [
+    "w-madras67b"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was won in 1967?",
+   "left": {
+    "by": [
+     {
+      "n": "U. Vasuki",
+      "w": "2026"
+     },
+     {
+      "n": "G. Ramakrishnan",
+      "w": "2019"
+     }
+    ],
+    "t": "The Congress was beaten, and that was good, says the Left. The CPI(M) helped and won 11 seats. But those who won were “regional bourgeois parties”, as U. Vasuki calls them. Before the election the DMK had cried out when police shot at labourers. Once in power, writes G. Ramakrishnan, its leaders “showed no signs of intervening to settle the wage dispute”. They set up a special police for the fields instead. A delegate from the state told his party in December 1968 that this government was “failing to face up to” the crisis.",
+    "s": [
+     "l-vasuki26",
+     "l-gr-thanjavur",
+     "l-cpim-8cong"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "c-rajagopalachari",
+      "w": "1964"
+     },
+     {
+      "n": "Balbir Punj",
+      "w": "2007"
+     },
+     {
+      "n": "K. Kumaraswamy",
+      "w": "2017"
+     }
+    ],
+    "t": "The end of the Congress, says the Right too, and it claims a part in it. “The DMK and Muslim League are my children”, C. Rajagopalachari had said in 1964. He would “nurse them to strength and stature”. Balbir Punj of the BJP agrees: the DMK “did not succeed in gaining power till Rajaji came on the scene”. But the children were strange ones. In Organiser K. Kumaraswamy remembers their slogans as “anti-Hindu, anti-Sanskrit, anti-North, anti-Brahmin and anti-God”. For the RSS the state “had been a hard nut to crack”, its chief said in 1979.",
+    "s": [
+     "w-madras67b",
+     "r-org-punj07",
+     "r-org-suruji17"
+    ]
+   }
+  },
+  {
+   "q": "Why does a state need a name of its own?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1968"
+     },
+     {
+      "n": "Nambiar",
+      "w": "1968"
+     }
+    ],
+    "t": "Because the people gave it that name long ago, said the Left. Tamil was a living language when most others were not yet born, said Hiren Mukerjee, and the south was the older part of India. “I can claim on behalf of my party also that we had associated ourselves with this demand”. It would help to bring the peoples of India together “in a true sense”. Nambiar of the CPI(M) came from Tiruchirapalli. He used the day for a word to the north: “None from Tamilnad is against Hindi.” They only did not want it “to be imposed on us against our wish”.",
+    "s": [
+     "p-ls-1968-11-22n"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1968"
+     }
+    ],
+    "t": "Because names left by the British should go, said the Right. It was a step in the right direction, said Jagannathrao Joshi of the Jana Sangh in Hindi. “What is in a name? But I would like to submit that there is much in a name.” Mysore should be called Karnataka next. But he drew another line from it than the DMK. It hurt him that the country itself, described in the old books as Bharat, was called India. “Bharat is Bharat for all time to come”, he said. The parts may have their names, as long as nobody forgets the whole.",
+    "s": [
+     "p-ls-1968-11-22n"
+    ]
+   }
+  },
+  {
+   "q": "Did those at the bottom rise with the new rulers?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "1998"
+     },
+     {
+      "n": "G. Ramakrishnan",
+      "w": "2019"
+     }
+    ],
+    "t": "Not far enough, says the Left. “Periyar did succeed in creating a great feeling against caste oppression”, said Sitaram Yechury. But his movement fought ideas and customs, and not the owners of the land. So it “could not reach its logical culmination”. G. Ramakrishnan is harder. In Tanjore some landlords were with the Congress and others with the Dravidian movement, he writes, but “they were united in suppressing the movements of farm servants and tenant cultivators”. The Dalit labourer got his six litres of paddy from his own union, and only after Kilvenmani by law.",
+    "s": [
+     "l-yechury-caste98",
+     "l-gr-thanjavur"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Balbir Punj",
+      "w": "2007"
+     },
+     {
+      "n": "Srijan Sharma",
+      "w": "2025"
+     }
+    ],
+    "t": "Some rose, and others were pushed out, says the Right. Periyar “rallied the OBCs in his state” by telling them that the upper castes held all the posts, writes Balbir Punj. He calls it “Brahmin bashing”. The fight against untouchability, he adds, had been started by people of the upper castes themselves. And what is left of it? “Rationalism, Social Justice and Self-Respect” are “losing their core essence”, writes Srijan Sharma in Organiser. He sees a party that is “shifting towards dynastic politics”, with one family at the top and its hand on the temples.",
+    "s": [
+     "r-org-punj07",
+     "r-org-dmk25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "CPI, in the Lok Sabha",
+    "when": "22 November 1968",
+    "text": "I personally welcome the idea that all our Indian States should have Indian names",
+    "s": [
+     "p-ls-1968-11-22n"
+    ]
+   },
+   {
+    "who": "Nambiar",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "22 November 1968",
+    "text": "The only thing is: we do not want it to be imposed on us against our wish.",
+    "s": [
+     "p-ls-1968-11-22n"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "jagannathrao-joshi",
+    "who": "Jagannathrao Joshi",
+    "role": "Jana Sangh, in the Lok Sabha",
+    "when": "22 November 1968",
+    "text": "Bharat is Bharat for all time to come.",
+    "s": [
+     "p-ls-1968-11-22n"
+    ]
+   },
+   {
+    "who": "Balbir Punj",
+    "role": "BJP, in Organiser",
+    "when": "27 May 2007",
+    "text": "It swept the Congress out of power and installed Annadurai as the Chief Minister of Tamil Nadu.",
+    "s": [
+     "r-org-punj07"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "You helped the DMK to power. Do you share the blame for Kilvenmani?",
+    "a": "The CPI(M) says no. It led the strike, and the dead were its own people. The government had sent police into the fields, and the police stood by the landowners. But the party had known in 1967 whom it helped. Its own leader {p-ramamurti|P. Ramamurti} had once said that talk of the Dravidian people served “to cover the exploitation of the people” by the rich of the South. It has stood with one or the other of the two big parties in most elections since.",
+    "s": [
+     "l-gr-thanjavur",
+     "w-kilvenmani",
+     "k-hardgrave"
+    ]
+   },
+   {
+    "q": "Did class explain Tamil Nadu badly?",
+    "a": "In part. Communists were strong in the state in 1952. Then most of the young, the workers too, went to the DMK. It spoke of language, honour and caste, in films and in fine Tamil. The Left spoke of wages. U. Vasuki grants today that Dravidian ideas played “a key role” in the growth of the state. In 2026 her party won two seats, and in 1967 it had won eleven.",
+    "s": [
+     "l-vasuki26",
+     "w-madras67b",
+     "w-tn26",
+     "w-ramamurti"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Rajaji nursed the DMK. Why complain about the child?",
+    "a": "It is an old joke in Madras. {c-rajagopalachari|Rajaji}’s {#3-madras-schools-1953|school plan of 1953} had given the DMK its first great cause. In 1967 he gave it respectable friends. He was a Brahmin and a man of prayer, and he hated the state-run economy more than he feared the unbelievers. Four years later the DMK allowed the sale of alcohol again. At 92 he went to its chief minister and begged him not to. It did not help.",
+    "s": [
+     "w-madras67b",
+     "r-org-prohib24",
+     "r-org-punj07"
+    ]
+   },
+   {
+    "q": "You call it “anti-Hindu”. Who was shut out of the temples?",
+    "a": "Dalits were, and many others with them. Only in 1947 did the law open the temples of the Madras Presidency to all Hindus. That gave Periyar his crowds. Anna was milder than his teacher. “Only one race, only one God” was his motto, taken from an old Tamil hymn to Shiva. Organiser itself quotes him: he would break no coconut for Ganesha, but no idol of Ganesha either.",
+    "s": [
+     "w-anna",
+     "r-org-dmk25",
+     "w-periyar",
+     "w-templeentry"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "C. N. Annadurai, as Murasoli Maran of the DMK quoted him in the Lok Sabha",
+   "t": "“What have you gained by renaming Parliament as Lok Sabha?” It was his answer to people who asked what a new name would bring.",
+   "s": [
+    "p-ls-1968-11-21n"
+   ]
+  },
+  {
+   "who": "R. S. Arumugam of the Congress, 13 March 1969",
+   "t": "“Everybody was shocked to know about the Kilvenmani incident”, he told the House. The police had known of the danger, and their station was not far away. The government of the state was alone responsible.",
+   "s": [
+    "p-ls-1969-03-13b"
+   ]
+  },
+  {
+   "who": "Y. B. Chavan, home minister, 22 November 1968",
+   "t": "He thanked “all sides of the House” for their “very whole-hearted support”.",
+   "s": [
+    "p-ls-1968-11-22n"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the voters turn away from the Congress?",
+   "t": "Hardly. It had about 63 lakh votes in 1967, and the DMK had 62 lakh. The difference was that all others stood together.",
+   "s": [
+    "w-madras67b"
+   ]
+  },
+  {
+   "q": "Did Anna give up the separate country from the heart?",
+   "t": "In 1963 a change of the Constitution forbade parties to ask for it. He said later that they “had to give up the ideal”. His followers call it wisdom. His critics call it fear of the law.",
+   "s": [
+    "w-anna"
+   ]
+  }
+ ],
+ "people": [
+  "c-n-annadurai",
+  "c-rajagopalachari",
+  "k-kamaraj",
+  "e-v-ramasamy",
+  "yashwantrao-chavan",
+  "hiren-mukerjee",
+  "jagannathrao-joshi",
+  "sitaram-yechury",
+  "p-ramamurti"
+ ]
+}
