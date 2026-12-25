@@ -19,12 +19,12 @@
 - **Chapter 1, Quit India to Partition (1942–1947)**: twelve events at the Centre and seven stories from the states.
 - **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and ten stories from the states.
 - **Chapter 3, Nehru’s India (1950–1964)**: thirteen events at the Centre and eleven stories from the states.
-- **Chapter 4, From Shastri to Indira (1964–1975)**: still being written. The chapter page, the facts for every state and the first eleven stories (Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967, Naxalbari 1967, the banks and the split of the Congress 1969, “Garibi hatao” 1971, the war for Bangladesh 1971, the princes 1971, Simla 1972) are ready.
-- **210 newspaper reports of the time**, word for word and with a link to each printed page. They come from 201 issues of four papers: The Bombay Chronicle, The Economic Weekly, The Modern Review and TIME.
+- **Chapter 4, From Shastri to Indira (1964–1975)**: still being written. The chapter page, the facts for every state and the first twelve stories (Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967, Naxalbari 1967, the banks and the split of the Congress 1969, “Garibi hatao” 1971, the war for Bangladesh 1971, the princes 1971, Simla 1972, the judges of 1973) are ready.
+- **211 newspaper reports of the time**, word for word and with a link to each printed page. They come from 202 issues of four papers: The Bombay Chronicle, The Economic Weekly, The Modern Review and TIME.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **163 people**, each with one life story and then how each side sees that person.
-- **1,800 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- **166 people**, each with one life story and then how each side sees that person.
+- **1,850 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
 - The other eight chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
