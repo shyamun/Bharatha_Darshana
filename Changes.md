@@ -28,6 +28,7 @@
 - **Bastar 1966.** The king whom the forest called a god, the levy on the rice and the shots in the palace.
 - **Haryana 1967.** Aya Ram, Gaya Ram: a state one year old and 44 of 81 lawmakers who change sides.
 - **Kerala 1967 to 1970.** Seven parties, the new district of Malappuram and the land law.
+- **Gujarat twice.** The riots of Ahmedabad in 1969, and the students’ movement Nav Nirman of 1974.
 - 43 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-eight new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 

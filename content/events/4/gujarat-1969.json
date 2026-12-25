@@ -1,0 +1,458 @@
+{
+ "id": "gujarat-1969",
+ "chapter": 4,
+ "n": 9,
+ "state": "gujarat",
+ "when": "18 to 26 September 1969",
+ "start": "1969-09-18",
+ "place": "Ahmedabad",
+ "touches": [
+  "gujarat",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Ahmedabad",
+   "lon": 72.58,
+   "lat": 23.02
+  },
+  {
+   "n": "Baroda",
+   "lon": 73.18,
+   "lat": 22.31
+  }
+ ],
+ "title": "Ahmedabad burns, in Gandhi’s year",
+ "oneLine": "Two weeks before Gandhi’s hundredth birthday neighbours kill neighbours in the city where he had his ashram.",
+ "care": "This story tells of a great killing. It names no victims and does not describe the acts. How many died is not known for certain. A judge examined it for the state.",
+ "story": [
+  {
+   "h": "A city of mills",
+   "d": "1968 and 1969",
+   "p": [
+    {
+     "t": "{mahatma-gandhi|Gandhi} had lived in Ahmedabad and settled quarrels between mill owners and workers. Now many mills close. Hindus and Muslims look for the same work. Speeches grow sharper. In March a policeman pushes a handcart, a Quran falls to the ground, and Muslims protest. In September a Ramayana is treated without respect, and Hindus fast and march. Fuel had been gathered, a judge says later, that “required only a match”.",
+     "s": [
+      "w-guj69",
+      "s-caravan-guj69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The match",
+   "d": "18 September 1969",
+   "p": [
+    {
+     "t": "In the evening the cows of the Jagannath temple come home. At the same time thousands of Muslims are on their way to a feast at a tomb near by. People are pushed, they quarrel, stones hit the temple. Some Muslims say publicly next day that they are sorry. But in the city the story runs that the temple is destroyed.",
+     "s": [
+      "s-caravan-guj69",
+      "w-guj69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five days",
+   "d": "19 to 23 September 1969",
+   "p": [
+    {
+     "t": "Crowds go through the streets with fire and knives. They kill above all Muslims, at home and on the road. The state orders people to stay at home, but gives out many passes. The army comes after two days. When the order is lifted for three hours, the killing begins again.",
+     "s": [
+      "s-caravan-guj69",
+      "w-guj69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The dead",
+   "d": "Late September 1969",
+   "p": [
+    {
+     "t": "The official count is 660 dead, at least 430 of them Muslims. Others speak of 1,000 to 2,000. More than 48,000 people have lost what they owned. On 2 October the world celebrates Gandhi. An American magazine calls it a sad centennial.",
+     "s": [
+      "w-guj69",
+      "s-caravan-guj69",
+      "k-time-oct69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the judge found",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Justice Jaganmohan Reddy asked how it could happen. He found that the quarrel at the temple had not been planned. He found that the police had failed, and that some leaders of the Jana Sangh and the RSS had taken part. That these bodies as a whole had planned it was not proved for him. Many Muslims moved to streets of their own. Whoever tells of the riots of 2002 in this city has to begin here.",
+     "s": [
+      "s-caravan-guj69",
+      "l-cpim-rssbook15"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "December 1968",
+    "t": "The RSS holds a great rally in Ahmedabad. M. S. Golwalkar speaks of a Hindu nation.",
+    "s": [
+     "s-caravan-guj69"
+    ]
+   },
+   {
+    "d": "18 September 1969",
+    "t": "A quarrel near the Jagannath temple.",
+    "s": [
+     "s-caravan-guj69"
+    ]
+   },
+   {
+    "d": "19 September 1969",
+    "t": "People must stay at home in the old city.",
+    "s": [
+     "s-caravan-guj69"
+    ]
+   },
+   {
+    "d": "21 September 1969",
+    "t": "The army takes over.",
+    "s": [
+     "s-caravan-guj69"
+    ]
+   },
+   {
+    "d": "2 October 1969",
+    "t": "Gandhi’s hundredth birthday.",
+    "s": [
+     "k-time-oct69"
+    ]
+   },
+   {
+    "d": "4, 5 and 8 December 1969",
+    "t": "Parliament speaks about it for three days.",
+    "s": [
+     "p-ls-1969-12-04c",
+     "p-ls-1969-12-05c",
+     "p-ls-1969-12-08c"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead, by the official count",
+    "v": "660",
+    "note": "Other estimates say 1,000 to 2,000",
+    "s": [
+     "w-guj69",
+     "s-caravan-guj69"
+    ]
+   },
+   {
+    "k": "Muslims among them",
+    "v": "At least 430",
+    "note": "By the count of the commission",
+    "s": [
+     "s-caravan-guj69"
+    ]
+   },
+   {
+    "k": "People who lost their property",
+    "v": "48,000",
+    "note": "By the official count",
+    "s": [
+     "w-guj69"
+    ]
+   },
+   {
+    "k": "Attacks and clashes in Gujarat in 1969",
+    "v": "578",
+    "note": "As counted for the state in that one year",
+    "s": [
+     "r-opi-guj22"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Who had sharpened the knives",
+  "right": "Everybody points at us"
+ },
+ "speakers": {
+  "left": "P. Ramamurti of the CPI(M) and Hiren Mukerjee of the CPI in Parliament in December 1969. Later: a book of the CPI(M) on the RSS, 2015.",
+  "right": "Jagannathrao Joshi and Balraj Madhok of the Jana Sangh in Parliament in December 1969. Later: Siddharth Chhaya, a writer from Gujarat, in OpIndia in 2022."
+ },
+ "agree": [
+  {
+   "t": "The state protected its people badly. Nobody defended the first five days.",
+   "s": [
+    "p-ls-1969-12-04c",
+    "p-ls-1969-12-05c",
+    "r-opi-guj22"
+   ]
+  },
+  {
+   "t": "The quarrel at the temple alone does not explain the killing. The hatred was older.",
+   "s": [
+    "p-ls-1969-12-04c",
+    "s-caravan-guj69"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who lit the fire?",
+   "left": {
+    "by": [
+     {
+      "p": "p-ramamurti",
+      "w": "1969"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1969"
+     },
+     {
+      "n": "The CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "Those who had preached hatred, said the Left. P. Ramamurti read to the House from the writings of {m-s-golwalkar|M. S. Golwalkar} and asked the Jana Sangh to come forward and disown them, if it dared. Hiren Mukerjee quoted a paper on a speech that {balraj-madhok|Balraj Madhok} had given in Ahmedabad shortly before. He suspected “something more behind the game”. In 2015 the CPI(M) pointed to the judge, who had found “the active participation in the riots of some RSS and Jana Sangh leaders”.",
+    "s": [
+     "p-ls-1969-12-04c",
+     "p-ls-1969-12-05c",
+     "l-cpim-rssbook15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1969"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1969"
+     }
+    ],
+    "t": "Not us, said the Right. Jagannathrao Joshi said in Hindi that his party had been dragged into it. When there is tension, it comes from both sides. In Ranchi people had blamed the RSS as well, he recalled. “On enquiry it was found that it had absolutely no hand in it.” So one should wait for the judge. Balraj Madhok said that his speech had been recorded on tape, and he offered to bring the tape to the House. Could the House forget, he asked, how the division of the country had come about?",
+    "s": [
+     "p-ls-1969-12-04c",
+     "p-ls-1969-12-05c"
+    ]
+   }
+  },
+  {
+   "q": "Did the state look away?",
+   "left": {
+    "by": [
+     {
+      "p": "p-ramamurti",
+      "w": "1969"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1969"
+     }
+    ],
+    "t": "It did, said the Left. The police stood by. “For five long days the Chief Minister never came out of his bungalow”, said P. Ramamurti. When there was trouble in West Bengal, where his party governed with others, ministers had gone to the spot at once. Of the judge he expected nothing: “It is just an eye-wash.” Hiren Mukerjee called the government of Gujarat “morally impeached”. Delhi itself should find out the truth, and see that Muslim workers got their jobs back.",
+    "s": [
+     "p-ls-1969-12-04c",
+     "p-ls-1969-12-05c"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1969"
+     },
+     {
+      "n": "Siddharth Chhaya",
+      "w": "2022"
+     }
+    ],
+    "t": "It was a government of the Congress, says the Right, and people like to forget that. Jagannathrao Joshi asked why the secret service always fails. But a riot should not be used to bring down a chief minister, he said, and not to win votes. Siddharth Chhaya wrote in 2022 that almost every district had riots in those ten years. He leaves the question open whether the chief ministers “failed to control the riots or they allowed riots to happen”. What the judges advised was ignored, he says.",
+    "s": [
+     "p-ls-1969-12-04c",
+     "r-opi-guj22"
+    ]
+   }
+  },
+  {
+   "q": "What does the country want from its Muslims?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1969"
+     },
+     {
+      "p": "p-ramamurti",
+      "w": "1969"
+     }
+    ],
+    "t": "Nothing more than from everybody else, said the Left. “The Muslim in India is part of the Indian earth”, said Hiren Mukerjee. They belong to this country in life and in death. Whoever asks them every day for proof of their loyalty makes strangers of them. He believed that a secret paper told the police to take no Muslims. The home minister denied it. P. Ramamurti trusted that in the end people would live together, and that those who preach against it would be forgotten.",
+    "s": [
+     "p-ls-1969-12-05c",
+     "p-ls-1969-12-04c"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "m-s-golwalkar",
+      "w": "1968"
+     },
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1969"
+     }
+    ],
+    "t": "Loyalty and the same law, said the Right. At the rally in Ahmedabad M. S. Golwalkar said that he bore no hatred against Muslims. But they should be loyal to the country, and he spoke of a Hindu nation. Minorities had special rights, he said, and Hindus had none. Jagannathrao Joshi put it like this: “Irrespective of cast, colour, creed or sex, everybody should have equal rights.” So there should also be one law of marriage for all. In this land there are many paths and one God, he said in Hindi.",
+    "s": [
+     "s-caravan-guj69",
+     "p-ls-1969-12-04c"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "p-ramamurti",
+    "who": "P. Ramamurti",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "4 December 1969",
+    "text": "For five long days the Chief Minister never came out of his bungalow.",
+    "s": [
+     "p-ls-1969-12-04c"
+    ]
+   },
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "CPI, in the Lok Sabha",
+    "when": "5 December 1969",
+    "text": "The Muslim in India is part of the Indian earth.",
+    "s": [
+     "p-ls-1969-12-05c"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "jagannathrao-joshi",
+    "who": "Jagannathrao Joshi",
+    "role": "Jana Sangh, in the Lok Sabha",
+    "when": "4 December 1969",
+    "text": "Irrespective of cast, colour, creed or sex, everybody should have equal rights.",
+    "s": [
+     "p-ls-1969-12-04c"
+    ]
+   },
+   {
+    "p": "balraj-madhok",
+    "who": "Balraj Madhok",
+    "role": "Jana Sangh, in the Lok Sabha",
+    "when": "8 December 1969",
+    "text": "I speak for the people of the whole country.",
+    "s": [
+     "p-ls-1969-12-08c"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "You say that the RSS planned it. The judge did not find that. Why do you repeat it?",
+    "a": "A good part of the Left says less than that today. The book of the CPI(M) quotes the judge: some leaders took part. That is much, for lists of voters are said to have shown the crowds the way to Muslim houses. But the judge also held that what single men did does not prove a plan of the whole body. Whoever leaves out this second half does not tell all of it. Researchers like Ghanshyam Shah have stayed with the harder judgement.",
+    "s": [
+     "l-cpim-rssbook15",
+     "s-caravan-guj69"
+    ]
+   },
+   {
+    "q": "Workers killed workers. Where was the class that you count on?",
+    "a": "This hurt the Left more than anything. In the mills Hindus and Muslims had stood at the same machines. Some 17,000 of them had lost their work in the years before. P. Ramamurti and Hiren Mukerjee spoke about hatred, about police and ministers. They said little about why the poor of the city were among the crowds. The trade union in Ahmedabad was Gandhi’s and not theirs. It could not stop it either.",
+    "s": [
+     "p-ls-1969-12-04c",
+     "p-ls-1969-12-05c",
+     "w-guj69"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If both sides were guilty, why were the dead mostly Muslims?",
+    "a": "Because in this city they were few and the crowds were many. That tension comes from two sides may explain how a quarrel begins. It does not explain five days. The commission counted at least 430 Muslims among 660 dead, and of the property that was destroyed more than three quarters belonged to Muslims. Jagannathrao Joshi did not give these figures to the House. He asked it to wait for the judge.",
+    "s": [
+     "s-caravan-guj69",
+     "p-ls-1969-12-04c"
+    ]
+   },
+   {
+    "q": "Your side blames the Congress for 1969. Would the same measure do for 2002?",
+    "a": "It should. Siddharth Chhaya asks whether chief ministers failed or whether they allowed it. That is a fair question for every government, whatever its party. In 1969 the Congress ruled in Gujarat, in 2002 the BJP. The Right answers that courts and commissions have cleared {narendra-modi|Narendra Modi}. The judge of 1969 also found no plan of the whole body, and yet the dead remain. These pages come to 2002 in a later chapter.",
+    "s": [
+     "r-opi-guj22",
+     "s-caravan-guj69"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indulal Yagnik, member for Ahmedabad",
+   "t": "{indulal-yagnik|He} did not want to judge any party. But he said of his own state: “No accused person can get away by appointing a judge to enquire into his own conduct.”",
+   "s": [
+    "p-ls-1969-12-04c"
+   ]
+  },
+  {
+   "who": "Y. B. Chavan, home minister",
+   "t": "“The most important period in a communal riot is the first 24 hours.” {yashwantrao-chavan|He} wanted every district officer to answer for these hours himself.",
+   "s": [
+    "p-ls-1969-12-08c"
+   ]
+  },
+  {
+   "who": "Morarji Desai, former chief minister of Bombay, from Gujarat",
+   "t": "{morarji-desai|He} said in the House: “Unless communalism is rooted out from this country, I am afraid the future of this country cannot be bright.”",
+   "s": [
+    "p-ls-1969-12-04c"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many died?",
+   "t": "The state counted 660. TIME wrote of at least 1,000, others of up to 2,000. Many bodies were never named.",
+   "s": [
+    "w-guj69",
+    "k-time-oct69",
+    "s-caravan-guj69"
+   ]
+  },
+  {
+   "q": "Was it planned?",
+   "t": "The judge saw no plan behind the quarrel at the temple, and no proof against the parties as a whole. Ghanshyam Shah, who did research in the city, believed in a plan.",
+   "s": [
+    "s-caravan-guj69"
+   ]
+  }
+ ],
+ "people": [
+  "indulal-yagnik",
+  "jagannathrao-joshi",
+  "hiren-mukerjee",
+  "p-ramamurti",
+  "balraj-madhok",
+  "m-s-golwalkar",
+  "yashwantrao-chavan",
+  "morarji-desai"
+ ]
+}
