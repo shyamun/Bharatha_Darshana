@@ -12,7 +12,8 @@
 - **1967: Naxalbari.** The peasants who took land with bows and arrows, the two days in May, the new communist party that wanted armed revolt, and the frightened Calcutta of 1970. Both sides speak on four questions.
 - **1969: Fourteen banks and two Congresses.** The Saturday evening on which the state took the banks, the vote of conscience for President Giri, and the split of the Congress. Both sides speak on four questions, up to the sale of state banks today.
 - **1971: Ten million people and thirteen days.** The refugees of East Bengal, the treaty with Moscow, the war of December and the new country Bangladesh. Both sides speak on four questions, up to the Bangladesh of today.
-- 29 newspaper reports, among them the first ones from The Modern Review of Calcutta. Sixteen new people.
+- **1972: Simla, on the last evening.** The pact between Indira Gandhi and Bhutto, the volunteers in the sand of Gadra Road, and the refugees from Sindh. Both sides speak on four questions, up to Pakistan’s step of April 2025.
+- 31 newspaper reports, among them the first ones from The Modern Review of Calcutta. Seventeen new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
 ## 0.7: More stories from the states (from 24 December 2026)

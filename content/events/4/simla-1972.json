@@ -1,0 +1,590 @@
+{
+ "id": "simla-1972",
+ "chapter": 4,
+ "n": 9,
+ "when": "June to August 1972",
+ "start": "1972-07-02",
+ "place": "Simla",
+ "touches": [
+  "himachal-pradesh",
+  "rajasthan",
+  "punjab",
+  "gujarat",
+  "jammu-and-kashmir",
+  "ladakh",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Simla",
+   "lon": 77.17,
+   "lat": 31.1
+  },
+  {
+   "n": "Gadra Road",
+   "lon": 70.65,
+   "lat": 25.73
+  },
+  {
+   "n": "Wagah",
+   "lon": 74.57,
+   "lat": 31.6
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Simla, on the last evening",
+ "oneLine": "In July 1972 Indira Gandhi and Zulfikar Ali Bhutto meet in the hills. India gives back the land that it has taken. Both promise to settle every quarrel alone and without war.",
+ "care": "Both countries claim Kashmir. We tell what was signed, what each side in India said about it, and what is still disputed. Pakistan’s own view is told only where it touches this story.",
+ "story": [
+  {
+   "h": "What to do with a victory",
+   "d": "Spring 1972",
+   "p": [
+    {
+     "t": "After {#4-bangladesh-1971|the war} India holds about 93,000 prisoners and more than 13,000 square kilometres of land in Pakistan. Much of it is desert in Sindh. About 50,000 people from there, most of them Hindus, have fled to Barmer in Rajasthan. They hope that India will keep the land. Pakistan has a new head, {zulfikar-ali-bhutto|Zulfikar Ali Bhutto}. He has lost half his country, and he needs his soldiers and his land.",
+     "s": [
+      "w-indopak71",
+      "w-simla72",
+      "w-bhutto",
+      "k-barmer72",
+      "p-ls-1972-07-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five days in the hills",
+   "d": "28 June to 2 July 1972",
+   "p": [
+    {
+     "t": "On 28 June Bhutto lands at Simla, with his daughter Benazir. {indira-gandhi|Indira Gandhi} greets him. India would like one great settlement, with Kashmir in it. Bhutto cannot go home with that. After four days the talks are as good as over. On the last evening the two leaders meet once more, alone. Some time after midnight they sign.",
+     "s": [
+      "n-dawn-1972-06-29",
+      "w-simla72",
+      "k-dhar-simla00",
+      "p-ls-1972-07-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the paper says",
+   "d": "2 July 1972",
+   "p": [
+    {
+     "t": "Quarrels will be settled in peace, and by the two countries alone. Within thirty days the soldiers go back behind the old border. Kashmir is different. There the line on which the guns fell silent on 17 December 1971 becomes the Line of Control. Neither side may change it by itself. The prisoners, and a last word on Kashmir, are left for later talks.",
+     "s": [
+      "w-simla72",
+      "w-loc"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Stones in Delhi, footsteps in the sand",
+   "d": "July and August 1972",
+   "p": [
+    {
+     "t": "On 5 July people of the Congress and of the Jana Sangh fight in a street of Delhi, until the police use tear gas. {atal-bihari-vajpayee|Atal Bihari Vajpayee} calls the pact a sell-out. At Gadra Road in Rajasthan he sends volunteers over the border, onto the land that is to be given back. Nobody will even arrest them. Parliament debates for days. On 3 August India confirms the agreement.",
+     "s": [
+      "n-dawn-1972-07-06",
+      "l-nksingh72",
+      "k-barmer72",
+      "w-simla72",
+      "p-ls-1972-07-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The paper lives on",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "The soldiers go back, but the prisoners have to wait. First India, Pakistan and Bangladesh must agree. On 30 April 1974 General Niazi, who had surrendered in Dhaka, is the last to walk home at Wagah. In 1999 Pakistan and India fight again, at Kargil. In April 2025, after the murders at Pahalgam, India stops the treaty on the rivers. The next day Pakistan declares that it will no longer keep to Simla.",
+     "s": [
+      "n-dawn-1974-05-01",
+      "w-simla72",
+      "r-org-simla25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-dawn-1972-07-06"
+   ],
+   "h": "Clash over Simla accord",
+   "t": [
+    "Police fired tear gas today [July 5] to break up a street battle …"
+   ],
+   "note": {
+    "t": "The report comes from Delhi. It names 3,000 people of the Jana Sangh who had lined up to guard their office.",
+    "s": [
+     "n-dawn-1972-07-06"
+    ]
+   }
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-dawn-1974-05-01"
+   ],
+   "h": "All POWs back",
+   "t": [
+    "… the last Pakistani to return through the Wagah checkpost was Lt-Gen Amir Abdullah Khan Niazi."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "17 December 1971",
+    "t": "The war ends. The soldiers stay where they stand.",
+    "s": [
+     "w-indopak71"
+    ]
+   },
+   {
+    "d": "28 June 1972",
+    "t": "Bhutto arrives in Simla.",
+    "s": [
+     "n-dawn-1972-06-29"
+    ]
+   },
+   {
+    "d": "2 July 1972",
+    "t": "The agreement is signed, in truth forty minutes after midnight.",
+    "s": [
+     "w-simla72"
+    ]
+   },
+   {
+    "d": "5 July 1972",
+    "t": "A street fight in Delhi between friends and enemies of the pact.",
+    "s": [
+     "n-dawn-1972-07-06"
+    ]
+   },
+   {
+    "d": "25 July 1972",
+    "t": "Vajpayee opens the protest at the border of Rajasthan.",
+    "s": [
+     "l-nksingh72"
+    ]
+   },
+   {
+    "d": "31 July 1972",
+    "t": "The Lok Sabha begins its debate. The Jana Sangh marches outside.",
+    "s": [
+     "p-ls-1972-07-31",
+     "l-nksingh72"
+    ]
+   },
+   {
+    "d": "3 August 1972",
+    "t": "India confirms the agreement. Pakistan did so on 15 July.",
+    "s": [
+     "w-simla72"
+    ]
+   },
+   {
+    "d": "30 April 1974",
+    "t": "The last prisoner goes home, General Niazi.",
+    "s": [
+     "n-dawn-1974-05-01"
+    ]
+   },
+   {
+    "d": "21 February 1999",
+    "t": "Vajpayee and Nawaz Sharif name Simla in the Lahore Declaration.",
+    "s": [
+     "w-lahore99"
+    ]
+   },
+   {
+    "d": "24 April 2025",
+    "t": "Pakistan declares that it suspends the agreement.",
+    "s": [
+     "w-simla72"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Land that India gave back",
+    "v": "More than 13,000 square kilometres",
+    "note": "In Sindh and Punjab",
+    "s": [
+     "w-simla72"
+    ]
+   },
+   {
+    "k": "Land that India kept",
+    "v": "883 square kilometres",
+    "note": "In Kashmir and Ladakh, among it Turtuk",
+    "s": [
+     "w-simla72"
+    ]
+   },
+   {
+    "k": "Prisoners in India",
+    "v": "About 93,000",
+    "note": "The last ones went home in April 1974",
+    "s": [
+     "w-indopak71",
+     "n-dawn-1974-05-01"
+    ]
+   },
+   {
+    "k": "Time for the soldiers to go back",
+    "v": "30 days",
+    "note": "After both had confirmed the paper",
+    "s": [
+     "w-simla72"
+    ]
+   },
+   {
+    "k": "Length of the Line of Control",
+    "v": "740 to 776 kilometres",
+    "note": "The counts differ",
+    "s": [
+     "w-loc"
+    ]
+   },
+   {
+    "k": "Refugees from Sindh in Barmer",
+    "v": "About 50,000",
+    "note": "By the count of the collector, most of them Hindus",
+    "s": [
+     "k-barmer72"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "No land by the sword",
+  "right": "Won in the field, lost at the table"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta of the CPI, Samar Mukherjee of the CPI(M), and N. K. Singh in the weekly Mainstream. Later: statements of the CPI and the CPI(M) of 2025.",
+  "right": "Atal Bihari Vajpayee and Balraj Madhok of the Jana Sangh. Later: two articles in Organiser, of 2020 and 2025."
+ },
+ "agree": [
+  {
+   "t": "India had won the war of 1971, and Pakistan had lost it. {indrajit-gupta|Indrajit Gupta} and {atal-bihari-vajpayee|Vajpayee} both began from there. They quarrelled about what a winner should do.",
+   "s": [
+    "p-ls-1972-07-31",
+    "p-ls-1972-08-01"
+   ]
+  },
+  {
+   "t": "Parliament had been treated badly. {atal-bihari-vajpayee|Vajpayee} complained that the Prime Minister had found no time for the opposition before Simla. The CPI(M), which welcomed the pact, stayed away from her meeting for the same reason.",
+   "s": [
+    "p-ls-1972-07-31"
+   ]
+  },
+  {
+   "t": "No third country should decide between India and Pakistan. The CPI(M) said it in 1972 and in 2025. Organiser says it as well.",
+   "s": [
+    "p-ls-1972-07-31",
+    "l-cpim-cc25",
+    "r-org-simla25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did India lose at the table what it had won in the field?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1972"
+     },
+     {
+      "n": "Samar Mukherjee",
+      "w": "1972"
+     }
+    ],
+    "t": "No, said the communists. “It can never be our philosophy that what we have taken by the sword, we shall hold by the sword”, Indrajit Gupta of the CPI told the House. Vajpayee, he said, wanted India to go the way of Israel. But the Pakistan of 1972 was “no longer the Pakistan we knew for 25 years”. So the pact was “a positive step forward”. For Samar Mukherjee of the CPI(M) it proved his party right. It had always asked for good relations, and was “dubbed as the agents of Pakistan”. E. M. S. Namboodiripad had sat in prison for it in 1965.",
+    "s": [
+     "p-ls-1972-08-01",
+     "p-ls-1972-07-31"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1972"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1972"
+     },
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "Yes, said Atal Bihari Vajpayee. In every war India won, and in every peace it lost. He had hoped for a new history from Simla, and it was a shameful one, he said in Hindi. It was worse than Tashkent: this time India had been the winner. Pakistan was happy. It got its land and would get its prisoners. What had India brought home? Balraj Madhok wanted to turn out those who had “betrayed the country and the armed forces”. In 2020 Organiser wrote that India had “squandered a great opportunity”, and did not even get back its own missing soldiers.",
+    "s": [
+     "p-ls-1972-07-31",
+     "l-nksingh72",
+     "r-org-simla20"
+    ]
+   }
+  },
+  {
+   "q": "What did Simla do with Kashmir?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1972"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1972"
+     }
+    ],
+    "t": "It opened a door, said the Left. Samar Mukherjee even said where the door should lead. The cease-fire line, “with mutually agreed adjustments”, could become “the international boundary between the two countries”. “We should not be harping on the old formulas”, he warned, for they would not help. Indrajit Gupta saw the gain in one word: “Bilateralism is the new thing which has come in this agreement.” That means: India and Pakistan talk about Kashmir with each other, and no longer before the whole world.",
+    "s": [
+     "p-ls-1972-07-31",
+     "p-ls-1972-08-01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1972"
+     }
+    ],
+    "t": "It made a question out of an answer, said the Right. India had always told the world that Kashmir belonged to it for ever, and that Pakistan was only the invader there. Now a paper with India’s own name on it spoke of a “final settlement of Jammu & Kashmir”. What does that mean, asked Atal Bihari Vajpayee. Even the part that India held had become a matter of dispute. He asked if it was true that India had offered to divide the land along the line. Four wars had begun over Kashmir, he said. After each came a cease-fire, then a pact, then the next war.",
+    "s": [
+     "p-ls-1972-07-31"
+    ]
+   }
+  },
+  {
+   "q": "Who else sat at the table?",
+   "left": {
+    "by": [
+     {
+      "n": "Samar Mukherjee",
+      "w": "1972"
+     },
+     {
+      "n": "N. K. Singh",
+      "w": "1972"
+     }
+    ],
+    "t": "Nobody, and that was the best of it, said the Left. Samar Mukherjee warned of “third party forces”, who live on the quarrel of the two countries: “the imperialist forces and particularly the American imperialism”. Simla took their game away, and they would not keep silent about it. That somebody opposed the pact did not surprise N. K. Singh of Mainstream. The Jana Sangh lived on “communal tensions and a permanent Indo-Pak confrontation”, he wrote. “By nature, it cannot swallow the idea of the possibility of amity.”",
+    "s": [
+     "p-ls-1972-07-31",
+     "l-nksingh72"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1972"
+     }
+    ],
+    "t": "Moscow and Washington, said Atal Bihari Vajpayee. On the last day the talks had broken down. Then the two leaders sat together for fifteen minutes, and all was changed. Why? Had a man of the Soviet Union been in Simla? Had they spoken on the hot line to the Kremlin? He wanted a committee of all parties to read the files, and to hear the telephone operators of Simla. Outside the House he also spoke of a secret promise over Kashmir. He asked President Giri not to sign before the people had voted on it.",
+    "s": [
+     "p-ls-1972-07-31",
+     "l-nksingh72"
+    ]
+   }
+  },
+  {
+   "q": "Is Simla still worth something?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI",
+      "w": "2025"
+     },
+     {
+      "n": "The CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, says the Left, and India’s own government hurt it. In May 2025 the American president told the world of a cease-fire between India and Pakistan before Delhi had said a word. So the CPI declared: “Indian government has effectively violated the essence of Simla agreement”. The two should settle their differences “through direct dialogue”. The CPI(M) “strongly opposes any US intervention in this regard”. For it goes, says the party, “against the political consensus” that has held in India for so long.",
+    "s": [
+     "l-cpi-simla25",
+     "l-cpim-cc25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shashank Dwivedi in Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Pakistan broke it long ago, says the Right. It “has repeatedly violated the spirit and often the letter of the agreement”, writes Shashank Dwivedi in Organiser. “The most glaring example was the Kargil War of 1999.” Its help for terrorists was another. Yet he does not call the paper worthless. It gave the Line of Control a name and a rule. Without it, he writes, nothing would bind the two “to respect the current boundary”. And Pakistan might call for a judge from outside, “something India has always opposed”.",
+    "s": [
+     "r-org-simla25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Samar Mukherjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "31 July 1972",
+    "text": "So, we welcome this agreement because it has kept before us a perspective that if the steps incorporated in the agreement are strictly pursued and followed, it will lead to the establishment of a permanent and lasting peace.",
+    "s": [
+     "p-ls-1972-07-31"
+    ]
+   },
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "1 August 1972",
+    "text": "The Pakistan with which our delegation negotiated at Simla now is no longer the Pakistan we knew for 25 years.",
+    "s": [
+     "p-ls-1972-08-01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "31 July 1972",
+    "text": "There have been four wars. In every war we have won, in every peace we have lost. We have won in the field, we have lost at the table.",
+    "s": [
+     "p-ls-1972-07-31"
+    ]
+   },
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, at a meeting in Delhi",
+    "when": "23 July 1972",
+    "text": "The soldiers fight; the politicians surrender. The soldiers die; the politicians live.",
+    "s": [
+     "l-nksingh72"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "A lakh of refugees from Sindh feared for their lives. Did you speak for them?",
+    "a": "Not in the speech of the CPI(M). Samar Mukherjee spoke of prisoners, of Kashmir and of America, but not of the Hindus who had come over from the land that India held in Sindh. {atal-bihari-vajpayee|Vajpayee} did. The chief minister of Rajasthan had gone to Chhachro, he said, and told them to till the soil, for it would not be given back. Now a lakh of people saw death before them, and nobody should send them home. The collector of Barmer counted about 50,000 in his district. They had hoped that India would keep their old homes.",
+    "s": [
+     "p-ls-1972-07-31",
+     "k-barmer72"
+    ]
+   },
+   {
+    "q": "You trusted Bhutto. Did he keep his word?",
+    "a": "He kept what stood on the paper, and the soldiers went back. What he is said to have promised by mouth is another matter. P. N. Dhar, who worked for Indira Gandhi, wrote later that Bhutto had agreed to let the line in Kashmir become the border step by step, and then turned away from it. In September 1972 Pakistan’s Foreign Office said that there were “no secret clauses”. {indrajit-gupta|Indrajit Gupta} had believed in a new Pakistan. In 1977 its generals took power again, and in 1979 they hanged Bhutto.",
+    "s": [
+     "k-dhar-simla00",
+     "n-dawn-1972-09-28",
+     "w-bhutto",
+     "p-ls-1972-08-01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "You called Simla a betrayal. Why did you build on it later?",
+    "a": "In February 1999 {atal-bihari-vajpayee|Vajpayee}, now Prime Minister, went to Lahore by bus. With Nawaz Sharif he signed a declaration. In it both countries promise to carry out “the Simla Agreement in letter and spirit”. The man who had asked for a vote of the people against the pact now leaned on it, and nobody forced him. The Right can answer that a government is bound by what the country has signed. In 2025 Organiser itself defends the pact as the frame for peace, though in 2020 it had called it a lost chance.",
+    "s": [
+     "w-lahore99",
+     "r-org-simla25",
+     "r-org-simla20",
+     "p-ls-1972-07-31"
+    ]
+   },
+   {
+    "q": "What would you have done with the land and the prisoners?",
+    "a": "Kept them a little longer, and talked again. {atal-bihari-vajpayee|Vajpayee} asked that no soldier leave before Bhutto had made clear what he meant. Land won in war had become India’s own, he argued, and could not be given away without a change of the Constitution. How that would have led to peace, his opponents asked in vain. N. K. P. Salve of the Congress said that Simla was a proof “that we have never coveted even a centimetre of Pakistan land”. For {indrajit-gupta|Indrajit Gupta} it was the way of Israel.",
+    "s": [
+     "p-ls-1972-07-31",
+     "p-ls-1972-08-01"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, in the Lok Sabha",
+   "t": "She called the Jana Sangh “a small, whining, weak minority”, as Mainstream reported. It made noise over Simla, she said, because it had nothing else to offer the voters.",
+   "s": [
+    "l-nksingh72"
+   ]
+  },
+  {
+   "who": "Zulfikar Ali Bhutto, July 1972",
+   "t": "At home he too was accused of a sell-out. He said that there was no secret agreement over Kashmir.",
+   "s": [
+    "l-nksingh72",
+    "k-dawn-simla12"
+   ]
+  },
+  {
+   "who": "N. K. P. Salve, Congress, 31 July 1972",
+   "t": "“I do not want to indulge in any day-dreaming. I do not say that we have come to the end of the journey. This is merely the beginning.”",
+   "s": [
+    "p-ls-1972-07-31"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was there a secret promise over Kashmir?",
+   "t": "P. N. Dhar says yes: Bhutto promised by mouth to let the line become the border slowly. Bhutto and his government denied any secret clause. No paper about it is known.",
+   "s": [
+    "k-dhar-simla00",
+    "k-dawn-simla12",
+    "n-dawn-1972-09-28",
+    "w-simla72"
+   ]
+  },
+  {
+   "q": "Were Indian soldiers left behind in Pakistan?",
+   "t": "Families in India speak of 54 missing men who may have lived on in Pakistan’s prisons. Pakistan says that there are none. Organiser counts them among the losses of Simla.",
+   "s": [
+    "w-pow71",
+    "r-org-simla20"
+   ]
+  },
+  {
+   "q": "Who changed on the last evening?",
+   "t": "{atal-bihari-vajpayee|Vajpayee} said that India bent. {swaran-singh|Swaran Singh} said that Bhutto had changed. The two leaders had spoken alone.",
+   "s": [
+    "p-ls-1972-07-31"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "zulfikar-ali-bhutto",
+  "swaran-singh",
+  "indrajit-gupta",
+  "atal-bihari-vajpayee",
+  "balraj-madhok"
+ ]
+}
