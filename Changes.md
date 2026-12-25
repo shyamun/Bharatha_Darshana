@@ -24,6 +24,7 @@
 - **West Bengal 1967 to 1970.** Two united fronts, the gherao, hidden land, and a chief minister who fasts against his own government.
 - **Maharashtra 1966 to 1970.** The Shiv Sena, the riots of February 1969 and the end of the red unions in Bombay.
 - **Mizoram 1966.** The famine, the rising, the bombs on Aizawl and the peace of 1986.
+- **Telangana and Andhra 1969 to 1973.** Two movements against one state, and the road to 2014.
 - 43 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-seven new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
