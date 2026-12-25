@@ -1,0 +1,755 @@
+{
+ "id": "hunger-1966",
+ "chapter": 4,
+ "n": 3,
+ "when": "Autumn 1965 to 1967",
+ "start": "1965-11-12",
+ "place": "Delhi, Bihar, Kerala and West Bengal",
+ "touches": [
+  "bihar",
+  "jharkhand",
+  "uttar-pradesh",
+  "west-bengal",
+  "kerala",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.61
+  },
+  {
+   "n": "Gaya",
+   "lon": 85.0,
+   "lat": 24.79
+  },
+  {
+   "n": "Basirhat",
+   "lon": 88.87,
+   "lat": 22.66
+  },
+  {
+   "n": "Trivandrum",
+   "lon": 76.95,
+   "lat": 8.52
+  }
+ ],
+ "title": "From ship to mouth",
+ "oneLine": "The rains fail in 1965 and again in 1966. India lives on wheat from America. Rice riots break out, the rupee is cut, and it takes until April 1967 before a government in Bihar says the word famine.",
+ "care": "Nobody counted the dead of Bihar, so we give no number of our own. The word famine was itself a quarrel. We use it for the districts where Bihar’s own government declared it in April 1967. We do not name people who starved, or the young people shot in the food riots.",
+ "story": [
+  {
+   "h": "Grain from across the sea",
+   "d": "1956 to autumn 1965",
+   "p": [
+    {
+     "t": "India does not grow enough to eat. Since 1956 ships have brought wheat from America. An American law, called PL 480, lets India pay for it in rupees. In 1965 the rain fails. In the {#4-war-1965|war with Pakistan} America stops its other aid. President Lyndon Johnson now lets the wheat go only month by month. India must do more for her farms, he says. He also wants to hear less against his war in Vietnam.",
+     "s": [
+      "p-ls-1965-11-12",
+      "w-pl480",
+      "k-ninan13",
+      "n-tm-1965-12-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Miss a meal",
+   "d": "November 1965",
+   "p": [
+    {
+     "t": "Prime Minister {lal-bahadur-shastri|Lal Bahadur Shastri} asks everyone to go without dinner on Mondays. He has his own lawn dug up and sown with wheat. On 12 November the communist {hiren-mukerjee|Hiren Mukerjee} asks the Lok Sabha to turn against the American grain. Food minister {c-subramaniam|C. Subramaniam} answers that he will not play with people’s lives. The House decides: less foreign wheat year by year, and in the end none.",
+     "s": [
+      "p-ls-1965-11-12",
+      "p-ls-1966-08-02",
+      "n-tm-1965-12-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Riots for rice",
+   "d": "January to April 1966",
+   "p": [
+    {
+     "t": "Shastri is dead, and {indira-gandhi|Indira Gandhi} is Prime Minister. Kerala has too little rice. Students stop trains and fight the police. The communist {e-m-s-namboodiripad|E. M. S. Namboodiripad} is put in jail. Indira Gandhi eats no rice herself until Kerala has enough. In West Bengal the police shoot at angry crowds. More than fifty people were killed in four months, the communist {jyoti-basu|Jyoti Basu} writes later.",
+     "s": [
+      "n-tm-1966-02-11",
+      "w-basu",
+      "l-basu-memoir"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The rupee falls",
+   "d": "March to August 1966",
+   "p": [
+    {
+     "t": "At the end of March Indira Gandhi flies to Washington. She comes home with the promise of more wheat and more money. But the World Bank wants a cheaper rupee first. On 6 June 1966 it is done. {k-kamaraj|K. Kamaraj}, the president of her own party, was not asked and is furious. On 4 August the opposition votes together, from the communists to the Jana Sangh, to bring her down. It loses.",
+     "s": [
+      "k-time-apr66",
+      "k-lhi-dev22",
+      "p-ls-1966-08-04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The word famine",
+   "d": "Summer 1966 to May 1967",
+   "p": [
+    {
+     "t": "The rain fails again. In Bihar the wells run dry. Around Gaya the fields bring a fifth of a normal harvest. {jayaprakash-narayan|Jayaprakash Narayan} opens free kitchens. The Congress government in Patna speaks of drought and scarcity, not of famine. In February 1967 the voters turn it out. The new government declares famine in April. Now American wheat feeds Bihar through 20,000 shops. How many people have died? On 22 May the Lok Sabha asks, and nobody can say.",
+     "s": [
+      "w-bihar66",
+      "p-ls-1966-11-29",
+      "p-ls-1967-05-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Full barns",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Indira Gandhi never asks for food aid again. When harvests are poor in 1972, India buys American wheat with her own money. New kinds of wheat and rice bring bigger harvests. In 2026 the farmers bring in more wheat than ever, and 80 crore people get free grain from the state. In December 2026 India and America announce a trade deal. It opens no door for American wheat and rice, says the government.",
+     "s": [
+      "w-indira",
+      "w-greenrev",
+      "k-pio-wheat26",
+      "k-prs-food26",
+      "r-goyal-deal26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-ew-1965-11-13"
+   ],
+   "from": "Weekly note",
+   "h": "PL-480 at Any Price!",
+   "t": [
+    "How serious the situation is can be judged from the fact that with a harvest of 88 million tonnes in 1964-65 and with wheat imports of 6 million tonnes wholesale food prices have been barely held at the levels to which they had risen after the crop failures of the first three years of the Plan.",
+    "Perhaps a more factually correct statement from the Food Minister would have been that, given the food prospects for the coming year, the Government has to have PL-480 imports, strings or no strings."
+   ]
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-ew-1965-11-20"
+   ],
+   "from": "Leading article",
+   "h": "Miss How Many Meals?",
+   "t": [
+    "The only concrete programme that has emerged up till now is that of missing a meal—a programme that ignores the fact that if most people in India were to miss not more than one meal a week, the requirements of food would immediately rise by a staggering proportion!"
+   ]
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1965-12-03"
+   ],
+   "h": "The Threat of Famine",
+   "t": [
+    "REMEMBER! said the three-column ad in Indian newspapers, TODAY is A DINNERLESS DAY. Thus the government one day last week began its campaign to prepare Indians for what has become an annual food crisis. It was bad enough last year when India harvested 88 million tons of grain, far short of the nation’s need. This year the harvest is expected to fall below 75 million tons."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1966-02-11"
+   ],
+   "h": "A Particular Hunger",
+   "t": [
+    "“I pledge to surrender my rice ration for the people of Kerala. I also pledge not to eat or serve rice until the food situation there is normal.” That was Indira Gandhi’s way of showing her sympathy last week for the plight of South India’s most populous state. The words were admirable enough, but they would not fill bellies, as rioting students made vocally clear."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1966-06-03"
+   ],
+   "h": "Her Father’s Daughter",
+   "t": [
+    "“Foreign aid is necessary to make us independent. I say this with firmness: nobody outside or inside this country can shake me from my chosen path.” And if the delegates did not like her approach, challenged Indira, “then remove me.” None dared."
+   ],
+   "note": {
+    "t": "The delegates were leaders of the Congress, at a meeting in Bombay. Three days after this issue came out, she cut the rupee.",
+    "s": [
+     "k-lhi-dev22"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-mr-1966-07-01"
+   ],
+   "from": "Current Affairs, by Karuna K. Nandi",
+   "h": "Commodity Prices in West Bengal",
+   "t": [
+    "While on the subject of devaluation and the price line, we have been simply amazed by certain most extravagant, almost flagrantly untrue claims reported to have been made by Shri P. C. Sen, the West Bengal Chief Minister, in course of a recently published press statement. He was reported to have claimed that— Devaluation has had little or no [effect] on commodity prices in West Bengal …"
+   ],
+   "note": {
+    "t": "Coarse rice had cost about 1.60 rupees a kilo since April, says the next page. After 6 June it rose to 2.35, and then stood at 2.20.",
+    "s": [
+     "n-mr-1966-07-01"
+    ]
+   }
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-mr-1967-03-01"
+   ],
+   "from": "Notes of the editor",
+   "h": "The Bihar Famine",
+   "t": [
+    "The Congress rulers of Bihar have been slowly driving several million inhabitants of that province into dire distress bordering on starvation since several months. Denial of facts took up much of the Bihar Government’s time and relief measures were half-hearted and very limited on account of the technical absence of famine.",
+    "The new government in Delhi may be able to do something about it, but we have no idea what they can do excepting beg for food from foreign countries."
+   ],
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "12 November 1965",
+    "t": "After a summer of poor rain the Lok Sabha debates the American wheat. India should learn to live without it, it decides, but step by step.",
+    "s": [
+     "p-ls-1965-11-12",
+     "n-ew-1965-11-13"
+    ]
+   },
+   {
+    "d": "6 December 1965",
+    "t": "Hotels and restaurants in Delhi may serve no grain on Monday evenings any more.",
+    "s": [
+     "p-ls-1966-08-02"
+    ]
+   },
+   {
+    "d": "February 1966",
+    "t": "Students in Kerala riot for rice. In West Bengal the police shoot at food protests.",
+    "s": [
+     "n-tm-1966-02-11",
+     "w-basu"
+    ]
+   },
+   {
+    "d": "End of March 1966",
+    "t": "Indira Gandhi visits President Lyndon Johnson in Washington.",
+    "s": [
+     "k-time-apr66"
+    ]
+   },
+   {
+    "d": "6 June 1966",
+    "t": "The rupee is cut. A dollar costs 7.50 rupees instead of 4.76.",
+    "s": [
+     "k-lhi-dev22"
+    ]
+   },
+   {
+    "d": "4 August 1966",
+    "t": "The opposition wants to bring the government down over it. It loses, 61 votes to 267.",
+    "s": [
+     "p-ls-1966-08-04"
+    ]
+   },
+   {
+    "d": "Autumn 1966",
+    "t": "The summer rain has failed almost completely in Bihar.",
+    "s": [
+     "w-bihar66"
+    ]
+   },
+   {
+    "d": "April 1967",
+    "t": "The Congress has lost Bihar at the polls. The new government declares famine in more than a third of the state.",
+    "s": [
+     "w-bihar66"
+    ]
+   },
+   {
+    "d": "22 May 1967",
+    "t": "The Lok Sabha argues for hours about the dead. A motion against the government is lost, 69 votes to 126.",
+    "s": [
+     "p-ls-1967-05-22"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Price of a dollar after 6 June 1966",
+    "v": "7.50 rupees",
+    "note": "It had been 4.76",
+    "s": [
+     "k-lhi-dev22"
+    ]
+   },
+   {
+    "k": "India’s harvest of 1964–65",
+    "v": "88 million tonnes",
+    "note": "For 1965–66 fewer than 75 million were expected",
+    "s": [
+     "n-ew-1965-11-13",
+     "n-tm-1965-12-03"
+    ]
+   },
+   {
+    "k": "People in Bihar’s famine districts",
+    "v": "Over 13 million",
+    "note": "The drought touched 34 million",
+    "s": [
+     "w-bihar66"
+    ]
+   },
+   {
+    "k": "Grain that Delhi sent to Bihar",
+    "v": "About 2.5 million tonnes",
+    "note": "From October 1966 to December 1967, most of it from America",
+    "s": [
+     "w-bihar66"
+    ]
+   },
+   {
+    "k": "Villages of Bihar short of drinking water",
+    "v": "46,654",
+    "note": "Nearly 70 in every 100",
+    "s": [
+     "w-bihar66"
+    ]
+   },
+   {
+    "k": "India’s wheat harvest of 2026",
+    "v": "120.65 million tonnes",
+    "note": "The state bought more than 35 million of them",
+    "s": [
+     "k-pio-wheat26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The barns were full, but not for the poor",
+  "right": "The state stood between field and plate"
+ },
+ "speakers": {
+  "left": "Hiren Mukerjee, S. A. Dange and Indrajit Gupta of the CPI, A. K. Gopalan of the CPI(M), and the socialists Madhu Limaye and Surendranath Dwivedy. Later: the CPI(M) of 2026 and Vijoo Krishnan of the farmers’ union AIKS.",
+  "right": "Gayatri Devi, Minoo Masani, N. G. Ranga and Piloo Mody of the Swatantra Party, M. S. Golwalkar of the RSS, and U. M. Trivedi, Ramchandra Bade, Deendayal Upadhyaya and Atal Bihari Vajpayee of the Jana Sangh. Later: Narendra Modi and Piyush Goyal of the BJP, and Mohini Mohan Mishra of the farmers’ union close to the RSS."
+ },
+ "agree": [
+  {
+   "t": "India must feed herself. To live on foreign grain “is a matter of shame to our country”, said {gayatri-devi|Gayatri Devi} of the Swatantra Party. We can do without it, “given the requisite effort”, said the communist {hiren-mukerjee|Hiren Mukerjee}. On 12 November 1965 the House voted to “progressively curtail and ultimately stop” the American wheat.",
+   "s": [
+    "p-ls-1965-11-12"
+   ]
+  },
+  {
+   "t": "Hunger must be called by its name. Why always drought and scarcity, asked the socialist {madhu-limaye|Madhu Limaye} in November 1966: say famine. “If people die of hunger, it must be admitted”, said {atal-bihari-vajpayee|Atal Bihari Vajpayee} of the Jana Sangh in May 1967. Both spoke in Hindi.",
+   "s": [
+    "p-ls-1966-11-29",
+    "p-ls-1967-05-22"
+   ]
+  },
+  {
+   "t": "Grain must go where it is missing. {a-k-gopalan|A. K. Gopalan} of the CPI(M) wanted a plan “by which what is produced in the country is shared by everybody”. On the same day Vajpayee said: Delhi itself should buy the grain from the farmers, at a fair price, and give it out in all states.",
+   "s": [
+    "p-ls-1967-05-22"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why was the plate empty?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1967"
+     },
+     {
+      "p": "hiren-mukerjee",
+      "w": "1965"
+     },
+     {
+      "p": "s-a-dange",
+      "w": "1967"
+     }
+    ],
+    "t": "Because the grain was there, but not for all, said the Left. People starve “not because there is not much in the country”, said A. K. Gopalan of the CPI(M), but because it “is not equally distributed after procurement”. The state took grain from small farmers, “while the landlords were left free to sell the foodgrains at exorbitant prices”. Hiren Mukerjee missed three things: land reform, state trade in grain, and a fair price for the grower. “Relying on United States food we have gone to sleep”, he said. S. A. Dange of the CPI blamed the banks: their loans were “enabling the traders to corner the stocks”.",
+    "s": [
+     "p-ls-1967-05-22",
+     "p-ls-1966-08-02",
+     "p-ls-1965-11-12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "piloo-mody",
+      "w": "1967"
+     },
+     {
+      "p": "n-g-ranga",
+      "w": "1966"
+     },
+     {
+      "n": "The Jana Sangh",
+      "w": "1967"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1967"
+     }
+    ],
+    "t": "Because the state stood in the way, said the Right. India was cut into food zones, and grain could not move freely between them. “The real hoarders today are the Government of India and the various State Governments”, said Piloo Mody of the Swatantra Party. N. G. Ranga remembered better years: “there was free trade in food. So, people helped themselves.” The Jana Sangh promised in 1967: “All restrictions on the movement of food grains will be removed.” But Atal Bihari Vajpayee wanted more from Delhi, not less: it should buy the farmers’ grain. Wheat came easily from America, he said, but not from one Indian state to the next.",
+    "s": [
+     "p-ls-1967-05-22",
+     "p-ls-1966-03-08",
+     "r-js-man67"
+    ]
+   }
+  },
+  {
+   "q": "May a proud country eat another’s wheat?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1965"
+     },
+     {
+      "p": "madhu-limaye",
+      "w": "1965"
+     },
+     {
+      "n": "Surendranath Dwivedy",
+      "w": "1965"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1966"
+     }
+    ],
+    "t": "No, said the Left. The wheat “is derogatory to our honour and injurious to our economy”, said Hiren Mukerjee’s motion of 12 November 1965. He read out the words of an American minister: “food is a weapon of diplomacy”. The socialist Madhu Limaye wanted the imports stopped at once. “Jai Kisan”, hail the farmer, had become Shastri’s call. As a “mere slogan” it had “no value”, said Surendranath Dwivedy. A. K. Gopalan was bitter in 1966: “When I read foreign papers characterising India as the biggest beggar in the world, I hang my head in shame.”",
+    "s": [
+     "p-ls-1965-11-12",
+     "w-shastri",
+     "p-ls-1966-08-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "gayatri-devi",
+      "w": "1965"
+     },
+     {
+      "n": "Ramchandra Bade",
+      "w": "1965"
+     },
+     {
+      "p": "m-s-golwalkar",
+      "w": "1965"
+     },
+     {
+      "n": "The Jana Sangh",
+      "w": "1967"
+     }
+    ],
+    "t": "The Right was of two minds. “… we cannot, for ever, go on relying on this crutch of P.L. 480”, said Gayatri Devi of the Swatantra Party. But to refuse it now “would bring starvation and misery to our people”. Ramchandra Bade of the Jana Sangh voted with the communists: grain only from countries that “do not attach any strings”. M. S. Golwalkar of the RSS saw leaders “running about for import of American wheat”. To him it was no gift: “it is loan, not aid”. In 1967 the Jana Sangh promised to stop it “completely” within five years.",
+    "s": [
+     "p-ls-1965-11-12",
+     "r-golwalkar",
+     "r-js-man67"
+    ]
+   }
+  },
+  {
+   "q": "Was the fall of the rupee ordered from Washington?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1966"
+     },
+     {
+      "n": "The CPI(M)",
+      "w": "1966"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1966"
+     }
+    ],
+    "t": "Yes, said the communists. The government came “like a thief in the night to announce devaluation”, said Hiren Mukerjee. The decision “had been made by the cloak and dagger aid-givers of America long ago”. He quoted a paper of the Congress itself: “Action on devaluation could not be postponed as all further aid negotiations hinged on it.” The CPI(M) called it a “gross betrayal of national interests”. Not Parliament, it wrote, but Washington and New York now decide what the rupee is worth, and the common man pays for it with higher prices. For A. K. Gopalan it was “an anti-national act” in the service of “foreign monopolists”.",
+    "s": [
+     "p-ls-1966-08-01",
+     "l-cpim-ten66",
+     "p-ls-1966-08-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "minoo-masani",
+      "w": "1966"
+     },
+     {
+      "p": "n-g-ranga",
+      "w": "1966"
+     },
+     {
+      "p": "u-m-trivedi",
+      "w": "1966"
+     },
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1966"
+     }
+    ],
+    "t": "It was the price for American money, said Minoo Masani of the Swatantra Party. “It was a bargain. Now there is nothing wrong in a bargain.” But this one was bad. Less aid and a smaller Plan would have been “a self-respecting and honourable alternative”. N. G. Ranga did not blame America. The fall “was inevitable”, he said, because the Congress had wasted the nation’s money. “Lack of common sense has brought about this devaluation”, said U. M. Trivedi of the Jana Sangh. He called it “the greatest blunder of the day”. Deendayal Upadhyaya wrote a book on it and named it “A Great Fall”.",
+    "s": [
+     "p-ls-1966-07-26",
+     "p-ls-1966-08-01",
+     "r-ddu-sarma"
+    ]
+   }
+  },
+  {
+   "q": "What does “ship to mouth” teach today?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "2026"
+     },
+     {
+      "n": "Vijoo Krishnan",
+      "w": "2026"
+     }
+    ],
+    "t": "That a nation which gives up its farms gives up its freedom, says the Left. On 14 December 2026 Narendra Modi and Donald Trump announced a trade deal. The CPI(M) answered at once: “Indian farmers will be forced to compete with the heavily subsidised US farmers in the market.” It wants all papers laid before Parliament, and it calls on the people to oppose “this sacrifice of Indian sovereignty”. Vijoo Krishnan of the farmers’ union AIKS had warned in February. The government had “succumbed before pressures of an imperial power”, he said. That was “endangering the self-reliance and sovereignty of the country”.",
+    "s": [
+     "l-cpim-deal26",
+     "l-aiks-trib26",
+     "r-bks-deal26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     },
+     {
+      "n": "Piyush Goyal",
+      "w": "2026"
+     },
+     {
+      "n": "Mohini Mohan Mishra",
+      "w": "2026"
+     }
+    ],
+    "t": "That India must guard her farms, and that she does, says the BJP. “India will never compromise on the interests of its farmers, dairy farmers, fishermen, and livestock keepers”, said Narendra Modi in August 2025, when America had doubled its tariffs. He was ready to “pay a heavy price for this”. For rice, wheat, maize and milk the deal of 2026 opens no door, says his minister Piyush Goyal: “there is absolutely no compromise whatsoever in any interest”. Mohini Mohan Mishra of the farmers’ union close to the RSS welcomed it. But all must stay watchful, he said, “because the Trump administration is the Trump administration”.",
+    "s": [
+     "r-modi-farm25",
+     "r-goyal-deal26",
+     "r-bks-deal26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "Communist Party of India, in the Lok Sabha",
+    "when": "12 November 1965",
+    "text": "PL 480 is perhaps a boon to blundering bureaucracy, but it is in its nature pernicious and in practice it has been a brake to our national desire and determination to be self-sufficient in foodgrains, which given the requisite effort we can surely be.",
+    "s": [
+     "p-ls-1965-11-12"
+    ]
+   },
+   {
+    "p": "a-k-gopalan",
+    "who": "A. K. Gopalan",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "22 May 1967",
+    "text": "Whatever the figures are, whatever our discussions, there is a reality, the people are starving today, the people are dying in the country.",
+    "s": [
+     "p-ls-1967-05-22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "gayatri-devi",
+    "who": "Gayatri Devi",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "12 November 1965",
+    "text": "There is no use asking our labourers and peasants to produce more on empty stomachs while the only contribution from those sitting on the Benches opposite is to miss their meal on Monday evenings. This, I might add, is good for their health, but not good for the health of the country.",
+    "s": [
+     "p-ls-1965-11-12"
+    ]
+   },
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "22 May 1967",
+    "text": "If people die of hunger, it must be admitted. This is a stain not on any one government but on the forehead of the whole country, and no party and no state can escape the responsibility for it. By drawing a curtain over the facts we shall gain nothing.",
+    "s": [
+     "p-ls-1967-05-22"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Would you have let people starve for the country’s honour?",
+    "a": "That was the charge of the food minister C. Subramaniam. He was “not prepared to play with the lives of the people, even if it is for satisfying our Communist friends”. No, answered Hiren Mukerjee: the choice was “not that of starvation or mammoth PL. 480 imports but limited imports to be paid for”, and hard action against hoarders. In the spring of 1967 communists sat in the governments of Kerala and West Bengal. Now they too asked Delhi for grain. Kerala had been promised 75,000 tonnes, said A. K. Gopalan, but “not even half had been given”. For wheat, the new food minister Jagjivan Ram told them, everything hung on the ships from America.",
+    "s": [
+     "p-ls-1965-11-12",
+     "p-ls-1966-08-01",
+     "w-ems",
+     "w-basu",
+     "p-ls-1967-05-22"
+    ]
+   },
+   {
+    "q": "Did communist countries feed their people better?",
+    "a": "Not China. Its famine of 1959 to 1961 is called the deadliest in history. Most estimates speak of 15 to 46 million dead. The state took too much grain from its people’s communes, and reports of hunger were silenced. The Marxist economist Utsa Patnaik does not accept the great numbers. She counts at most 11.5 million deaths above the normal. The figure of 30 million “was manufactured by using indefensible assumptions”, she writes. And even in China’s worst year, 1960, its death rate was “little different” from India’s. The economist Amartya Sen has a hard word for both. No democracy ever had a great famine, he wrote. But India’s ordinary hunger fills its cupboard “with more skeletons every eight years than China put there in its years of shame”.",
+    "s": [
+     "w-chinafamine",
+     "l-utsa-famine11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the market feeds the people, where did the good harvest go?",
+    "a": "Indrajit Gupta of the CPI asked just that on 1 December 1965. The last harvest had been called “a bumper crop”. “Where did the crop go? Why did the price rise higher than ever in the past so far?” It had been left to the free market, he said, and to the hoarders. But the market was not free, the other side answered. “Why should there be these zones?”, asked Himmatsinhji, the member for Kutch. “If there is a free movement of grain, I have no doubt that there will be no difficulty for the people at large.” The Economic Weekly blamed neither the farmers nor the rain. The problem was “of distribution rather than of production”, it wrote, and “the failure of our food administration” was staggering.",
+    "s": [
+     "p-ls-1965-12-01",
+     "p-ls-1965-12-06",
+     "n-ew-1965-11-20"
+    ]
+   },
+   {
+    "q": "Why did your own governments keep the zones and the state’s granary?",
+    "a": "On 22 May 1967 Tarkeshwari Sinha of the Congress pointed at Haryana and Punjab. The Jana Sangh had its governments there, she said, and just these two had shut themselves off as single zones. Would Atal Bihari Vajpayee speak to them? This was not a question of party, he answered in Hindi. “Our governments too are facing difficulties”, and the zones were older than they were. And today? The manifesto of 1967 wanted the state to buy no more grain by force or as the only buyer. But the great state granary is still there. In 2026, under the BJP, it bought more than 35 million tonnes of wheat, and it gives free grain to 80 crore people.",
+    "s": [
+     "p-ls-1967-05-22",
+     "r-js-man67",
+     "k-pio-wheat26",
+     "k-prs-food26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "C. Subramaniam, the food minister, November 1965",
+   "t": "Who wants to go on “without any aid whatsoever” is “living in a fool’s paradise”, he told the House. “But if it is a question of strings attached to it, our honour is much more precious to us than anything else.”",
+   "s": [
+    "p-ls-1965-11-12"
+   ]
+  },
+  {
+   "who": "Indira Gandhi, Prime Minister, 1966",
+   "t": "“Foreign aid is necessary to make us independent”, she told the leaders of her party in Bombay. If they did not like her way, “then remove me”. In Parliament she said: “If anything is going to bring India down, it is the view we form of ourselves.”",
+   "s": [
+    "n-tm-1966-06-03",
+    "p-ls-1966-08-04"
+   ]
+  },
+  {
+   "who": "K. Manoharan of the DMK, August 1966",
+   "t": "He found only one country from which the government had not borrowed money, “and that too because of lack of communication”: “the moon itself”.",
+   "s": [
+    "p-ls-1966-08-02"
+   ]
+  },
+  {
+   "who": "Jagjivan Ram, food minister from March 1967",
+   "t": "He was from Bihar himself. “What are you going to gain by declaring a particular area as a famine area?”, he had asked the government in Patna. All help could be given without the word. But he hid nothing about the grain: “we are living from ship to wagon and from wagon to mouth”.",
+   "s": [
+    "p-ls-1967-05-22"
+   ]
+  },
+  {
+   "who": "M. S. Swaminathan, plant scientist, August 1964",
+   "t": "“We need to break this debilitating cycle of our ship-to-mouth existence”, he told the food minister, as his biographer tells it. “Importing food is like importing unemployment.” He already had the seeds in his hands: short wheat from Mexico.",
+   "s": [
+    "k-scroll-swami"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many died in Bihar?",
+   "t": "Nobody knows. On 28 November 1966 The Times of India spoke of 35 famine deaths around Gaya alone. {jayaprakash-narayan|Jayaprakash Narayan}, who led the relief work, had said that people were starving to death, {hem-barua|Hem Barua} told the House. No, said the food minister: “There are reports of deaths but we have to verify them, that is what he has said.” In April 1967 a relief worker told The New York Times that the records of Bihar were too poor to say. Smallpox had killed more people than anything else, the paper wrote.",
+   "s": [
+    "p-ls-1966-11-29",
+    "w-bihar66"
+   ]
+  },
+  {
+   "q": "Who decided to cut the rupee?",
+   "t": "{indira-gandhi|Indira Gandhi} announced it, and the World Bank had asked for it. But the diplomat B. K. Nehru remembered that {lal-bahadur-shastri|Lal Bahadur Shastri} had already decided it, before he went to {#4-war-1965|Tashkent}. His finance minister was against it and had to go. So the journalist T. N. Ninan retells it from Nehru’s memoirs.",
+   "s": [
+    "k-ninan13",
+    "k-lhi-dev22"
+   ]
+  },
+  {
+   "q": "Did it work?",
+   "t": "At first it hurt. Prices rose, and the promised money came late and was less than promised. But the hole in India’s foreign trade shrank to a tenth within five years. “The devaluation had been required, and had worked”, writes Ninan. Wikipedia is cooler: much of the gain was lost again, because the promised aid never came.",
+   "s": [
+    "k-ninan13",
+    "w-indira"
+   ]
+  }
+ ],
+ "people": [
+  "hiren-mukerjee",
+  "a-k-gopalan",
+  "s-a-dange",
+  "madhu-limaye",
+  "jayaprakash-narayan",
+  "hem-barua",
+  "jyoti-basu",
+  "e-m-s-namboodiripad",
+  "gayatri-devi",
+  "piloo-mody",
+  "minoo-masani",
+  "n-g-ranga",
+  "u-m-trivedi",
+  "atal-bihari-vajpayee",
+  "deendayal-upadhyaya",
+  "m-s-golwalkar",
+  "c-subramaniam",
+  "indira-gandhi",
+  "lal-bahadur-shastri",
+  "k-kamaraj",
+  "utsa-patnaik",
+  "narendra-modi"
+ ]
+}
