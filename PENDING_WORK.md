@@ -57,14 +57,13 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 Files stand in `content/events/4/`, the chapter is still `"ready": false`. Work goes on in the branch `claude/chapter-4-part-2`.
 
-Finished drafts at the Centre: Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966.
+Finished drafts at the Centre: Hindi 1965, the war of 1965, hunger 1966, the cow march of 1966, the election of 1967.
 
 Next, in this order:
 
-1. The election of 1967.
-2. Facts from 1964 to 1975 for all 36 states, and the chapter page. Then the chapter can open early, with a note that more is being written.
-3. At the Centre: Naxalbari 1967, the new seeds, the banks and the split of the Congress 1969, the princes 1971, “Garibi hatao” 1971, Bangladesh 1971, Simla 1972, the judges 1973, the railway strike 1974, Pokhran 1974, the movement of Jayaprakash Narayan up to 12 June 1975.
-4. From the states: Tamil Nadu, West Bengal, Kerala, Shiv Sena, Haryana, Mizoram, Telangana and Andhra, Gujarat, Bastar, Karnataka, Meghalaya, Sikkim, Kashmir, Chipko.
+1. Facts from 1964 to 1975 for all 36 states, and the chapter page. Then the chapter can open early, with a note that more is being written.
+2. At the Centre: Naxalbari 1967, the new seeds, the banks and the split of the Congress 1969, the princes 1971, “Garibi hatao” 1971, Bangladesh 1971, Simla 1972, the judges 1973, the railway strike 1974, Pokhran 1974, the movement of Jayaprakash Narayan up to 12 June 1975.
+3. From the states: Tamil Nadu, West Bengal, Kerala, Shiv Sena, Haryana, Mizoram, Telangana and Andhra, Gujarat, Bastar, Karnataka, Meghalaya, Sikkim, Kashmir, Chipko.
 
 ### Chapter 3
 

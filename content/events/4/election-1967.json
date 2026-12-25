@@ -1,0 +1,669 @@
+{
+ "id": "election-1967",
+ "chapter": 4,
+ "n": 5,
+ "when": "February 1967 to March 1969",
+ "start": "1967-02-17",
+ "place": "All India",
+ "touches": [
+  "delhi",
+  "tamil-nadu",
+  "kerala",
+  "west-bengal",
+  "bihar",
+  "uttar-pradesh",
+  "punjab",
+  "haryana",
+  "odisha",
+  "madhya-pradesh",
+  "rajasthan",
+  "maharashtra",
+  "jharkhand",
+  "chhattisgarh",
+  "uttarakhand"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  },
+  {
+   "n": "Jaipur",
+   "lon": 75.79,
+   "lat": 26.91
+  },
+  {
+   "n": "Chandigarh",
+   "lon": 76.78,
+   "lat": 30.73
+  },
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.61
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.97
+  }
+ ],
+ "title": "The giant falls in half of India",
+ "oneLine": "In February 1967 the Congress nearly loses India. In eight big states other parties take over, often with the help of members who change sides. Most of these governments break within a year or two.",
+ "care": "The police shot at a crowd in Jaipur in March 1967, and people died. We do not name them. The seat numbers of the parties changed from week to week, because members changed sides. We give them for the day of the result.",
+ "story": [
+  {
+   "h": "A tired party asks for votes",
+   "d": "1965 to February 1967",
+   "p": [
+    {
+     "t": "Two wars, two dry years and a cut in the value of the rupee lie behind India. Prices climb, and there is {#4-hunger-1966|hunger} in Bihar. {ram-manohar-lohia|Ram Manohar Lohia} the socialist has an idea for the opposition. In every election so far more than half the votes went to other parties, but they were split. If its rivals stop fighting each other, they can beat it.",
+     "s": [
+      "n-tm-1967-03-10",
+      "l-smohan-lohia10",
+      "l-pratap-noncong18",
+      "w-ge67"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Giants fall",
+   "d": "February 1967",
+   "p": [
+    {
+     "t": "The Congress wins 283 of 520 seats in the Lok Sabha. It had 361. In Madras the president of the party, {k-kamaraj|K. Kamaraj}, loses his home town by 1,285 votes to P. Seenivasan of the DMK. In Bombay {george-fernandes|George Fernandes}, a union leader of 36, beats the minister S. K. Patil. {indira-gandhi|Indira Gandhi} stays Prime Minister and has to take her rival {morarji-desai|Morarji Desai} as her deputy.",
+     "s": [
+      "w-ge67",
+      "w-virudhunagar",
+      "w-kamaraj",
+      "w-georgef",
+      "w-indira"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "New masters",
+   "d": "March to July 1967",
+   "p": [
+    {
+     "t": "Within weeks others govern in Kerala, Madras, West Bengal, Orissa, Punjab and Bihar. In Madras {c-n-annadurai|C. N. Annadurai}’s DMK rules alone. Elsewhere it takes many parties. In Bihar communists, socialists and the Jana Sangh sit in one cabinet. In Haryana, in Uttar Pradesh and in Madhya Pradesh the Congress wins, or nearly wins, and then loses its own men. {charan-singh|Charan Singh} walks out with his followers and becomes chief minister in Lucknow.",
+     "s": [
+      "w-svd",
+      "w-bihar67",
+      "w-raobirender",
+      "w-gnsingh",
+      "w-rnsingh",
+      "w-ems",
+      "w-madras67",
+      "w-wb67",
+      "w-gurnam"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eighty-nine or ninety-three?",
+   "d": "March 1967",
+   "p": [
+    {
+     "t": "In Rajasthan the Congress has 89 members, the others together say they have 93. The Governor calls the Congress. Crowds protest in Jaipur, and the police shoot. On 13 March Delhi takes over the state. {atal-bihari-vajpayee|Atal Bihari Vajpayee} moves a vote of no confidence. On 20 March the government wins it by 257 to 162. In April the Congress forms the government in Jaipur after all.",
+     "s": [
+      "p-ls-1967-03-18",
+      "p-ls-1967-03-20",
+      "w-cmraj"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ram comes, Ram goes",
+   "d": "1967 and 1968",
+   "p": [
+    {
+     "t": "In Haryana a member named Gaya Lal changes his party three times in two weeks. “Aya Ram, Gaya Ram”, people say: Ram has come, Ram has gone. In twelve months nearly 438 such changes are counted across India. In November 1967 the governments of Haryana, West Bengal and Punjab fall within one week, in early 1968 those of Bihar and Uttar Pradesh.",
+     "s": [
+      "w-ayaram",
+      "k-lawcom255",
+      "w-raobirender",
+      "w-ajoy",
+      "w-gurnam",
+      "w-bihar67",
+      "w-svd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Never again on one day",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Lohia dies in October 1967. Several states vote again in 1969, on their own. Until then India had mostly chosen its Parliament and its states together. That is over. In 1985 a law takes the seat from members who change their party. In December 2024 the government of {narendra-modi|Narendra Modi} brings a bill to make all India vote together again.",
+     "s": [
+      "l-pratap-noncong18",
+      "w-onoe",
+      "w-ayaram"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-mr-1967-03-01-p163"
+   ],
+   "from": "Notes of the editor",
+   "h": "Elections",
+   "t": [
+    "In the circumstances popular feeling went against the ruling party and in spite of all organisation, electioneering, cunning, craft and trickery, the party lost power in Bihar, Madras, Kerala, W. Bengal, Uttar Pradesh, Punjab and in one or two other states. The Lok Sabha majority of the party has been greatly reduced and generally speaking, the popular verdict has gone clearly against the ruling party."
+   ]
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1967-03-10"
+   ],
+   "h": "Strength in Weakness",
+   "t": [
+    "The Congress Party lost 96 seats in the lower house of Parliament, held on to only a 17-seat majority in the 521-seat body.",
+    "The elections generally reflected more a protest against the Congress Party than an endorsement for the opposition parties. Nevertheless, the election brought into being for the first time a potent opposition force."
+   ],
+   "note": {
+    "t": "Early counts differ a little. The final result gave the Congress 283 of 520 seats, 78 fewer than in 1962.",
+    "s": [
+     "w-ge67"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "February 1967",
+    "t": "India elects the Lok Sabha and almost all state assemblies, for the last time together.",
+    "s": [
+     "w-ge67",
+     "w-onoe"
+    ]
+   },
+   {
+    "d": "5 March 1967",
+    "t": "Mahamaya Prasad Sinha becomes chief minister of Bihar. Socialists, communists and the Jana Sangh are in his government.",
+    "s": [
+     "w-bihar67"
+    ]
+   },
+   {
+    "d": "13 March 1967",
+    "t": "Delhi puts Rajasthan under President’s rule after shooting in Jaipur.",
+    "s": [
+     "p-ls-1967-03-20"
+    ]
+   },
+   {
+    "d": "20 March 1967",
+    "t": "The first vote of no confidence in the new Parliament fails, 162 to 257.",
+    "s": [
+     "p-ls-1967-03-20"
+    ]
+   },
+   {
+    "d": "24 March 1967",
+    "t": "In Haryana the Congress government is gone after some weeks. Rao Birender Singh, until then a man of the Congress, takes over.",
+    "s": [
+     "w-raobirender"
+    ]
+   },
+   {
+    "d": "3 April 1967",
+    "t": "Charan Singh takes office in Uttar Pradesh.",
+    "s": [
+     "w-svd"
+    ]
+   },
+   {
+    "d": "30 July 1967",
+    "t": "Govind Narayan Singh leaves the Congress and becomes chief minister of Madhya Pradesh.",
+    "s": [
+     "w-gnsingh"
+    ]
+   },
+   {
+    "d": "20 to 25 November 1967",
+    "t": "The governments of Haryana, West Bengal and Punjab fall.",
+    "s": [
+     "w-raobirender",
+     "w-ajoy",
+     "w-gurnam"
+    ]
+   },
+   {
+    "d": "25 February 1968",
+    "t": "Uttar Pradesh comes under President’s rule.",
+    "s": [
+     "w-svd"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Congress seats in the Lok Sabha",
+    "v": "283",
+    "note": "Of 520. In 1962 it had 361",
+    "s": [
+     "w-ge67"
+    ]
+   },
+   {
+    "k": "Congress share of the votes",
+    "v": "40.8 per cent",
+    "note": "In 1962 it was 44.7",
+    "s": [
+     "w-ge67"
+    ]
+   },
+   {
+    "k": "Seats of the Swatantra Party",
+    "v": "44",
+    "note": "In 1962 it had 18",
+    "s": [
+     "w-ge67"
+    ]
+   },
+   {
+    "k": "Seats of the Jana Sangh",
+    "v": "35",
+    "note": "In 1962 it had 14",
+    "s": [
+     "w-ge67"
+    ]
+   },
+   {
+    "k": "Votes that beat Kamaraj in his home town",
+    "v": "1,285",
+    "s": [
+     "w-virudhunagar"
+    ]
+   },
+   {
+    "k": "Changes of party in twelve months",
+    "v": "About 438",
+    "note": "March 1967 to February 1968, counted by the Law Commission",
+    "s": [
+     "k-lawcom255"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Three out of five have left the Congress",
+  "right": "The spell of one party is broken"
+ },
+ "speakers": {
+  "left": "S. A. Dange and the CPI, P. Ramamurti and the CPI(M), and the socialists Ram Manohar Lohia and Surendranath Dwivedy. Later: Surendra Mohan, Apoorvanand and Vijay Pratap, and the CPI(M) of 2024.",
+  "right": "Atal Bihari Vajpayee, Deendayal Upadhyaya and Balraj Madhok of the Jana Sangh, and Gayatri Devi of the Swatantra Party. Later: Ashwani Kumar Chrungoo in Organiser."
+ },
+ "agree": [
+  {
+   "t": "The election itself was a triumph. India had brought about “a peaceful and constitutional revolution which hundreds of violent revolutions would not have achieved”, said the socialist Surendranath Dwivedy. K. Manoharan of the DMK was glad that “battle axes have been replaced by the ballot-boxes”.",
+   "s": [
+    "p-ls-1967-03-20"
+   ]
+  },
+  {
+   "t": "In Rajasthan the assembly should have been left to decide. On 20 March {s-a-dange|S. A. Dange} of the CPI, {gayatri-devi|Gayatri Devi} of the Swatantra Party and {atal-bihari-vajpayee|Atal Bihari Vajpayee} of the Jana Sangh stood on the same side of the vote.",
+   "s": [
+    "p-ls-1967-03-20"
+   ]
+  },
+  {
+   "t": "Too many members were for sale. {deendayal-upadhyaya|Deendayal Upadhyaya} called it opportunism. Dange joked in Parliament that he was “not waiting for 25 of them to walk over to my side”, because then “some 30 or so from this side might walk over to that side”.",
+   "s": [
+    "r-ddu-calicut67",
+    "p-ls-1967-03-20"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the voters punish?",
+   "left": {
+    "by": [
+     {
+      "p": "s-a-dange",
+      "w": "1967"
+     },
+     {
+      "p": "p-ramamurti",
+      "w": "1967"
+     }
+    ],
+    "t": "Twenty years of rule for the few, said the Left. “The question of food crisis was there, starvation was there and unemployment was there”, S. A. Dange of the CPI told the Lok Sabha in March 1967. The Congress had answered with “ordinances, arrests, firings”. Now “three Indians out of five have gone out of the orbit of Congress power”. P. Ramamurti of the CPI(M) read the result as an answer to its policies: “39 per cent of the people have voted for you.” Even those votes, he said, were won with the money of big business and with the help of officials.",
+    "s": [
+     "p-ls-1967-03-20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The Jana Sangh",
+      "w": "1967"
+     },
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1967"
+     }
+    ],
+    "t": "A party that had stopped serving, said the Right. “With all this planning the lot of the common man is worse off. The middle class is completely crushed”, says the Jana Sangh’s manifesto of 1967. It had promised “a democratic revolution through this fourth general election”. In December Deendayal Upadhyaya looked back as the new president of the party. For half a century the country’s mind had been “dominated by the Congress and its ideology”, he said. Now “the process has started for Congress’s gradual withering away”. And his own party had shown that it could one day take its place.",
+    "s": [
+     "r-js-man67",
+     "r-ddu-calicut67"
+    ]
+   }
+  },
+  {
+   "q": "May enemies share one government?",
+   "left": {
+    "by": [
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1967"
+     },
+     {
+      "n": "The CPI",
+      "w": "1967"
+     },
+     {
+      "p": "s-a-dange",
+      "w": "1967"
+     }
+    ],
+    "t": "Yes, to break the hold of one party. That was Lohia’s idea, and he set a condition: within six months each new government had to carry out a real reform. The CPI had refused any front with the Jana Sangh before the vote. After it, the party took seats beside the Jana Sangh in Bihar. In Bihar and Uttar Pradesh people were “not prepared to understand if our party keeps out”, it wrote in April. S. A. Dange called it tactics. “We know when to be with whom and for what purpose”, he said, “because our ultimate aim is the democratic Republic of India to prosper and to herald socialism.”",
+    "s": [
+     "l-smohan-lohia10",
+     "l-cpi-rev67",
+     "w-bihar67",
+     "p-ls-1967-03-20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1967"
+     },
+     {
+      "p": "gayatri-devi",
+      "w": "1967"
+     }
+    ],
+    "t": "Yes, said Deendayal Upadhyaya, and it did India good. The new governments were “a commendable step toward eradicating political untouchability”. Until then parties had not touched each other. “Whatever be the future of these coalition governments, I wish we are able to conserve this achievement.” He also saw their weakness: they lived “under a shadow of uncertainty”. Gayatri Devi told how it was done in Rajasthan. The Swatantra Party, the Jana Sangh and the socialists wrote a programme of fifteen points. When the one communist in the assembly saw it, he joined them too.",
+    "s": [
+     "r-ddu-calicut67",
+     "p-ls-1967-03-20"
+    ]
+   }
+  },
+  {
+   "q": "Who broke the new governments?",
+   "left": {
+    "by": [
+     {
+      "p": "s-a-dange",
+      "w": "1967"
+     },
+     {
+      "p": "p-ramamurti",
+      "w": "1967"
+     },
+     {
+      "n": "Surendranath Dwivedy",
+      "w": "1967"
+     }
+    ],
+    "t": "The Congress, from Delhi, said the Left. Its new ministers had been in office for five hours when they put Rajasthan under Delhi’s rule. S. A. Dange saw a plan in it: “hold the morale, stop Rajasthan”, and then “buy over or do something” to keep Uttar Pradesh. P. Ramamurti pointed at the Governor. The Central Government “is itself a party to that decision”, he said. “The conspiracy comes in this way.” Surendranath Dwivedy foretold the next step. They would “catch hold of some weaklings”, and then the old chief minister would come back. “They are murdering democracy.” In April the Congress did come back to power in Jaipur.",
+    "s": [
+     "p-ls-1967-03-20",
+     "w-cmraj"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1967"
+     },
+     {
+      "p": "balraj-madhok",
+      "w": "1967"
+     },
+     {
+      "p": "deendayal-upadhyaya",
+      "w": "1967"
+     }
+    ],
+    "t": "“Is the murder of democracy in one Rajasthan not enough?”, asked Atal Bihari Vajpayee in Hindi. The other governments without the Congress should be ready for the same treatment, he warned. Balraj Madhok described how it was done: with a curfew for the opposition, while the men of the Congress were “trying to purchase independents, intimidating others and offering bribes to some”. Deendayal Upadhyaya gave a number. “Ninety-nine per cent of those guilty of floor-crossing are either Congressmen or ex-Congressmen.” The Governors had helped the Congress “to worm its way into office” in Rajasthan and Uttar Pradesh.",
+    "s": [
+     "p-ls-1967-03-20",
+     "r-ddu-calicut67"
+    ]
+   }
+  },
+  {
+   "q": "Should all India vote on one day again?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "No, says the CPI(M). In September 2024 the cabinet of Narendra Modi accepted a plan for elections to Parliament and to all states together. If a state government falls early, the new one would then serve only for the time that is left. That “will undermine the parliamentary democratic system itself and the federal structure”, wrote the party’s Polit Bureau. It called on every party that values democracy to “unitedly thwart this pernicious move”. The party “will strongly oppose any move to amend the Constitution for this purpose”. It fears for the right of a state to choose for itself, at its own time.",
+    "s": [
+     "l-cpim-onoe24",
+     "w-onoe"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     },
+     {
+      "n": "Ashwani Kumar Chrungoo in Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "Yes, says the BJP. Narendra Modi has wanted it since 2014, to save money and to keep work from stopping for one election after another. India did vote together from 1952 to 1967, writes Ashwani Kumar Chrungoo in Organiser, and federal India was not harmed by it. In 1967 the Congress lost eight states in just such an election. What broke the rhythm was not the voters. It was the “toppling of state governments during the Indira Gandhi regime”, the split of the Congress in 1969 and the early election of 1971.",
+    "s": [
+     "w-onoe",
+     "r-org-onoe24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "s-a-dange",
+    "who": "S. A. Dange",
+    "role": "Communist Party of India, in the Lok Sabha",
+    "when": "20 March 1967",
+    "text": "We, of the Opposition parties, certainly while differing on certain essentials of programme had at least one approach, that the Congress after its 19 years of rule has ceased to have the confidence of the people and should be defeated at the polls and that a democratic government be instituted in its place.",
+    "s": [
+     "p-ls-1967-03-20"
+    ]
+   },
+   {
+    "who": "Surendranath Dwivedy",
+    "role": "Praja Socialist Party, in the Lok Sabha",
+    "when": "20 March 1967",
+    "text": "Too long this party, by enjoying power without any strong alternative or opposition to it, has treated the Constitution, the State and the Government machinery for the advantage and convenience of the party as if the party and the Constitution are synonymous.",
+    "s": [
+     "p-ls-1967-03-20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "20 March 1967",
+    "text": "Now it is said that we let governments without the Congress be formed in many states. What does it matter if one was not formed in Rajasthan? That is like saying that there is only one stain on our robe, and the rest of the robe is clean.",
+    "s": [
+     "p-ls-1967-03-20"
+    ]
+   },
+   {
+    "p": "deendayal-upadhyaya",
+    "who": "Deendayal Upadhyaya",
+    "role": "President of the Jana Sangh, at Calicut",
+    "when": "December 1967",
+    "text": "With the Fourth General Election, the process has started for Congress’s gradual withering away.",
+    "s": [
+     "r-ddu-calicut67"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did you open the door to the Jana Sangh?",
+    "a": "Some on the Left say so today. The “biggest gainer of the coalition experiment was to be the RSS and its political wing, the Jan Sangh”, writes Apoorvanand in 2017. Before 1967 the communists had been the first party of the opposition. The CPI’s own review of April 1967 counted the loss, and it called it right to reject a front with the Jana Sangh or the Swatantra Party. But where the voters had chosen both, it said, whoever went against their mood risked being “completely wiped out”. Vijay Pratap, a friend of Lohia’s ideas, answers for him. He wanted to bring opposites together and to change them. Had he lived, he would have turned the same weapon on the BJP.",
+    "s": [
+     "l-apoorv-67",
+     "l-cpi-rev67",
+     "l-pratap-noncong18"
+    ]
+   },
+   {
+    "q": "Why did the partners last only months?",
+    "a": "They agreed on whom to remove, not on what to do. In Uttar Pradesh the socialists wanted no more land tax from the smallest farms, and English out of the offices. Charan Singh said there was no money for the first. Two socialist ministers let themselves be arrested in a protest, and in January 1968 their party left him. Lohia had demanded such results within six months. To Surendra Mohan, a socialist, that was the point of it: a government that changes nothing deserves to fall. The voters did not wait for a second try. In 1971 they gave Indira Gandhi a great majority.",
+    "s": [
+     "w-svd",
+     "l-smohan-lohia10",
+     "w-indira"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If communists are the danger, why govern with them?",
+    "a": "In Punjab and in Bihar the Jana Sangh sat in one government with communists, and in Uttar Pradesh fourteen communists stood behind the same chief minister. Its weekly Organiser explained it, and the communists enjoyed quoting it: after all, all are “sons of Bharat Mata”. Upadhyaya praised the end of “political untouchability”, but he warned as well. Some partners “failed to appreciate the ideological limitations” of such governments. The Swatantra Party, which had gone with the communists in Rajasthan, later wrote {#3-communist-split|a whole paper} against the Jana Sangh’s friendship with them.",
+    "s": [
+     "w-gurnam",
+     "w-bihar67",
+     "w-svd",
+     "l-cpi-rev67",
+     "r-ddu-calicut67",
+     "p-ls-1967-03-20",
+     "r-swat-js70"
+    ]
+   },
+   {
+    "q": "Was it the comeback of the princes?",
+    "a": "Many winners on the Right had been rulers or came from their houses. The man who was to govern Rajasthan was Maharawal Lakshman Singh of Dungarpur. Orissa got the last ruler of Patna. Vijaya Raje Scindia of Gwalior won for the Swatantra Party and the Jana Sangh. “Inside and outside, Princes are united”, mocked E. K. Nayanar of the CPI(M). Karni Singh of the house of Bikaner, a member without a party, answered such talk. Nobody can pick their parents, he said, and “the Congress party has most of them”. The voters had known whom they chose.",
+    "s": [
+     "p-ls-1967-03-18",
+     "p-ls-1967-03-20",
+     "w-rnsingh",
+     "w-vrscindia"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "K. Manoharan, DMK, 20 March 1967",
+   "t": "He was glad that “the mighty, monolithic structure of the Congress party has been dwarfed in Tamil Nad”. He asked for “cooperative federalism”: no father wants his children to “depend completely on him for anything and everything for years to come”.",
+   "s": [
+    "p-ls-1967-03-20"
+   ]
+  },
+  {
+   "who": "Indira Gandhi, Prime Minister, 20 March 1967",
+   "t": "These were “the growing pangs of democracy”. One of the first things she did, she said, “was to extend my hand of cooperation and friendship to the non-Congress Chief Ministers”.",
+   "s": [
+    "p-ls-1967-03-20"
+   ]
+  },
+  {
+   "who": "Y. B. Chavan, home minister, 20 March 1967",
+   "t": "“I am sorry that the Congress was defeated, but, I am proud that the country has done well.” To the new governments he said: “Wherever you have your own government, run them properly; do service to the people.”",
+   "s": [
+    "p-ls-1967-03-20"
+   ]
+  },
+  {
+   "who": "Karni Singh of Bikaner, a member without a party, 18 March 1967",
+   "t": "He wished for two strong parties. “The people have shown by their verdict that they cannot tolerate a steam-roller democracy.” The parties of the right should merge into one, he said, and those of the left into another.",
+   "s": [
+    "p-ls-1967-03-18"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who really won in February 1967?",
+   "t": "The Congress had the seats: “The proof is that we are sitting here”, said {yashwantrao-chavan|Y. B. Chavan}. But six voters in ten had chosen somebody else. With seats shared out by votes, said {s-a-dange|S. A. Dange}, the Congress would not have a majority. TIME saw a protest against one party more than a wish for another.",
+   "s": [
+    "p-ls-1967-03-20",
+    "w-ge67",
+    "n-tm-1967-03-10"
+   ]
+  },
+  {
+   "q": "Who had the majority in Rajasthan?",
+   "t": "The opposition said 93, with signatures. The Congress said 89 and more to come. Even the Governor, a Congress member told the House, had heard from some independents that they were with both. {gayatri-devi|Gayatri Devi} said that the police had carried one man off from his own victory party. No vote was held in the assembly before Delhi took over.",
+   "s": [
+    "p-ls-1967-03-20"
+   ]
+  },
+  {
+   "q": "How many changed sides?",
+   "t": "The Law Commission writes of 438 changes in the twelve months after the election. PRS Legislative Research counts 1,969 in the assemblies and 142 in Parliament from 1967 to 1971. It adds that 32 governments fell and that 212 of those who changed were made ministers.",
+   "s": [
+    "k-lawcom255",
+    "k-prs-defect11"
+   ]
+  }
+ ],
+ "people": [
+  "s-a-dange",
+  "p-ramamurti",
+  "ram-manohar-lohia",
+  "george-fernandes",
+  "e-m-s-namboodiripad",
+  "jyoti-basu",
+  "atal-bihari-vajpayee",
+  "deendayal-upadhyaya",
+  "balraj-madhok",
+  "gayatri-devi",
+  "vijaya-raje-scindia",
+  "narendra-modi",
+  "indira-gandhi",
+  "k-kamaraj",
+  "morarji-desai",
+  "yashwantrao-chavan",
+  "charan-singh",
+  "c-n-annadurai"
+ ]
+}
