@@ -148,7 +148,7 @@
 "k-m-ashraf": {"name": "K. M. Ashraf", "role": "Historian and communist leader", "camp": "left", "first": 2, "places": ["rajasthan"]},
 "p-ramamurti": {"name": "P. Ramamurti", "role": "Communist and trade union leader from Madras", "camp": "left", "img": {"src": "assets/img/people/p-ramamurti.webp"}, "first": 2, "places": ["tamil-nadu"]},
 "s-a-dange": {"name": "S. A. Dange", "role": "A founder of the Communist Party, union leader in Bombay", "camp": "left", "img": {"src": "assets/img/people/s-a-dange.webp"}, "first": 2, "places": ["maharashtra"]},
-"a-k-roy": {"name": "A. K. Roy", "role": "Marxist trade unionist from Dhanbad", "camp": "left", "img": {"src": "assets/img/people/a-k-roy.webp"}, "places": ["jharkhand"]},
+"a-k-roy": {"name": "A. K. Roy", "role": "Marxist trade unionist from Dhanbad", "camp": "left", "img": {"src": "assets/img/people/a-k-roy.webp"}, "first": 4, "places": ["jharkhand"]},
 "digvijaynath": {"name": "Mahant Digvijaynath", "role": "Head of the Gorakhnath monastery, Hindu Mahasabha leader", "camp": "right", "first": 2, "places": ["uttar-pradesh"]},
 "amit-shah": {"name": "Amit Shah", "role": "Home Minister since 2019", "camp": "right", "img": {"src": "assets/img/people/amit-shah.webp"}},
 "v-p-menon": {"name": "V. P. Menon", "role": "Civil servant, secretary of Patel’s States Department", "camp": "centre", "first": 2},
