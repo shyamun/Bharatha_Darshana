@@ -25,6 +25,147 @@
    ]
   }
  ],
+ "story": [
+  {
+   "h": "The first vote",
+   "d": "1950 – 1952",
+   "p": [
+    {
+     "t": "In the spring of 1950 the state gagged {#3-two-weeklies|two small weeklies}, one close to the communists and one close to the RSS. The Supreme Court freed them, and {jawaharlal-nehru|Nehru} had the Constitution changed. {syama-prasad-mookerjee|Syama Prasad Mookerjee} founded a new party, the Jana Sangh. Then India held {#3-first-election|its first election}, and Nehru’s Congress won almost three seats in four. {b-r-ambedkar|Ambedkar} had left the government over {#3-hindu-code|the Hindu Code}, and now he lost his seat too. His laws for wives and daughters came later, in four pieces.",
+     "s": [
+      "k-burra",
+      "k-chandrachud",
+      "r-madhok-spm",
+      "w-election51",
+      "p-ambedkar14",
+      "w-ambedkar",
+      "w-hma"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two deaths and a school",
+   "d": "1952 – 1954",
+   "p": [
+    {
+     "t": "In December 1952 {potti-sriramulu|Potti Sriramulu} starved himself to death in Madras for a state of the Telugu speakers. In June 1953 Mookerjee died {#3-mookerjee-kashmir|as a prisoner in Kashmir}. Weeks later its prime minister, {sheikh-abdullah|Sheikh Abdullah}, was locked up too. In Madras {c-rajagopalachari|C. Rajagopalachari} cut {#3-madras-schools-1953|the school day in the villages} to three hours. It cost him his office.",
+     "s": [
+      "w-sreeramulu",
+      "w-mookerjee",
+      "w-abdullah",
+      "w-kulakalvi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new map",
+   "d": "1953 – 1956",
+   "p": [
+    {
+     "t": "Andhra was the first state made for a language, and {#3-andhra-1955|its first government} fell by one vote. A commission travelled through the whole country. On 1 November 1956 {#3-new-map|a new map} came into force. In Madhya Pradesh a retired judge put {#3-niyogi-1956|ninety-nine questions} about the work of the Christian missions. And in October 1956 Ambedkar {#3-ambedkar-buddha|became a Buddhist}, together with hundreds of thousands of his people. Less than two months later he was dead.",
+     "s": [
+      "w-andhrastate",
+      "p-ala-1954-11-06",
+      "p-src",
+      "w-sract",
+      "p-niyogi",
+      "w-dalitbud",
+      "w-ambedkar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Land, steel and rice",
+   "d": "1951 – 1960",
+   "p": [
+    {
+     "t": "The old landlords lost their rents, and {vinoba-bhave|Vinoba Bhave} walked from village to village and asked for {#3-land-for-the-tiller|land as a gift}. Nehru planned dams and steel mills {#3-plans-and-swatantra|five years at a time}. When he wanted farmers to plough together, Rajagopalachari, now eighty, helped to found a party against him, Swatantra. {#3-kerala-1959|Kerala} voted the communists into office, and Delhi dismissed them after 28 months. One month later the police of Calcutta fired at {#3-bengal-food-1959|people who asked for rice}.",
+     "s": [
+      "w-bhoodan",
+      "w-plans",
+      "w-swatantra",
+      "w-kerala57",
+      "w-presrule",
+      "w-foodmovement"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "China, and the end",
+   "d": "1959 – 1964",
+   "p": [
+    {
+     "t": "In March 1959 the {dalai-lama|Dalai Lama} {#3-tibet-1959|fled to India}. In the autumn of 1962 China attacked across the Himalayas and {#3-china-war|beat the Indian army} within a month. The next summer {ram-manohar-lohia|Ram Manohar Lohia} told Nehru to his face that 27 crore Indians lived on {#3-three-annas|three annas a day}. In April 1964 the Communist Party began to {#3-communist-split|break in two}. On 27 May {#3-nehru-dies|Nehru died}, and {lal-bahadur-shastri|Lal Bahadur Shastri} followed him.",
+     "s": [
+      "w-dalai",
+      "w-sinowar",
+      "p-ls-1963-08-21",
+      "w-cpisplit",
+      "w-nehru-death",
+      "k-time-jun64"
+     ]
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "k": "People on the first voters’ list",
+   "v": "17.3 crore",
+   "note": "Without Jammu and Kashmir. Fewer than half came to vote",
+   "s": [
+    "w-election51",
+    "k-lhi-election"
+   ]
+  },
+  {
+   "k": "States on the new map of 1956",
+   "v": "14",
+   "note": "Before, there were 27. Six more areas were run from Delhi",
+   "s": [
+    "w-sract",
+    "p-src"
+   ]
+  },
+  {
+   "k": "Nehru’s time as Prime Minister",
+   "v": "16 years, 286 days",
+   "note": "From 15 August 1947",
+   "s": [
+    "w-nehru",
+    "k-dh-nmml"
+   ]
+  },
+  {
+   "k": "Indian soldiers killed in the war with China",
+   "v": "1,383",
+   "note": "Another 1,696 were missing",
+   "s": [
+    "w-sinowar"
+   ]
+  },
+  {
+   "k": "A communist government in Kerala",
+   "v": "28 months",
+   "note": "April 1957 to July 1959",
+   "s": [
+    "w-kerala57",
+    "w-presrule"
+   ]
+  },
+  {
+   "k": "Seats of the Jana Sangh in the Lok Sabha",
+   "v": "3, then 4, then 14",
+   "note": "In 1952, 1957 and 1962",
+   "s": [
+    "k-sharma69"
+   ]
+  }
+ ],
  "before": [
   {
    "d": "1927",
@@ -151,7 +292,9 @@
   "govind-das",
   "gulzarilal-nanda",
   "hifzur-rahman",
+  "hukam-singh",
   "kailash-nath-katju",
+  "partap-singh-kairon",
   "rajendra-prasad",
   "t-prakasam",
   "vallabhbhai-patel",
@@ -165,11 +308,11 @@
   "ram-manohar-lohia",
   "jayaprakash-narayan",
   "ajoy-ghosh",
+  "pc-joshi",
   "ashok-mehta",
+  "harkishan-singh-surjeet",
   "jyoti-basu",
   "p-sundarayya",
-  "pc-joshi",
-  "harkishan-singh-surjeet",
   "hem-barua",
   "indulal-yagnik",
   "p-jeevanandham",
@@ -180,12 +323,12 @@
   "v-k-krishna-menon",
   "m-s-golwalkar",
   "atal-bihari-vajpayee",
-  "n-c-chatterjee",
   "deendayal-upadhyaya",
+  "n-c-chatterjee",
   "minoo-masani",
   "n-g-ranga",
-  "syama-prasad-mookerjee",
   "balraj-madhok",
+  "syama-prasad-mookerjee",
   "k-m-munshi",
   "dattopant-thengadi",
   "k-r-malkani",
@@ -205,6 +348,7 @@
   "jaipal-singh-munda",
   "p-k-atre",
   "potti-sriramulu",
+  "sant-fateh-singh",
   "tara-singh",
   "williamson-sangma"
  ],
@@ -572,147 +716,7 @@
   "bengal-food-1959",
   "bombay-1960",
   "assam-1960",
-  "jabalpur-1961"
- ],
- "story": [
-  {
-   "h": "The first vote",
-   "d": "1950 – 1952",
-   "p": [
-    {
-     "t": "In the spring of 1950 the state gagged {#3-two-weeklies|two small weeklies}, one close to the communists and one close to the RSS. The Supreme Court freed them, and {jawaharlal-nehru|Nehru} had the Constitution changed. {syama-prasad-mookerjee|Syama Prasad Mookerjee} founded a new party, the Jana Sangh. Then India held {#3-first-election|its first election}, and Nehru’s Congress won almost three seats in four. {b-r-ambedkar|Ambedkar} had left the government over {#3-hindu-code|the Hindu Code}, and now he lost his seat too. His laws for wives and daughters came later, in four pieces.",
-     "s": [
-      "k-burra",
-      "k-chandrachud",
-      "r-madhok-spm",
-      "w-election51",
-      "p-ambedkar14",
-      "w-ambedkar",
-      "w-hma"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Two deaths and a school",
-   "d": "1952 – 1954",
-   "p": [
-    {
-     "t": "In December 1952 {potti-sriramulu|Potti Sriramulu} starved himself to death in Madras for a state of the Telugu speakers. In June 1953 Mookerjee died {#3-mookerjee-kashmir|as a prisoner in Kashmir}. Weeks later its prime minister, {sheikh-abdullah|Sheikh Abdullah}, was locked up too. In Madras {c-rajagopalachari|C. Rajagopalachari} cut {#3-madras-schools-1953|the school day in the villages} to three hours. It cost him his office.",
-     "s": [
-      "w-sreeramulu",
-      "w-mookerjee",
-      "w-abdullah",
-      "w-kulakalvi"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "A new map",
-   "d": "1953 – 1956",
-   "p": [
-    {
-     "t": "Andhra was the first state made for a language, and {#3-andhra-1955|its first government} fell by one vote. A commission travelled through the whole country. On 1 November 1956 {#3-new-map|a new map} came into force. In Madhya Pradesh a retired judge put {#3-niyogi-1956|ninety-nine questions} about the work of the Christian missions. And in October 1956 Ambedkar {#3-ambedkar-buddha|became a Buddhist}, together with hundreds of thousands of his people. Less than two months later he was dead.",
-     "s": [
-      "w-andhrastate",
-      "p-ala-1954-11-06",
-      "p-src",
-      "w-sract",
-      "p-niyogi",
-      "w-dalitbud",
-      "w-ambedkar"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Land, steel and rice",
-   "d": "1951 – 1960",
-   "p": [
-    {
-     "t": "The old landlords lost their rents, and {vinoba-bhave|Vinoba Bhave} walked from village to village and asked for {#3-land-for-the-tiller|land as a gift}. Nehru planned dams and steel mills {#3-plans-and-swatantra|five years at a time}. When he wanted farmers to plough together, Rajagopalachari, now eighty, helped to found a party against him, Swatantra. {#3-kerala-1959|Kerala} voted the communists into office, and Delhi dismissed them after 28 months. One month later the police of Calcutta fired at {#3-bengal-food-1959|people who asked for rice}.",
-     "s": [
-      "w-bhoodan",
-      "w-plans",
-      "w-swatantra",
-      "w-kerala57",
-      "w-presrule",
-      "w-foodmovement"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "China, and the end",
-   "d": "1959 – 1964",
-   "p": [
-    {
-     "t": "In March 1959 the {dalai-lama|Dalai Lama} {#3-tibet-1959|fled to India}. In the autumn of 1962 China attacked across the Himalayas and {#3-china-war|beat the Indian army} within a month. The next summer {ram-manohar-lohia|Ram Manohar Lohia} told Nehru to his face that 27 crore Indians lived on {#3-three-annas|three annas a day}. In April 1964 the Communist Party began to {#3-communist-split|break in two}. On 27 May {#3-nehru-dies|Nehru died}, and {lal-bahadur-shastri|Lal Bahadur Shastri} followed him.",
-     "s": [
-      "w-dalai",
-      "w-sinowar",
-      "p-ls-1963-08-21",
-      "w-cpisplit",
-      "w-nehru-death",
-      "k-time-jun64"
-     ]
-    }
-   ]
-  }
- ],
- "numbers": [
-  {
-   "k": "People on the first voters’ list",
-   "v": "17.3 crore",
-   "note": "Without Jammu and Kashmir. Fewer than half came to vote",
-   "s": [
-    "w-election51",
-    "k-lhi-election"
-   ]
-  },
-  {
-   "k": "States on the new map of 1956",
-   "v": "14",
-   "note": "Before, there were 27. Six more areas were run from Delhi",
-   "s": [
-    "w-sract",
-    "p-src"
-   ]
-  },
-  {
-   "k": "Nehru’s time as Prime Minister",
-   "v": "16 years, 286 days",
-   "note": "From 15 August 1947",
-   "s": [
-    "w-nehru",
-    "k-dh-nmml"
-   ]
-  },
-  {
-   "k": "Indian soldiers killed in the war with China",
-   "v": "1,383",
-   "note": "Another 1,696 were missing",
-   "s": [
-    "w-sinowar"
-   ]
-  },
-  {
-   "k": "A communist government in Kerala",
-   "v": "28 months",
-   "note": "April 1957 to July 1959",
-   "s": [
-    "w-kerala57",
-    "w-presrule"
-   ]
-  },
-  {
-   "k": "Seats of the Jana Sangh in the Lok Sabha",
-   "v": "3, then 4, then 14",
-   "note": "In 1952, 1957 and 1962",
-   "s": [
-    "k-sharma69"
-   ]
-  }
+  "jabalpur-1961",
+  "punjab-1961"
  ]
 }

@@ -8,7 +8,9 @@
 - Three new people for it: the poet and socialist Hem Barua, Chief Minister Bimala Prasad Chaliha, and Williamson Sangma, who led the hills to Meghalaya.
 - **Madhya Pradesh, 1961: “Our health is not good”.** The riot of Jabalpur, the neighbours who saved each other, the three days in Parliament, and the law of August 1961 against stirring up hatred. Both sides speak on four questions: what turned a crime into a riot, who failed to stop it, whether there is one communalism or two, and whether a law can stop a riot. The page names neither the victim of the crime nor the family.
 - Four new people for it: Frank Anthony, Kailash Nath Katju, Maulana Hifzur Rahman and Seth Govind Das.
-- Fourteen more portraits, all free to use: 73 of 125 people have one.
+- **Punjab, 1955–1962: “A vow at the Golden Temple”.** The demand for a state of the Punjabi language, the full jails of 1960, the two fasts, and the old leader who had to clean shoes because he broke his vow. Six newspaper reports. Both sides speak on four questions: whether a right demand was in the wrong hands, whether a hungry man may force a government, whether the hand of the state was too hard, and how foes became partners. Four voices stand outside the two camps, two of them from the Akali Dal.
+- Three new people for it: Partap Singh Kairon, Sant Fateh Singh and Sardar Hukam Singh. The page of Master Tara Singh now goes on after 1947.
+- Fourteen more portraits, all free to use: 73 of 128 people have one.
 
 ## 0.6: Chapter 3, Nehru's India (24 December 2026)
 

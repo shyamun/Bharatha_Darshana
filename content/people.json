@@ -787,24 +787,29 @@
    "life": "1885–1967",
    "camp": "outside",
    "bio": {
-    "t": "He spoke for the Sikhs in the talks of the 1940s, opposed the Rajaji formula and, in March 1947, led the protest against Pakistan in Lahore.",
+    "t": "Born Nanak Chand in a Hindu family near Rawalpindi, he became a Sikh as a boy. He was a schoolteacher, so all called him Master. He spoke for the Sikhs in the talks of the 1940s, opposed the Rajaji formula and in March 1947 led the protest against Pakistan in Lahore. After independence he asked for a state of the Punjabi language, and went to jail for it. In August 1961 he fasted in the Golden Temple and gave up after 48 days. Five elders of his faith made him clean shoes for it. He died in November 1967, a year after the state had come.",
     "s": [
      "w-tara",
-     "w-rajaji-formula"
+     "w-rajaji-formula",
+     "k-eos-tara",
+     "k-eos-suba"
     ]
    },
    "left": {
-    "t": "For the Left he was a leader who answered one religious claim with another. Dhanwantri’s report puts armed Akali bands beside the League’s in the guilt of 1947.",
+    "t": "For the Left he was a leader who answered one religious claim with another. Dhanwantri’s report puts armed Akali bands beside the League’s in the guilt of 1947. In 1961 the communists wanted a state for Punjabi too. P. C. Joshi called him “the worst possible advocate” of it.",
     "s": [
      "p-dhanwantri",
-     "w-tara"
+     "w-tara",
+     "l-na-pb-sep10"
     ]
    },
    "right": {
-    "t": "He stood with the Mahasabha for an undivided India in 1944, and in March 1947 he said no to Pakistan in Lahore itself. The Right remembers him as a man who did not bend.",
+    "t": "He stood with the Mahasabha for an undivided India in 1944, and in March 1947 he said no to Pakistan in Lahore itself. In 1961 Balraj Madhok saw another man in him: “His model is Jinnah.” Yet he thanked M. S. Golwalkar for asking Hindus to name Punjabi as their mother tongue.",
     "s": [
      "r-keer",
-     "w-tara"
+     "w-tara",
+     "p-ls-1961-08-29",
+     "r-ddu-sarma"
     ]
    }
   },
@@ -3517,6 +3522,91 @@
     "s": [
      "w-govinddas",
      "p-ls-1961-02-21"
+    ]
+   }
+  },
+  "partap-singh-kairon": {
+   "name": "Partap Singh Kairon",
+   "role": "Chief minister of Punjab, 1956–64",
+   "life": "1901–1965",
+   "camp": "centre",
+   "bio": {
+    "t": "Born in the village of Kairon near Amritsar, where his father had founded a school for Sikh girls. In America he worked on farms and in factories and took a degree in political science. The British jailed him in 1932 and again in 1942. After Partition he helped to settle over three million refugees. He had the scattered strips of the farmers joined into whole fields. Though a Sikh himself, he put down the Akali Dal with a hard hand. In 1964 he resigned after an inquiry. In February 1965 he was shot dead in his car on the road from Delhi.",
+    "s": [
+     "k-eos-kairon",
+     "k-eos-suba",
+     "k-trib-kairon99",
+     "w-kairon"
+    ]
+   },
+   "left": {
+    "t": "P. C. Joshi wrote in August 1961 that he had “no other answer ready” than “his police, their dandas and rifles”. In September 1963 the Supreme Court found bad faith in what he had done to a doctor in the state’s service. Ram Manohar Lohia pressed Nehru to change his mind about him. Hem Barua accused Nehru of trying “to shield the Chief Minister”.",
+    "s": [
+     "l-na-pb-aug20",
+     "p-ls-1963-09-06"
+    ]
+   },
+   "right": {
+    "t": "On the same day in Parliament N. G. Ranga of the Swatantra Party asked that he should go “in all decency”, to save Nehru’s good name as well as his own. Freedom First had spoken of a “reign of terror” in Punjab in December 1960. It called his arrests of June 1961 “arbitrary as well as reckless”.",
+    "s": [
+     "p-ls-1963-09-06",
+     "r-ff-dec60",
+     "r-ff-jul61"
+    ]
+   }
+  },
+  "sant-fateh-singh": {
+   "name": "Sant Fateh Singh",
+   "role": "Preacher, leader of the Akali Dal",
+   "life": "1911–1972",
+   "camp": "outside",
+   "bio": {
+    "t": "Born in Badiala near Bathinda. He never went to school and learned to read only at thirteen. As a young man he preached in Ganganagar, on the edge of the desert, and founded gurdwaras, schools and an orphanage. In 1960, with Master Tara Singh in jail, he led the movement for a Punjabi-speaking state from the Golden Temple. He fasted for 22 days. In 1962 he broke with Tara Singh and took over the board of the Sikh temples. Four years later the new state came. He left politics in March 1972 and died that autumn.",
+    "s": [
+     "w-fateh",
+     "k-eos-suba"
+    ]
+   },
+   "left": {
+    "t": "The communists had kept away from Master Tara Singh, who mixed the language with the faith. Sant Fateh Singh spoke of the language alone. So the party joined hands with him, writes the scholar Paul Brass, and in 1967 it entered a government led by the Akalis.",
+    "s": [
+     "k-brass",
+     "w-gurnam"
+    ]
+   },
+   "right": {
+    "t": "M. S. Golwalkar wrote of his “‘ultimatum’ of fasting and self-immolation” in 1965. When Pakistan attacked, he noted, the Sant took it back. In March 1966 Atal Bihari Vajpayee was still against the new state. One year later the Jana Sangh sat in the government of Punjab beside the Akalis.",
+    "s": [
+     "r-golwalkar",
+     "p-suba-report",
+     "k-brass"
+    ]
+   }
+  },
+  "hukam-singh": {
+   "name": "Sardar Hukam Singh",
+   "role": "First Akali Dal, then Congress; Speaker of the Lok Sabha, 1962–67",
+   "life": "1895–1983",
+   "camp": "centre",
+   "bio": {
+    "t": "A lawyer from Montgomery, today Sahiwal in Pakistan. In 1924 the British jailed him in the struggle for the Sikh temples. In August 1947 he led people of his town to safety, until a British officer took him away at night in a uniform. In the Constituent Assembly he spoke for the Akali Dal. He refused to sign the Constitution, because it did not protect the Sikhs as a minority. In 1956 the Lok Sabha made him its Deputy Speaker while he still sat in the opposition. Later he joined the Congress. In 1966 his committee asked for a Punjab of the Punjabi language.",
+    "s": [
+     "w-hukam",
+     "p-suba-report"
+    ]
+   },
+   "left": {
+    "t": "In August 1961 the communists wanted the new state, and he, once its champion, put peace between Hindus and Sikhs first. Five years later Hiren Mukerjee sat in his committee and signed its report without a word of protest.",
+    "s": [
+     "p-ls-1961-08-29",
+     "p-suba-report"
+    ]
+   },
+   "right": {
+    "t": "In the first Lok Sabha he was the secretary of the group that Syama Prasad Mookerjee led against the Congress. In March 1966 Atal Bihari Vajpayee wrote a protest against his report. It called the demand of the Akalis a matter of language, and that was “self-delusion”.",
+    "s": [
+     "w-hukam",
+     "p-suba-report"
     ]
    }
   }
