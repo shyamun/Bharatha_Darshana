@@ -1,0 +1,669 @@
+{
+ "id": "bangladesh-1971",
+ "chapter": 4,
+ "n": 8,
+ "when": "March to December 1971",
+ "start": "1971-12-16",
+ "place": "Dhaka and New Delhi",
+ "touches": [
+  "west-bengal",
+  "tripura",
+  "assam",
+  "meghalaya",
+  "punjab",
+  "rajasthan",
+  "jammu-and-kashmir",
+  "gujarat",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Dhaka",
+   "lon": 90.41,
+   "lat": 23.81
+  },
+  {
+   "n": "Agartala",
+   "lon": 91.28,
+   "lat": 23.83
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Ten million people and thirteen days",
+ "oneLine": "In March 1971 Pakistan’s army falls upon the people of East Bengal. About ten million of them flee to India. In December a war of thirteen days makes a new country: Bangladesh.",
+ "care": "This page speaks of mass killing. It names leaders and people who spoke in public, and none of the victims. How many died is disputed to this day. We give the numbers of all who counted.",
+ "story": [
+  {
+   "h": "A vote without an answer",
+   "d": "December 1970 to March 1971",
+   "p": [
+    {
+     "t": "Pakistan lies in two halves, with India between them. In December 1970 the whole country votes. {sheikh-mujibur-rahman|Sheikh Mujibur Rahman} and his Awami League win 167 of the 169 seats of the east, and with them more than half of all seats. He wants self-rule for the east. The generals in the west do not call him to power. On the night of 25 March 1971 their army attacks Dhaka. Mujib is arrested. In his name Bangladesh is declared free.",
+     "s": [
+      "w-indopak71",
+      "w-mujib",
+      "w-bangla71"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Barefoot through the mud",
+   "d": "April to July 1971",
+   "p": [
+    {
+     "t": "People begin to walk to India. By the end of July there are more than 7.5 million, three in four of them Hindus. Little Tripura soon has more guests than people of its own. On 31 March Parliament promises its help with one voice. At the end of April the cabinet asks {sam-manekshaw|Sam Manekshaw}, the chief of the army, to march. He asks for time. Meanwhile India trains the fighters of the Mukti Bahini.",
+     "s": [
+      "n-tm-1971-08-02",
+      "l-pd-biman16",
+      "k-prs-bangla21",
+      "w-manekshaw",
+      "w-bangla71"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who stands with whom",
+   "d": "August to November 1971",
+   "p": [
+    {
+     "t": "America and China hold to Pakistan. On 9 August India signs a treaty with the Soviet Union. If one is attacked, both will talk at once. On the streets of Delhi the Jana Sangh calls for a further step: recognise Bangladesh now. From 21 November Indian soldiers fight inside East Pakistan.",
+     "s": [
+      "w-indopak71",
+      "p-ls-1971-08-10",
+      "r-ganguly-swadhin21",
+      "l-janata-sat21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirteen days",
+   "d": "3 to 17 December 1971",
+   "p": [
+    {
+     "t": "On the evening of 3 December Pakistani planes attack eight Indian airfields. {indira-gandhi|Indira Gandhi} speaks of a full war. On 6 December India recognises Bangladesh. Its navy attacks the port of Karachi. An American fleet sails for the Bay of Bengal and comes too late. On 16 December General Niazi signs the surrender in Dhaka. About 93,000 people become prisoners. The next evening India stops the war in the west too, and Pakistan agrees.",
+     "s": [
+      "w-indopak71",
+      "n-tm-1971-12-27",
+      "k-prs-bangla21",
+      "p-ls-1971-12-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A free country, an open wound",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In January 1972 Mujib comes home by way of Delhi. At Simla in July India gives back most of the land that it took in the west. Later the prisoners go home too. In August 1975 officers murder Mujib and most of his family. In 1988 Islam becomes the religion of the state. In August 2024 a rising of students and others drives out his daughter, Prime Minister Sheikh Hasina. She flees to India.",
+     "s": [
+      "w-mujib",
+      "w-simla72",
+      "w-indopak71",
+      "w-hasina",
+      "r-org-sarma25",
+      "l-chandra-siege25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1971-08-02"
+   ],
+   "h": "Pakistan: The Ravaging of Golden Bengal",
+   "t": [
+    "They pad along barefooted, with the mud sucking at their heels in the wet parts."
+   ],
+   "note": {
+    "t": "Said of the refugees on the roads to India. The magazine gave the number then as 7.5 million, with 50,000 more every day.",
+    "s": [
+     "n-tm-1971-08-02"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1971-12-20"
+   ],
+   "h": "Bangladesh: Out of War, a Nation Is Born",
+   "t": [
+    "They danced on the roofs of buses and marched down city streets singing their anthem Golden Bengal."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1971-12-27"
+   ],
+   "h": "India: Easy Victory, Uneasy Peace",
+   "t": [
+    "Niazi handed over his revolver to Aurora, and the two men shook hands.",
+    "Throughout the crisis Indians have been united behind her as never before."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-mr-1972-01-01-p4"
+   ],
+   "from": "Notes of the editor",
+   "h": "The end of the war",
+   "t": [
+    "Thus ended the fourteen day war and a new state emerged in Asia which was carved out of Pakistan by force majeur.",
+    "Pakistan was created by bloodshed and, it looks as if, it will also disintegrate by bloodshed."
+   ],
+   "note": {
+    "t": "The headline is ours. The words stand in the notes of the January issue.",
+    "s": [
+     "n-mr-1972-01-01-p4"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "7 December 1970",
+    "t": "The Awami League wins 167 of the 169 seats of East Pakistan.",
+    "s": [
+     "w-mujib"
+    ]
+   },
+   {
+    "d": "25 March 1971",
+    "t": "The army of Pakistan attacks Dhaka in the night.",
+    "s": [
+     "w-genocide71"
+    ]
+   },
+   {
+    "d": "31 March 1971",
+    "t": "Parliament votes without a voice against to stand by East Bengal.",
+    "s": [
+     "k-prs-bangla21"
+    ]
+   },
+   {
+    "d": "28 April 1971",
+    "t": "The cabinet asks the army chief to march. He asks for time.",
+    "s": [
+     "w-bangla71",
+     "w-manekshaw"
+    ]
+   },
+   {
+    "d": "August 1971",
+    "t": "The Jana Sangh asks for the recognition of Bangladesh on the streets of Delhi.",
+    "s": [
+     "r-ganguly-swadhin21",
+     "l-janata-sat21"
+    ]
+   },
+   {
+    "d": "9 August 1971",
+    "t": "India and the Soviet Union sign a treaty for twenty years.",
+    "s": [
+     "p-ls-1971-08-10"
+    ]
+   },
+   {
+    "d": "3 December 1971",
+    "t": "Pakistani planes attack eight airfields. The war begins.",
+    "s": [
+     "w-indopak71"
+    ]
+   },
+   {
+    "d": "6 December 1971",
+    "t": "India recognises Bangladesh.",
+    "s": [
+     "k-prs-bangla21"
+    ]
+   },
+   {
+    "d": "16 December 1971",
+    "t": "Pakistan’s army in the east surrenders in Dhaka.",
+    "s": [
+     "w-indopak71"
+    ]
+   },
+   {
+    "d": "17 December 1971",
+    "t": "The fighting ends in the west as well.",
+    "s": [
+     "p-ls-1971-12-17",
+     "w-indopak71"
+    ]
+   },
+   {
+    "d": "2 July 1972",
+    "t": "Indira Gandhi and Zulfikar Ali Bhutto sign the agreement of Simla.",
+    "s": [
+     "w-simla72"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the Awami League in East Pakistan",
+    "v": "167 of 169",
+    "note": "National Assembly, December 1970",
+    "s": [
+     "w-mujib"
+    ]
+   },
+   {
+    "k": "People who fled to India",
+    "v": "8 to 10 million",
+    "note": "March to December 1971",
+    "s": [
+     "w-indopak71"
+    ]
+   },
+   {
+    "k": "Prisoners after the surrender",
+    "v": "About 93,000",
+    "note": "Some 80,000 of them in uniform",
+    "s": [
+     "w-indopak71"
+    ]
+   },
+   {
+    "k": "Indian soldiers who died",
+    "v": "2,500 to 3,843",
+    "note": "The counts differ. In December 1971 India gave 2,307",
+    "s": [
+     "w-indopak71",
+     "n-tm-1971-12-27"
+    ]
+   },
+   {
+    "k": "Killed in East Pakistan",
+    "v": "300,000 to 3,000,000",
+    "note": "Bangladesh gives the highest number",
+    "s": [
+     "w-indopak71",
+     "w-genocide71"
+    ]
+   },
+   {
+    "k": "Land that India took in the west",
+    "v": "15,010 square kilometres",
+    "note": "Most of it was given back after Simla",
+    "s": [
+     "w-indopak71"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A people freed itself, and India helped",
+  "right": "Won by the soldiers, half lost by the politicians"
+ },
+ "speakers": {
+  "left": "A. K. Gopalan and Biman Basu of the CPI(M), Hiren Mukerjee and Indrajit Gupta of the CPI. Later: Shuddhabrata Sengupta in Janata Weekly, Atul Chandra of the Tricontinental Institute, Mohammed Salim of the CPI(M).",
+  "right": "Atal Bihari Vajpayee of the Jana Sangh, Piloo Mody of the Swatantra Party, Balasaheb Deoras of the RSS. Later: Virendra Kapoor in Open, Himanta Biswa Sarma of the BJP, and Organiser."
+ },
+ "agree": [
+  {
+   "t": "On 4 December 1971 there were no parties in the House. {a-k-gopalan|A. K. Gopalan} promised the CPI(M)’s support “whole heartedly”. {atal-bihari-vajpayee|Atal Bihari Vajpayee} said in Hindi that the whole country was now one party.",
+   "s": [
+    "p-ls-1971-12-04"
+   ]
+  },
+  {
+   "t": "Bangladesh should have been recognised early. The communists asked for it, the socialists asked for it, and the people of the Jana Sangh let themselves be arrested for it.",
+   "s": [
+    "p-ls-1971-08-10",
+    "p-ls-1971-12-04",
+    "r-kapoor-sat21",
+    "l-pd-biman16"
+   ]
+  },
+  {
+   "t": "What the army of Pakistan did was a crime against a people. Gopalan spoke of “the terrible genocide in Bangla Desh”, Vajpayee of a Holi played with human blood.",
+   "s": [
+    "p-ls-1971-08-10"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did India wait for eight months?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1971"
+     },
+     {
+      "n": "Biman Basu",
+      "w": "2016"
+     },
+     {
+      "n": "Shuddhabrata Sengupta",
+      "w": "2021"
+     }
+    ],
+    "t": "Too long, said the communists at the time. Ninety-nine in a hundred people there stood behind the Awami League, A. K. Gopalan told the House on 10 August. So India should recognise their government at once. On 4 December, with the war a day old, he still had to ask Indira Gandhi “to end all hesitation, resist all pressures”. Biman Basu says that the CPI(M) was the first party in India to support the freedom struggle. The writer Shuddhabrata Sengupta defends the wait. The army was not ready in April. With its protest in August the Jana Sangh only “sought to jump the gun”.",
+    "s": [
+     "p-ls-1971-08-10",
+     "p-ls-1971-12-04",
+     "l-pd-biman16",
+     "l-janata-sat21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1971"
+     },
+     {
+      "n": "Virendra Kapoor in Open",
+      "w": "2021"
+     }
+    ],
+    "t": "Too long, said the Jana Sangh too. In June Atal Bihari Vajpayee told Parliament: “if there is no alternative except war India should get ready for war”. Ten days later he said: “if we have to go it alone, we will go ahead.” In July his party met at Udaipur and asked for recognition. Then it took the demand to the streets. “At least 10,000-odd satyagrahis were formally arrested”, writes Virendra Kapoor, who saw it as a young reporter. Vajpayee led one march himself, in Chandni Chowk. In 2021 Narendra Modi said in Bangladesh that he had taken part in this movement as well.",
+    "s": [
+     "r-ganguly-swadhin21",
+     "r-kapoor-sat21"
+    ]
+   }
+  },
+  {
+   "q": "Was the treaty with Moscow a shield or a chain?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1971"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1971"
+     }
+    ],
+    "t": "A shield, said the communists. Hiren Mukerjee of the CPI called the Soviet Union “a friend in need which has been a friend indeed”: over Kashmir, over Goa, and in the building of steel works. A. K. Gopalan of the CPI(M) welcomed the treaty as well. Moscow could now give no arms to a country at war with India. He hoped that this would stop “the sabre-rattling of Yahya Khan”. The way to recognise Bangladesh was free. But he added a warning: “The strength of our country does not depend only on pacts but depends on our own economic strength.”",
+    "s": [
+     "p-ls-1971-08-10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1971"
+     },
+     {
+      "p": "piloo-mody",
+      "w": "1971"
+     }
+    ],
+    "t": "A friend, but not a master, said Atal Bihari Vajpayee. He welcomed the treaty in Hindi. It would cool Pakistan’s wish to attack and hold China back. But a crutch cannot take the place of a leg. Could India still recognise Bangladesh by itself, or build the atom bomb? Or would Moscow decide? Two days later, before a great crowd, he spoke of a conspiracy of Delhi and Moscow against recognition. Piloo Mody of the Swatantra Party saw nothing good at all, only “many dangers”. He thought of Hungary and Czechoslovakia: “Shrimati Gandhi has pushed us into that camp.”",
+    "s": [
+     "p-ls-1971-08-10",
+     "l-janata-sat21"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to stop in the west?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1971"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1971"
+     },
+     {
+      "n": "Samar Guha",
+      "w": "1971"
+     }
+    ],
+    "t": "Yes, said the communists. India had not gone to war for land. “We do not wish to annex anybody else’s territory”, Indrajit Gupta had said on the second day. When Dhaka had fallen, the party leaders met. The text was read “line by line”, he said, and “nobody objected to it”. A. K. Gopalan had been there. The man of the Jana Sangh had not only agreed, he told the House. He had wanted India to do it before Yahya Khan did. The socialist Samar Guha had asked for more on 4 December: “A snake half-beaten is dangerous.”",
+    "s": [
+     "p-ls-1971-12-04",
+     "p-ls-1971-12-17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1971"
+     },
+     {
+      "n": "Himanta Biswa Sarma",
+      "w": "2025"
+     }
+    ],
+    "t": "No, said Atal Bihari Vajpayee the next day. The Prime Minister was wrong to say that all parties were with her. He had missed the meeting, and his own men had spoken of their doubts there. His party did not want a pause in the fighting, he said in Hindi. It wanted an end to war, and this war would not bring it. The question is still alive. The soldiers won “a stunning battlefield success”, says Himanta Biswa Sarma, chief minister of Assam for the BJP. But India asked for no port at Chittagong, and the narrow road to the north-east stayed narrow.",
+    "s": [
+     "p-ls-1971-12-17",
+     "r-org-sarma25"
+    ]
+   }
+  },
+  {
+   "q": "What did Bangladesh prove about faith and nation?",
+   "left": {
+    "by": [
+     {
+      "n": "Atul Chandra",
+      "w": "2025"
+     },
+     {
+      "n": "Biman Basu",
+      "w": "2016"
+     },
+     {
+      "n": "Mohammed Salim",
+      "w": "2024"
+     }
+    ],
+    "t": "That one faith does not make one nation, says the Left. Pakistan was built on religion, and it broke over language and justice. For Atul Chandra 1971 was “a decisive rejection of the two-nation theory”. The people did it themselves, says Biman Basu: “None had created Bangladesh from outside.” Those who now attack this heritage are the heirs of the men who stood against freedom then, above all the Jamaat-e-Islami. It is a lesson for India too. Mohammed Salim of the CPI(M) condemns attacks on any minority, “whether Muslims in India or Hindus in Bangladesh”.",
+    "s": [
+     "l-chandra-siege25",
+     "l-pd-biman16",
+     "l-pd-salim24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balasaheb-deoras",
+      "w": "1972"
+     },
+     {
+      "n": "Himanta Biswa Sarma",
+      "w": "2025"
+     },
+     {
+      "n": "Pankaj Jayswal in Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "That Partition had been wrong, but not that the danger was over, says the Right. “Pakistan was created by breaking Bharat. Now Pakistan itself has broken. This is history’s justice”, said Balasaheb Deoras of the RSS in 1972. The spirit that had made Pakistan lived on, he warned. The Right sees itself proved right. “India supported a secular Bangladesh. Yet by 1988, Islam was declared the state religion”, says Himanta Biswa Sarma. By his count Hindus were once 20 in a hundred there, and now they are fewer than 8. Their “property, privacy, and lives are still unprotected”, writes Pankaj Jayswal.",
+    "s": [
+     "r-org-wars25",
+     "r-org-sarma25",
+     "r-org-bdhindu25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "a-k-gopalan",
+    "who": "A. K. Gopalan",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "4 December 1971",
+    "text": "We would also like to warn, however, that there are reactionary elements in the country which will strive to work up chauvinism and whip up communal tension. We should firmly fight these reactionary attempts and tell our people that this is a war to help the victory of Bangla Desh people.",
+    "s": [
+     "p-ls-1971-12-04"
+    ]
+   },
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "4 December 1971",
+    "text": "We have no quarrel with the common people of Pakistan, with whom we have always wanted, and hope one day we shall be able, to live as peaceful and friendly neighbours.",
+    "s": [
+     "p-ls-1971-12-04"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "4 December 1971",
+    "text": "Today I am not ready to speak for a party. Now the whole country is one party. We must forget our political differences, put small things aside, and go forward to victory shoulder to shoulder and in step.",
+    "s": [
+     "p-ls-1971-12-04"
+    ]
+   },
+   {
+    "p": "piloo-mody",
+    "who": "Piloo Mody",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "10 August 1971",
+    "text": "Finally, I would like to confess that I am at a loss. I would like to welcome this treaty if I can see any benefits for India. But I cannot see any and I certainly see many dangers.",
+    "s": [
+     "p-ls-1971-08-10"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "China stood behind the generals. Did you say so?",
+    "a": "The CPI did. China had joined America and Pakistan with “a perverse sense of partnership in a sort of international guilt”, said {hiren-mukerjee|Hiren Mukerjee} on 10 August. The CPI(M) was quieter. {a-k-gopalan|A. K. Gopalan} blamed America again and again in his speech that day. Of China he said that it had grown “in two decades into a powerful country”, and that India should live better with it. That it helped Yahya Khan he did not mention. The two parties had split seven years before, in the years when Moscow and Peking quarrelled.",
+    "s": [
+     "p-ls-1971-08-10",
+     "w-cpisplit"
+    ]
+   },
+   {
+    "q": "Do you speak up for the Hindus of Bangladesh?",
+    "a": "Not always by name. Three in four refugees were Hindus, TIME wrote in 1971. {a-k-gopalan|A. K. Gopalan} did not say so in his speeches of 10 August and 4 December. He warned of people in India who might use the war to stir up hatred. In December 2024 the CPI(M) in Bengal marched for the safety of minorities in Bangladesh, and Mohammed Salim named the Hindus. A year later, after a Hindu had been killed by a mob, People’s Democracy wrote of “the vulnerability of the religious minority”, and blamed the Jamaat.",
+    "s": [
+     "n-tm-1971-08-02",
+     "p-ls-1971-08-10",
+     "p-ls-1971-12-04",
+     "l-pd-salim24",
+     "l-pd-burns25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "You spoke of war in June. Was the army ready?",
+    "a": "It was not, if its chief is right. At the end of April {sam-manekshaw|Sam Manekshaw} told the cabinet that only twelve of his tanks were fit to fight. The floods of the monsoon were near, and he wanted to choose the day himself. In June India also had no treaty yet and stood alone, as {atal-bihari-vajpayee|Atal Bihari Vajpayee} himself said on 10 August. The Right can answer that he had said “if there is no alternative”. What the Jana Sangh asked for on the streets in August was recognition, not war.",
+    "s": [
+     "w-manekshaw",
+     "p-ls-1971-08-10",
+     "r-ganguly-swadhin21",
+     "r-kapoor-sat21"
+    ]
+   },
+   {
+    "q": "Your own leader thanked Indira Gandhi. Why do you leave out her name?",
+    "a": "On 22 December 1971 {m-s-golwalkar|M. S. Golwalkar} of the RSS wrote her a letter, as Aaj Tak tells it. He wished that India’s honour might go on growing under her leadership, and said that the RSS was with her. Fifty years later the Congress complained that Narendra Modi’s government did not name her on Victory Day. An article in Organiser for 16 December 2025 praises the armed forces and names no Prime Minister. Himanta Biswa Sarma does name her. For him the war was won by the soldiers, and what she made of it was a “diplomatic folly”.",
+    "s": [
+     "k-aajtak-golw25",
+     "k-clarion-cong21",
+     "r-org-vijay25",
+     "r-org-sarma25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, 4 and 17 December 1971",
+   "t": "“We have stood for peace, but peace itself has to be defended.” And to the people of Pakistan, on the last day: “There are more things in common between us than those which divide us.”",
+   "s": [
+    "p-ls-1971-12-04",
+    "p-ls-1971-12-17"
+   ]
+  },
+  {
+   "who": "Ebrahim Sulaiman Sait, Muslim League, 4 December 1971",
+   "t": "He agreed with the leader of the Jana Sangh: “Today we have one party, the Indian Nation, and one leader, Shrimati Indira Gandhi, the Prime Minister of India.”",
+   "s": [
+    "p-ls-1971-12-04"
+   ]
+  },
+  {
+   "who": "Frank Anthony, Anglo-Indian member, 4 December 1971",
+   "t": "The great powers had looked on with “almost cynical inhumanity” while people were killed. And he remembered 1966: “there cannot be and there must not be another Tashkent”.",
+   "s": [
+    "p-ls-1971-12-04"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people were killed?",
+   "t": "Bangladesh speaks of three million. Other researchers count 300,000 to 500,000. A commission in Pakistan came to 26,000, and was accused of hiding the truth. In December 1971 TIME wrote of “perhaps 1,000,000 dead”.",
+   "s": [
+    "w-genocide71",
+    "n-tm-1971-12-20"
+   ]
+  },
+  {
+   "q": "Who began the war?",
+   "t": "India counts from the evening of 3 December, when Pakistan’s planes came. But Indian soldiers had fought inside East Pakistan since 21 November, and India had trained and armed the Mukti Bahini for months.",
+   "s": [
+    "w-indopak71",
+    "w-bangla71"
+   ]
+  },
+  {
+   "q": "Did Vajpayee call Indira Gandhi the goddess Durga?",
+   "t": "It is told everywhere. {atal-bihari-vajpayee|Vajpayee} always denied it, and a writer who searched the archives found nothing. In the House on 4 December somebody else did it: Shyamnandan Mishra of the Congress of the old leaders said that against a general “she would be acting like Durga on our behalf”.",
+   "s": [
+    "k-dh-durga16",
+    "p-ls-1971-12-04"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "sheikh-mujibur-rahman",
+  "sam-manekshaw",
+  "a-k-gopalan",
+  "hiren-mukerjee",
+  "indrajit-gupta",
+  "atal-bihari-vajpayee",
+  "piloo-mody",
+  "balasaheb-deoras",
+  "m-s-golwalkar"
+ ]
+}
