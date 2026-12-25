@@ -25,7 +25,8 @@
 - **Maharashtra 1966 to 1970.** The Shiv Sena, the riots of February 1969 and the end of the red unions in Bombay.
 - **Mizoram 1966.** The famine, the rising, the bombs on Aizawl and the peace of 1986.
 - **Telangana and Andhra 1969 to 1973.** Two movements against one state, and the road to 2014.
-- 43 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-seven new people.
+- **Bastar 1966.** The king whom the forest called a god, the levy on the rice and the shots in the palace.
+- 43 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-eight new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
 ## 0.7: More stories from the states (from 24 December 2026)

@@ -19,11 +19,11 @@
 - **Chapter 1, Quit India to Partition (1942–1947)**: twelve events at the Centre and seven stories from the states.
 - **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and ten stories from the states.
 - **Chapter 3, Nehru’s India (1950–1964)**: thirteen events at the Centre and eleven stories from the states.
-- **Chapter 4, From Shastri to Indira (1964–1975)**: still being written. The chapter page, the facts for every state and the first twenty-one stories (the Mizo Hills 1966, Hindi 1965, the Shiv Sena 1966, the war of 1965, Tamil Nadu 1967, hunger 1966, the cow march of 1966, West Bengal 1967 to 1970, Telangana 1969 to 1973, the election of 1967, Naxalbari 1967, the new seeds 1968, the banks and the split of the Congress 1969, “Garibi hatao” 1971, the war for Bangladesh 1971, the princes 1971, Simla 1972, the judges of 1973, the railway strike of 1974, the nuclear test at Pokhran 1974, the movement of Jayaprakash Narayan 1974 to 1975) are ready.
+- **Chapter 4, From Shastri to Indira (1964–1975)**: still being written. The chapter page, the facts for every state and the first twenty-two stories (the Mizo Hills 1966, Hindi 1965, Bastar 1966, the war of 1965, hunger 1966, the Shiv Sena 1966, Tamil Nadu 1967, the cow march of 1966, West Bengal 1967 to 1970, the election of 1967, Telangana 1969 to 1973, Naxalbari 1967, the new seeds 1968, the banks and the split of the Congress 1969, “Garibi hatao” 1971, the war for Bangladesh 1971, the princes 1971, Simla 1972, the judges of 1973, the railway strike of 1974, the nuclear test at Pokhran 1974, the movement of Jayaprakash Narayan 1974 to 1975) are ready.
 - **218 newspaper reports of the time**, word for word and with a link to each printed page. They come from 209 issues of four papers: The Bombay Chronicle, The Economic Weekly, The Modern Review and TIME.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **172 people**, each with one life story and then how each side sees that person.
+- **173 people**, each with one life story and then how each side sees that person.
 - **1,950 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
 - The other eight chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 

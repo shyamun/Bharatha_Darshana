@@ -1,0 +1,432 @@
+{
+ "id": "bastar-1966",
+ "chapter": 4,
+ "n": 2,
+ "state": "chhattisgarh",
+ "when": "1953 to March 1966",
+ "start": "1966-03-25",
+ "place": "Jagdalpur, Bastar",
+ "touches": [
+  "chhattisgarh",
+  "madhya-pradesh",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Jagdalpur",
+   "lon": 82.03,
+   "lat": 19.08
+  }
+ ],
+ "title": "The god of Bastar",
+ "oneLine": "A young king without a kingdom is a god to the people of the forest. On 25 March 1966 the police shoot him dead in his own palace.",
+ "care": "We name the king and the men who spoke for and against him. The Adivasis who died with him have no names in the papers that we could read. That is a part of this story.",
+ "story": [
+  {
+   "h": "A king who is a god",
+   "d": "1947 to 1957",
+   "p": [
+    {
+     "t": "Bastar is a forest land as big as Kerala. Its people are Gonds, Murias and others. After 1947 the kingdom becomes a district. In 1953 the government calls the young king, {pravir-chandra-bhanj-deo|Pravir Chandra Bhanj Deo}, weak in the mind and takes charge of his property. To the people he is still the priest of the goddess and a god himself. In 1957 the Congress needs his votes, takes him in, and wins every seat.",
+     "s": [
+      "w-bhanjdeo",
+      "p-ls-1966-04-07",
+      "k-tewari-bastar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Another god by order",
+   "d": "1961 to 1965",
+   "p": [
+    {
+     "t": "He leaves the Congress, for his property does not come back. In 1961 the government locks him up and makes his brother king. In Lohandiguda the police fire at people who want him back. In the election of 1962 his friends take almost every seat in Bastar. At the great feasts officers drive the people to the durbar of the new king. They come, and they do not bow.",
+     "s": [
+      "p-ls-1966-04-07",
+      "k-tewari-bastar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rice",
+   "d": "1965 to March 1966",
+   "p": [
+    {
+     "t": "The rains fail. There is hunger, and still the government takes a part of the rice as a levy. In front of the palace people gather with bows and arrows. They bring their complaints to the king. In the Lok Sabha a member reads out later from a paper how the police beat men and women for the levy.",
+     "s": [
+      "p-ls-1966-04-07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The palace",
+   "d": "25 March 1966",
+   "p": [
+    {
+     "t": "On 24 March there is a quarrel when the police want to take a prisoner through the crowd. A policeman dies. The next day the police fire into the palace, 61 times by their own count. The king is dead, and eleven others too, says the government. Many in Bastar speak of far more. The bodies are burned quickly. In the Lok Sabha {n-g-ranga|N. G. Ranga} says: “to me it appears to be murder anyhow”.",
+     "s": [
+      "w-bhanjdeo",
+      "p-ls-1966-03-30b",
+      "k-fp-bastar18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The forest after him",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In 1967 the Jana Sangh wins its first seats in Bastar. In the south the CPI wins some later. The iron mines of Bailadila send their ore to Japan. About 1980 armed Naxalites come over the river from Andhra. For forty years Bastar is the heart of their war. In 2026 the government says that this war is over. A bust of the king stands outside the palace walls.",
+     "s": [
+      "k-tewari-bastar",
+      "k-sundar-bastar06",
+      "k-sundar-after",
+      "k-rk-nax26"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1953",
+    "t": "The government takes charge of the king’s property.",
+    "s": [
+     "k-tewari-bastar"
+    ]
+   },
+   {
+    "d": "1957",
+    "t": "He joins the Congress and enters the assembly.",
+    "s": [
+     "w-bhanjdeo",
+     "p-ls-1966-04-07"
+    ]
+   },
+   {
+    "d": "1961",
+    "t": "He is deposed. The police fire at Lohandiguda.",
+    "s": [
+     "k-tewari-bastar"
+    ]
+   },
+   {
+    "d": "25 March 1966",
+    "t": "He is shot dead in his palace.",
+    "s": [
+     "w-bhanjdeo"
+    ]
+   },
+   {
+    "d": "7 April 1966",
+    "t": "The Lok Sabha debates Bastar for hours.",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   },
+   {
+    "d": "28 May 1966",
+    "t": "The Swatantra Party asks that Delhi govern Bastar.",
+    "s": [
+     "r-swat-bastar66"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead on 25 March 1966",
+    "v": "12",
+    "note": "The government’s count, with the king",
+    "s": [
+     "w-bhanjdeo"
+    ]
+   },
+   {
+    "k": "Shots fired by the police",
+    "v": "61",
+    "s": [
+     "w-bhanjdeo"
+    ]
+   },
+   {
+    "k": "Schools in Bastar in 1966",
+    "v": "287",
+    "note": "For 3,500 villages, as N. G. Ranga read from the government’s paper",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   },
+   {
+    "k": "Taken from Bastar in a year",
+    "v": "6 lakh and 3.5 crore rupees",
+    "note": "By the king and by the government, as N. G. Ranga said",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "It was the salt, not the god",
+  "right": "They killed the one leader whom the forest trusted"
+ },
+ "speakers": {
+  "left": "Homi Daji of the CPI from Indore and the socialist Ram Manohar Lohia, both in the Lok Sabha on 7 April 1966.",
+  "right": "N. G. Ranga and his Swatantra Party, and Ramchandra Bade of the Jana Sangh, on the same day. Later: Organiser, in 2013."
+ },
+ "agree": [
+  {
+   "t": "Bastar had been left alone. All the parties outside the government said so on 7 April 1966, and the government did not deny it.",
+   "s": [
+    "p-ls-1966-04-07"
+   ]
+  },
+  {
+   "t": "The inquiry was too small. The Swatantra Party, the Jana Sangh, the CPI and the socialists all wanted a judge from outside.",
+   "s": [
+    "p-ls-1966-04-07",
+    "r-swat-bastar66"
+   ]
+  },
+  {
+   "t": "The king had not planned a rebellion. “The whole story of rebellion is, of course, bogus”, said Homi Daji, and Ramchandra Bade said the same.",
+   "s": [
+    "p-ls-1966-04-07"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the people of the forest follow a king?",
+   "left": {
+    "by": [
+     {
+      "n": "Homi Daji",
+      "w": "1966"
+     }
+    ],
+    "t": "Because nobody else had cared for them, said the Left. Homi Daji told the House of a small fruit, the chironji. The Adivasi brings it to the market. The trader puts it into one pan of the scales and salt into the other. For a fruit that sells at five rupees a kilo he gets its weight in salt, “and they are happy about it”. Such people will believe in the power of a Maharaja. “The question is not what Maharaja has done or has not done. The question is what we have done.”",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-g-ranga",
+      "w": "1966"
+     },
+     {
+      "n": "The Swatantra Party",
+      "w": "1966"
+     }
+    ],
+    "t": "Because he was their leader, said the Right. Every plan needs a man whom the people believe. “That leadership they had”, said N. G. Ranga. The old Maharaja had collected 6 lakh rupees a year, the new rulers took 350 lakhs, “60 times as much”. And what did they give for it? One school for twelve villages, and “forced labour” on the roads. For his party he had been to the Adivasis “the personification of God”. It said that he “died as a martyr to their cause”.",
+    "s": [
+     "p-ls-1966-04-07",
+     "r-swat-bastar66"
+    ]
+   }
+  },
+  {
+   "q": "What drove it to the shooting?",
+   "left": {
+    "by": [
+     {
+      "n": "Homi Daji",
+      "w": "1966"
+     }
+    ],
+    "t": "A contest about who was God, said Homi Daji, and he did not joke. Collector and police officer had taken the new king from village to village in a jeep and told the people to worship him. “But they refused to worship.” Twice a year, at the great feasts, this contest came back. Then came the levy on the rice, in a land that hardly knew the plough. So the people complained to their old king. Behind all this Daji saw the contractors, “the biggest donators to the Congress Party fund”.",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ramchandra Bade",
+      "w": "1966"
+     },
+     {
+      "p": "n-g-ranga",
+      "w": "1966"
+     }
+    ],
+    "t": "The officers, said the Right. Ramchandra Bade of the Jana Sangh spoke in Hindi. In Bastar there was a terrible famine. How could one take a levy where nothing had grown? He read out from a paper how the police had tortured a man for rice and kicked women. The king had collected no weapons. As long as he was in the Congress, his mind had been found healthy. When he left it, he was mad again. N. G. Ranga blamed Delhi too: by the Constitution such regions stand under its special care.",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   }
+  },
+  {
+   "q": "Could one trust the inquiry?",
+   "left": {
+    "by": [
+     {
+      "p": "ram-manohar-lohia",
+      "w": "1966"
+     },
+     {
+      "n": "Homi Daji",
+      "w": "1966"
+     }
+    ],
+    "t": "No, said the Left. Ram Manohar Lohia reminded the House of 1938. A prince’s police had shot at people in Mysore, and even then a judge from outside was called. The law of free India was wearing out like an old machine, he said in Hindi. Homi Daji wanted officers from Delhi in Bastar at once. Then he threatened: the workers of Bhilai would not rest, and Bastar “will be avenged with interest, with compound interest”. A member of the Congress asked him how many thousands he wanted to kill.",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The Swatantra Party",
+      "w": "1966"
+     },
+     {
+      "n": "Organiser",
+      "w": "2013"
+     }
+    ],
+    "t": "No, said the Right too. The Swatantra Party found it suspicious that the dead had been burned in “unholy haste”. The one-man commission had been chosen “by the very Government” that was to blame. It wanted judges of the Supreme Court, and Bastar under the President. The inquiry was to ask about the governments “at Bhopal and Delhi” as well. Almost fifty years later Organiser still honours the king. He “took up the cause of Vanvasis” and was shot for it “in a police action”.",
+    "s": [
+     "r-swat-bastar66",
+     "r-org-bastar13"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Homi Daji",
+    "role": "CPI, in the Lok Sabha",
+    "when": "7 April 1966",
+    "text": "No system has been devised for even a fair purchase price for Adivasis.",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   },
+   {
+    "who": "Homi Daji",
+    "role": "CPI, in the Lok Sabha",
+    "when": "7 April 1966",
+    "text": "If these conditions obtain in Bastar, it is a blot on free India",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "n-g-ranga",
+    "who": "N. G. Ranga",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "7 April 1966",
+    "text": "Welfare of that area includes the safety of the person of the leader of the people of that area.",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   },
+   {
+    "who": "The Swatantra Party",
+    "role": "Resolution of its General Council",
+    "when": "28 May 1966",
+    "text": "the inhuman manner in which Government have dealt with the Adibasis and their Maharajah over so many years",
+    "s": [
+     "r-swat-bastar66"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "You promised revenge with interest. Did others take you at your word?",
+    "a": "Homi Daji belonged to a party of strikes and elections, not of guns. But the word stood there. About fifteen years later young men with guns came into the forest of Bastar and spoke of revenge as well. The CPI, which had won seats there, had its own people beaten and killed by them. In 2006 the scholar Nandini Sundar wrote of a village where Maoists had broken the hand of the local leader of the CPI.",
+    "s": [
+     "p-ls-1966-04-07",
+     "k-sundar-bastar06",
+     "k-sundar-after"
+    ]
+   },
+   {
+    "q": "Is it right for communists to defend a king?",
+    "a": "Daji saw the question coming. “We were not supporting the Maharaja; it was the Congress who was supporting the Maharaja”, he said, and told how the Congress had won with him in 1957. He called the belief in a god-king backward. He defended the right of the people to choose even this. It was not simple, and he said that all parties were to blame that no other force had grown there.",
+    "s": [
+     "p-ls-1966-04-07"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Would you have wept as much for the Adivasis without a king?",
+    "a": "The resolution of the Swatantra Party names one dead man and speaks of “so many of his loyal Adibasi followers”. Princes sat in the front row of that party. It had never written much about the forest before. But {n-g-ranga|N. G. Ranga} did not speak only of the king. He had read the government’s own paper and spoke of schools, roads and taxes in Bastar, figure by figure. That was more than most members of the ruling party had done.",
+    "s": [
+     "r-swat-bastar66",
+     "p-ls-1966-04-07"
+    ]
+   },
+   {
+    "q": "You have governed Chhattisgarh for many years. Are Adivasis paid fairly now?",
+    "a": "Better than in 1966. Since 2013 there has been a lowest price for the fruits of the forest, set by Delhi, for chironji too. But Bastar still has the richest iron ore and some of the poorest people of India. Governments of the BJP and of the Congress both gave land to mines. Nandini Sundar wrote in 2006 that the big works had brought the people of the place neither land nor work.",
+    "s": [
+     "k-pib-mfp13",
+     "k-sundar-bastar06"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Gulzarilal Nanda, home minister, 7 April 1966",
+   "t": "{gulzarilal-nanda|He} was “very greatly distressed”. But every protest in Bastar had been about the king’s property, he said. The House should wait for the commission.",
+   "s": [
+    "p-ls-1966-04-07"
+   ]
+  },
+  {
+   "who": "L. M. Singhvi, member without a party, on the same day",
+   "t": "The king had been called insane, but not while he sat in the assembly for the Congress. Parliament was “really the conscience of the country”.",
+   "s": [
+    "p-ls-1966-04-07"
+   ]
+  },
+  {
+   "who": "The district magistrate",
+   "t": "The king had led armed men, and the police had fired in self-defence, he said.",
+   "s": [
+    "w-bhanjdeo"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many died?",
+   "t": "Twelve, said the government. People in Bastar speak of dozens and more. The quick burning of the bodies is the reason that nobody will ever know.",
+   "s": [
+    "w-bhanjdeo",
+    "k-fp-bastar18",
+    "r-swat-bastar66"
+   ]
+  },
+  {
+   "q": "Was he ill in his mind?",
+   "t": "The government said so when he was against it, and forgot it when he was with it. He himself wrote a book with the title “I, Pravir, the Adivasi God”.",
+   "s": [
+    "p-ls-1966-04-07"
+   ]
+  }
+ ],
+ "people": [
+  "pravir-chandra-bhanj-deo",
+  "n-g-ranga",
+  "ram-manohar-lohia",
+  "gulzarilal-nanda"
+ ]
+}
