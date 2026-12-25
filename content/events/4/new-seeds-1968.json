@@ -1,0 +1,535 @@
+{
+ "id": "new-seeds-1968",
+ "chapter": 4,
+ "n": 7,
+ "when": "1963 to 1970",
+ "start": "1968-04-01",
+ "place": "Punjab and Delhi",
+ "touches": [
+  "punjab",
+  "haryana",
+  "uttar-pradesh",
+  "delhi",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Ludhiana",
+   "lon": 75.86,
+   "lat": 30.9
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.16,
+   "lat": 28.63
+  },
+  {
+   "n": "Thanjavur",
+   "lon": 79.14,
+   "lat": 10.79
+  }
+ ],
+ "title": "Short stalks, full barns",
+ "oneLine": "A new wheat from Mexico stands up under its heavy ears. In 1968 India has more grain than room for it. Who is fed by it, and who is left out?",
+ "care": "On the night of 25 December 1968 people were burned to death in a village of Tamil Nadu. It belongs to this story. We do not name the dead.",
+ "story": [
+  {
+   "h": "Seeds from Mexico",
+   "d": "1963 to 1965",
+   "p": [
+    {
+     "t": "Old kinds of wheat grow tall. Give them much fertiliser, and they fall over. In Mexico the American scientist Norman Borlaug has bred a wheat with a short, strong stalk. {m-s-swaminathan|M. S. Swaminathan}, a scientist in Delhi, asks him to come. In 1964 small farmers try the new wheat on 150 plots. Their neighbours cannot believe what they see.",
+     "s": [
+      "w-borlaug",
+      "w-swaminathan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The minister decides",
+   "d": "1965 to 1966",
+   "p": [
+    {
+     "t": "The rain fails, and {#4-hunger-1966|India lives on wheat from America}. On 7 December 1965 food minister {c-subramaniam|C. Subramaniam} tells the Lok Sabha his plan. The best land with safe water will get everything at once: new seeds, fertiliser and poison against pests. In 1966 India buys 18,000 tonnes of seed in Mexico. Nobody has ever bought so much seed before.",
+     "s": [
+      "p-ls-1965-12-07b",
+      "w-borlaug",
+      "w-csub"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Wheat in the schools",
+   "d": "1968",
+   "p": [
+    {
+     "t": "In spring 1968 the farmers bring in about 17 million tonnes of wheat. That is five million more than in the best year before. In the north there are not enough barns. Village schools close, and the wheat is stored in the classrooms. In July {indira-gandhi|Indira Gandhi} presents a stamp: “Wheat Revolution”. Only Swaminathan himself has a warning. Whoever takes everything from the soil, he says in January 1968, will get a desert in the end.",
+     "s": [
+      "k-swami-genesis",
+      "w-swaminathan",
+      "n-tm-1970-07-13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The other harvest",
+   "d": "Winter 1968",
+   "p": [
+    {
+     "t": "In the rice land of Tanjore in Tamil Nadu the harvest grows too. The labourers, most of them Dalits, want a bigger share of it. They strike under the red flag of the CPI(M). The landowners form a union of their own. On the night of 25 December 1968 their men set fire to a hut in the village of Kilvenmani. In it 44 people die, most of them women and children. A court punishes ten landlords. A higher court sets them free.",
+     "s": [
+      "w-kilvenmani",
+      "k-menon-thanjavur17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Enough, and yet",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "India grows 12 million tonnes of wheat in 1965 and 20 million in 1970. Soon it needs no more food aid. But in Punjab the water under the fields sinks from year to year, and its farmers burn the straw because the next seed must go in. In 2006 a commission led by Swaminathan asks for prices that bring the farmer his cost and half as much again. Farmers march for it until today. In 2024 India gives him its highest honour, a few months after his death.",
+     "s": [
+      "w-borlaug",
+      "w-greenrev",
+      "w-swaminathan",
+      "l-aiks-charan24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1970-07-13"
+   ],
+   "h": "World: The Third World: Seeds of Revolution",
+   "t": [
+    "Just in the last two years, India’s wheat production rose 50%.",
+    "Plainly, the Green Revolution has shown that the battle of food production can indeed be won."
+   ],
+   "note": {
+    "t": "TIME wrote in the same report that the dead of Tanjore came from a fight between two groups of labourers. That is wrong. The courts tried landowners and their men for it.",
+    "s": [
+     "n-tm-1970-07-13",
+     "w-kilvenmani",
+     "k-menon-thanjavur17"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "October 1963",
+    "t": "Seeds of four new kinds of wheat reach Delhi.",
+    "s": [
+     "w-borlaug"
+    ]
+   },
+   {
+    "d": "7 December 1965",
+    "t": "C. Subramaniam explains his plan to the Lok Sabha.",
+    "s": [
+     "p-ls-1965-12-07b"
+    ]
+   },
+   {
+    "d": "1966",
+    "t": "India buys 18,000 tonnes of seed in Mexico.",
+    "s": [
+     "w-borlaug"
+    ]
+   },
+   {
+    "d": "Spring 1968",
+    "t": "The biggest wheat harvest so far: 17 million tonnes.",
+    "s": [
+     "k-swami-genesis",
+     "w-swaminathan"
+    ]
+   },
+   {
+    "d": "July 1968",
+    "t": "A stamp for the “Wheat Revolution”.",
+    "s": [
+     "k-swami-genesis"
+    ]
+   },
+   {
+    "d": "25 December 1968",
+    "t": "Kilvenmani: 44 people are burned to death.",
+    "s": [
+     "w-kilvenmani",
+     "k-menon-thanjavur17"
+    ]
+   },
+   {
+    "d": "1970",
+    "t": "Norman Borlaug receives the Nobel Peace Prize.",
+    "s": [
+     "w-borlaug"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Wheat harvest",
+    "v": "12.3 to 20.1 million tonnes",
+    "note": "1965 and 1970",
+    "s": [
+     "w-borlaug"
+    ]
+   },
+   {
+    "k": "Seed bought in Mexico in 1966",
+    "v": "18,000 tonnes",
+    "note": "The biggest purchase of seed until then",
+    "s": [
+     "w-borlaug"
+    ]
+   },
+   {
+    "k": "Land in the new plan",
+    "v": "32.5 to 35 million acres",
+    "note": "The best land, with safe water",
+    "s": [
+     "p-ls-1965-12-07b"
+    ]
+   },
+   {
+    "k": "Price of a tractor in 1969",
+    "v": "More than 17,000 rupees",
+    "note": "As Harekrishna Konar told his listeners",
+    "s": [
+     "l-konar69"
+    ]
+   },
+   {
+    "k": "Dead of Kilvenmani",
+    "v": "44",
+    "s": [
+     "w-kilvenmani",
+     "k-menon-thanjavur17"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Good seeds on unjust land",
+  "right": "Free the farmer, and he will feed India"
+ },
+ "speakers": {
+  "left": "S. A. Dange of the CPI and Harekrishna Konar of the CPI(M), who was land minister of West Bengal. Later: P. J. James of the CPI(ML) Red Star and the farmers’ union close to the CPI(M).",
+  "right": "P. K. Deo of the Swatantra Party and its manifesto of 1967. Later: a general secretary of the RSS, Organiser and Narendra Modi."
+ },
+ "agree": [
+  {
+   "t": "The new seeds brought more grain. Harekrishna Konar, who doubted almost everything else, said that they “would no doubt increase production”.",
+   "s": [
+    "l-konar69"
+   ]
+  },
+  {
+   "t": "The government had forgotten the farmer for years. P. K. Deo complained that India made only a quarter of the fertiliser that it needed.",
+   "s": [
+    "p-ls-1965-12-01b"
+   ]
+  },
+  {
+   "t": "Chemicals have a price. {m-s-swaminathan|M. S. Swaminathan} said so in 1968. The general secretary of the RSS and P. J. James of the CPI(ML) Red Star, who agree on little else, both say so today.",
+   "s": [
+    "k-swami-genesis",
+    "r-org-green09",
+    "l-james-green23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Can new seeds end hunger if the land stays in the same hands?",
+   "left": {
+    "by": [
+     {
+      "n": "Harekrishna Konar",
+      "w": "1969"
+     },
+     {
+      "p": "s-a-dange",
+      "w": "1967"
+     }
+    ],
+    "t": "No, said the Left. Of course tractors and better seeds would bring more grain, said Harekrishna Konar of the CPI(M). “Very well. But why would he make use of these?” A tractor cost him 17,000 rupees. As a moneylender who kept back his grain until prices rose, he earned more and risked nothing. The labourer and the sharecropper “have a craving for land”. Talk of a “green revolution” made people forget that. S. A. Dange of the CPI asked in 1967: “where is the capital for the peasant to do these things?” Because he had none, there were now “Birla farms in Punjab”.",
+    "s": [
+     "l-konar69",
+     "p-ls-1967-05-22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "P. K. Deo",
+      "w": "1965"
+     },
+     {
+      "n": "The Swatantra Party",
+      "w": "1967"
+     }
+    ],
+    "t": "Yes, if the farmer is free, said the Right. “We have neglected agriculture and irrigation in our various Plans”, said P. K. Deo in 1965. He asked for loans, for a price that covers the work, and for a state that buys at this price as much as is offered. Nobody works well on land that can be taken from him, so the change of the Constitution in favour of land reform had to go. The manifesto of his Swatantra Party promised “credit, water, fertiliser, pesticides, seed and electric power”, and a “guaranteed floor price”.",
+    "s": [
+     "p-ls-1965-12-01b",
+     "r-swat-man67"
+    ]
+   }
+  },
+  {
+   "q": "Was it India’s own revolution?",
+   "left": {
+    "by": [
+     {
+      "n": "P. J. James",
+      "w": "2023"
+     }
+    ],
+    "t": "No, says the radical Left. P. J. James calls it “a smart neocolonial move on the part of global finance capital led by US”. Rockefeller and Ford, two American foundations, had first tried it out in Mexico, “its backyard”. Then it came to Asia, with seeds that need bought fertiliser and bought poison year after year. It was meant to create rich farmers on whom the West could count, he writes, and to take the wind out of the call for land. Poor farmers got a debt out of it.",
+    "s": [
+     "l-james-green23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vandana Shiva in Organiser",
+      "w": "2017"
+     },
+     {
+      "n": "Organiser",
+      "w": "2023"
+     }
+    ],
+    "t": "The camp of the Right has two answers. In 2017 Organiser printed the ecologist Vandana Shiva: the new wheat “was imposed on us”. India’s own seeds had been called primitive, but “with tall straws” they “did a satyagraha against the intensive chemical inputs”. When Swaminathan died in 2023, the same weekly praised him. Thanks to him “the country became self-reliant in food grains in a short span of time”. He had wanted seeds that serve the families on the farms, not the companies.",
+    "s": [
+     "r-org-shiva17",
+     "r-org-sjm23"
+    ]
+   }
+  },
+  {
+   "q": "What did it do to the soil?",
+   "left": {
+    "by": [
+     {
+      "n": "P. J. James",
+      "w": "2023"
+     },
+     {
+      "p": "s-a-dange",
+      "w": "1967"
+     }
+    ],
+    "t": "It took more than it gave, says the Left, and it blames the hunt for profit. One kind of plant over the whole land, “degrading the soil and generating pest and weed problems”, writes P. J. James, and then more poison against the pests. For him that is no accident of science. Who must pay back a loan cannot let a field rest. Already in 1967 S. A. Dange had looked at it from this side. He did not ask whether the seed was good or bad. He asked who had the money, and who would have the power.",
+    "s": [
+     "l-james-green23",
+     "p-ls-1967-05-22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The general secretary of the RSS",
+      "w": "2009"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "It hurt the mother, says the Right. Scientists should show the people “what damage the Green Revolution has done”, wrote the general secretary of the RSS in 2009. Fertiliser had killed the worms and “brought down the ground water level”. The way back leads over the cow and her dung. Narendra Modi is gentler. The scientists of that time “ensured food security”, he said in 2025. Now one must use fewer chemicals, and quickly, and go over to “natural farming”.",
+    "s": [
+     "r-org-green09",
+     "r-modi-swami25"
+    ]
+   }
+  },
+  {
+   "q": "What does the farmer need today?",
+   "left": {
+    "by": [
+     {
+      "n": "The All India Kisan Sabha",
+      "w": "2024"
+     }
+    ],
+    "t": "A price that he can count on, says the Left. To honour Swaminathan and to forget what he asked for is “the height of hypocrisy”, said the All India Kisan Sabha in February 2024. The government had “consistently refused to honour any of the Swaminathan Commission recommendations”. The one that matters most to it: the state must promise by law to buy at the full cost and half as much again. Because it does not, farmers sink into debt and despair.",
+    "s": [
+     "l-aiks-charan24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "Strength of his own, says the Right. Narendra Modi counts what has been done: ten thousand companies that belong to the farmers themselves have given the small ones “collective strength”. The next task after full plates is good food, “nutritional security”. And nothing may be decided over the farmer’s head: “Bharat will never compromise on the interests of its farmers, livestock rearers, and fishermen.” He knows that he may have to pay a price for this himself, he added in August 2025.",
+    "s": [
+     "r-modi-swami25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "s-a-dange",
+    "who": "S. A. Dange",
+    "role": "CPI, in the Lok Sabha",
+    "when": "22 May 1967",
+    "text": "High yielding crops and varieties are being talked about, but where is the capital for the peasant to do these things? Because he has no capital, there come up Birla farms in Punjab and some other farms in other places.",
+    "s": [
+     "p-ls-1967-05-22"
+    ]
+   },
+   {
+    "who": "Harekrishna Konar",
+    "role": "CPI(M), land minister of West Bengal",
+    "when": "24 July 1969",
+    "text": "The agricultural labourers, the poor peasants, the share-croppers – all have a craving for land.",
+    "s": [
+     "l-konar69"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "P. K. Deo",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "1 December 1965",
+    "text": "We have neglected agriculture and irrigation in our various Plans.",
+    "s": [
+     "p-ls-1965-12-01b"
+    ]
+   },
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "BJP, Prime Minister",
+    "when": "7 August 2025",
+    "text": "We must also demonstrate greater urgency in reducing the use of chemicals and promoting natural farming.",
+    "s": [
+     "r-modi-swami25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "You doubted the new seeds. Did they not feed India?",
+    "a": "They did, and the Left was slow to say so. In 1968 the American scientist Paul Ehrlich still wrote that India could never feed so many people. Two years later the wheat harvest was more than half as big again as in 1965. {hiren-mukerjee|Hiren Mukerjee} had asked for a day without American wheat, and it was this harvest that brought it. Harekrishna Konar would answer: read again what I said. He had not doubted the wheat but the landlord. In Kilvenmani, seven months before his speech, the good harvest had cost 44 people their lives, because they asked for a part of it.",
+    "s": [
+     "w-borlaug",
+     "l-konar69",
+     "w-kilvenmani",
+     "p-ls-1965-11-12"
+    ]
+   },
+   {
+    "q": "Would small plots without money have done it too?",
+    "a": "Nobody can prove it. In West Bengal Left governments gave the sharecroppers firm rights from 1978 on. One study says that a third of the growth in the harvest came from this. Another found no effect. What is sure: the new wheat did not need big farms. On the 150 plots of 1964 it grew for small farmers too. They needed water, a loan and a fair price. That was the real quarrel, and seeds alone did not decide it.",
+    "s": [
+     "w-swaminathan",
+     "l-konar69",
+     "w-opbarga"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Farmers from Punjab camped before Delhi for a year, against your laws. Were they not the heroes of 1968?",
+    "a": "They were, or their children. In 2020 Parliament passed three farm laws that were to open the markets. The Swatantra Party would have liked them: in 1967 it wanted “the best price” that the farmer “can get for his produce in the free market”. But it wanted “a guaranteed floor price” too, and just this the farmers of Punjab were afraid to lose. In November 2021 Narendra Modi took the laws back. The BJP says that they were good and badly explained. The farmers say that one should have asked them first.",
+    "s": [
+     "r-swat-man67",
+     "w-farmprotest20"
+    ]
+   },
+   {
+    "q": "You praise the cow and natural farming. Can that feed 140 crore people?",
+    "a": "Not from one day to the next, and the government does not claim it. In 2026 the wheat harvest was the biggest ever, and most of it grew with cheap fertiliser from the state. {m-s-swaminathan|Swaminathan} had wished for a third way, an “evergreen revolution”: big harvests that leave the soil alive. The general secretary of the RSS goes much further than the ministers of the BJP. Between the two lies a question that no party likes to answer: who pays the farmer during the years in which he harvests less?",
+    "s": [
+     "r-org-green09",
+     "r-modi-swami25",
+     "k-pio-wheat26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Yashwantrao Chavan, home minister, quoted by TIME in 1970",
+   "t": "“Unless we do something about the Green Revolution, it will become the red revolution.”",
+   "s": [
+    "n-tm-1970-07-13"
+   ]
+  },
+  {
+   "who": "M. S. Swaminathan, January 1968",
+   "t": "He warned the Indian Science Congress in Varanasi. Too much water without drains makes the soil salty. Poison harms more than the pest. And when one kind of plant stands everywhere, one disease can take everything, as before the great hunger in Ireland.",
+   "s": [
+    "k-swami-genesis"
+   ]
+  },
+  {
+   "who": "C. N. Annadurai, chief minister of Tamil Nadu, December 1968",
+   "t": "{c-n-annadurai|He} sent two ministers to Kilvenmani and promised that the state would act.",
+   "s": [
+    "w-kilvenmani"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who made the revolution?",
+   "t": "India thanks {c-subramaniam|C. Subramaniam} and {m-s-swaminathan|M. S. Swaminathan}, and the world thanks Norman Borlaug. Borlaug himself named Subramaniam. The farmers of Punjab like to add that they did the sweating.",
+   "s": [
+    "w-csub",
+    "w-swaminathan",
+    "w-borlaug"
+   ]
+  },
+  {
+   "q": "Did the poor get anything from it?",
+   "t": "There was more to eat. But seeds, water and poison cost money, and many small farmers had to borrow it. Villages without safe water got nothing. And in Tanjore the labourers had to fight for every measure of rice.",
+   "s": [
+    "w-greenrev",
+    "k-menon-thanjavur17"
+   ]
+  },
+  {
+   "q": "What happened in Kilvenmani?",
+   "t": "It began with a quarrel about wages. A shopkeeper who helped the strikers was beaten, and one of the landowners’ men was killed. Then the hut burned. A court sent ten landlords to prison. The High Court set all of them free. Nobody was punished in the end.",
+   "s": [
+    "w-kilvenmani",
+    "k-menon-thanjavur17"
+   ]
+  }
+ ],
+ "people": [
+  "m-s-swaminathan",
+  "c-subramaniam",
+  "indira-gandhi",
+  "s-a-dange",
+  "c-n-annadurai",
+  "narendra-modi",
+  "yashwantrao-chavan",
+  "hiren-mukerjee"
+ ]
+}
