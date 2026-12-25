@@ -1,0 +1,572 @@
+{
+ "id": "princes-1971",
+ "chapter": 4,
+ "n": 10,
+ "when": "August 1969 to December 1971",
+ "start": "1971-12-28",
+ "place": "New Delhi",
+ "touches": [
+  "rajasthan",
+  "gujarat",
+  "madhya-pradesh",
+  "karnataka",
+  "jammu-and-kashmir",
+  "odisha",
+  "maharashtra",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Bikaner",
+   "lon": 73.31,
+   "lat": 28.02
+  },
+  {
+   "n": "Mysore",
+   "lon": 76.64,
+   "lat": 12.3
+  },
+  {
+   "n": "Gwalior",
+   "lon": 78.18,
+   "lat": 26.22
+  }
+ ],
+ "title": "The last money of the maharajas",
+ "oneLine": "For joining India the princes were promised a yearly sum and their titles. In 1971 Indira Gandhi ends both. Was it justice, or a broken word?",
+ "story": [
+  {
+   "h": "What was promised",
+   "d": "1947 to 1950",
+   "p": [
+    {
+     "t": "When the British leave, more than 550 princes rule almost half of the land. {vallabhbhai-patel|Vallabhbhai Patel} and {v-p-menon|V. P. Menon} bring nearly all of them into India. The princes give up their power. In return each gets a sum of money every year, free of tax: the privy purse. They keep titles, palaces and guns that salute them. All this is written into the Constitution. The Maharaja of Mysore gets the most. One small raja gets 192 rupees a year.",
+     "s": [
+      "w-privypurse",
+      "n-tm-1970-12-28",
+      "p-ls-1969-08-01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A wish for the future",
+   "d": "1967 to 1969",
+   "p": [
+    {
+     "t": "In the election of 1967 some princes help to beat the Congress. A few months later the party asks for an end of their privileges. {yashwantrao-chavan|Yashwantrao Chavan}, the home minister, talks and talks with them. On 1 August 1969 the socialist Rabi Ray asks the Lok Sabha to act. The minister wants more time. The motion falls, by 76 votes to 33.",
+     "s": [
+      "p-ls-1969-08-01",
+      "p-ls-1970-09-02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A fraction of one vote",
+   "d": "September 1970",
+   "p": [
+    {
+     "t": "Now {indira-gandhi|Indira Gandhi} wants it done. On 2 September the Lok Sabha votes for her bill, by 332 to 154. In the upper house, three days later, 149 say yes and 75 say no. That is less than two thirds by a fraction of one vote. The next day an order of the President declares that there are no rulers any more. The princes go to the Supreme Court. On 15 December nine judges out of eleven say that the order was against the law.",
+     "s": [
+      "w-privypurse",
+      "k-desai-purses20",
+      "n-tm-1970-12-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The end",
+   "d": "1971",
+   "p": [
+    {
+     "t": "In March 1971 {#4-garibi-hatao-1971|she wins two seats out of three}. In August she brings a new bill, the 26th change of the Constitution. In December, while {#4-bangladesh-1971|the war for Bangladesh} is fought and won, it passes both houses. From 28 December 1971 there are no maharajas any more by law, and no purses.",
+     "s": [
+      "w-privypurse",
+      "k-desai-purses20",
+      "p-ls-1971-08-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Highness and voter",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Many of the families go into politics, on every side. {gayatri-devi|Gayatri Devi} of Jaipur sits in jail in the Emergency. The children of {vijaya-raje-scindia|Vijaya Raje Scindia} of Gwalior become ministers, one for the Congress, one for the BJP. In 2024 and 2025 the old quarrel comes back. Rahul Gandhi of the Congress says that maharajas helped the British. Jyotiraditya Scindia of the BJP tells him to read history first.",
+     "s": [
+      "w-gayatri",
+      "w-vrscindia",
+      "k-bs-scindia25",
+      "r-org-kings24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1970-12-28"
+   ],
+   "h": "India: Reprieve for the Rajahs",
+   "t": [
+    "To her chagrin, the nation’s Supreme Court last week struck down her cherished accomplishment by a 9-to-2 margin.",
+    "Their palaces are guarded at government expense and maharajahs are entitled to salutes of anywhere from eleven to 64 guns."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "26 January 1950",
+    "t": "The Constitution promises the princes their purses.",
+    "s": [
+     "w-privypurse"
+    ]
+   },
+   {
+    "d": "1 August 1969",
+    "t": "A motion to end the purses falls in the Lok Sabha.",
+    "s": [
+     "p-ls-1969-08-01"
+    ]
+   },
+   {
+    "d": "2 September 1970",
+    "t": "The Lok Sabha votes to end them, by 332 to 154.",
+    "s": [
+     "w-privypurse"
+    ]
+   },
+   {
+    "d": "5 September 1970",
+    "t": "The bill fails in the Rajya Sabha by a fraction of one vote.",
+    "s": [
+     "w-privypurse",
+     "n-tm-1970-12-28"
+    ]
+   },
+   {
+    "d": "6 September 1970",
+    "t": "The President declares that there are no rulers any more.",
+    "s": [
+     "w-privypurse"
+    ]
+   },
+   {
+    "d": "15 December 1970",
+    "t": "The Supreme Court strikes this order down.",
+    "s": [
+     "w-privypurse",
+     "k-desai-purses20"
+    ]
+   },
+   {
+    "d": "9 August 1971",
+    "t": "Indira Gandhi brings the 26th change of the Constitution into the Lok Sabha.",
+    "s": [
+     "p-ls-1971-08-09"
+    ]
+   },
+   {
+    "d": "28 December 1971",
+    "t": "The President signs it. Titles and purses end.",
+    "s": [
+     "k-desai-purses20"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Princes who still got a purse in 1970",
+    "v": "278",
+    "s": [
+     "n-tm-1970-12-28"
+    ]
+   },
+   {
+    "k": "All purses together",
+    "v": "About 4 crore rupees a year",
+    "s": [
+     "k-desai-purses20"
+    ]
+   },
+   {
+    "k": "The largest purse",
+    "v": "345,000 dollars a year",
+    "note": "For the Maharaja of Mysore. An Indian earned 70 dollars on average",
+    "s": [
+     "n-tm-1970-12-28"
+    ]
+   },
+   {
+    "k": "The smallest purse",
+    "v": "192 rupees a year",
+    "note": "As Vajpayee told the House",
+    "s": [
+     "p-ls-1969-08-01"
+    ]
+   },
+   {
+    "k": "Vote in the Rajya Sabha, 5 September 1970",
+    "v": "149 to 75",
+    "note": "150 would have been enough",
+    "s": [
+     "w-privypurse"
+    ]
+   },
+   {
+    "k": "Judges against the President’s order",
+    "v": "9 of 11",
+    "note": "15 December 1970",
+    "s": [
+     "n-tm-1970-12-28"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Poor people’s money for idle men",
+  "right": "A nation must keep its word"
+ },
+ "speakers": {
+  "left": "P. Ramamurti and Viswanatha Menon of the CPI(M), Hiren Mukerjee of the CPI, and the socialist Surendranath Dwivedy. Later: the paper of the CPI(M).",
+  "right": "N. Dandeker and N. G. Ranga of the Swatantra Party and Atal Bihari Vajpayee of the Jana Sangh. Later: Jyotiraditya Scindia and Diya Kumari of the BJP, and Organiser."
+ },
+ "agree": [
+  {
+   "t": "The purses could not last for ever. The communists wanted them gone at once. {atal-bihari-vajpayee|Vajpayee} said in 1969 that times change and make demands, but that no one should decide alone.",
+   "s": [
+    "p-ls-1969-08-01"
+   ]
+  },
+  {
+   "t": "{indira-gandhi|Indira Gandhi} had more in mind than justice. {p-ramamurti|P. Ramamurti} spoke of the “machinations of the Prime Minister”, and yet he voted with her. The Maharaja of Bikaner said that Ramamurti “was quite right”.",
+   "s": [
+    "p-ls-1970-09-02"
+   ]
+  },
+  {
+   "t": "Without {vallabhbhai-patel|Patel} it would have been hard to bring the princes in. {atal-bihari-vajpayee|Vajpayee} praised his wisdom. Dwivedy added that the people of the states had pushed.",
+   "s": [
+    "p-ls-1969-08-01",
+    "p-ls-1970-09-02"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "An old wrong, or a broken word?",
+   "left": {
+    "by": [
+     {
+      "p": "p-ramamurti",
+      "w": "1970"
+     },
+     {
+      "n": "Surendranath Dwivedy",
+      "w": "1970"
+     },
+     {
+      "n": "Viswanatha Menon",
+      "w": "1969"
+     }
+    ],
+    "t": "An old wrong, said the Left. The deal had been made with rulers, never with their people. “Therefore, Sir, there is nothing sacrosanct about it”, said P. Ramamurti. The socialist Surendranath Dwivedy called the purse “a political pension which can be withdrawn at any moment”. Not the kindness of princes had made India one: without the revolt of their people they “would never have come to terms with Sardar Patel”. Viswanatha Menon of the CPI(M) had put it more simply the year before: “For 22 years, we have given them the poor man’s money.”",
+    "s": [
+     "p-ls-1970-09-02",
+     "p-ls-1969-08-01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "N. Dandeker",
+      "w": "1969"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1969"
+     }
+    ],
+    "t": "A broken word, said the Right. N. Dandeker of the Swatantra Party had helped to bring the states in. India had signed “solemn agreements” and written them into its own Constitution. Equality stood there too, but “neither of them is superior to the other”. “Let us have some sense of dignity and honour”, he begged. Atal Bihari Vajpayee reminded the House of 1947. The British had left the princes free to go where they liked, and some had wished to make trouble. The others came to India. That was an act of patriots, he said in Hindi.",
+    "s": [
+     "p-ls-1969-08-01"
+    ]
+   }
+  },
+  {
+   "q": "Why now, after more than twenty years?",
+   "left": {
+    "by": [
+     {
+      "n": "Viswanatha Menon",
+      "w": "1969"
+     },
+     {
+      "p": "p-ramamurti",
+      "w": "1970"
+     }
+    ],
+    "t": "For power, said the communists, and voted for it all the same. “Shrimati Indira Gandhi wants to use these rajas and maharajas as pawns in the chess-board of her power politics”, said Viswanatha Menon. First the threat, then the bargain. P. Ramamurti told her to her face that people would suspect the same. The sum for each prince would depend on his “political support”, and on what the “coffers” of her party would get from him. “Despite all these things there is one good thing about this. What is that good thing? The privileges are abolished.”",
+    "s": [
+     "p-ls-1969-08-01",
+     "p-ls-1970-09-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1969"
+     },
+     {
+      "n": "N. Dandeker",
+      "w": "1969"
+     }
+    ],
+    "t": "Because the Congress had begun to lose, said the Right. The men of the Congress had written the purses into the Constitution and paid them for 22 years, said Atal Bihari Vajpayee. How could something right suddenly be wrong? His own party had not even been born then, and was bound to nothing. But one does not decide such a thing with a pistol on the other man’s chest. A greater man could have moved the princes to give up the money freely: “The rajas are the same, but there is no Sardar Patel.”",
+    "s": [
+     "p-ls-1969-08-01"
+    ]
+   }
+  },
+  {
+   "q": "Who has the last word: Parliament or the judges?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1970"
+     },
+     {
+      "p": "p-ramamurti",
+      "w": "1970"
+     }
+    ],
+    "t": "Parliament, said the communists. On the day of the judgment Hiren Mukerjee told the House that Parliament “will never agree in this country to be overshadowed by a judicial body”. P. Ramamurti had seen it coming. The same judges had saved the owners of the banks, he said in September. If they saved the princes too, “then the people will know what this Constitution is”. With such a Constitution nothing could move forward. One day it would “have to go lock, stock and barrel”.",
+    "s": [
+     "p-ls-1970-12-15",
+     "p-ls-1970-09-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "n-g-ranga",
+      "w": "1970"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1970"
+     }
+    ],
+    "t": "The judges, when a government breaks the law, said the Right. “It is improper for anybody under the Constitution to cavil at any decision or judgment”, said N. G. Ranga of the Swatantra Party. It was no law that had fallen: “Government by an executive fiat passed that order.” After the upper house had said no, she had tried it with a signature. So she should go. Atal Bihari Vajpayee asked for the same in Hindi. Do not bring a new bill, he said, resign. Twelve days later she called an election.",
+    "s": [
+     "p-ls-1970-12-15",
+     "w-ge71"
+    ]
+   }
+  },
+  {
+   "q": "What did the end of the purses change?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "1964"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "1987"
+     }
+    ],
+    "t": "Too little, says the Left. In 1964 the founders of the CPI(M) had counted what the princes got besides the purses: “all their plundered wealth and vast tracts of agricultural and forest lands”. That was not touched in 1971. So in 1987 the party’s paper put the end of the purses among the things that Indira Gandhi did for show. It was a “spurious Left manoeuvre”. The government went on with its “path of development in alliance with feudalism”, while the poor waited for land.",
+    "s": [
+     "l-cpim-draft64",
+     "l-pd-40years87"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mayank Chaturvedi in Organiser",
+      "w": "2024"
+     },
+     {
+      "n": "Diya Kumari",
+      "w": "2024"
+     },
+     {
+      "n": "Jyotiraditya Scindia",
+      "w": "2025"
+     }
+    ],
+    "t": "It taught people to look down on those who gave the most, says the Right. The Maharaja of Gwalior was the first to announce that his state would join its neighbours, writes Mayank Chaturvedi in Organiser. To put all kings “in the same category” is “completely untrue”. Diya Kumari of Jaipur, a minister of the BJP in Rajasthan, spoke of “a half-baked interpretation of historical facts”. And Jyotiraditya Scindia of Gwalior answered Rahul Gandhi in January 2025: “first read history, then make statements!”",
+    "s": [
+     "r-org-kings24",
+     "k-bs-scindia25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "p-ramamurti",
+    "who": "P. Ramamurti",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "2 September 1970",
+    "text": "Did you enter into agreements with the sovereign people of the States? No. It is only with some rulers that you entered into agreements.",
+    "s": [
+     "p-ls-1970-09-02"
+    ]
+   },
+   {
+    "who": "Viswanatha Menon",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "1 August 1969",
+    "text": "For 22 years, we have given them the poor man’s money. Almost all the rajas and maharajas have got big properties.",
+    "s": [
+     "p-ls-1969-08-01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "N. Dandeker",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "1 August 1969",
+    "text": "I would beg of the House, not just as members of one party or another but as honourable Members of this House … let us have some sense of dignity and honour in regard to the observance of solemn agreements.",
+    "s": [
+     "p-ls-1969-08-01"
+    ]
+   },
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "1 August 1969",
+    "text": "Whatever we decide, let us not try to twist history, and let us not try to undo the work of Sardar Patel.",
+    "s": [
+     "p-ls-1969-08-01"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If a ruler’s signature is worth nothing, what about Kashmir?",
+    "a": "N. Dandeker put this question in 1969. “Our whole claim in relation to Kashmir”, he said, rested on such a paper, signed by a maharaja. {p-ramamurti|P. Ramamurti} gave an answer without naming the place. The sovereigns of the states had not been the princes: “It is the people of the States who are sovereign.” So the paper brought Kashmir in, but the will of its people must hold it there. That is a stronger ground, and a more demanding one. The CPI(M) had supported self-rule for the state for many years.",
+    "s": [
+     "p-ls-1969-08-01",
+     "p-ls-1970-09-02",
+     "l-cpim-kash19"
+    ]
+   },
+   {
+    "q": "Four crore rupees a year. Was that worth a change of the Constitution?",
+    "a": "For the budget it was very little. {p-ramamurti|P. Ramamurti} did not even think the change was needed. The President could have ended the title of each ruler by an article that was already there, he said. The judges said no to just that three months later. For the communists it was about something else: nobody should be born with a salary from the state. {hiren-mukerjee|Hiren Mukerjee} wanted Parliament to show who was master. That a government with two thirds may change so much frightened them only later, in the Emergency.",
+    "s": [
+     "k-desai-purses20",
+     "p-ls-1970-09-02",
+     "p-ls-1970-12-15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "One raja got 192 rupees, another a fortune. What was fair about that?",
+    "a": "Nothing, and {atal-bihari-vajpayee|Vajpayee} did not say that it was. He told the House himself of the raja with 192 rupees a year, and of some 22 others who got about 700 a month. TIME gave the largest sum as 345,000 dollars, in a country where people earned 70. {p-ramamurti|P. Ramamurti} claimed that there had been “no principle”, only haggling. N. Dandeker’s point was another one. A contract does not have to be fair to be binding. It was the price for half of India, he believed, and India had taken the goods.",
+    "s": [
+     "p-ls-1969-08-01",
+     "p-ls-1970-09-02",
+     "n-tm-1970-12-28"
+    ]
+   },
+   {
+    "q": "Many princes sat on your own benches. Did you defend a principle, or friends?",
+    "a": "Both, one may say. {gayatri-devi|Gayatri Devi} of Jaipur belonged to the Swatantra Party, {vijaya-raje-scindia|Vijaya Raje Scindia} of Gwalior to the Jana Sangh. From March 1971 the former ruler of Kalahandi, P. K. Deo, led the Swatantra members in the Lok Sabha. Viswanatha Menon mocked that the princes were looking to see which party would come to help them. {atal-bihari-vajpayee|Vajpayee} insisted that his party was not tied to the purses. But princes sat with the Congress too. The very government that ended the purses had one of them, Karan Singh, as a minister.",
+    "s": [
+     "w-gayatri",
+     "w-vrscindia",
+     "w-pkdeo",
+     "k-bjyoti-masani71",
+     "p-ls-1969-08-01",
+     "p-ls-1970-09-02"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Karni Singh, Maharaja of Bikaner, independent, 2 September 1970",
+   "t": "“It does make me sad that the daughter of the great Jawaharlal Nehru should now herself be presiding over the Parliament and the Cabinet today to reverse the very decisions that her father took 20 years ago.”",
+   "s": [
+    "p-ls-1970-09-02"
+   ]
+  },
+  {
+   "who": "Randhir Singh, Congress, 1 August 1969",
+   "t": "He asked in Hindi what these payments were: no salary, no pension, no prize. He who does not work shall not eat. The princes should give the money up themselves, and the country would honour them.",
+   "s": [
+    "p-ls-1969-08-01"
+   ]
+  },
+  {
+   "who": "Pawan Khera, Congress, January 2025",
+   "t": "To Jyotiraditya Scindia: “You kept taking this price for merging into India, till 1971.”",
+   "s": [
+    "k-bs-scindia25"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What did Nehru want?",
+   "t": "The Maharaja of Bikaner said that Nehru himself had decided on the purses. “Her father wanted it”, a Congress member called out: the end of them, he meant. In the House of 1970 each side had its own Nehru.",
+   "s": [
+    "p-ls-1970-09-02"
+   ]
+  },
+  {
+   "q": "Did the princes save India or sell themselves to it?",
+   "t": "{morarji-desai|Morarji Desai} said that without their patriotism India would not have become one. Dwivedy was “really surprised” to hear that from an old fighter for freedom. For him it was the people of the states who had done it.",
+   "s": [
+    "p-ls-1970-09-02"
+   ]
+  },
+  {
+   "q": "Were princes the friends of the British?",
+   "t": "Rahul Gandhi wrote in 2024 of maharajas who were bribed and frightened by the Company. His opponents name those who fought. There were more than 550 of them, and both kinds are easy to find.",
+   "s": [
+    "r-org-kings24",
+    "k-bs-scindia25",
+    "w-privypurse"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "yashwantrao-chavan",
+  "p-ramamurti",
+  "hiren-mukerjee",
+  "atal-bihari-vajpayee",
+  "n-g-ranga",
+  "karni-singh",
+  "gayatri-devi",
+  "vijaya-raje-scindia",
+  "vallabhbhai-patel",
+  "v-p-menon"
+ ]
+}

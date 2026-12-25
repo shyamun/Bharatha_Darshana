@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '298b3c679265';
+self.VERSION = '344b6964b4db';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -183,6 +183,7 @@ self.FILES = [
  "content/events/4/hindi-1965.json",
  "content/events/4/hunger-1966.json",
  "content/events/4/naxalbari-1967.json",
+ "content/events/4/princes-1971.json",
  "content/events/4/simla-1972.json",
  "content/events/4/war-1965.json",
  "content/i18n/en.json",

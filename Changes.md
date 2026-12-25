@@ -14,7 +14,8 @@
 - **1971: Ten million people and thirteen days.** The refugees of East Bengal, the treaty with Moscow, the war of December and the new country Bangladesh. Both sides speak on four questions, up to the Bangladesh of today.
 - **1972: Simla, on the last evening.** The pact between Indira Gandhi and Bhutto, the volunteers in the sand of Gadra Road, and the refugees from Sindh. Both sides speak on four questions, up to Pakistan’s step of April 2025.
 - **1971: Two words against four parties.** The election of “Garibi hatao”, with cuttings from The Hindu, the National Herald and The Times of India, the story of the invisible ink, and what became of poverty. Both sides speak on four questions, up to December 2026.
-- 34 newspaper reports, among them the first ones from The Modern Review of Calcutta. Seventeen new people.
+- **1971: The last money of the maharajas.** The promise of 1947, the vote that failed by a fraction, the judges, and the quarrel about maharajas that came back in 2025. Both sides speak on four questions.
+- 35 newspaper reports, among them the first ones from The Modern Review of Calcutta. Eighteen new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
 ## 0.7: More stories from the states (from 24 December 2026)
