@@ -16,8 +16,8 @@
    "t": "In 1967 the Congress lost half of India. She broke her own party, took over the banks and won an election and a war. A new country, Bangladesh, was born next door. But prices rose, students and railway workers rose too, and on 12 June 1975 a judge declared her election void.",
    "s": [
     "w-ge67",
-    "k-time-banks69",
-    "k-time-split69",
+    "n-tm-1969-07-25",
+    "n-tm-1969-11-14",
     "w-ge71",
     "w-bangla71",
     "w-biharmov",
@@ -67,10 +67,10 @@
    "d": "1969 – 1971",
    "p": [
     {
-     "t": "The leaders of the party, called the Syndicate, chose a President of India whom {indira-gandhi|Indira Gandhi} did not want. In July 1969 she took the finance ministry from {morarji-desai|Morarji Desai}, and the state took over the fourteen largest private banks. In November the Congress broke in two. She asked the country for a new Parliament, with a promise to drive out poverty. In March 1971 she won 352 of 521 seats. At the end of that year the former princes lost the money that they had been promised in 1947.",
+     "t": "The leaders of the party, called the Syndicate, chose a President of India whom {indira-gandhi|Indira Gandhi} did not want. In July 1969 she took the finance ministry from {morarji-desai|Morarji Desai}, and the state took over {#4-fourteen-banks-1969|the fourteen largest private banks}. In November the Congress broke in two. She asked the country for a new Parliament, with a promise to drive out poverty. In March 1971 she won 352 of 521 seats. At the end of that year the former princes lost the money that they had been promised in 1947.",
      "s": [
-      "k-time-banks69",
-      "k-time-split69",
+      "n-tm-1969-07-25",
+      "n-tm-1969-11-14",
       "w-ge71",
       "w-privypurse"
      ]
@@ -241,7 +241,7 @@
     "w-shastri",
     "w-indira",
     "w-kamaraj",
-    "k-time-split69",
+    "n-tm-1969-11-14",
     "w-svd"
    ]
   },
@@ -264,19 +264,20 @@
   "c-subramaniam",
   "gulzarilal-nanda",
   "lal-bahadur-shastri",
-  "c-rajagopalachari",
   "morarji-desai",
+  "c-rajagopalachari",
   "vinoba-bhave",
   "charan-singh",
   "m-bhaktavatsalam",
   "mahatma-gandhi",
   "swaran-singh",
+  "v-v-giri",
   "hiren-mukerjee",
+  "madhu-limaye",
+  "p-ramamurti",
   "ram-manohar-lohia",
   "e-m-s-namboodiripad",
   "jyoti-basu",
-  "madhu-limaye",
-  "p-ramamurti",
   "s-a-dange",
   "a-k-gopalan",
   "h-v-kamath",
@@ -293,15 +294,15 @@
   "m-s-golwalkar",
   "n-g-ranga",
   "u-m-trivedi",
+  "balraj-madhok",
   "deendayal-upadhyaya",
   "gayatri-devi",
   "amit-shah",
-  "balraj-madhok",
+  "minoo-masani",
   "n-c-chatterjee",
   "piloo-mody",
   "k-m-munshi",
   "karpatri",
-  "minoo-masani",
   "p-k-deo",
   "prabhudutt-brahmachari",
   "vijaya-raje-scindia",
@@ -617,7 +618,8 @@
   "hunger-1966",
   "cow-march-1966",
   "election-1967",
-  "naxalbari-1967"
+  "naxalbari-1967",
+  "fourteen-banks-1969"
  ],
  "states": []
 }

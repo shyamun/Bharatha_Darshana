@@ -10,7 +10,8 @@
 - **1966: The march for the cow** to the gates of Parliament, the shooting, and the long argument about a law. Both sides speak on four questions.
 - **1967: The election** in which the Congress lost half of India.
 - **1967: Naxalbari.** The peasants who took land with bows and arrows, the two days in May, the new communist party that wanted armed revolt, and the frightened Calcutta of 1970. Both sides speak on four questions.
-- 23 newspaper reports, among them the first ones from The Modern Review of Calcutta. Thirteen new people.
+- **1969: Fourteen banks and two Congresses.** The Saturday evening on which the state took the banks, the vote of conscience for President Giri, and the split of the Congress. Both sides speak on four questions, up to the sale of state banks today.
+- 25 newspaper reports, among them the first ones from The Modern Review of Calcutta. Fourteen new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
 ## 0.7: More stories from the states (from 24 December 2026)
