@@ -1,0 +1,470 @@
+{
+ "id": "shiv-sena-1966",
+ "chapter": 4,
+ "n": 3,
+ "state": "maharashtra",
+ "when": "June 1966 to October 1970",
+ "start": "1966-06-19",
+ "place": "Bombay",
+ "touches": [
+  "maharashtra",
+  "karnataka",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Bombay",
+   "lon": 72.88,
+   "lat": 19.02
+  },
+  {
+   "n": "Belgaum",
+   "lon": 74.5,
+   "lat": 15.85
+  }
+ ],
+ "title": "The tiger of Bombay",
+ "oneLine": "A man who draws cartoons founds an army of young Marathi people without work. First it turns on the clerks from the south, then on the red unions.",
+ "care": "This story tells of attacks on people because of their language. We quote only what is needed. We name the politician who was murdered, because he was known to all, but none of the other dead.",
+ "story": [
+  {
+   "h": "Who has the jobs?",
+   "d": "1960 to 1966",
+   "p": [
+    {
+     "t": "Bombay is the city of {#3-bombay-1960|Maharashtra since 1960}, but the shops belong to Gujaratis, and in the offices sit many clerks from the south. {bal-thackeray|Bal Thackeray} prints lists of their names in his weekly Marmik. On 19 June 1966 he founds the Shiv Sena, the army of Shivaji. He asks for four jobs out of five for Marathi people. At the end of October a great crowd hears him in Shivaji Park. On the way home some of it smashes eating houses of South Indians.",
+     "s": [
+      "w-shivsena",
+      "w-balthack",
+      "l-dhawale-sena00"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Friends in high places",
+   "d": "1967 to 1968",
+   "p": [
+    {
+     "t": "In 1967 the Sena works against {v-k-krishna-menon|V. K. Krishna Menon}, who comes from Kerala, and against {s-a-dange|S. A. Dange}. In November the Lok Sabha talks about it. Home minister {yashwantrao-chavan|Y. B. Chavan} calls it “reactionary”, but he wants no inquiry. Owners of factories are glad of an enemy of the red unions, and so is the chief minister, Vasantrao Naik. In 1968 the Sena wins 42 of 140 seats in the city council.",
+     "s": [
+      "l-dhawale-sena00",
+      "p-ls-1967-11-27s",
+      "k-scroll-sena15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four days in February",
+   "d": "1969",
+   "p": [
+    {
+     "t": "The Sena wants Belgaum and other places on the border for Maharashtra. It tries to stop the car of {morarji-desai|Morarji Desai}. From 8 to 11 February 1969 Bombay burns: police posts, buses, more than a hundred shops. The police shoot 52 people dead and arrest about 5,000. {bal-thackeray|Bal Thackeray} goes to jail. From there he calls for peace.",
+     "s": [
+      "r-ff-mar69",
+      "l-dhawale-sena00"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A murder in the mill district",
+   "d": "June to October 1970",
+   "p": [
+    {
+     "t": "The cotton mills belong to the red flag. On 5 June 1970 Krishna Desai, who sits for the CPI in the assembly, is stabbed to death in Lalbaug. Sixteen men of the Sena are convicted. His widow stands for his seat. She loses by 1,679 votes, and the Sena has its first man in the assembly.",
+     "s": [
+      "w-krdesai",
+      "l-dhawale-sena00"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two tigers",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "The Sena takes one union after the other from the communists. In 1975 it supports the Emergency. In the 1980s it turns from the Marathi people to the Hindus, and in 1995 it governs the state together with the BJP. {bal-thackeray|Bal Thackeray} dies in 2012. Ten years later his party breaks in two, and both parts call themselves his heirs.",
+     "s": [
+      "w-shivsena",
+      "w-balthack"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-ff-1969-03-01-p4"
+   ],
+   "h": "Riots in Bombay",
+   "t": [
+    "52 persons lost their lives in police firings and 2 in rioters’ stone-throwing and over 300 were injured;",
+    "They have not advanced by a single inch the solution of the border problem between Maharashtra and Mysore which was the objective of the movement that Shiv Sena had planned to organise."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "19 June 1966",
+    "t": "Bal Thackeray founds the Shiv Sena.",
+    "s": [
+     "w-shivsena"
+    ]
+   },
+   {
+    "d": "30 October 1966",
+    "t": "The first big meeting in Shivaji Park.",
+    "s": [
+     "l-dhawale-sena00"
+    ]
+   },
+   {
+    "d": "27 November 1967",
+    "t": "The Lok Sabha talks about the Shiv Sena.",
+    "s": [
+     "p-ls-1967-11-27s"
+    ]
+   },
+   {
+    "d": "December 1967",
+    "t": "The office of a red union in Parel is attacked.",
+    "s": [
+     "l-dhawale-sena00",
+     "l-teltumbde12"
+    ]
+   },
+   {
+    "d": "8 to 11 February 1969",
+    "t": "Riots in Bombay.",
+    "s": [
+     "r-ff-mar69"
+    ]
+   },
+   {
+    "d": "5 June 1970",
+    "t": "Krishna Desai is murdered.",
+    "s": [
+     "w-krdesai"
+    ]
+   },
+   {
+    "d": "October 1970",
+    "t": "The Sena wins his seat.",
+    "s": [
+     "w-krdesai"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the Sena in the city council, 1968",
+    "v": "42 of 140",
+    "note": "Congress 65",
+    "s": [
+     "l-dhawale-sena00"
+    ]
+   },
+   {
+    "k": "Dead in February 1969",
+    "v": "54",
+    "note": "52 by the police. A later count says 59",
+    "s": [
+     "r-ff-mar69",
+     "l-dhawale-sena00"
+    ]
+   },
+   {
+    "k": "Burnt in February 1969",
+    "v": "19 police posts, 103 milk booths, 20 buses",
+    "s": [
+     "r-ff-mar69"
+    ]
+   },
+   {
+    "k": "Votes that decided Krishna Desai’s seat",
+    "v": "1,679",
+    "note": "Of almost 62,000",
+    "s": [
+     "w-krdesai"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Worker against worker",
+  "right": "A voice for the Marathi man"
+ },
+ "speakers": {
+  "left": "The CPI in a pamphlet of 1968 and R. Umanath of the CPI(M) in the Lok Sabha. Later: Ashok Dhawale of the CPI(M) and the writer Anand Teltumbde.",
+  "right": "“Observer” in Freedom First, the monthly of Minoo Masani’s friends, in 1969. Later: Virag Pachpore in Organiser and Shwetank Bhushan on a website of the same camp."
+ },
+ "agree": [
+  {
+   "t": "The need was real. Even its enemies say that Marathi young people without work had reason to be angry.",
+   "s": [
+    "l-dhawale-sena00",
+    "p-ls-1967-11-27s"
+   ]
+  },
+  {
+   "t": "The Congress helped the Sena to grow. The CPI(M) and Shwetank Bhushan tell it almost in the same words.",
+   "s": [
+    "l-dhawale-sena00",
+    "r-myind-sena19"
+   ]
+  },
+  {
+   "t": "The riots of February 1969 did nothing for the people on the border.",
+   "s": [
+    "r-ff-mar69"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the Marathi worker need an army of his own?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI",
+      "w": "1968"
+     },
+     {
+      "n": "Ashok Dhawale",
+      "w": "2000"
+     }
+    ],
+    "t": "No, said the communists. He needed work, and those who refused it to him were the owners, not the clerk from Madras. The Sena speaks of jobs and homes, says the pamphlet of the CPI, and sets the workers “against their compatriots and class brothers from the South”. It is “an undisguised, unashamed, terroristic, fascist organisation”. Ashok Dhawale of the CPI(M) adds: it never asked why there was so little work, for then it would have had to speak about its friends in the government.",
+    "s": [
+     "l-cpi-sena68",
+     "l-dhawale-sena00"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Virag Pachpore",
+      "w": "2012"
+     }
+    ],
+    "t": "Yes, says the Right today. The Marathi man lived in his own capital like a guest. The government offices were full of southerners, and business was in the hands of Gujaratis. Bal Thackeray gave him back “a sense of pride”, writes Virag Pachpore in Organiser. He raised “a strong voice for the ‘Marathi Manoos’, who was then deprived of his due”. The writer does not hide that people were beaten. But he sees the beginning of something bigger: the man who began with Marathi clerks later spoke for all Hindus.",
+    "s": [
+     "r-org-thack12"
+    ]
+   }
+  },
+  {
+   "q": "Who fed the tiger?",
+   "left": {
+    "by": [
+     {
+      "n": "R. Umanath",
+      "w": "1967"
+     },
+     {
+      "n": "The CPI",
+      "w": "1968"
+     },
+     {
+      "n": "Anand Teltumbde",
+      "w": "2012"
+     }
+    ],
+    "t": "The rich and the rulers, says the Left. The CPI saw “the Congress, Swatantra, Jan Sangh and the PSP” behind the Sena, and “the Tatas and Birlas” too. R. Umanath of the CPI(M) even told the Lok Sabha that American agents paid for it through a big factory owner. He gave no proof. What later writers have shown is nearer home: the Sena was useful to the Congress of Maharashtra. Anand Teltumbde calls it the “private militia of the Maharashtra Congress chieftains”. The police often looked the other way.",
+    "s": [
+     "l-cpi-sena68",
+     "p-ls-1967-11-27s",
+     "l-teltumbde12",
+     "k-scroll-sena15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "“Observer”",
+      "w": "1969"
+     },
+     {
+      "n": "Shwetank Bhushan",
+      "w": "2019"
+     }
+    ],
+    "t": "The Congress, says the Right too, and it adds the Left. In February 1969 “each one of them was anxious to be on the bandwagon with the Shiv Sena”, wrote Freedom First of the two socialist parties and the CPI. When the city burned, they shouted against the police. Only afterwards were they “combining to throw stones at the Shiv Sena”. And the Congress was “as usual, silent and inactive”. Shwetank Bhushan reminds his readers that Bal Thackeray praised Indira Gandhi’s Emergency in 1975 and so saved his party.",
+    "s": [
+     "r-ff-mar69",
+     "r-myind-sena19"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to break the red unions?",
+   "left": {
+    "by": [
+     {
+      "n": "Ashok Dhawale",
+      "w": "2000"
+     },
+     {
+      "n": "Anand Teltumbde",
+      "w": "2012"
+     }
+    ],
+    "t": "It was a crime, says the Left, and it was paid for. The Sena founded its own union in August 1968. It called the communists “anti-national” and broke strikes for the owners. The office of the mill workers’ union burned. Then came the “cowardly murder” of Krishna Desai, as Anand Teltumbde puts it. The red unions never became again what they had been, and that hurt the workers of every language. In 1974, he adds, the Sena turned on the Dalits of Worli, who had founded a movement of their own.",
+    "s": [
+     "l-dhawale-sena00",
+     "l-teltumbde12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Virag Pachpore",
+      "w": "2012"
+     }
+    ],
+    "t": "It was a service to the city, says the Right, even if the way was rough. Strikes led by communists had frightened the business people of Bombay for years. The Sena “established its hold over the Communist-dominated industry unions”, writes Virag Pachpore, and “succeeded in breaking the leftist hegemony in trade unions in Mumbai, at times resorting to violence”. He counts this among the great deeds of the man. Of the murder of Krishna Desai his long article in praise of Thackeray says nothing.",
+    "s": [
+     "r-org-thack12",
+     "k-scroll-sena15"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI in Maharashtra",
+    "role": "A pamphlet",
+    "when": "1968",
+    "text": "an undisguised, unashamed, terroristic, fascist organisation opposed to all democratic forces in the city",
+    "s": [
+     "l-cpi-sena68"
+    ]
+   },
+   {
+    "who": "Anand Teltumbde",
+    "role": "Writer",
+    "when": "5 December 2012",
+    "text": "the Shiv Sena acted as the private militia of the Maharashtra Congress chieftains",
+    "s": [
+     "l-teltumbde12"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "“Observer”",
+    "role": "Freedom First, Bombay",
+    "when": "March 1969",
+    "text": "They brought a lot of discredit to Maharashtra and the Government of Maharashtra.",
+    "s": [
+     "r-ff-mar69"
+    ]
+   },
+   {
+    "who": "Virag Pachpore",
+    "role": "Writer, in Organiser",
+    "when": "24 November 2012",
+    "text": "They succeeded in breaking the leftist hegemony in trade unions in Mumbai, at times resorting to violence.",
+    "s": [
+     "r-org-thack12"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The city was yours. Why did your own workers go over to Thackeray?",
+    "a": "Because they were Marathi and had sons without work. The communists had fought beside the Marathi people for {#3-bombay-1960|Bombay city} in the 1950s. After 1960 they spoke of wages again, and of Moscow and Peking, and their party broke in two. The Sena opened an office in every street. People brought their quarrels and complaints there. In the city council the CPI had 18 seats in 1961 and 3 in 1968. {s-a-dange|S. A. Dange} did not see in time that his men had two hearts.",
+    "s": [
+     "w-balthack",
+     "l-dhawale-sena00",
+     "w-cpisplit"
+    ]
+   },
+   {
+    "q": "Did not the Left run with the crowd in 1969?",
+    "a": "For some days, yes. Freedom First names the CPI beside the two socialist parties. The communists shouted against the police, who had shot 52 people dead. That was their old habit, and this time it covered those who had begun the fire. They had good reason to ask for an inquiry. They did not say as loudly who had led the crowd to the car of Morarji Desai.",
+    "s": [
+     "r-ff-mar69"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Is it patriotic to beat an Indian because he comes from Madras?",
+    "a": "The Jana Sangh wanted one India and one people. The Sena of 1966 said the opposite: Maharashtra for the Marathi people. Freedom First, no friend of the Left, held “the Shiv Sena and its leader” guilty of the riots. When the BJP made an alliance with it in the 1980s, the Sena had found other enemies. Most articles in praise of Thackeray pass over the early years quickly.",
+    "s": [
+     "r-ff-mar69",
+     "r-org-thack12",
+     "w-shivsena"
+    ]
+   },
+   {
+    "q": "Did he praise the murderers of Krishna Desai?",
+    "a": "So writes the scholar Dipankar Gupta, and so does Shwetank Bhushan, a writer of the Right. No court ever found that he had ordered the murder. Sixteen of his men were convicted. The famous lawyer Ram Jethmalani, later a minister of the BJP, had defended them. Bal Thackeray had made no secret of his hatred of communists before.",
+    "s": [
+     "w-krdesai",
+     "r-myind-sena19"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Y. B. Chavan, home minister, 27 November 1967",
+   "t": "“Shiva Sena is that sort of an aberration in Maharashtra. Therefore, it is reactionary.” But the question was “connected with the socio-economic conditions”.",
+   "s": [
+    "p-ls-1967-11-27s"
+   ]
+  },
+  {
+   "who": "V. Krishnamoorthi of the DMK, on the same day",
+   "t": "He told the House what chief minister Vasantrao Naik had said to southerners who complained: “Why do you come and create politics in Bombay?”",
+   "s": [
+    "p-ls-1967-11-27s"
+   ]
+  },
+  {
+   "who": "George Fernandes, socialist, on the same day",
+   "t": "{george-fernandes|He} said in Hindi that one must do something for the parts of India that have no work.",
+   "s": [
+    "p-ls-1967-11-27s"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many died in February 1969?",
+   "t": "The home minister told Parliament 54. Ashok Dhawale writes 59, Shwetank Bhushan 56.",
+   "s": [
+    "r-ff-mar69",
+    "l-dhawale-sena00",
+    "r-myind-sena19"
+   ]
+  },
+  {
+   "q": "Which party was Krishna Desai’s?",
+   "t": "The CPI. Some articles write CPI(M), also one that we use here for other facts.",
+   "s": [
+    "w-krdesai",
+    "k-scroll-sena15"
+   ]
+  }
+ ],
+ "people": [
+  "bal-thackeray",
+  "s-a-dange",
+  "v-k-krishna-menon",
+  "yashwantrao-chavan",
+  "morarji-desai",
+  "george-fernandes"
+ ]
+}
