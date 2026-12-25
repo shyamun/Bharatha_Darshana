@@ -1,0 +1,515 @@
+{
+ "id": "pokhran-1974",
+ "chapter": 4,
+ "n": 14,
+ "when": "18 May 1974",
+ "start": "1974-05-18",
+ "place": "Pokhran, Rajasthan",
+ "touches": [
+  "rajasthan",
+  "maharashtra",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Pokhran",
+   "lon": 71.75,
+   "lat": 27.09
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.92,
+   "lat": 19.02
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Five past eight in the desert",
+ "oneLine": "On 18 May 1974 the earth jumps near Pokhran. India has set off a nuclear blast, and calls it peaceful. Is it a bomb? And why now?",
+ "story": [
+  {
+   "h": "A long preparation",
+   "d": "1964 to 1972",
+   "p": [
+    {
+     "t": "China tries out its first atom bomb in October 1964. India’s scientists believe that they can build one too. {lal-bahadur-shastri|Lal Bahadur Shastri} does not want a weapon, but he lets them think about a blast for peaceful work. India also refuses to sign the treaty that would close the club of the five nuclear powers. In September 1972 {indira-gandhi|Indira Gandhi} tells the scientists in Bombay to go ahead.",
+     "s": [
+      "w-pokhran74",
+      "w-china596",
+      "r-org-pokhran26",
+      "p-ls-1974-08-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who knows",
+   "d": "1974",
+   "p": [
+    {
+     "t": "Hardly anybody knows. The minister of defence hears of it a few days before, the foreign minister two days before. The device weighs 1,400 kilos. Its plutonium comes from a reactor near Bombay that Canada had helped to build. {raja-ramanna|Raja Ramanna} leads the team. Soldiers dig a shaft of more than a hundred metres near the small town of Pokhran.",
+     "s": [
+      "w-pokhran74",
+      "p-pm-1974-07-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "18 May 1974",
+   "d": "18 May 1974",
+   "p": [
+    {
+     "t": "At five past eight in the morning they press the button. Deep under the sand the device goes off. That same week {#4-railway-strike-1974|the trains stand still} all over India. Now the newspapers have another story, and many people are proud. “The Buddha has smiled”, runs the message to Delhi, people say. The government speaks of a “peaceful nuclear explosion” and says that India will not build weapons.",
+     "s": [
+      "w-pokhran74",
+      "p-pm-1974-07-22",
+      "r-org-pokhran26",
+      "k-outlook-echoes98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The world answers",
+   "d": "May to August 1974",
+   "p": [
+    {
+     "t": "Pakistan calls off talks that had been planned. Canada stops its help. Other countries found a group that decides who may buy nuclear technology. America still sends uranium for a power station. In August the Lok Sabha thanks the scientists. Then it argues about what they have made.",
+     "s": [
+      "w-pokhran74",
+      "p-ls-1974-08-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The second time",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "For 24 years India makes no other test. In May 1998 the government of {atal-bihari-vajpayee|Atal Bihari Vajpayee} sets off five, again near Pokhran, and calls India a nuclear weapon state. Two weeks later Pakistan does the same. In 1997 Ramanna had said it openly: “The Pokhran test was a bomb, I can tell you now.” In the villages near the place people speak of cancer and of sick cattle. No government has ever ordered a study of it.",
+     "s": [
+      "w-pokhran74",
+      "p-pm-1998-05-27",
+      "w-pokhran2",
+      "k-outlook-fallout15"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dawn-1974-05-19"
+   ],
+   "from": "Reprinted by Dawn on 19 May 2024, fifty years later",
+   "h": "Indian nuclear test",
+   "t": [
+    "India carried out an underground nuclear explosion at 0805 this morning [May 18] somewhere in western India.",
+    "It was a plutonium device, and the plutonium required for the explosion was produced in India."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "16 October 1964",
+    "t": "China tries out its first atom bomb.",
+    "s": [
+     "w-china596"
+    ]
+   },
+   {
+    "d": "10 August 1971",
+    "t": "In the Lok Sabha Vajpayee says that India should build atomic weapons.",
+    "s": [
+     "p-ls-1971-08-10"
+    ]
+   },
+   {
+    "d": "7 September 1972",
+    "t": "Indira Gandhi tells the scientists to build the device.",
+    "s": [
+     "w-pokhran74",
+     "r-org-pokhran26"
+    ]
+   },
+   {
+    "d": "18 May 1974, 8.05 in the morning",
+    "t": "The blast under the desert near Pokhran.",
+    "s": [
+     "w-pokhran74"
+    ]
+   },
+   {
+    "d": "22 July 1974",
+    "t": "She tells Parliament that India will use this power only for peace.",
+    "s": [
+     "p-pm-1974-07-22"
+    ]
+   },
+   {
+    "d": "8 August 1974",
+    "t": "The Lok Sabha debates the blast.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   },
+   {
+    "d": "May 1998",
+    "t": "India tests five devices and calls itself a nuclear weapon state.",
+    "s": [
+     "w-pokhran2",
+     "p-pm-1998-05-27"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Weight of the device",
+    "v": "1,400 kilos",
+    "note": "About one and a quarter metres wide",
+    "s": [
+     "w-pokhran74"
+    ]
+   },
+   {
+    "k": "Force, as the government first said",
+    "v": "12 kilotons",
+    "note": "12,000 tons of TNT. Other experts say 4 to 6, or 8 to 10",
+    "s": [
+     "w-pokhran74"
+    ]
+   },
+   {
+    "k": "Depth",
+    "v": "More than 100 metres",
+    "s": [
+     "p-pm-1974-07-22"
+    ]
+   },
+   {
+    "k": "Plutonium in it",
+    "v": "About 6 kilos",
+    "note": "From a reactor near Bombay",
+    "s": [
+     "w-pokhran74"
+    ]
+   },
+   {
+    "k": "Dead in Hiroshima and Nagasaki",
+    "v": "More than one lakh",
+    "note": "As Indrajit Gupta reminded the House",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Proud of the skill, afraid of the bomb",
+  "right": "A free country does not tie its hands"
+ },
+ "speakers": {
+  "left": "S. P. Bhattacharyya of the CPI(M) and Indrajit Gupta of the CPI, in the debate of 8 August 1974. Later: the CPI(M).",
+  "right": "Atal Bihari Vajpayee of the Jana Sangh and P. K. Deo of the Swatantra Party, in the same debate. Later: Vajpayee as Prime Minister."
+ },
+ "agree": [
+  {
+   "t": "The scientists deserved thanks. {indrajit-gupta|Indrajit Gupta}, S. P. Bhattacharyya, {atal-bihari-vajpayee|Vajpayee} and P. K. Deo all began with that.",
+   "s": [
+    "p-ls-1974-08-08"
+   ]
+  },
+  {
+   "t": "The great powers had no right to scold. They had tested hundreds of bombs themselves, and they wanted to keep the club closed. {atal-bihari-vajpayee|Vajpayee} was glad that India had refused to sign their treaty.",
+   "s": [
+    "p-ls-1974-08-08"
+   ]
+  },
+  {
+   "t": "Bread was the harder task. {indrajit-gupta|Gupta} spoke of people who were starving. {atal-bihari-vajpayee|Vajpayee} said that the man in the street asked him: if we can do such a great thing, why can we not give everybody what he needs?",
+   "s": [
+    "p-ls-1974-08-08"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it a bomb or a peaceful blast?",
+   "left": {
+    "by": [
+     {
+      "n": "S. P. Bhattacharyya",
+      "w": "1974"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1974"
+     }
+    ],
+    "t": "Peaceful, if we make it so, said the Left. S. P. Bhattacharyya of the CPI(M) dreamed of lakes blasted into the ground, of flood water stored for the dry season and of clean harbours. The power had to serve the people, not the owners of land and factories. Indrajit Gupta of the CPI was cooler. “Everybody knows that essentially this technology is no different from the technology of making a bomb.” Why had countries that were far ahead never moved a river with it? From a trial to real use it was “a very big leap”. He asked for a clear promise all the same.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "P. K. Deo",
+      "w": "1974"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     }
+    ],
+    "t": "Let us not fool ourselves, said the Right. “There is a very thin dividing line between utilising this technology for peaceful purposes and for non-peaceful purposes”, said P. K. Deo of the Swatantra Party. The world had seen that at once. Atal Bihari Vajpayee turned the word around. He was for peace too, he said in Hindi. But to keep a war away, and to stop an attacker before he attacks, is also a work for peace. So one must be able to defend oneself. The blast was a solid step to stand on one’s own feet.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   }
+  },
+  {
+   "q": "Should India now build atomic weapons?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1974"
+     }
+    ],
+    "t": "No, said the Left. “A nuclear arms race of any kind”, said Indrajit Gupta, “would in my view be a disaster for us.” Where should the money come from? “Our people are starving.” Such weapons would come on top of all others, not in their place. Small Vietnam had held out against one of the greatest nuclear powers without them. Now that India could build the bomb, its voice for a world without bombs would be heard. The government should not let itself be “pressurised or stampeded”. That road would mean “economic ruin”.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     },
+     {
+      "n": "P. K. Deo",
+      "w": "1974"
+     }
+    ],
+    "t": "Do not promise that we never will, said the Right. Atal Bihari Vajpayee pointed to China, with its bombs and with its missiles in Tibet. Why should India bind itself for all time not to use its new strength in its own defence? If America and Russia wanted to forbid even blasts under the ground, India should say no. In 1971 he had asked for the bomb itself. P. K. Deo agreed that the knowledge alone would frighten off an attacker. But “that does not mean that we will rush and try to manufacture bombs”. First the country had to get out of its “economic mess”.",
+    "s": [
+     "p-ls-1974-08-08",
+     "p-ls-1971-08-10"
+    ]
+   }
+  },
+  {
+   "q": "Why on 18 May, of all days?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1974"
+     }
+    ],
+    "t": "Tell us, said the Left. India had long been able to do it, Indrajit Gupta reminded the House. So it could have been done much earlier, or much later. “There must be some reason behind the timing of this, this particular timing of 18th May. I am not clear about it.” He did not say aloud what many thought in the middle of the railway strike. He spoke of the neighbours. Since Simla, India and Pakistan had moved step by step towards peace. Now those who hate India had a present in their hands, and nuclear bases might come close to the border.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "P. K. Deo",
+      "w": "1974"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1974"
+     }
+    ],
+    "t": "To make people forget their troubles, said P. K. Deo. He congratulated the scientists and “deliberately” not the government. If India had been able to do this since 1964, why had it slept for ten years? “These are diversionary tactics by the Government to divert the attention of the people from various internal maladies and economic crisis.” But “they cannot fool the people for all times to come”. Atal Bihari Vajpayee did not look for tricks that day. The 18th of May would be remembered for ever, he said. Only the politicians had not yet passed their test.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   }
+  },
+  {
+   "q": "And the five blasts of 1998?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "A break with 1974, says the Left. India had shown what it could do and had then held back for 24 years. To the CPI(M) that was strength: “unparalleled restraint”. In its manifesto of 1999 it says that the government of Vajpayee “abandoned India’s long-standing policy of developing nuclear technology without going in for weaponisation”. Pakistan’s own tests followed at once, and with them an arms race that hurts both. The party wants the weapons rolled back. But it does not want India to sign a treaty that leaves the great powers their bombs.",
+    "s": [
+     "l-cpim-mani99",
+     "l-cpim-ctbt"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     }
+    ],
+    "t": "The end of what began in 1974, says the Right. “In 1974, we demonstrated our nuclear capability”, Prime Minister Vajpayee told the Lok Sabha on 27 May 1998. Then all governments had waited, and the world had not given up a single bomb. “India is now a nuclear weapon state. This is a reality that cannot be denied.” It had not asked anybody for this title. “It is India’s due, the right of one-sixth of humankind.” The weapons were there for defence only. India would make no more tests, he added, and offered Pakistan talks about a promise never to strike first.",
+    "s": [
+     "p-pm-1998-05-27"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "8 August 1974",
+    "text": "If we go on that path, it will mean economic ruin for this country altogether. It will also mean, I fear, a loss of the traditional reputation and image which our country has built up in the world.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   },
+   {
+    "who": "S. P. Bhattacharyya",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "8 August 1974",
+    "text": "We congratulate our atomic technologists for making this atomic blast successful mainly because they have done it completely by themselves without any foreign country’s help.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Jana Sangh, in the Lok Sabha (in Hindi, our translation)",
+    "when": "8 August 1974",
+    "text": "We must use atomic power to build. But if it becomes necessary, we should not hesitate to use our atomic capacity for defence.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   },
+   {
+    "who": "P. K. Deo",
+    "role": "Swatantra Party, in the Lok Sabha",
+    "when": "8 August 1974",
+    "text": "Even though we talk of Afro-Asian solidarity and had been their spokesman, countries like Kenya, Ghana and Nigeria have expressed their concern over this explosion.",
+    "s": [
+     "p-ls-1974-08-08"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "China had the bomb since 1964. Why did you warn India and not China?",
+    "a": "{atal-bihari-vajpayee|Vajpayee} put his finger on this point. {indrajit-gupta|Indrajit Gupta} did not name China’s bombs in his speech. He did speak of powers that had “no business” to blame India while they tested in the open air until the other day, and China was one of them. He wanted a ban “by all nuclear powers”. The CPI(M) went a long way in the same direction. It has never asked India to sign a treaty that leaves the five powers their weapons. But neither party liked to speak loudly about Beijing or Moscow. That made their warning weaker.",
+    "s": [
+     "p-ls-1974-08-08",
+     "l-cpim-ctbt"
+    ]
+   },
+   {
+    "q": "Praise the blast, refuse the bomb. Is that not a trick?",
+    "a": "It is a narrow path. {indrajit-gupta|Indrajit Gupta} said himself that the one is made like the other. But a country can know how to do a thing and leave it. That was in fact the policy of all governments from 1974 to 1998, whatever their party. It kept a door open and cost little. The other side says that such a half step cannot last: scientists grow old, and enemies do not wait. After 1998 the question was no longer whether India could. It was whether it had to.",
+    "s": [
+     "p-ls-1974-08-08",
+     "l-cpim-ctbt",
+     "p-pm-1998-05-27"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the bomb makes India safe, why did Pakistan build one too?",
+    "a": "Because it was afraid of just this. A day after the blast of 1974 Pakistan spoke of a danger for all of India’s neighbours, and {zulfikar-ali-bhutto|Bhutto} pushed on with his own plans. {atal-bihari-vajpayee|Vajpayee} did not believe in this fear. Pakistan would have found some other excuse, he said. In May 1998 it answered India’s five tests with its own, and a year later there was fighting at Kargil. Those who defend the bomb say that no great war has come since. Those who oppose it say that every small one is now more dangerous.",
+    "s": [
+     "p-ls-1974-08-08",
+     "n-dawn-1974-05-19",
+     "w-pokhran74",
+     "l-cpim-mani99"
+    ]
+   },
+   {
+    "q": "Who asked the villages near Pokhran?",
+    "a": "Nobody did, neither in 1974 nor in 1998. The government of 1974 said that nothing harmful had come out of the ground. The people of Khetolai, some kilometres away, count their dead and speak of cancer four times as common as elsewhere. The chief doctor of the district says that this “is not true”. A study of the 1980s asked for more research, and none was ordered. No party has much to be proud of here. Many of the villagers are proud of the tests all the same, and want only that somebody comes and looks.",
+    "s": [
+     "k-outlook-fallout15",
+     "p-pm-1974-07-22",
+     "w-pokhran74"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, Prime Minister, 22 July 1974",
+   "t": "In a statement in Hindi: India’s policy is to use nuclear energy only for peaceful work. No technology is bad in itself. India would share its knowledge with Pakistan too, once there is trust.",
+   "s": [
+    "p-pm-1974-07-22"
+   ]
+  },
+  {
+   "who": "A speaker of Pakistan’s foreign office, 18 May 1974",
+   "t": "The blast “cannot but be viewed with the degree of concern matching its magnitude by the whole world and more especially by India’s neighbours”.",
+   "s": [
+    "n-dawn-1974-05-19"
+   ]
+  },
+  {
+   "who": "B. V. Naik, Congress, 8 August 1974",
+   "t": "The strike began on 8 May and the blast came on 18 May. But such a thing needs six months of work, he said, so it had nothing to do with the strike.",
+   "s": [
+    "p-ls-1974-08-08"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How strong was it?",
+   "t": "At first the government spoke of 12 kilotons. Seismologists abroad found 4 to 6. P. K. Iyengar, who had helped to build the device, later said 8 to 10.",
+   "s": [
+    "w-pokhran74"
+   ]
+  },
+  {
+   "q": "Did she do it to save her government?",
+   "t": "{indira-gandhi|Indira Gandhi} had given the order in 1972, at the height of her power. The day of the blast was her choice, though. One critic is sure that she wanted applause at home. It did not last long: on 5 June {jayaprakash-narayan|Jayaprakash Narayan} called for a “total revolution”.",
+   "s": [
+    "w-pokhran74",
+    "k-outlook-echoes98",
+    "r-org-pokhran26"
+   ]
+  },
+  {
+   "q": "Did India break its word to Canada?",
+   "t": "Canada said that its reactor had been given for peace only. India answered that the blast was peaceful, and that all of the work was its own.",
+   "s": [
+    "w-pokhran74",
+    "p-pm-1974-07-22"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "raja-ramanna",
+  "indrajit-gupta",
+  "atal-bihari-vajpayee",
+  "zulfikar-ali-bhutto",
+  "lal-bahadur-shastri",
+  "jayaprakash-narayan"
+ ]
+}

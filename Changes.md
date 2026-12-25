@@ -17,7 +17,8 @@
 - **1971: The last money of the maharajas.** The promise of 1947, the vote that failed by a fraction, the judges, and the quarrel about maharajas that came back in 2025. Both sides speak on four questions.
 - **1973: Three judges passed over.** The great case on the “basic structure” of the Constitution, and the government that chose a new Chief Justice the next evening. The communists were divided about it.
 - **1974: Twenty days without trains.** The railway strike of May 1974, its end, and the quarrel about strikes that goes on until today.
-- 37 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-two new people.
+- **1974: Five past eight in the desert.** The first nuclear test at Pokhran: a bomb or a peaceful blast, and why on 18 May?
+- 38 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-three new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
 
 ## 0.7: More stories from the states (from 24 December 2026)
