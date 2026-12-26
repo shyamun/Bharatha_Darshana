@@ -1,0 +1,371 @@
+{
+ "id": "onions-1998",
+ "chapter": 9,
+ "n": 1,
+ "state": "delhi",
+ "when": "October to December 1998",
+ "start": "1998-10-01",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "Azadpur, the vegetable market of Delhi",
+   "lon": 77.18,
+   "lat": 28.71
+  }
+ ],
+ "title": "The onion was after us",
+ "oneLine": "In Delhi a kilo of onions suddenly costs as much as a good lunch. Seven weeks later the government of the city is gone.",
+ "story": [
+  {
+   "h": "No onion in the pot",
+   "d": "October 1998",
+   "p": [
+    {
+     "t": "Hardly any dish in the north of India begins without an onion. The rain has come at the wrong time and has spoilt the harvest. In January a kilo cost about ten rupees, at Diwali it is more than fifty. In a town in the south a newspaper writes the price of onions above the cricket on its board.",
+     "s": [
+      "k-bs-onion25",
+      "k-tri-malgonkar98",
+      "n-tri-1998-11-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new face",
+   "d": "12 October 1998",
+   "p": [
+    {
+     "t": "The city has been governed by the BJP since 1993. A few weeks before the vote the party changes the driver. {sushma-swaraj|Sushma Swaraj} takes the place of Sahib Singh Verma and becomes the first woman to govern Delhi. She has cheap onions sold in special shops, ten rupees a kilo against a card. Dealers who like the party lower their prices just before the vote, and the people joke that shortages end when an election comes.",
+     "s": [
+      "k-bs-onion25",
+      "n-tri-1998-11-24",
+      "k-quint-onion"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ships from Dubai",
+   "d": "Autumn 1998",
+   "p": [
+    {
+     "t": "The government of India forbids the export of onions and lets foreign ones in. A dealer in Amritsar has ordered 150 tonnes from Dubai a little too early. The customs officers stick to the rules. When the papers are in order, the onions are rotten.",
+     "s": [
+      "k-tri-malgonkar98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "25 to 28 November 1998",
+   "p": [
+    {
+     "t": "Delhi votes. The Congress under Sheila Dikshit wins 52 of 70 seats, the BJP keeps 15. In Rajasthan too the BJP loses the state on the same day, from 95 seats down to 33. “The onion was after us”, says its chief minister there, {bhairon-singh-shekhawat|Bhairon Singh Shekhawat}.",
+     "s": [
+      "w-delhi98",
+      "k-quint-onion",
+      "w-raj98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fifteen years",
+   "d": "1998 to 2013",
+   "p": [
+    {
+     "t": "Sheila Dikshit governs for fifteen years. Trains under the ground, buses with gas and new bridges change the city.",
+     "s": [
+      "w-sdikshit",
+      "k-bs-onion25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tri-1998-11-24"
+   ],
+   "h": "Poll time — when shortages disappear",
+   "t": [
+    "“I don’t know how this pungent thing (onions) surfaced and put us in trouble.”"
+   ],
+   "note": {
+    "t": "Surjit Singh Barnala said this. He was minister for food in Delhi, from an ally of the BJP.",
+    "s": [
+     "n-tri-1998-11-24"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-1998-11-16"
+   ],
+   "h": "Corruption, nepotism not to be tolerated: PM",
+   "t": [
+    "The Congress’s bid for power by riding on a “pile of onions” would fail, Prime Minister Vajpayee said at Tikamgarh, as the paper reported it."
+   ],
+   "note": {
+    "t": "Vajpayee said there that the prices had begun to fall again and named the weather as the cause.",
+    "s": [
+     "n-tri-1998-11-16"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "12 October 1998",
+    "t": "Sushma Swaraj becomes chief minister of Delhi.",
+    "s": [
+     "k-bs-onion25",
+     "w-sushma"
+    ]
+   },
+   {
+    "d": "25 November 1998",
+    "t": "Delhi votes.",
+    "s": [
+     "w-delhi98"
+    ]
+   },
+   {
+    "d": "28 November 1998",
+    "t": "The Congress has won 52 of 70 seats.",
+    "s": [
+     "w-delhi98"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "A kilo of onions in January 1998",
+    "v": "9 to 12 rupees",
+    "note": "Before the price began to climb",
+    "s": [
+     "k-bs-onion25"
+    ]
+   },
+   {
+    "k": "A kilo of onions in October 1998",
+    "v": "More than 50 rupees",
+    "note": "In the markets of Delhi",
+    "s": [
+     "k-bs-onion25"
+    ]
+   },
+   {
+    "k": "Seats of the BJP in Delhi",
+    "v": "15",
+    "note": "Of 70. The Congress won 52",
+    "s": [
+     "w-delhi98"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Ask who has the onions",
+  "right": "Ask the clouds"
+ },
+ "speakers": {
+  "left": "The CPI(M) in its manifesto of 1999.",
+  "right": "Atal Bihari Vajpayee, November 1998, S. S. Barnala and Bhairon Singh Shekhawat."
+ },
+ "agree": [
+  {
+   "t": "The high price of onions decided this election more than anything else.",
+   "s": [
+    "k-bs-onion25",
+    "l-cpim-manif99",
+    "k-quint-onion"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whose fault was the price?",
+   "left": {
+    "by": [
+     {
+      "n": "Manifesto of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "The government’s, said the CPI(M). In its manifesto of 1999 it spoke of “the onion price rise scandal”. For it that was no accident of the weather. Whoever leaves food to the market leaves it to those who can store it and wait. And it was not only onions: “one after another, the prices of all essential items” went up, from the railway ticket to the postage stamp.",
+    "s": [
+     "l-cpim-manif99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     },
+     {
+      "n": "S. S. Barnala, Akali Dal",
+      "w": "1998"
+     }
+    ],
+    "t": "The weather’s, said Vajpayee. Rain at the wrong time had spoilt onions, potatoes and pulses. Prices were already falling again, and the state would build large cold stores for the next time. That the Congress wanted to ride to power on a “pile of onions” he found cheap. His minister for food sounded more helpless: he did not know how “this pungent thing” had got them into trouble.",
+    "s": [
+     "n-tri-1998-11-16",
+     "n-tri-1998-11-24"
+    ]
+   }
+  },
+  {
+   "q": "Did the government do enough?",
+   "left": {
+    "by": [
+     {
+      "n": "Manifesto of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "Far too little and too late, said the CPI(M). To it the onions were one example of many for a rule against the common people. In the same year dozens died in Delhi from mustard oil that had been mixed with poison. A state that lets the traders do as they like cannot protect a kitchen. The party asked for ration shops for everybody, with all that a family needs.",
+    "s": [
+     "l-cpim-manif99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "1998"
+     },
+     {
+      "n": "The government in Delhi",
+      "w": "1998"
+     }
+    ],
+    "t": "It did what could be done in seven weeks, said the BJP. It stopped the export, opened the ports and sold onions for ten rupees in special shops. Traders who were close to the party even lowered their prices before the vote. A columnist described the farmers of the south, who got only three rupees a kilo after the ban on exports. Cheap onions in the city have their price too.",
+    "s": [
+     "k-tri-malgonkar98",
+     "n-tri-1998-11-24",
+     "k-quint-onion"
+    ]
+   }
+  },
+  {
+   "q": "Is an onion a good reason to change a government?",
+   "left": {
+    "by": [
+     {
+      "n": "Manifesto of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "Yes, because it shows what comes first for a government, says the Left. For a rich family fifty rupees are nothing. A worker leaves the shop with half as much. In Delhi the CPI(M) itself played no part, since it has never been strong there. So the anger went to the Congress, whose policy the Left liked no better.",
+    "s": [
+     "l-cpim-manif99",
+     "w-delhi98"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "bhairon-singh-shekhawat",
+      "w": "1998"
+     }
+    ],
+    "t": "No, but it happens, many on the Right would say. In Rajasthan Bhairon Singh Shekhawat had governed for years and lost all the same. He took it with bitter humour: “The onion was after us.” A voter forgets the roads and schools of five years when supper is too dear. Besides, there were other reasons in Delhi: water, electricity and a party that had three chief ministers within five years.",
+    "s": [
+     "k-quint-onion",
+     "n-tri-1998-11-24",
+     "k-bs-onion25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Manifesto for the election",
+    "when": "1999",
+    "text": "The onion price rise scandal and the dropsy deaths due to mustard oil adulteration in Delhi.",
+    "s": [
+     "l-cpim-manif99"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "bhairon-singh-shekhawat",
+    "who": "Bhairon Singh Shekhawat",
+    "role": "Chief minister of Rajasthan, BJP, after his defeat",
+    "when": "1998",
+    "text": "The onion was after us.",
+    "s": [
+     "k-quint-onion"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left blamed the traders. Did it say how onions should become cheap?",
+    "a": "With ration shops and with controls. But onions rot, and the state is a poor greengrocer: in Amritsar 150 tonnes went bad at the customs. When the export was forbidden, the price for the farmers in the south fell to three rupees. The manifesto of the Left did not say what it would have told them. It is easier to name a scandal than to fill a pot.",
+    "s": [
+     "k-tri-malgonkar98",
+     "l-cpim-manif99"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP had called itself the party of the traders. Did it spare them?",
+    "a": "Many in Delhi thought so. Traders gave the party money and votes, and a columnist saw them lower the prices just in time before the election. People believed even less in their good will after that. “They are bound to jack up the prices again”, he heard on the street. Stores were searched late, and we have found no report of a big dealer who was punished before the vote.",
+    "s": [
+     "n-tri-1998-11-24",
+     "k-bs-onion25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "A slogan on a wall in Delhi, November 1998",
+   "t": "It read the letters BJP as “Bijli, jal, pyaaj”: electricity, water, onions.",
+   "s": [
+    "n-tri-1998-11-24"
+   ]
+  },
+  {
+   "who": "Manohar Malgonkar, writer, November 1998",
+   "t": "He recalled 1980, when Indira Gandhi had won an election with the price of onions, and asked why nobody had learned from it.",
+   "s": [
+    "k-tri-malgonkar98"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the crop really so small?",
+   "t": "The government named the rain. Others said that dealers held back what they had. How much lay in their stores nobody has counted in a way that we could check.",
+   "s": [
+    "n-tri-1998-11-16",
+    "n-tri-1998-11-24",
+    "k-bs-onion25"
+   ]
+  }
+ ],
+ "people": [
+  "sushma-swaraj",
+  "bhairon-singh-shekhawat",
+  "atal-bihari-vajpayee"
+ ]
+}

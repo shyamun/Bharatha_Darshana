@@ -1,0 +1,395 @@
+{
+ "id": "kashmir-2002",
+ "chapter": 9,
+ "n": 10,
+ "state": "jammu-and-kashmir",
+ "when": "September 2002 to April 2003",
+ "start": "2002-09-16",
+ "place": "The whole of Jammu and Kashmir",
+ "touches": [
+  "jammu-and-kashmir"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  }
+ ],
+ "title": "The vote and the healing hand",
+ "oneLine": "Armed groups threaten everybody who goes to vote. A good two fifths go all the same, and the family that has governed the longest loses.",
+ "care": "This page speaks of people who were killed because of an election and because of their religion.",
+ "story": [
+  {
+   "h": "Seven hundred dead",
+   "d": "August to October 2002",
+   "p": [
+    {
+     "t": "When the election is announced on 2 August, the armed groups forbid it. By the last day of voting at least 700 people have been killed in the state, two candidates and 84 party workers among them. The Hurriyat, a union of those who do not want to belong to India, calls on people to stay at home.",
+     "s": [
+      "k-crs-kashmir02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Abdullahs lose",
+   "d": "10 October 2002",
+   "p": [
+    {
+     "t": "In some places hardly anybody votes, in others six out of ten do. On average it is about 44 per cent. The National Conference of {farooq-abdullah|Farooq Abdullah} falls to 28 seats. His son Omar, a minister in Vajpayee’s government, loses in the constituency that had always belonged to the family. The Congress gets 20 seats and a new party 16.",
+     "s": [
+      "k-crs-kashmir02",
+      "n-tri-2002-10-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A grenade in the garden",
+   "d": "2 November 2002",
+   "p": [
+    {
+     "t": "The new party is led by {mufti-mohammad-sayeed|Mufti Mohammad Sayeed}, once minister of the interior in Delhi. He is to govern for three years, then a man of the Congress for three. On the morning of his oath grenades fly at his house in Srinagar. He is not hurt.",
+     "s": [
+      "k-dawn-sayeed02",
+      "k-crs-kashmir02",
+      "w-mufti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Healing touch”",
+   "d": "November 2002 to March 2003",
+   "p": [
+    {
+     "t": "Mufti sets prisoners free. A special unit of the police that many families fear is merged into the ordinary police. He wants talks, even with those who carry weapons. The killing does not stop. On 23 March 2003 armed men in false uniforms shoot 24 Hindus in the village of Nadimarg, two small boys among them.",
+     "s": [
+      "k-crs-kashmir02",
+      "w-sog",
+      "w-nadimarg"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A Prime Minister in Srinagar",
+   "d": "18 April 2003",
+   "p": [
+    {
+     "t": "{atal-bihari-vajpayee|Vajpayee} speaks in the open in Srinagar, as no Prime Minister has for many years. He holds out his hand to Pakistan, and says that a gun solves nothing. The shops are shut, because the Hurriyat wants it so.",
+     "s": [
+      "n-tri-2003-04-19",
+      "p-pm-jk03"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2002-10-11"
+   ],
+   "h": "Voters reject NC; Omar humbled",
+   "sub": "Split mandate: NC gets 28 seats, Cong — 20, PDP — 16",
+   "t": [
+    "“This is democracy where people can pull one down for failing to deliver the goods.”"
+   ],
+   "note": {
+    "t": "Omar Abdullah said this on the evening of his defeat. Six years later he became chief minister.",
+    "s": [
+     "n-tri-2002-10-11",
+     "w-omar"
+    ]
+   }
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-tri-2003-04-19"
+   ],
+   "h": "PM offers friendship to Pakistan",
+   "t": [
+    "“The doors of Delhi are always open and the people (from J and K) are free to knock at them with their problems.”"
+   ],
+   "note": {
+    "t": "In the same speech Vajpayee said that Pakistan had not answered his earlier steps.",
+    "s": [
+     "n-tri-2003-04-19"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "2 August 2002",
+    "t": "The election is announced.",
+    "s": [
+     "k-crs-kashmir02"
+    ]
+   },
+   {
+    "d": "8 October 2002",
+    "t": "The last day of voting.",
+    "s": [
+     "k-crs-kashmir02"
+    ]
+   },
+   {
+    "d": "10 October 2002",
+    "t": "The National Conference loses its majority.",
+    "s": [
+     "n-tri-2002-10-11"
+    ]
+   },
+   {
+    "d": "2 November 2002",
+    "t": "Mufti Mohammad Sayeed becomes chief minister.",
+    "s": [
+     "k-dawn-sayeed02"
+    ]
+   },
+   {
+    "d": "23 March 2003",
+    "t": "24 Hindus are killed at Nadimarg.",
+    "s": [
+     "w-nadimarg"
+    ]
+   },
+   {
+    "d": "18 April 2003",
+    "t": "Vajpayee speaks in Srinagar.",
+    "s": [
+     "n-tri-2003-04-19"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed between the announcement and the end of voting",
+    "v": "At least 700",
+    "note": "By the count of the papers",
+    "s": [
+     "k-crs-kashmir02"
+    ]
+   },
+   {
+    "k": "Went to vote",
+    "v": "About 44 per cent",
+    "note": "In parts of the valley far less than one in ten",
+    "s": [
+     "k-crs-kashmir02"
+    ]
+   },
+   {
+    "k": "Seats of the National Conference",
+    "v": "28 of 87",
+    "note": "In 1996 it had won 57",
+    "s": [
+     "n-tri-2002-10-11",
+     "l-cpim-nov02"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Talk, and give Kashmir its rights",
+  "right": "Votes yes, softness no"
+ },
+ "speakers": {
+  "left": "The CPI(M) in its reports of September and November 2002. It won two of the 87 seats.",
+  "right": "L. K. Advani and his party’s speaker V. K. Malhotra, November 2002, and Atal Bihari Vajpayee, April 2003."
+ },
+ "agree": [
+  {
+   "t": "The people who went to vote in spite of the threats were brave.",
+   "s": [
+    "l-cpim-nov02",
+    "p-pm-jk03"
+   ]
+  },
+  {
+   "t": "Killing is not a way to settle the future of Kashmir.",
+   "s": [
+    "l-cpim-nov02",
+    "p-pm-jk03"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the election show?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "That people wanted to be rid of a government that had tied itself to the BJP, said the CPI(M). The National Conference “paid the price for its opportunism in allying with the BJP at the Centre”. It called the defeat a matter of great weight. Before the vote the party had been doubtful whether people in the valley would trust it at all. That 43 of 100 came then, against the will of the armed groups, spoke for them.",
+    "s": [
+     "l-cpim-nov02",
+     "l-cpim-sept02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2003"
+     }
+    ],
+    "t": "That Kashmir trusts the ballot more than the gun, said Vajpayee. In April 2003 he thanked the people in Srinagar for having voted in spite of all threats. “Delhi will never close its doors for you”, he told them. That an ally of his own government had been voted out, he did not hold against anybody. His own party had won a single seat, in the south of the state.",
+    "s": [
+     "p-pm-jk03",
+     "n-tri-2002-10-11"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to set prisoners free?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "It was a beginning, said the Left. The new government promised talks, an end to violence and respect for the rights of the people, and the CPI(M) supported that. Its complaint was of another kind: the programme said nothing about more self-government for the state. Without that, it wrote, the talks would lead nowhere. It had heard from Delhi, too, only words that “scrupulously avoided using the term autonomy”.",
+    "s": [
+     "l-cpim-nov02",
+     "l-cpim-sept02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2002"
+     },
+     {
+      "n": "V. K. Malhotra, BJP",
+      "w": "2002"
+     }
+    ],
+    "t": "Not in this way, said L. K. Advani. Delhi had proposed to look at each case together. “Our suggestion was side-stepped”, he complained in November 2002. That the services of Delhi had agreed was an “utter falsehood”. A few days before armed men had attacked two temples in Jammu. Members of parliament of the BJP demanded protection for the Hindus there. His party’s speaker called words of Mufti’s daughter Mehbooba on the radio “highly objectionable”.",
+    "s": [
+     "n-tri-2002-11-27"
+    ]
+   }
+  },
+  {
+   "q": "With whom should Delhi talk?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "With everybody in the state, and about real self-government, said the CPI(M). In September 2002 Delhi had named a man for talks. Nobody took that seriously, the party wrote, for the BJP wanted to do away with the special place that the Constitution gave to Kashmir. The Left wanted to keep it and to give it life again. The groups that kill for their faith, and the friends of the RSS, it saw as two sides of one danger.",
+    "s": [
+     "l-cpim-sept02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2003"
+     }
+    ],
+    "t": "With the people of the state, and with Pakistan if it stops sending armed men, said Vajpayee. “The gun can solve no problem; brotherhood can.” Three words were to show the way: humanity, democracy, and the old friendship between the faiths in Kashmir. He said nothing in Srinagar about the special article in the Constitution, which his party wanted to end. A government of his party did that in August 2019.",
+    "s": [
+     "p-pm-jk03",
+     "n-tri-2003-04-19",
+     "w-370end"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Report to its central committee",
+    "when": "November 2002",
+    "text": "The National Conference paid the price for its opportunism in allying with the BJP at the Centre.",
+    "s": [
+     "l-cpim-nov02"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, before the Lok Sabha",
+    "when": "23 April 2003",
+    "text": "The gun can solve no problem; brotherhood can.",
+    "s": [
+     "p-pm-jk03"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 1996 the Left had stood with the National Conference. Why not in 2002?",
+    "a": "Because it now sat in the government with the BJP. “We cannot have an understanding with the National Conference, unlike the last time”, wrote the CPI(M) in September 2002. A party that sat in Vajpayee’s government could not be a friend for the Left, whatever else it wanted for Kashmir. The CPI(M) also named another reason, the bad government of the last years. It went into the election nearly alone and won two seats.",
+    "s": [
+     "l-cpim-sept02",
+     "w-jk96"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP called the healing hand dangerous. What did it do when it governed with the same party?",
+    "a": "It gave Mufti its hand. In March 2015 the BJP joined a government under him, a little more than twelve years after it had scolded him. After his death in January 2016 it went on with his daughter Mehbooba, whose words on the radio it had once found “condemnable”. In June 2018 it broke off. The next year it ended the special place of the state.",
+    "s": [
+     "w-mufti",
+     "n-tri-2002-11-27",
+     "w-mehbooba",
+     "w-370end"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Hurriyat",
+   "t": "It did not stand. It doubted that the vote would be fair, and said that Delhi had offered nothing for the future of Kashmir.",
+   "s": [
+    "k-crs-kashmir02"
+   ]
+  },
+  {
+   "who": "Pakistani papers",
+   "t": "The paper Dawn of Karachi reported the oath of the new chief minister, and called the state “held Kashmir”.",
+   "s": [
+    "k-dawn-sayeed02"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Were the voters free?",
+   "t": "The armed groups threatened those who went. In districts of the valley where hardly one in ten voted, one can read the empty rooms as fear or as a no.",
+   "s": [
+    "k-crs-kashmir02"
+   ]
+  }
+ ],
+ "people": [
+  "farooq-abdullah",
+  "mufti-mohammad-sayeed",
+  "atal-bihari-vajpayee",
+  "l-k-advani"
+ ]
+}

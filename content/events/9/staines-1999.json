@@ -1,0 +1,402 @@
+{
+ "id": "staines-1999",
+ "chapter": 9,
+ "n": 2,
+ "state": "odisha",
+ "when": "22 January 1999",
+ "start": "1999-01-22",
+ "place": "Manoharpur, Keonjhar",
+ "touches": [
+  "odisha"
+ ],
+ "pins": [
+  {
+   "n": "Manoharpur",
+   "lon": 86.35,
+   "lat": 21.62
+  },
+  {
+   "n": "Baripada",
+   "lon": 86.73,
+   "lat": 21.93
+  }
+ ],
+ "title": "A car in the night",
+ "oneLine": "A man who has cared for people with leprosy for more than thirty years sleeps in his car with his two small sons. Then a mob comes with straw and fire.",
+ "care": "This page speaks of the murder of a father and his children.",
+ "story": [
+  {
+   "h": "The camp in the forest",
+   "d": "January 1999",
+   "p": [
+    {
+     "t": "Graham Staines came to Odisha from Australia in 1965. At Baripada he runs a home for people with leprosy. Once a year the Christians of the villages meet in the forest at Manoharpur to pray and to talk. It is cold, and he spends the night in his station wagon, with his sons beside him.",
+     "s": [
+      "w-staines"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Half past midnight",
+   "d": "Night of 22 to 23 January 1999",
+   "p": [
+    {
+     "t": "About fifty men come with sticks and torches. They set the car on fire and let nobody get to it. The father and the two boys burn. In the wreck a watch is found later. It has stopped at 12.35.",
+     "s": [
+      "w-staines",
+      "n-tri-1999-01-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is Dara Singh?",
+   "d": "January to August 1999",
+   "p": [
+    {
+     "t": "The police look for a man who calls himself Dara Singh and is known for stopping lorries with cattle. He gives interviews to television, but the police do not find him for months. {atal-bihari-vajpayee|Vajpayee}’s government asks a judge of the Supreme Court, D. P. Wadhwa, to look into it. He finds that Dara Singh led the mob, that Staines had forced nobody to become a Christian, and that no organisation stood behind the deed.",
+     "s": [
+      "k-hrw-christians99",
+      "k-outl-dara99",
+      "k-wadhwa-critic",
+      "w-staines"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What Gladys Staines said",
+   "d": "1999 to 2005",
+   "p": [
+    {
+     "t": "His widow says that she has forgiven. She does not want punishment for its own sake but hopes that the men will change. She stays and goes on with the home until 2004. India gives her one of its high honours.",
+     "s": [
+      "w-staines"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Before the courts",
+   "d": "2003 to 2026",
+   "p": [
+    {
+     "t": "In 2003 a court sentences Dara Singh to death. In 2005 the High Court turns his sentence into prison for life. The Supreme Court confirms this in 2011. One helper, Mahendra Hembram, is freed in 2025 after 25 years. In August 2026 the state refuses to let Dara Singh go.",
+     "s": [
+      "w-staines",
+      "k-livelaw-dara26",
+      "r-org-hembram25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-1999-01-27"
+   ],
+   "h": "MP picks missionary’s watch as cops loiter",
+   "t": [
+    "“This might be the one used by the missionary who was burnt to death along with his sons,”"
+   ],
+   "note": {
+    "t": "Gurudas Dasgupta, a member of Parliament of the CPI, said this. He complained that the police had left the watch lying.",
+    "s": [
+     "n-tri-1999-01-27"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-1999-01-27"
+   ],
+   "h": "Vajpayee deputes Fernandes to visit Manoharpur",
+   "t": [
+    "The Prime Minister told the government of Odisha, then led by the Congress, to act firmly and to protect the minorities. He sent three ministers to the village."
+   ],
+   "note": {
+    "t": "In the first days the paper wrote of “suspected Bajrang Dal activists”. The commission found no proof that the organisation stood behind it.",
+    "s": [
+     "n-tri-1999-01-27",
+     "k-wadhwa-critic"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "22 January 1999",
+    "t": "Father and sons are killed at night.",
+    "s": [
+     "k-livelaw-dara26"
+    ]
+   },
+   {
+    "d": "August 1999",
+    "t": "The commission of Judge Wadhwa has found one man guilty and no organisation.",
+    "s": [
+     "k-hrw-christians99",
+     "k-wadhwa-critic"
+    ]
+   },
+   {
+    "d": "2003",
+    "t": "A court sentences Dara Singh to death.",
+    "s": [
+     "w-staines"
+    ]
+   },
+   {
+    "d": "2005",
+    "t": "The High Court makes it prison for life.",
+    "s": [
+     "w-staines"
+    ]
+   },
+   {
+    "d": "21 January 2011",
+    "t": "The Supreme Court confirms this.",
+    "s": [
+     "w-staines"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Years Graham Staines had worked in Odisha",
+    "v": "34",
+    "note": "From 1965 to 1999",
+    "s": [
+     "w-staines"
+    ]
+   },
+   {
+    "k": "Men in the mob",
+    "v": "About 50",
+    "note": "By the witnesses",
+    "s": [
+     "w-staines"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Hatred had a teacher",
+  "right": "One man is not a movement"
+ },
+ "speakers": {
+  "left": "Gurudas Dasgupta of the CPI, January 1999, the CPI(M) in its manifesto of 1999, and human rights groups close to its view.",
+  "right": "Atal Bihari Vajpayee and L. K. Advani, January and February 1999, and a report in Organiser, 2005."
+ },
+ "agree": [
+  {
+   "t": "The murder was a terrible crime, and those who did it had to be punished.",
+   "s": [
+    "k-wsws-staines99",
+    "l-cpim-manif99",
+    "w-staines"
+   ]
+  },
+  {
+   "t": "Graham Staines had helped people whom nobody else wanted to touch.",
+   "s": [
+    "w-staines",
+    "k-wsws-staines99"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who stood behind the murder?",
+   "left": {
+    "by": [
+     {
+      "n": "Manifesto of the CPI(M)",
+      "w": "1999"
+     },
+     {
+      "n": "Human Rights Watch",
+      "w": "1999"
+     }
+    ],
+    "t": "One man lit the fire, but others had laid the wood, said the Left. The murder “epitomises the intolerance and hatred towards religious minorities”, wrote the CPI(M). In the months before, churches had burned in Gujarat, and that was no accident for it. Human Rights Watch complained that such inquiries like to blame a few lost men and to leave out the groups that stir them up. In Keonjhar a man of the Bajrang Dal had called Dara Singh a member.",
+    "s": [
+     "l-cpim-manif99",
+     "k-hrw-christians99",
+     "k-outl-dara99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1999"
+     },
+     {
+      "n": "Organiser",
+      "w": "2005"
+     }
+    ],
+    "t": "Dara Singh and his gang, said the Right, and nobody else. L. K. Advani told reporters of the Bajrang Dal: “They have denied it.” He accused his opponents of trying to “get political mileage” out of the dead. The commission of a judge from the Supreme Court agreed with him: “There is no evidence that any authority or organisation was behind the gruesome killings.” Organiser complained for years that the lie had travelled faster than the report.",
+    "s": [
+     "k-wsws-staines99",
+     "k-wadhwa-critic",
+     "r-org-staines05"
+    ]
+   }
+  },
+  {
+   "q": "Was it about people changing their religion?",
+   "left": {
+    "by": [
+     {
+      "n": "Human Rights Watch",
+      "w": "1999"
+     }
+    ],
+    "t": "That was only the excuse, said the critics. The commission itself had found that Staines forced nobody. A murder does not become easier to understand because somebody has been baptised before. When Vajpayee called for a “national debate on conversions” after attacks on churches, Human Rights Watch heard in it a nod to those who had burned them. The Constitution allows everybody to change their faith.",
+    "s": [
+     "k-hrw-christians99",
+     "w-staines"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     },
+     {
+      "n": "Sudhansu Mohan Patnaik, VHP",
+      "w": "2005"
+     }
+    ],
+    "t": "Nothing excuses the murder, said Vajpayee, who promised “no mercy” for those who had done it. But one had to talk about missions all the same. Many on the Right believed that poor people were won over with money and medicine. “Conversion in tribal heartland of Orissa has to stop for the Vanvasi people to live in peace”, said a man of the VHP. Where villages split over their gods, they argued, anger grows.",
+    "s": [
+     "k-wsws-staines99",
+     "r-org-staines05",
+     "k-hrw-christians99"
+    ]
+   }
+  },
+  {
+   "q": "Did justice come in the end?",
+   "left": {
+    "by": [
+     {
+      "n": "Human Rights Watch",
+      "w": "1999"
+     },
+     {
+      "n": "The CPI",
+      "w": "1999"
+     }
+    ],
+    "t": "Late, and only in part, say the critics. Everybody saw Dara Singh on television except the police, mocked Human Rights Watch. The state was governed by the Congress, and the commission blamed its officials too. In 2011 the Supreme Court first wrote words into its judgment that sounded like understanding for the anger about conversions. After loud protest it struck them out four days later. Courts, one saw, can also be moved by the mood of the time.",
+    "s": [
+     "k-hrw-christians99",
+     "k-wadhwa-critic",
+     "w-staines"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2005 and 2025"
+     }
+    ],
+    "t": "The courts did their work, says the Right, and they did it carefully. The High Court found that “no particular fatal injury” could be laid to Dara Singh alone, and therefore did not hang him. Organiser called much of what the police had brought “tainted”. In 2025 it reported soberly that a helper had been freed after 25 years because he had behaved well. That the state, now ruled by the BJP, kept Dara Singh in prison in 2026 also belongs to the picture.",
+    "s": [
+     "r-org-staines05",
+     "r-org-hembram25",
+     "k-livelaw-dara26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Manifesto for the election",
+    "when": "1999",
+    "text": "The gruesome murder of Graham Staines and his two children epitomises the intolerance and hatred towards religious minorities.",
+    "s": [
+     "l-cpim-manif99"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, BJP, by a report of the time",
+    "when": "January 1999",
+    "text": "No mercy.",
+    "s": [
+     "k-wsws-staines99"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "A judge found no organisation behind the murder. Did the Left accept that?",
+    "a": "No. It went on naming the Bajrang Dal, and it had some reasons: police files called Dara Singh an activist, and seven of eleven cases against him were tied to that group. But no court has found it guilty of this crime. Whoever asks for respect for the courts when they please has to say this too. A climate of hatred is something real. A proof before a judge is something else.",
+    "s": [
+     "k-outl-dara99",
+     "k-wadhwa-critic"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Vajpayee asked for a debate about conversions. Was that the right word in those weeks?",
+    "a": "Even many who honoured him thought not. Churches had burned in Gujarat, a state ruled by his party. A few weeks later a father and two children burned in Odisha. A Prime Minister who then speaks first of the faith of the victims gives the attackers an argument. He did condemn the murder clearly, and he sent three ministers to the village. But the words about the debate stayed longer in people’s memory.",
+    "s": [
+     "k-hrw-christians99",
+     "n-tri-1999-01-27",
+     "w-staines"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Gladys Staines, his widow",
+   "t": "She said that she did not want the men punished but hoped that they would repent and change.",
+   "s": [
+    "w-staines"
+   ]
+  },
+  {
+   "who": "The commission of Judge Wadhwa, 1999",
+   "t": "“An efficient and responsive administration could have prevented this unfortunate incident.”",
+   "s": [
+    "k-wadhwa-critic"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Dara Singh belong to the Bajrang Dal?",
+   "t": "A leader of the group in Keonjhar said yes. The group itself said no, and an investigation found no membership papers. The commission found no order from any organisation.",
+   "s": [
+    "k-outl-dara99",
+    "k-wadhwa-critic",
+    "k-wsws-staines99"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "l-k-advani"
+ ]
+}

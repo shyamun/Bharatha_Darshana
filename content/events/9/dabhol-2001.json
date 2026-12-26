@@ -1,0 +1,400 @@
+{
+ "id": "dabhol-2001",
+ "chapter": 9,
+ "n": 7,
+ "state": "maharashtra",
+ "when": "January to May 2001",
+ "start": "2001-05-23",
+ "place": "Dabhol on the coast of Maharashtra",
+ "touches": [
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Dabhol",
+   "lon": 73.16,
+   "lat": 17.56
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.88,
+   "lat": 19.07
+  }
+ ],
+ "title": "Light at seven rupees",
+ "oneLine": "The largest foreign factory in India makes electricity that nobody can pay for. Four governments have signed for it.",
+ "story": [
+  {
+   "h": "A plant by the sea",
+   "d": "1992 to 1995",
+   "p": [
+    {
+     "t": "In 1992 officials from Bombay make a deal with Enron, a company from Texas. It will build a huge power plant by the sea, for almost three billion dollars. No other company is asked for its price. The World Bank warns that this will not pay. The Congress governs then, under {sharad-pawar|Sharad Pawar} at the end. The state promises to buy the electricity for twenty years, and to pay by the dollar.",
+     "s": [
+      "k-hrw-enron0",
+      "w-dabhol",
+      "n-tri-2001-05-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Into the sea and out again",
+   "d": "1995 to 1999",
+   "p": [
+    {
+     "t": "In the election of 1995 the BJP and the Shiv Sena promise to push Enron into the Arabian Sea. They win, and in August they stop the building. In the autumn the company offers new terms. {bal-thackeray|Bal Thackeray} is content. The new agreement is even bigger than the old one. In May 1999 the first part of the plant begins to run.",
+     "s": [
+      "w-dabhol",
+      "k-hrw-enron2",
+      "n-tri-2001-05-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The bill",
+   "d": "January 2001",
+   "p": [
+    {
+     "t": "The state’s electricity board now buys each unit for about five rupees, in some months for seven. From its customers it gets less than two. In January it stops paying. Enron demands the money from the government in Delhi, which has stood surety for the state.",
+     "s": [
+      "w-dabhol",
+      "k-prayas-godbole01",
+      "n-tri-2001-02-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The end of the contract",
+   "d": "May 2001",
+   "p": [
+    {
+     "t": "A committee under the former home secretary Madhav Godbole has read all the papers. Nothing in this deal was thought through, it finds, under any government. On 23 May the board gives up the contract. The plant falls silent. Half a year later Enron itself is bankrupt.",
+     "s": [
+      "k-prayas-godbole01",
+      "n-tri-2001-05-26",
+      "w-dabhol"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who was paid?",
+   "d": "2005 to 2019",
+   "p": [
+    {
+     "t": "Companies of the Indian state take the plant over and get it going again, at great cost. A trade union has asked the courts since the nineties to find out who took money for the deal. An inquiry was begun and stopped. In April 2019 the Supreme Court closes the matter. It is too long ago, it says, and too many of the people are gone.",
+     "s": [
+      "w-dabhol",
+      "k-livelaw-enron19",
+      "k-bs-enron04"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2001-02-08"
+   ],
+   "h": "Centre to honour Dabhol guarantee",
+   "t": [
+    "“We will look at the proposal...but this cannot go on for month after month.”"
+   ],
+   "note": {
+    "t": "Suresh Prabhu, the minister for power in Delhi, said this. He belonged to the Shiv Sena.",
+    "s": [
+     "n-tri-2001-02-08",
+     "w-sprabhu"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2001-05-26"
+   ],
+   "h": "Enron gets its comeuppance",
+   "t": [
+    "The editors of the paper wrote that Enron had promised a plant that could give full power within three hours of a cold start, and that it had failed three times."
+   ],
+   "note": {
+    "t": "With this the electricity board justified the end of the contract.",
+    "s": [
+     "n-tri-2001-05-26"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "3 August 1995",
+    "t": "The new government of Maharashtra stops the project.",
+    "s": [
+     "k-hrw-enron2"
+    ]
+   },
+   {
+    "d": "May 1999",
+    "t": "The first part of the plant begins to work.",
+    "s": [
+     "w-dabhol"
+    ]
+   },
+   {
+    "d": "10 April 2001",
+    "t": "The Godbole committee hands in its report.",
+    "s": [
+     "k-prayas-godbole01"
+    ]
+   },
+   {
+    "d": "23 May 2001",
+    "t": "The electricity board ends the contract.",
+    "s": [
+     "n-tri-2001-05-26"
+    ]
+   },
+   {
+    "d": "11 April 2019",
+    "t": "The Supreme Court closes the case about bribes.",
+    "s": [
+     "k-livelaw-enron19"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Price the board paid for a unit in 2000",
+    "v": "4.67 rupees",
+    "note": "Customers paid 1.89 rupees on average",
+    "s": [
+     "w-dabhol"
+    ]
+   },
+   {
+    "k": "First estimate of the cost of the plant",
+    "v": "About 3 billion dollars",
+    "note": "The largest investment from abroad in India at that time",
+    "s": [
+     "w-dabhol"
+    ]
+   },
+   {
+    "k": "Too much charged per year",
+    "v": "About 930 crore rupees",
+    "note": "By the reckoning of the Godbole committee",
+    "s": [
+     "k-prayas-godbole01"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A swindle from the first day",
+  "right": "A bad contract, not a bad road"
+ },
+ "speakers": {
+  "left": "The CPI(M) and its trade union, 2001, and the union’s long case in the courts.",
+  "right": "Manohar Joshi and Gopinath Munde, 1995, Bal Thackeray, November 1995, and the government in Delhi, February 2001."
+ },
+ "agree": [
+  {
+   "t": "The agreement was far too expensive for Maharashtra.",
+   "s": [
+    "k-prayas-godbole01",
+    "k-hrw-enron2",
+    "l-cpim-enron-review"
+   ]
+  },
+  {
+   "t": "Foreign companies should not get a contract without a contest of prices.",
+   "s": [
+    "k-prayas-godbole01",
+    "k-hrw-enron0"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was wrong with this deal?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "Everything, said the CPI(M), and from the very beginning. It spoke of a “swindle” for which somebody in the ministries had to answer. A private company was given a profit that the state guaranteed, and in dollars. When Enron itself threatened to leave in 2001, the party cried: let them go. “Talk of renegotiating the contract is meaningless”, it wrote, as long as nobody admits that it was a fraud. The state could run the plant itself.",
+    "s": [
+     "l-cpim-enron-threat",
+     "l-cpim-enron-review"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Gopinath Munde, BJP",
+      "w": "1995"
+     },
+     {
+      "n": "Manohar Joshi, Shiv Sena",
+      "w": "1995"
+     }
+    ],
+    "t": "That the Congress had made it, said the Right in 1995. A committee under Gopinath Munde found that there had been no contest and that the price was too high. “The arrangement in force is not tenable”, it wrote. Chief Minister Manohar Joshi called it “an anti-Maharashtra agreement” before the assembly. Nobody was against foreign money as such. One was against foreign money at any price, and against officials who only wanted Enron not to be displeased.",
+    "s": [
+     "k-hrw-enron2",
+     "k-hrw-enron0"
+    ]
+   }
+  },
+  {
+   "q": "Why did the BJP and the Shiv Sena bring Enron back?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2001"
+     },
+     {
+      "n": "Trade union CITU",
+      "w": "1997"
+     }
+    ],
+    "t": "Because they had never meant it, said the Left. First they throw the company into the sea before an election, then they let it swim ashore with a larger contract. Its trade union CITU went to court over this and asked about bribes. Later a government of the BJP in Delhi also stood surety. The committee of 2001 found that nearly nothing of the promised gain from the new terms had come true.",
+    "s": [
+     "k-bs-enron04",
+     "k-livelaw-enron19",
+     "k-prayas-godbole01",
+     "n-tri-2001-05-09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Bal Thackeray, Shiv Sena",
+      "w": "1995"
+     }
+    ],
+    "t": "Because the terms had become better, said its leaders then. “Enron people have accepted nearly all our conditions”, declared Bal Thackeray, who held no office and decided all the same. The company had begun a case in London and demanded up to 600 million dollars. The price was to fall by a fifth. In return the state had to take more electricity. Whoever breaks a contract pays too, the government argued, and investors in the whole world were watching.",
+    "s": [
+     "k-hrw-enron2",
+     "w-dabhol"
+    ]
+   }
+  },
+  {
+   "q": "What does the story teach?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "Hands off, says the Left: light and water do not belong to companies. The opening of the electricity business to private firms was wrong, and Enron was only its largest fruit. In the end the state and its banks had to pay for the ruin. That nobody was ever punished fits the picture. The union fought for over twenty years, until the judges said that “no useful purpose would be served” by going on.",
+    "s": [
+     "l-cpim-enron-review",
+     "k-livelaw-enron19",
+     "w-dabhol"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The government in Delhi",
+      "w": "2001"
+     }
+    ],
+    "t": "Read the contract first, says the Right. In February 2001 the government in Delhi declared that it would keep its word and pay, however bitter this was. Otherwise nobody would lend to India any more. One failed deal does not speak against private power plants, only against secret talks without a contest. That the BJP’s own partners had signed too is mentioned less gladly.",
+    "s": [
+     "n-tri-2001-02-08",
+     "k-hrw-enron2"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Statement of its politburo",
+    "when": "2001",
+    "text": "Talk of renegotiating the contract is meaningless.",
+    "s": [
+     "l-cpim-enron-threat"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Bal Thackeray",
+    "role": "Head of the Shiv Sena, ally of the BJP",
+    "when": "November 1995",
+    "text": "Enron people have accepted nearly all our conditions.",
+    "s": [
+     "k-hrw-enron2"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left wanted the state to run the plant. What came of that when it happened?",
+    "a": "The state companies took it over, and it stayed a burden. For years the machines broke down, and the plant had debts of more than 10,000 crore rupees in 2015. Even in 2016 its electricity was dearer than that of others. So the owner was not the only trouble. The plant itself was in the wrong place with the wrong fuel. A state company cannot make a bad plan into a good one.",
+    "s": [
+     "w-dabhol",
+     "k-livelaw-enron19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Every party signed something in this story. Why has none of them answered for it?",
+    "a": "Because each could point to the next. The Congress signed first, the Shiv Sena and the BJP signed again, and Delhi gave its surety under several Prime Ministers. The Godbole committee wanted a judge to look into it, but only two of its five members said so. When such an inquiry had begun at last, the courts stopped it in 2003, and no government asked for it to go on.",
+    "s": [
+     "k-prayas-godbole01",
+     "k-livelaw-enron19",
+     "n-tri-2001-05-09"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Madhav Godbole’s committee, April 2001",
+   "t": "It called the arguments with which the price had been defended “utterly unsustainable”.",
+   "s": [
+    "k-prayas-godbole01"
+   ]
+  },
+  {
+   "who": "T. V. Rajeswar, former governor, May 2001",
+   "t": "He wrote that the deal and the surety “represent everything that should not be done while dealing with a foreign company”.",
+   "s": [
+    "n-tri-2001-05-09"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was money paid for the signatures?",
+   "t": "Enron itself spoke of twenty million dollars that it had spent to “educate” people in India. The High Court saw questionable acts but no proof of bribery. The question was never answered.",
+   "s": [
+    "k-prayas-godbole01",
+    "k-livelaw-enron19"
+   ]
+  }
+ ],
+ "people": [
+  "sharad-pawar",
+  "bal-thackeray"
+ ]
+}

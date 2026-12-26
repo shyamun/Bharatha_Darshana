@@ -1,0 +1,401 @@
+{
+ "id": "muthanga-2003",
+ "chapter": 9,
+ "n": 12,
+ "state": "kerala",
+ "when": "January to March 2003",
+ "start": "2003-02-19",
+ "place": "Muthanga in the hills of Wayanad",
+ "touches": [
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "Muthanga",
+   "lon": 76.38,
+   "lat": 11.67
+  }
+ ],
+ "title": "Huts in the forest",
+ "oneLine": "The government has promised them land and not given it. So Adivasis build their huts in a forest where only elephants are allowed to live.",
+ "care": "This page speaks of people who were killed when the police cleared a camp.",
+ "story": [
+  {
+   "h": "Land that was stolen",
+   "d": "1975 to 2001",
+   "p": [
+    {
+     "t": "In 1975 all parties in Kerala vote for a law: whoever has taken land from Adivasis must give it back. Nobody carries it out. In 1996 the government of the communists and their friends changes the law so that the new owners may keep most of it. The Congress votes with it. In 2001 Adivasis camp for 48 days in front of the seat of the government.",
+     "s": [
+      "k-cc-muthanga03",
+      "w-muthanga",
+      "w-ckjanu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A promise",
+   "d": "October 2001 to January 2003",
+   "p": [
+    {
+     "t": "Their leader is {c-k-janu|C. K. Janu}, who learnt to read in a literacy course and once worked for the farm workers’ union of the CPI(M). Chief Minister A. K. Antony of the Congress promises her people land. A year passes, and hardly anybody gets any. In January 2003 hundreds of families go into the forest of Muthanga and put up huts.",
+     "s": [
+      "w-ckjanu",
+      "w-muthanga",
+      "p-ls-muthanga03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The nineteenth of February",
+   "d": "19 February 2003",
+   "p": [
+    {
+     "t": "They put up barriers and hold officials of the forest for a time. Then some 350 policemen and foresters come to clear the camp. There is a fight. The police shoot. Jogi, an Adivasi, is killed, and so is the constable K. V. Vinod. Many people are hurt. Janu is arrested two days later, and says that she was beaten.",
+     "s": [
+      "p-ls-muthanga03",
+      "w-muthanga",
+      "k-onm-verdict26",
+      "k-onm-janu25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How many?",
+   "d": "February and March 2003",
+   "p": [
+    {
+     "t": "The government speaks of one dead Adivasi, others of sixteen. Antony refuses an inquiry by a judge. The National Human Rights Commission does not accept the report of the state. Under this pressure he lets the central police, the CBI, look into it.",
+     "s": [
+      "p-nhrc-muthanga03",
+      "n-tri-2003-03-26",
+      "l-cpim-june03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "After twenty-three years",
+   "d": "31 July 2026",
+   "p": [
+    {
+     "t": "A court in Wayanad acquits all the accused of the murder of the constable. Four men are sentenced to five years for trying to kill another policeman. In August the High Court lets them go free until it has looked at the case. We have found no trial about the death of Jogi.",
+     "s": [
+      "k-onm-verdict26",
+      "k-livelaw-muthanga26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2003-03-26"
+   ],
+   "h": "Test case for Antony",
+   "t": [
+    "“His leadership will be put to test if he does not keep his promise of providing five acres of land to landless tribals.”"
+   ],
+   "note": {
+    "t": "The paper from Chandigarh, at the other end of India, found that the inquiry came too late.",
+    "s": [
+     "n-tri-2003-03-26"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2003-04-13"
+   ],
+   "h": "Adivasi leader Janu released",
+   "t": [
+    "“Struggle for right to live”: so C. K. Janu called what she wanted to go on with after the prison, until every Adivasi family had land."
+   ],
+   "note": {
+    "t": "The High Court of Kerala had let her out on bail in two cases.",
+    "s": [
+     "n-tri-2003-04-13"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "April 1975",
+    "t": "Kerala votes for a law to give Adivasis their land back.",
+    "s": [
+     "k-cc-muthanga03"
+    ]
+   },
+   {
+    "d": "January 2003",
+    "t": "Families build huts in the forest of Muthanga.",
+    "s": [
+     "p-ls-muthanga03"
+    ]
+   },
+   {
+    "d": "19 February 2003",
+    "t": "The police clear the camp. A constable and an Adivasi are killed.",
+    "s": [
+     "p-ls-muthanga03"
+    ]
+   },
+   {
+    "d": "March 2003",
+    "t": "The CBI is asked to look into it.",
+    "s": [
+     "n-tri-2003-03-26"
+    ]
+   },
+   {
+    "d": "31 July 2026",
+    "t": "A court acquits all of the murder of the constable.",
+    "s": [
+     "k-onm-verdict26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Days of the camp in the capital, 2001",
+    "v": "48",
+    "note": "It ended with the promise of land",
+    "s": [
+     "w-ckjanu"
+    ]
+   },
+   {
+    "k": "Dead, by the count of the state",
+    "v": "2",
+    "note": "One Adivasi and one constable. Others spoke of 16 dead Adivasis",
+    "s": [
+     "p-ls-muthanga03",
+     "p-nhrc-muthanga03"
+    ]
+   },
+   {
+    "k": "Years until the verdict",
+    "v": "23",
+    "note": "From February 2003 to July 2026",
+    "s": [
+     "k-onm-verdict26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "An inquiry by a judge",
+  "right": "No state inside the state"
+ },
+ "speakers": {
+  "left": "V. S. Achuthanandan and the CPI(M), February to June 2003. In Kerala the CPI(M) was then in opposition.",
+  "right": "L. K. Advani, Deputy Prime Minister, March 2003, and the BJP in Kerala, 2003 and 2016. We have found few words of its own from 2003."
+ },
+ "agree": [
+  {
+   "t": "The Adivasis had been promised land, and they were right to ask for it.",
+   "s": [
+    "l-cpim-june03",
+    "r-org-kerala16",
+    "n-tri-2003-03-26",
+    "w-muthanga"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the police action justified?",
+   "left": {
+    "by": [
+     {
+      "n": "V. S. Achuthanandan, CPI(M)",
+      "w": "2003"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2003"
+     }
+    ],
+    "t": "No, said the Left. V. S. Achuthanandan, who led the opposition, went to the place and took the side of the Adivasis. All over the state his party marched for an inquiry by a judge, and the assembly could not work for days. In June the CPI(M) wrote that Antony had always refused such an inquiry. Only when the Human Rights Commission called for it did he turn to the CBI. The former judge V. R. Krishna Iyer found the action “excessive”.",
+    "s": [
+     "w-muthanga",
+     "l-cpim-june03",
+     "n-tri-2003-03-26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2003"
+     }
+    ],
+    "t": "L. K. Advani did not say yes and did not say no. In parliament he read out what the government of Kerala had written to him: that the campers had held foresters prisoner, that the police had been attacked and had then fired. One Adivasi was dead, one constable, and there was no sign of more. He could not give all the details, he said. The state belonged to the Congress, his rival, but he did not use the case against it.",
+    "s": [
+     "p-ls-muthanga03"
+    ]
+   }
+  },
+  {
+   "q": "Who was behind the camp?",
+   "left": {
+    "by": [
+     {
+      "n": "V. S. Achuthanandan, CPI(M)",
+      "w": "2003"
+     }
+    ],
+    "t": "The need for land, said the Left. But it, too, had its trouble with the camp. Its own union of Adivasis had also gone into the forest, in some fifteen places, a few days later. Two unions, two camps. Before the police came, several parties had asked in a strike of shops for the forest to be cleared. Which ones, our source does not say. After the shots the CPI(M) stood by those who had been driven out.",
+    "s": [
+     "p-ls-muthanga03",
+     "w-muthanga"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The BJP in Kerala",
+      "w": "2003"
+     },
+     {
+      "n": "Organiser",
+      "w": "2016"
+     }
+    ],
+    "t": "People who want to divide the country, said the BJP in Kerala then. As a paper remembers it, it called Janu an enemy of the nation and accused her of turning Adivasis away from their faith. Thirteen years later it saw her quite differently. In 2016 she stood for the assembly on the side of the BJP. Now the weekly of the RSS called her a “legendary leader” whom the police had tortured terribly in 2003.",
+    "s": [
+     "k-scroll-muthanga18",
+     "r-org-kerala16",
+     "w-ckjanu"
+    ]
+   }
+  },
+  {
+   "q": "Why have so many Adivasis in Kerala no land to this day?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2003"
+     }
+    ],
+    "t": "Because Congress governments do not keep their word, said the CPI(M). From the promise of 2001 almost nothing had come. When it governed itself, land was handed out: in March 2023 Pinarayi Vijayan’s government gave papers to the last 37 of the families who had been at Muthanga. Janu does not let that stand. The CPI(M), she says, sabotaged the giving of land and then took the credit for it.",
+    "s": [
+     "l-cpim-june03",
+     "w-muthanga",
+     "k-onm-janu25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2016"
+     }
+    ],
+    "t": "Because the communists saw only their votes, says the Right. The weekly of the RSS let Janu speak in 2016. Adivasis had walked in every march of the CPI(M) and got nothing for it, she said. The party that boasts of its land reform “turned a blind eye to the real problems of the Adivasis”. Two years later she had had enough of the BJP’s alliance too. Its promises, she said, had not been kept either.",
+    "s": [
+     "r-org-kerala16",
+     "k-caravan-janu19"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Report to its central committee",
+    "when": "June 2003",
+    "text": "The Muthanga forest firing incident had taken place and a demand for a judicial enquiry raised.",
+    "s": [
+     "l-cpim-june03"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Deputy Prime Minister, from the report of the state of Kerala",
+    "when": "March 2003",
+    "text": "One tribal encroacher died and four other tribals were injured in the police firing that ensued.",
+    "s": [
+     "p-ls-muthanga03"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left itself changed the law on the land of the Adivasis in 1996. Why?",
+    "a": "Because the land had long had other owners, small farmers too, who voted. The change made nearly all sales between 1960 and 1986 lawful. Almost the whole assembly agreed. One woman did not, K. R. Gouri. She called it the most backward law since the state was founded. The courts and the President did not accept it. For many Adivasis it was a betrayal.",
+    "s": [
+     "k-cc-muthanga03"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP called Janu an enemy of the nation in 2003 and its friend in 2016. When was it right?",
+    "a": "It did not explain that. When she joined its alliance in 2016, she was its best known Adivasi in Kerala, and the police of 2003 became torturers in its weekly. She herself had wanted land all the time, first from the communists, then from the Congress, then from the BJP. She lost the election, left the alliance, came back and left it again in 2025. She still speaks for those who were at Muthanga.",
+    "s": [
+     "k-scroll-muthanga18",
+     "r-org-kerala16",
+     "w-ckjanu"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "A. K. Antony, chief minister in 2003, looking back in 2025",
+   "t": "“We could not allow them to remain inside the Muthanga Wildlife Sanctuary.” No government after his had allowed it either, he said.",
+   "s": [
+    "k-onm-janu25"
+   ]
+  },
+  {
+   "who": "C. K. Janu",
+   "t": "“It exposed the anti-Adivasi stands of all major political parties.”",
+   "s": [
+    "k-scroll-muthanga18"
+   ]
+  },
+  {
+   "who": "The National Human Rights Commission",
+   "t": "It was “at a loss to understand” how officials could call the shots justified without an independent inquiry.",
+   "s": [
+    "p-nhrc-muthanga03"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many Adivasis were killed?",
+   "t": "The state found one. The complaint before the Human Rights Commission spoke of sixteen, later reports name five. The CBI brought the killing of the constable before the court.",
+   "s": [
+    "p-nhrc-muthanga03",
+    "p-ls-muthanga03",
+    "k-livelaw-muthanga26",
+    "w-muthanga",
+    "k-onm-verdict26"
+   ]
+  }
+ ],
+ "people": [
+  "c-k-janu",
+  "l-k-advani",
+  "v-r-krishna-iyer",
+  "pinarayi-vijayan"
+ ]
+}

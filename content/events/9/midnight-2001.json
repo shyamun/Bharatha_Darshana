@@ -1,0 +1,412 @@
+{
+ "id": "midnight-2001",
+ "chapter": 9,
+ "n": 8,
+ "state": "tamil-nadu",
+ "when": "30 June 2001",
+ "start": "2001-06-30",
+ "place": "Madras",
+ "touches": [
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Gopalapuram, Madras",
+   "lon": 80.257,
+   "lat": 13.052
+  }
+ ],
+ "title": "A knock at half past one",
+ "oneLine": "In the middle of the night the police carry a former chief minister of 78 out of his house. Hours later the whole country can see it on television.",
+ "story": [
+  {
+   "h": "A chief minister without a seat",
+   "d": "May 2001",
+   "p": [
+    {
+     "t": "In May 2001 {jayalalithaa|J. Jayalalithaa} wins the election in Tamil Nadu by a wide margin. The Congress and both communist parties are on her side, the BJP on the other. She was not even allowed to stand herself, because a court had convicted her in a matter of land. The Governor, Fathima Beevi, swears her in all the same.",
+     "s": [
+      "w-tn2001",
+      "k-arab-fathima"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine small bridges",
+   "d": "29 June 2001",
+   "p": [
+    {
+     "t": "At nine in the evening an officer of the city signs a complaint. Under the last government nine small bridges for cars were built in Madras. Twelve crore rupees are said to have been lost over that. A few hours later the police already stand before the house of the man who governed then, {m-karunanidhi|M. Karunanidhi}.",
+     "s": [
+      "w-flyover01",
+      "k-oneindia-flyover07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On the stairs",
+   "d": "30 June 2001, half past one at night",
+   "p": [
+    {
+     "t": "They break the door. The old man is pulled and carried. A television station of his party is there, and in the morning the pictures run from north to south. Two ministers of the government in Delhi, Murasoli Maran and T. R. Baalu, try to help him. They are arrested too. That has never happened before.",
+     "s": [
+      "w-flyover01",
+      "n-tri-2001-07-01",
+      "n-tri-2001-07-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Delhi is furious",
+   "d": "30 June to 4 July 2001",
+   "p": [
+    {
+     "t": "Karunanidhi’s party belongs to the government of {atal-bihari-vajpayee|Vajpayee}. The Prime Minister wants a report by nine in the morning. The Governor writes that all is in order, and Delhi calls her back. She resigns. Some allies want to take over the state. Others, like Chandrababu Naidu, do not. In the end the old man is freed after a few days.",
+     "s": [
+      "n-tri-2001-07-01",
+      "k-arab-fathima",
+      "k-outl-nda01",
+      "n-tri-2001-07-02",
+      "w-karunanidhi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The bridges stand",
+   "d": "2001 to 2007",
+   "p": [
+    {
+     "t": "In September 2001 the Supreme Court rules that Jayalalithaa should never have been sworn in. She has to go and comes back half a year later. The case about the bridges reaches a court only in 2005. In 2007, when Karunanidhi governs again, his police close it. It was a “mistake of fact”.",
+     "s": [
+      "w-tn2001",
+      "k-oneindia-flyover07"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2001-07-01"
+   ],
+   "h": "Karunanidhi held in pre-dawn swoop",
+   "sub": "Son surrenders; PM seeks report",
+   "t": [
+    "The paper reported that the police had woken him shortly after midnight and had used force, and that violence broke out in the state."
+   ],
+   "note": {
+    "t": "His son, M. K. Stalin, was then mayor of Madras. Twenty years later he became chief minister himself.",
+    "s": [
+     "n-tri-2001-07-01",
+     "w-mkstalin"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2001-07-03"
+   ],
+   "h": "Karunanidhi not to seek bail",
+   "t": [
+    "George Fernandes, the minister of defence, said this of the way Karunanidhi had been arrested: “No such treatment is given even to animals.”"
+   ],
+   "note": {
+    "t": "Karunanidhi let the court know that he did not want to be let out on bail.",
+    "s": [
+     "n-tri-2001-07-03"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "14 May 2001",
+    "t": "Jayalalithaa becomes chief minister.",
+    "s": [
+     "w-tn2001"
+    ]
+   },
+   {
+    "d": "30 June 2001",
+    "t": "Karunanidhi is arrested at night.",
+    "s": [
+     "w-flyover01"
+    ]
+   },
+   {
+    "d": "1 July 2001",
+    "t": "Governor Fathima Beevi resigns.",
+    "s": [
+     "k-arab-fathima"
+    ]
+   },
+   {
+    "d": "21 September 2001",
+    "t": "The Supreme Court ends Jayalalithaa’s term.",
+    "s": [
+     "w-tn2001"
+    ]
+   },
+   {
+    "d": "January 2007",
+    "t": "The police close the case about the bridges.",
+    "s": [
+     "k-oneindia-flyover07"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Age of Karunanidhi at his arrest",
+    "v": "78",
+    "note": "He had been chief minister four times",
+    "s": [
+     "w-flyover01",
+     "w-karunanidhi"
+    ]
+   },
+   {
+    "k": "Loss named in the complaint",
+    "v": "12 crore rupees",
+    "note": "For nine small bridges. It was never proved",
+    "s": [
+     "k-oneindia-flyover07"
+    ]
+   },
+   {
+    "k": "Years until the case was closed",
+    "v": "Almost 6",
+    "note": "From June 2001 to January 2007",
+    "s": [
+     "k-oneindia-flyover07"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Delhi must keep out",
+  "right": "A state in terror"
+ },
+ "speakers": {
+  "left": "The CPI and the CPI(M), 30 June and early July 2001. They were allies of Jayalalithaa in the election.",
+  "right": "Arun Jaitley of the BJP, George Fernandes and the team of the alliance, 30 June to 2 July 2001. Karunanidhi’s party was their ally."
+ },
+ "agree": [
+  {
+   "t": "The way in which the arrest was made was wrong.",
+   "s": [
+    "k-outl-flay01",
+    "n-tri-2001-07-02"
+   ]
+  },
+  {
+   "t": "Whether money was lost on the bridges, a court should have cleared up in peace.",
+   "s": [
+    "k-outl-flay01",
+    "p-nhrc-tn01"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "How serious was what happened in that night?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI and CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "Bad enough, said the Left, but not a fall of the state. Both communist parties warned the government in Madras against a “vindictive” attitude. That was an uncomfortable sentence, for only seven weeks before they had won the election together with Jayalalithaa. They left it at a warning. In the arrest of the two ministers from Delhi the CPI(M) saw above all a pretext that others were now using, and called the talk about it “specious arguments”.",
+    "s": [
+     "k-outl-flay01",
+     "l-cpim-tn01",
+     "w-tn2001"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2001"
+     },
+     {
+      "p": "george-fernandes",
+      "w": "2001"
+     }
+    ],
+    "t": "As serious as the Emergency, said the alliance in Delhi. “Private agenda prevailed upon rule of law”, said Arun Jaitley. George Fernandes, who had been in jail himself in 1976, found that not even animals were treated like that. The team of the alliance wrote: “Tamil Nadu is presently living in terror of a convicted person.” Among the arrested were two ministers of their own government, one of them with a pacemaker.",
+    "s": [
+     "k-outl-flay01",
+     "n-tri-2001-07-03",
+     "k-outl-nda01"
+    ]
+   }
+  },
+  {
+   "q": "Should Delhi have thrown out the government of the state?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "By no means, said the CPI(M). The record of this government with Article 356 was “shameless”, it wrote, and reminded people of Bihar. A Governor had been chased away only because her report “does not conform to the DMK-BJP view”. To take over a state that had voted a few weeks before would be a “gross misuse” of the Constitution. That the people had chosen Jayalalithaa with a large majority nobody could deny.",
+    "s": [
+     "l-cpim-tn01",
+     "k-outl-nda01",
+     "w-tn2001"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The team of the alliance",
+      "w": "2001"
+     },
+     {
+      "p": "george-fernandes",
+      "w": "2001"
+     }
+    ],
+    "t": "Many wanted it, few dared it. The team that had been to Madras saw “justification and strength” in the demand. “There are number of options. And Article 356 is one of them”, said George Fernandes. But in the Rajya Sabha there was no majority, and Chandrababu Naidu, too, did not like the idea of Delhi sending home a chief minister. So the government let the Governor go and left it at strong words.",
+    "s": [
+     "k-outl-nda01",
+     "k-arab-fathima",
+     "n-tri-2001-07-02"
+    ]
+   }
+  },
+  {
+   "q": "Was it law or revenge?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI and CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "A bit of both, one hears from the Left between the lines. It had always said that money lost by the state must be looked for, no matter who governs. But one does not need the night for that. In Tamil Nadu it has stood with the one and with the other of the two big parties, before and after. That gave it little cause to throw stones. We have found no longer statement of the Left on the arrest itself.",
+    "s": [
+     "k-outl-flay01",
+     "l-cpim-tn01",
+     "w-tn2001"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The speakers of the allies",
+      "w": "2001"
+     }
+    ],
+    "t": "Revenge, said everybody around Vajpayee. In 1996 Karunanidhi’s police had taken Jayalalithaa to jail, now it was his turn. One ally spoke of “sheer political vendetta”. Later a judge found that the complaint had been made in great haste and that nobody was shown to have put money in their own pocket. But revenge can also wear the clothes of justice on the other side: in 2007 it was Karunanidhi’s own government that closed the case.",
+    "s": [
+     "k-outl-flay01",
+     "w-flyover01",
+     "k-oneindia-flyover07",
+     "w-jaya"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Statement of its politburo",
+    "when": "July 2001",
+    "text": "The record of the BJP-led government and the NDA has been shameless as far as misuse of Article 356 is concerned.",
+    "s": [
+     "l-cpim-tn01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister for law, BJP",
+    "when": "30 June 2001",
+    "text": "Private agenda prevailed upon rule of law.",
+    "s": [
+     "k-outl-flay01"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left had helped Jayalalithaa to power, though a court had convicted her. How did it explain that?",
+    "a": "With the bigger enemy. On the other side stood the BJP, and it wanted to keep that small in the south. In the election the Congress and both communist parties sat in one boat with a party whose leader could not stand herself. In September five judges said together that she should never have been sworn in. The Left had not asked this question before. It had only asked who was against the BJP.",
+    "s": [
+     "w-tn2001",
+     "k-outl-flay01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did the alliance care about the law, or about its own ally?",
+    "a": "Above all about the ally. When policemen broke doors elsewhere, no team flew out from Delhi over the weekend. The Governor lost her post because her report did not please. The BJP itself had made friends with Jayalalithaa in 1998, when she already faced many court cases, and had needed her votes to govern. She had brought it down a year later. That memory flew along to Madras.",
+    "s": [
+     "k-arab-fathima",
+     "k-outl-nda01",
+     "w-jaya"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "J. Jayalalithaa, 10 July 2001",
+   "t": "“Mr. Karunanidhi was not manhandled at any stage.” The police had acted “with utmost restraint”, she wrote.",
+   "s": [
+    "p-jaya-july01"
+   ]
+  },
+  {
+   "who": "The National Human Rights Commission",
+   "t": "It asked the state for an answer within one week. Arrests without the proper steps “amount to violation of human rights”.",
+   "s": [
+    "p-nhrc-tn01"
+   ]
+  },
+  {
+   "who": "S. Jaipal Reddy, Congress, Jayalalithaa’s ally",
+   "t": "He called the manner of the arrest “improper and unacceptable”.",
+   "s": [
+    "k-outl-flay01"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who attacked whom on the stairs?",
+   "t": "The film of Karunanidhi’s station showed how he was dragged. The station of the other side showed Maran in a scuffle with the police. Each showed only its own part.",
+   "s": [
+    "w-flyover01",
+    "p-jaya-july01",
+    "n-tri-2001-07-03"
+   ]
+  }
+ ],
+ "people": [
+  "m-karunanidhi",
+  "jayalalithaa",
+  "atal-bihari-vajpayee",
+  "arun-jaitley",
+  "george-fernandes",
+  "m-k-stalin"
+ ]
+}

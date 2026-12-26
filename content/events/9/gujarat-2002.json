@@ -1,0 +1,510 @@
+{
+ "id": "gujarat-2002",
+ "chapter": 9,
+ "n": 9,
+ "state": "gujarat",
+ "when": "27 February to December 2002",
+ "start": "2002-02-27",
+ "place": "Godhra, Ahmedabad and many places in Gujarat",
+ "touches": [
+  "gujarat"
+ ],
+ "pins": [
+  {
+   "n": "Godhra",
+   "lon": 73.61,
+   "lat": 22.78
+  },
+  {
+   "n": "Ahmedabad",
+   "lon": 72.58,
+   "lat": 23.02
+  }
+ ],
+ "title": "Fifty-nine in the train, a thousand after it",
+ "oneLine": "In the morning a railway coach burns with pilgrims in it. From the next day on crowds go through the towns of Gujarat and kill. Most of the dead are Muslims.",
+ "care": "This page speaks of people who were burnt and killed, women and children among them.",
+ "story": [
+  {
+   "h": "Coach S-6",
+   "d": "27 February 2002",
+   "p": [
+    {
+     "t": "The Sabarmati Express comes from Ayodhya. Many of its passengers were there for the temple of Ram. At Godhra it stops, there is a quarrel, and one coach is on fire. Fifty-nine people burn to death, 27 women and ten children among them.",
+     "s": [
+      "w-godhra2002"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The next day",
+   "d": "28 February 2002",
+   "p": [
+    {
+     "t": "In Ahmedabad crowds surround places where Muslims live. In the quarter of Naroda Patiya 96 people are killed. In a housing block called Gulberg Society 69 die, among them Ehsan Jafri, who had once sat in parliament for the Congress. Chief Minister {narendra-modi|Narendra Modi} has been in office for less than five months.",
+     "s": [
+      "k-bs-riotcases23",
+      "k-sco-jafri22",
+      "w-gujarat2002",
+      "w-modi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Soldiers",
+   "d": "1 March 2002",
+   "p": [
+    {
+     "t": "On the third day more than 3,000 soldiers march through Ahmedabad. The police may shoot at sight. The killing slows down, but in some places it goes on for two months. By the count of the government 790 Muslims and 254 Hindus lose their lives. In April 150,000 people live in camps.",
+     "s": [
+      "n-tri-2002-03-02",
+      "w-gujarat2002",
+      "p-nhrc-guj02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A Prime Minister in the camp",
+   "d": "4 April 2002",
+   "p": [
+    {
+     "t": "{atal-bihari-vajpayee|Atal Bihari Vajpayee} comes to Ahmedabad. In a camp with 8,000 Muslims he says that he has come with a broken heart. In Goa a week later the chief minister offers to step down, and his party will not hear of it. In December the BJP wins the election with 127 of 182 seats.",
+     "s": [
+      "n-tri-2002-04-05",
+      "r-bjp-polres04",
+      "w-gj2002"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty years in court",
+   "d": "2011 to 2022",
+   "p": [
+    {
+     "t": "For the fire in the train 31 people are convicted. The High Court confirms that in 2017. For the killings after it trial courts convict more than a hundred people, many of them for life. Some are freed later. Investigators under the eye of the Supreme Court find nothing with which they could charge the chief minister. In June 2022 the Supreme Court confirms their work.",
+     "s": [
+      "w-godhra2002",
+      "k-bs-riotcases23",
+      "w-gujarat2002",
+      "k-sco-jafri22"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2002-03-02"
+   ],
+   "h": "Army stages flag march, riot toll 200",
+   "sub": "Shoot-at-sight order throughout Gujarat, Fernandes visits troubled areas",
+   "t": [
+    "The paper reported from Ahmedabad that nine columns of the army marched through the old town and Naroda, and that George Fernandes, the minister of defence, had come."
+   ],
+   "note": {
+    "t": "In a few days the number of the dead was several times as high.",
+    "s": [
+     "w-gujarat2002"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2002-04-05"
+   ],
+   "h": "Put end to violence: PM",
+   "sub": "Makes veiled attack on Modi government",
+   "t": [
+    "“If somebody has indulged in madness, it is equally condemnable to answer it with further madness.”"
+   ],
+   "note": {
+    "t": "At one camp people cheered the chief minister, at the other they shouted against him.",
+    "s": [
+     "n-tri-2002-04-05"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 February 2002",
+    "t": "A coach of the Sabarmati Express burns at Godhra.",
+    "s": [
+     "w-godhra2002"
+    ]
+   },
+   {
+    "d": "28 February 2002",
+    "t": "The killings in Ahmedabad begin.",
+    "s": [
+     "k-bs-riotcases23"
+    ]
+   },
+   {
+    "d": "1 March 2002",
+    "t": "The army marches through Ahmedabad.",
+    "s": [
+     "n-tri-2002-03-02"
+    ]
+   },
+   {
+    "d": "31 May 2002",
+    "t": "The Human Rights Commission speaks of a failure of the state.",
+    "s": [
+     "p-nhrc-guj02"
+    ]
+   },
+   {
+    "d": "December 2002",
+    "t": "The BJP wins the election in Gujarat.",
+    "s": [
+     "w-gj2002"
+    ]
+   },
+   {
+    "d": "24 June 2022",
+    "t": "The Supreme Court turns down the complaint of Zakia Jafri.",
+    "s": [
+     "k-sco-jafri22"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed in the train",
+    "v": "59",
+    "note": "Among them 27 women and 10 children",
+    "s": [
+     "w-godhra2002"
+    ]
+   },
+   {
+    "k": "Killed after it",
+    "v": "1,044",
+    "note": "Count of the government: 790 Muslims and 254 Hindus. 223 people were missing. Other counts go to about 2,000",
+    "s": [
+     "w-gujarat2002"
+    ]
+   },
+   {
+    "k": "People in camps, middle of April 2002",
+    "v": "Over 150,000",
+    "note": "In 104 camps",
+    "s": [
+     "w-gujarat2002"
+    ]
+   },
+   {
+    "k": "Convicted for the fire in the train",
+    "v": "31",
+    "note": "Confirmed by the High Court in 2017. 63 were acquitted",
+    "s": [
+     "w-godhra2002"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Not a riot, but a plan",
+  "right": "A fire that began at Godhra"
+ },
+ "speakers": {
+  "left": "The CPI(M) in its reports and statements of May 2002, 2013 and 2022, and the People’s Front to which it belonged, 4 March 2002.",
+  "right": "The BJP at its meeting in Goa in April 2002, Atal Bihari Vajpayee, 2002 and 2004, and Narendra Modi, 2013."
+ },
+ "agree": [
+  {
+   "t": "What was done to the people in the train and to the people after it was a crime.",
+   "s": [
+    "l-cpim-pmgodhra",
+    "p-ls-2002-04-30",
+    "r-bjp-polres04"
+   ]
+  },
+  {
+   "t": "Those who did it belong in court, whoever they are.",
+   "s": [
+    "l-cpim-pmgodhra",
+    "p-ls-2002-04-30",
+    "l-cpim-may02"
+   ]
+  },
+  {
+   "t": "The country was ashamed before the world.",
+   "s": [
+    "n-tri-2002-04-05",
+    "l-cpim-may02"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was it that happened in these weeks?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "Something other than a riot, said the CPI(M). In a riot two crowds beat each other. Here, it wrote in May 2002, there was “a systematic plan to eliminate the minorities”. It spoke of violence with the backing of the state. For the Left Gujarat was a trial run: what had been done there, the friends of the RSS wanted to do in the whole of India.",
+    "s": [
+     "l-cpim-may02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP in Goa",
+      "w": "2002"
+     }
+    ],
+    "t": "An outbreak of rage, said the BJP. Its resolution of April 2002 begins with the train: “Innocent and unarmed people, mostly women and children, were roasted alive.” It looked like an attack that had been planned. What came after it the party called just as bad. “Uncontrollable mobs took law into their own hands.” But for the party the one came from the other, and it reproached its opponents with hardly speaking of the first.",
+    "s": [
+     "r-bjp-polres04"
+    ]
+   }
+  },
+  {
+   "q": "Did the government of Gujarat do its duty?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2002"
+     },
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "No, said the CPI(M). It could point to the Human Rights Commission, which a former Chief Justice led. That had written of “a comprehensive failure” of the state. Years later papers from the investigation came to light, with urgent warnings that the police had sent to their superiors. The party called what they showed a “deliberate refusal of the Modi Government to act”. Families in the camps, it added, got little money and no word of regret.",
+    "s": [
+     "l-cpim-may02",
+     "p-nhrc-guj02",
+     "l-cpim-modi13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP in Goa",
+      "w": "2002"
+     }
+    ],
+    "t": "Yes, said the BJP, and faster than others before it. “Shri Narendra Modi called the Army to assist civilian administration within sixteen hours”, says its resolution. When the Congress governed in Gujarat, one had waited much longer for that. On 1 March the police had orders to shoot, and they did: that day’s paper counted at least sixteen men killed by the police while they were setting fires.",
+    "s": [
+     "r-bjp-polres04",
+     "n-tri-2002-03-02"
+    ]
+   }
+  },
+  {
+   "q": "Should the chief minister have gone?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "At once, said the CPI(M). It wanted Delhi to take over the government of the state, though it had often fought against that very step elsewhere. In May it promised to go on until Modi was removed. Allies of the BJP were asking for the same. Ram Vilas Paswan left the government in Delhi. With an open vote parliament should show where each party stood. In 2013 the party said once more: he must go.",
+    "s": [
+     "l-cpim-may02",
+     "l-cpim-pb-may02",
+     "l-cpim-modi13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP in Goa",
+      "w": "2002"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2004"
+     }
+    ],
+    "t": "Only the voters may decide that, said the BJP. When Modi offered his office to the party in Goa, it refused with one voice and advised him to call an election. He won it by a wide margin. Vajpayee himself had thought otherwise. “I too was of the view that he should quit”, he said in June 2004, after his own defeat. But the party had left it to him, and he had had to weigh both sides.",
+    "s": [
+     "r-bjp-polres04",
+     "w-gj2002",
+     "k-dawn-vajpayee04"
+    ]
+   }
+  },
+  {
+   "q": "What did the courts clear up?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2013"
+     },
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "2022"
+     }
+    ],
+    "t": "Too little, says the CPI(M). That so many were convicted at all it owes, in its eyes, to people like Teesta Setalvad and Zakia Jafri, the widow of Ehsan Jafri. When the Supreme Court dismissed Zakia Jafri’s complaint in 2022, the party called the verdict “questionable”. The judges had made the accuser into the accused, it wrote: Setalvad was arrested after it. It holds that the investigators passed over the most important papers.",
+    "s": [
+     "l-cpim-july22",
+     "l-cpim-modi13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2013"
+     }
+    ],
+    "t": "The truth, says the BJP. Investigators set up by the highest court looked at every charge against Narendra Modi, and found nothing that would hold. When a court in Ahmedabad confirmed this in December 2013, he wrote: “I was shaken to the core.” To be blamed for the very events that had shattered him was a second blow. In 2022 the Supreme Court found that the investigators had come out “with flying colours”.",
+    "s": [
+     "k-bs-modiblog13",
+     "k-sco-jafri22",
+     "w-gujarat2002"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Report to its central committee",
+    "when": "May 2002",
+    "text": "This is not a communal riot but a systematic plan to eliminate the minorities.",
+    "s": [
+     "l-cpim-may02"
+    ]
+   },
+   {
+    "who": "The CPI(M)",
+    "role": "Statement of its politburo",
+    "when": "16 April 2013",
+    "text": "Deliberate refusal of the Modi Government to act to prevent the mass violence against the minority community.",
+    "s": [
+     "l-cpim-modi13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, in a camp at Ahmedabad",
+    "when": "4 April 2002",
+    "text": "If somebody has indulged in madness, it is equally condemnable to answer it with further madness.",
+    "s": [
+     "n-tri-2002-04-05"
+    ]
+   },
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Chief minister of Gujarat, on his own page",
+    "when": "27 December 2013",
+    "text": "I was shaken to the core.",
+    "s": [
+     "k-bs-modiblog13"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Supreme Court found no proof of a plan from above. Does the Left still speak of one?",
+    "a": "Yes. The judges wrote in 2022 that a failure of officials is not yet a conspiracy. For that one would have to show that the breakdown of order was wanted and prepared. The witnesses who had said so did not convince them. The CPI(M) does not accept the reasoning. But it has not brought new evidence before a court either. It relies on what the police wrote down in 2002.",
+    "s": [
+     "k-sco-jafri22",
+     "l-cpim-july22",
+     "l-cpim-modi13"
+    ]
+   },
+   {
+    "q": "On 4 March 2002 the Left spoke of the carnage. How much did it say about the train?",
+    "a": "Hardly anything. The resolutions of that day, which it adopted with its friends, tell of “the continuing communal carnage in Gujarat” and want the army to take over. The fire in the train appears only as “the Godhra incident”, with no word about the 59 dead. Later the CPI(M) demanded that the guilty of Godhra be punished as well. At that time it was defending all Muslims against the charge of having kept silent.",
+    "s": [
+     "l-cpim-front02",
+     "l-cpim-pmgodhra"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Human Rights Commission spoke of a “comprehensive failure” of the state. What did the BJP say to that?",
+    "a": "That others had failed worse. It compared the sixteen hours until the call to the army with what had happened in earlier riots under the Congress. But most of the killing in Ahmedabad was done within these hours, on 28 February. In Naroda Patiya 96 people died, in Gulberg Society 69. For the commission, that and the way in which cases were written down afterwards belonged together.",
+    "s": [
+     "p-nhrc-guj02",
+     "r-bjp-polres04",
+     "k-bs-riotcases23"
+    ]
+   },
+   {
+    "q": "Vajpayee thought that Modi should go. Why did he not see to it?",
+    "a": "Because his party thought otherwise, and he bowed to it. In June 2004 he said openly that he had been of the view that Modi should quit. In April 2002 in Goa he had also spoken of a militant kind of Islam that knows no tolerance, and many had been shocked by it. In parliament he explained that he had meant only a part. The two do not fit together easily.",
+    "s": [
+     "k-dawn-vajpayee04",
+     "p-ls-2002-04-30"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The National Human Rights Commission, 31 May 2002",
+   "t": "It found “a comprehensive failure on the part of the State Government to control the persistent violation of the rights” of the people.",
+   "s": [
+    "p-nhrc-guj02"
+   ]
+  },
+  {
+   "who": "The Supreme Court, 24 June 2022",
+   "t": "A failure of the administration is not the same as a conspiracy, it held. It praised the “indefatigable work” of the investigators.",
+   "s": [
+    "k-sco-jafri22"
+   ]
+  },
+  {
+   "who": "Families from Naroda Patiya before President Kalam, 12 August 2002",
+   "t": "About 200 families asked to be protected by police from outside the state, because they no longer trusted their own.",
+   "s": [
+    "n-tri-2002-08-13"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How did the coach catch fire?",
+   "t": "A court and the High Court held that men from Godhra had planned it and set it. A commission of the state government said the same in 2008. A former judge whom the railway minister had asked spoke of an accident in 2005. The High Court declared his inquiry illegal.",
+   "s": [
+    "w-godhra2002"
+   ]
+  },
+  {
+   "q": "How many people died after it?",
+   "t": "The government counted 1,044, with 223 missing. A tribunal of citizens reckoned with up to 1,926, others with more than 2,000.",
+   "s": [
+    "w-gujarat2002"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "atal-bihari-vajpayee",
+  "george-fernandes",
+  "a-p-j-abdul-kalam",
+  "ram-vilas-paswan"
+ ]
+}

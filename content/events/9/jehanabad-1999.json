@@ -1,0 +1,399 @@
+{
+ "id": "jehanabad-1999",
+ "chapter": 9,
+ "n": 3,
+ "state": "bihar",
+ "when": "January to March 1999",
+ "start": "1999-01-25",
+ "place": "Shankarbigha, Narayanpur and Senari, Jehanabad",
+ "touches": [
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Jehanabad",
+   "lon": 84.99,
+   "lat": 25.21
+  },
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.59
+  }
+ ],
+ "title": "Three villages, one winter",
+ "oneLine": "In a small district south of Patna sixty-eight people are killed within eight weeks because of their caste. The government of the state falls over it and comes back after 24 days.",
+ "care": "This page speaks of people who were killed at night in their villages.",
+ "story": [
+  {
+   "h": "Shankarbigha",
+   "d": "25 January 1999",
+   "p": [
+    {
+     "t": "In the district of Jehanabad landless Dalits, led by Maoists, fight for wages and land. The owners of the land, mostly Bhumihars, have an army of their own, the Ranvir Sena. It is forbidden and strong. On the evening before Republic Day its men come to Shankarbigha and shoot 22 Dalits, women and children too.",
+     "s": [
+      "k-outl-dregs99",
+      "w-ranvirsena",
+      "n-tri-1999-02-12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Narayanpur",
+   "d": "10 to 12 February 1999",
+   "p": [
+    {
+     "t": "Two weeks later they come to Narayanpur, a few kilometres away, and kill twelve. “Killing is not our profession”, a speaker of the Sena tells a reporter, but it will go on as long as the Maoists do. Chief Minister {rabri-devi|Rabri Devi} promises a special court. Hardly anybody believes her.",
+     "s": [
+      "n-tri-1999-02-12",
+      "k-outl-dregs99"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Delhi takes over",
+   "d": "12 February to 8 March 1999",
+   "p": [
+    {
+     "t": "On 12 February the government of {atal-bihari-vajpayee|Vajpayee} throws Rabri Devi’s government out and rules Bihar from Delhi. The Prime Minister himself is in Jamaica and has doubts. The Lok Sabha agrees by a narrow vote. In the Rajya Sabha the Congress will not go along. So Delhi takes everything back, and Rabri Devi returns.",
+     "s": [
+      "k-dh-bihar18",
+      "n-tri-1999-02-15",
+      "n-tri-1999-03-10",
+      "n-tri-1999-03-10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Senari",
+   "d": "18 March 1999",
+   "p": [
+    {
+     "t": "Ten days later the other side strikes. Maoists come to Senari, a village of the Bhumihars. They pick out men, take them to the edge of the village and kill 34.",
+     "s": [
+      "k-livelaw-senari",
+      "w-ranvirsena"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nobody did it",
+   "d": "2015 and 2021",
+   "p": [
+    {
+     "t": "In January 2015 a court lets all 24 accused of Shankarbigha go. The witnesses no longer recognise anybody. In May 2021 the High Court lets all 13 accused of Senari go, because no proper identification had been made. Sixty-eight people are dead, and before the law nobody has killed them.",
+     "s": [
+      "k-bs-shankar15",
+      "k-livelaw-senari"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-1999-02-12"
+   ],
+   "h": "Ranvir Sena kills 12 Dalits",
+   "t": [
+    "Chief Minister Rabri Devi said that the culprits “will not be spared.”",
+    "The Governor blamed a “lack of alertness” of the state."
+   ],
+   "note": {
+    "t": "The paper named five women and a child among the dead.",
+    "s": [
+     "n-tri-1999-02-12"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-1999-02-15"
+   ],
+   "h": "President’s rule: Laloo not to move court",
+   "t": [
+    "“I prefer going to the public court to moving the Supreme Court.”"
+   ],
+   "note": {
+    "t": "Lalu Prasad, the husband of the dismissed chief minister and head of her party, said this.",
+    "s": [
+     "n-tri-1999-02-15"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "25 January 1999",
+    "t": "22 Dalits are killed at Shankarbigha.",
+    "s": [
+     "n-tri-1999-02-12"
+    ]
+   },
+   {
+    "d": "10 February 1999",
+    "t": "Twelve Dalits are killed at Narayanpur.",
+    "s": [
+     "n-tri-1999-02-12"
+    ]
+   },
+   {
+    "d": "12 February 1999",
+    "t": "Delhi takes over the government of Bihar.",
+    "s": [
+     "k-dh-bihar18"
+    ]
+   },
+   {
+    "d": "8 March 1999",
+    "t": "Delhi gives it back, and Rabri Devi governs again.",
+    "s": [
+     "n-tri-1999-03-10"
+    ]
+   },
+   {
+    "d": "18 March 1999",
+    "t": "34 men are killed at Senari.",
+    "s": [
+     "k-livelaw-senari"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed in the three villages",
+    "v": "68",
+    "note": "22, 12 and 34 between 25 January and 18 March 1999",
+    "s": [
+     "n-tri-1999-02-12",
+     "k-livelaw-senari"
+    ]
+   },
+   {
+    "k": "Killed in fights between castes in Jehanabad",
+    "v": "About 250",
+    "note": "In the twelve years before, by the count of a magazine",
+    "s": [
+     "k-outl-dregs99"
+    ]
+   },
+   {
+    "k": "Convicted at the end for Shankarbigha and Senari",
+    "v": "0",
+    "note": "After the judgments of 2015 and 2021",
+    "s": [
+     "k-bs-shankar15",
+     "k-livelaw-senari"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Land is the question",
+  "right": "The state had given up"
+ },
+ "speakers": {
+  "left": "The politburo of the CPI(M), 11 February 1999, a joint statement of the CPI and the CPI(M), 13 February 1999, and the CPI(M), May 1999.",
+  "right": "The government of Atal Bihari Vajpayee, February and March 1999, and B. C. Khanduri of the BJP, March 1999."
+ },
+ "agree": [
+  {
+   "t": "The government of Rabri Devi did not protect the poor of its own state.",
+   "s": [
+    "l-cpim-jeh99",
+    "n-tri-1999-02-15",
+    "p-ls-1999-03-11"
+   ]
+  },
+  {
+   "t": "A private army of landowners must not exist in a republic.",
+   "s": [
+    "l-cpim-jeh99",
+    "n-tri-1999-02-12"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did these people have to die?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "Because they asked for land and a fair wage, said the Left. Bihar had laws about both, and hardly anybody obeyed them. The Ranvir Sena was the army of those who wanted it to stay that way. “This shows the utter failure of the administration to take effective measures to curb the Ranvir Sena”, wrote the CPI(M) on the day after Narayanpur. An army that is banned and still marches has friends in high places.",
+    "s": [
+     "l-cpim-jeh99",
+     "k-outl-dregs99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The government of India",
+      "w": "1999"
+     }
+    ],
+    "t": "Because in Bihar the state no longer existed, said the government in Delhi. It let the President say in Parliament that the state “has witnessed a series of massacres of innocent people in recent times, many of them targeted at Dalits”. Where no policeman comes, both sides take up arms, the landowners and the Maoists. Senari showed soon after that hatred killed in both directions. The police and the courts had to come back first, then one could talk about land.",
+    "s": [
+     "p-ls-1999-03-11",
+     "k-livelaw-senari",
+     "k-outl-dregs99"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to rule Bihar from Delhi?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI and CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "No, said the Left, though it did not love Rabri Devi. Both communist parties “strongly condemn the resort to the use of Article 356”. A bad government is sent home by its voters. After Narayanpur they had asked for her resignation themselves. But they saw that the BJP had not been able to win Bihar at the ballot box. For the CPI(M) it was a sign of “authoritarian trends” in Delhi.",
+    "s": [
+     "l-cpim-bih99",
+     "l-cpim-may99",
+     "n-tri-1999-02-12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     },
+     {
+      "n": "B. C. Khanduri, BJP",
+      "w": "1999"
+     }
+    ],
+    "t": "Yes, said the government: 34 Dalits dead within 17 days, that was enough. The Governor wrote that the state government should be “summarily dismissed”. In the house B. C. Khanduri held up a sentence of the Congress, which had said of the same government that it had lost the moral authority to rule. And now it wanted to save it? Privately Vajpayee is said to have had doubts. His allies from Bihar pushed him.",
+    "s": [
+     "k-dh-bihar18",
+     "p-ls-1999-03-11",
+     "n-tri-1999-02-15"
+    ]
+   }
+  },
+  {
+   "q": "Why was nobody punished in the end?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "Because poor witnesses stand alone, says the Left. For sixteen years the people of Shankarbigha lived beside those whom they had accused. One after the other they no longer remembered. The state gave them no protection, whoever was governing it. In the CPI(M)’s words of 1999 the administration had failed already then. A court that waits so long has decided before it opens its mouth.",
+    "s": [
+     "k-bs-shankar15",
+     "l-cpim-jeh99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The view of many in the BJP",
+      "w": "2021"
+     }
+    ],
+    "t": "Because the police did not do its work, says the Right too, and it points to Senari. There the judges found that nobody had been asked to pick out the accused, and that the village had no light. The sentences of death against ten men fell. The families of the 34 also stood there with empty hands. The state of Bihar has appealed to the Supreme Court. We have found no judgment of it up to 2026.",
+    "s": [
+     "k-livelaw-senari",
+     "k-dh-senari21"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Statement of its politburo",
+    "when": "11 February 1999",
+    "text": "This shows the utter failure of the administration to take effective measures to curb the Ranvir Sena.",
+    "s": [
+     "l-cpim-jeh99"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "The government of India",
+    "role": "Through the President in Parliament",
+    "when": "February 1999",
+    "text": "Bihar has witnessed a series of massacres of innocent people in recent times, many of them targeted at Dalits.",
+    "s": [
+     "p-ls-1999-03-11"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "On 11 February the Left called the government a failure, on 13 February it defended it. How does that fit together?",
+    "a": "It saw two different questions. Whether a government is bad, and who may dismiss it. The first it answered with yes. For the second it did not trust the BJP. A Dalit in Narayanpur could hardly follow that. For him the same people came back after 24 days, under whom his family had been shot.",
+    "s": [
+     "l-cpim-jeh99",
+     "l-cpim-bih99",
+     "n-tri-1999-02-12"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did the BJP care for the Dalits, or for the power in Patna?",
+    "a": "Its opponents had no doubt: Lalu Prasad said that it was “hand-in-glove” with the Sena. That has never been proved. In 24 days of rule from Delhi the Ranvir Sena was not broken. It killed again in June 2000. When the majority in the Rajya Sabha was missing, the government gave up the matter quickly.",
+    "s": [
+     "n-tri-1999-02-12",
+     "w-ranvirsena",
+     "n-tri-1999-03-10"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Kunti Devi, a widow from Shankarbigha",
+   "t": "“Will I have to stay here all my life?”",
+   "s": [
+    "k-outl-dregs99"
+   ]
+  },
+  {
+   "who": "Kapil Sibal, Congress, March 1999",
+   "t": "“Article 356 was used in Bihar by the government to serve its political interests.”",
+   "s": [
+    "n-tri-1999-03-10"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did parties protect the Ranvir Sena?",
+   "t": "Lalu Prasad accused the BJP, others accused people in his own party. A commission was set up to find out. A later government dissolved it in 2006 before it had reported.",
+   "s": [
+    "n-tri-1999-02-12",
+    "w-ranvirsena"
+   ]
+  }
+ ],
+ "people": [
+  "rabri-devi",
+  "atal-bihari-vajpayee",
+  "lalu-prasad"
+ ]
+}

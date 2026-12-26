@@ -1,0 +1,390 @@
+{
+ "id": "nanoor-2000",
+ "chapter": 9,
+ "n": 4,
+ "state": "west-bengal",
+ "when": "July to November 2000",
+ "start": "2000-07-27",
+ "place": "Suchpur near Nanoor, and Calcutta",
+ "touches": [
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Nanoor",
+   "lon": 87.86,
+   "lat": 23.7
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.35,
+   "lat": 22.57
+  }
+ ],
+ "title": "The end of a long rule",
+ "oneLine": "Eleven farm workers are beaten to death in a village of West Bengal. A hundred days later the man who has governed the state for 23 years hands over his chair.",
+ "care": "This page speaks of people who were killed in a fight between two parties.",
+ "story": [
+  {
+   "h": "A field in Birbhum",
+   "d": "27 July 2000",
+   "p": [
+    {
+     "t": "In West Bengal the CPI(M) has governed since 1977. Since 1998 it has a new rival, the Trinamool Congress of {mamata-banerjee|Mamata Banerjee}, who is a minister in Vajpayee’s government. In many villages men of both parties drive each other from house and field. On 27 July eleven men who work on other people’s land are killed at Suchpur, near Nanoor.",
+     "s": [
+      "w-nanoor",
+      "p-ls-2000-07-28",
+      "k-wsws-bengal01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Robbers or workers?",
+   "d": "Late July 2000",
+   "p": [
+    {
+     "t": "Leaders of the CPI(M) say at first that the dead were robbers. Newspapers look into it: they were poor workers without land of their own, and it was about a field. The party changes its words. In the Lok Sabha the Trinamool Congress demands that Delhi take over the state.",
+     "s": [
+      "w-nanoor",
+      "p-ls-2000-07-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How many dead?",
+   "d": "September 2000",
+   "p": [
+    {
+     "t": "Each side counts its own. {jyoti-basu|Jyoti Basu}, the chief minister, speaks of at least 800 killed members and friends of his front. In the district of Midnapore houses burn. In Delhi the government thinks about taking over but does not do it. It would have no majority for that in the upper house.",
+     "s": [
+      "w-nanoor",
+      "k-wsws-bengal01",
+      "n-tri-2000-09-15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The old man goes",
+   "d": "3 to 6 November 2000",
+   "p": [
+    {
+     "t": "Jyoti Basu is 86. No one in India has ever been chief minister for so long. He says goodbye to the reporters: “Don’t keep them in the dark and don’t tell them a lie”, he advises all politicians about the people. On 6 November {buddhadeb-bhattacharjee|Buddhadeb Bhattacharjee} takes over, a man who writes plays. In May 2001 he wins the election clearly.",
+     "s": [
+      "n-tri-2000-11-04",
+      "k-himal-buddha00",
+      "w-buddhadeb",
+      "k-soas-ray2000"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ten years later",
+   "d": "November 2010",
+   "p": [
+    {
+     "t": "The trial drags on. Witnesses are threatened, one of them is shot at. In November 2010 a court sends 44 men to prison for life, members and supporters of the CPI(M). It acquits 23. Half a year later the voters end the rule of the party, after 34 years.",
+     "s": [
+      "w-nanoor",
+      "k-dna-suchpur10",
+      "w-buddhadeb"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2000-10-29"
+   ],
+   "h": "‘Basu’s decision a blow to Third Front’",
+   "t": [
+    "“His announcement to demit office, however, will give a setback to the formation of an imaginary Third Front.”"
+   ],
+   "note": {
+    "t": "J. P. Mathur of the BJP said this.",
+    "s": [
+     "n-tri-2000-10-29"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2000-11-04"
+   ],
+   "h": "Do not lie to people, Basu tells politicians",
+   "t": [
+    "“If you don’t work for the people you will be thrown out,”",
+    "“If you can’t fulfil the promise, explain to the people the reasons for not fulfilling it.”"
+   ],
+   "note": {
+    "t": "Jyoti Basu said this to the reporters of Calcutta three days before he left office.",
+    "s": [
+     "n-tri-2000-11-04"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 July 2000",
+    "t": "Eleven farm workers are killed at Suchpur.",
+    "s": [
+     "w-nanoor"
+    ]
+   },
+   {
+    "d": "14 September 2000",
+    "t": "The communists and their friends warn Delhi not to take over the state.",
+    "s": [
+     "l-left-sept00"
+    ]
+   },
+   {
+    "d": "6 November 2000",
+    "t": "Buddhadeb Bhattacharjee becomes chief minister.",
+    "s": [
+     "w-buddhadeb"
+    ]
+   },
+   {
+    "d": "November 2010",
+    "t": "A court convicts 44 men.",
+    "s": [
+     "w-nanoor"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed at Suchpur",
+    "v": "11",
+    "note": "All of them farm workers without land",
+    "s": [
+     "w-nanoor",
+     "p-ls-2000-07-28"
+    ]
+   },
+   {
+    "k": "Convicted ten years later",
+    "v": "44",
+    "note": "Four members and forty supporters of the CPI(M). They got prison for life",
+    "s": [
+     "w-nanoor"
+    ]
+   },
+   {
+    "k": "Years Jyoti Basu governed",
+    "v": "23",
+    "note": "From June 1977 to November 2000",
+    "s": [
+     "k-soas-ray2000",
+     "w-buddhadeb"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "They want our fields back",
+  "right": "A party that owns the village"
+ },
+ "speakers": {
+  "left": "Jyoti Basu, Somnath Chatterjee and the Left parties, July to November 2000.",
+  "right": "The Trinamool Congress in the Lok Sabha, July 2000, J. P. Mathur of the BJP, October 2000, and the alliance in Delhi, September 2000."
+ },
+ "agree": [
+  {
+   "t": "The killing of the eleven was a crime.",
+   "s": [
+    "w-nanoor",
+    "p-ls-2000-07-28"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who had begun with the violence?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "2000"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "2000"
+     }
+    ],
+    "t": "The others, said the Left. It had given land to the landless, and now the old owners wanted it back, with the help of Mamata Banerjee and the BJP. At least 800 of its people had been killed, said Jyoti Basu. They had a right to defend themselves, but they should hold back. Somnath Chatterjee, who sat in Delhi for this very district, called the eleven dead “hired goons”. Later the party itself admitted that they had been farm workers.",
+    "s": [
+     "w-nanoor"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sudip Bandyopadhyay, Trinamool Congress",
+      "w": "2000"
+     }
+    ],
+    "t": "The CPI(M), said its opponents. “They are killing the innocent people everyday”, Sudip Bandyopadhyay called out in the Lok Sabha on the day after. Of 250 people killed since 1998, he said, three in four belonged to his party. Whoever left the CPI(M) in a village lost his work, his field and sometimes his life. “The CPI(M) has become arrogant”, he found. A party that has governed so long takes the state for its own.",
+    "s": [
+     "p-ls-2000-07-28"
+    ]
+   }
+  },
+  {
+   "q": "Should Delhi have taken over the state?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2000"
+     }
+    ],
+    "t": "Never, said the Left. In September four parties warned the government of Vajpayee “not to indulge in any grossly illegal and politically motivated steps”. The people of West Bengal had elected this front five times in a row. That a minister in Delhi called for the dismissal of a state government that she could not beat at the ballot box, they found outrageous. Half a year later they felt confirmed: with Buddhadeb Bhattacharjee the front won 199 of 294 seats.",
+    "s": [
+     "l-left-sept00",
+     "n-tri-2000-09-15",
+     "w-buddhadeb"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sudip Bandyopadhyay, Trinamool Congress",
+      "w": "2000"
+     },
+     {
+      "n": "The alliance in Delhi",
+      "w": "2000"
+     }
+    ],
+    "t": "Yes, demanded the Trinamool Congress: “We demand imposition of article 356.” The alliance in Delhi spoke of “the destruction of the democratic institutions in West Bengal” and asked its own government to act. But the government hesitated. Chandrababu Naidu, whose votes it needed, wanted peace and no dismissal. The memory of Bihar was fresh, where the same step had failed the year before. So it stayed with angry speeches.",
+    "s": [
+     "p-ls-2000-07-28",
+     "k-wsws-bengal01",
+     "n-tri-2000-09-15"
+    ]
+   }
+  },
+  {
+   "q": "What did Jyoti Basu leave behind?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "2000"
+     },
+     {
+      "p": "buddhadeb-bhattacharjee",
+      "w": "2000"
+     }
+    ],
+    "t": "A state in which the poor in the villages stand upright, said the Left: with land, with elected councils and without fires between Hindus and Muslims. Basu went of his own will, and that is rare in India. His successor should have “some time to project himself”, he said. Buddhadeb Bhattacharjee admitted that not all was well: “non-performance of the Left Front had pushed a lot of people towards the opposition”. He promised factories and a better administration.",
+    "s": [
+     "k-soas-ray2000",
+     "k-himal-buddha00"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "J. P. Mathur, BJP",
+      "w": "2000"
+     }
+    ],
+    "t": "A state that others have overtaken, said the Right. Factories had left, and 28 companies of the state lost money year after year. The BJP politely wished him well and added that the time of the Left was over: it had “lost relevance”, and a third front under its lead would remain “a dream, unfulfilled”. For the friends of the eleven dead of Suchpur he left something else behind: villages in which one party decided about work and peace.",
+    "s": [
+     "n-tri-2000-10-29",
+     "k-soas-ray2000",
+     "p-ls-2000-07-28"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "jyoti-basu",
+    "who": "Jyoti Basu",
+    "role": "Chief minister for 23 years, CPI(M), to the reporters",
+    "when": "3 November 2000",
+    "text": "If you don’t work for the people you will be thrown out.",
+    "s": [
+     "n-tri-2000-11-04"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Sudip Bandyopadhyay",
+    "role": "Trinamool Congress, ally of the BJP, in the Lok Sabha",
+    "when": "28 July 2000",
+    "text": "The CPI(M) has become arrogant. They are spreading violence.",
+    "s": [
+     "p-ls-2000-07-28"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Farm workers are the people for whom the CPI(M) was founded. Why did it first call the dead robbers?",
+    "a": "Because they stood on the wrong side, one has to conclude. For days leaders repeated it, until reporters had been to the village. Later two of the main accused even stood as candidates of the party for the village council, long before the judgment. The trial took ten years in a state that the party governed itself. That 44 of its people were convicted all the same speaks for the judges and against the party.",
+    "s": [
+     "w-nanoor"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Trinamool Congress promised an end of violence. Has it kept that word since it governs?",
+    "a": "Not in Birbhum. In March 2022, when it had governed for almost eleven years, one of its local leaders was murdered in the village of Bogtui. That night houses were set on fire, and at least eight people burned to death. Reporters put the village in one row with Nanoor. This time the quarrel was inside the ruling party itself. The party in power had changed, and the way in which a village is held had not.",
+    "s": [
+     "k-quint-birbhum"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Chandrababu Naidu, September 2000",
+   "t": "“We are not talking about imposition of Article 356.”",
+   "s": [
+    "n-tri-2000-09-15"
+   ]
+  },
+  {
+   "who": "Subir Bhaumik, reporter, December 2000",
+   "t": "He wrote that Basu wanted to show the hardliners of his party once more that he had been right in 1996.",
+   "s": [
+    "k-himal-buddha00"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people died in these fights?",
+   "t": "The CPI(M) and the Trinamool Congress named numbers that do not fit together, and each counted above all its own dead. We have found no count by somebody who belonged to neither side.",
+   "s": [
+    "w-nanoor",
+    "p-ls-2000-07-28"
+   ]
+  }
+ ],
+ "people": [
+  "jyoti-basu",
+  "buddhadeb-bhattacharjee",
+  "mamata-banerjee",
+  "somnath-chatterjee"
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "id": "ayodhya-dig-2003",
+ "chapter": 9,
+ "n": 13,
+ "state": "uttar-pradesh",
+ "when": "March to August 2003",
+ "start": "2003-03-05",
+ "place": "Ayodhya",
+ "touches": [
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Ayodhya",
+   "lon": 82.19,
+   "lat": 26.8
+  },
+  {
+   "n": "Lucknow",
+   "lon": 80.95,
+   "lat": 26.85
+  }
+ ],
+ "title": "What lies under the ruin",
+ "oneLine": "For more than ten years the mosque has been gone. Now judges send people with small spades to look at what was there before it.",
+ "story": [
+  {
+   "h": "The order",
+   "d": "5 March 2003",
+   "p": [
+    {
+     "t": "Three judges in Lucknow have to decide to whom the ground belongs. They want to know: did a temple stand here before the mosque was built? They order the Archaeological Survey, the state’s office for old things, to dig. Only the small place around the statue of Ram must not be touched.",
+     "s": [
+      "n-tri-2003-03-06",
+      "k-dawn-dig03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Under the tarpaulins",
+   "d": "March to August 2003",
+   "p": [
+    {
+     "t": "For almost five months people dig in square pits, and experts of the Muslim side look on. Out come walls, floors, bones of animals, glazed pottery, and heaps of broken brick. Are these the feet of pillars, or only rubble? Over that the experts quarrel while the digging is still going on.",
+     "s": [
+      "l-pd-sahmat03",
+      "w-ayarch",
+      "k-outl-asi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "574 pages",
+   "d": "22 to 25 August 2003",
+   "p": [
+    {
+     "t": "The report is opened in court. Under the mosque there was a very large building, it says, almost fifty metres long, with signs that point to a temple. It is older than the mosque by some centuries. The report does not say that the temple was torn down in order to build the mosque.",
+     "s": [
+      "n-tri-2003-08-26",
+      "w-ayarch",
+      "k-outl-asi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A quarrel with new words",
+   "d": "End of August 2003",
+   "p": [
+    {
+     "t": "On the same day everybody reads something else in it. The BJP feels proved right. The lawyer of the Muslim side calls it a report in saffron, the colour of the Hindu parties. Others point to {murli-manohar-joshi|Murli Manohar Joshi}: the minister above this office is himself accused in the case about the destruction of the mosque.",
+     "s": [
+      "n-tri-2003-08-26",
+      "n-tri-2003-08-27",
+      "w-ayarch"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sixteen years later",
+   "d": "2010 and 2019",
+   "p": [
+    {
+     "t": "In 2010 the High Court divides the ground. In November 2019 the Supreme Court gives the whole of it to a trust, for a temple. The mosque did not stand on empty ground, it finds. But the dig had not shown that a temple was pulled down for it. To destroy the mosque in 1992 had been against the law.",
+     "s": [
+      "k-outl-asi",
+      "w-ayarch"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tri-2003-03-06"
+   ],
+   "h": "HC orders excavation",
+   "t": [
+    "“The excavation should spare 10 sqm of the area (chabutra) where the statue of Ram Lalla is placed.”"
+   ],
+   "note": {
+    "t": "Before that a company had searched the ground with radar and found something that it could not explain.",
+    "s": [
+     "n-tri-2003-03-06"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2003-08-26"
+   ],
+   "h": "Evidence of temple found: ASI",
+   "t": [
+    "Zafaryab Jilani, the lawyer of the Sunni Waqf Board, did not accept the report: “The ASI has filed a saffron report.”"
+   ],
+   "note": {
+    "t": "The parties had six weeks to object.",
+    "s": [
+     "n-tri-2003-08-26"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 March 2003",
+    "t": "The High Court orders the dig.",
+    "s": [
+     "n-tri-2003-03-06"
+    ]
+   },
+   {
+    "d": "12 August 2003",
+    "t": "The digging ends.",
+    "s": [
+     "k-outl-asi"
+    ]
+   },
+   {
+    "d": "22 August 2003",
+    "t": "The report is handed to the court.",
+    "s": [
+     "k-outl-asi"
+    ]
+   },
+   {
+    "d": "30 September 2010",
+    "t": "The High Court divides the ground.",
+    "s": [
+     "k-outl-asi"
+    ]
+   },
+   {
+    "d": "9 November 2019",
+    "t": "The Supreme Court gives it to a trust for a temple.",
+    "s": [
+     "k-outl-asi"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Pages of the report",
+    "v": "574",
+    "note": "In two volumes",
+    "s": [
+     "k-outl-asi"
+    ]
+   },
+   {
+    "k": "Finds that were listed",
+    "v": "1,360",
+    "note": "By the paper’s count",
+    "s": [
+     "n-tri-2003-08-26"
+    ]
+   },
+   {
+    "k": "Between the big building and the mosque",
+    "v": "About 400 years",
+    "note": "By the finding of the Supreme Court in 2019",
+    "s": [
+     "k-outl-asi"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Science with a wish",
+  "right": "The proof that was asked for"
+ },
+ "speakers": {
+  "left": "The historians Irfan Habib, Suraj Bhan and Prabhat Patnaik, June 2003, and the CPI(M) in its reports of June and September 2003.",
+  "right": "M. Venkaiah Naidu, head of the BJP, Ram Madhav, speaker of the RSS, and L. K. Advani, all in August and September 2003."
+ },
+ "agree": [
+  {
+   "t": "There had been people and buildings at this place long before the mosque.",
+   "s": [
+    "l-pd-sahmat03",
+    "n-tri-2003-08-27",
+    "k-outl-asi"
+   ]
+  },
+  {
+   "t": "The case belonged before a court.",
+   "s": [
+    "l-cpim-sept03",
+    "n-tri-2003-08-26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the diggers find?",
+   "left": {
+    "by": [
+     {
+      "n": "Suraj Bhan, archaeologist",
+      "w": "2003"
+     },
+     {
+      "n": "Irfan Habib, historian",
+      "w": "2003"
+     }
+    ],
+    "t": "Floors of mosques, one over the other, said Suraj Bhan, who had been there. The oldest probably came from the time of the sultans, before Babur. There was no temple. What the office called feet of pillars, said Irfan Habib, were bits of brick that could not carry anything. Bones of animals with marks of knives and glazed ware of a Muslim kind did not fit a temple either. The CPI(M) took over these doubts and called the finding disputed.",
+    "s": [
+     "l-pd-sahmat03",
+     "l-cpim-sept03"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "2003"
+     },
+     {
+      "p": "ram-madhav",
+      "w": "2003"
+     }
+    ],
+    "t": "The temple, said the BJP. “We stand vindicated”, declared its head Venkaiah Naidu after a meeting of the leaders. For the RSS, “the ultimate proof that our secular friends wanted is finally there”. Advani spoke of “scientific evidence”. A speaker of the party had already said in March that radar pictures had shown the same. So nothing in the report surprised it.",
+    "s": [
+     "n-tri-2003-08-27",
+     "l-cpim-sept03",
+     "n-tri-2003-03-06",
+     "n-tri-2003-08-26"
+    ]
+   }
+  },
+  {
+   "q": "May a court ask such a question at all?",
+   "left": {
+    "by": [
+     {
+      "n": "Irfan Habib, historian",
+      "w": "2003"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2003"
+     }
+    ],
+    "t": "Not in this way, said the historians. To dig only in order to “find out whether a temple existed or not” was “unscientifically formulated”: whoever looks for one thing overlooks the rest. In Irfan Habib’s eyes the pits finished what the crowd had begun in 1992. The CPI(M) feared that the dig would lend weight to the demand for a temple. A law of 1991 says that houses of prayer stay what they were in 1947, the historians recalled.",
+    "s": [
+     "l-pd-sahmat03",
+     "l-cpim-june03"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "2003"
+     }
+    ],
+    "t": "Of course, said the BJP. The question had been put for years: show us that there was a temple. Now the answer lay on the table. The BJP called on Muslims to help with the building of the temple. In this air of give and take, said Venkaiah Naidu, the parties could settle the matter among themselves. It was up to both of them.",
+    "s": [
+     "n-tri-2003-08-27"
+    ]
+   }
+  },
+  {
+   "q": "What should happen next?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2003"
+     },
+     {
+      "n": "Prabhat Patnaik, economist",
+      "w": "2003"
+     }
+    ],
+    "t": "Wait for the verdict, said the Left. A deal between unequal partners would be no deal, said Prabhat Patnaik, for the weaker one always gives way. And a law just for this temple would break the Constitution. In September 2003 the CPI(M) warned of a new march: the Vishwa Hindu Parishad had called its people to the capital for October. It wrote that Vajpayee himself had promised a temple at the funeral of a monk in Ayodhya.",
+    "s": [
+     "l-pd-sahmat03",
+     "l-cpim-sept03"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "ram-madhav",
+      "w": "2003"
+     },
+     {
+      "n": "The national executive of the BJP",
+      "w": "2003"
+     }
+    ],
+    "t": "A law, said the RSS. “Now, that a conclusive proof has come from the ASI, it is for the government to legislate on the issue”, said Ram Madhav. The BJP would have liked to. In July its leaders had called a law a way that should be looked at. But its friends in the government did not want it, and without them it had no majority. So the temple waited for another sixteen years, for the judges.",
+    "s": [
+     "n-tri-2003-08-26",
+     "r-bjp-polres04",
+     "l-cpim-sept03",
+     "k-outl-asi"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Prabhat Patnaik",
+    "role": "Economist, on a deal or a law",
+    "when": "June 2003",
+    "text": "Both are unconstitutional and would lay down dangerous precedents that violate the rule of law.",
+    "s": [
+     "l-pd-sahmat03"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "ram-madhav",
+    "who": "Ram Madhav",
+    "role": "Speaker of the RSS",
+    "when": "25 August 2003",
+    "text": "Now, that a conclusive proof has come from the ASI, it is for the government to legislate on the issue.",
+    "s": [
+     "n-tri-2003-08-26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The historians said that there was nothing under the mosque but floors of mosques. What did the judges make of that?",
+    "a": "They did not follow them. The Supreme Court held in 2019 that the mosque had not been built on empty ground, and that what lay under it was “not Islamic”. The experts whom the Left trusted had thought otherwise. But in one point the judges agreed with them: that a temple was pulled down to make room for the mosque had not been shown.",
+    "s": [
+     "k-outl-asi",
+     "l-pd-sahmat03"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The report was said to prove that a temple had been destroyed for the mosque. Does it?",
+    "a": "No. A lawyer of the Hindu side read that out of the row of pillars at once, and many repeated it. But the report spoke of a large old building and of signs of a temple, not of who ended it, or when. Between that building and the mosque lie about four hundred years. The Supreme Court wrote in 2019 that no link between the two had been shown. The ground went to the temple for other reasons.",
+    "s": [
+     "n-tri-2003-08-26",
+     "k-outl-asi"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Muslim Personal Law Board, August 2003",
+   "t": "It called the report “vague, self-contradictory and politically motivated”.",
+   "s": [
+    "n-tri-2003-08-27"
+   ]
+  },
+  {
+   "who": "Supriya Verma and Jaya Menon, archaeologists",
+   "t": "They had watched the dig for the Muslim side and held that the office had wanted to find a temple from the first day.",
+   "s": [
+    "w-ayarch"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Feet of pillars or broken bricks?",
+   "t": "The office counted about fifty of them. The archaeologists who had watched for the Muslim side wrote that they were uneven in shape and distance. The judges followed the office.",
+   "s": [
+    "w-ayarch",
+    "k-outl-asi"
+   ]
+  }
+ ],
+ "people": [
+  "ram-madhav",
+  "l-k-advani",
+  "atal-bihari-vajpayee",
+  "murli-manohar-joshi"
+ ]
+}

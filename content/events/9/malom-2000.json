@@ -1,0 +1,360 @@
+{
+ "id": "malom-2000",
+ "chapter": 9,
+ "n": 6,
+ "state": "manipur",
+ "when": "2 November 2000 to August 2016",
+ "start": "2000-11-02",
+ "place": "Malom near Imphal",
+ "touches": [
+  "manipur"
+ ],
+ "pins": [
+  {
+   "n": "Malom",
+   "lon": 93.9,
+   "lat": 24.75
+  }
+ ],
+ "title": "A placard under a bus shelter",
+ "oneLine": "Soldiers shoot ten people who are waiting for a bus. Three days later a young woman sits down at the same place and stops eating.",
+ "care": "This page speaks of a killing by soldiers and of a hunger strike of nearly 16 years.",
+ "story": [
+  {
+   "h": "Twenty past three",
+   "d": "2 November 2000",
+   "p": [
+    {
+     "t": "Malom is a village near Imphal, the capital of Manipur. In the afternoon a convoy of the Assam Rifles, soldiers of the central government, drives by. It is attacked, but nobody is hurt. The soldiers then shoot at people who are waiting at the bus stop. Ten of them are dead, an old woman among them and a boy who had once got a medal for courage.",
+     "s": [
+      "w-malom",
+      "k-deccan-malom16",
+      "k-open-malom"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A law of 1958",
+   "d": "For over forty years",
+   "p": [
+    {
+     "t": "In a “disturbed area” a soldier may shoot at people if he thinks it necessary for public order, and search houses without a paper from a judge. If he does wrong, a court may try him only when the government in Delhi allows it. In Manipur, where many armed groups fight for a state of their own, this law has been in force for a long time.",
+     "s": [
+      "k-hrw-manipur08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sharmila stops eating",
+   "d": "5 November 2000",
+   "p": [
+    {
+     "t": "{irom-sharmila|Irom Sharmila} is 28 years old and has just begun to work for a group that writes down such cases. She sits down under the shelter with a placard. She wants to fast until the law is gone. After three days the police take her away. To want to kill oneself is a crime. From 21 November on she is fed through a tube in her nose, by force.",
+     "s": [
+      "w-sharmila"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Freed and arrested again",
+   "d": "2000 to 2016",
+   "p": [
+    {
+     "t": "That goes on for years. At intervals a judge sets her free. She goes on fasting, and is arrested again. In 2004 Prime Minister {manmohan-singh|Manmohan Singh} has a committee under a former judge look at the law. It says that the law should go. Nothing follows.",
+     "s": [
+      "w-sharmila",
+      "k-hrw-manipur08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "She eats again",
+   "d": "9 August 2016",
+   "p": [
+    {
+     "t": "After nearly sixteen years she ends the fast. “I will join politics and my fight will continue”, she says. In the election of 2017 she gets 90 votes. In parts of Manipur the law is still in force.",
+     "s": [
+      "w-sharmila",
+      "k-air-afspa26"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "2 November 2000",
+    "t": "Ten people are shot at Malom.",
+    "s": [
+     "w-malom"
+    ]
+   },
+   {
+    "d": "5 November 2000",
+    "t": "Irom Sharmila begins her fast.",
+    "s": [
+     "w-sharmila"
+    ]
+   },
+   {
+    "d": "21 November 2000",
+    "t": "She is fed by force for the first time.",
+    "s": [
+     "w-sharmila"
+    ]
+   },
+   {
+    "d": "June 2005",
+    "t": "A committee under a former judge advises Delhi to end the law.",
+    "s": [
+     "k-hrw-manipur08"
+    ]
+   },
+   {
+    "d": "9 August 2016",
+    "t": "Irom Sharmila eats again.",
+    "s": [
+     "w-malom"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed at the bus stop",
+    "v": "10",
+    "note": "On 2 November 2000",
+    "s": [
+     "w-malom"
+    ]
+   },
+   {
+    "k": "Length of the fast",
+    "v": "Almost 16 years",
+    "note": "Called the longest hunger strike of the world",
+    "s": [
+     "w-malom"
+    ]
+   },
+   {
+    "k": "Paid to each family",
+    "v": "5 lakh rupees",
+    "note": "Ordered by the High Court of Manipur in 2014",
+    "s": [
+     "w-malom"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A black law",
+  "right": "Harsh, but necessary"
+ },
+ "speakers": {
+  "left": "Ramchandra Dom, member of parliament of the CPI(M), 2009, and the report of his party of July 2004.",
+  "right": "Arun Jaitley, 2011, and Kiren Rijiju, minister of state for the interior, 2014. Both belong to the BJP."
+ },
+ "agree": [
+  {
+   "t": "Where soldiers of the state kill innocent people, somebody must answer for it.",
+   "s": [
+    "l-pd-manipur09",
+    "r-org-jaitley11"
+   ]
+  },
+  {
+   "t": "Manipur is a part of India, and armed groups must not decide its fate.",
+   "s": [
+    "l-pd-manipur09",
+    "r-org-jaitley11"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What should happen to the law?",
+   "left": {
+    "by": [
+     {
+      "n": "Ramchandra Dom, CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "It must go, said the CPI(M) in 2009. After a youth had been shot in the middle of Imphal, one of its members of parliament flew there. “Black laws like AFSPA should be repealed”, said Ramchandra Dom, and other hard laws with it. The ordinary law has means enough against violence. The Constitution gives nobody, he said, “the right to kill innocent people”. There was no room for extremism either, but the state must not answer murder with murder.",
+    "s": [
+     "l-pd-manipur09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2011"
+     },
+     {
+      "n": "Kiren Rijiju, BJP",
+      "w": "2014"
+     }
+    ],
+    "t": "It must stay as long as there is danger, says the BJP. “It is harsh but necessary”, wrote Arun Jaitley in 2011 about Kashmir, where the same law holds. Whether a region counts as disturbed must be decided “on security considerations and not political considerations”. In 2014 his party governed and was asked in parliament about the advice of the committee. It pointed to armed groups with help from across the border and to the “ground realities”.",
+    "s": [
+     "r-org-jaitley11",
+     "p-ls-rijiju14"
+    ]
+   }
+  },
+  {
+   "q": "May a court try the soldiers?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2004"
+     },
+     {
+      "n": "Ramchandra Dom, CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "Yes, like everybody else, says the Left. In July 2004 a woman, Thangjam Manorama, was found shot after soldiers of the Assam Rifles had fetched her from her house. The CPI(M) wrote to its central committee about the “popular outrage”. The soldiers should leave the old fort in the middle of Imphal, it demanded, and Delhi should talk with the armed groups. Five years later its man in Imphal supported the call for a judge to look into the killings.",
+    "s": [
+     "l-cpim-july04",
+     "l-pd-manipur09",
+     "k-hrw-manipur08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2011"
+     }
+    ],
+    "t": "Only when Delhi agrees, says the Right. Officers had told him, wrote Jaitley, that more than 2,500 requests to try soldiers were lying there. Take away this protection, and people with an interest in it would cover every soldier with court cases. In the end no soldier would dare to do anything against armed men. For the rest, he wrote, the powers of the army are not so different from those of the police.",
+    "s": [
+     "r-org-jaitley11"
+    ]
+   }
+  },
+  {
+   "q": "What brings peace to Manipur?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2004"
+     }
+    ],
+    "t": "Talks, said the CPI(M). In 2004 it advised the government, which it supported at that time, to make conditions in which one can talk with the rebels. A land in which everybody knows somebody who was beaten or shot does not trust anybody. The black laws, its member of parliament said later, are not needed for that. The demand for a change of government in Imphal, too, was just.",
+    "s": [
+     "l-cpim-july04",
+     "l-pd-manipur09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2011"
+     }
+    ],
+    "t": "First safety, then talks, wrote Jaitley. “Terrorism and separatist violence needs both a political and security response.” If the soldiers are withdrawn too early, the police stand alone, and the groups that want to leave India take heart. But he also wrote that he hoped for a day on which the law could be limited or taken back. In September 2026 a government of the BJP extended it in most of Manipur for another six months.",
+    "s": [
+     "r-org-jaitley11",
+     "k-air-afspa26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Ramchandra Dom",
+    "role": "Member of the Lok Sabha, CPI(M)",
+    "when": "August or September 2009",
+    "text": "Black laws like AFSPA should be repealed.",
+    "s": [
+     "l-pd-manipur09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Leader of the opposition in the Rajya Sabha, BJP",
+    "when": "November 2011",
+    "text": "Terrorism and separatist violence needs both a political and security response.",
+    "s": [
+     "r-org-jaitley11"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "From 2004 to 2008 no government in Delhi could live without the Left. Why is the law still there?",
+    "a": "Because the Left did not make it a condition. In July 2004, when the whole of Manipur was in uproar, its report only asked to “review” how the law is used, so that people are not put to hardships. When the committee advised in June 2005 to end it, the Left still supported the government. The Left broke with that government in 2008, but over a treaty on nuclear power, not over Manipur.",
+    "s": [
+     "l-cpim-july04",
+     "k-hrw-manipur08",
+     "w-upa"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "A committee under a judge said that the law should go. Why did the BJP not follow it?",
+    "a": "It said that the advice was being looked at. That was in November 2014, nine years after the report. The committee had not wanted to leave the soldiers without powers: it had proposed to write them into another law. The government did not say what was wrong with that. It named the danger, and left it there. In parts of the northeast the law has been lifted since, in most of Manipur not.",
+    "s": [
+     "p-ls-rijiju14",
+     "k-air-afspa26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Irom Sharmila",
+   "t": "“The day AFSPA is repealed I will eat rice from my mother’s hand.”",
+   "s": [
+    "w-sharmila"
+   ]
+  },
+  {
+   "who": "A mother from Malom who lost two sons",
+   "t": "“The victims’ families want justice. It can come only by proper trial and then a total repeal of AFSPA.”",
+   "s": [
+    "k-deccan-malom16"
+   ]
+  },
+  {
+   "who": "Human Rights Watch, 2008",
+   "t": "It called the law a tool of killing without punishment, and counted cases on the side of the armed groups too.",
+   "s": [
+    "k-hrw-manipur08"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What did the soldiers shoot at?",
+   "t": "A convoy was attacked, one report speaks of a bomb, another of a grenade or of shots. All agree that the people at the bus stop were unarmed. We have found no statement of the Assam Rifles on this and no trial of a soldier.",
+   "s": [
+    "w-malom",
+    "k-deccan-malom16",
+    "k-hrw-manipur08"
+   ]
+  }
+ ],
+ "people": [
+  "irom-sharmila",
+  "arun-jaitley",
+  "manmohan-singh"
+ ]
+}
