@@ -78,7 +78,7 @@ export function duo(middle, left, right, cls = '') {
     <div class="side R" data-keep><div>${right}</div></div></div>`;
 }
 
-const initials = (name) => { const w = name.replace(/^(Master|Lord|Sheikh|Swami|Acharya|Sir) /, '').split(' '); return w[0][0] + w[w.length - 1][0]; };
+const initials = (name) => { const w = name.replace(/^(Master|Lord|Sheikh|Swami|Acharya|Sir|Sant|Sardar) /, '').split(' '); return w[0][0] + (w.length > 1 ? w[w.length - 1][0] : ''); };
 export const picture = (person, size = 120) => person.img
   ? `<img src="${esc(person.img.src)}" alt="" width="${size}" height="${Math.round(size * 1.2)}" loading="lazy" decoding="async">`
   : `<span class="letters" aria-hidden="true">${esc(initials(person.name))}</span>`;
@@ -100,7 +100,7 @@ export const says = (by, people) => (!by?.length ? '' : `<ul class="says" aria-l
 export const quote = (v, people) => {
   const person = people[v.p];
   const who = `<span><b>${esc(v.who)}</b> ${esc(v.role)}, ${esc(v.when)}</span>`;
-  return `<figure class="quote"><blockquote data-say>${esc(v.text)}${cite(v.s)}</blockquote><figcaption>${person ? `<a href="#person-${v.p}">${mini(person)}${who}</a>` : who}</figcaption></figure>`;
+  return `<figure class="quote"><blockquote data-say>“${esc(v.text).replace(/( \([^()]*\))?$/, '”$1')}${cite(v.s)}</blockquote><figcaption>${person ? `<a href="#person-${v.p}">${mini(person)}${who}</a>` : who}</figcaption></figure>`;
 };
 
 // One line in a list of events: when, what happened, and one number that sticks.
