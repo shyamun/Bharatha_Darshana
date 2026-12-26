@@ -30,11 +30,11 @@
    "d": "1947 to 1978",
    "p": [
     {
-     "t": "Tripura was a kingdom of hill peoples who speak Kokborok. Then came the partition, and with it Bengali Hindus who had to flee from East Pakistan. Within forty years the hill peoples shrank from half to less than a third. Many had sold their fields for debts. Some want them back, and some want the strangers gone.",
+     "t": "Tripura was a kingdom of hill peoples who speak Kokborok. Then came the partition, and with it Bengali Hindus who had to flee from East Pakistan. In time the hill peoples become a minority of about three in ten. Many have lost their fields. Some want them back, and some want the strangers gone.",
      "s": [
       "w-mandwi",
       "l-dasarathdeb86",
-      "k-tripurainfo25"
+      "w-bengalistripura"
      ]
     }
    ]
@@ -44,7 +44,7 @@
    "d": "January 1978 to 1979",
    "p": [
     {
-     "t": "An alliance under the CPI(M) has won 56 of 60 seats. In no other place do the old hill people and the refugees vote for the same party. {dasarath-deb|Dasarath Deb}, himself a man from the hills, is a minister. The government promises a council of their own for the hills and wants to give back sold land. Bengalis found a league against it, young hill people a secret army.",
+     "t": "An alliance under the CPI(M) has won 56 of 60 seats. Here the peoples of the hills and the refugees vote for the same party. {dasarath-deb|Dasarath Deb}, himself a man from the hills, is a minister. The government promises a council of their own for the hills and wants to give back sold land. Bengalis found a league against it, young hill people a secret army.",
      "s": [
       "l-debbarma",
       "l-dasarathdeb86",
@@ -59,19 +59,20 @@
    "d": "6 June 1980",
    "p": [
     {
-     "t": "At a market near Agartala a quarrel breaks out over pineapples. One man dies. By evening villages are burning in the whole west. There are too few policemen, and the soldiers are far away on the border.",
+     "t": "In an orchard in the village of Lembucherra near Agartala a quarrel breaks out over pineapples. One man dies. Then houses burn in one place after another. By the next day thousands are on the road and look for shelter. The soldiers who have come are only told to show themselves.",
      "s": [
-      "k-tripurainfo25"
+      "k-tripurainfo25",
+      "w-mandwi"
      ]
     }
    ]
   },
   {
    "h": "Mandai",
-   "d": "7 and 8 June 1980",
+   "d": "Night to 8 June 1980",
    "p": [
     {
-     "t": "Armed men from the hills surround the settlers’ village of Mandai at night. People run to the police post; no one is there. When soldiers arrive in the early morning, only one building stands. They count more than 250 dead, others say 350 to 400. An officer says that he had read of a massacre in Vietnam and that it could not have been worse.",
+     "t": "Armed men from the hills surround the settlers of Mandai at night. People run to the police post; no one is there. At three in the morning two men reach an office and ask for help. When the first police arrive, only one building stands. The government counts 255 dead, others say 350 to 400. An officer says that he has heard of My Lai, a massacre in Vietnam, and doubts that it was half as gruesome.",
      "s": [
       "w-mandwi",
       "r-opindia-mandai25"
@@ -84,12 +85,13 @@
    "d": "June 1980 to 1985",
    "p": [
     {
-     "t": "Settlers take revenge, and hill people flee into the forest. In the end more than a thousand are dead in the state, and more than two hundred thousand live in camps. The council for the hills comes all the same, in 1982, and with stronger rights in 1985. The secret war in the forests goes on for twenty-five years.",
+     "t": "Now hill people are attacked as well, and flee. A committee from Delhi later counts 1,300 dead in the state. More than three hundred thousand have lost their homes, four in ten of them from the hills. The council for the hills comes all the same, in 1982, and with stronger rights in 1985. The secret war in the forests goes on for twenty-five years.",
      "s": [
       "w-mandwi",
       "l-debbarma",
       "w-ttaadc",
-      "k-tripurainfo25"
+      "w-bengalistripura",
+      "k-nenow-tripura"
      ]
     }
    ]
@@ -126,7 +128,7 @@
    },
    {
     "d": "8 June 1980",
-    "t": "Soldiers reach Mandai.",
+    "t": "The first police reach Mandai.",
     "s": [
      "w-mandwi"
     ]
@@ -158,10 +160,10 @@
    },
    {
     "k": "Dead in the state",
-    "v": "1,000 to 1,400",
-    "note": "A figure of 10,000 that is sometimes named has no proof",
+    "v": "1,300",
+    "note": "As the committee from Delhi counted. The CPI(M) says 1,400, others thousands",
     "s": [
-     "w-mandwi",
+     "k-nenow-tripura",
      "l-debbarma",
      "k-tripurainfo25"
     ]
@@ -182,7 +184,7 @@
  },
  "speakers": {
   "left": "Dasarath Deb, a founder of the communist movement in the hills, 1986, and the CPI(M) in its words on his death, 1998.",
-  "right": "Dibakar Dutta in OpIndia, 2025, and Rajib Bhattacharjee of the BJP in Tripura, 2025."
+  "right": "Dibakar Dutta in OpIndia, 2025, and Rajib Bhattacharya of the BJP in Tripura, 2025."
  },
  "agree": [
   {
@@ -193,7 +195,7 @@
    ]
   },
   {
-   "t": "Police and army came too late.",
+   "t": "Help came too late.",
    "s": [
     "w-mandwi",
     "r-opindia-mandai25"
@@ -227,15 +229,15 @@
       "w": "2025"
      },
      {
-      "n": "Rajib Bhattacharjee",
+      "n": "Rajib Bhattacharya",
       "w": "2025"
      }
     ],
-    "t": "The men with the guns, says the Right, and one should call them by name. OpIndia writes of “violent tribal mobs” and of victims who were Bengali Hindus and had fled once already. The communists had promised the hills everything for the sake of votes and so raised hopes that turned to hate. The Congress accused a minister of the Left Front at the time. The BJP in Tripura says today that the CPI(M) tried to “sow division between tribal and non-tribal people”.",
+    "t": "The men with the guns, says the Right, and one should call them by name. OpIndia writes of “violent tribal mobs” and of victims who were Bengali Hindus. It names the armed groups of the hills and a party of their young men that had called for protest. In Parliament Bhagwat Jha Azad of the Congress even spoke of a conspiracy of the chief minister. Samar Mukherjee of the CPI(M) called that a slander. The BJP in Tripura says today that the CPI(M) tried to “sow division between tribal and non-tribal people”.",
     "s": [
      "r-opindia-mandai25",
      "r-bhattacharya25",
-     "k-tripurainfo25"
+     "p-ls-1980-06-13"
     ]
    }
   },
@@ -248,17 +250,17 @@
       "w": "1998"
      }
     ],
-    "t": "What it could, says the Left. Tripura is a finger of land with three sides of foreign country. It had few policemen, and the soldiers obeyed Delhi. Its enemies had wanted hill people and Bengalis to fall upon each other until the front broke. The front did not break. In the party both went on sitting at one table, at a time when it was dangerous to be seen with the other. That was its greatest achievement, says this side. In 1983 it was elected again.",
+    "t": "What it could, says the Left. Tripura is a finger of land with three sides of foreign country. It had few policemen, and the soldiers obeyed Delhi. In Parliament Jyotirmoy Bosu asked what the secret services had done about the arms. The enemies of the Front had wanted hill people and Bengalis to fall upon each other until the front broke. The front did not break. In the party both went on sitting at one table, at a time when it was dangerous to be seen with the other. That was its greatest achievement, says this side. In 1983 it was elected again.",
     "s": [
      "l-debbarma",
      "l-dasarathdeb86",
-     "k-tripurainfo25"
+     "p-ls-1980-06-13"
     ]
    },
    "right": {
     "by": [
      {
-      "n": "Rajib Bhattacharjee",
+      "n": "Rajib Bhattacharya",
       "w": "2025"
      },
      {
@@ -266,7 +268,7 @@
       "w": "2025"
      }
     ],
-    "t": "Too little and too late, says the Right. On the morning of 8 June a member of the CPI(M) himself had asked an office for help for Mandai. The police post there stood empty. Rajib Bhattacharjee says that the dead “lay unattended for days” and that the party “did not even express regret after the incident”. A government that had known for months of weapons in the hills cannot call itself surprised, it is said on this side.",
+    "t": "Too little and too late, says the Right. Before dawn on 8 June two men, one of them a leader of the CPI(M), told an office that Mandai was surrounded. The police post there stood empty. Rajib Bhattacharya says that the dead “lay unattended for days” and that the party “did not even express regret after the incident”. A government has to protect its people before it looks for the guilty, this side says.",
     "s": [
      "w-mandwi",
      "r-bhattacharya25",
@@ -283,7 +285,7 @@
       "w": "1986"
      }
     ],
-    "t": "It was overdue, says the Left. The hill peoples had demanded it since the fifties, and the Congress had always refused. After June 1980 many said that one must not reward murder. The Left Front held to it. A people that has lost its land needs at least a place where its language is spoken in office. The council governs two thirds of the area of the state. Schools in Kokborok exist because of it. Dasarath Deb later became chief minister, the first from the hills.",
+    "t": "It was overdue, says the Left. The peasants’ movement of the hills had long asked for special rights. The law for it was passed before the murders, in 1979, and the Left Front held to it afterwards. A people that has lost its land needs at least a place where its language is spoken in office. The council governs two thirds of the area of the state. Dasarath Deb later became chief minister, the first from the hills.",
     "s": [
      "l-dasarathdeb86",
      "w-ttaadc",
@@ -293,11 +295,11 @@
    "right": {
     "by": [
      {
-      "n": "Rajib Bhattacharjee",
+      "n": "Rajib Bhattacharya",
       "w": "2025"
      }
     ],
-    "t": "The Right accepts it, with an effort. The Bengalis whose fields lie inside feel like tenants. In opposition the men of the Jana Sangh warned of a state within the state. Since 2018 the BJP itself has governed Tripura, for a time side by side with a party of the hills that wanted a land of its own. So it knows how hard it is to please both. It speaks of roads and gas and seldom of the word that nobody likes to hear: land.",
+    "t": "The Right accepts it. It says that the CPI(M) used the difference between hill people and Bengalis for itself. Since 2018 the BJP itself has governed Tripura, for a time side by side with a party of the hills that wanted a land of its own. So it knows how hard it is to please both. In the council another party of the hills is in office now. What it asks for is what the hills asked for in 1980: land, language and a say.",
     "s": [
      "r-bhattacharya25",
      "w-ttaadc"
@@ -320,7 +322,7 @@
   ],
   "right": [
    {
-    "who": "Rajib Bhattacharjee",
+    "who": "Rajib Bhattacharya",
     "role": "President of the BJP in Tripura",
     "when": "4 September 2025",
     "text": "The CPI(M) did not even express regret after the incident.",
@@ -333,8 +335,8 @@
  "hard": {
   "left": [
    {
-    "q": "The communists had fought for the land of the hill people since 1948. Why did so many young ones turn to guns against them?",
-    "a": "Because the party had also become the party of the refugees. It could not give back what those who voted for it were living on. Of the sold land little was ever given back. To the old in the hills Dasarath Deb was a king without a crown. To the young he sat in an office in Agartala among Bengalis. The Left has never been quite able to say this aloud.",
+    "q": "The communists had fought at the side of the hill people since 1948. Why did so many young ones turn to guns against them?",
+    "a": "Because the party had also become the party of the refugees. It had promised to give lost land back to the hills. But on much of this land people were living who voted for it as well. Some of the young did not want to wait. Dasarath Deb blamed the Congress and the “separatist forces” of the young men’s party. His paper of 1986 says little about what his own side might have done differently.",
     "s": [
      "l-dasarathdeb86",
      "k-tripurainfo25"
@@ -344,11 +346,11 @@
   "right": [
    {
     "q": "On this side the killed settlers are remembered. And the hill people killed in revenge?",
-    "a": "They hardly appear. OpIndia speaks of mobs from the hills and leaves out who burned the huts in the weeks after. Today the BJP needs votes from both, so its speakers put the blame on the communists and not on a people. That is wiser than it was in 1980. But who mourns only half of the dead has not yet understood how such a night comes about.",
+    "a": "In a few lines. OpIndia mentions attacks on hill people and camps for them, but not who did it or how many died. Of the burned houses one in three belonged to people from the hills. The BJP needs votes from both today, so its speakers blame the communists and not a people. But who mourns only half of the dead has not yet understood how such a night comes about.",
     "s": [
      "r-opindia-mandai25",
      "r-bhattacharya25",
-     "w-mandwi"
+     "w-bengalistripura"
     ]
    }
   ]
@@ -372,11 +374,12 @@
  "disputed": [
   {
    "q": "How many died?",
-   "t": "For Mandai the numbers go from 255 to 400, one army source says more. For the whole state the party of the government says 1,400, a local journalist 10,000. The report to Parliament is hard to find.",
+   "t": "For Mandai the numbers go from 255 to 400, one army source says more. For the whole state the committee from Delhi said 1,300. Local journalists wrote of 10,000 and more, without a list.",
    "s": [
     "w-mandwi",
     "r-opindia-mandai25",
-    "k-tripurainfo25"
+    "k-tripurainfo25",
+    "k-nenow-tripura"
    ]
   }
  ],

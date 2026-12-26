@@ -3,7 +3,7 @@
  "chapter": 6,
  "n": 4,
  "state": "west-bengal",
- "when": "24 January to 18 May 1979",
+ "when": "24 January to 17 May 1979",
  "start": "1979-01-24",
  "place": "Marichjhapi in the Sundarbans",
  "touches": [
@@ -25,11 +25,12 @@
    "d": "Until 1977",
    "p": [
     {
-     "t": "The last refugees from East Pakistan had been poor and mostly Dalit. Bengal had no place for them. They were sent to Dandakaranya, a stony forest far away in central India. {jyoti-basu|Jyoti Basu}, then in opposition, demanded land for them in the Sundarbans. Men of his alliance went to the camps and told them to come home one day.",
+     "t": "The last refugees from East Pakistan had been poor and mostly Dalit. Bengal had no place for them. They were sent to Dandakaranya, a stony forest far away in central India. {jyoti-basu|Jyoti Basu}, then in opposition, demanded land for them in the Sundarbans. A man of his alliance spoke in the camps, and many understood that they should come.",
      "s": [
       "w-marich",
       "r-swa-marich17",
-      "k-print-mandal19"
+      "k-tel-marich19",
+      "k-nbu-marich"
      ]
     }
    ]
@@ -42,8 +43,8 @@
      "t": "Now he governs. More than a hundred thousand people sell what they have and get on trains to Bengal. The government is frightened. It has no land and no money, and it sends them back. Some thousands get through and cross over by boat to Marichjhapi, an island of mud and mangroves. They build huts, a school, a bakery and a dyke.",
      "s": [
       "p-ls-1979-02-23",
-      "w-marich",
-      "r-org-marich26"
+      "k-tel-marich19",
+      "k-nbu-marich"
      ]
     }
    ]
@@ -53,9 +54,12 @@
    "d": "24 January 1979",
    "p": [
     {
-     "t": "The island is a reserve for the tiger, says the government, and the settlement is against the law. Thirty police boats circle it. No rice comes over, no medicine, no drinking water. The people eat grass and drink from bad wells. After two weeks a judge in Calcutta orders that food and doctors be let through.",
+     "t": "The island is a protected forest, says the government, and the settlement is against the law. Thirty police boats circle it. No rice comes over, no medicine, no drinking water. The people eat grass and drink bad water, survivors say. After two weeks a judge in Calcutta orders that food and doctors be let through.",
      "s": [
-      "w-marich"
+      "w-marich",
+      "k-tel-marich19",
+      "k-nbu-marich",
+      "r-swa-marich17"
      ]
     }
    ]
@@ -65,7 +69,7 @@
    "d": "31 January 1979",
    "p": [
     {
-     "t": "Some want to break through for water. There is fighting at a police post, and the police shoot. Two dead, says the government. Twenty-six, says a member of Parliament from Bengal. In Delhi Samar Guha, a socialist, cries that people there are being slaughtered. {jyotirmoy-bosu|Jyotirmoy Bosu} of the CPI(M) calls all of it lies.",
+     "t": "Some want to break through for water. There is fighting at a police post, and the police shoot. Two dead, says the government. Twenty-six, say two members of Parliament from Bengal. In Delhi Samar Guha, a socialist, cries that people there get no drinking water. {jyotirmoy-bosu|Jyotirmoy Bosu} of the CPI(M) calls the blockade a “falsehood”.",
      "s": [
       "p-ls-1979-02-23",
       "w-marich"
@@ -74,13 +78,15 @@
    ]
   },
   {
-   "h": "The huts burn",
-   "d": "14 to 18 May 1979",
+   "h": "An empty island",
+   "d": "May 1979",
    "p": [
     {
-     "t": "In May the police clear the island. The huts burn. The people are put on trains, back to the stony forest. The minister of information, Buddhadeb Bhattacharjee, announces that the island is free. There is no inquiry. For decades hardly anybody writes about it, until a novel by Amitav Ghosh and then the politics of today bring the name back.",
+     "t": "In May the police clear the island. The people are taken to camps on the shore and sent back to the stony forest. In Parliament a report is read out about burned huts, hunger and more dead. Calcutta denies it. On 17 May the minister of information, Buddhadeb Bhattacharjee, announces that the island is free. There is no inquiry. For a long time few people write about it, until a novel by Amitav Ghosh and then the politics of today bring the name back.",
      "s": [
-      "w-marich",
+      "p-ls-1979-05-16",
+      "k-nbu-marich",
+      "k-tel-marich19",
       "k-print-mandal19"
      ]
     }
@@ -113,10 +119,11 @@
     ]
    },
    {
-    "d": "18 May 1979",
-    "t": "The island is empty.",
+    "d": "17 May 1979",
+    "t": "The government declares the island cleared.",
     "s": [
-     "w-marich"
+     "k-nbu-marich",
+     "k-tel-marich19"
     ]
    }
   ],
@@ -140,9 +147,10 @@
    {
     "k": "Dead in all",
     "v": "Unknown",
-    "note": "Claims go from a few dozen to 10,000",
+    "note": "Claims go from two to 10,000",
     "s": [
      "w-marich",
+     "k-tel-marich19",
      "r-org-marich26"
     ]
    }
@@ -158,10 +166,10 @@
  },
  "agree": [
   {
-   "t": "The refugees had been promised a home in Bengal by men of the Left itself.",
+   "t": "Before 1977 Jyoti Basu himself had asked for land in the Sundarbans for the refugees.",
    "s": [
     "r-swa-marich17",
-    "k-print-mandal19"
+    "k-tel-marich19"
    ]
   },
   {
@@ -182,7 +190,7 @@
       "w": "1979"
      }
     ],
-    "t": "Because they had been misled, said the CPI(M). Jyotirmoy Bosu told Parliament that a hundred and twenty thousand people had been lured to Bengal by some who were “creating human miseries for political gains”. The state was full. It had just lived through floods, and five million earlier refugees were still waiting for a roof. If one island was given away, the next hundred thousand would come. Behind it all he saw strangers: the Sundarbans had become “a playground of foreign intelligence agencies”.",
+    "t": "Because they had been misled, said the CPI(M). Jyotirmoy Bosu told Parliament that a hundred and twenty thousand people had been lured to Bengal by some who were “creating human miseries for political gains”. Most of them had seen their mistake and gone back, he said. The government held that the state had no land left to give. If one island was given away, the next hundred thousand would come. Behind it all he saw strangers: the Sundarbans had become “a playground of foreign intelligence agencies”.",
     "s": [
      "p-ls-1979-02-23"
     ]
@@ -214,7 +222,7 @@
       "w": "1979"
      }
     ],
-    "t": "Order was restored, said the party. “The malicious propaganda of economic blockade is nothing but falsehood”, said Bosu. The police had been attacked with spears, and dozens of them were hurt. One man had died. Camps with food stood ready on the shore. Inside the Left Front not everybody believed that, and some said so aloud. But the CPI(M) stayed with its word. To this day it has not opened its files and has said no sentence of regret.",
+    "t": "Order was restored, said the party. “The malicious propaganda of economic blockade is nothing but falsehood”, said Bosu. Refugees had attacked a police camp with arrows, so the report from Calcutta. One man had died by a bullet, said Bosu. For those who went back there were camps with all that they needed. The CPI(M) stayed with its word. We have found no sentence of regret from it since.",
     "s": [
      "p-ls-1979-02-23",
      "w-marich"
@@ -227,7 +235,7 @@
       "w": "2026"
      }
     ],
-    "t": "A massacre, says the Right. The boats circled the island “like sharks”. People died of thirst and of dirty water, and the dead were thrown to the river, survivors say. Organiser quotes an estimate of 10,000. Researchers think that far too high and say why it could grow so large: the government had forbidden every count. A state that has nothing to hide, says this side, lets the reporters over. Here they had to turn back at the shore.",
+    "t": "A massacre, says the Right. The boats circled the island “like sharks”. People died of thirst and of dirty water, and the dead were thrown to the river, survivors say. Organiser quotes an estimate of 10,000. Other accounts give far smaller numbers. The figure could grow so large because nobody was allowed to count. A state that has nothing to hide, says this side, lets the reporters over. Here they were kept away.",
     "s": [
      "r-org-marich26",
      "w-marich"
@@ -243,7 +251,7 @@
       "w": "2007"
      }
     ],
-    "t": "Hardly anyone on the Left, and that speaks against it. The party’s long report on thirty years in office counts every acre and does not say one word about the island. Some Dalit writers, themselves close to the Left, broke the silence. They ask whether shots would have been fired at refugees with old family names and relatives in Calcutta. The party would say that caste is not its language. That is just what they reproach it with.",
+    "t": "Hardly anyone on the Left, and that speaks against it. The party’s long report on thirty years in office counts every acre and does not say one word about the island. Dalit writers and researchers broke the silence. They ask whether shots would have been fired at refugees with old family names and relatives in Calcutta. The party would say that caste is not its language. That is just what they reproach it with.",
     "s": [
      "l-cpim-wb30",
      "k-mallick99",
@@ -294,7 +302,7 @@
   "left": [
    {
     "q": "Basu had demanded these islands for the refugees for years. What had changed?",
-    "a": "The chair on which he sat. In opposition one can promise what others would have to pay. In 1978 he had empty coffers and feared that half of Dandakaranya would follow. All that explains why he said no. It does not explain why drinking water was withheld from children, nor why there was never an inquiry. A party that asks for one after every shot by others owes this answer still.",
+    "a": "The chair on which he sat. In opposition one can promise what others would have to pay. In 1978 he had empty coffers and feared that half of Dandakaranya would follow. All that explains why he said no. It does not explain why a court had to order that drinking water be let through, nor why there was never an inquiry. A party that asks for one after every shot by others owes this answer still.",
     "s": [
      "r-swa-marich17",
      "w-marich",
@@ -305,10 +313,10 @@
   "right": [
    {
     "q": "Organiser speaks of 10,000 dead. Where does the number come from?",
-    "a": "From “some estimates”, it writes, without a name. The survivors who were questioned later speak of ten or more shot, and of dozens dead from hunger and bad water. A number that nobody can prove makes it easy for the other side to deny everything. The truth is bad enough: people asked for a place to live in their own country, and their government starved them out.",
+    "a": "From “some estimates”, it writes, without a name. A report that was read out in Parliament in May 1979 spoke of 12 people shot and 43 dead of hunger. The government doubted even that. A number that nobody can prove makes it easy for the other side to deny everything. The truth is bad enough: people asked for a place to live in their own country, and their government cut them off.",
     "s": [
      "r-org-marich26",
-     "w-marich"
+     "p-ls-1979-05-16"
     ]
    }
   ]
@@ -316,7 +324,7 @@
  "outside": [
   {
    "who": "Samar Guha, socialist of the Janata Party, 23 February 1979",
-   "t": "“It is a question of protesting against brutalities. Drinking water is not allowed.”",
+   "t": "“Drinking water is not allowed. They get only saline water there.”",
    "s": [
     "p-ls-1979-02-23"
    ]
@@ -341,8 +349,8 @@
    "q": "Was it because of the tiger?",
    "t": "The government named the forest reserve. Refugees and later researchers say that the island had been cleared for coconut palms years before.",
    "s": [
-    "w-marich",
-    "k-mallick99"
+    "p-ls-1979-02-23",
+    "k-nbu-marich"
    ]
   }
  ],

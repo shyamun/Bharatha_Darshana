@@ -25,14 +25,15 @@
  "oneLine": "In the hills of Kerala a dam is to be built for light and work. Teachers and poets stand up for a forest in which hardly any human being has ever been.",
  "story": [
   {
-   "h": "No crickets",
+   "h": "No cicadas",
    "d": "Before 1978",
    "p": [
     {
-     "t": "High above Palakkad lies a forest so old that hardly anybody has ever felled in it. In other woods the crickets sing all day. Here they are said to be silent, and hence the English name. A river runs through it and drops down between the rocks. An engineer sees that and thinks of a wall, of lamps in the villages of Malabar and of work for thousands.",
+     "t": "High above Palakkad lies a forest so old that hardly anybody has ever felled in it. In other woods the cicadas sing all day. Here they are said to be silent, and hence the English name. A river runs through it and drops down between the rocks. An engineer sees that and thinks of a wall, of lamps in the villages of Malabar and of work for thousands.",
      "s": [
       "w-silentv",
-      "k-tnm-silent18"
+      "k-tnm-silent18",
+      "w-svpark"
      ]
     }
    ]
@@ -42,7 +43,7 @@
    "d": "1978 to 1979",
    "p": [
     {
-     "t": "Prime Minister {morarji-desai|Morarji Desai} says yes, under conditions. Then a club of village teachers, the people’s science movement of Kerala, does its own sums. The state sells almost half of its electricity to its neighbours. The dam would add only seven percent. For that a forest would drown in which a rare monkey with a mane like a lion lives. They print it in a booklet.",
+     "t": "Prime Minister {morarji-desai|Morarji Desai} says yes, under conditions. Then a club of village teachers, the people’s science movement of Kerala, does its own sums. The state sells forty percent of its electricity to its neighbours. The dam would add only seven percent. For that a forest would drown in which a rare monkey with a mane like a lion lives. They print it in a booklet.",
      "s": [
       "w-silentv",
       "k-tnm-silent18"
@@ -55,7 +56,7 @@
    "d": "1979 to 1980",
    "p": [
     {
-     "t": "In the state all large parties are for the dam, those who govern and those who do not. The poet Sugathakumari writes to other poets. The old writer Vaikom Muhammad Basheer answers on a postcard: “Losing battles also need foot soldiers. Count me in.” Her own poem in praise of a tree opens almost every meeting.",
+     "t": "In the state the government is for the dam, and so is the opposition. The poet Sugathakumari writes to other poets. The old writer Vaikom Muhammad Basheer answers on a postcard: “Losing battles also need foot soldiers. Count me in.” Her own poem in praise of a tree opens most of the meetings.",
      "s": [
       "k-rg-silent",
       "w-silentv"
@@ -64,11 +65,11 @@
    ]
   },
   {
-   "h": "Letters from far away",
-   "d": "1980 to October 1983",
+   "h": "Word from far away",
+   "d": "1978 to October 1983",
    "p": [
     {
-     "t": "From abroad come letters from protectors of animals. {indira-gandhi|Indira Gandhi}, in office again, asks the state to wait, against her own party friends in Kerala. She likes birds and trees and has sent off a committee of learned men. In October 1983 it reports. The dam will not be built.",
+     "t": "A world union for the protection of nature asks that the forest be spared. {indira-gandhi|Indira Gandhi}, in office again, asks the state to wait, against her own party friends in Kerala. She likes birds and trees, and she lets a committee of learned men look into it. In October 1983 she decides. The dam will not be built.",
      "s": [
       "k-tnm-silent18",
       "w-silentv"
@@ -81,7 +82,7 @@
    "d": "15 November 1984",
    "p": [
     {
-     "t": "The valley becomes a national park, two weeks after her death. In 1985 her son opens it. It is the first time in India that a great project is dropped for the sake of a forest. In Kerala the lights still go out in the evening now and then. The engineers have not forgotten: in 2007 another dam is planned not far below.",
+     "t": "The valley becomes a national park, two weeks after her death. In 1985 her son comes to the opening. It is one of the movements in India that have stopped a dam. The engineers have not forgotten. In 2007 the cabinet of the state approves another one, three and a half kilometres below.",
      "s": [
       "w-silentv",
       "k-tnm-silent18"
@@ -108,7 +109,7 @@
     ]
    },
    {
-    "d": "October 1983",
+    "d": "18 October 1983",
     "t": "She gives up the project for good.",
     "s": [
      "k-tnm-silent18"
@@ -150,7 +151,7 @@
  },
  "agree": [
   {
-   "t": "The forest is still there, and today nobody in Kerala would touch it.",
+   "t": "The forest is still there, and it is a national park.",
    "s": [
     "w-silentv",
     "k-tnm-silent18"
@@ -174,7 +175,7 @@
       "w": "1979"
      }
     ],
-    "t": "The Left was split down the middle over this. K. A. Rajan of the CPI told the Lok Sabha that Kerala had fulfilled every condition, “In spite of all these, clearance has not yet been given”. He asked for it at once. Trade unions wanted the jobs, and so did the CPI(M). But in the club of the teachers sat many of its own members. They did not say that nature is holy. They calculated. A party that believes in science, they thought, must also be able to bear its results.",
+    "t": "The Left was split down the middle over this. K. A. Rajan of the CPI told the Lok Sabha that Kerala had fulfilled every condition, “In spite of all these, clearance has not yet been given”. He asked for it at once. Trade unionists wanted the work that the dam would bring. But in the club of the teachers sat many who were close to the CPI(M). They did not say that nature is holy. They calculated. A party that believes in science, they thought, must also be able to bear its results.",
     "s": [
      "p-ls-1979-05-18",
      "k-ias-silent",
@@ -188,7 +189,7 @@
       "w": "2017"
      }
     ],
-    "t": "Forest, says Jaithirth Rao, and it surprises him to praise Indira Gandhi for it. She had had “an Indic, Hindu view of the environment”. Whoever grows up with holy rivers and trees need not first learn from foreign books that not everything belongs to man. At the same time he calls her somebody who “combined idealism and realism”. In 1978, though, it was a very pious Prime Minister, Morarji Desai, who had allowed the dam. Faith alone does not save a tree.",
+    "t": "Forest, says Jaithirth Rao, and praises Indira Gandhi, whom his side seldom praises. The valley stands in his list of the places that she saved. She had had “an Indic, Hindu view of the environment”. Whoever grows up with holy rivers and trees need not first learn from foreign books that not everything belongs to man. At the same time he calls her somebody who “combined idealism and realism”. In 1978, though, it was a very pious Prime Minister, Morarji Desai, who had allowed the dam. Faith alone does not save a tree.",
     "s": [
      "r-swa-rao17",
      "w-silentv"
@@ -204,7 +205,7 @@
       "w": "1979"
      }
     ],
-    "t": "The people of Kerala, says the Left, with booklets and songs. For the first time ordinary citizens calculated a project of the state and found the mistake. The movement took its science to the village under the word “science for social revolution”. Scholars object that the people of the hills themselves hardly took part in it. It was a thing of teachers, scientists and writers. The Left itself later took this criticism to heart, at least in its essays.",
+    "t": "The people of Kerala, says the Left, with booklets and songs. Here ordinary citizens calculated a project of the state and doubted its use. The movement took its science to the village under the word “science for social revolution”. Scholars object that the people of the hills themselves hardly took part in it. It was a thing of teachers, scientists and writers.",
     "s": [
      "k-ias-silent",
      "k-tnm-silent18",
@@ -218,7 +219,7 @@
       "w": "2017"
      }
     ],
-    "t": "One woman in Delhi did, says Rao, who follows a book by Jairam Ramesh of the Congress. She had pushed through the laws for wild animals and for the forests. In this case even her own colleagues in Delhi and Kerala were for the dam. That one person could decide it shows, however, how little law there was. A right that depends on the love for birds of one ruler is not one. This side would rather have clear property and firm rules.",
+    "t": "One woman in Delhi did, says Rao, who follows a book by Jairam Ramesh of the Congress. She had pushed through the laws for wild animals and for the forests “almost single-handedly”. In this case even her own colleagues in Delhi and Kerala were for the dam. A movement can ask. But somebody has to say no to the engineers and to one’s own party, and she did it. Where everything hangs on one person, though, the next one can decide otherwise.",
     "s": [
      "r-swa-rao17",
      "k-tnm-silent18"
@@ -234,7 +235,7 @@
       "w": "1979"
      }
     ],
-    "t": "More than others, says the Left. After Silent Valley no large dam could be built in India any more without somebody asking for the count. But when a commission wanted to protect the whole mountain range in 2011, the CPI(M) in Kerala marched against it at the side of the church and the farmers. In 2018 and 2024 the slopes came down after rain and buried villages. The teachers’ club had always asked for care. It is still close to the party, and still a nuisance to it.",
+    "t": "More than others, says the Left. Since Silent Valley people ask what a dam costs before it is built. But when a commission wanted to protect the whole mountain range in 2011, the CPI(M) in Kerala fought against it, and so did the church. In 2018 and 2024 the slopes came down after rain and buried villages. The teachers’ club had always asked for care. It is still close to the party, and does not always agree with it.",
     "s": [
      "w-silentv",
      "r-swa-elephant20",
@@ -249,7 +250,7 @@
       "w": "2020"
      }
     ],
-    "t": "Not the communists, says the Right. Swarajya reminds them that they “had opposed the recommendations” of the commission of 2011 “bitterly”. In 2007 a government of the Left approved a new dam right beside the park. When an elephant died in 2020, the chief minister spoke of nature. For this side these are crocodile tears. That governments of the BJP elsewhere let forests be cut for mines and roads is mentioned in other articles of the same paper, and mostly with applause.",
+    "t": "Not the communists, says the Right. Swarajya reminds them that they “had opposed the recommendations” of the commission of 2011 “bitterly”. In 2007 a government of the Left approved a new dam right beside the park. When an elephant died in 2020, the chief minister spoke of nature. For this side these are crocodile tears. The paper names the church beside the party. What the BJP itself wanted to do with the report, it does not say there.",
     "s": [
      "r-swa-elephant20",
      "w-silentv"
@@ -284,8 +285,8 @@
  "hard": {
   "left": [
    {
-    "q": "The CPI(M) of Kerala wanted the dam. Today it is proud of the valley. When did it change its mind?",
-    "a": "Quietly, and nobody can name the day. When the park was a success and visitors came, the old speeches disappeared. In 2007 its own chief minister, V. S. Achuthanandan, still let a second dam pass in the cabinet, although he was otherwise a friend of the forests. Many of the teachers of 1979 had been members of the party or close to it. For them it had been a quarrel in the family, and one does not like to speak of that in front of guests.",
+    "q": "The CPI(M) of Kerala wanted the dam. When did it change its mind?",
+    "a": "Quietly, and we have not found the day. In 2007 its own chief minister, V. S. Achuthanandan, still let a second dam pass in the cabinet, although he was otherwise a friend of the forests. Many of the teachers of 1979 had been members of the party or close to it. For them it had been a quarrel in the family, and one does not like to speak of that in front of guests.",
     "s": [
      "w-silentv",
      "k-ias-silent",
@@ -324,7 +325,7 @@
  "disputed": [
   {
    "q": "Is the valley really silent?",
-   "t": "The name is told in several ways. Some say that the crickets are missing, others that it comes from Sairandhri, an old name of the forest.",
+   "t": "The name is told in several ways. Some say that the cicadas are missing, others that it comes from Sairandhri, an old name of the forest.",
    "s": [
     "w-svpark"
    ]

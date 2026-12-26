@@ -30,7 +30,7 @@
    "d": "September 1982",
    "p": [
     {
-     "t": "When {sheikh-abdullah|Sheikh Abdullah} dies, a whole valley walks behind his coffin. He has made his son {farooq-abdullah|Farooq} his heir, a doctor who had lived in England for years. He is young and popular and seldom careful. His brother-in-law G. M. Shah had waited for the office much longer.",
+     "t": "When {sheikh-abdullah|Sheikh Abdullah} dies, a great crowd walks behind his coffin. He has made his son {farooq-abdullah|Farooq} his heir, a doctor who had lived in England for years. He is young and popular and seldom careful. His brother-in-law G. M. Shah had waited for the office much longer.",
      "s": [
       "w-farooq",
       "w-gmshah",
@@ -44,10 +44,11 @@
    "d": "1983",
    "p": [
     {
-     "t": "{indira-gandhi|Indira Gandhi} wants to go into the election of 1983 side by side with him. He refuses. It becomes a bitter fight, in Jammu Hindus against Muslims, in speeches she had better not have made. He wins 46 of 75 seats. Then he does something that no Abdullah has ever done: he invites the leaders of all parties against her to Srinagar, communists and socialists among them.",
+     "t": "{indira-gandhi|Indira Gandhi} wants to go into the election of 1983 side by side with him. He refuses. It becomes a bitter fight. Muslims in the valley fear for their special rights, and many Hindus want them gone. He wins 46 of 75 seats. In the autumn he invites leaders of the parties against her to Srinagar, communists and socialists among them.",
      "s": [
       "n-csm-1983-06-10",
       "w-farooq",
+      "w-ntr",
       "w-jk83"
      ]
     }
@@ -61,6 +62,7 @@
      "t": "The old governor, B. K. Nehru, a cousin of hers, says that a majority must be counted in the house, and refuses to do more. He is moved to Gujarat. In his place comes {jagmohan|Jagmohan}, who had cleared the old city of Delhi in the Emergency.",
      "s": [
       "k-kl-coup18",
+      "w-bknehru",
       "w-jagmohan"
      ]
     }
@@ -89,7 +91,8 @@
      "s": [
       "k-kl-coup18",
       "w-gmshah",
-      "w-farooq"
+      "w-jk87",
+      "r-org-anilgupta24"
      ]
     }
    ]
@@ -176,11 +179,11 @@
  },
  "agree": [
   {
-   "t": "Out of this quarrel grew the rigged election of 1987, and out of that the war. Few in India would still defend it.",
+   "t": "The night of July cost many Kashmiris their faith in elections. The disputed vote of 1987 did the rest.",
    "s": [
-    "k-kl-coup18",
-    "k-quint-farooq23",
-    "r-org-anilgupta24"
+    "w-jk87",
+    "r-org-anilgupta24",
+    "k-kl-coup18"
    ]
   }
  ],
@@ -194,7 +197,7 @@
       "w": "1984"
      }
     ],
-    "t": "No, said Chitta Basu, it was “in flagrant violation of all the norms of” parliament. “The Governor has no right to usurp the rights of the legislature.” Jagmohan had been “planted there only to play to the tune of New Delhi”. If thirteen men change sides overnight and all become ministers in the evening, one need not ask what they were promised. He demanded that this “defectors’ government” be dismissed at once. The CPI, the CPI(M) and the socialists agreed with him.",
+    "t": "No, said Chitta Basu, it was “in flagrant violation of all the norms of” parliament. “The Governor has no right to usurp the rights of the legislature.” Jagmohan had been “planted there only to play to the tune of New Delhi”. If thirteen men change sides overnight and all become ministers in the evening, one need not ask what they were promised. He demanded that this “defectors’ government” be dismissed at once. {somnath-chatterjee|Somnath Chatterjee} of the CPI(M) and the socialist {madhu-dandavate|Madhu Dandavate} backed him in the debate.",
     "s": [
      "p-ls-1984-07-30"
     ]
@@ -223,7 +226,7 @@
       "w": "1984"
      }
     ],
-    "t": "Because he had stood by the opposition, says the Left. He had made himself “a co-partner in the struggle for the restoration of democracy”. In the autumn of 1983 communists, socialists and Rama Rao sat together in his city. The talk of friends of Pakistan came only afterwards. To the Left it was a gift that a son of the Sheikh should seek his friends in Delhi and Calcutta, and no longer only in the mosque. She punished him for it. The blow, said Basu, would “spell disaster to the national unity”.",
+    "t": "Because he had stood by the opposition, says the Left. He had made himself “a co-partner in the struggle for the restoration of democracy”. In the autumn of 1983 communists, socialists and Rama Rao sat together in his city. To the Left it was a gift that a son of the Sheikh should seek his friends in Delhi and Calcutta. She punished him for it. The blow, said Basu, would “spell disaster to the national unity”.",
     "s": [
      "p-ls-1984-07-30",
      "k-kl-coup18"
@@ -236,10 +239,10 @@
       "w": "2024"
      }
     ],
-    "t": "Because he had offended her, says the Right, and because he let everything slide. Anil Gupta writes that he “fell foul with Indira Gandhi due to a display of obscenity” at one of her meetings in Srinagar. In October 1983 the Indian cricketers were booed there, and pictures of Pakistan’s captain were held up. Farooq let it happen, says this side. It sees no saint in him. For it he and his brother-in-law, the Sheikh and the Congress are all of one kind: families who took turns with the valley.",
+    "t": "Because he had offended her, says the Right, and because he let everything slide. Anil Gupta writes that he “fell foul with Indira Gandhi due to a display of obscenity” by some men at one of her meetings. He calls them “allegedly sponsored” by Farooq’s party. In October 1983 the Indian cricketers were booed there, and pictures of Pakistan’s captain were held up. Organiser calls Farooq a “silent spectator” of it. It sees no saint in him. For it he and his brother-in-law, the Sheikh and the Congress are all of one kind: families who took turns with the valley.",
     "s": [
      "r-org-anilgupta24",
-     "k-kl-coup18",
+     "r-org-anantnag26",
      "k-print-cricket83"
     ]
    }
@@ -253,11 +256,10 @@
       "w": "1984"
      }
     ],
-    "t": "Perhaps everything, says the Left. In 1983 Kashmiris had voted and thought that it counted. A year later they learned that a letter from Delhi weighs more. With the election of 1987 even the rest of their faith went. The men who took up rifles in 1989 had been helpers at the polls two years before. The Left draws a lesson from it that it has repeated ever since: keep one’s word about the rights of the state. In 2019 it stood nearly alone with this.",
+    "t": "Perhaps everything, says the Left. In 1983 Kashmiris had voted and thought that it counted. A year later they learned that a letter from Delhi weighs more. With the election of 1987 even the rest of their faith went. After that some of the disappointed took up rifles. The Left draws a lesson from it that it has repeated ever since: keep one’s word about the rights of the state. In 2019 it voted against the end of these rights.",
     "s": [
      "p-ls-1984-07-30",
-     "k-quint-farooq23",
-     "k-kl-coup18"
+     "w-jk87"
     ]
    },
    "right": {
@@ -271,7 +273,7 @@
       "w": "2024"
      }
     ],
-    "t": "Not so much, says the Right. The poison had been in the valley for a long time, brought by preachers and by the neighbour. Under Shah, in 1986, temples and houses of Hindus were attacked around Anantnag. Organiser calls it the “dress rehearsal” for the expulsion of 1990. Whoever governed, Farooq or Shah, looked away. So this side does not mourn one government. It says that the special rights had been the mistake, and that it has corrected it.",
+    "t": "Not so much, says the Right. The poison had been in the valley for a long time, brought by preachers and by the neighbour. Under Shah, in 1986, temples and houses of Hindus were attacked around Anantnag. Organiser calls it the “dress rehearsal” for the expulsion of 1990. It blames the governments of Farooq and of Shah alike. So this side does not mourn one government. It says that the special rights had been the mistake, and that it has corrected it.",
     "s": [
      "r-org-anantnag26",
      "r-org-anilgupta24"
@@ -296,7 +298,7 @@
     "who": "Anil Gupta",
     "role": "Former general, in Organiser",
     "when": "27 September 2024",
-    "text": "He fell foul with Indira Gandhi due to a display of obscenity.",
+    "text": "… he fell foul with Indira Gandhi due to a display of obscenity by some men allegedly sponsored by NC during a Congress rally.",
     "s": [
      "r-org-anilgupta24"
     ]
@@ -317,11 +319,12 @@
   "right": [
    {
     "q": "Jagmohan later became a minister of the BJP. Does the party stand by what he did in 1984?",
-    "a": "It avoids the question. He is honoured there for 1990, when he was governor again and Hindus fled from the valley. For 1984 he had served Indira Gandhi. In his book he says that he only counted heads. He did not call the house together to do it. Vajpayee’s party was against such letters then. It has not said when it changed its mind.",
+    "a": "It avoids the question. He is honoured there for 1990, when he was governor again and Hindus fled from the valley. For 1984 he had served Indira Gandhi. In his letter he wrote that he was “satisfied” that the majority was gone. He did not call the house together to count it. The BJP was against such letters then. We have found no later word of the party on it.",
     "s": [
      "k-kl-coup18",
      "w-jagmohan",
-     "r-org-anantnag26"
+     "k-quint-farooq23",
+     "p-ls-1984-08-21"
     ]
    }
   ]
@@ -351,8 +354,8 @@
  ],
  "disputed": [
   {
-   "q": "Did Farooq want to be rid of the assembly himself?",
-   "t": "The governor writes that he had asked for it. Farooq says that he had asked only for a vote.",
+   "q": "What did Farooq ask for that morning?",
+   "t": "A reporter who was in Srinagar writes that he first begged the governor to rule himself, rather than to take his brother-in-law. In writing he then asked for a vote in the house.",
    "s": [
     "k-kl-coup18"
    ]

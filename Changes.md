@@ -13,7 +13,7 @@
 - **1979: Twenty-three days, and no Parliament.** The end of the Janata government.
 - **1980: A government that works.** The election, the nine dismissed states and the National Security Act.
 - **1980: A lotus on a cricket ground.** The birth of the BJP.
-- **1981: The largest loan in the world.** India and the International Monetary Fund.
+- **1981: The largest loan of the Fund.** India and the International Monetary Fund.
 - **1984: Tanks before the holiest house.** Operation Blue Star.
 - **1984: The wicket gate.** The murder of Indira Gandhi.
 - **1984: Three days without police.** The killing of Sikhs in November 1984.
@@ -30,6 +30,20 @@ After a look at the live pages, in laptop and phone size:
 - The page on the birth of the BJP said that the party has had no Muslim in Parliament since 2022. That was true in July 2022 only. In September one of its men was named to the upper house.
 - The pages on the murder of Indira Gandhi and on November 1984 no longer hint at the guilt of people whom no court has convicted.
 - On the page of Maharashtra the case of A. R. Antulay is told as an accusation, as the Supreme Court cleared him.
+
+After a second reading of eighteen stories against their sources, all eighteen have corrections. These change a fact:
+
+- **Coca-Cola 1977:** Double Seven was made by a state company, and the Reserve Bank had set the deadline for Coca-Cola.
+- **Vajpayee abroad:** No foreign minister had been to China since Nehru in 1954, not since 1962. A link led to the Simla conference of 1945 and now leads to the agreement of 1972.
+- **Forty-fourth amendment:** Leaders of the Congress did not vote for the words “armed rebellion”. They wanted no emergency for unrest inside the country at all. Maharashtra had promised work by law before the Left did.
+- **Mandal Commission:** The West Bengal list of backward groups is told up to 2026, and surveys that came later gave lower figures than the 52 percent.
+- **Fall of the Janata government:** Words that Madhu Limaye did not write are gone from his part.
+- **Election of 1980:** The opposition left the house in March 1980 over prices and not over the nine dismissed states. The CPI(M) could not vote against Morarji Desai, because he resigned before the vote.
+- **Loan of 1981:** The secret paper stood in The Hindu, and the Fund never found out who had given it away.
+- **Karpoori Thakur:** Twelve posts of a hundred went to the most backward castes and eight to the other backward castes.
+- **Mandai 1980:** The violence began in an orchard and not at a market. A committee from Delhi counted 1,300 dead in the state.
+- **Gujarat 1981:** The BJP has governed Gujarat without a break since 1998, not since 1995. The number of dead stands between forty and more than fifty.
+- **Moradabad, Jamshedpur, Marichjhapi, Kashmir 1984:** Claims without a good source are gone, above all about violence, courts and living people.
 
 ## 0.9: Chapter 5 (26 December 2026)
 
