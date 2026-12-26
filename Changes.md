@@ -24,7 +24,7 @@
 - 71 newspaper reports.
 - 4 new people.
 - Facts from May 2014 to May 2019 for all 36 states and union territories, 71 in all, each with a date and a source.
-- Every story and every fact for the states was checked twice against its sources before it went live.
+- Every story was checked twice against its sources before it went live, and so were the facts for the states. The first check changed all 32 stories and 12 of the 71 facts, the second one 16 stories and 10 facts.
 - The chapter runs from 26 May 2014 to 30 May 2019, when Narendra Modi was sworn in for the second time. What came after that belongs to Chapter 12.
 
 ## 0.14: Chapter 10 (26 December 2026)

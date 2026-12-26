@@ -31,7 +31,7 @@
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
 - **296 people**, each with one life story and then how each side sees that person.
-- **4,950 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- **5,000 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
 - The other two chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
