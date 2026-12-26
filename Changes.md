@@ -1,5 +1,27 @@
 # Changes
 
+## 0.9: Chapter 5 (26 December 2026)
+
+**Chapter 5, The Emergency, 1975–1977**
+- The chapter page: the story of the 21 months, six numbers, the headlines of the time, both sides in short, and a table of who stood where on the Emergency, on the great change of the Constitution and on the Janata Party.
+- **1975: A signature before midnight.** From the judgment of Allahabad to the morning of 26 June, told from the report of the Shah Commission and from the debate in Parliament. Both sides speak on four questions, as on every page from the Centre.
+- **1975: The empty column.** The censor, the papers that bent and the few that did not.
+- **1975: Trains on time.** The twenty points, the bonus that was cut, and what order is worth.
+- **1975: The branch goes underground.** The ban on the RSS, its marches, and the letters of Balasaheb Deoras from jail.
+- **1975: A law for one seat.** How Parliament saved the seat of the Prime Minister, and what the judges left of it.
+- **1976: The younger son.** Sanjay Gandhi, the car, the Youth Congress and power without an office.
+- **1976: Four judges and one.** The case of Jabalpur, and H. R. Khanna.
+- **1976: Chains in the courtroom.** George Fernandes and the dynamite of Baroda.
+- **1976: A number for every village.** The campaign of sterilisation, with the figures of the Shah Commission for every state.
+- **1976: Fifty-nine clauses.** The forty-second amendment, up to the words “socialist” and “secular” today.
+- **1977: So let us go to the polls.** The election that ended it.
+- **Eleven stories from the states**, with three questions each: Punjab (the campaign of the Akali Dal), Nagaland (the Shillong Accord), Telangana (two peasants who were hanged), Maharashtra (Durga Bhagwat at Karad), Tamil Nadu (the end of the DMK government), Kerala (the student Rajan), Gujarat (the island that went under), Delhi (Turkman Gate), Karnataka (Snehalata Reddy), Uttar Pradesh (Muzaffarnagar) and Haryana (Uttawar).
+- 28 newspaper reports. Most come from The Press of Christchurch, because no Indian censor could reach its pages. The Far Eastern Economic Review and The Spectator are new as well.
+- 35 new people.
+- Facts from 1975 to 1977 for all 36 states and union territories, 87 in all, each with a date and a source.
+- No page names a person who was hurt in a riot or in a camp.
+- The browser test knows all twelve papers that are quoted now.
+
 ## 0.8: Chapter 4 (25 and 26 December 2026)
 
 **Chapter 4, From Shastri to Indira, 1964–1975**

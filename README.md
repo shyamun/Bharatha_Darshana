@@ -20,12 +20,13 @@
 - **Chapter 2, Making the Union (1947–1950)**: thirteen events at the Centre and ten stories from the states.
 - **Chapter 3, Nehru’s India (1950–1964)**: thirteen events at the Centre and eleven stories from the states.
 - **Chapter 4, From Shastri to Indira (1964–1975)**: sixteen events at the Centre and fifteen stories from the states.
-- **221 newspaper reports of the time**, word for word and with a link to each printed page. They come from 212 issues of four papers: The Bombay Chronicle, The Economic Weekly, The Modern Review and TIME.
+- **Chapter 5, The Emergency (1975–1977)**: eleven events at the Centre and eleven stories from the states.
+- **249 newspaper reports of the time**, word for word and with a link to each printed page. They come from 236 issues of twelve papers, among them The Bombay Chronicle, The Economic Weekly, The Modern Review, TIME and, for the years of the censor, The Press of New Zealand.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **173 people**, each with one life story and then how each side sees that person.
-- **2,050 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
-- The other eight chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
+- **208 people**, each with one life story and then how each side sees that person.
+- **2,400 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- The other seven chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 

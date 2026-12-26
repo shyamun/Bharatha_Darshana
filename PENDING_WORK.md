@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 25 December 2026.
+Last updated: 26 December 2026.
 
 ## 1. What the owner wants
 
@@ -22,7 +22,11 @@ Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten storie
 
 Chapter 3 (1950–1964) is written: thirteen events at the Centre and eleven stories from the states (Madras 1953, Andhra 1955, Madhya Pradesh 1956, Kerala 1959, West Bengal 1959, Bombay 1960, Assam 1960, Jabalpur 1961, Punjab 1961, Goa 1961, Nagaland 1963). It is open since version 0.6.
 
-Every one of these 66 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all of these stories but one (Ayodhya 1949). All 36 states and union territories have facts for each of the three chapters.
+Chapter 4 (1964–1975) is written: sixteen events at the Centre and fifteen stories from the states. It is open since version 0.8.
+
+Chapter 5 (1975–1977) is written: eleven events at the Centre and eleven stories from the states (Punjab, Nagaland, Telangana, Maharashtra, Tamil Nadu, Kerala, Gujarat, Delhi, Karnataka, Uttar Pradesh, Haryana). Version 0.9.
+
+Every one of these 119 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), and inside all stories from the Centre in Chapters 4 and 5. The stories from the states in these two chapters mostly have none yet. All 36 states and union territories have facts for each of the five chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -41,8 +45,6 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 | | Years | Working title |
 |---|---|---|
-| 4 | 1964–1975 | From Shastri to Indira |
-| 5 | 1975–1977 | The Emergency |
 | 6 | 1977–1984 | Janata, Punjab and Blue Star |
 | 7 | 1984–1989 | The Rajiv years |
 | 8 | 1989–1998 | Mandal, Mandir, Market |
@@ -52,6 +54,18 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 | 12 | 2019–2026 | Modi's second and third terms |
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+
+### Chapter 5
+
+All planned stories are written.
+
+Also open:
+
+- Six of the eleven stories from the states have no newspaper report of the time yet: Punjab, Nagaland, Maharashtra, Kerala, Gujarat and Karnataka. Papers Past in New Zealand has many reports from Delhi, but its search asks a visitor to prove that he is human. A person can read it.
+- The full words of Durga Bhagwat at Karad, in Marathi. The page gives only the sense of her speech.
+- More stories from the states, if the owner wants them: Bihar under water in August 1975, the mine of Chasnala, Odisha and Nandini Satpathy, West Bengal in 1977.
+- Pictures for people who have none.
+- A look at every page in a real browser, on a laptop and on a phone, and the nine test parts in `tools/test_app.mjs`.
 
 ### Chapter 4
 
@@ -75,7 +89,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 100 of the 173 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 135 of the 208 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

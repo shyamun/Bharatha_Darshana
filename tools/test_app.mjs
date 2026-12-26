@@ -32,6 +32,14 @@ const PAPERS = {
   ew: { link: /^https:\/\/www\.epw\.in\/journal\//, about: /^The Economic Weekly (\d+ )?\w+ 19\d\d pages? \d+( and \d+)?$/ },
   mr: { link: /^https:\/\/archive\.org\/details\//, about: /^The Modern Review \w+ 19\d\d pages? \d+( and \d+)?$/ },
   tm: { link: /^https:\/\/time\.com\/archive\//, about: /^TIME \d+ \w+ 19\d\d$/ },
+  dawn: { link: /^https:\/\/(www\.)?dawn\.com\/news\//, about: /^Dawn \d+ \w+ 19\d\d$/ },
+  nh: { link: /^https:\/\/archive\.indianliberals\.in\//, about: /^National Herald \d+ \w+ 19\d\d$/ },
+  hindu: { link: /^https:\/\/archive\.indianliberals\.in\//, about: /^The Hindu \d+ \w+ 19\d\d$/ },
+  toi: { link: /^https:\/\/\S+$/, about: /^The Times of India \d+ \w+ 19\d\d$/ },
+  ff: { link: /^https:\/\/archive\.indianliberals\.in\/freedom-first\//, about: /^Freedom First (\d+ )?\w+ 19\d\d page \d+$/ },
+  chp: { link: /^https:\/\/paperspast\.natlib\.govt\.nz\/newspapers\//, about: /^The Press \d+ \w+ 19\d\d page \d+$/ },
+  spec: { link: /^https:\/\/archive\.spectator\.co\.uk\//, about: /^The Spectator \d+ \w+ 19\d\d page \d+$/ },
+  feer: { link: /^https:\/\/frontierweekly\.com\/archive\//, about: /^Far Eastern Economic Review \d+ \w+ 19\d\d$/ },
 };
 const paperOf = (report) => report.s[0].split('-')[1];
 
