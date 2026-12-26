@@ -24,7 +24,7 @@
 - 57 newspaper reports.
 - 7 new people.
 - Facts from May 2019 to June 2024 for all 36 states and union territories, 61 in all, each with a date and a source.
-- Every story was checked twice against its sources before it went live. The first check changed all 32 stories: words given to the wrong speaker, dates, and claims that no source on the page bears out. The second one changed 11 of them once more. Of the 61 facts for the states the check corrected three and gave two more a second source; the doubtful ones were looked up in another place as well.
+- Every story was checked twice against its sources before it went live. The first check changed all 32 stories: words given to the wrong speaker, dates, and claims that no source on the page bears out. The second one changed 11 of them once more. The 61 facts for the states were checked twice as well. The first check corrected three and gave two more a second source. The second one changed 22: some said more than their source does, and a few were wrong, such as the third train at Balasore or the power stations below Nanda Devi.
 - The chapter runs from 30 May 2019 to 9 June 2024, when Narendra Modi was sworn in for the third time. What came after that belongs to Chapter 13.
 
 ## 0.15: Chapter 11 (26 December 2026)

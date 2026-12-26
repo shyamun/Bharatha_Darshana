@@ -67,7 +67,7 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 ### Chapter 12
 
-All planned stories are written. Every story was checked twice against its sources, and every fact for the states once after it was written.
+All planned stories are written. Every story was checked twice against its sources, and so was every fact for the states.
 
 Also open:
 
