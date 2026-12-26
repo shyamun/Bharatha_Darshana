@@ -21,7 +21,7 @@
 - 16 newspaper reports.
 - 11 new people.
 - Facts from December 1984 to 1989 for all 36 states and union territories, 93 in all, each with a date and a source.
-- After the writing every story was read once more against its sources. Sentences without a good source are gone, and where a court has decided a case against a living person, the page tells the last outcome that was found.
+- After the writing every story and every fact about a state was read once more against its sources. Sentences without a good source are gone, and where a court has decided a case against a living person, the page tells the last outcome that was found.
 - The chapter runs from the night of Bhopal, 2 December 1984, to 2 December 1989, when V. P. Singh was sworn in. What his government did belongs to Chapter 8.
 
 ## 0.10: Chapter 6 (26 December 2026)
