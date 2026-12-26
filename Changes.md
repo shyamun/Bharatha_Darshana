@@ -26,6 +26,7 @@
 - Facts from March 1998 to May 2004 for all 36 states and union territories, 88 in all, each with a date and a source.
 - After the writing every story and every fact was read once more against its sources, and then every story a second time. The first reading changed 28 of the 29 stories, the second 20. Sentences without a good source are gone, and where a court has decided a case, the page tells the last outcome that was found.
 - The chapter runs from the vote of confidence of 28 March 1998 to 22 May 2004, when Manmohan Singh was sworn in. What his government did belongs to Chapter 10.
+- After it had gone live, the 88 state facts were checked a second time. Seven were corrected in small points, and so were two stories and the chapter page.
 
 ## 0.12: Chapter 8 (26 December 2026)
 
