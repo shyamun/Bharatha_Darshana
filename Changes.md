@@ -24,6 +24,13 @@
 - No page names a person who was hurt in a riot or a massacre, and pages that tell of killings say so before they begin.
 - The chapter ends in the first days of November 1984. The gas of Bhopal and the election of December 1984 belong to Chapter 7.
 
+After a look at the live pages, in laptop and phone size:
+
+- The story of Amritsar 1978 opens with a Read with care note, and its parts stand in the order of their dates. Three sentences without a good source are gone, and the seats that the CPI(M) shared with the Akali Dal have one.
+- The page on the birth of the BJP said that the party has had no Muslim in Parliament since 2022. That was true in July 2022 only. In September one of its men was named to the upper house.
+- The pages on the murder of Indira Gandhi and on November 1984 no longer hint at the guilt of people whom no court has convicted.
+- On the page of Maharashtra the case of A. R. Antulay is told as an accusation, as the Supreme Court cleared him.
+
 ## 0.9: Chapter 5 (26 December 2026)
 
 **Chapter 5, The Emergency, 1975–1977**
