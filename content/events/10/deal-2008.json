@@ -1,0 +1,457 @@
+{
+ "id": "deal-2008",
+ "chapter": 10,
+ "n": 7,
+ "when": "18 July 2005 to 10 October 2008",
+ "start": "2008-07-22",
+ "place": "New Delhi and Washington",
+ "touches": [
+  "delhi",
+  "west-bengal",
+  "uttar-pradesh",
+  "jammu-and-kashmir"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Money on the table",
+ "oneLine": "The Prime Minister wants a treaty on atoms with America so much that he stakes his government on it. On the day of the vote bundles of banknotes lie in Parliament.",
+ "story": [
+  {
+   "h": "A handshake in Washington",
+   "d": "18 July 2005",
+   "p": [
+    {
+     "t": "Since {#4-pokhran-1974|the first test of 1974} hardly any country sells India uranium or reactors. In July 2005 {manmohan-singh|Manmohan Singh} and President George W. Bush agree to change that. India will open its civil reactors to inspectors and keep the military ones to itself. In return it may buy again. It need not sign the treaty that forbids it the bomb.",
+     "s": [
+      "w-123"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three years of quarrel",
+   "d": "2006 to July 2008",
+   "p": [
+    {
+     "t": "In America a law of 2006 sets conditions. In Delhi the communists, who hold up the government, see in the deal the first step into an alliance. Again and again {prakash-karat|Prakash Karat} draws a line. When the government goes on to the atomic agency in Vienna, four parties write on 8 July 2008: “that time has come”. They withdraw their support.",
+     "s": [
+      "w-123",
+      "l-left-letter08",
+      "l-cpim-betrayal08",
+      "l-cpim-res08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bags in the house",
+   "d": "21 and 22 July 2008",
+   "p": [
+    {
+     "t": "Now {mulayam-singh-yadav|Mulayam Singh Yadav}’s Samajwadi Party, an old opponent, takes the place of the communists. The Lok Sabha debates for two days. In the afternoon three members of the BJP step forward and pile banknotes on the table. With this money, they say, somebody wanted to buy their votes. The Prime Minister cannot read out his reply for the noise. In the evening the government has 275 votes, its opponents have 256.",
+     "s": [
+      "w-trust08",
+      "n-tri-2008-07-23",
+      "p-ls-2008-07-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Out of the party",
+   "d": "23 July 2008",
+   "p": [
+    {
+     "t": "The Speaker, {somnath-chatterjee|Somnath Chatterjee}, had not given up his chair, though his party wanted him to vote against the government. The CPI(M) throws him out the next day, after forty years. As for the money, a court lets off the three members and Amar Singh of the Samajwadi Party in 2013.",
+     "s": [
+      "w-somnath",
+      "w-trust08",
+      "k-bs-cash13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And the reactors?",
+   "d": "2008 to 2026",
+   "p": [
+    {
+     "t": "In September 2008 the countries that sell atomic goods make an exception for India. On 10 October the treaty is signed. India now buys uranium abroad. But of the American power stations none had been built many years later. In December 2025 Parliament softens the law on who pays after an accident, and lets private firms in.",
+     "s": [
+      "w-123",
+      "k-bull-shanti26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2008-07-23"
+   ],
+   "h": "Manmohan govt wins trust vote, N-deal can move on",
+   "t": [
+    "[a day] “marred by unseemly scenes of allegations of bribery and intimidation”"
+   ],
+   "front": 2
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-csm-2008-07-23"
+   ],
+   "h": "Indian government survives no-confidence vote",
+   "t": [
+    "“Showing bags of money like that in parliament was unprecedented”",
+    "“Foreign policy just doesn’t excite Indian voters at all.”"
+   ],
+   "note": {
+    "t": "Both sentences are from Yogendra Yadav, who studies elections.",
+    "s": [
+     "n-csm-2008-07-23"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 July 2005",
+    "t": "Manmohan Singh and George W. Bush announce the deal.",
+    "s": [
+     "w-123"
+    ]
+   },
+   {
+    "d": "8 July 2008",
+    "t": "The communists and their friends withdraw their support.",
+    "s": [
+     "l-left-letter08"
+    ]
+   },
+   {
+    "d": "22 July 2008",
+    "t": "The government wins the vote, 275 to 256.",
+    "s": [
+     "w-trust08"
+    ]
+   },
+   {
+    "d": "6 September 2008",
+    "t": "The sellers of atomic goods make an exception for India.",
+    "s": [
+     "w-123"
+    ]
+   },
+   {
+    "d": "10 October 2008",
+    "t": "The treaty is signed.",
+    "s": [
+     "w-123"
+    ]
+   },
+   {
+    "d": "December 2025",
+    "t": "A new law limits what a builder must pay after an accident.",
+    "s": [
+     "k-bull-shanti26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "For the government",
+    "v": "275",
+    "s": [
+     "w-trust08"
+    ]
+   },
+   {
+    "k": "Against it",
+    "v": "256",
+    "note": "Ten more did not vote",
+    "s": [
+     "w-trust08"
+    ]
+   },
+   {
+    "k": "Share of atomic power in India’s electricity, 2026",
+    "v": "Less than 3 per cent",
+    "s": [
+     "k-bull-shanti26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A partner on a leash",
+  "right": "Right friend, wrong treaty"
+ },
+ "speakers": {
+  "left": "The four Left parties, July 2008, Prakash Karat of the CPI(M), July 2008, the CPI(M), April 2008 and June 2009, and Gurudas Dasgupta of the CPI, July 2008.",
+  "right": "L. K. Advani, 21 July 2008, and resolutions of the BJP, September 2008 and of that year."
+ },
+ "agree": [
+  {
+   "t": "India must not give up its right to decide for itself.",
+   "s": [
+    "l-cpim-res08",
+    "r-advani-trust08",
+    "p-ls-2008-07-22"
+   ]
+  },
+  {
+   "t": "Members of Parliament should not be bought.",
+   "s": [
+    "l-left-appeal09",
+    "r-bjp-blr08"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was wrong with the treaty?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2008"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2008"
+     }
+    ],
+    "t": "It tied India to America, said the Left. For the CPI(M) the agreement was “the cementing factor” of an alliance that reached much further, into war and trade. An American law could tell India what to do. Atomic power itself would cost more than coal and bring little. That a government should sign such a thing against the majority of Parliament was for the Left a “betrayal of a moral commitment to the country”.",
+    "s": [
+     "l-cpim-res08",
+     "l-cpim-betrayal08",
+     "l-left-letter08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2008"
+     },
+     {
+      "n": "Resolution of the BJP",
+      "w": "2008"
+     }
+    ],
+    "t": "It tied India’s hands, said the Right. L. K. Advani was for atomic power and for friendship with America. “We want a strategic partnership with the US on equal terms”, he said. But this treaty meant “severe curbs on our strategic weapons programme”. There would never be a third test at Pokhran. In Bengaluru the BJP drew the line itself: its opposition was “fundamentally different from that of the Left Parties”. In government it would negotiate again.",
+    "s": [
+     "r-advani-trust08",
+     "r-bjp-blr08",
+     "n-oi-2008-07-21"
+    ]
+   }
+  },
+  {
+   "q": "Who broke the alliance?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2008"
+     },
+     {
+      "n": "Gurudas Dasgupta, CPI",
+      "w": "2008"
+     }
+    ],
+    "t": "The Prime Minister, said the Left. For months a committee had looked at the treaty. The government had promised to come back before it went to Vienna, and then it went. The text it even kept secret. “Without the text, the Committee cannot come to any findings”, wrote the four parties. Gurudas Dasgupta told the house that the advice of the Left had been passed over again and again. It had parted from the government without joy.",
+    "s": [
+     "l-left-letter08",
+     "l-cpim-betrayal08",
+     "n-oi-2008-07-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2008"
+     }
+    ],
+    "t": "The Prime Minister, said the Right as well. That was the point of Advani’s speech. Manmohan Singh had himself shaken his own government, had forced the Left out and had treated his supporters “in an untrustworthy manner”. He had turned a treaty between two nations “into a private agreement between two individuals”. The Prime Minister answered both. The Left had wanted him as its “bonded slave”. And Advani had called him the weakest of all Prime Ministers.",
+    "s": [
+     "r-advani-trust08",
+     "p-ls-2008-07-22"
+    ]
+   }
+  },
+  {
+   "q": "Was the vote bought?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2009"
+     }
+    ],
+    "t": "Yes, said the Left. Its appeal of 2009 speaks of money “being used to bribe, intimidate and purchase members of Parliament”. That a government lost sixty votes and won all the same could not be explained in any other way. The party bosses who had moved over it named openly. A committee of Parliament found nothing against them in December 2008. The Left members did not accept that.",
+    "s": [
+     "l-left-appeal09",
+     "w-trust08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2008"
+     },
+     {
+      "n": "Three members of the BJP",
+      "w": "2008"
+     }
+    ],
+    "t": "Yes, said the Right, and it laid the notes on the table. Three of its members said that they had been offered three crore rupees each for staying away. “Brazen attempts were made to purchase Members of Parliament”, declared the party. The other side called it a “drama”. It is also true that members of the BJP itself had not followed their party. It threw out all eight who had not voted as it wished.",
+    "s": [
+     "r-bjp-blr08",
+     "n-tri-2008-07-23",
+     "w-trust08"
+    ]
+   }
+  },
+  {
+   "q": "Was it worth it?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "No, says the Left. A government had been put at risk for power stations that did not come. But it judged itself hard as well. The treaty “was an issue which was difficult to explain to the people”, says its review of the election of 2009. “We could not mobilise people on the nuclear issue”. The Left lost 37 of its 61 seats, and its place at the side of a government in Delhi was gone.",
+    "s": [
+     "l-cpim-review09",
+     "k-bull-shanti26",
+     "l-left-verdict04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2008"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2008"
+     }
+    ],
+    "t": "Not like this, said the Right in 2008. Its manifesto of 2009 even wanted a rule that Parliament must agree to every such treaty. When it came into government in 2014, it did not negotiate again. It built on what Manmohan Singh had signed. In December 2025 it changed the law on accidents, on which American builders had long insisted. Friends of the treaty say today that it was the Right that brought it to an end.",
+    "s": [
+     "r-bjp-mani09",
+     "r-advani-trust08",
+     "n-oi-2008-07-21",
+     "k-bull-shanti26",
+     "w-123"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat, A. B. Bardhan and two others",
+    "role": "Letter of the Left parties",
+    "when": "8 July 2008",
+    "text": "In view of the Prime Minister’s announcement, that time has come.",
+    "s": [
+     "l-left-letter08"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Leader of the opposition, in the Lok Sabha",
+    "when": "21 July 2008",
+    "text": "We want a strategic partnership with the US on equal terms.",
+    "s": [
+     "r-advani-trust08"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left voted on the same side as the BJP. For years it had said that nothing was more important than to keep that party out. What now?",
+    "a": "The Prime Minister put the same question to it: did it want Advani in his chair? The Left answered that the reasons were different, and that it could not support what it held to be wrong. That is consistent. But voters remember pictures, not reasons. Its own Speaker did not go along and paid for it with his membership. In 2009 the people wanted “a stable secular government”, as the CPI(M) itself wrote, and looked for it with the Congress.",
+    "s": [
+     "p-ls-2008-07-22",
+     "l-cpim-review09",
+     "w-somnath"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Under Vajpayee the BJP had begun the talks with America itself. Was it against the treaty, or only against the one who signed it?",
+    "a": "Its opponents said the second. The BJP answered that the content was at stake: no limits for the bomb, no foreign law over India. But a small party on the way to power in 2014 would have had time to change it, and did not. In 2008 the friends of the deal among its own voters shook their heads. Omar Abdullah, whose party had sat in Vajpayee’s government, voted for it.",
+    "s": [
+     "r-advani-trust08",
+     "n-oi-2008-07-21",
+     "p-omar08",
+     "k-bull-shanti26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Omar Abdullah, National Conference, 22 July 2008",
+   "t": "He was a Muslim and he was an Indian, he said, and he saw no difference between the two. The enemies of Muslims were not America and the deal.",
+   "s": [
+    "p-omar08"
+   ]
+  },
+  {
+   "who": "Yogendra Yadav, who studies elections, July 2008",
+   "t": "“I was expecting mudslinging, but this exceeded all previous known limits.”",
+   "s": [
+    "n-csm-2008-07-23"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Where did the money come from?",
+   "t": "The three members said that it came from people around Amar Singh. He denied it. A committee found no proof. A court let him and the three members off in 2013 and left only one middleman to be tried. We have found no judgment about him.",
+   "s": [
+    "w-trust08",
+    "k-bs-cash13"
+   ]
+  },
+  {
+   "q": "May India test again?",
+   "t": "The Prime Minister said that it had only promised to refrain of its own will. Critics said that a test would end the trade, and that this comes to the same.",
+   "s": [
+    "p-ls-2008-07-22",
+    "r-advani-trust08"
+   ]
+  }
+ ],
+ "people": [
+  "manmohan-singh",
+  "prakash-karat",
+  "somnath-chatterjee",
+  "l-k-advani",
+  "mulayam-singh-yadav",
+  "omar-abdullah"
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "id": "telangana-2014",
+ "chapter": 10,
+ "n": 14,
+ "state": "telangana",
+ "when": "29 November 2009 to 2 June 2014",
+ "start": "2014-06-02",
+ "place": "Hyderabad and New Delhi",
+ "touches": [
+  "telangana",
+  "andhra-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Hyderabad",
+   "lon": 78.47,
+   "lat": 17.38
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "The twenty-ninth state",
+ "oneLine": "A man stops eating, and eleven days later Delhi promises him a state. It takes four more years, a can of pepper spray and a black television screen until it exists.",
+ "care": "This page mentions people who took their own lives.",
+ "story": [
+  {
+   "h": "An old wound",
+   "d": "1956 to 2009",
+   "p": [
+    {
+     "t": "Telangana once belonged to the Nizam of Hyderabad. In 1956 it was joined with the Telugu coast, because people speak the same language. Water, jobs and offices go to the coast, many here have felt ever since. {#4-telangana-1969|In 1969} hundreds died in the protest. In 2001 {k-chandrashekar-rao|K. Chandrashekar Rao}, whom everybody calls KCR, founds a party with one single aim.",
+     "s": [
+      "w-telmov",
+      "k-tnm-tel15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eleven days",
+   "d": "29 November to 23 December 2009",
+   "p": [
+    {
+     "t": "KCR begins to fast. Students in Hyderabad take to the streets. Late in the evening of 9 December the minister of the interior, {p-chidambaram|P. Chidambaram}, reads out a statement: the process of forming the state of Telangana will be started. Now the other parts of Andhra Pradesh rise, and members of the house resign by the dozen. Two weeks later Delhi takes a step back: first all must agree.",
+     "s": [
+      "w-telmov",
+      "w-kcr",
+      "k-tnm-tel15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Waiting",
+   "d": "2010 to 2013",
+   "p": [
+    {
+     "t": "A commission under the judge B. N. Srikrishna weighs six ways. It prefers one state with a council for Telangana. For 42 days in the autumn of 2011 officials, teachers and miners in Telangana lay down their work. Many young people take their own lives because they have lost hope. In July 2013 the Congress decides for the new state.",
+     "s": [
+      "w-srikcom",
+      "w-telmov",
+      "k-bs-martyrs14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Pepper and darkness",
+   "d": "13 to 20 February 2014",
+   "p": [
+    {
+     "t": "When the bill is brought in, a member from Andhra sprays pepper in the Lok Sabha. Ambulances drive up. On 18 February the doors are shut, the live broadcast breaks off, and after ninety minutes the bill has passed by shouts of Aye. The Congress and the BJP have voted together. In the Rajya Sabha {manmohan-singh|Manmohan Singh} promises Andhra special help.",
+     "s": [
+      "n-tri-2014-02-14",
+      "n-bs-2014-02-13",
+      "n-tri-2014-02-19",
+      "w-apact14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "2 June 2014",
+   "d": "Hyderabad",
+   "p": [
+    {
+     "t": "At midnight fireworks go up over the city. KCR is sworn in as the first chief minister. For ten years Hyderabad is to be the capital of both states. Andhra Pradesh builds a new one at Amaravati, stops, and builds again. KCR governs until December 2023. Then the Congress wins Telangana for the first time.",
+     "s": [
+      "w-kcr",
+      "w-apact14",
+      "w-telangana-s"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2014-02-14"
+   ],
+   "h": "Fisticuffs & pepper spray: House hits new low",
+   "sub": "Theatre of absurd: Anti & pro-Telangana MPs slug it out as Parliament takes up Bill",
+   "t": [
+    "The chamber was vacated after the House was adjourned by the Speaker.",
+    "Ambulances were used to ferry the injured MPs."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2014-02-19"
+   ],
+   "h": "High drama as LS clears Telangana",
+   "sub": "A 90-min show & a TV ‘blackout’: Bill adopted by voice vote after govt moves 38 amendments",
+   "t": [
+    "The passage triggered both celebrations and protests, with Telangana region MPs flashing victory signs inside the House"
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "9 December 2009",
+    "t": "Chidambaram announces the new state.",
+    "s": [
+     "k-tnm-tel15"
+    ]
+   },
+   {
+    "d": "30 December 2010",
+    "t": "The commission of B. N. Srikrishna hands in its report.",
+    "s": [
+     "w-srikcom"
+    ]
+   },
+   {
+    "d": "18 February 2014",
+    "t": "The Lok Sabha passes the bill.",
+    "s": [
+     "n-tri-2014-02-19"
+    ]
+   },
+   {
+    "d": "20 February 2014",
+    "t": "The Rajya Sabha passes the bill.",
+    "s": [
+     "w-telmov"
+    ]
+   },
+   {
+    "d": "2 June 2014",
+    "t": "Telangana comes into being.",
+    "s": [
+     "w-kcr"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Districts",
+    "v": "9 of 23, with Hyderabad 10",
+    "note": "They went to Telangana",
+    "s": [
+     "n-tri-2014-02-19",
+     "w-srikcom"
+    ]
+   },
+   {
+    "k": "Seats in the Lok Sabha",
+    "v": "17 of 42",
+    "note": "They went to Telangana",
+    "s": [
+     "n-tri-2014-02-19"
+    ]
+   },
+   {
+    "k": "Members suspended on 13 February",
+    "v": "17",
+    "note": "For five days",
+    "s": [
+     "n-bs-2014-02-13"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "One language, one state",
+  "right": "Small states develop faster"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), 2013 and 2014.",
+  "right": "Sushma Swaraj, Venkaiah Naidu and Arun Jaitley of the BJP, February 2014."
+ },
+ "agree": [
+  {
+   "t": "The way in which the bill was passed was not worthy of a parliament.",
+   "s": [
+    "l-cpim-tel14",
+    "n-bs-2014-02-18",
+    "n-bs-2014-02-20"
+   ]
+  },
+  {
+   "t": "The Congress had the coming election in mind.",
+   "s": [
+    "l-cpim-tel13",
+    "n-bs-2014-02-18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should Andhra Pradesh be divided?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "No, said the CPI(M). It “has always stood for the integrity of the states based on the democratic principle of linguistic states”. The communists had fought for one state of all Telugus since the forties. If one state is split, others ask for the same. But the Left was not of one mind: the CPI was for Telangana, and found the decision only “too late”.",
+    "s": [
+     "l-cpim-tel13",
+     "n-bs-2013-07-31",
+     "l-cpim-ap13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Venkaiah Naidu, BJP",
+      "w": "2014"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2014"
+     }
+    ],
+    "t": "Yes, said the BJP. “We are not dividing the country, we are only dividing a state for speedy development”, said Venkaiah Naidu, himself from the coast. In 2000 its government had made {#9-three-states-2000|three small states}, and it was proud of that. Jaitley wanted “a lawful and legally sustainable bill”. Before 2004 the BJP had not kept its promise for Telangana, out of regard for a partner on the coast.",
+    "s": [
+     "n-bs-2014-02-20",
+     "w-telmov"
+    ]
+   }
+  },
+  {
+   "q": "What happened behind the closed doors?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2014"
+     }
+    ],
+    "t": "A wrong against democracy, said the Left. There was no debate, no count of votes, and the people were not even allowed to watch. “All this was done in collusion between the Congress and the BJP.” The dark screen it called “a surreptitious move to prevent the people from seeing the undemocratic spectacle”. Whoever divides a state against the will of its own assembly, it warned, endangers every state.",
+    "s": [
+     "l-cpim-tel14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "2014"
+     }
+    ],
+    "t": "The Congress played foul, said Sushma Swaraj, but the BJP kept its word. “We are criticizing the manner in which the bill was passed, but we are in support of the bill.” The Congress had wanted the bill to fail in the noise and the BJP to be blamed for it. {narendra-modi|Narendra Modi} came back to it in 2022 and spoke of shut doors and dead microphones. In Telangana many took that as an insult.",
+    "s": [
+     "n-bs-2014-02-18",
+     "k-dh-modi22"
+    ]
+   }
+  },
+  {
+   "q": "Who won?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "Those who wanted to win votes, the Left foresaw. The decision “seems to have been impelled by the forthcoming Lok Sabha elections”. It did not help the Congress: it won 2 of 17 seats in Telangana and none at all in the rest of Andhra. The communists, once strong in both parts, have hardly a seat left there. The quarrel over the water of the Krishna goes on.",
+    "s": [
+     "l-cpim-tel13",
+     "w-ge14ap",
+     "w-telangana-s"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "2014"
+     }
+    ],
+    "t": "The people of Telangana, said the BJP. “We are satisfied we fulfilled our promise of Telangana”, said Sushma Swaraj on the evening of the vote. In the Rajya Sabha it wrested further help for the coast from the government. The status of a special state that had been promised there never came, though, and that has been held against the BJP since it came to power.",
+    "s": [
+     "n-bs-2014-02-18",
+     "r-org-telbill14",
+     "w-apact14"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "Statement",
+    "when": "31 July 2013",
+    "text": "It will give a fillip to demands for separate states in other places.",
+    "s": [
+     "l-cpim-tel13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "sushma-swaraj",
+    "who": "Sushma Swaraj",
+    "role": "Leader of the opposition in the Lok Sabha, BJP",
+    "when": "18 February 2014",
+    "text": "We are satisfied we fulfilled our promise of Telangana.",
+    "s": [
+     "n-bs-2014-02-18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In the forties communists had led the farmers of Telangana. Why did they not stand with them now?",
+    "a": "For them the enemy was the landlord, not the brother on the coast. One state of all Telugus had been their own dream. So they stood outside when the greatest movement of the region for sixty years swept the streets. The CPI saw it in time.",
+    "s": [
+     "l-cpim-ap13",
+     "n-bs-2013-07-31",
+     "w-telangana"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the bill was passed so badly, why did the BJP vote for it?",
+    "a": "Because without its votes there would be no Telangana, it said, and because it had promised it. It knew that the coast would not forgive it easily. Later it called the manner a disgrace, but it had been part of it.",
+    "s": [
+     "n-bs-2014-02-18",
+     "n-bs-2014-02-20",
+     "k-dh-modi22"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "D. Raja of the CPI, July 2013",
+   "t": "“All regions of Andhra Pradesh should take this decision in a brotherly manner without any hostility or bitterness.”",
+   "s": [
+    "n-bs-2013-07-31"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was Telangana poor?",
+   "t": "The commission found that the region as a whole stood better than many believed, above all because of Hyderabad, and that the true stepchild was the dry south, Rayalaseema. In Telangana hardly anybody accepted that.",
+   "s": [
+    "w-srikcom"
+   ]
+  }
+ ],
+ "people": [
+  "k-chandrashekar-rao",
+  "p-chidambaram",
+  "manmohan-singh",
+  "sushma-swaraj"
+ ]
+}

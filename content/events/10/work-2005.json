@@ -1,0 +1,465 @@
+{
+ "id": "work-2005",
+ "chapter": 10,
+ "n": 3,
+ "when": "August 2005 to February 2006",
+ "start": "2005-08-23",
+ "place": "New Delhi and the villages",
+ "touches": [
+  "delhi",
+  "andhra-pradesh",
+  "rajasthan",
+  "bihar",
+  "chhattisgarh"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Anantapur",
+   "lon": 77.6,
+   "lat": 14.68
+  }
+ ],
+ "title": "A hundred days",
+ "oneLine": "A new law gives every family in the villages a right to a hundred days of work a year. Nobody has to prove first that he is poor.",
+ "story": [
+  {
+   "h": "A bill comes back changed",
+   "d": "December 2004 to August 2005",
+   "p": [
+    {
+     "t": "In the common programme of 2004 the government has promised a law on work. The first draft counts only those who are officially poor, and it can be switched off. A committee of Parliament under {kalyan-singh|Kalyan Singh} of the BJP wants more, and so do the communists, who hold the government up. Now every family in a village may ask.",
+     "s": [
+      "p-cmp04",
+      "l-pd-nrega05a",
+      "l-pd-nrega05b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Until half past eleven at night",
+   "d": "18 to 24 August 2005",
+   "p": [
+    {
+     "t": "The Lok Sabha debates for days, once until late at night. Seventy members speak. {sonia-gandhi|Sonia Gandhi} says that this is no gift: “We also do not see like some do such programme as a handout, as a dole”. Minister Raghuvansh Prasad Singh, whose department he himself calls that of the poor, defends the bill. The BJP’s amendments are turned down. In the end nobody wants to be against it, and on 24 August the upper house agrees.",
+     "s": [
+      "p-ls-2005-08-18",
+      "p-ls-2005-08-23",
+      "n-bs-2005-08-23",
+      "p-ls-2005-08-msg"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hoe, a card, a wage",
+   "d": "From 2 February 2006",
+   "p": [
+    {
+     "t": "In February 2006 the work begins in 200 of the poorest districts, in April 2008 it reaches all. People dig ponds, build roads and plant trees near their homes. Women earn as much as men, and soon do nearly half of the work. But wages come late, some names on the lists belong to nobody, and hardly any family gets the full hundred days.",
+     "s": [
+      "w-nrega",
+      "n-dawn-2006-03-31",
+      "k-ncaer-nrega15",
+      "k-bs-nregadate06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A monument",
+   "d": "2009 to 2015",
+   "p": [
+    {
+     "t": "In 2009 the government wins its election again, and many put it down to this law. From then on it carries the name of Mahatma Gandhi. After the next change of government {narendra-modi|Narendra Modi} says that he will keep it, as “a living reminder of your mistakes”. In 2015 a study finds: it has lifted many of its workers out of poverty, but in Bihar, where the need is greatest, it reached few.",
+     "s": [
+      "l-cpim-review09",
+      "k-fed-chouhan25",
+      "n-bs-2015-02-27",
+      "k-ncaer-nrega15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Another law",
+   "d": "December 2025 to July 2026",
+   "p": [
+    {
+     "t": "In December 2025 Parliament replaces it. The new law promises 125 days, but no work in sixty days of sowing and harvest, and most states must now pay forty of every hundred rupees. It comes into force on 1 July 2026. Gandhi’s name is gone.",
+     "s": [
+      "k-onm-ramg26",
+      "l-brittas25",
+      "k-fed-chouhan25",
+      "w-nrega"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-bs-2005-08-23"
+   ],
+   "h": "Govt rejects BJP move on jobs Bill",
+   "t": [
+    "“We have been told by the government that these amendments will not be accepted”"
+   ],
+   "note": {
+    "t": "So said V. K. Malhotra, who spoke for the BJP in Parliament.",
+    "s": [
+     "n-bs-2005-08-23"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-dawn-2006-03-31"
+   ],
+   "h": "India’s social security scheme flounders",
+   "t": [
+    "“This is the single most revolutionary social welfare scheme anywhere in the world.”",
+    "“Our feedback is that people are still migrating from the village where the programme was launched”"
+   ],
+   "note": {
+    "t": "Two voices from one report, eight weeks after the start. The second is Professor Mahendra Dev.",
+    "s": [
+     "n-dawn-2006-03-31"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 May 2004",
+    "t": "The common programme promises a law on work.",
+    "s": [
+     "p-cmp04"
+    ]
+   },
+   {
+    "d": "18 August 2005",
+    "t": "The debate in the Lok Sabha begins.",
+    "s": [
+     "p-ls-2005-08-18"
+    ]
+   },
+   {
+    "d": "2 February 2006",
+    "t": "The work begins.",
+    "s": [
+     "w-nrega"
+    ]
+   },
+   {
+    "d": "1 April 2008",
+    "t": "The law holds in all districts.",
+    "s": [
+     "w-nrega"
+    ]
+   },
+   {
+    "d": "December 2025",
+    "t": "Parliament replaces the law.",
+    "s": [
+     "w-nrega",
+     "k-fed-chouhan25"
+    ]
+   },
+   {
+    "d": "1 July 2026",
+    "t": "The new law comes into force.",
+    "s": [
+     "k-onm-ramg26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Days of work that a family could ask for",
+    "v": "100",
+    "note": "In practice about 45",
+    "s": [
+     "w-nrega"
+    ]
+   },
+   {
+    "k": "Share of the work done by women",
+    "v": "47 per cent",
+    "s": [
+     "w-nrega"
+    ]
+   },
+   {
+    "k": "Poor families that took part, Chhattisgarh and Bihar",
+    "v": "Nearly 60 and about 11 of 100",
+    "note": "Study of 2015",
+    "s": [
+     "k-ncaer-nrega15"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A right, not alms",
+  "right": "Ditches for votes"
+ },
+ "speakers": {
+  "left": "Hannan Mollah of the CPI(M), August 2005, Smita Gupta in People’s Democracy, August 2005, the CPI(M), June 2009, and John Brittas of the CPI(M), December 2025.",
+  "right": "Kalyan Singh and other members of the BJP, August 2005, its manifesto of 2009, Narendra Modi, February 2015, Arun Jaitley, February 2016, and Shivraj Singh Chouhan, December 2025."
+ },
+ "agree": [
+  {
+   "t": "Every family in a village that wants to work should be able to get work.",
+   "s": [
+    "p-ls-2005-08-18",
+    "p-ls-2005-08-23"
+   ]
+  },
+  {
+   "t": "The bill as the government first brought it was not good enough.",
+   "s": [
+    "l-pd-nrega05a",
+    "p-ls-2005-08-18",
+    "p-ls-2005-08-23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is work a right?",
+   "left": {
+    "by": [
+     {
+      "n": "Hannan Mollah, CPI(M)",
+      "w": "2005"
+     }
+    ],
+    "t": "Yes, and this is the beginning, said the Left. Hannan Mollah congratulated the government and called the bill the first step towards giving the right to work the force of law. Only a law can be claimed in court, a scheme can be stopped at any time. In its paper the CPI(M) listed what had been won in the last weeks: no test of poverty, no “switch off”, a third of the work for women, and a fixed date for the whole country.",
+    "s": [
+     "p-ls-2005-08-18",
+     "l-pd-nrega05b"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kalyan Singh, BJP",
+      "w": "2005"
+     },
+     {
+      "n": "Harin Pathak, BJP",
+      "w": "2005"
+     }
+    ],
+    "t": "Yes, but a law alone fills no plate, said the Right. Kalyan Singh, who had led the committee, spoke in the house for the first time and complained that the bill had been brought without preparation. Poverty, he said, is the result of unemployment. “Who will be held responsible if this scheme is not properly implemented?”, asked Harin Pathak. Nobody in his party said that the villages needed no work. It doubted that this government could bring it to them.",
+    "s": [
+     "p-ls-2005-08-18",
+     "p-ls-2005-08-23"
+    ]
+   }
+  },
+  {
+   "q": "Who made the law better?",
+   "left": {
+    "by": [
+     {
+      "n": "Smita Gupta, People’s Democracy",
+      "w": "2005"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "The Left, said the Left. Two of the strongest opponents of a real law had sat among the ministers, wrote its paper: P. Chidambaram and Montek Singh Ahluwalia. Against them it had pushed through that all may ask for work. Four years later its review of the election says that many such measures “were taken due to the pressure of the Left”. And yet the thanks of the voters went to the Congress. It won, and the Left lost most of its seats.",
+    "s": [
+     "l-pd-nrega05a",
+     "l-pd-nrega05b",
+     "l-cpim-review09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "V. K. Malhotra, BJP",
+      "w": "2005"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2005"
+     }
+    ],
+    "t": "A committee under a man of the BJP, said the Right. “The Standing Committee unanimously suggested all these amendments”, V. K. Malhotra told the minister. His party wanted all of them, and the government took only some. “Why do you not accept this?”, asked L. K. Advani from his bench. So the opposition asked for more than the government gave. That, too, is why no one could later call it a law of one party alone.",
+    "s": [
+     "p-ls-2005-08-23",
+     "n-bs-2005-08-23",
+     "l-pd-nrega05a"
+    ]
+   }
+  },
+  {
+   "q": "Was the money well spent?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "Where a government wanted it, yes, says the Left. In Chhattisgarh nearly sixty of a hundred poor families took part, in Bihar eleven. So it was not the law that was at fault. Women got the same wage as men, often for the first time. The Left parties wanted to go further in 2009: more than a hundred days, and work in the towns too. Late wages and false names it saw as a reason for more control from below, not for less work.",
+    "s": [
+     "k-ncaer-nrega15",
+     "l-left-appeal09",
+     "w-nrega"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Manifesto of the BJP",
+      "w": "2009"
+     },
+     {
+      "n": "Organiser",
+      "w": "2009"
+     }
+    ],
+    "t": "Badly, said the Right. The manifesto of 2009 calls the programme “a flop”. In Rajasthan, Organiser wrote that summer, workers blocked roads because they got too little and got it late, while officials put the money into their own pockets. An audit of the state later found that of all the works planned only about thirty in a hundred were finished. Under the BJP, said Arun Jaitley in 2016, the scheme got more money and was put in order.",
+    "s": [
+     "r-bjp-mani09",
+     "r-org-nregs09",
+     "w-nrega",
+     "n-bs-2016-02-02"
+    ]
+   }
+  },
+  {
+   "q": "Why was the law replaced in 2025?",
+   "left": {
+    "by": [
+     {
+      "n": "John Brittas, CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "To save money on the poor, says the Left. “Cost-shifting by stealth, not reform”, said John Brittas. So far Delhi had paid the wages. Now the states pay forty of every hundred rupees, and a poor state will offer less work. “When funds run out, rights run out.” That Gandhi’s name went too was for him “only the trailer”. A hundred and twenty-five days on paper are less than a hundred that one can claim.",
+    "s": [
+     "l-brittas25",
+     "k-onm-ramg26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shivraj Singh Chouhan, BJP",
+      "w": "2025"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2015"
+     }
+    ],
+    "t": "Because it had become a trough, says the Right. “This was a corruption scheme”, said Shivraj Singh Chouhan in the Lok Sabha. The new law gives more days, and weekly pay. Gandhi’s name had been added before the election of 2009 “with an eye on elections and vote bank”. In 2015 Narendra Modi had still said that he could not do away with it. He wanted to keep it as proof that after sixty years people had to dig ditches.",
+    "s": [
+     "k-fed-chouhan25",
+     "k-onm-ramg26",
+     "n-bs-2015-02-27",
+     "k-scroll-monument"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Hannan Mollah",
+    "role": "CPI(M), Uluberia, in the Lok Sabha (translated from Hindi)",
+    "when": "18 August 2005",
+    "text": "This bill is the first step towards giving the right to work the recognition of law.",
+    "s": [
+     "p-ls-2005-08-18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, in the Lok Sabha",
+    "when": "27 February 2015",
+    "text": "I cannot do away with the MGNREGA, as it is a living reminder of your mistakes.",
+    "s": [
+     "n-bs-2015-02-27"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If it was the Left that improved the law, why did the voters not thank it?",
+    "a": "Because a voter sees who hands out the card, not who changed a clause. The CPI(M) said so itself after 2009: the measures had softened the anger of the people, and the Congress got the benefit. In the same weeks the Left was fighting over a treaty on atoms that few villagers understood. And in West Bengal people judged it by what it did with their land.",
+    "s": [
+     "l-cpim-review09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Prime Minister mocked the law as a monument to failure, and then spent more on it every year. Why?",
+    "a": "Because it was needed. After two years of poor rain Arun Jaitley himself explained in 2016 that the villages had lost buying power, and that the scheme had got more money than planned. So the monument worked as a net. When the government replaced it in 2025, it did not say that the villages no longer need work. It promised even more days, and let the states share the bill.",
+    "s": [
+     "n-bs-2016-02-02",
+     "n-bs-2015-02-27",
+     "k-onm-ramg26",
+     "l-brittas25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Nitish Kumar, Janata Dal (United), August 2005",
+   "t": "The limits in the bill, he said, fly “in the face of what the common minimum programme sets out to do”.",
+   "s": [
+    "n-bs-2005-08-23"
+   ]
+  },
+  {
+   "who": "Priyanka Gandhi, Congress, 2026",
+   "t": "The new law weakens the hundred days that were assured to the poorest.",
+   "s": [
+    "k-onm-ramg26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much poverty did it end?",
+   "t": "The study of 2015 put at least a quarter of the fall in poverty among its workers down to the scheme. Others point to roads that washed away and to wages for people who do not exist. Both are documented.",
+   "s": [
+    "k-ncaer-nrega15",
+    "w-nrega",
+    "r-org-nregs09"
+   ]
+  }
+ ],
+ "people": [
+  "sonia-gandhi",
+  "kalyan-singh",
+  "narendra-modi",
+  "manmohan-singh",
+  "arun-jaitley",
+  "l-k-advani"
+ ]
+}

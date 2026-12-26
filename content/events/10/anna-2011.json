@@ -1,0 +1,440 @@
+{
+ "id": "anna-2011",
+ "chapter": 10,
+ "n": 13,
+ "when": "5 April to 28 August 2011",
+ "start": "2011-08-16",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Ramlila Maidan",
+   "lon": 77.23,
+   "lat": 28.64
+  },
+  {
+   "n": "Ralegan Siddhi",
+   "lon": 74.42,
+   "lat": 18.92
+  }
+ ],
+ "title": "The man who would not leave prison",
+ "oneLine": "An old soldier from a village stops eating, until Parliament talks about corruption. The government locks him up. Then it asks him to come out, and he will not.",
+ "story": [
+  {
+   "h": "An idea from 1968",
+   "d": "April 2011",
+   "p": [
+    {
+     "t": "For more than forty years there has been a plan for a Lokpal, a guardian to whom people can complain about ministers. It never became law. In April 2011 {anna-hazare|Anna Hazare}, 73, sits down in Delhi and fasts. After {#10-spectrum-2010|the affair of the radio waves} the whole country looks on. After four days the government agrees to write the law together with him.",
+     "s": [
+      "w-anna11",
+      "w-lokpal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A night in Tihar",
+   "d": "16 August 2011",
+   "p": [
+    {
+     "t": "They do not agree. On the morning of 16 August Hazare wants to begin a new fast, and the police fetch him from a flat. More than 1,200 of his followers are held too. In the evening he may go. He refuses and stays in Tihar prison for three days, till he is allowed a big ground for his fast. Outside people wave flags and wear white caps with the words “I am Anna”.",
+     "s": [
+      "w-anna11",
+      "n-tri-2011-08-17",
+      "n-aj-2011-08-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Parliament sits on a Saturday",
+   "d": "27 August 2011",
+   "p": [
+    {
+     "t": "On the Ramlila ground tens of thousands gather each day. {manmohan-singh|Manmohan Singh} writes letters. On the twelfth day of the fast both houses debate for hours and accept Hazare’s three wishes in principle. Next morning two girls of eight, one a Muslim, one a Dalit, hand him a glass of coconut water with honey.",
+     "s": [
+      "w-anna11",
+      "n-tri-2011-08-28",
+      "n-tri-2011-08-29"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What became of it",
+   "d": "2012 to 2026",
+   "p": [
+    {
+     "t": "The law gets stuck in the Rajya Sabha. The helpers fall out. {arvind-kejriwal|Arvind Kejriwal} founds a party in November 2012, the Aam Aadmi Party. Hazare will have nothing to do with parties and stays away. In December 2013 Parliament passes the law on the Lokpal after all. The first one takes office only in March 2019.",
+     "s": [
+      "w-anna11",
+      "w-lokpal",
+      "w-kejriwal",
+      "w-annah"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2011-08-17"
+   ],
+   "h": "Anna wave rattles UPA govt",
+   "t": [
+    "“[...] we are on Anna’s side and Anna is on our side as far [...] as our fight against corruption is concerned”"
+   ],
+   "note": {
+    "t": "The speaker is the minister Kapil Sibal.",
+    "s": [
+     "n-tri-2011-08-17"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2011-08-28"
+   ],
+   "h": "Parliament yields to Anna",
+   "t": [
+    "“We have won the battle but the war remains.”",
+    "“A strong anti-corruption law is an idea whose time has come.”",
+    "“There’s no point making laws which will be struck down later.”"
+   ],
+   "note": {
+    "t": "The speakers are Anna Hazare, Sushma Swaraj and Arun Jaitley, both of the BJP.",
+    "s": [
+     "n-tri-2011-08-28"
+    ]
+   },
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 to 9 April 2011",
+    "t": "First fast.",
+    "s": [
+     "w-anna11"
+    ]
+   },
+   {
+    "d": "16 August 2011",
+    "t": "Hazare is arrested in the morning.",
+    "s": [
+     "n-tri-2011-08-17"
+    ]
+   },
+   {
+    "d": "27 August 2011",
+    "t": "Both houses accept his three points.",
+    "s": [
+     "n-tri-2011-08-28"
+    ]
+   },
+   {
+    "d": "28 August 2011",
+    "t": "He ends his fast.",
+    "s": [
+     "w-anna11"
+    ]
+   },
+   {
+    "d": "26 November 2012",
+    "t": "The Aam Aadmi Party is founded.",
+    "s": [
+     "w-kejriwal"
+    ]
+   },
+   {
+    "d": "December 2013",
+    "t": "Parliament passes the law on the Lokpal.",
+    "s": [
+     "w-lokpal"
+    ]
+   },
+   {
+    "d": "March 2019",
+    "t": "The first Lokpal takes office.",
+    "s": [
+     "w-lokpal"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Days without food in August",
+    "v": "12",
+    "note": "16 to 28 August",
+    "s": [
+     "w-anna11"
+    ]
+   },
+   {
+    "k": "Followers held on 16 August",
+    "v": "More than 1,200",
+    "s": [
+     "w-anna11"
+    ]
+   },
+   {
+    "k": "Years from the first bill to the law",
+    "v": "45",
+    "note": "1968 to 2013",
+    "s": [
+     "w-lokpal"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Corruption has buyers too",
+  "right": "The people against a rotten government"
+ },
+ "speakers": {
+  "left": "The CPI(M), August 2011, and its general secretary Prakash Karat in People’s Democracy, August 2011.",
+  "right": "Organiser, 28 August 2011, Sushma Swaraj and Arun Jaitley of the BJP, 27 August 2011, and Mohan Bhagwat of the RSS, November 2011."
+ },
+ "agree": [
+  {
+   "t": "It was wrong to arrest a man for wanting to fast.",
+   "s": [
+    "l-cpim-anna11",
+    "r-org-anna11"
+   ]
+  },
+  {
+   "t": "The government’s own bill was too weak.",
+   "s": [
+    "l-cpim-anna11",
+    "l-karat-lokpal11",
+    "n-tri-2011-08-28"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who stood behind Anna Hazare?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2011"
+     }
+    ],
+    "t": "The better-off of the cities above all, said the Left. “The main source of support for the Hazare led movement is the urban middle class”, wrote {prakash-karat|Prakash Karat}. Such people like to look down on all politicians and on Parliament, he warned. Television cheered the movement on. All the same the CPI(M) wanted no quarrel with it. The government had to be put under pressure, and at last many were doing that.",
+    "s": [
+     "l-karat-lokpal11",
+     "l-cpim-anna11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2011"
+     },
+     {
+      "p": "mohan-bhagwat",
+      "w": "2011"
+     }
+    ],
+    "t": "The nation, said the Right. “Anna Hazare has united the nation against corruption”, wrote Organiser and spoke of nothing short of a revolution. In November Mohan Bhagwat, the head of the RSS, said about his people: “We were with him. We are with him.” They had not joined as an organisation. Hazare himself said: “I have no relations with the RSS”.",
+    "s": [
+     "r-org-anna11",
+     "r-dh-bhagwat11"
+    ]
+   }
+  },
+  {
+   "q": "Where does corruption come from?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2011"
+     }
+    ],
+    "t": "From the market set free, said the Left. “The neo-liberal regime has led to an exponential rise in corruption”, wrote Karat. Whoever sells off land, coal and radio waves makes bribes worthwhile. The movement talked of the hands that take and was silent about the companies that give, he complained. The great newspapers and channels, which belong to such firms, saw to that.",
+    "s": [
+     "l-karat-lokpal11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2011"
+     },
+     {
+      "p": "sushma-swaraj",
+      "w": "2011"
+     }
+    ],
+    "t": "From the arrogance of those in power, said the Right. Organiser saw a rebellion “against the tyranny of the elected representatives” and had one family in mind that had governed too long. {sushma-swaraj|Sushma Swaraj} spoke of small people: “The common man suffers the most when he is unable to get ration cards and driving licences.” That needed honest leaders and strict laws and no other economic order.",
+    "s": [
+     "r-org-anna11",
+     "n-tri-2011-08-28"
+    ]
+   }
+  },
+  {
+   "q": "May the street tell Parliament what to do?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2011"
+     }
+    ],
+    "t": "It may press, but not dictate, said the Left. The ruling party had called the movement an attack on Parliament. Karat did not agree: governments that hide behind the house while they shield thieves do it more harm. But one group alone should not write the law either. Its own demands included a commission for judges and rules against money in elections.",
+    "s": [
+     "l-karat-lokpal11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2011"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2011"
+     }
+    ],
+    "t": "The people are the master, wrote Organiser: “The people will no longer tolerate the disdain of the political class towards those who elect them.” In the house itself the party spoke more coolly. {arun-jaitley|Arun Jaitley} reminded everybody of the constitution: “There’s no point making laws which will be struck down later.” Not every wish of Hazare’s could become a paragraph.",
+    "s": [
+     "r-org-anna11",
+     "n-tri-2011-08-28"
+    ]
+   }
+  },
+  {
+   "q": "Did it achieve anything?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2011"
+     }
+    ],
+    "t": "A law with small teeth, said the Left later. In 2011 the CPI(M) had asked for “a strong popular movement” so that Parliament would pass something effective. What came in 2013 left the companies in peace. The Lokpal has little to show even after years. For three years its reports were not even laid before Parliament, The Wire found.",
+    "s": [
+     "l-cpim-anna11",
+     "w-lokpal",
+     "k-wire-lokpal"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "BJP",
+      "w": "2014"
+     },
+     {
+      "n": "Organiser",
+      "w": "2011"
+     }
+    ],
+    "t": "It shook the government awake, said the Right, and later drove it out. The BJP voted for the law in 2013 and won the election of 2014 with the promise of clean hands. Yet more than five years went by from the law to the first Lokpal, nearly all of them under its own government. Hazare himself said in 2019 that the party had only used his movement.",
+    "s": [
+     "n-tri-2011-08-28",
+     "w-lokpal",
+     "w-ge14",
+     "w-annah"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "General secretary of the CPI(M), in People’s Democracy",
+    "when": "28 August 2011",
+    "text": "The main source of support for the Hazare led movement is the urban middle class.",
+    "s": [
+     "l-karat-lokpal11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "sushma-swaraj",
+    "who": "Sushma Swaraj",
+    "role": "Leader of the opposition in the Lok Sabha, BJP",
+    "when": "27 August 2011",
+    "text": "A strong anti-corruption law is an idea whose time has come.",
+    "s": [
+     "n-tri-2011-08-28"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left had asked for a Lokpal for decades. Why did the people run to Hazare and not to it?",
+    "a": "Karat gave part of the answer himself: the middle class of the cities mistrusts every party. In that spring the communists had also just lost West Bengal and Kerala. Of their own share in the mistrust he wrote nothing in this essay.",
+    "s": [
+     "l-karat-lokpal11",
+     "w-wb11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP cheered the movement. In 2011 its own chief minister in Karnataka had to go over a mining report. How does that fit?",
+    "a": "Badly, and some in the party said so. B. S. Yeddyurappa resigned at the end of July 2011, two weeks before Hazare’s arrest. The BJP pointed out that it had made its man go. {#10-bellary-2008|That story} has a page of its own; he was acquitted later.",
+    "s": [
+     "w-yeddy"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "P. Chidambaram, home minister, 16 August 2011",
+   "t": "“We are willing to talk to anybody.”",
+   "s": [
+    "n-tri-2011-08-17"
+   ]
+  },
+  {
+   "who": "Anna Hazare, 10 November 2011",
+   "t": "“I have no relations with the RSS. Let them say whatever they want.”",
+   "s": [
+    "r-dh-bhagwat11"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the RSS steer the movement?",
+   "t": "Ministers of the Congress said so, and years later the lawyer Prashant Bhushan, one of Hazare’s helpers, came to think that it had propped it up. The RSS says that its people took part as citizens. A proof of more has not been shown.",
+   "s": [
+    "w-anna11",
+    "r-dh-bhagwat11"
+   ]
+  }
+ ],
+ "people": [
+  "anna-hazare",
+  "arvind-kejriwal",
+  "manmohan-singh",
+  "prakash-karat",
+  "sushma-swaraj",
+  "arun-jaitley"
+ ]
+}

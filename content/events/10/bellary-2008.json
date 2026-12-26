@@ -1,0 +1,395 @@
+{
+ "id": "bellary-2008",
+ "chapter": 10,
+ "n": 10,
+ "state": "karnataka",
+ "when": "30 May 2008 to 31 July 2011",
+ "start": "2011-07-28",
+ "place": "Bellary and Bengaluru, Karnataka",
+ "touches": [
+  "karnataka",
+  "andhra-pradesh",
+  "telangana"
+ ],
+ "pins": [
+  {
+   "n": "Bellary (Ballari)",
+   "lon": 76.92,
+   "lat": 15.14
+  },
+  {
+   "n": "Bengaluru",
+   "lon": 77.59,
+   "lat": 12.97
+  }
+ ],
+ "title": "Red dust",
+ "oneLine": "In Bellary the earth is red with iron, and China pays any price for it. The men who own the mines soon own a government too.",
+ "care": "Several people named here stood or stand before courts. The page says how each case has ended so far.",
+ "story": [
+  {
+   "h": "A mountain disappears",
+   "d": "2000 to 2008",
+   "p": [
+    {
+     "t": "China builds and needs iron. The price of the ore rises fourfold in three years. In the district of Bellary thousands of overloaded trucks roll by day and by night, and red dust settles on fields and lungs. Hills vanish, and even a stone on the border with Andhra Pradesh is moved. Three brothers named Reddy, sons of a policeman, become rich.",
+     "s": [
+      "k-dte-bellary",
+      "w-gjreddy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first in the south",
+   "d": "30 May 2008",
+   "p": [
+    {
+     "t": "For the first time the BJP wins a state in the south. {b-s-yeddyurappa|B. S. Yeddyurappa}, once a clerk in a rice mill, is chief minister. He is three members short of a majority. The Reddy brothers help to find them. Two of them become ministers.",
+     "s": [
+      "w-yeddy",
+      "w-gjreddy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judge counts",
+   "d": "27 July 2011",
+   "p": [
+    {
+     "t": "The Lokayukta, the guardian against corruption in the state, is Santosh Hegde, a former judge of the Supreme Court. For years his people have counted trucks and ships. His report runs over many hundred pages. Ore worth thousands of crores has been taken away unlawfully. He names companies, more than seven hundred officials and politicians, the chief minister too.",
+     "s": [
+      "k-print-loka",
+      "w-yeddy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Out",
+   "d": "31 July 2011",
+   "p": [
+    {
+     "t": "“Why should I go? My party is with me”, says Yeddyurappa. But in Delhi the BJP is just marching against the corruption of the Congress. It makes him go. In September the CBI arrests G. Janardhana Reddy. In October Yeddyurappa sits in jail for 23 days.",
+     "s": [
+      "n-tri-2011-07-29",
+      "w-yeddy",
+      "k-wire-reddy25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the courts said",
+   "d": "2013 to 2026",
+   "p": [
+    {
+     "t": "In 2016 a court acquits Yeddyurappa of taking bribes from a mining company. He becomes chief minister again. In May 2025 a court sentences Janardhana Reddy to seven years. In June the High Court suspends that until it has decided. He sits in the state parliament, for the BJP.",
+     "s": [
+      "k-tnm-bsy16",
+      "w-yeddy",
+      "k-wire-reddy25",
+      "k-scc-reddy25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-csm-2011-07-28"
+   ],
+   "h": "Another top Indian politician quits amid corruption charges",
+   "t": [
+    "“It has been decided there has to be a change in the leadership of the BJP legislature party in Karnataka.”"
+   ],
+   "note": {
+    "t": "The speaker is Ravi Shankar Prasad of the BJP.",
+    "s": [
+     "n-csm-2011-07-28"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2011-07-29"
+   ],
+   "h": "Karnataka Chief Minister Yeddyurappa finally bows to party pressure",
+   "sub": "and resigns over the Lokayukta indictment",
+   "t": [
+    "“Why should I go? My party is with me.” [B. S. Yeddyurappa had still said]"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "30 May 2008",
+    "t": "Yeddyurappa becomes chief minister.",
+    "s": [
+     "w-yeddy"
+    ]
+   },
+   {
+    "d": "27 July 2011",
+    "t": "The Lokayukta hands in his report.",
+    "s": [
+     "k-print-loka"
+    ]
+   },
+   {
+    "d": "31 July 2011",
+    "t": "Yeddyurappa resigns.",
+    "s": [
+     "w-yeddy"
+    ]
+   },
+   {
+    "d": "26 October 2016",
+    "t": "A court acquits him in the mining case.",
+    "s": [
+     "k-tnm-bsy16"
+    ]
+   },
+   {
+    "d": "6 May 2025",
+    "t": "Janardhana Reddy is sentenced to seven years.",
+    "s": [
+     "k-wire-reddy25"
+    ]
+   },
+   {
+    "d": "June 2025",
+    "t": "The High Court suspends the sentence.",
+    "s": [
+     "k-scc-reddy25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Damage to the state",
+    "v": "16,085 crore rupees",
+    "note": "Estimate in the report of 2011",
+    "s": [
+     "k-print-loka"
+    ]
+   },
+   {
+    "k": "Iron ore from the district",
+    "v": "From 1 to 42 million tonnes",
+    "note": "2000 to 2010",
+    "s": [
+     "k-dte-bellary"
+    ]
+   },
+   {
+    "k": "Forest left in Bellary",
+    "v": "77,200 hectares",
+    "note": "Of 138,000 on paper",
+    "s": [
+     "k-dte-bellary"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The mountains belong to all",
+  "right": "The party cleaned its own house"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), July 2010 and July 2011.",
+  "right": "Ravi Shankar Prasad of the BJP, July 2011, and Organiser, August 2011."
+ },
+ "agree": [
+  {
+   "t": "Whoever steals ore must be punished.",
+   "s": [
+    "l-cpim-yeddy11",
+    "r-org-karnataka11"
+   ]
+  },
+  {
+   "t": "Yeddyurappa could not stay.",
+   "s": [
+    "l-cpim-yeddy11",
+    "n-csm-2011-07-28"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the evil?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2010"
+     }
+    ],
+    "t": "That a few may dig for what belongs to all, said the Left. As early as July 2010 it asked that ore no longer be shipped abroad for the time being and that unlawful mines be “nationalized”. When the state government declared that the Reddy brothers had nothing to do with it, the party called that “shocking and unacceptable”. Private mines and politics for sale are to it two sides of one thing.",
+    "s": [
+     "l-cpim-mining10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2011"
+     },
+     {
+      "n": "BJP",
+      "w": "2011"
+     }
+    ],
+    "t": "That some individuals broke the law, said the Right. Mines in private hands are nothing bad, if they pay their dues and dig where they may. Under governments of the Congress and others before 2008 ore had been taken away in the same way, the BJP pointed out. Organiser saw the trouble in groups inside the party that fight one another.",
+    "s": [
+     "r-org-karnataka11",
+     "k-dte-bellary",
+     "k-print-loka"
+    ]
+   }
+  },
+  {
+   "q": "Did the BJP act in time?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2011"
+     }
+    ],
+    "t": "Much too late, said the Left. “The BJP leadership cannot prevaricate in this matter any more”, wrote the Polit Bureau a week before the end. The party “must own up full responsibility for instituting a government in Karnataka which is riddled with the mining mafia”. For three years it had known who paid for its majority.",
+    "s": [
+     "l-cpim-yeddy11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ravi Shankar Prasad, BJP",
+      "w": "2011"
+     },
+     {
+      "n": "Organiser",
+      "w": "2011"
+     }
+    ],
+    "t": "It acted when it mattered, said the Right. A day after the report the party decided that “there has to be a change”. “The party high command was firm”, praised Organiser, and the successor had been chosen by a vote. The Congress, by contrast, had kept its ministers in Delhi for months. In 2013 the BJP lost Karnataka, also because Yeddyurappa had left it for a while.",
+    "s": [
+     "n-csm-2011-07-28",
+     "r-org-karnataka11",
+     "w-yeddy"
+    ]
+   }
+  },
+  {
+   "q": "What did it look like when the courts had spoken?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2011"
+     }
+    ],
+    "t": "The big ones got away, critics on the Left say. In 2011 the party had demanded that “all those named for wrongdoing should be prosecuted under the law”. Fourteen years passed before the first sentence against Janardhana Reddy, and it is suspended. The Supreme Court had stopped the mines in 2011. Later many of them were opened again, under strict limits.",
+    "s": [
+     "l-cpim-yeddy11",
+     "k-wire-reddy25",
+     "k-scc-reddy25",
+     "k-dte-bellary"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "b-s-yeddyurappa",
+      "w": "2016"
+     }
+    ],
+    "t": "It cleared an honest man, said the Right about Yeddyurappa. The judge had found nothing but “suspicion of the prosecution”. After the verdict he said that justice had been done to him. Janardhana Reddy was let back into the BJP in 2024. Until the High Court has decided, says the party, he is not finally convicted.",
+    "s": [
+     "k-tnm-bsy16",
+     "k-scc-reddy25",
+     "w-gjreddy",
+     "k-bs-bsy16"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "The leadership of the party",
+    "when": "22 July 2011",
+    "text": "The BJP leadership cannot prevaricate in this matter any more.",
+    "s": [
+     "l-cpim-yeddy11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ravi Shankar Prasad",
+    "role": "Spokesman of the BJP",
+    "when": "28 July 2011",
+    "text": "It has been decided there has to be a change in the leadership of the BJP legislature party in Karnataka.",
+    "s": [
+     "n-csm-2011-07-28"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left has no weight in Karnataka. Was it easy for it to demand hard steps?",
+    "a": "Easier than for others, certainly. In Bellary its unions had workers in the mines who lost their work when the Supreme Court stopped the digging. The party asked for money for them. It stayed with its demand.",
+    "s": [
+     "l-cpim-mining10",
+     "k-dte-bellary"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP took Janardhana Reddy back in 2024, though charges hung over him. Was that clean?",
+    "a": "It says that a charge is no judgment, and that he brought votes in four districts. A year later came the sentence. The party had once thrown out Yeddyurappa over less, its opponents hold, but in 2011 it was sitting in the opposition in Delhi.",
+    "s": [
+     "w-gjreddy",
+     "k-wire-reddy25",
+     "w-yeddy"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Santosh Hegde, Lokayukta of Karnataka, 2011",
+   "t": "His report put the loss of the state at 16,085 crore rupees and asked for a trial of the chief minister.",
+   "s": [
+    "k-print-loka",
+    "w-yeddy"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much ore was stolen?",
+   "t": "The figures of the Lokayukta rest on ports, scales and forged slips. The mine owners called them guesswork. The Supreme Court thought them serious enough to stop the mines of the whole district.",
+   "s": [
+    "k-print-loka",
+    "k-dte-bellary"
+   ]
+  }
+ ],
+ "people": [
+  "b-s-yeddyurappa"
+ ]
+}

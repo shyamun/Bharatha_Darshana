@@ -1,0 +1,421 @@
+{
+ "id": "food-2013",
+ "chapter": 10,
+ "n": 16,
+ "when": "5 July to 12 September 2013",
+ "start": "2013-08-26",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "chhattisgarh"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Raipur",
+   "lon": 81.63,
+   "lat": 21.25
+  }
+ ],
+ "title": "Five kilos a month",
+ "oneLine": "India’s granaries are full and many of its children are thin. In the last year before the election Parliament turns cheap grain into a right.",
+ "story": [
+  {
+   "h": "A promise of 2009",
+   "d": "2009 to 2013",
+   "p": [
+    {
+     "t": "Cheap grain from the state has been there for decades, but only for those whom an official puts on a list. After her victory in 2009 {sonia-gandhi|Sonia Gandhi} wants to make a right of it. Ministers and economists quarrel for four years about how much that may cost. In July 2013 the government is tired of waiting and puts the law in force by an order.",
+     "s": [
+      "w-nfsa",
+      "l-cpim-food13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rice at one rupee",
+   "d": "Chhattisgarh, since 2007",
+   "p": [
+    {
+     "t": "Some states are already ahead. In Chhattisgarh {raman-singh|Raman Singh} of the BJP governs. Nine of ten families there may buy 35 kilos of rice a month, for one or two rupees a kilo. In December 2012 he had that made law.",
+     "s": [
+      "k-bs-chhattisgarh13",
+      "w-ramansingh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A long Monday",
+   "d": "26 August 2013",
+   "p": [
+    {
+     "t": "The Lok Sabha debates for the whole day. Sonia Gandhi speaks, which she seldom does. In the evening she feels unwell and is taken to hospital. Then the house says yes by voice, with the BJP and without counting. On 2 September the Rajya Sabha follows.",
+     "s": [
+      "n-tri-2013-08-27",
+      "k-bs-foodround13",
+      "n-tri-2013-09-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What it says",
+   "d": "From September 2013",
+   "p": [
+    {
+     "t": "Two of three Indians now have a right to five kilos of grain a month: rice for three rupees, wheat for two, millet for one. The poorest families get 35 kilos. School meals and money for mothers are part of the law.",
+     "s": [
+      "w-nfsa"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Free of charge",
+   "d": "2020 to 2028",
+   "p": [
+    {
+     "t": "The Congress loses the election of 2014 all the same. The law stays. {narendra-modi|Narendra Modi}’s government gives extra grain in the time of the virus and later all of it for nothing. In 2023 it decides to do so for five more years, for 81 crore people.",
+     "s": [
+      "w-nfsa",
+      "p-pmo-ration23",
+      "w-ge14"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-bs-2013-08-26"
+   ],
+   "h": "Food security or UPA’s vote security, asks BJP",
+   "t": [
+    "“This is not a food security but a vote security bill,”",
+    "“Why did you not bring it before?”"
+   ],
+   "note": {
+    "t": "The speaker is Murli Manohar Joshi of the BJP.",
+    "s": [
+     "n-bs-2013-08-26"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2013-08-27"
+   ],
+   "h": "Food Security Bill clears LS hurdle",
+   "sub": "House adopts UPA’s ‘game-changer’ by voice vote after day-long debate",
+   "t": [
+    "“This legislation is only a beginning.”",
+    "“We support this half-baked Bill and will amend it further when we come to power.”"
+   ],
+   "note": {
+    "t": "The first speaker is Sonia Gandhi, the second Sushma Swaraj of the BJP. LS is the Lok Sabha.",
+    "s": [
+     "n-tri-2013-08-27"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 July 2013",
+    "t": "The government puts the law in force by an order.",
+    "s": [
+     "w-nfsa"
+    ]
+   },
+   {
+    "d": "26 August 2013",
+    "t": "The Lok Sabha says yes.",
+    "s": [
+     "w-nfsa"
+    ]
+   },
+   {
+    "d": "2 September 2013",
+    "t": "The Rajya Sabha says yes.",
+    "s": [
+     "n-tri-2013-09-03"
+    ]
+   },
+   {
+    "d": "12 September 2013",
+    "t": "The law is signed.",
+    "s": [
+     "w-nfsa"
+    ]
+   },
+   {
+    "d": "1 January 2024",
+    "t": "Free grain for five more years begins.",
+    "s": [
+     "p-pmo-ration23"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Grain per head and month",
+    "v": "5 kilos",
+    "note": "35 for each of the poorest families",
+    "s": [
+     "w-nfsa"
+    ]
+   },
+   {
+    "k": "Share of the villagers covered",
+    "v": "75 per cent",
+    "note": "In the towns 50 per cent",
+    "s": [
+     "w-nfsa"
+    ]
+   },
+   {
+    "k": "People who got free grain",
+    "v": "81 crore",
+    "note": "2023",
+    "s": [
+     "p-pmo-ration23"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Food for all, not for a list",
+  "right": "They copied our states and called it a gift"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), July 2013, Sitaram Yechury, September 2013, and the manifesto of the CPI(M), 2014.",
+  "right": "Murli Manohar Joshi and Sushma Swaraj, August 2013, and Arun Jaitley of the BJP, September 2013."
+ },
+ "agree": [
+  {
+   "t": "Nobody in India should go to bed hungry.",
+   "s": [
+    "n-tri-2013-08-27",
+    "l-cpim-food13"
+   ]
+  },
+  {
+   "t": "An order four weeks before Parliament met was the wrong way.",
+   "s": [
+    "l-cpim-food13",
+    "n-bs-2013-08-26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is the law enough?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2013"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2013"
+     }
+    ],
+    "t": "No, said the Left. It wanted no list at all. The order did not provide for “a Universal Public Distribution System”, it found. {sitaram-yechury|Sitaram Yechury} said in the Rajya Sabha: “If the government is sincere... it should extend the programme to the entire population.” And five kilos were too few. Its manifesto asked for 35 kilos for each family, at no more than two rupees a kilo.",
+    "s": [
+     "l-cpim-food13",
+     "n-tri-2013-09-03",
+     "l-cpim-mani14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2013"
+     },
+     {
+      "p": "sushma-swaraj",
+      "w": "2013"
+     }
+    ],
+    "t": "No, said the Right, its own states do more. “It is inferior to what the state governments are already offering”, noted {arun-jaitley|Arun Jaitley}, and it “merely repackages the existing schemes”. He was thinking of states like Chhattisgarh. {sushma-swaraj|Sushma Swaraj} spoke of a half-baked bill that her party would amend once it governed. The votes of the BJP it got all the same.",
+    "s": [
+     "n-tri-2013-09-03",
+     "n-tri-2013-08-27",
+     "k-bs-chhattisgarh13"
+    ]
+   }
+  },
+  {
+   "q": "Why only now?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "Because the election was near, said the Left. For nearly four years the government had not managed to bring “a proper legislation” before the house. Then it acted by an order, as if Parliament were in the way. That “shows contempt for parliament and is anti-democratic”. The communists had asked for cheap grain for all since the common programme of 2004.",
+    "s": [
+     "l-cpim-food13",
+     "w-cmp04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "murli-manohar-joshi",
+      "w": "2013"
+     }
+    ],
+    "t": "Because the election was near, said the Right. “This is not a food security but a vote security bill”, mocked {murli-manohar-joshi|Murli Manohar Joshi}. “Why did you not bring it before?” The government fiddled with the figures of poverty to look like the only friend of the poor. Out in the country, meanwhile, farmers were giving up.",
+    "s": [
+     "n-bs-2013-08-26"
+    ]
+   }
+  },
+  {
+   "q": "Can India pay for it?",
+   "left": {
+    "by": [
+     {
+      "n": "Manifesto of the CPI(M)",
+      "w": "2014"
+     }
+    ],
+    "t": "Yes, said the Left. Whoever forgoes far greater sums in taxes from companies and the rich should not talk about the price of rice. The grain lies in the stores of the state anyhow, and some of it rots. That experts of the finance ministry warned of the cost showed only for whom they did their sums.",
+    "s": [
+     "l-cpim-mani14",
+     "w-nfsa"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "murli-manohar-joshi",
+      "w": "2013"
+     }
+    ],
+    "t": "Only if the farmers are not forgotten, said the Right. “Farmers are not getting their due”, Joshi reminded the house. A state that buys cheap in order to give away cheap takes it out of their pockets. Economists close to the free market warned of debts and rising prices. The party did not take up their call to drop the law. It did not want to look like the enemy of the hungry.",
+    "s": [
+     "n-bs-2013-08-26",
+     "w-nfsa",
+     "n-tri-2013-08-27"
+    ]
+   }
+  },
+  {
+   "q": "What has become of it?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "The free grain is what the poor had fought for, said the Left, but the lists are old and it is not enough. In its manifesto of 2024 the CPI(M) again asked for a ration for all: ten kilos a head, “5kgs free of cost and 5kgs at subsidised rates”. With it should go work and fair prices for the farmers. A government that must feed 80 crore people for nothing, it argued, should not boast of growth.",
+    "s": [
+     "l-cpim-mani24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2023"
+     }
+    ],
+    "t": "A right on paper that only its own government filled with life, says the Right. The cabinet called the free grain “a historic decision”. It is one of the biggest social schemes in the world, for more than 80 crore people, at 11.8 lakh crore rupees over five years. With one card a worker from Bihar can fetch his share in Mumbai too.",
+    "s": [
+     "p-pmo-ration23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "sitaram-yechury",
+    "who": "Sitaram Yechury",
+    "role": "CPI(M), in the Rajya Sabha",
+    "when": "2 September 2013",
+    "text": "If the government is sincere... it should extend the programme to the entire population.",
+    "s": [
+     "n-tri-2013-09-03"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "murli-manohar-joshi",
+    "who": "Murli Manohar Joshi",
+    "role": "BJP, in the Lok Sabha",
+    "when": "26 August 2013",
+    "text": "This is not a food security but a vote security bill.",
+    "s": [
+     "n-bs-2013-08-26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In West Bengal the Left had governed until 2011. Did everybody there have a full plate?",
+    "a": "No. In the autumn of 2007 villagers in several districts attacked dealers who had sold good grain on the side. Three people were shot dead. The state suspended 113 dealers. The model state for ration shops was at that time Chhattisgarh, governed by the BJP.",
+    "s": [
+     "w-ration07",
+     "k-bs-chhattisgarh13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "In 2013 the BJP called it a bill for votes. Is free grain with the Prime Minister’s picture on the bag anything else?",
+    "a": "Its opponents say so. The government answers that nobody has to vote for the grain, and that it goes to all who are on the lists, whoever they vote for. The time limit it chose, five years from January 2024, runs until just before the next election.",
+    "s": [
+     "p-pmo-ration23",
+     "w-nfsa"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Sonia Gandhi, president of the Congress, 26 August 2013",
+   "t": "“As we move forward, we will be open to constructive suggestions; we will learn from experience.”",
+   "s": [
+    "n-tri-2013-08-27"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Has hunger grown less?",
+   "t": "The grain arrives better than before, most studies say. But many children are still too short or too thin for their age. Rice and wheat alone do not change that, and about the exact figures scholars and the government quarrel.",
+   "s": [
+    "w-nfsa"
+   ]
+  }
+ ],
+ "people": [
+  "sonia-gandhi",
+  "raman-singh",
+  "narendra-modi",
+  "sitaram-yechury",
+  "arun-jaitley",
+  "sushma-swaraj",
+  "murli-manohar-joshi"
+ ]
+}

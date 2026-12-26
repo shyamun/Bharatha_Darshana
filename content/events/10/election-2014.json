@@ -1,0 +1,450 @@
+{
+ "id": "election-2014",
+ "chapter": 10,
+ "n": 17,
+ "when": "7 April to 26 May 2014",
+ "start": "2014-05-16",
+ "place": "All India",
+ "touches": [
+  "uttar-pradesh",
+  "gujarat",
+  "delhi",
+  "bihar",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Varanasi",
+   "lon": 83.0,
+   "lat": 25.32
+  },
+  {
+   "n": "Vadodara",
+   "lon": 73.18,
+   "lat": 22.31
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Good days are coming",
+ "oneLine": "A man who had sold tea as a boy asks for the whole country. For the first time in thirty years one party gets a majority alone.",
+ "story": [
+  {
+   "h": "A friend stays at home",
+   "d": "13 September 2013",
+   "p": [
+    {
+     "t": "The BJP names {narendra-modi|Narendra Modi}, chief minister of Gujarat for almost twelve years, as its candidate. {l-k-advani|L. K. Advani}, who had once protected him, does not come to the meeting and writes an angry letter. The party president, {rajnath-singh|Rajnath Singh}, sticks to it. The young want Modi, and so does the RSS.",
+     "s": [
+      "n-tri-2013-09-14",
+      "k-bs-rss14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The old man goes",
+   "d": "3 January 2014",
+   "p": [
+    {
+     "t": "{manmohan-singh|Manmohan Singh} announces that he will not stand again. Growth has slowed, prices have risen, and since {#10-spectrum-2010|the reports of the auditors} hardly anybody believes the government any more. History, he thinks, will be kinder to him than the newspapers. About Modi he speaks more sharply than ever before.",
+     "s": [
+      "n-bs-2014-01-03",
+      "k-bs-spake14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine times to the polls",
+   "d": "7 April to 12 May 2014",
+   "p": [
+    {
+     "t": "834 million people may vote. Modi travels from meeting to meeting, 185 are planned for the last weeks alone. At tea stalls all over the country people can talk to him over satellite. He speaks of jobs, prices, corruption and fast trains. The Congress sends {rahul-gandhi|Rahul Gandhi}, 43. In Varanasi {arvind-kejriwal|Arvind Kejriwal} stands against Modi himself.",
+     "s": [
+      "w-ge14",
+      "w-campaign14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "282",
+   "d": "16 May 2014",
+   "p": [
+    {
+     "t": "By noon it is clear. The BJP has 282 seats of 543 and needs nobody else. The Congress falls to 44, too few even for the title of leader of the opposition. The communists of the CPI(M) keep nine. “Good days are coming”, Modi calls out to the crowd.",
+     "s": [
+      "w-ge14",
+      "n-tri-2014-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An evening in May",
+   "d": "26 May 2014",
+   "p": [
+    {
+     "t": "In the forecourt of the President’s palace Modi takes the oath, before three thousand guests. Among them sit Nawaz Sharif, the Prime Minister of Pakistan, and in the front row the man he follows.",
+     "s": [
+      "n-tri-2014-05-27"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tri-2013-09-14"
+   ],
+   "h": "BJP crowns Modi as PM candidate for 2014",
+   "t": [
+    "[Advani was] “anguished” [... and thought it] “better” [not to come to the meeting; Modi sought his] “blessings”"
+   ]
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-bs-2014-01-03"
+   ],
+   "h": "PM to bow out after polls; attacks Modi",
+   "t": [
+    "“I sincerely believe that it will be disastrous for the country to have Narendra Modi as prime minister.”"
+   ],
+   "note": {
+    "t": "The words are those of Manmohan Singh.",
+    "s": [
+     "n-bs-2014-01-03"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2014-05-17"
+   ],
+   "h": "TsuNaMo gives BJP decisive mandate to govern",
+   "t": [
+    "“Good days are coming”",
+    "“My responsibility is to take everyone along in running the nation.”",
+    "“In a democracy, there are no enemies, only competitors.”"
+   ],
+   "note": {
+    "t": "All three sentences are by Narendra Modi. The headline plays on his name.",
+    "s": [
+     "n-tri-2014-05-17"
+    ]
+   },
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "13 September 2013",
+    "t": "The BJP names Modi its candidate.",
+    "s": [
+     "n-tri-2013-09-14"
+    ]
+   },
+   {
+    "d": "3 January 2014",
+    "t": "Manmohan Singh says that he will go.",
+    "s": [
+     "n-bs-2014-01-03"
+    ]
+   },
+   {
+    "d": "7 April 2014",
+    "t": "First day of voting.",
+    "s": [
+     "w-ge14"
+    ]
+   },
+   {
+    "d": "16 May 2014",
+    "t": "The votes are counted.",
+    "s": [
+     "w-ge14"
+    ]
+   },
+   {
+    "d": "26 May 2014",
+    "t": "Narendra Modi becomes Prime Minister.",
+    "s": [
+     "n-tri-2014-05-27"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "BJP",
+    "v": "282 seats",
+    "note": "31 per cent of the votes",
+    "s": [
+     "w-ge14"
+    ]
+   },
+   {
+    "k": "Congress",
+    "v": "44 seats",
+    "note": "19.3 per cent",
+    "s": [
+     "w-ge14"
+    ]
+   },
+   {
+    "k": "CPI(M)",
+    "v": "9 seats",
+    "note": "3.2 per cent, its lowest share ever",
+    "s": [
+     "w-ge14",
+     "l-cpim-review14"
+    ]
+   },
+   {
+    "k": "Turnout",
+    "v": "66.4 per cent",
+    "note": "The highest until then",
+    "s": [
+     "w-ge14"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Money, anger and a fear of the neighbour",
+  "right": "At last a government that can act"
+ },
+ "speakers": {
+  "left": "The review of the election by the CPI(M), June 2014, its manifesto of 2014, and Prakash Karat, May 2014.",
+  "right": "Narendra Modi and Amit Shah, 16 May 2014, the manifesto of the BJP, April 2014, and Organiser, 19 May 2014."
+ },
+ "agree": [
+  {
+   "t": "The voters were tired of the government of the Congress.",
+   "s": [
+    "l-cpim-review14",
+    "r-org-mandate14"
+   ]
+  },
+  {
+   "t": "After thirty years one party could again govern without partners.",
+   "s": [
+    "l-cpim-review14",
+    "r-org-mandate14"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the BJP win?",
+   "left": {
+    "by": [
+     {
+      "n": "Review of the CPI(M)",
+      "w": "2014"
+     }
+    ],
+    "t": "Out of anger with the Congress, said the Left. “There was an anti-Congress wave in this election”, the CPI(M) admits, and the BJP had made use of it. It speaks of an advertising campaign that cost thousands of crores and was backed by the media of the great companies. But it does not make it too easy for itself: the BJP had won “not on the basis of the Hindutva agenda and the communal appeal alone”.",
+    "s": [
+     "l-cpim-review14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2014"
+     },
+     {
+      "p": "amit-shah",
+      "w": "2014"
+     }
+    ],
+    "t": "Because people want a goal, said the Right. “Indian masses have voted for a mission”, wrote Organiser. “Leadership, governance and security remained the sole agenda of this election.” {amit-shah|Amit Shah}, who had led the campaign in Uttar Pradesh, called it the victory of the people of India. There the BJP and its ally had taken 73 of 80 seats, across castes, as they saw it.",
+    "s": [
+     "r-org-mandate14",
+     "n-tri-2014-05-17",
+     "w-ge14"
+    ]
+   }
+  },
+  {
+   "q": "What part did religion play?",
+   "left": {
+    "by": [
+     {
+      "n": "Review of the CPI(M)",
+      "w": "2014"
+     }
+    ],
+    "t": "A great one in the north, said the Left. The RSS had led “an intense communal campaign”, which split the voters above all in Uttar Pradesh and Bihar. A few months earlier {#10-muzaffarnagar-2013|people had been killed in Muzaffarnagar}. {prakash-karat|Prakash Karat} drew a comparison between the two men of the BJP: “Vajpayee is a swayamsevak. Modi is a pracharak.” The one belonged to the RSS, the other had been its full-time preacher.",
+    "s": [
+     "l-cpim-review14",
+     "k-bs-rss14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Manifesto of the BJP",
+      "w": "2014"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2014"
+     }
+    ],
+    "t": "None that anybody need fear, said the Right. The temple in Ayodhya, a common family law and the end of Article 370 stood in the manifesto as before. But they came late in it. At the front stood government and economy. “My responsibility is to take everyone along in running the nation”, promised Modi, and: “Sabka saath, sabka vikas”, with all, growth for all.",
+    "s": [
+     "r-bs-mani14",
+     "n-tri-2014-05-17"
+    ]
+   }
+  },
+  {
+   "q": "May a man govern India under whom Gujarat burned in 2002?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2014"
+     }
+    ],
+    "t": "The Left thought it a danger. In its manifesto the CPI(M) warned that the aim of the Hindutva groups was “to create and widen divisions between Hindus and Muslims”. Manmohan Singh too had spoken of a massacre on the streets of Ahmedabad. That the investigators had found no charge against Modi did not, for his critics, settle what a head of government answers for.",
+    "s": [
+     "l-cpim-mani14",
+     "n-bs-2014-01-03",
+     "k-tri-zakia22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2014"
+     }
+    ],
+    "t": "The courts and the voters have answered that, said the Right. Modi had been “under scanner for a long 12 years”, wrote Organiser. A team of investigators set up by the Supreme Court had found no ground for a charge, and a judge had accepted that in December 2013. In 2022 the Supreme Court confirmed it. After {#9-gujarat-2002|2002} he had been elected three times in Gujarat.",
+    "s": [
+     "r-org-mandate14",
+     "k-tri-zakia22",
+     "w-modi"
+    ]
+   }
+  },
+  {
+   "q": "Why have the communists become so small?",
+   "left": {
+    "by": [
+     {
+      "n": "Review of the CPI(M)",
+      "w": "2014"
+     }
+    ],
+    "t": "The party does not spare itself. “The inescapable conclusion is that there is a decline in the mass base of the Party.” It had underrated the pull of the BJP. In West Bengal two of its own seats were all that was left; there it also speaks of violence and faked votes. It held out only in Kerala and little Tripura.",
+    "s": [
+     "l-cpim-review14",
+     "w-ge14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2014"
+     }
+    ],
+    "t": "Because the voters wanted something else, said the Right. “This hope for pride, stability and prosperity demands continuation of hard work”, Organiser wrote about the new majority. For the first time the BJP had more votes than any other party. In West Bengal it rose to 17 per cent and won two seats, as many as the CPI(M) there.",
+    "s": [
+     "r-org-mandate14",
+     "w-ge14",
+     "w-wbge14"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "General secretary of the CPI(M)",
+    "when": "May 2014",
+    "text": "Vajpayee is a swayamsevak. Modi is a pracharak.",
+    "s": [
+     "k-bs-rss14"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Elected Prime Minister, BJP",
+    "when": "16 May 2014",
+    "text": "In a democracy, there are no enemies, only competitors.",
+    "s": [
+     "n-tri-2014-05-17"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left had held up the Congress for four years and fought it for five. Did it leave the anger to the BJP?",
+    "a": "In part, says its own review. It had put together no front that voters could believe in, and for many it was a part of the old order. The strikes and marches against prices that it had led brought it no votes.",
+    "s": [
+     "l-cpim-review14"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP promised work for the young and the black money from abroad. Was that kept?",
+    "a": "The next chapter tells what came of it. Of the sums abroad only a small part ever came back, and about the number of new jobs the government and its critics still quarrel. With 31 per cent of the votes the party had a strong majority, but seven of ten voters had chosen others.",
+    "s": [
+     "w-ge14",
+     "r-bs-mani14"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Manmohan Singh, Prime Minister, 3 January 2014",
+   "t": "“When history is written of this period, we will come out unscathed.”",
+   "s": [
+    "k-bs-spake14"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was there a “Modi wave”?",
+   "t": "The BJP won 116 seats with 19 per cent of the votes in 2009 and 282 with 31 per cent in 2014. Some see in that the work of one man, others above all the fall of the Congress. Both are in the figures.",
+   "s": [
+    "w-ge2009",
+    "w-ge14"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "manmohan-singh",
+  "l-k-advani",
+  "rajnath-singh",
+  "rahul-gandhi",
+  "amit-shah",
+  "arvind-kejriwal",
+  "prakash-karat"
+ ]
+}

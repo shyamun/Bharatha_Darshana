@@ -1,5 +1,33 @@
 # Changes
 
+## 0.14: Chapter 10 (26 December 2026)
+
+**Chapter 10, The UPA decade, 2004–2014**
+- The chapter page: the story of the ten years, six numbers, the headlines of the time, both sides in short, and a table of who stood where on the treaty with America, on foreign shops and on the state of Telangana.
+- **2004: Held up from outside.** The common programme and the communists who held the government up.
+- **2005: Ten rupees and a question.** The right to information.
+- **2005: A hundred days.** A hundred days of work for every village family.
+- **2006: Doctors in the street.** Places for the backward castes, and the strike of the doctors.
+- **2006: Three in a hundred.** The report about the Muslims of India.
+- **2006: Whose forest?.** The forest law and the hill of Niyamgiri.
+- **2008: Money on the table.** The treaty with America and the banknotes in Parliament.
+- **2008: Sixty hours.** The attack on Mumbai.
+- **2008: Who laid the bombs?.** The bombs of 2006 to 2008 and what became of the accused.
+- **2009: The quiet man wins.** The second victory of Manmohan Singh.
+- **2009: A law from 1860.** The law about love between men.
+- **2010: A number with thirteen digits.** Radio waves, coal and the auditors.
+- **2011: The man who would not leave prison.** The fast of Anna Hazare.
+- **2012: The shop on the corner.** Foreign supermarkets.
+- **2012: A winter in Delhi.** The protests in Delhi and the new law.
+- **2013: Five kilos a month.** The right to cheap grain.
+- **2014: Good days are coming.** The election of 2014.
+- **Fourteen stories from the states**, with three or four questions each: Gujarat (the shots of the police, 2002 to 2006), Bihar (the election of 2005 and the bicycles), Chhattisgarh (the Salwa Judum), Maharashtra (Khairlanji), West Bengal (Nandigram and Singur), Tamil Nadu (the canal at Adam’s Bridge), Uttar Pradesh (Mayawati’s majority, and Muzaffarnagar), Odisha (Kandhamal), Jammu and Kashmir (the summer of 2010), Karnataka (the mines of Bellary), Assam (Kokrajhar), Kerala (the murder of T. P. Chandrasekharan) and Telangana (the new state).
+- 67 newspaper reports.
+- 15 new people.
+- Facts from May 2004 to May 2014 for all 36 states and union territories, 85 in all, each with a date and a source.
+- Every story and every fact was written from sources that are named on the page. A second reading against the sources is under way.
+- The chapter runs from the government sworn in on 22 May 2004 to 26 May 2014, when Narendra Modi was sworn in. What his government did belongs to Chapter 11.
+
 ## 0.13: Chapter 9 (26 December 2026)
 
 **Chapter 9, The Vajpayee years, 1998–2004**

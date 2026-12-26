@@ -1,0 +1,418 @@
+{
+ "id": "shops-2012",
+ "chapter": 10,
+ "n": 14,
+ "when": "14 September to 5 December 2012",
+ "start": "2012-09-18",
+ "place": "New Delhi and Kolkata",
+ "touches": [
+  "delhi",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Kolkata",
+   "lon": 88.36,
+   "lat": 22.57
+  }
+ ],
+ "title": "The shop on the corner",
+ "oneLine": "The government wants to let the great supermarkets of the world into India. A partner walks out, the shops close for a day, and Parliament votes.",
+ "story": [
+  {
+   "h": "A Friday in September",
+   "d": "14 September 2012",
+   "p": [
+    {
+     "t": "India’s economy is growing more slowly and the state is short of money. So {manmohan-singh|Manmohan Singh} does what he has put off for a year. Diesel becomes dearer. And foreign chains like Walmart may own up to 51 per cent of supermarkets in India, if the state concerned agrees.",
+     "s": [
+      "w-retail",
+      "p-pm-2012-09-21",
+      "n-tri-2012-09-19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“We will not be in UPA II”",
+   "d": "18 September 2012",
+   "p": [
+    {
+     "t": "{mamata-banerjee|Mamata Banerjee}, since the year before chief minister of West Bengal, gives the government three days. Then she takes her nineteen members out of it, for the sake of the small traders, she says. The government has lost its majority. On 20 September traders shut their shops. Eight opposition parties have called for it. In Delhi the president of the BJP and {sitaram-yechury|Sitaram Yechury} of the CPI(M) speak from the same platform.",
+     "s": [
+      "n-tri-2012-09-19",
+      "k-dom-bandh12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A speech on television",
+   "d": "21 September 2012",
+   "p": [
+    {
+     "t": "In the evening the Prime Minister speaks to the nation. “Money does not grow on trees”, he says. If India does not act, foreigners and Indians alike will stop putting money into it. The big shops, he promises, will help farmers and make millions of jobs.",
+     "s": [
+      "p-pm-2012-09-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "253 to 218",
+   "d": "4 and 5 December 2012",
+   "p": [
+    {
+     "t": "The Lok Sabha debates for two days. {sushma-swaraj|Sushma Swaraj} asks the house to throw the plan out. {mulayam-singh-yadav|Mulayam Singh Yadav} and {mayawati|Mayawati} speak against foreign shops, and then their members leave the hall before the vote. That saves the government, 253 to 218.",
+     "s": [
+      "n-oi-2012-12-05",
+      "r-dh-sushma12",
+      "n-oi-2012-12-04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nothing happens",
+   "d": "2014 to 2024",
+   "p": [
+    {
+     "t": "In 2014 the BJP comes to power. It does not strike out the rule, but it lets it lie. Ten years later a business paper writes that it has remained on paper.",
+     "s": [
+      "k-bs-fdi24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2012-09-19"
+   ],
+   "h": "Mamata withdraws from UPA, Manmohan govt in minority",
+   "t": [
+    "“We are withdrawing support... we will not be in UPA II,”",
+    "“We regard her as an important partner,”"
+   ],
+   "note": {
+    "t": "The second speaker is Janardan Dwivedi of the Congress. UPA II is the second government of Manmohan Singh.",
+    "s": [
+     "n-tri-2012-09-19"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-oi-2012-12-05"
+   ],
+   "h": "FDI: 253 votes against BJP motion, govt wins",
+   "t": [
+    "“Wal-Mart will not increase competition; it will destroy markets”",
+    "“Why are you not opposing malls? Because your leaders are constructing malls,”"
+   ],
+   "note": {
+    "t": "The first speaker is Murli Manohar Joshi of the BJP. Praful Patel of the NCP, a partner in the government, answers the BJP. FDI is money from foreign owners.",
+    "s": [
+     "n-oi-2012-12-05"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 September 2012",
+    "t": "Mamata Banerjee leaves the government.",
+    "s": [
+     "n-tri-2012-09-19"
+    ]
+   },
+   {
+    "d": "20 September 2012",
+    "t": "Traders and parties strike.",
+    "s": [
+     "k-dom-bandh12"
+    ]
+   },
+   {
+    "d": "21 September 2012",
+    "t": "Manmohan Singh speaks on television.",
+    "s": [
+     "p-pm-2012-09-21"
+    ]
+   },
+   {
+    "d": "5 December 2012",
+    "t": "The Lok Sabha votes down the motion against foreign shops.",
+    "s": [
+     "n-oi-2012-12-05"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "The most a foreign chain may own",
+    "v": "51 per cent",
+    "note": "In shops that sell many brands",
+    "s": [
+     "n-oi-2012-12-04"
+    ]
+   },
+   {
+    "k": "Votes for the government",
+    "v": "253",
+    "s": [
+     "n-oi-2012-12-05"
+    ]
+   },
+   {
+    "k": "Votes against",
+    "v": "218",
+    "note": "Two parties had left the hall",
+    "s": [
+     "n-oi-2012-12-05"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Walmart eats the little man",
+  "right": "A promise broken to every trader"
+ },
+ "speakers": {
+  "left": "The CPI(M), 21 September 2012, and Basudeb Acharia of the CPI(M) and Gurudas Dasgupta of the CPI, December 2012.",
+  "right": "Sushma Swaraj and Murli Manohar Joshi, December 2012, and Piyush Goyal, a minister of the BJP, later."
+ },
+ "agree": [
+  {
+   "t": "Millions of families live from small shops, and one must not play with their bread.",
+   "s": [
+    "l-cpim-fdi12",
+    "r-dh-sushma12"
+   ]
+  },
+  {
+   "t": "The government had promised to talk to all parties first.",
+   "s": [
+    "n-oi-2012-12-04",
+    "l-cpim-fdi12"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What will become of the small shops?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2012"
+     }
+    ],
+    "t": "They will die, said the Left. The CPI(M) called the rule “the single biggest step of destroying the livelihood of the largest number of people engaged in retail trade”. The least that a chain had to invest, 100 million dollars, was “insignificant for the giant retailers like Wal-Mart”. Whoever lost his shop would find no other work in a land with so many without any.",
+    "s": [
+     "l-cpim-fdi12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "murli-manohar-joshi",
+      "w": "2012"
+     },
+     {
+      "p": "sushma-swaraj",
+      "w": "2012"
+     }
+    ],
+    "t": "They will die, said the Right as well. “Wal-Mart will not increase competition; it will destroy markets”, warned {murli-manohar-joshi|Murli Manohar Joshi}. The trader on the corner is among the BJP’s oldest voters. Sushma Swaraj reminded the house that a mistake of a moment can punish generations. In this debate one could hardly tell the two camps apart.",
+    "s": [
+     "n-oi-2012-12-05",
+     "r-dh-sushma12",
+     "k-bs-fdi24"
+    ]
+   }
+  },
+  {
+   "q": "And the farmers?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2012"
+     }
+    ],
+    "t": "They gain nothing, said the Left. Manmohan Singh had promised better prices, because the big chains buy direct. The party held the experience of other countries against that: buying by great chains does “not benefit the small farmers”. A single large buyer sets the price, and the farmer who has only one door to knock at must take it. Better roads and cold stores the state could build itself.",
+    "s": [
+     "l-cpim-fdi12",
+     "p-pm-2012-09-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "2012"
+     }
+    ],
+    "t": "They are only put forward, said the Right. To Sushma Swaraj the promise of better prices was bait. Murli Manohar Joshi expected fewer buyers in the end and not more, for a chain that destroys the other markets can press the price. Not all farmers saw it so, some of their unions spoke for the plan. In the vote the party stood together against it.",
+    "s": [
+     "r-dh-sushma12",
+     "n-oi-2012-12-05",
+     "w-retail"
+    ]
+   }
+  },
+  {
+   "q": "Is money from abroad bad?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "2012"
+     }
+    ],
+    "t": "Not always, said the Left, it depends what it brings. Basudeb Acharia would welcome it “only if it increases productivity”, if it brings new machines or knowledge. A supermarket brings neither. Gurudas Dasgupta suspected that it was about something else. The government wanted to show the great companies that India was “a favoured destination for foreign investment”.",
+    "s": [
+     "n-oi-2012-12-05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Piyush Goyal, BJP",
+      "w": "2024"
+     }
+    ],
+    "t": "No, said the Right, but not in every shop. About ten years earlier, when it governed itself, the BJP had even thought about foreign money in shops. On this one point it now stayed hard, and it still did when it was back in power. More freedom there was “out of the question”, said its minister Piyush Goyal.",
+    "s": [
+     "k-bs-fdi24",
+     "w-retail"
+    ]
+   }
+  },
+  {
+   "q": "Who had behaved well in the vote?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2012"
+     },
+     {
+      "n": "Gurudas Dasgupta, CPI",
+      "w": "2012"
+     }
+    ],
+    "t": "Only those who voted as they had spoken, said the Left. Parties that thundered against Walmart in the hall and then went out were helping the government. The CPI(M) voted with the BJP that day without liking it, for the sake of the matter. That the government had won with 253 votes, fewer than half of the house, showed it how thin the ice was.",
+    "s": [
+     "n-oi-2012-12-05",
+     "l-cpim-fdi12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "2012"
+     }
+    ],
+    "t": "Only the BJP and its friends, said the Right. {sushma-swaraj|Sushma Swaraj} had wanted the vote “so that future generation knows who stood where on such crucial issues”. She counted that 14 of the 18 parties had spoken against foreign shops. That the plan passed all the same was for her a sign of bargaining behind the scenes. Mayawati replied that she would not go with “communal forces”.",
+    "s": [
+     "r-dh-sushma12",
+     "n-oi-2012-12-04"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Basudeb Acharia",
+    "role": "Leader of the CPI(M) in the Lok Sabha",
+    "when": "December 2012",
+    "text": "Will welcome FDI only if it increases productivity.",
+    "s": [
+     "n-oi-2012-12-05"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "murli-manohar-joshi",
+    "who": "Murli Manohar Joshi",
+    "role": "BJP, member for Varanasi",
+    "when": "December 2012",
+    "text": "Wal-Mart will not increase competition; it will destroy markets.",
+    "s": [
+     "n-oi-2012-12-05"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In West Bengal the Left had invited great companies in until 2011. Why not shops?",
+    "a": "A factory makes something and gives work, said the party, a supermarket only shifts trade from many hands into a few. That is a real difference. But small traders had been afraid under its rule too, when Indian chains opened there.",
+    "s": [
+     "l-cpim-fdi12",
+     "n-oi-2012-12-05",
+     "w-retail"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "When it governed until 2004, the BJP had itself proposed to look at foreign money in shops. What had changed?",
+    "a": "Mainly its place in the house. In the opposition it stood with the traders. In government it has kept to that: it left the rule standing, but nobody could use it. Goods from abroad now come to the door by telephone, and against that the corner shop is hardly protected.",
+    "s": [
+     "k-bs-fdi24",
+     "w-retail"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Manmohan Singh, Prime Minister, 21 September 2012",
+   "t": "“The growth of organised retail will also create millions of good quality new jobs.”",
+   "s": [
+    "p-pm-2012-09-21"
+   ]
+  },
+  {
+   "who": "Lalu Prasad Yadav, RJD, December 2012, on the BJP",
+   "t": "“I don’t even keep a cell phone, these people keep it next to their hearts.”",
+   "s": [
+    "n-oi-2012-12-05"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Would the big shops have made or destroyed jobs?",
+   "t": "That was never tried out. Studies from other countries can be found for both sides. In India the chains of Indian owners grew, and buying by telephone grew faster, without any vote in Parliament.",
+   "s": [
+    "w-retail",
+    "k-bs-fdi24"
+   ]
+  }
+ ],
+ "people": [
+  "manmohan-singh",
+  "mamata-banerjee",
+  "sushma-swaraj",
+  "murli-manohar-joshi",
+  "mulayam-singh-yadav",
+  "mayawati"
+ ]
+}

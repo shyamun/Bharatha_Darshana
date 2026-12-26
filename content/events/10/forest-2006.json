@@ -1,0 +1,439 @@
+{
+ "id": "forest-2006",
+ "chapter": 10,
+ "n": 6,
+ "when": "15 December 2006 to August 2013",
+ "start": "2006-12-15",
+ "place": "New Delhi and the Niyamgiri hills",
+ "touches": [
+  "delhi",
+  "odisha",
+  "chhattisgarh",
+  "madhya-pradesh",
+  "jharkhand",
+  "tripura"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Niyamgiri",
+   "lon": 83.38,
+   "lat": 19.62
+  }
+ ],
+ "title": "Whose forest?",
+ "oneLine": "For more than a century the state has treated people who live in the forest as trespassers. A law turns that round, and years later twelve villages use it against a mine.",
+ "story": [
+  {
+   "h": "Trespassers at home",
+   "d": "Until 2005",
+   "p": [
+    {
+     "t": "Under the British the forests became property of the state, and after 1947 they stayed that. Many Adivasis have no paper for the field that their grandparents already ploughed. An official may drive them out. The new government promises a law. Those who care for tigers and trees are afraid of it. Others ask: who has kept the forest until now?",
+     "s": [
+      "w-fra",
+      "p-ls-2006-12-15",
+      "r-org-forest05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An old wrong",
+   "d": "15 and 18 December 2006",
+   "p": [
+    {
+     "t": "The Lok Sabha debates until all sides have spoken for it. Whoever has lived in the forest since before 13 December 2005 may keep his field, up to four hectares, and gather bamboo and fruits. The village meeting has a say. {jual-oram|Jual Oram} of the BJP, himself an Adivasi, wants the law made so firm that no court can touch it. Three days later the Rajya Sabha agrees.",
+     "s": [
+      "p-ls-2006-12-15",
+      "n-bs-2006-12-16",
+      "n-oi-2006-12-18-p2",
+      "w-fra"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The hill of the god",
+   "d": "2010 to 2013",
+   "p": [
+    {
+     "t": "In Odisha a company from London, Vedanta, wants to dig bauxite on the Niyamgiri hills. For the Dongria Kondh a god lives there. In August 2010 Delhi forbids it. {rahul-gandhi|Rahul Gandhi} comes and says: “It is a victory of the adivasis.” In April 2013 the Supreme Court puts the question to the villages themselves. In the rain of July and August twelve village meetings vote, each with a judge at the table. All twelve say no.",
+     "s": [
+      "n-oi-2010-08-26",
+      "n-bs-2013-08-14",
+      "k-dte-niyam13",
+      "w-niyamgiri"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Yes, no, and waiting",
+   "d": "2019 to 2026",
+   "p": [
+    {
+     "t": "In February 2019 the Supreme Court orders those driven out whose claims have been refused. Two weeks later it stops that itself, and the case is still open. By June 2026 people have made 54 lakh claims. In 25 lakh cases they have got a paper, in 18 lakh cases a no.",
+     "s": [
+      "k-sco-forest",
+      "k-livelaw-fra26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-oi-2006-12-18-p2"
+   ],
+   "h": "Parlmt approves grant of rights to forest dwelling STs",
+   "t": [
+    "[Brinda Karat of the CPI(M) said that] “the tribals must be allowed to collect the minor forest produce for their livelihood.”"
+   ],
+   "note": {
+    "t": "Minister P. R. Kyndiah spoke of a “long pending measure”.",
+    "s": [
+     "n-oi-2006-12-18-p2"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-oi-2010-08-26"
+   ],
+   "h": "‘This is your victory’, Rahul to Niyamgiri tribals",
+   "t": [
+    "“True development takes place by respecting interests of the poor and tribals and not by muffling their voice”",
+    "“Several voices of criticism have been raised that the decision would block the development of Orissa.”"
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-bs-2013-08-14"
+   ],
+   "h": "11th Niyamgiri gram sabha says ‘no’ to mining",
+   "t": [
+    "“We will not give up the mountain to any one as it is the abode of our revered deity Niyama Raja”",
+    "The village has 72 eligible voters."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "15 December 2006",
+    "t": "The Lok Sabha passes the law on forest rights.",
+    "s": [
+     "p-ls-2006-12-15"
+    ]
+   },
+   {
+    "d": "31 December 2007",
+    "t": "It comes into force.",
+    "s": [
+     "w-fra",
+     "r-org-frajoint21"
+    ]
+   },
+   {
+    "d": "24 August 2010",
+    "t": "Delhi forbids the mine in the Niyamgiri hills.",
+    "s": [
+     "n-oi-2010-08-26",
+     "k-tc-oram10"
+    ]
+   },
+   {
+    "d": "18 April 2013",
+    "t": "The Supreme Court asks the village meetings.",
+    "s": [
+     "k-dte-niyam13"
+    ]
+   },
+   {
+    "d": "19 August 2013",
+    "t": "The last of the twelve villages says no.",
+    "s": [
+     "n-bs-2013-08-14",
+     "w-niyamgiri"
+    ]
+   },
+   {
+    "d": "28 February 2019",
+    "t": "The Supreme Court stops the driving out that it had ordered.",
+    "s": [
+     "k-sco-forest"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Claims for land and forest up to June 2026",
+    "v": "54 lakh",
+    "note": "25 lakh granted, 18 lakh refused, 10 lakh open",
+    "s": [
+     "k-livelaw-fra26"
+    ]
+   },
+   {
+    "k": "Villages that voted on the mine",
+    "v": "12",
+    "note": "All against it",
+    "s": [
+     "k-dte-niyam13",
+     "w-niyamgiri"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Land to those who live on it",
+  "right": "Right, and yet badly done"
+ },
+ "speakers": {
+  "left": "Brinda Karat of the CPI(M), December 2006 and July 2022, and Babu Rao Mediyam and Baju Ban Riyan of the CPI(M), December 2006.",
+  "right": "Jual Oram of the BJP, December 2006 and August 2010, Organiser, June 2005, and the Vanvasi Kalyan Ashram, a body close to the RSS, February 2019 and July 2021."
+ },
+ "agree": [
+  {
+   "t": "The people of the forest had been done an old wrong.",
+   "s": [
+    "p-ls-2006-12-15",
+    "r-org-forest05"
+   ]
+  },
+  {
+   "t": "They harm the forest less than those who come from outside.",
+   "s": [
+    "p-ls-2006-12-15",
+    "r-org-forest05"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Do people belong in the forest?",
+   "left": {
+    "by": [
+     {
+      "n": "Babu Rao Mediyam, CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "Baju Ban Riyan, CPI(M)",
+      "w": "2006"
+     }
+    ],
+    "t": "Yes, said the Left, longer than any official. Babu Rao Mediyam from Bhadrachalam told the house that it was the department and not the Adivasis that had ruined the forests. To clear a field, to use it and to let it rest was old custom. Baju Ban Riyan from Tripura reminded it that they had been chased from lakhs of hectares as “encroachers”. Now the government had taken a step “to correct the historical mistake”.",
+    "s": [
+     "p-ls-2006-12-15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2005"
+     },
+     {
+      "n": "Vanvasi Kalyan Ashram",
+      "w": "2021"
+     }
+    ],
+    "t": "Yes, said the Right. “Tribals are part of the forests and have as much rights as the wildlife”, Organiser wrote in 2005, when many friends of the tiger were still storming against the bill. They would have to look after trees and animals, and whoever did not could lose his land again. The Vanvasi Kalyan Ashram, which runs schools among them, expected the same in 2021: the forest would stay whole, and so would the living of its people.",
+    "s": [
+     "r-org-forest05",
+     "r-org-kalyan21"
+    ]
+   }
+  },
+  {
+   "q": "Who won the law?",
+   "left": {
+    "by": [
+     {
+      "n": "Brinda Karat, CPI(M)",
+      "w": "2006"
+     }
+    ],
+    "t": "A long struggle in which the Left had “a crucial role”, wrote Brinda Karat. The first draft had left out everybody who was not an Adivasi, and it had set an early date. The party used “every fora” to change that and also spoke with the ministers. Not all of it succeeded. Who else counts as an old forest dweller remained too narrow. And she warned that the opponents would try to “sabotage the implementation of the Act”.",
+    "s": [
+     "l-pd-forest06",
+     "w-fra"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jual Oram, BJP",
+      "w": "2006"
+     }
+    ],
+    "t": "All sides of the house, said the Right, and the government had made less of it than it could. Jual Oram had been the first minister for Adivasis, under Vajpayee. He supported the law, but complained that the government had taken over only a part of what the committee of all parties proposed. Officials in the district could still overrule the village meeting. And in two and a half years, he said, it had done little else for the Adivasis.",
+    "s": [
+     "p-ls-2006-12-15",
+     "n-bs-2006-12-16",
+     "k-tc-oram10"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to stop the mine?",
+   "left": {
+    "by": [
+     {
+      "n": "Brinda Karat, CPI(M)",
+      "w": "2022"
+     }
+    ],
+    "t": "Yes, says the Left, and above all the way it was done was right. For the first time a village could say no, and the state had to obey. When Brinda Karat wrote to a minister in 2022, she held up the judgment of 2013 as the measure. A rule that lets the government give away a forest first and ask the village later is “a violation of the Supreme Court judgement in the Niyamgiri mining case”, she wrote.",
+    "s": [
+     "l-karat-fca22",
+     "k-dte-niyam13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jual Oram, BJP",
+      "w": "2010"
+     }
+    ],
+    "t": "The company should never have got so far, said the BJP in Odisha. The day after the decision of 2010 Jual Oram asked for the resignation of Naveen Patnaik, who had been the party’s ally until the year before. “The chief minister himself is the forest and environment minister of the state”, he said, so he had known what was missing in the papers. Others regretted the lost factory. The works at the foot of the hill had already been built.",
+    "s": [
+     "k-tc-oram10",
+     "n-oi-2010-08-26",
+     "n-bs-2013-08-14",
+     "w-naveen"
+    ]
+   }
+  },
+  {
+   "q": "Why do so many still have no paper?",
+   "left": {
+    "by": [
+     {
+      "n": "Brinda Karat, CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "Brinda Karat, CPI(M)",
+      "w": "2022"
+     }
+    ],
+    "t": "Because those who want the forest have friends in office, says the Left. In 2022 new rules came that let the government approve a clearing before the village has been heard. “Thus a fait accompli is created where the voices and rights of tribals is silenced”, wrote Brinda Karat. She had seen it coming in 2006. In June 2026 eighteen of 54 lakh claims had been refused, and another ten were still waiting for an answer.",
+    "s": [
+     "l-karat-fca22",
+     "l-pd-forest06",
+     "k-livelaw-fra26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vanvasi Kalyan Ashram",
+      "w": "2019"
+     },
+     {
+      "n": "Vanvasi Kalyan Ashram",
+      "w": "2021"
+     }
+    ],
+    "t": "Because those who had always been against the law went to court, said the Vanvasi Kalyan Ashram in 2019. It had friends in the government and yet turned to it with a demand: a decree against the driving out, and at last “all facts before the Supreme Court”. The judges stopped their own order. Two years later it praised a letter in which Delhi pressed the states to give the villages their forest, and asked them to do it like a mission.",
+    "s": [
+     "n-bs-2019-02-25",
+     "r-org-kalyan21",
+     "k-sco-forest"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Brinda Karat",
+    "role": "CPI(M), member of the Rajya Sabha",
+    "when": "24 December 2006",
+    "text": "No doubt every effort will be made by these lobbies to sabotage the implementation of the Act.",
+    "s": [
+     "l-pd-forest06"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Organiser",
+    "role": "Weekly of the RSS, by Daya Krishna",
+    "when": "5 June 2005",
+    "text": "Tribals are part of the forests and have as much rights as the wildlife.",
+    "s": [
+     "r-org-forest05"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If the village has the last word, may it also say yes to a mine?",
+    "a": "Yes, and then the Left has to accept it. The law asks for the consent of the village meeting, and does not say what it should answer. In Niyamgiri the answer was clear. Elsewhere people hope for work and money. Opponents of mines tend to call such a yes bought, and sometimes it is. But whoever trusts the village only when it says no does not trust it.",
+    "s": [
+     "k-dte-niyam13",
+     "l-karat-fca22",
+     "w-fra"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right praised the rights of the village. Why did its own government loosen the rules in 2022?",
+    "a": "It said that it wanted order and speed, and that the states had to look after the rights before they hand over the land. Its critics answer that by then the company has paid and the machines are waiting. Even the Kalyan Ashram had asked in 2021 for more power for the village meeting. So the family of the Right spoke with two voices here, one for those who live in the forest and one for those who build.",
+    "s": [
+     "l-karat-fca22",
+     "r-org-kalyan21",
+     "k-dte-fcr22"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Bejuni, a priestess of the Dongria Kondh, August 2013",
+   "t": "“Your temples are made of bricks and cement; ours are these hills, forests, leaves and streams.”",
+   "s": [
+    "k-dte-niyam13"
+   ]
+  },
+  {
+   "who": "Brahmananda Panda, Biju Janata Dal, December 2006",
+   "t": "It was a “historical legislation”.",
+   "s": [
+    "p-ls-2006-12-15"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Does the law harm the forest?",
+   "t": "Some friends of nature say that new fields eat into it. Others point to studies and villages where people guard it better than the state did. The Supreme Court has not yet decided whether the law agrees with the Constitution.",
+   "s": [
+    "k-sco-forest",
+    "r-org-forest05",
+    "w-fra"
+   ]
+  }
+ ],
+ "people": [
+  "jual-oram",
+  "rahul-gandhi",
+  "manmohan-singh"
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "id": "encounters-2005",
+ "chapter": 10,
+ "n": 1,
+ "state": "gujarat",
+ "when": "22 November 2005 to 28 September 2026",
+ "start": "2005-11-26",
+ "place": "Ahmedabad, Gujarat",
+ "touches": [
+  "gujarat",
+  "rajasthan",
+  "maharashtra",
+  "telangana"
+ ],
+ "pins": [
+  {
+   "n": "Ahmedabad",
+   "lon": 72.58,
+   "lat": 23.02
+  }
+ ],
+ "title": "Shot at dawn",
+ "oneLine": "The police say that a gangster fired and they fired back. Then the state itself admits that it was not so. Who was guilty no court has found to this day.",
+ "care": "This page speaks of killings. The case is before the Supreme Court. Whoever has been acquitted counts as innocent.",
+ "story": [
+  {
+   "h": "Out of the bus",
+   "d": "November 2005",
+   "p": [
+    {
+     "t": "Near midnight policemen stop a bus from Hyderabad. They take out Sohrabuddin Sheikh, a man wanted for extortion, his wife Kausar Bi and a companion. On 26 November Sheikh is shot at the edge of Ahmedabad. He had been a terrorist, the police announce, and had wanted to kill {narendra-modi|Narendra Modi}. His wife is never seen again.",
+     "s": [
+      "k-hrw-sohrab07",
+      "w-sohrab"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A brother writes",
+   "d": "2005 to 2007",
+   "p": [
+    {
+     "t": "Sheikh’s brother writes to the highest judge of India. A year later the companion is shot by the police as well. In March 2007 the government of Gujarat admits before the Supreme Court that the gunfight was staged. An officer of the state’s own police, Rajnish Rai, arrests three of his fellow officers, among them D. G. Vanzara.",
+     "s": [
+      "w-sohrab",
+      "k-hrw-sohrab07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A word in the election",
+   "d": "December 2007",
+   "p": [
+    {
+     "t": "At a meeting before the state election Modi speaks of the dead man, and the crowd shouts that he got what he deserved. {sonia-gandhi|Sonia Gandhi} has called those who govern Gujarat merchants of death. The election commission asks both to explain themselves. Modi wins the election.",
+     "s": [
+      "k-hrw-sohrab07",
+      "n-oi-2007-12-07",
+      "w-guj07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The minister",
+   "d": "July 2010 to December 2014",
+   "p": [
+    {
+     "t": "The Supreme Court gives the case to the CBI, the police of the Centre. In July 2010 it arrests {amit-shah|Amit Shah}, who runs the ministry of the interior in Gujarat. He calls everything invented. After three months he gets bail. The trial is moved to Mumbai. In December 2014 a judge finds no evidence against him and lets him out of the case.",
+     "s": [
+      "w-sohrab",
+      "n-oi-2010-07-25",
+      "n-tri-2010-07-26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ninety-two witnesses",
+   "d": "2017 to 2026",
+   "p": [
+    {
+     "t": "In the trial 92 of 210 witnesses take back what they had said. In December 2018 all 22 accused are acquitted, nearly all of them policemen. In May 2026 the High Court confirms that. In September the Supreme Court calls the many lost witnesses “a serious concern” and wants to look at the acquittals. The decision about Shah it will not open again.",
+     "s": [
+      "w-sohrab",
+      "k-wire-sohrab26",
+      "k-ll-sohrab26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-oi-2007-12-07"
+   ],
+   "h": "Sohrabuddin remark: Modi accuses Sonia of provoking him",
+   "t": [
+    "“I had to react because in a democracy it is my duty to take the truth to the people of the country.”",
+    "“People should talk about a terrorist and his act, not about his clan or religion.”"
+   ],
+   "note": {
+    "t": "The speaker is Narendra Modi.",
+    "s": [
+     "n-oi-2007-12-07"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2010-07-26"
+   ],
+   "h": "Shah surrenders before CBI",
+   "t": [
+    "“I have full faith in the judiciary and I am sure the allegations against me will be cleared by the court,”",
+    "“Chargesheet is not made overnight. Chargesheet is a collection of evidence”"
+   ],
+   "note": {
+    "t": "The first speaker is Amit Shah, the second Abhishek Manu Singhvi of the Congress.",
+    "s": [
+     "n-tri-2010-07-26"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "26 November 2005",
+    "t": "Sohrabuddin Sheikh is shot.",
+    "s": [
+     "w-sohrab"
+    ]
+   },
+   {
+    "d": "28 December 2006",
+    "t": "His companion Tulsiram Prajapati is shot.",
+    "s": [
+     "w-sohrab"
+    ]
+   },
+   {
+    "d": "April 2007",
+    "t": "Three police officers are arrested.",
+    "s": [
+     "w-sohrab"
+    ]
+   },
+   {
+    "d": "25 July 2010",
+    "t": "Amit Shah is arrested.",
+    "s": [
+     "n-oi-2010-07-25"
+    ]
+   },
+   {
+    "d": "December 2014",
+    "t": "Shah is discharged.",
+    "s": [
+     "w-sohrab"
+    ]
+   },
+   {
+    "d": "21 December 2018",
+    "t": "All 22 accused are acquitted.",
+    "s": [
+     "w-sohrab"
+    ]
+   },
+   {
+    "d": "28 September 2026",
+    "t": "The Supreme Court sends out notices in the brother’s appeal.",
+    "s": [
+     "k-ll-sohrab26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead",
+    "v": "3",
+    "note": "Sheikh, his wife and their companion",
+    "s": [
+     "w-sohrab"
+    ]
+   },
+   {
+    "k": "Witnesses who took back their words",
+    "v": "92 of 210",
+    "s": [
+     "w-sohrab"
+    ]
+   },
+   {
+    "k": "Convicted",
+    "v": "0",
+    "s": [
+     "k-ll-sohrab26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A state that shoots without a judge",
+  "right": "A hunt for two men who had tidied up"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), April 2007 and September 2009.",
+  "right": "Narendra Modi, December 2007, and Amit Shah, July 2010."
+ },
+ "agree": [
+  {
+   "t": "Sohrabuddin Sheikh was a criminal, and he was not killed in a gunfight.",
+   "s": [
+    "k-hrw-sohrab07",
+    "r-org-modi07"
+   ]
+  },
+  {
+   "t": "Killing somebody in a staged fight is murder.",
+   "s": [
+    "l-cpim-ishrat09",
+    "r-org-modi07"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it one case or a system?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2007"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "A system, said the Left. In April 2007 the CPI(M) spoke of a “shocking state of affairs under the Modi Government”. It wanted the CBI to look at every such killing in Gujarat since 2002. In 2009 a magistrate found that the student Ishrat Jahan and three others had been shot in cold blood in 2004. The party spoke of a “spate of illegal encounter killings”. In 2021 a court discharged the last accused in that case.",
+    "s": [
+     "l-cpim-sohrab07",
+     "l-cpim-ishrat09",
+     "k-ll-ishrat21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2007"
+     },
+     {
+      "p": "amit-shah",
+      "w": "2010"
+     }
+    ],
+    "t": "Neither the one nor the other, said the Right. Modi told Organiser: “I have never justified fake encounters.” {amit-shah|Amit Shah} asked: “There have been 1700 encounters in the country, but why are the encounters in Gujarat being inquired into.” Under other governments policemen shot suspects too, in Uttar Pradesh and in Andhra. Only here did Delhi send the CBI, and everybody could see why.",
+    "s": [
+     "r-org-modi07",
+     "n-oi-2010-07-25",
+     "n-tri-2010-07-26"
+    ]
+   }
+  },
+  {
+   "q": "Who bore the responsibility?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "The man at the top, said the Left. The officers had acted “under the encouragement of the state government”. Therefore the chief minister should “take moral responsibility and quit office”. The party did not say that Modi had given an order. A court has not found that either. In 2007 the state had after all admitted the crime itself and arrested its own policemen.",
+    "s": [
+     "l-cpim-ishrat09",
+     "k-hrw-sohrab07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2007"
+     }
+    ],
+    "t": "The state of Gujarat had acted by the law, said the Right. Its own police had found out the deed and arrested the officers. Modi declared: “I am a law-abiding citizen”. He asked the courts not to go by moods but by facts. As for the CBI, the BJP saw in it an arm of the Congress, sent out before each election.",
+    "s": [
+     "r-org-modi07",
+     "n-tri-2010-07-26",
+     "w-sohrab"
+    ]
+   }
+  },
+  {
+   "q": "What does the acquittal tell us?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2007"
+     }
+    ],
+    "t": "We have found no statement of the Left on the ruling of 2026. In 2007 it had warned that the government of the state “cannot be entrusted with the case”. When 92 witnesses fall away, its people saw their fear come true. Three are dead, the staging was admitted, and nobody did it. The Supreme Court too calls that a serious concern.",
+    "s": [
+     "l-cpim-sohrab07",
+     "k-ll-sohrab26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2010"
+     }
+    ],
+    "t": "That the charge was made up, says the Right. On the day of his arrest Shah had said: “None of the allegations are true. Everything is politically motivated.” Four years later a judge let him go, for want of evidence, and no higher court has changed that. For the BJP he is the proof of how the Congress used the police of the Centre against its rivals.",
+    "s": [
+     "n-oi-2010-07-25",
+     "k-ll-sohrab26",
+     "w-sohrab"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "The leadership of the party",
+    "when": "8 September 2009",
+    "text": "The cold blooded murder of Ishrat Jahan and three others in June 2004 was sought to be covered up by a staged encounter.",
+    "s": [
+     "l-cpim-ishrat09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Minister in Gujarat until 2010",
+    "when": "25 July 2010",
+    "text": "All the allegations against me are fabricated. None of the allegations are true.",
+    "s": [
+     "n-oi-2010-07-25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In West Bengal too the police shot suspects in the 1970s and later. Did the Left ask for the CBI there?",
+    "a": "For the killings of the 1970s it did ask for trials, since its own people were among the dead. About shootings in its own time in office, as in Nandigram in 2007, it first spoke up for its police. There the High Court called in the CBI.",
+    "s": [
+     "w-nandigram-v"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the state of Gujarat itself admitted that the fight was staged, who did it?",
+    "a": "To that the acquittals give no answer. The BJP points to the courts. It has welcomed that Shah was cleared. For the three dead nobody has been made to answer in more than twenty years. The brother of Sohrabuddin Sheikh is still going to court.",
+    "s": [
+     "k-ll-sohrab26",
+     "k-hrw-sohrab07",
+     "w-sohrab"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Supreme Court, January 2010",
+   "t": "It saw a “strong suspicion that a deliberate attempt was made to destroy a human witness” and gave the case to the CBI.",
+   "s": [
+    "w-sohrab"
+   ]
+  },
+  {
+   "who": "Ravi Shankar Prasad, spokesman of the BJP, July 2010",
+   "t": "The part of the police of Andhra Pradesh, he said, “is not being investigated at all”.",
+   "s": [
+    "n-tri-2010-07-26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why did the witnesses fall silent?",
+   "t": "Some said that investigators had put words into their mouths. The family believes that they were afraid. A judge who had the case died in December 2014; the Supreme Court held in 2018 that he died of natural causes.",
+   "s": [
+    "w-sohrab",
+    "k-ll-sohrab26"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah",
+  "narendra-modi",
+  "sonia-gandhi"
+ ]
+}

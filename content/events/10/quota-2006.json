@@ -1,0 +1,485 @@
+{
+ "id": "quota-2006",
+ "chapter": 10,
+ "n": 4,
+ "when": "5 April 2006 to 10 April 2008",
+ "start": "2006-05-14",
+ "place": "New Delhi and the great colleges",
+ "touches": [
+  "delhi",
+  "maharashtra",
+  "tamil-nadu",
+  "uttarakhand"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.57
+  },
+  {
+   "n": "Mumbai",
+   "lon": 72.84,
+   "lat": 19.0
+  }
+ ],
+ "title": "Doctors in the street",
+ "oneLine": "More than half of the places in the best colleges of the state are open to all. Now every fourth is to go to the backward castes, and the hospitals stand still.",
+ "story": [
+  {
+   "h": "Sixteen years after Mandal",
+   "d": "5 April 2006",
+   "p": [
+    {
+     "t": "In {#8-mandal-1990|1990} V. P. Singh gave the backward castes 27 of every hundred posts in the service of the state. For the colleges of the Centre there is still no such rule. In April 2006 {arjun-singh|Arjun Singh}, the minister of education, promises one. In December the Constitution has already been changed for it, with the votes of all large parties.",
+     "s": [
+      "w-quota06",
+      "p-ls-2006-08-25",
+      "r-org-arjun06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "White coats and water cannon",
+   "d": "April and May 2006",
+   "p": [
+    {
+     "t": "Young doctors in Delhi and Mumbai march, for they fear for the places that go by marks alone. The police meet them with sticks, water and tear gas. After that the strike spreads through the country. At the All-India Institute, the best known hospital, the teachers stay at home as well. On 27 May about a hundred thousand people come to a rally in Delhi.",
+     "s": [
+      "w-quota06",
+      "n-dawn-2006-05-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Back to the patients",
+   "d": "31 May to December 2006",
+   "p": [
+    {
+     "t": "A committee is to add enough new places, so that nobody loses one. On 31 May the Supreme Court tells the doctors to go back to their patients, and they go. In December the Lok Sabha passes the law. Only the colleges of the minorities are left out of it.",
+     "s": [
+      "w-quota06",
+      "n-aj-2006-05-31",
+      "n-oi-2006-05-24",
+      "n-oi-2006-12-14",
+      "n-oi-2006-12-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the judges say",
+   "d": "2007 to 10 April 2008",
+   "p": [
+    {
+     "t": "For a year the Supreme Court keeps the new rule from being used. Then it lets it stand. But the sons and daughters of those who have already risen, whom the judges call the creamy layer, are not to profit from it. Since 2008 the backward castes have their places in the colleges of the Centre.",
+     "s": [
+      "w-akt08",
+      "w-quota06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And the poor of the upper castes?",
+   "d": "January 2019",
+   "p": [
+    {
+     "t": "Thirteen years later another government opens a new door. It gives ten of every hundred places to poor families who belong to none of these groups.",
+     "s": [
+      "w-103rd"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dawn-2006-05-16"
+   ],
+   "h": "Doctors’ strike in India spreads",
+   "t": [
+    "“Our protest is not meant to harass patients but to pressure the government to roll back its plan.”"
+   ],
+   "note": {
+    "t": "So said Nirupam Jha, a student leader at the All-India Institute.",
+    "s": [
+     "n-dawn-2006-05-16"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-oi-2006-05-23-p2"
+   ],
+   "h": "Battle for reservation just got murky!",
+   "t": [
+    "“It is just a rumour....”",
+    "“Nobody has died and we have nothing to do with it.”"
+   ],
+   "note": {
+    "t": "A message on the telephones had claimed that a striker had died. The answer is from Anirudh Lochan, one of the leaders of the strike.",
+    "s": [
+     "n-oi-2006-05-23-p2"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2006-05-31"
+   ],
+   "h": "Indian doctors call off strike",
+   "t": [
+    "“We will not countenance any inconvenience to the general public.”"
+   ],
+   "note": {
+    "t": "The sentence is from the judges.",
+    "s": [
+     "n-aj-2006-05-31"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 April 2006",
+    "t": "Arjun Singh promises places for the backward castes.",
+    "s": [
+     "w-quota06"
+    ]
+   },
+   {
+    "d": "14 May 2006",
+    "t": "After blows by the police the strike spreads through the country.",
+    "s": [
+     "w-quota06"
+    ]
+   },
+   {
+    "d": "31 May 2006",
+    "t": "The doctors go back to work.",
+    "s": [
+     "n-aj-2006-05-31"
+    ]
+   },
+   {
+    "d": "14 December 2006",
+    "t": "The Lok Sabha passes the law.",
+    "s": [
+     "n-oi-2006-12-14",
+     "p-ls-2006-12-14"
+    ]
+   },
+   {
+    "d": "10 April 2008",
+    "t": "The Supreme Court lets it stand.",
+    "s": [
+     "w-akt08"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Places for the backward castes",
+    "v": "27 per cent",
+    "note": "In colleges of the Centre",
+    "s": [
+     "w-akt08"
+    ]
+   },
+   {
+    "k": "People at the rally in Delhi, 27 May 2006",
+    "v": "About 100,000",
+    "s": [
+     "w-quota06"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The same door for all",
+  "right": "Fair, but to everyone"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), 17 May 2006, Rupchand Pal and Biman Bose of the CPI(M) and A. B. Bardhan of the CPI, May 2006, and Sujan Chakraborty of the CPI(M), December 2006.",
+  "right": "Rajnath Singh and Arun Jaitley, May 2006, S. S. Ahluwalia of the BJP, December 2006, and Organiser, April 2006."
+ },
+ "agree": [
+  {
+   "t": "The backward castes should have places in the colleges of the state.",
+   "s": [
+    "l-pd-quota06",
+    "n-oi-2006-05-29"
+   ]
+  },
+  {
+   "t": "The help should reach those who are really poor.",
+   "s": [
+    "l-pd-quota06",
+    "n-bs-2006-05-30",
+    "n-oi-2006-05-23"
+   ]
+  },
+  {
+   "t": "The help was meant for people and not for votes. Both suspected the government of thinking of the next election.",
+   "s": [
+    "n-oi-2006-05-23-p3",
+    "r-org-arjun06"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Are places by caste just?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "Sujan Chakraborty, CPI(M)",
+      "w": "2006"
+     }
+    ],
+    "t": "Yes, said the Left. The CPI(M) supported places for Dalits, for Adivasis and for the backward castes, on “the same principle as its application to jobs”. “We should look at the society as it is stratified”, Sujan Chakraborty told the Lok Sabha. But places alone do not free anybody, the party added, as long as land is not shared out. A. B. Bardhan of the CPI was pleased that a government of many parties had found the courage.",
+    "s": [
+     "l-pd-quota06",
+     "p-ls-2006-12-14",
+     "n-oi-2006-05-24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rajnath Singh, BJP",
+      "w": "2006"
+     },
+     {
+      "n": "Organiser",
+      "w": "2006"
+     }
+    ],
+    "t": "Yes, but merit counts as well, said the BJP. It had voted for the change of the Constitution, its president Rajnath Singh recalled, and it stood by that. “Merit should be protected too”, he added. In the weekly of the RSS one could read harder words that spring. “Quotas rarely lead to empowerment but certainly undermine excellence and encourage mediocrity”, it wrote. So the party said yes, and many of its voters in the street said no.",
+    "s": [
+     "n-oi-2006-05-29",
+     "n-bs-2006-05-30",
+     "r-org-arjun06"
+    ]
+   }
+  },
+  {
+   "q": "Who should be left out?",
+   "left": {
+    "by": [
+     {
+      "n": "Rupchand Pal, CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "Biman Bose, CPI(M)",
+      "w": "2006"
+     }
+    ],
+    "t": "Those who have already risen, said the Left. “The creamy layer in the OBC should not get any benefit”, said Biman Bose in Calcutta. The rule was to help “the poorer and needy sections among these communities”. Rupchand Pal wished that the chances of others would not suffer. With this the CPI(M) stood almost alone among the friends of the government, for the parties of the backward castes wanted no such line. Two years later the judges drew it.",
+    "s": [
+     "n-oi-2006-05-23-p3",
+     "n-oi-2006-05-23",
+     "l-pd-quota06",
+     "w-akt08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rajnath Singh, BJP",
+      "w": "2006"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2006"
+     }
+    ],
+    "t": "The question is also who is forgotten, said the BJP. In May 2006 its leaders met in Delhi and passed a resolution: the poor among the upper castes should get a share too. “Efforts must be taken to ensure that the benefits of reservation reach the most deprived”, said Rajnath Singh. Religion must never be the measure. Thirteen years later a government of this party gave ten of every hundred places to the poor of the upper castes.",
+    "s": [
+     "n-oi-2006-05-30",
+     "n-bs-2006-05-30",
+     "n-oi-2006-05-29",
+     "w-103rd"
+    ]
+   }
+  },
+  {
+   "q": "Which colleges should the rule hold for?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "Varkala Radhakrishnan, CPI(M)",
+      "w": "2006"
+     }
+    ],
+    "t": "Also for those that belong to businessmen, said the Left. That was where the fees were highest and the rules fewest. The CPI(M) asked the government to “immediately prepare a legislation for regulating all private higher educational institutions”. When the bill came, Varkala Radhakrishnan supported it “fully”, but found it unclear on whom it left out. The law reached only the colleges of the state. For the private ones Arjun Singh promised another bill.",
+    "s": [
+     "l-pd-quota06",
+     "p-ls-2006-08-25",
+     "n-oi-2006-12-14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "S. S. Ahluwalia, BJP",
+      "w": "2006"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2006"
+     }
+    ],
+    "t": "Also for those that belong to the minorities, said the Right. That Christian and Muslim colleges were free of it, S. S. Ahluwalia called “discriminatory” in December, and against the Constitution. A Dalit or a boy from a backward caste would find the door closed just there. The BJP had already said so in its resolution of May. He quoted Nehru, who had warned against thinking in terms of communities. The government did not give way.",
+    "s": [
+     "n-oi-2006-12-18",
+     "n-oi-2006-05-30"
+    ]
+   }
+  },
+  {
+   "q": "Who was to blame for the quarrel?",
+   "left": {
+    "by": [
+     {
+      "n": "Biman Bose, CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "Mohammad Salim, CPI(M)",
+      "w": "2006"
+     }
+    ],
+    "t": "The government had handled it badly, said Biman Bose. He condemned the blows of the police, asked for talks with the doctors and suspected that the elections of 2007 were behind the hurry. But the strike was not the voice of the whole country, said Mohammad Salim. “The ongoing agitation is not by all sections.” In 1990 the quarrel over Mandal had helped to bring down a government. This one held.",
+    "s": [
+     "n-oi-2006-05-23-p3",
+     "n-oi-2006-05-24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rajnath Singh, BJP",
+      "w": "2006"
+     },
+     {
+      "n": "Organiser",
+      "w": "2006"
+     }
+    ],
+    "t": "The government alone, said the Right. “Consensus building is a must for such initiatives”, said Rajnath Singh. “The UPA Government has failed on that score.” Organiser called the promise of April “a political stunt”, made while five states were voting. An “incapable and ineffective leadership”, said the president of the BJP, had let one trouble after another grow. He did not say that the plan should be dropped, for on that his own people were divided.",
+    "s": [
+     "n-oi-2006-05-29",
+     "r-org-arjun06",
+     "n-bs-2006-05-30",
+     "k-bs-rift06"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The Polit Bureau of the CPI(M)",
+    "role": "Statement",
+    "when": "17 May 2006",
+    "text": "Reservation should benefit the poorer and needy sections among these communities.",
+    "s": [
+     "l-pd-quota06"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Rajnath Singh",
+    "role": "President of the BJP, to its national executive",
+    "when": "29 May 2006",
+    "text": "Social fabric of the society must not be changed.",
+    "s": [
+     "n-oi-2006-05-29"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left wanted a line against those who had risen. Did it not weaken the rule of its own friends?",
+    "a": "The parties of the backward castes saw it like that. Whoever has just come up, they said, is still looked down upon, money or not. In the house a member of the DMK was “totally against debarring any group”. The Left answered with class: a rich farmer’s son needs no help from the state. The judges agreed with it in 2008. The line has stayed, and so has the quarrel about where to draw it.",
+    "s": [
+     "p-ls-2006-12-14",
+     "l-pd-quota06",
+     "w-akt08"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP was for the quota in Parliament and full of understanding for the strikers. What did it want?",
+    "a": "Both. It had voted for the change of the Constitution, and it did not want to lose the young people of the cities, who were its voters. At the meeting of May 2006 there was an open dispute. Arun Jaitley said that at the end there was “an unanimous resolution”. The way out was a third wish: help for the poor of the upper castes. In 2019 the party made it come true.",
+    "s": [
+     "n-oi-2006-05-30",
+     "n-oi-2006-05-29",
+     "k-bs-rift06",
+     "w-103rd"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "A. Krishnaswamy, DMK, December 2006",
+   "t": "The bill was “a historical event in this august House”.",
+   "s": [
+    "p-ls-2006-12-14"
+   ]
+  },
+  {
+   "who": "Paramjit Kaur Gulshan, a member from Punjab, December 2006",
+   "t": "“Better late than never.”",
+   "s": [
+    "p-ls-2006-12-14"
+   ]
+  },
+  {
+   "who": "Chatter Singh, who spoke for the backward castes, April 2008",
+   "t": "The judgment would “help them to uplift”.",
+   "s": [
+    "n-oi-2008-04-10"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the best colleges become worse?",
+   "t": "The opponents had foretold it. The number of places was raised at the same time. We have found no study that settles it.",
+   "s": [
+    "r-org-arjun06",
+    "n-oi-2006-05-24"
+   ]
+  }
+ ],
+ "people": [
+  "arjun-singh",
+  "manmohan-singh",
+  "arun-jaitley",
+  "v-p-singh"
+ ]
+}

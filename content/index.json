@@ -120,7 +120,7 @@
    "years": "2004–2014",
    "title": "The UPA decade",
    "about": "New rights laws, the nuclear deal, the Mumbai attack, scams and the Anna movement.",
-   "ready": false
+   "ready": true
   },
   {
    "n": 11,
@@ -294,6 +294,30 @@
    "t": "Business Standard, a daily for the world of business, was founded in Calcutta in 1975. It looks at politics with the eyes of people who care for the economy.",
    "s": [
     "w-bstd"
+   ]
+  },
+  "arab": {
+   "name": "Arab News",
+   "noPage": true,
+   "t": "Arab News, a daily in English from Jeddah in Saudi Arabia, was founded in 1975. Many Indians work in that country. From India it printed reports of its own and of the large news agencies.",
+   "s": [
+    "w-arabnews"
+   ]
+  },
+  "aj": {
+   "name": "Al Jazeera",
+   "noPage": true,
+   "t": "Al Jazeera, a television station from Doha in Qatar, was founded in 1996. The state of Qatar pays for it. Its English pages report from India for readers all over the world.",
+   "s": [
+    "w-aljaz"
+   ]
+  },
+  "oi": {
+   "name": "OneIndia",
+   "noPage": true,
+   "t": "OneIndia, a news site from Bengaluru, printed in these years what the agency United News of India sent from Delhi and the states.",
+   "s": [
+    "w-oneindia"
    ]
   }
  }

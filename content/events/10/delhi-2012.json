@@ -1,0 +1,438 @@
+{
+ "id": "delhi-2012",
+ "chapter": 10,
+ "n": 15,
+ "when": "16 December 2012 to 2 April 2013",
+ "start": "2012-12-16",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.17,
+   "lat": 28.56
+  }
+ ],
+ "title": "A winter in Delhi",
+ "oneLine": "After a crime on a bus young people fill the avenues in front of the President’s palace. They want to be able to go home safely at night.",
+ "care": "This page speaks of sexual violence. It says as little as possible about the crime and does not name the woman.",
+ "story": [
+  {
+   "h": "A bus in the evening",
+   "d": "16 December 2012",
+   "p": [
+    {
+     "t": "A student of physiotherapy, 23, and a friend come out of a cinema and get into a private bus. Six men attack them there. She dies thirteen days later in a hospital in Singapore. Two days after the crime all of Parliament is horrified, and the home minister promises a quick trial.",
+     "s": [
+      "w-delhi12",
+      "p-ls-2012-12-18",
+      "n-aj-2012-12-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The avenue of the kings",
+   "d": "21 to 29 December 2012",
+   "p": [
+    {
+     "t": "Now something happens that nobody has called for. By the thousand students walk to India Gate and up to the palace of the President. No party leads them. The police use water in the cold and tear gas. It is not only about this one crime, say their placards, but about every way home, every bus, every police station that sends women away.",
+     "s": [
+      "w-delhi12",
+      "n-tri-2012-12-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty-nine days",
+   "d": "22 December 2012 to 23 January 2013",
+   "p": [
+    {
+     "t": "The government asks three jurists, led by the old judge J. S. Verma, what must change. 80,000 letters reach them. In 29 days the report is done. It asks for a great deal: police that take down every complaint, trials for soldiers in ordinary courts, no more exception for husbands. It is against the death penalty.",
+     "s": [
+      "w-delhi12",
+      "k-prs-verma"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new law",
+   "d": "February to April 2013",
+   "p": [
+    {
+     "t": "On 3 February {manmohan-singh|Manmohan Singh}’s government issues an order, and in March Parliament passes a law. Stalking, secret filming and attacks with acid become crimes of their own. In the worst cases the law allows death. Husbands stay exempt, and the soldiers too are left out.",
+     "s": [
+      "w-cla13",
+      "k-prs-verma"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The end of the trial",
+   "d": "2013 to 2020",
+   "p": [
+    {
+     "t": "One accused is found dead in his cell. Four men are sentenced to death in September 2013 and hanged on 20 March 2020. The youngest, a minor, spends three years in a home.",
+     "s": [
+      "w-delhi12"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-aj-2012-12-20"
+   ],
+   "h": "Bus attack highlights India’s rape epidemic",
+   "t": [
+    "“It’s a day of national shame,”",
+    "“The police have their priorities skewed,”"
+   ],
+   "note": {
+    "t": "The first speaker is Jaya Bachchan, member of the Rajya Sabha, the second a journalist.",
+    "s": [
+     "n-aj-2012-12-20"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2012-12-23"
+   ],
+   "h": "Delhi’s shame",
+   "sub": "Public ire mounts: Protesters brave teargas, water cannons",
+   "t": [
+    "“We are no terrorists. We are students. What is wrong with the police? They are beating up girls”"
+   ],
+   "note": {
+    "t": "The words are those of a protester.",
+    "s": [
+     "n-tri-2012-12-23"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "16 December 2012",
+    "t": "The crime.",
+    "s": [
+     "w-delhi12"
+    ]
+   },
+   {
+    "d": "22 December 2012",
+    "t": "The government sets up the Verma committee.",
+    "s": [
+     "w-delhi12"
+    ]
+   },
+   {
+    "d": "29 December 2012",
+    "t": "The young woman dies.",
+    "s": [
+     "w-delhi12"
+    ]
+   },
+   {
+    "d": "23 January 2013",
+    "t": "The committee hands over its report.",
+    "s": [
+     "k-prs-verma"
+    ]
+   },
+   {
+    "d": "3 February 2013",
+    "t": "The government changes the law by an order.",
+    "s": [
+     "w-cla13"
+    ]
+   },
+   {
+    "d": "2 April 2013",
+    "t": "The new law is signed.",
+    "s": [
+     "w-cla13"
+    ]
+   },
+   {
+    "d": "20 March 2020",
+    "t": "Four men are hanged.",
+    "s": [
+     "w-delhi12"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Letters to the committee",
+    "v": "About 80,000",
+    "s": [
+     "w-delhi12"
+    ]
+   },
+   {
+    "k": "Days it needed",
+    "v": "29",
+    "s": [
+     "w-delhi12"
+    ]
+   },
+   {
+    "k": "Convicted",
+    "v": "5",
+    "note": "Four adults and one minor",
+    "s": [
+     "w-delhi12"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Not vengeance, but rights",
+  "right": "The guilty must hang"
+ },
+ "speakers": {
+  "left": "The CPI(M), January and February 2013, and Brinda Karat, January 2013.",
+  "right": "Sushma Swaraj and M. Venkaiah Naidu of the BJP, December 2012, Mohan Bhagwat of the RSS and Ravi Shankar Prasad, January 2013."
+ },
+ "agree": [
+  {
+   "t": "The police often did not take women seriously, and that had to end.",
+   "s": [
+    "l-cpim-verma13",
+    "r-dna-sushma12",
+    "p-ls-2012-12-18"
+   ]
+  },
+  {
+   "t": "Such trials must not drag on for years.",
+   "s": [
+    "p-ls-2012-12-18",
+    "l-cpim-verma13",
+    "r-dna-sushma12"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should the men die for it?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "The courts could decide that by the old law, said the Left. For the rarest of the rare cases, the CPI(M) reminded, the death penalty stood there already. To put it at the centre was “a diversion from the serious issues raised of State culpability”. Instead the party wanted higher minimum sentences in all cases and punishment for policemen who send women away.",
+    "s": [
+     "l-cpim-ordinance13",
+     "l-cpim-verma13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "2012"
+     },
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "2012"
+     }
+    ],
+    "t": "Yes, said the Right. “I have always maintained that rapist(s) should be punished with death sentence”, declared {sushma-swaraj|Sushma Swaraj}, and she asked for a special session of Parliament. M. Venkaiah Naidu wanted “death penalty or emasculation”. The BJP accused the government of cold hearts and slowness. The Verma committee, which had asked many people, advised against it.",
+    "s": [
+     "r-dna-sushma12",
+     "r-dh-naidu12",
+     "k-prs-verma"
+    ]
+   }
+  },
+  {
+   "q": "Where does the violence come from?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2013"
+     }
+    ],
+    "t": "From power, said the Left, of men over women, of the rich over the poor, of high castes over low. {brinda-karat|Brinda Karat} contradicted the idea that it was a disease of the big cities: “the largest number of rapes occur in rural areas”. It is Dalits and Adivasis above all whom it hits. When it happens in a village, nobody lights candles in Delhi.",
+    "s": [
+     "k-bs-bhagwat13",
+     "l-cpim-verma13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "mohan-bhagwat",
+      "w": "2013"
+     },
+     {
+      "n": "Organiser",
+      "w": "2013"
+     }
+    ],
+    "t": "From a loss of the old values, said the Right. {mohan-bhagwat|Mohan Bhagwat} of the RSS was reported as saying that such crimes hardly happen in “Bharat”, but often in “India”. He meant the village and the city shaped by the West. When there was an outcry, his spokesman said that newspapers had distorted the speech. The BJP explained that he had spoken of respect for women.",
+    "s": [
+     "k-bs-bhagwat13",
+     "r-org-misquoted13"
+    ]
+   }
+  },
+  {
+   "q": "Was the law of 2013 good enough?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "It took out only what was convenient, said the Left. The order of February had “done injustice to the Verma Committee report”. Left out were the soldiers in the border states and the officers who look away. The CPI(M) also found it wrong that the government did this by an order, three weeks before Parliament met. What helped women in the law, it welcomed.",
+    "s": [
+     "l-cpim-ordinance13",
+     "k-prs-verma"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "2012"
+     }
+    ],
+    "t": "It was high time, said the Right, and it pressed for speed. The BJP had wanted the session at once and voted for the law in March. For the points about soldiers and husbands, as far as we have found, it did not fight. In 2018 its own government went further and brought in the death penalty for crimes against small children.",
+    "s": [
+     "r-dna-sushma12",
+     "w-cla13",
+     "w-cla18"
+    ]
+   }
+  },
+  {
+   "q": "Can there be rape within marriage?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "Yes, said the Left. In February 2013 the CPI(M) reproached the government for having picked what suited it from the report, and the committee had said that a wedding is no consent for life. But in its own note to the committee in January the party had not mentioned the point at all. The new penal code of 2023 keeps the exception.",
+    "s": [
+     "k-prs-verma",
+     "l-cpim-verma13",
+     "l-cpim-ordinance13",
+     "k-bs-marital24",
+     "k-lb-marital26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Government of the BJP",
+      "w": "2024"
+     }
+    ],
+    "t": "Violence in marriage is wrong, but one should not call it that, said the government of the BJP in the Supreme Court in 2024. There were other laws against it, and to treat husbands like strangers could shake the bond of marriage. The matter was one for society and Parliament. The court means to begin its hearing on 12 January 2027.",
+    "s": [
+     "k-bs-marital24",
+     "k-lb-marital26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "brinda-karat",
+    "who": "Brinda Karat",
+    "role": "Polit Bureau of the CPI(M)",
+    "when": "4 January 2013",
+    "text": "The Dalits and Adivasis are the ones who mostly get raped.",
+    "s": [
+     "k-bs-bhagwat13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "sushma-swaraj",
+    "who": "Sushma Swaraj",
+    "role": "Leader of the opposition in the Lok Sabha, BJP",
+    "when": "December 2012",
+    "text": "I have always maintained that rapist(s) should be punished with death sentence.",
+    "s": [
+     "r-dna-sushma12"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left speaks of power. In West Bengal its own government had doubted victims too. Does its measure hold for itself?",
+    "a": "In several cases there, women’s groups accused the police of the Left Front of looking away, in Nandigram for instance. {#10-nandigram-2007|The page about Nandigram} tells of it. In its papers on Delhi the party does not speak of that.",
+    "s": [
+     "l-cpim-verma13",
+     "w-nandigram-v"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the head of the RSS was misquoted, what did he say?",
+    "a": "His spokesman said that parts had been torn out, but the weekly did not print the passage in question with it. The BJP did not deny the words. It asked that they be seen “in perspective”: he had meant tradition and respect for women.",
+    "s": [
+     "r-org-misquoted13",
+     "k-bs-bhagwat13"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "J. S. Verma’s committee, 23 January 2013",
+   "t": "“Marriage should not be considered as an irrevocable consent to sexual acts.”",
+   "s": [
+    "k-prs-verma"
+   ]
+  },
+  {
+   "who": "Sushilkumar Shinde, home minister, 18 December 2012",
+   "t": "“If there are any lapses, strict action will be taken against the police officers concerned.”",
+   "s": [
+    "p-ls-2012-12-18"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Has it become safer?",
+   "t": "The police count more cases than before 2012. That can mean more crimes or more women who dare to go to the police. Most trials still end with an acquittal, and in the villages little has been studied.",
+   "s": [
+    "w-cla13",
+    "w-delhi12"
+   ]
+  }
+ ],
+ "people": [
+  "manmohan-singh",
+  "sushma-swaraj",
+  "brinda-karat",
+  "mohan-bhagwat"
+ ]
+}

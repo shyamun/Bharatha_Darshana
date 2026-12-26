@@ -1,0 +1,443 @@
+{
+ "id": "programme-2004",
+ "chapter": 10,
+ "n": 1,
+ "when": "27 May 2004 to October 2005",
+ "start": "2004-05-27",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "west-bengal",
+  "kerala",
+  "bihar",
+  "jharkhand"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Held up from outside",
+ "oneLine": "A government of many parties stands on the shoulders of communists who do not want to sit in it. So it has to write down what it may do.",
+ "story": [
+  {
+   "h": "One paper, many authors",
+   "d": "27 May 2004",
+   "p": [
+    {
+     "t": "{manmohan-singh|Manmohan Singh} has been Prime Minister for five days when {sonia-gandhi|Sonia Gandhi} and her allies show a common programme. It promises work for the poor in the villages, a better law on information, and the end of the law against terror. Companies of the state that earn money shall stay with the state. The four Left parties have read the draft and agree “broadly”. They will hold up the government, but they send no minister. Partners from the states have found their wishes in it too. For a party from Telangana there is a line about a new state, and for one from Bihar the hope of money.",
+     "s": [
+      "p-cmp04",
+      "l-pd-cmp04",
+      "n-tri-2004-05-28",
+      "n-tri-2004-05-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A communist in the big chair",
+   "d": "4 June 2004",
+   "p": [
+    {
+     "t": "The Lok Sabha needs a Speaker. {somnath-chatterjee|Somnath Chatterjee} of the CPI(M) is chosen without an opponent, and {atal-bihari-vajpayee|Atal Bihari Vajpayee} himself puts his name forward too. So a communist keeps order in the house. On the same day a new council is set up to advise the government. Its head is Sonia Gandhi, with the rank of a minister.",
+     "s": [
+      "p-ls-2004-06-04",
+      "w-somnathc",
+      "n-tri-2004-06-05",
+      "w-nac"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“The tainted ministers must go”",
+   "d": "June to August 2004",
+   "p": [
+    {
+     "t": "Some of the new ministers have cases in court. The best known is {lalu-prasad|Lalu Prasad}, who now runs the railways. The BJP and its friends shout until both houses close for the day. The Congress and its friends call the men innocent and say that the BJP measures others more strictly than itself. In August the budget of a whole country passes without a debate, because the opposition stays away.",
+     "s": [
+      "n-arab-2004-06-10",
+      "n-tri-2004-06-08",
+      "n-dawn-2004-08-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first quarrel",
+   "d": "26 June to October 2005",
+   "p": [
+    {
+     "t": "The government wants to sell a tenth of BHEL, a company of the state that builds power plants. The communists call that a broken promise. {prakash-karat|Prakash Karat} stays away from the talks with the government. In October Sonia Gandhi tells him that the sale is off. For three more years the two sides argue and stay together.",
+     "s": [
+      "n-tri-2005-06-27",
+      "l-left-bhel05",
+      "n-bs-2005-10-07",
+      "l-cpim-res08"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-arab-2004-06-10"
+   ],
+   "h": "BJP Paralyzes Parliament for Second Day",
+   "t": [
+    "“Manmohan Singh is an honorable man.”",
+    "“The country expects him to assert himself in order to uphold the principles of probity in public life”"
+   ],
+   "note": {
+    "t": "Both sentences are from Arun Jaitley, who spoke for the BJP.",
+    "s": [
+     "n-arab-2004-06-10"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2005-06-27"
+   ],
+   "h": "Left’s jolt to UPA",
+   "sub": "To stay away from coordination committee meetings",
+   "t": [
+    "“No useful purpose will be served in attending meetings of the coordination committee.”"
+   ],
+   "note": {
+    "t": "So said Prakash Karat.",
+    "s": [
+     "n-tri-2005-06-27"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 May 2004",
+    "t": "The common programme is made public.",
+    "s": [
+     "p-cmp04"
+    ]
+   },
+   {
+    "d": "4 June 2004",
+    "t": "Somnath Chatterjee becomes Speaker. Sonia Gandhi is to head a new council of advisers.",
+    "s": [
+     "p-ls-2004-06-04",
+     "n-tri-2004-06-05"
+    ]
+   },
+   {
+    "d": "26 August 2004",
+    "t": "The budget passes without a debate. The opposition stays away.",
+    "s": [
+     "n-dawn-2004-08-27"
+    ]
+   },
+   {
+    "d": "26 June 2005",
+    "t": "Prakash Karat stays away from the talks with the government because of BHEL.",
+    "s": [
+     "n-tri-2005-06-27"
+    ]
+   },
+   {
+    "d": "October 2005",
+    "t": "The sale of BHEL is off.",
+    "s": [
+     "n-bs-2005-10-07"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Members of the four communist and socialist parties and their friends",
+    "v": "61",
+    "note": "They could bring the government down",
+    "s": [
+     "l-left-verdict04"
+    ]
+   },
+   {
+    "k": "Share of BHEL that was to be sold",
+    "v": "10 per cent",
+    "note": "In October 2005 the plan was given up",
+    "s": [
+     "r-org-bhel05",
+     "n-bs-2005-10-07"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Support with conditions",
+  "right": "In office, not in power"
+ },
+ "speakers": {
+  "left": "The four Left parties, 27 May 2004, the CPI(M), May 2005, Prakash Karat of the CPI(M), June 2005 and January 2006, and D. Raja of the CPI, January 2006.",
+  "right": "Arun Jaitley, June 2004 and December 2005, resolutions of the BJP, June 2004 and 2007, and Organiser, July 2005 and January 2019."
+ },
+ "agree": [
+  {
+   "t": "Somnath Chatterjee was the right man for the chair of the Speaker.",
+   "s": [
+    "p-ls-2004-06-04"
+   ]
+  },
+  {
+   "t": "A minister should be above suspicion.",
+   "s": [
+    "n-tri-2004-06-08",
+    "n-bs-2004-07-23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why support a government and not sit in it?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2006"
+     },
+     {
+      "n": "D. Raja, CPI",
+      "w": "2006"
+     }
+    ],
+    "t": "To keep the BJP out and stay free, said the Left. Its parties had views of their own on the sale of companies and on cheap grain for the poor. They would “advocate alternative policies in these matters while continuing to support the government”. D. Raja of the CPI was proud of it: for the first time the Left was “an influential partner in governance”. And Prakash Karat? “Our support to the government is not a zero-sum game”, he said.",
+    "s": [
+     "l-pd-cmp04",
+     "n-aj-2006-01-05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2004"
+     },
+     {
+      "n": "Organiser",
+      "w": "2005"
+     }
+    ],
+    "t": "Because power without duty is comfortable, said the Right. In June 2004 the BJP complained that the communists steered the ideas and the programme of the government, and yet did not have to answer for it. A year later, in the quarrel over BHEL, a writer in Organiser asked whether they were serious at all. First they shouted, says the article, and then it was “suddenly all quiet”. It suspected a silent understanding between the two.",
+    "s": [
+     "n-bs-2004-06-24",
+     "r-bjp-polres04",
+     "r-org-bhel05"
+    ]
+   }
+  },
+  {
+   "q": "Who governed, Manmohan Singh or Sonia Gandhi?",
+   "left": {
+    "by": [
+     {
+      "n": "The four Left parties",
+      "w": "2004"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2005"
+     }
+    ],
+    "t": "For the Left this was not the question. It looked at the programme and not at the two persons. When it was angry over BHEL, it wrote to the Prime Minister, and it also went to Sonia Gandhi, who led the alliance. After that meeting it noted that she had spoken for the alliance and not for the government. What it wanted was that the promises were kept, by whomever. “This, we think, directly violates the CMP”, said the letter, and CMP was the common programme.",
+    "s": [
+     "l-left-bhel05",
+     "n-bs-2005-07-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2004"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2005"
+     }
+    ],
+    "t": "She did, said the Right. In June 2004 the BJP called him “a selected prime minister bereft of real authority” and warned of Sonia Gandhi as a power outside the Constitution. Her council it named a super cabinet. At the end of 2005 Arun Jaitley read out what a paper in London had written: the Prime Minister was “in office but not in control”. Years later a writer in Organiser went through the council’s files: they showed that he had carried out her wishes.",
+    "s": [
+     "n-bs-2004-06-24",
+     "r-bjp-polres04",
+     "r-org-jubilee06",
+     "r-org-nac19",
+     "k-outl-backseat04"
+    ]
+   }
+  },
+  {
+   "q": "May a man with a case in court be a minister?",
+   "left": {
+    "by": [
+     {
+      "n": "Gurudas Dasgupta, CPI",
+      "w": "2004"
+     }
+    ],
+    "t": "It depends on the case, said the Left, but it did not feel well about it. Gurudas Dasgupta of the CPI made a difference: the tearing down of the mosque of Ayodhya had divided the nation, while the movement for Jharkhand, from which one of the ministers came, had been a fight “for self determination”. The headline over that report reads: “Tainted ministers trouble CPI”. For the noise in Parliament the Left blamed the BJP, whose members had attacked even the Speaker.",
+    "s": [
+     "n-bs-2004-07-23",
+     "l-pd-parl04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2004"
+     },
+     {
+      "n": "Vijay Kumar Malhotra, BJP",
+      "w": "2004"
+     }
+    ],
+    "t": "No, said the Right. “There is only one issue, the tainted ministers must go”, Vijay Kumar Malhotra told the house. Arun Jaitley praised the Prime Minister as an honourable man and asked him to act like one. When the BJP was in office, it had heard the same demand from the other side. Now it held the Congress to its own words: “They had put us in the dock on the issue and by the same yardstick, they should drop these tainted ministers.”",
+    "s": [
+     "n-arab-2004-06-10",
+     "n-tri-2004-06-08"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to take away the law against terror?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2005"
+     }
+    ],
+    "t": "Yes, and it had been promised, said the Left. After one year the CPI(M) drew up its account of the government. On the good side stood: “It has abolished Pota and adopted the Right to Information Act.” These were steps “to strengthen democratic rights”. On the other side stood what it missed, above all cheap grain for everybody. That the harder rules came back in another law, the UAPA, the statement does not say.",
+    "s": [
+     "l-cpim-oneyear05",
+     "p-cmp04",
+     "w-pota",
+     "w-uapa"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2007"
+     }
+    ],
+    "t": "No, said the Right, it was a present to a group of voters. “POTA was repealed by suggesting it was anti-Muslim”, says a resolution of the BJP. “This has adversely affected the fight against terrorism.” In June 2004 it already spoke of a government that is soft on terror. When bombs went off in the cities in the following years, it came back to this again and again, and in 2009 it promised a better POTA.",
+    "s": [
+     "r-bjp-votebank07",
+     "n-bs-2004-06-24",
+     "r-bjp-mani09"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "General secretary of the CPI(M)",
+    "when": "26 June 2005",
+    "text": "Therefore we have decided to regretfully suspend our participation in the coordination committee.",
+    "s": [
+     "n-tri-2005-06-27"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Spokesman of the BJP",
+    "when": "9 June 2004",
+    "text": "The country expects him to assert himself in order to uphold the principles of probity in public life.",
+    "s": [
+     "n-arab-2004-06-10"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left stopped the sale of BHEL. Did it not simply govern without answering for it?",
+    "a": "In a way, yes, and it was proud of it. The common programme gave it a paper to point to: companies that earn money would “generally” not be sold. The voters, though, could not vote the Left out of a ministry in which it did not sit. In 2009 it lost most of its seats all the same. By then it had left the government over something else, the treaty with America.",
+    "s": [
+     "p-cmp04",
+     "l-left-bhel05",
+     "l-cpim-review09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "For months the BJP kept Parliament from working. Did it itself have ministers with charges against them?",
+    "a": "Its opponents said so. The party of Lalu Prasad called it an irony that L. K. Advani and George Fernandes led the protest, since both had been under attack themselves when they were ministers. And the BJP admitted that the Congress had once put it “in the dock on the issue”. It now paid that back. For the country this meant that the budget of 2004 passed without a debate.",
+    "s": [
+     "n-arab-2004-06-10",
+     "n-tri-2004-06-05",
+     "n-tri-2004-06-08",
+     "n-dawn-2004-08-27"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Rashtriya Janata Dal of Lalu Prasad, June 2004",
+   "t": "“We are ready with all documentary proof to take on the Opposition attack on the floor of the House.” The men who complained, it said, had cases themselves.",
+   "s": [
+    "n-tri-2004-06-05"
+   ]
+  },
+  {
+   "who": "The Telangana Rashtra Samithi, May 2004",
+   "t": "It got a sentence in the programme about a new state of Telangana. The Left did not like that sentence.",
+   "s": [
+    "n-tri-2004-05-28",
+    "k-bs-left04"
+   ]
+  },
+  {
+   "who": "Aijaz Ahmad, who thinks for the Left, 2006",
+   "t": "At best the Left parties were “like a court of higher appeal” for bad decisions of the government.",
+   "s": [
+    "n-aj-2006-01-05"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much did Sonia Gandhi decide?",
+   "t": "Her council wrote drafts for several laws, among them those on information and on work. Its opponents called it a second government. Sonia Gandhi herself wrote in 2026 that it was “a purely advisory body with no executive authority”.",
+   "s": [
+    "w-nac",
+    "r-org-nac19",
+    "k-bs-nac26"
+   ]
+  }
+ ],
+ "people": [
+  "manmohan-singh",
+  "sonia-gandhi",
+  "somnath-chatterjee",
+  "prakash-karat",
+  "lalu-prasad",
+  "atal-bihari-vajpayee",
+  "arun-jaitley"
+ ]
+}

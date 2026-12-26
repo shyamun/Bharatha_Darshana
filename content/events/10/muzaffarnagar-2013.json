@@ -1,0 +1,386 @@
+{
+ "id": "muzaffarnagar-2013",
+ "chapter": 10,
+ "n": 13,
+ "state": "uttar-pradesh",
+ "when": "27 August 2013 to 12 August 2026",
+ "start": "2013-09-07",
+ "place": "Muzaffarnagar, Uttar Pradesh",
+ "touches": [
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Muzaffarnagar",
+   "lon": 77.7,
+   "lat": 29.47
+  },
+  {
+   "n": "Lucknow",
+   "lon": 80.95,
+   "lat": 26.85
+  }
+ ],
+ "title": "Neighbours in the sugar cane",
+ "oneLine": "Hindu and Muslim farmers have grown sugar cane side by side here for generations. After ten days in the late summer of 2013 fifty thousand people no longer dare to go home.",
+ "care": "This page speaks of killings, of sexual violence and of people who were driven from their homes because of their faith.",
+ "story": [
+  {
+   "h": "Three young men",
+   "d": "Kawal, 27 August 2013",
+   "p": [
+    {
+     "t": "In the village of Kawal two Hindu cousins kill a young Muslim, and a crowd kills the two cousins. Some say that it was about a girl who was pestered, others that a motorcycle ran into a bicycle. A film goes from telephone to telephone that is said to show the death of the cousins. It is old and comes from Pakistan.",
+     "s": [
+      "w-muzaffar",
+      "l-cpim-formula13",
+      "k-itv-sahai16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Speeches",
+   "d": "30 August to 7 September",
+   "p": [
+    {
+     "t": "Meetings are forbidden, and they are held all the same. First Muslim politicians speak to a crowd, then Hindu ones. On 7 September more than a hundred thousand farmers, most of them Jats, come to Nagla Mandaur. Leaders of the BJP speak there. On the way home a crowd attacks the farmers near Jauli.",
+     "s": [
+      "w-muzaffar",
+      "k-itv-sahai16",
+      "l-cpim-formula13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The villages",
+   "d": "7 to 17 September 2013",
+   "p": [
+    {
+     "t": "In the night after that men go to the houses of Muslims, with whom they worked in the fields the day before. The army comes. When it is quiet again, 62 people are dead, 42 of them Muslims and 20 Hindus. Women report rapes. Some 50,000 people, nearly all of them Muslims, live in camps.",
+     "s": [
+      "w-muzaffar",
+      "n-tri-2013-09-09",
+      "k-aj-rape23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A winter in tents",
+   "d": "Until March 2014",
+   "p": [
+    {
+     "t": "Chief minister {akhilesh-yadav|Akhilesh Yadav} is forty years old. His father {mulayam-singh-yadav|Mulayam Singh Yadav} says that there are no victims in the camps any more, only plotters. A commission of the state counts 34 dead children, ten to twelve of them in the camps. In March 2014 the Supreme Court says that the government was at first sight negligent. In May the {#10-election-2014|BJP} wins 71 of the state’s 80 seats.",
+     "s": [
+      "k-mp-camps13",
+      "k-dh-sc14",
+      "w-ge14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nobody was it",
+   "d": "2016 to 2026",
+   "p": [
+    {
+     "t": "A judge finds that the police slept, and that leaders of both communities had stirred people up. Seven men get life for the murder of the cousins. Of the first 41 judgments the other forty end with acquittals, since the witnesses no longer want to have seen anything. In 2023 two men get twenty years for a rape. In 2021 and in August 2026 the state withdraws the cases about the speeches.",
+     "s": [
+      "k-itv-sahai16",
+      "k-dh-40of41",
+      "k-aj-rape23",
+      "k-scroll-som21",
+      "k-out-drop26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2013-09-09"
+   ],
+   "h": "Muzaffarnagar death toll rises to 21 as Army moves in",
+   "sub": "Violence spreads to several rural areas",
+   "t": [
+    "At least 10 more persons were killed in spiralling violence in Muzaffarnagar on Sunday, taking the toll to 21"
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-bs-2013-09-15"
+   ],
+   "h": "UP Govt did not act on time in Muzaffarnagar: CPI(M)",
+   "t": [
+    "“The state government and administration didn’t act on time, leading to terrible loss of life and property.”",
+    "“All voices of moderation were immediately silenced.”"
+   ],
+   "note": {
+    "t": "The speaker is S. K. Saidul Haque, a member of parliament of the CPI(M).",
+    "s": [
+     "n-bs-2013-09-15"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 August 2013",
+    "t": "Three young men are killed in Kawal.",
+    "s": [
+     "w-muzaffar"
+    ]
+   },
+   {
+    "d": "7 September 2013",
+    "t": "After a great meeting the violence spreads to the villages.",
+    "s": [
+     "w-muzaffar"
+    ]
+   },
+   {
+    "d": "17 September 2013",
+    "t": "The curfew ends and the army leaves.",
+    "s": [
+     "w-muzaffar"
+    ]
+   },
+   {
+    "d": "26 March 2014",
+    "t": "The Supreme Court calls the state negligent at first sight.",
+    "s": [
+     "k-dh-sc14"
+    ]
+   },
+   {
+    "d": "12 August 2026",
+    "t": "A court lets the state withdraw the case about the speeches of 31 August.",
+    "s": [
+     "k-out-drop26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed",
+    "v": "62",
+    "note": "42 Muslims and 20 Hindus",
+    "s": [
+     "w-muzaffar"
+    ]
+   },
+   {
+    "k": "Driven from their homes",
+    "v": "About 50,000",
+    "s": [
+     "w-muzaffar"
+    ]
+   },
+   {
+    "k": "Judgments by early 2019",
+    "v": "41",
+    "note": "40 with acquittals, one with convictions",
+    "s": [
+     "k-dh-40of41"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Made for the election",
+  "right": "The state had long taken sides"
+ },
+ "speakers": {
+  "left": "A delegation of the CPI(M), September 2013.",
+  "right": "Organiser, the weekly close to the RSS, September 2013."
+ },
+ "agree": [
+  {
+   "t": "The government of the state did not act in time after the three deaths in Kawal.",
+   "s": [
+    "l-cpim-formula13",
+    "r-org-muzaffar13",
+    "k-itv-sahai16"
+   ]
+  },
+  {
+   "t": "The meeting of 7 September set off the violence.",
+   "s": [
+    "l-cpim-formula13",
+    "r-org-secular13"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who wanted the violence?",
+   "left": {
+    "by": [
+     {
+      "n": "Delegation of the CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "The BJP and the RSS, said the Left, because an election was coming. At the great meeting the stage “was utilised by leaders of the BJP”, wrote the delegation. Whoever spoke of calm was booed. The CPI(M) also saw a series of clashes in the state over a year before that. The minority had suffered “immeasurably more in terms of loss of lives, homes, property and livestock”.",
+    "s": [
+     "l-cpim-formula13",
+     "l-cpim-muzaffar13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ravindra Agrawal in Organiser",
+      "w": "2013"
+     }
+    ],
+    "t": "The government in Lucknow, said the Right. “The seeds of this communal tension had been sown by ruling Samajwadi Party”, wrote Organiser: it gave money to Muslim girls only and let suspects go. When the farmers came peacefully from their meeting, they were attacked. The BJP’s speakers had only given words to an anger that was there already.",
+    "s": [
+     "r-org-muzaffar13",
+     "r-org-secular13"
+    ]
+   }
+  },
+  {
+   "q": "Why did nobody stop it?",
+   "left": {
+    "by": [
+     {
+      "n": "Delegation of the CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "Because Akhilesh Yadav’s government hesitated, said the Left, although his party called itself secular. “It is incomprehensible that after 3 deaths in one day (27th), no decisive action was taken.” Officers were transferred in the middle of the crisis, meetings were forbidden and then allowed to happen. In the camps the delegation found people without the food that had been promised.",
+    "s": [
+     "l-cpim-formula13",
+     "n-bs-2013-09-15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ravindra Agrawal in Organiser",
+      "w": "2013"
+     },
+     {
+      "n": "Mukhtar Abbas Naqvi, BJP",
+      "w": "2013"
+     }
+    ],
+    "t": "Because it did not want to touch its own voters, said the Right. Fourteen men had been arrested after Kawal and were let go again; the judge’s report said later that this looked like favour for one side. “The law and orders situation in the State has gone to dogs”, wrote Organiser. The visits of Congress leaders Naqvi called “secular tourism on communal riots and nothing else”.",
+    "s": [
+     "r-org-muzaffar13",
+     "r-org-naqvi13",
+     "k-itv-sahai16"
+    ]
+   }
+  },
+  {
+   "q": "What did the courts make of it?",
+   "left": {
+    "by": [
+     {
+      "n": "Delegation of the CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "Hardly any justice, said the Left. Witnesses who live next door to those they accuse fall silent. The government of the BJP in Lucknow took back the cases against its own leaders in 2021, and again in 2026. In February 2026 another 22 accused were acquitted, because nothing could be proved against them. Thousands of families have never gone back to their villages.",
+    "s": [
+     "k-bs-acq26",
+     "k-scroll-som21",
+     "k-out-drop26",
+     "k-dh-40of41"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The BJP in Muzaffarnagar",
+      "w": "2021"
+     }
+    ],
+    "t": "The cases about the speeches had been made up by the old government, said the BJP. An investigation found nothing against Sangeet Som, who had been accused because of the false film. A court accepted that in 2021. The judge of 2026 called the last case one born of political rivalry. It had been about a forbidden meeting, not about a killing.",
+    "s": [
+     "k-scroll-som21",
+     "k-out-drop26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Delegation of the CPI(M)",
+    "role": "After a visit to the villages and camps",
+    "when": "September 2013",
+    "text": "The Government and the administrative failure are responsible for the terrible loss of life and property.",
+    "s": [
+     "l-cpim-formula13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Mukhtar Abbas Naqvi",
+    "role": "Vice-president of the BJP",
+    "when": "September 2013",
+    "text": "People want action and not words.",
+    "s": [
+     "r-org-naqvi13"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Twenty Hindus died as well, and the farmers were attacked first on 7 September. Did the Left say so?",
+    "a": "It did, but briefly. The report of its delegation names the two cousins, the attack at Jauli and a murdered reporter. Its verdict all the same fell on one side, since most of the dead and nearly all of those driven out were Muslims.",
+    "s": [
+     "l-cpim-formula13",
+     "w-muzaffar"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Leaders of the BJP spoke at a forbidden meeting while a false film went round. Did they not share the blame?",
+    "a": "They denied it, and no court has found them guilty. But the judge’s report counted the speeches of both communities among the causes. After the change of government in Lucknow the cases about them never came to a judgment.",
+    "s": [
+     "k-itv-sahai16",
+     "k-scroll-som21",
+     "k-out-drop26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Supreme Court, 26 March 2014",
+   "t": "It held the government of the state “responsible for being negligent at the initial stage”, at first sight.",
+   "s": [
+    "k-dh-sc14"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What began it?",
+   "t": "A girl who was pestered or a collision on the road: both versions stand in the files. The judge’s report did not settle it for everybody. What is certain is that the film was false.",
+   "s": [
+    "w-muzaffar",
+    "k-itv-sahai16"
+   ]
+  }
+ ],
+ "people": [
+  "akhilesh-yadav",
+  "mulayam-singh-yadav"
+ ]
+}

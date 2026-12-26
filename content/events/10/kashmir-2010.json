@@ -1,0 +1,375 @@
+{
+ "id": "kashmir-2010",
+ "chapter": 10,
+ "n": 9,
+ "state": "jammu-and-kashmir",
+ "when": "30 April to 25 September 2010",
+ "start": "2010-06-11",
+ "place": "Srinagar, Jammu and Kashmir",
+ "touches": [
+  "jammu-and-kashmir",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Machil",
+   "lon": 74.33,
+   "lat": 34.7
+  }
+ ],
+ "title": "A summer of stones",
+ "oneLine": "A schoolboy is hit by a tear-gas shell. For a hundred days young people in Kashmir throw stones and policemen shoot.",
+ "care": "This page speaks of children and young people who were killed.",
+ "story": [
+  {
+   "h": "Three men in Machil",
+   "d": "30 April 2010",
+   "p": [
+    {
+     "t": "It has been quiet in Kashmir. In 2008 many people voted, and since then the young {omar-abdullah|Omar Abdullah} governs. Then the army reports three dead intruders at the line of control. They were villagers. A man had promised them work as porters. In 2014 a military court finds soldiers guilty of the murder; three years later a tribunal suspends most of the sentences.",
+     "s": [
+      "w-kashmir10",
+      "w-omar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The boy with the schoolbag",
+   "d": "11 June 2010",
+   "p": [
+    {
+     "t": "In the old town of Srinagar people protest against the killing. A boy of seventeen is on his way home from his lessons. A shell of tear gas strikes his head and kills him. At his funeral stones fly, and the police shoot. The next is dead, and then the next. Schools stay shut, and shops open at night.",
+     "s": [
+      "w-kashmir10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The longest curfew",
+   "d": "September 2010",
+   "p": [
+    {
+     "t": "On 13 September alone at least seventeen people die. For the first time in years the whole valley may not leave the house. Some 110 people have been killed since the spring, nearly all of them young. Almost four thousand policemen have been hurt, most of them by stones.",
+     "s": [
+      "w-kashmir10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Visitors from Delhi",
+   "d": "20 to 25 September 2010",
+   "p": [
+    {
+     "t": "{manmohan-singh|Manmohan Singh} calls all parties together. A delegation flies to Srinagar. Some of its members, {sitaram-yechury|Sitaram Yechury} among them, drive to the houses of the separatists and listen. Then the government lets arrested students go, opens the schools and names three people who are to talk with everybody.",
+     "s": [
+      "w-kashmir10",
+      "n-tri-2010-09-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine years later",
+   "d": "2011 to 2019",
+   "p": [
+    {
+     "t": "The three write a report in 2012. Hardly anything of it is carried out. The law that shields soldiers, AFSPA, stays. In August 2019 the state itself is dissolved and turned into two territories ruled from Delhi. Chapter 12 will tell of that.",
+     "s": [
+      "w-interloc",
+      "w-omar"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2010-09-21"
+   ],
+   "h": "Delegation Reaches Out to Kashmir Separatists Amid Curfew",
+   "t": [
+    "[Demands were the] “complete demilitarisation of the state” [and the] “unconditional release of all political prisoners”"
+   ],
+   "note": {
+    "t": "The words are those of Syed Ali Geelani, the leader of the hard line among the separatists.",
+    "s": [
+     "n-tri-2010-09-21"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "30 April 2010",
+    "t": "The army kills three villagers in Machil.",
+    "s": [
+     "w-kashmir10"
+    ]
+   },
+   {
+    "d": "11 June 2010",
+    "t": "A schoolboy dies in Srinagar.",
+    "s": [
+     "w-kashmir10"
+    ]
+   },
+   {
+    "d": "13 September 2010",
+    "t": "The bloodiest day.",
+    "s": [
+     "w-kashmir10"
+    ]
+   },
+   {
+    "d": "20 September 2010",
+    "t": "The delegation of all parties comes to Srinagar.",
+    "s": [
+     "n-tri-2010-09-21"
+    ]
+   },
+   {
+    "d": "25 September 2010",
+    "t": "The government announces eight steps.",
+    "s": [
+     "w-kashmir10"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed that summer",
+    "v": "About 110",
+    "note": "May to 21 September",
+    "s": [
+     "w-kashmir10"
+    ]
+   },
+   {
+    "k": "Policemen hurt",
+    "v": "About 4,000",
+    "note": "Police of the state and of the Centre",
+    "s": [
+     "w-kashmir10"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Talk, and punish those who shot",
+  "right": "Do not take the shield away from the soldiers"
+ },
+ "speakers": {
+  "left": "Prakash Karat, general secretary of the CPI(M), at the meeting of all parties, September 2010.",
+  "right": "L. K. Advani and Arun Jaitley, August and September 2010, and Organiser, September 2010."
+ },
+ "agree": [
+  {
+   "t": "Kashmir belongs to India, and nobody wants a new Pakistan.",
+   "s": [
+    "l-karat-kashmir10",
+    "r-org-kashmir10",
+    "r-bjp-afspa10"
+   ]
+  },
+  {
+   "t": "The government of the state had lost touch with the young.",
+   "s": [
+    "l-karat-kashmir10",
+    "r-org-kashmir10"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who drove the young into the streets?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2010"
+     }
+    ],
+    "t": "Their anger, said the Left. “There can be no solution by just deploying the security forces to suppress such protests”, {prakash-karat|Prakash Karat} told the Prime Minister. He could find “no justification whatsoever” for such brutal methods of the police. Children sat in prisons. In 1947 the people of Kashmir had stood up against the raiders from Pakistan. Whoever treats them all as enemies today, he warned, drives them there.",
+    "s": [
+     "l-karat-kashmir10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2010"
+     },
+     {
+      "n": "Organiser",
+      "w": "2010"
+     }
+    ],
+    "t": "People in the background, said the Right. {arun-jaitley|Arun Jaitley} told the Rajya Sabha that young and old were “being trained in acts of sabotage by way of stone pelting”. {murli-manohar-joshi|Murli Manohar Joshi} saw a hand from outside in it. Organiser counted 872 such attacks in two months and blamed the parties of the valley as well, which outbid each other in faith and feeling.",
+    "s": [
+     "r-bjp-afspa10",
+     "r-org-kashmir10"
+    ]
+   }
+  },
+  {
+   "q": "Must the special law for the army go?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2010"
+     }
+    ],
+    "t": "It must be changed, said the Left. “The real issue is about the accountability of the security forces.” A soldier who kills an innocent man must stand before a court, and nobody may protect him. After Machil nobody could say any longer that such things are invented. Without firm steps, Karat said, one could not give people any trust again.",
+    "s": [
+     "l-karat-kashmir10",
+     "w-kashmir10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2010"
+     },
+     {
+      "n": "The BJP",
+      "w": "2010"
+     }
+    ],
+    "t": "No, said the Right. “The government should not under any circumstances consider lifting the Armed Forces Special Powers Act”, declared the BJP after a meeting at {l-k-advani|L. K. Advani}’s house. Soldiers who must fear a court for every shot cannot fight against terror. The army itself saw it so. The law stayed as it was.",
+    "s": [
+     "r-bjp-afspa10",
+     "w-kashmir10"
+    ]
+   }
+  },
+  {
+   "q": "Should one talk with the separatists?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2010"
+     }
+    ],
+    "t": "Yes, with everybody, said the Left. The Centre should offer talks “without any side setting pre-conditions”. That is why Yechury went to the house of Geelani, who did not want to come to the delegation. Kashmir had been promised rights of its own in 1947, and these had been hollowed out one by one. To give them back was the way to peace.",
+    "s": [
+     "l-karat-kashmir10",
+     "n-tri-2010-09-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2010"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2010"
+     }
+    ],
+    "t": "Not with people who want to break up India, said the Right. The BJP thought the visit to the separatists a mistake. There was nothing to negotiate about: “No power in the world can ever separate Kashmir from India.” Special rights had not brought peace but had kept up the thought of leaving. It asked that the Hindus who had been driven out in 1990 be heard too.",
+    "s": [
+     "r-org-kashmir10",
+     "r-bjp-afspa10",
+     "w-kashmir10"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "General secretary of the CPI(M)",
+    "when": "15 September 2010",
+    "text": "There can be no solution by just deploying the security forces to suppress such protests.",
+    "s": [
+     "l-karat-kashmir10"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Leader of the opposition in the Rajya Sabha, BJP",
+    "when": "6 August 2010",
+    "text": "From young children to women, youth, elderly people, are all being trained in acts of sabotage by way of stone pelting.",
+    "s": [
+     "r-bjp-afspa10"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In Nandigram the Left had let the police shoot at villagers in 2007. With what right did it scold in Srinagar?",
+    "a": "Its opponents asked that too. The party said that in Nandigram armed people had attacked. In Kashmir it demanded what the High Court had demanded there: that somebody answer for the dead.",
+    "s": [
+     "l-karat-kashmir10",
+     "w-nandigram-v"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP spoke of trained stone throwers. Does that hold for the boy with the schoolbag?",
+    "a": "He had not thrown anything, all reports agree. The BJP regretted the deaths. It did not go into single cases, and for the dead of Machil it left the matter to the army’s own court.",
+    "s": [
+     "w-kashmir10",
+     "r-bjp-afspa10"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mirwaiz Umar Farooq, moderate separatist, 20 September 2010",
+   "t": "He asked the visitors to “address the basic Kashmir issue”.",
+   "s": [
+    "n-tri-2010-09-21"
+   ]
+  },
+  {
+   "who": "Farooq Abdullah, National Conference, 2010",
+   "t": "Kashmir “will always remain a part of India”, he said, and asked at the same time that AFSPA be withdrawn.",
+   "s": [
+    "w-kashmir10"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the summer planned from Pakistan?",
+   "t": "The home minister hinted at that, the separatists denied it. That groups across the line tried to make use of it seems certain. What set it off were the three dead of Machil and the boy in Srinagar.",
+   "s": [
+    "w-kashmir10"
+   ]
+  }
+ ],
+ "people": [
+  "omar-abdullah",
+  "manmohan-singh",
+  "prakash-karat",
+  "arun-jaitley",
+  "l-k-advani",
+  "sitaram-yechury"
+ ]
+}

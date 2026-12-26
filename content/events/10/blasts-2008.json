@@ -1,0 +1,487 @@
+{
+ "id": "blasts-2008",
+ "chapter": 10,
+ "n": 9,
+ "when": "11 July 2006 to 29 September 2008",
+ "start": "2006-07-11",
+ "place": "Mumbai, Malegaon, Panipat, Hyderabad and Ajmer",
+ "touches": [
+  "maharashtra",
+  "haryana",
+  "telangana",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "Mumbai",
+   "lon": 72.83,
+   "lat": 19.05
+  },
+  {
+   "n": "Malegaon",
+   "lon": 74.53,
+   "lat": 20.55
+  },
+  {
+   "n": "Panipat",
+   "lon": 76.97,
+   "lat": 29.39
+  },
+  {
+   "n": "Hyderabad",
+   "lon": 78.47,
+   "lat": 17.36
+  },
+  {
+   "n": "Ajmer",
+   "lon": 74.64,
+   "lat": 26.45
+  }
+ ],
+ "title": "Who laid the bombs?",
+ "oneLine": "Bombs go off in trains, at graves and beside mosques. The police find culprits every time. Twenty years later nearly every one of them has been let go.",
+ "care": "This page speaks of attacks with many dead. Several of the cases are still before the courts.",
+ "story": [
+  {
+   "h": "Trains and graves",
+   "d": "2006 and 2007",
+   "p": [
+    {
+     "t": "On 11 July 2006 seven bombs tear open suburban trains in Mumbai. More than 180 people are dead. On 8 September bombs explode beside a mosque in the town of Malegaon, on a day when Muslims visit the graves of their families; 37 people die. In February 2007 the train to Pakistan burns near Panipat, with 68 dead. Bombs go off in the Mecca Masjid of Hyderabad in May and at the shrine of Ajmer in October.",
+     "s": [
+      "k-bs-trains25",
+      "k-ll-malegaon26",
+      "k-out-blasts18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first arrests",
+   "d": "2006 to 2008",
+   "p": [
+    {
+     "t": "Each time the police arrest young Muslim men. For Malegaon they take nine, and seven of them sit in jail for five years. Then, on 29 September 2008, a bomb kills six people in Malegaon again, and another a boy in Modasa. This time the police unit of Hemant Karkare arrests the Hindu ascetic Pragya Singh Thakur and a serving officer of the army, Prasad Purohit.",
+     "s": [
+      "k-out-blasts18",
+      "w-malegaon06",
+      "w-malegaon08",
+      "n-tri-2008-11-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new word",
+   "d": "2010",
+   "p": [
+    {
+     "t": "Now the old cases are opened again as well. In August 2010 the home minister, {p-chidambaram|P. Chidambaram}, warns of a new phenomenon, “saffron terrorism”. Saffron is the colour of Hindu monks. In the Rajya Sabha the BJP and Shiv Sena shout until the sitting is broken off.",
+     "s": [
+      "n-oi-2010-08-25",
+      "n-oi-2010-08-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One acquittal after another",
+   "d": "2017 to 2026",
+   "p": [
+    {
+     "t": "For Ajmer three men are found guilty in 2017, one of them already dead. In the cases of the Mecca Masjid and of the train to Pakistan all the accused go free. In July 2025 a High Court acquits the twelve Muslims convicted for the trains of Mumbai, and ten days later a court acquits Thakur, Purohit and five more. In April 2026 the last four in the first Malegaon case are let off.",
+     "s": [
+      "k-out-blasts18",
+      "k-ll-samjhauta19",
+      "k-bs-trains25",
+      "k-bs-malegaon25",
+      "k-ll-malegaon26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tri-2006-07-12"
+   ],
+   "h": "Terror strikes Mumbai, Srinagar",
+   "sub": "147 killed as ultras target suburban trains",
+   "t": [
+    "“All the dead and injured were removed to Bhagwathi hospital in half an hour,”"
+   ],
+   "note": {
+    "t": "The words are those of a station master.",
+    "s": [
+     "n-tri-2006-07-12"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2008-11-08"
+   ],
+   "h": "Malegaon: Lt Col’s arrest serious matter, says Antony",
+   "t": [
+    "“We will take all necessary action on the basis of the report of the police and the IB,”",
+    "“I am not here to give any judgement.”"
+   ],
+   "note": {
+    "t": "A. K. Antony was the minister of defence. IB is the Intelligence Bureau.",
+    "s": [
+     "n-tri-2008-11-08"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-oi-2010-08-27"
+   ],
+   "h": "PC’s ‘saffron terror’ remark rocks Rajya Sabha",
+   "t": [
+    "“There cannot be Bhagwa (saffron) terrorism,”",
+    "“He is trying to fight imaginary (saffron) terrorism,”"
+   ],
+   "note": {
+    "t": "The first speaker is Manohar Joshi of the Shiv Sena, the second Arun Jaitley of the BJP. PC is P. Chidambaram.",
+    "s": [
+     "n-oi-2010-08-27"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "11 July 2006",
+    "t": "Seven bombs in the trains of Mumbai.",
+    "s": [
+     "w-mumtrain06"
+    ]
+   },
+   {
+    "d": "8 September 2006",
+    "t": "Bombs in Malegaon.",
+    "s": [
+     "k-ll-malegaon26"
+    ]
+   },
+   {
+    "d": "18 February 2007",
+    "t": "The train to Pakistan burns.",
+    "s": [
+     "w-samjhauta"
+    ]
+   },
+   {
+    "d": "29 September 2008",
+    "t": "Bombs in Malegaon and Modasa.",
+    "s": [
+     "w-malegaon08"
+    ]
+   },
+   {
+    "d": "8 March 2017",
+    "t": "Three men are found guilty in the Ajmer case.",
+    "s": [
+     "k-out-blasts18"
+    ]
+   },
+   {
+    "d": "24 July 2025",
+    "t": "The Supreme Court suspends the acquittal in the case of the trains. The twelve stay free.",
+    "s": [
+     "k-air-trains25"
+    ]
+   },
+   {
+    "d": "31 July 2025",
+    "t": "All seven accused in the Malegaon case of 2008 are acquitted.",
+    "s": [
+     "k-bs-malegaon25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead in the trains of Mumbai",
+    "v": "More than 180",
+    "s": [
+     "k-bs-trains25"
+    ]
+   },
+   {
+    "k": "Dead in Malegaon, 2006",
+    "v": "37",
+    "s": [
+     "k-ll-malegaon26"
+    ]
+   },
+   {
+    "k": "Dead in the train to Pakistan",
+    "v": "68",
+    "note": "Most of them Pakistanis",
+    "s": [
+     "k-out-blasts18"
+    ]
+   },
+   {
+    "k": "Years the first men of Malegaon spent in jail",
+    "v": "5",
+    "note": "Discharged in 2016",
+    "s": [
+     "w-malegaon06"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The trail that was dropped",
+  "right": "A word that insulted millions"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), 2010, Brinda Karat, 2010, People’s Democracy, 2013, and the CPI(M), 2019.",
+  "right": "Organiser, the weekly close to the RSS, 2008 and 2010, Arun Jaitley of the BJP, 2010, and the BJP after the verdict of 2025."
+ },
+ "agree": [
+  {
+   "t": "Bombs among pilgrims and passengers are murder, whoever lays them.",
+   "s": [
+    "l-pd-innocent13",
+    "r-org-saffron10"
+   ]
+  },
+  {
+   "t": "The cases were badly investigated, and the families of the dead still have no answer.",
+   "s": [
+    "l-cpim-samjhauta19",
+    "k-tri-malegaon25",
+    "k-ll-samjhauta19"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Were there Hindu groups that laid bombs?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2010"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "Yes, said the Left, and the state looked away for too long. In July 2010 the Polit Bureau wrote that the government of the Congress “has been tardy in investigating these links”. In 2019 the party counted: “Between 2006 and 2008, there were six terrorist incidents perpetrated by a network of extreme Hindutva groups.” No court has confirmed such a network. In one case, Ajmer, three men were found guilty.",
+    "s": [
+     "l-cpim-hindutva10",
+     "l-cpim-samjhauta19",
+     "k-out-blasts18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2010"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2010"
+     }
+    ],
+    "t": "No, said the Right. “There is neither saffron terror nor any phenomenon of it”, wrote Organiser. Neither the RSS nor any known Hindu group had ever supported terror. {arun-jaitley|Arun Jaitley} accused the home minister of fighting something imaginary while the real danger grew. In 2025 the BJP saw itself confirmed by the acquittal. The verdict in the Ajmer case stands against this sentence.",
+    "s": [
+     "r-org-saffron10",
+     "n-oi-2010-08-27",
+     "k-tri-malegaon25",
+     "k-out-blasts18"
+    ]
+   }
+  },
+  {
+   "q": "May one speak of “saffron terror”?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2010"
+     }
+    ],
+    "t": "The thing had to be named, said the Left, but the word was badly chosen. Brinda Karat told the home minister not to speak of a colour: “He should have condemned such terror in the name of Hindutva”. For saffron belongs to many people who hurt nobody. What mattered to her was that somebody in the government had at last said aloud what the police had found in its own files.",
+    "s": [
+     "k-ia-karat10",
+     "l-cpim-hindutva10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Manohar Joshi, Shiv Sena",
+      "w": "2010"
+     },
+     {
+      "n": "Organiser",
+      "w": "2010"
+     }
+    ],
+    "t": "The word is an insult, said the Right. Saffron stands on the national flag and on the robes of monks. “There cannot be Bhagwa terrorism”, called Manohar Joshi, Bhagwa being the Hindi word for the colour. The Congress wanted to put Hindus and jihadis on one pair of scales, Organiser suspected, to win votes. The same people had always said that terror has no religion.",
+    "s": [
+     "n-oi-2010-08-27",
+     "r-org-saffron10"
+    ]
+   }
+  },
+  {
+   "q": "Were the innocent locked up?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2013"
+     }
+    ],
+    "t": "Yes, and most of them were young Muslims, said the Left. In 2013 its weekly told of 22 cases in which courts had found arrests to be wrong. This was a double wrong: “the arrest of innocent people means that the actual culprits go free.” Whoever is let out after years should get compensation and work, and policemen who forge proofs should be punished.",
+    "s": [
+     "l-pd-innocent13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2008"
+     },
+     {
+      "n": "BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, and some of them were Hindus, said the Right. In November 2008 Organiser wrote of two of the arrested: “Both have sustained injuries and their bodies bears marks of 18 days of physical torture.” They had been arrested for the bomb of Malegaon. For the BJP the seventeen years until the verdict were a plot of the Congress. Of the nine Muslims from the same town it said much less.",
+    "s": [
+     "r-org-malegaon08",
+     "k-tri-malegaon25",
+     "w-malegaon08"
+    ]
+   }
+  },
+  {
+   "q": "What do the acquittals prove?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "That the state no longer wanted to win, said the Left. When the accused in the case of the train to Pakistan went free, the party wrote: “The criminal justice system is being subverted to convey this chilling message.” The judge himself had complained of gaping holes. An act of terror, he said, had remained unsolved. That the agency had lost its proofs on orders from above, no court has established.",
+    "s": [
+     "l-cpim-samjhauta19",
+     "k-ll-samjhauta19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "That there never was a case, said the Right. After the verdict of 31 July 2025 the BJP demanded that the Congress say sorry to the Hindus. The court had been careful. It did not call the story invented. It said the proof was missing: “Mere suspicion cannot take the place of real proof.” Families of the dead have appealed, and the High Court has agreed to hear them.",
+    "s": [
+     "k-tri-malegaon25",
+     "k-bs-malegaon25",
+     "k-out-malegaon25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "The leadership of the party",
+    "when": "11 July 2010",
+    "text": "The Congress led UPA has been tardy in investigating these links.",
+    "s": [
+     "l-cpim-hindutva10"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Organiser",
+    "role": "Weekly close to the RSS",
+    "when": "5 September 2010",
+    "text": "There is neither saffron terror nor any phenomenon of it.",
+    "s": [
+     "r-org-saffron10"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 2019 the CPI(M) called Hindu groups the culprits in six attacks. Courts have confirmed that in one. Does it take that back?",
+    "a": "We have found no such sentence. The party puts the blame on the agency, which let its witnesses slip away. That is an opinion and not a proof. By the measure that the Left itself demands for young Muslims, those acquitted at Malegaon are innocent too.",
+    "s": [
+     "l-cpim-samjhauta19",
+     "k-out-blasts18",
+     "k-bs-malegaon25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "After the acquittals of 2025 the government of Maharashtra appealed only in the case of the Muslims. Is that one measure for all?",
+    "a": "The state took the acquittal of the twelve to the Supreme Court at once. Against the acquittal of Thakur and Purohit it was families of the dead who went to court. Whether the national agency will still do so was not to be found. In 2019 Thakur had been elected to the Lok Sabha for the BJP.",
+    "s": [
+     "k-air-trains25",
+     "k-out-malegaon25",
+     "w-pragya"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Asaduddin Owaisi, AIMIM, member for Hyderabad, 1 August 2025",
+   "t": "“A deliberately shoddy investigation/prosecution is responsible for the acquittal.”",
+   "s": [
+    "k-tri-malegaon25"
+   ]
+  },
+  {
+   "who": "The judge in the case of the train to Pakistan, 2019",
+   "t": "“There are gaping holes in the prosecution evidence and an act of terrorism has remained unsolved.”",
+   "s": [
+    "k-ll-samjhauta19"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who did it?",
+   "t": "For the trains of Mumbai, for Malegaon, for the Mecca Masjid and for the train to Pakistan nobody stands convicted today. The Supreme Court still has to decide on the trains, the High Court on Malegaon 2008.",
+   "s": [
+    "k-bs-trains25",
+    "k-air-trains25",
+    "k-out-malegaon25",
+    "k-ll-malegaon26",
+    "k-ll-samjhauta19",
+    "k-out-blasts18"
+   ]
+  }
+ ],
+ "people": [
+  "p-chidambaram",
+  "arun-jaitley"
+ ]
+}

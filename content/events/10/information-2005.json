@@ -1,0 +1,468 @@
+{
+ "id": "information-2005",
+ "chapter": 10,
+ "n": 2,
+ "when": "11 May to 12 October 2005",
+ "start": "2005-05-11",
+ "place": "New Delhi and every office in the country",
+ "touches": [
+  "delhi",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Beawar",
+   "lon": 74.32,
+   "lat": 26.1
+  }
+ ],
+ "title": "Ten rupees and a question",
+ "oneLine": "For the first time every Indian may ask the state what it does, and the state must answer within thirty days.",
+ "story": [
+  {
+   "h": "From a village to Delhi",
+   "d": "1996 to 2004",
+   "p": [
+    {
+     "t": "{#8-beawar-1996|In Beawar} in Rajasthan villagers, with {aruna-roy|Aruna Roy} among them, once sat in the street because they wanted to see the bills of their council. From this grew the demand for a law for the whole country. Vajpayee’s government had one passed in December 2002, but it never came into force. The new alliance promises a better one.",
+     "s": [
+      "k-chri-rajasthan",
+      "p-pib-foi02",
+      "w-rti",
+      "p-cmp04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“This is a historic day!”",
+   "d": "11 May 2005",
+   "p": [
+    {
+     "t": "The Lok Sabha debates the bill. Prime Minister {manmohan-singh|Manmohan Singh} asks the officials not to be afraid of it. It is not made to paralyse the government, he says, but to improve the way in which it deals with citizens. An old communist from Kerala, Varkala Radhakrishnan, calls out that this is a historic day. The house says yes, and the upper house soon after.",
+     "s": [
+      "p-ls-2005-05-11",
+      "p-ls-2005-05-11pm",
+      "n-dawn-2005-05-12",
+      "w-rti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty days",
+   "d": "From 12 October 2005",
+   "p": [
+    {
+     "t": "Since that October anybody may send a question and a small fee to an office. If no answer comes, a commission can fine the official. People ask for their ration cards and for the bill of a road. In ten years more than 17 million questions are asked. Some who ask too much pay with their lives. A group that keeps count knows of more than fifty murders.",
+     "s": [
+      "w-rti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Whose notes?",
+   "d": "2006 to 2013",
+   "p": [
+    {
+     "t": "In July 2006 the cabinet wants to keep back what officials write on the files. The protest is so loud that the plan stays in a drawer and is dropped in 2012. In June 2013 the commission decides that the six largest parties must answer questions as well. None of them does.",
+     "s": [
+      "n-oi-2006-07-21",
+      "k-finfo-rti12",
+      "n-bs-2013-06-04",
+      "r-org-cic13",
+      "w-rti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A smaller window",
+   "d": "2019 to 2026",
+   "p": [
+    {
+     "t": "In 2019 the government of the day gets the power to set the pay and the term of the commissioners. In 2023 a law on private data cuts out a sentence of the old law: that personal details may be given out if the public has a strong interest in them. In August 2026 the Supreme Court asks the government to explain that.",
+     "s": [
+      "w-rti",
+      "p-ls-rti19",
+      "k-bs-dpdp26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dawn-2005-05-12"
+   ],
+   "h": "Lok Sabha okays bill on information",
+   "t": [
+    "“This bill will ensure our institutions discharge their duties in the desired manner”"
+   ],
+   "note": {
+    "t": "The sentence is from the Prime Minister.",
+    "s": [
+     "n-dawn-2005-05-12"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-bs-2005-05-13"
+   ],
+   "h": "Information, at last",
+   "t": [
+    "“Otherwise, the common man will continue to be taken for a ride by a bureaucracy known for its penchant for secrecy.”"
+   ],
+   "note": {
+    "t": "The paper welcomed the law and asked for clearer rules on the commissions.",
+    "s": [
+     "n-bs-2005-05-13"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-oi-2006-07-21"
+   ],
+   "h": "Don’t curtail people’s right to know, Left warns Govt",
+   "t": [
+    "“We do not want any dilution of the law... We will raise the issue in and outside Parliament”"
+   ],
+   "note": {
+    "t": "Basudeb Acharia of the CPI(M) said this. The BJP was against the plan on the same day.",
+    "s": [
+     "n-oi-2006-07-21",
+     "n-oi-2006-07-21-p2"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "16 December 2002",
+    "t": "Parliament passes a first law. It never comes into force.",
+    "s": [
+     "p-pib-foi02",
+     "w-rti"
+    ]
+   },
+   {
+    "d": "11 May 2005",
+    "t": "The Lok Sabha passes the new one.",
+    "s": [
+     "p-ls-2005-05-11"
+    ]
+   },
+   {
+    "d": "12 October 2005",
+    "t": "It comes into force in the whole country.",
+    "s": [
+     "w-rti"
+    ]
+   },
+   {
+    "d": "1 November 2012",
+    "t": "The plan to keep back the notes of the officials is dropped.",
+    "s": [
+     "k-finfo-rti12"
+    ]
+   },
+   {
+    "d": "June 2013",
+    "t": "The commission says that parties must answer too.",
+    "s": [
+     "n-bs-2013-06-04"
+    ]
+   },
+   {
+    "d": "25 July 2019",
+    "t": "Parliament changes the rules for the commissioners.",
+    "s": [
+     "w-rti"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Questions in the first ten years",
+    "v": "More than 17.5 million",
+    "note": "About 4,800 a day",
+    "s": [
+     "w-rti"
+    ]
+   },
+   {
+    "k": "Murders that are linked to questions",
+    "v": "More than 50",
+    "note": "By the count of a group for human rights",
+    "s": [
+     "w-rti"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Won from below",
+  "right": "A light in the office"
+ },
+ "speakers": {
+  "left": "Varkala Radhakrishnan of the CPI(M), May 2005, Basudeb Acharia of the CPI(M) and Shamim Faizi of the CPI, July 2006, Brinda Karat of the CPI(M), June 2013, and the Left parties, 2009.",
+  "right": "Vasundhara Raje, December 2002, Arun Jaitley, July 2006, Prakash Javadekar, June 2013, Organiser, August 2013, Narendra Modi, October 2015, and Jitendra Singh, July 2019."
+ },
+ "agree": [
+  {
+   "t": "Citizens have a right to know what the state does.",
+   "s": [
+    "p-ls-2005-05-11",
+    "p-pib-foi02",
+    "n-bs-2015-10-16"
+   ]
+  },
+  {
+   "t": "The notes of the officials on the files should not be hidden.",
+   "s": [
+    "n-oi-2006-07-21",
+    "n-oi-2006-07-21-p2"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whose law is it?",
+   "left": {
+    "by": [
+     {
+      "n": "Varkala Radhakrishnan, CPI(M)",
+      "w": "2005"
+     },
+     {
+      "n": "The Left parties",
+      "w": "2009"
+     }
+    ],
+    "t": "The people’s, said the Left, and it had pushed the government to keep its word. Before the election of 2009 the four parties listed what their support had brought, and “an effective right to information legislation” stood on that list. The law had been promised in the common programme which they had seen and approved. In the house an old member of the CPI(M) rejoiced at a historic day. Without the villagers of Rajasthan, everybody agreed, there would have been no such day.",
+    "s": [
+     "l-left-appeal09",
+     "p-ls-2005-05-11",
+     "p-cmp04",
+     "l-pd-cmp04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vasundhara Raje, BJP",
+      "w": "2002"
+     }
+    ],
+    "t": "The first step was ours, said the Right. In December 2002 Vasundhara Raje brought a law on the freedom of information through Parliament for Vajpayee’s government. It should bring “a fuller and meaningful participation of people in governance” and fight the “attitude of secrecy within the Civil Service”. Only some twenty of two hundred countries had such a law, she said. It never came into force, and that of 2005 went further and put it aside.",
+    "s": [
+     "p-pib-foi02",
+     "w-rti"
+    ]
+   }
+  },
+  {
+   "q": "Should citizens read what officials write on the files?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "Shamim Faizi, CPI",
+      "w": "2006"
+     }
+    ],
+    "t": "Yes, said the Left, and it warned the government that it was carrying itself. “We do not want any dilution of the law”, said Basudeb Acharia. Shamim Faizi of the CPI added that nobody should cut down this right “in the name of secrecy of the cabinet discussions”. Whoever does not see the notes learns what was decided, but not who wanted it and why. The cabinet let the matter rest.",
+    "s": [
+     "n-oi-2006-07-21",
+     "k-finfo-rti12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2006"
+     }
+    ],
+    "t": "Yes, said the Right too. Arun Jaitley asked for the reasons why the cabinet went back on what the Prime Minister himself had ordered. The plan had “disappointed a lot of people”. He knew what he was talking about. By then he had sent several questions of his own. One answer said that 40,400 telephones had been tapped in a year. The trick, he told a paper, is to ask in such a way “that information cannot be denied”.",
+    "s": [
+     "n-oi-2006-07-21-p2",
+     "n-bs-2006-07-04"
+    ]
+   }
+  },
+  {
+   "q": "Must the parties themselves answer?",
+   "left": {
+    "by": [
+     {
+      "n": "Brinda Karat, CPI(M)",
+      "w": "2013"
+     },
+     {
+      "n": "D. Raja, CPI",
+      "w": "2013"
+     }
+    ],
+    "t": "No, said the Left, a party is not an office of the state. The CPI(M) had gone to the commission and argued against it. “This is gross interference”, said Brinda Karat. The party pointed out that it takes no money from companies, though the law allows it. And D. Raja of the CPI said: “Morally we are accountable only to the people”. The accounts could be shown to the tax office and to the Election Commission, as before.",
+    "s": [
+     "n-bs-2013-06-04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prakash Javadekar, BJP",
+      "w": "2013"
+     },
+     {
+      "n": "Organiser",
+      "w": "2013"
+     }
+    ],
+    "t": "It was not sure, said the BJP at first, and asked what the Election Commission thought. Soon it was against it as well. “Whatever information the Election Commission seeks, we provide”, a leader told Organiser. The trouble was not so much the money, said another voice there, but “exposing our internal mechanisms and processes”. The weekly itself wrote with some mockery that the ruling had caused “a tremor among the political parties”, and that no large one obeyed.",
+    "s": [
+     "n-bs-2013-06-04",
+     "r-org-cic13"
+    ]
+   }
+  },
+  {
+   "q": "Has the law been weakened since?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "The Left parties",
+      "w": "2009"
+     }
+    ],
+    "t": "The Left has warned of this from the first year on. In 2006 it told a government of its own friends that it would fight every “dilution”, in Parliament and outside. In 2009 it asked for “an effective” law and not just any. Whoever sets the pay and the term of the commissioners, its argument runs, sets their courage too. And if every name on a list of workers counts as private, nobody can check whether the workers exist.",
+    "s": [
+     "n-oi-2006-07-21",
+     "l-left-appeal09",
+     "w-rti"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2015"
+     },
+     {
+      "n": "Jitendra Singh, BJP",
+      "w": "2019"
+     }
+    ],
+    "t": "No, said the Right, it had been put in order. In 2015 Narendra Modi wanted more from it than to know: a citizen “should have the right to question those in power”, for this is “the foundation of democracy”. A small question can change a policy, he said. In 2019 his minister Jitendra Singh called the new rules for the commissioners “a humble attempt” and promised to listen to suggestions “with an open mind”. The change passed as he had brought it.",
+    "s": [
+     "n-bs-2015-10-16",
+     "p-ls-rti19",
+     "w-rti"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Shamim Faizi",
+    "role": "National secretary of the CPI",
+    "when": "21 July 2006",
+    "text": "The Act was passed to bring transparency and expose malpractices in the governments functioning.",
+    "s": [
+     "n-oi-2006-07-21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, to the information commissioners",
+    "when": "16 October 2015",
+    "text": "A small RTI question can force you to change policy.",
+    "s": [
+     "n-bs-2015-10-16"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left wants to see the files of the state, but not to show its own. Is that not a double measure?",
+    "a": "It gives a reason. The state takes taxes and commands, a party does neither. If every rival could ask in writing how a party chose its candidate, no meeting could speak freely. But parties get cheap land and time on the radio from the state, and that was why the commission counted them in. On this point the CPI(M), the CPI, the Congress and the BJP stood side by side, against the citizens who had asked.",
+    "s": [
+     "n-bs-2013-06-04",
+     "r-org-cic13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Modi praised the right to question. Why did his government make the commissioners depend on it?",
+    "a": "It said that their posts had been built wrongly, like those of the election commissioners, though they are no such body. Critics answered that a commissioner whose pay and term are set by the government will think twice. The data law of 2023 went further, because it took away the test of the public interest for personal details. Whether that agrees with the Constitution lies before the Supreme Court. In August 2026 it was still waiting for the answer of the government.",
+    "s": [
+     "p-ls-rti19",
+     "w-rti",
+     "k-bs-dpdp26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Wajahat Habibullah, the first chief information commissioner, June 2013",
+   "t": "The ruling on the parties was “a most comprehensive, all embracing ruling”.",
+   "s": [
+    "n-bs-2013-06-04"
+   ]
+  },
+  {
+   "who": "Shakeel Ahmed, Congress, June 2013",
+   "t": "“It is unacceptable. It is against democratic institutions.”",
+   "s": [
+    "n-bs-2013-06-04"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Do the parties have to answer?",
+   "t": "The commission said yes in June 2013. The parties neither obeyed nor went to court against it at first. A bill to exempt them was brought in August 2013. The question has never been settled.",
+   "s": [
+    "w-rti",
+    "n-bs-2013-06-04",
+    "r-org-cic13"
+   ]
+  }
+ ],
+ "people": [
+  "aruna-roy",
+  "manmohan-singh",
+  "arun-jaitley",
+  "narendra-modi",
+  "sonia-gandhi"
+ ]
+}

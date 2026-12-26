@@ -1,0 +1,361 @@
+{
+ "id": "mayawati-2007",
+ "chapter": 10,
+ "n": 7,
+ "state": "uttar-pradesh",
+ "when": "11 May 2007 to 15 March 2012",
+ "start": "2007-05-11",
+ "place": "Lucknow, Uttar Pradesh",
+ "touches": [
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Lucknow",
+   "lon": 80.95,
+   "lat": 26.85
+  },
+  {
+   "n": "Noida",
+   "lon": 77.33,
+   "lat": 28.57
+  }
+ ],
+ "title": "The elephant alone",
+ "oneLine": "A teacher’s daughter from a Dalit family governs the largest state of India for five years. The Brahmins have voted for her as well.",
+ "story": [
+  {
+   "h": "Everybody under one roof",
+   "d": "Until spring 2007",
+   "p": [
+    {
+     "t": "Three times {mayawati|Mayawati} has governed Uttar Pradesh, each time for a few months and with the help of others. Now she tries something new. Her party, which {kanshi-ram|Kanshi Ram} had founded for those below, invites those above. She gives tickets to Brahmins, Muslims and Dalits side by side. The elephant, the sign of the party, is no longer only an elephant, say her posters; it is Ganesh.",
+     "s": [
+      "w-mayawati",
+      "n-arab-2007-05-14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "11 May 2007",
+   "d": "Lucknow",
+   "p": [
+    {
+     "t": "No reporter has foreseen it. The BSP has 206 of 403 seats and needs no partner. {mulayam-singh-yadav|Mulayam Singh Yadav}’s party falls to 97, the BJP to 51. “People of all castes have brought us to power”, she says. She promises to free people from a regime of fear.",
+     "s": [
+      "w-up07",
+      "n-aj-2007-05-12",
+      "r-org-maya07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The iron broom",
+   "d": "2007 to 2011",
+   "p": [
+    {
+     "t": "She has gang leaders locked up, some of her own party too. A road for fast cars leads from Delhi towards Agra. Villages with many Dalits get streets, light and drains. She transfers officials by the hundred, and they fear her.",
+     "s": [
+      "w-mayawati",
+      "w-maya4"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Stone elephants",
+   "d": "2007 to 2012",
+   "p": [
+    {
+     "t": "In Lucknow and Noida great parks rise, with statues of {b-r-ambedkar|Ambedkar}, of Kanshi Ram, of herself and with rows of elephants in stone. For the first time Dalits walk through marble halls that belong to them. Others count the cost. Somebody goes to the Supreme Court. Before the election of 2012 the elephants are wrapped in plastic sheets.",
+     "s": [
+      "w-mayawati",
+      "k-ll-statues25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And then",
+   "d": "2012 to 2025",
+   "p": [
+    {
+     "t": "In 2012 she loses to the party of the Yadavs. In 2014 she wins no seat in the Lok Sabha, though one voter in five in the state has chosen her. In January 2025 the Supreme Court closes the case about the statues, without a word on who was right.",
+     "s": [
+      "w-mayawati",
+      "w-ge14",
+      "k-ll-statues25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2007-05-12"
+   ],
+   "h": "Low-caste woman wins Uttar Pradesh",
+   "t": [
+    "“People of all castes have brought us to power”",
+    "“I promise we will unshackle the millions from a regime of fear, injustice”"
+   ],
+   "note": {
+    "t": "The speaker is Mayawati.",
+    "s": [
+     "n-aj-2007-05-12"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "7 April 2007",
+    "t": "First day of voting.",
+    "s": [
+     "w-up07"
+    ]
+   },
+   {
+    "d": "11 May 2007",
+    "t": "The BSP wins a majority alone.",
+    "s": [
+     "w-up07"
+    ]
+   },
+   {
+    "d": "March 2012",
+    "t": "She loses the next election.",
+    "s": [
+     "w-mayawati"
+    ]
+   },
+   {
+    "d": "15 January 2025",
+    "t": "The Supreme Court closes the case about the statues.",
+    "s": [
+     "k-ll-statues25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "BSP",
+    "v": "206 of 403 seats",
+    "note": "30.4 per cent of the votes",
+    "s": [
+     "w-up07"
+    ]
+   },
+   {
+    "k": "BJP",
+    "v": "51 seats",
+    "note": "17 per cent",
+    "s": [
+     "w-up07"
+    ]
+   },
+   {
+    "k": "Muslims among her elected members",
+    "v": "About 30",
+    "note": "Counted by Arab News",
+    "s": [
+     "n-arab-2007-05-14"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A victory of caste, not of the poor",
+  "right": "She took what we should have done"
+ },
+ "speakers": {
+  "left": "People’s Democracy, the weekly of the CPI(M), May 2007.",
+  "right": "A guest writer in Organiser, the weekly close to the RSS, May 2007."
+ },
+ "agree": [
+  {
+   "t": "Nobody had expected this majority.",
+   "s": [
+    "l-pd-up07",
+    "r-org-maya07"
+   ]
+  },
+  {
+   "t": "The BJP had lost its hold on Uttar Pradesh.",
+   "s": [
+    "l-pd-up07",
+    "r-org-maya07"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did she win?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2007"
+     }
+    ],
+    "t": "Because people wanted to be rid of the old government and of the BJP, said the Left. “The people have rejected its communal platform”, its weekly wrote about the BJP. It warned against cheering: “The elections have not produced any miracles.” A union of Brahmins and Dalits holds as long as both get something out of it. The interests of a landowner and of his labourer stay different.",
+    "s": [
+     "l-pd-up07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "A guest writer in Organiser",
+      "w": "2007"
+     }
+    ],
+    "t": "Because of hard work from house to house, said the Right. The BSP “has been raising its share in votes polled in UP by grass root work”, noted Organiser with respect. She had kept the clerics out of it and won Muslims all the same. The BJP, by contrast, had carried the burden of Mulayam, with whom people thought it had an understanding, and had its worst result there for many years.",
+    "s": [
+     "r-org-maya07"
+    ]
+   }
+  },
+  {
+   "q": "What did the Dalits get from it?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2007"
+     }
+    ],
+    "t": "Pride, but no land, said the Left. The “opportunist and transient nature of caste coalitions cannot provide any substantial gains to the people”. It also saw itself as a victim: the appeal to caste had worn away the ground on which the communists once stood in the north. Whoever organises only by caste, it held, splits the poor among themselves.",
+    "s": [
+     "l-pd-up07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "A guest writer in Organiser",
+      "w": "2007"
+     }
+    ],
+    "t": "A place in the middle of society, said the Right, and that is what it wants as well. That Brahmins and Dalits vote together showed that Hindus can overcome caste. Organiser advised its own party to learn from it. In the years that followed, the BJP itself won over the smaller Dalit castes, one after the other, and with them the state from 2014 on.",
+    "s": [
+     "r-org-maya07",
+     "w-ge14"
+    ]
+   }
+  },
+  {
+   "q": "And the statues?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2007"
+     }
+    ],
+    "t": "We have found no judgment of the CPI(M) on the parks in the sources that we could open. Its line can be seen from 2007: not signs but bread, land and wages decide. Her followers say that the great houses of India had set up stones to themselves for centuries without anybody asking about the price.",
+    "s": [
+     "l-pd-up07",
+     "k-ll-statues25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "BJP",
+      "w": "2009"
+     }
+    ],
+    "t": "The money should have gone to hospitals, said the Right like all her opponents. A complaint before the court spoke of 52 crore rupees for ninety elephants alone. The court did not take over the figure. When the BJP governed later, it set up great statues as well, of {vallabhbhai-patel|Sardar Patel} and others, and it left hers standing.",
+    "s": [
+     "k-ll-statues25",
+     "w-statue"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Weekly of the CPI(M)",
+    "when": "20 May 2007",
+    "text": "The elections have not produced any miracles.",
+    "s": [
+     "l-pd-up07"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "A guest writer",
+    "role": "In Organiser, weekly close to the RSS",
+    "when": "27 May 2007",
+    "text": "No one predicted that BSP will get full majority.",
+    "s": [
+     "r-org-maya07"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why did the poorest of the north follow Mayawati and not the communists?",
+    "a": "The party says: because caste was louder than class. Dalit writers say: because the leaders of the communists were men of high caste and saw caste as a side issue. In the state parliament of 2007 the communists had no seat at all.",
+    "s": [
+     "l-pd-up07",
+     "w-up07",
+     "l-cpim-res08"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "In 1995 and later the BJP had made her chief minister three times. Was it surprised that she no longer needed it?",
+    "a": "A little, one can read in Organiser. The party had hoped to grow by her side and had shrunk instead. {#8-mayawati-1995|The story of 1995} tells how that began. In 2003 she had last parted from the BJP, and both had learned from it: she, that she could do it alone.",
+    "s": [
+     "r-org-maya07",
+     "w-mayawati"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mayawati, 11 May 2007",
+   "t": "“People of all castes have brought us to power.”",
+   "s": [
+    "n-aj-2007-05-12"
+   ]
+  },
+  {
+   "who": "The Supreme Court, 15 January 2025",
+   "t": "All parties must keep to the rule of the election commission not to use public money for their signs.",
+   "s": [
+    "k-ll-statues25"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Brahmins really vote for her?",
+   "t": "Some did, polls after the election say, though more of them stayed with the BJP. What decided it were the Dalits, who voted for her almost as one, and voters of many other groups besides.",
+   "s": [
+    "w-up07",
+    "l-pd-up07"
+   ]
+  }
+ ],
+ "people": [
+  "mayawati",
+  "kanshi-ram",
+  "mulayam-singh-yadav",
+  "b-r-ambedkar"
+ ]
+}

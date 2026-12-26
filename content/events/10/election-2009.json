@@ -1,0 +1,420 @@
+{
+ "id": "election-2009",
+ "chapter": 10,
+ "n": 10,
+ "when": "16 April to 22 May 2009",
+ "start": "2009-05-16",
+ "place": "All India",
+ "touches": [
+  "uttar-pradesh",
+  "west-bengal",
+  "delhi",
+  "andhra-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Pilibhit",
+   "lon": 79.8,
+   "lat": 28.63
+  }
+ ],
+ "title": "The quiet man wins",
+ "oneLine": "He seldom raises his voice and has never won a seat in the Lok Sabha. In 2009 the Prime Minister brings his alliance back stronger, and the communists fall deep.",
+ "story": [
+  {
+   "h": "The strongman and the scholar",
+   "d": "Spring 2009",
+   "p": [
+    {
+     "t": "717 million people may vote, on five days between April and May. The BJP puts up {l-k-advani|L. K. Advani}, 81 years old. He calls {manmohan-singh|Manmohan Singh} the weakest Prime Minister of all time. Singh, who is usually silent, hits back. He at least, he says, did not sit weeping in a corner while a mob pulled down a mosque.",
+     "s": [
+      "w-ge2009",
+      "k-bs-weakest09",
+      "k-bs-weeping09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What there is to give away",
+   "d": "2008 and 2009",
+   "p": [
+    {
+     "t": "The government points to its work: {#10-work-2005|paid work in the villages} and a budget in 2008 that wrote off farm loans of 60,000 crore rupees. The BJP promises rice and wheat for two rupees a kilo and wants to bring home the money that rich Indians hide in foreign banks.",
+     "s": [
+      "k-bs-waiver08",
+      "r-bjp-mani09",
+      "k-oi-black09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A speech in Pilibhit",
+   "d": "March 2009",
+   "p": [
+    {
+     "t": "In a small town in the north Varun Gandhi, a grandson of {indira-gandhi|Indira Gandhi}, stands for the BJP. Speeches in which he abuses Muslims are shown on television. He says that they have been tampered with. The election commission advises his party to drop him. It keeps him, and he wins. In 2013 a court acquits him in both cases.",
+     "s": [
+      "w-varun"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Saturday, half past ten",
+   "d": "16 May 2009",
+   "p": [
+    {
+     "t": "On the day of the count it is soon clear. The Congress has 206 seats, more than any party since 1991. The BJP falls to 116. The CPI(M) keeps 16 of its 43. {prakash-karat|Prakash Karat} speaks of a major setback. On 22 May Singh takes the oath again. No Prime Minister since {jawaharlal-nehru|Nehru} has come back after a full term of five years.",
+     "s": [
+      "w-ge2009",
+      "n-aj-2009-05-17"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-arab-2009-03-25"
+   ],
+   "h": "Manmohan Singh and Advani trade blows",
+   "t": [
+    "“He was the home minister who presided over the massacre of innocents in Gujarat.”",
+    "“I have never seen a weaker prime minister.”"
+   ],
+   "note": {
+    "t": "The first speaker is Manmohan Singh, the second L. K. Advani.",
+    "s": [
+     "n-arab-2009-03-25"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2009-05-17"
+   ],
+   "h": "Congress claims India poll victory",
+   "t": [
+    "“The people of India know what is good for them and they always make the right choice.”",
+    "“The Congress has the biggest mandate.”"
+   ],
+   "note": {
+    "t": "The first speaker is Sonia Gandhi, the second Arun Jaitley of the BJP.",
+    "s": [
+     "n-aj-2009-05-17"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2009-05-17"
+   ],
+   "h": "UPA returns to power",
+   "t": [
+    "“Nobody will be able to dictate terms to us this time,” said a senior Congress leader."
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "29 February 2008",
+    "t": "The budget writes off farm loans.",
+    "s": [
+     "k-bs-waiver08"
+    ]
+   },
+   {
+    "d": "16 April 2009",
+    "t": "First day of voting.",
+    "s": [
+     "w-ge2009"
+    ]
+   },
+   {
+    "d": "16 May 2009",
+    "t": "The votes are counted.",
+    "s": [
+     "w-ge2009"
+    ]
+   },
+   {
+    "d": "22 May 2009",
+    "t": "Manmohan Singh takes the oath for the second time.",
+    "s": [
+     "w-ge2009"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Congress",
+    "v": "206 seats",
+    "note": "28.6 per cent of the votes",
+    "s": [
+     "w-ge2009"
+    ]
+   },
+   {
+    "k": "BJP",
+    "v": "116 seats",
+    "note": "18.8 per cent",
+    "s": [
+     "w-ge2009"
+    ]
+   },
+   {
+    "k": "CPI(M)",
+    "v": "16 seats",
+    "note": "After 43 in 2004",
+    "s": [
+     "w-ge2009"
+    ]
+   },
+   {
+    "k": "Turnout",
+    "v": "58.2 per cent",
+    "s": [
+     "w-ge2009"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "We gave the ideas and lost the votes",
+  "right": "A weak man with a strong hand behind him"
+ },
+ "speakers": {
+  "left": "The review of the election by the CPI(M), June 2009, Prakash Karat, May 2009, and the appeal of the four Left parties, March 2009.",
+  "right": "L. K. Advani, 2009, the manifesto of the BJP, 2009, Arun Jaitley, May 2009, and an essay in Organiser, June 2009."
+ },
+ "agree": [
+  {
+   "t": "The people voted for a government that lasts, and both sides accepted the result at once.",
+   "s": [
+    "n-aj-2009-05-17",
+    "l-cpim-review09"
+   ]
+  },
+  {
+   "t": "Farmers in debt had to be helped.",
+   "s": [
+    "r-bjp-mani09",
+    "l-left-appeal09"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the Congress win?",
+   "left": {
+    "by": [
+     {
+      "n": "Review of the CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "With our measures, said the Left. Work for the villages, the right to information, the law for the forest people: “Many of these measures were taken due to the pressure of the Left”, the CPI(M) wrote in its review. The Congress took the thanks for them. And there was fear. “The people’s concern was for a stable secular government at the Centre.” Whoever wanted to keep the BJP out went to the strongest and not to the most honest.",
+    "s": [
+     "l-cpim-review09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2009"
+     },
+     {
+      "n": "Organiser",
+      "w": "2009"
+     }
+    ],
+    "t": "The voters gave it the mandate, {arun-jaitley|Arun Jaitley} said soberly on the evening of the count: “The Congress has the biggest mandate.” In the ranks they looked for reasons. Seats had been handed to relatives, the leaders had fought one another and an ally in Uttar Pradesh had done harm, wrote an author in Organiser. The Muslims of the north had moved over to the Congress in one body, he believed. Proof he gave none.",
+    "s": [
+     "n-aj-2009-05-17",
+     "r-org-lost09"
+    ]
+   }
+  },
+  {
+   "q": "Was Manmohan Singh a weak Prime Minister?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2009"
+     }
+    ],
+    "t": "He was strong when it was about America, said the Left, and weak when it was about prices. For the treaty on atoms he had staked everything. The four parties called his government one that served big business and followed Washington. That he was honest himself nobody there denied. What they held against him was his course and not his voice.",
+    "s": [
+     "l-left-appeal09",
+     "l-cpim-res08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2009"
+     }
+    ],
+    "t": "The weakest of all, said the Right. “I have never seen a weaker prime minister”, declared L. K. Advani. The real power sat in the house of {sonia-gandhi|Sonia Gandhi}: “Nowhere in the world, a situation exists when the PM has no powers and someone else is pulling the strings.” Such a man could not stand up to terror or to his own ministers. The voters found him decent and re-elected him.",
+    "s": [
+     "n-arab-2009-03-25",
+     "k-bs-weakest09",
+     "r-bjp-mani09"
+    ]
+   }
+  },
+  {
+   "q": "Why did the communists fall so deep?",
+   "left": {
+    "by": [
+     {
+      "n": "Review of the CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "The party searched its own house. “The Left Front has suffered a major erosion in its electoral support”, says the review, above all in West Bengal, where {#10-nandigram-2007|the quarrel over land} had turned villages away. The third front that it had put together with regional parties was not believed by anybody. That it had brought down the government over America, few voters had understood. The central committee held to it that the step had been right.",
+    "s": [
+     "l-cpim-review09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2009"
+     }
+    ],
+    "t": "They had governed badly, said the Right. In West Bengal the people were sick of Marxist double talk, Organiser headed its report, and it told of violence, broken promises and farmers cheated of their land. “Ultimately the general people had their say over everything”. Its own party gained little from it. In the old strongholds West Bengal and Kerala together the BJP won a single seat, Darjeeling, with the help of the Gorkhas.",
+    "s": [
+     "r-org-bengal09",
+     "w-ge2009",
+     "w-jaswant"
+    ]
+   }
+  },
+  {
+   "q": "Did faith cost the BJP the election?",
+   "left": {
+    "by": [
+     {
+      "n": "Review of the CPI(M)",
+      "w": "2009"
+     }
+    ],
+    "t": "The voters turned away from it, said the Left. A speech like the one in Pilibhit had shown once more what stood behind the smooth words. The CPI(M) read in the result a wish for a secular government. It warned against joy too soon, for one Indian in five or six had voted for the BJP all the same, and the Congress, it said, would not fight its thinking.",
+    "s": [
+     "l-cpim-review09",
+     "w-varun",
+     "w-ge2009"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2009"
+     },
+     {
+      "n": "Manifesto of the BJP",
+      "w": "2009"
+     }
+    ],
+    "t": "On the contrary, said the voices in Organiser: “The present day crisis to blame Hindutva for the defeat is baseless.” The party had lost because it was ashamed of its own cause. The manifesto had promised to look for every way to a temple in Ayodhya. Others saw it differently: speeches like the one in Pilibhit had frightened people away, a newspaper read in a report of the party. The leadership said that no such report existed.",
+    "s": [
+     "r-org-lost09",
+     "r-bjp-mani09",
+     "k-bs-varun09"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "General secretary of the CPI(M)",
+    "when": "16 May 2009",
+    "text": "We have suffered a major setback.",
+    "s": [
+     "n-aj-2009-05-17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Candidate of the BJP for Prime Minister",
+    "when": "March 2009",
+    "text": "I have never seen a weaker prime minister.",
+    "s": [
+     "n-arab-2009-03-25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left withdrew its support in 2008 over a treaty that hardly a voter knew. Was that worth 27 seats?",
+    "a": "It says that a party which gives way on such a point loses itself. Its own review names other reasons for the defeat first, above all mistakes in the states it governed. But it admits that the third front was not taken for a government.",
+    "s": [
+     "l-cpim-review09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP kept Varun Gandhi although the election commission advised against it. Why?",
+    "a": "It said that a commission may not choose candidates and that he was to be heard first. He won by a wide margin, and later the courts acquitted him. Two of his party’s own leaders said that speeches like his had scared voters away elsewhere, a newspaper reported; the leadership denied it.",
+    "s": [
+     "w-varun",
+     "k-bs-varun09"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Manmohan Singh, Prime Minister, April 2009",
+   "t": "“I would not have been found weeping in the corner, when a mob of hoodlums was destroying the centuries’ old mosque.”",
+   "s": [
+    "k-bs-weeping09"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the farm loans decide the election?",
+   "t": "The Congress thought so, and many reporters. Others point to the growing economy, the cities and the south. Nobody has been able to measure it.",
+   "s": [
+    "k-bs-waiver08",
+    "n-tri-2009-05-17"
+   ]
+  }
+ ],
+ "people": [
+  "manmohan-singh",
+  "l-k-advani",
+  "prakash-karat",
+  "sonia-gandhi",
+  "arun-jaitley"
+ ]
+}

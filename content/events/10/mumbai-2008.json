@@ -1,0 +1,454 @@
+{
+ "id": "mumbai-2008",
+ "chapter": 10,
+ "n": 8,
+ "when": "26 to 29 November 2008",
+ "start": "2008-11-26",
+ "place": "Mumbai",
+ "touches": [
+  "maharashtra",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Mumbai",
+   "lon": 72.83,
+   "lat": 18.93
+  }
+ ],
+ "title": "Sixty hours",
+ "oneLine": "Ten young men land in a rubber boat at the fishing quarter of Mumbai. For almost three days they kill in a railway station, in hotels and in a prayer house.",
+ "care": "This page speaks of a massacre. It leaves out what need not be told.",
+ "story": [
+  {
+   "h": "From the sea",
+   "d": "26 November 2008, evening",
+   "p": [
+    {
+     "t": "Ten men have come across the sea from Karachi. The group Lashkar-e-Taiba in Pakistan has sent them. In pairs they go to the main station, a café, a Jewish house and two large hotels. In the station they shoot at people who are waiting for their trains. In the same night the head of the police unit against terror, Hemant Karkare, is killed in a lane with two other officers.",
+     "s": [
+      "w-2611",
+      "n-aj-2008-11-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The one who is taken alive",
+   "d": "26 to 29 November 2008",
+   "p": [
+    {
+     "t": "At a barrier the policeman Tukaram Omble throws himself at one of the gunmen. He dies, but the man, Ajmal Kasab, is caught. In the hotels soldiers search room by room, while the whole world watches on television. On the morning of 29 November the last gunman is dead. They have killed 166 people of many countries and faiths.",
+     "s": [
+      "w-2611",
+      "n-dawn-2008-11-29",
+      "n-aj-2008-11-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“I would like to apologise”",
+   "d": "30 November to 17 December 2008",
+   "p": [
+    {
+     "t": "The home minister in Delhi and the chief minister of Maharashtra resign. Before Parliament {manmohan-singh|Manmohan Singh} asks the people for forgiveness. Both houses condemn the attack with one voice. The new home minister, {p-chidambaram|P. Chidambaram}, brings two laws in December: one makes a police of the Centre for cases of terror, the NIA, the other lets a suspect be held for up to 180 days without a charge.",
+     "s": [
+      "w-2611",
+      "n-tri-2008-12-12",
+      "n-tri-2008-12-18",
+      "w-nia",
+      "p-ls-2008-12-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Courts in three countries",
+   "d": "2010 to 2026",
+   "p": [
+    {
+     "t": "Kasab is convicted on 86 counts and hanged on 21 November 2012. In America David Headley, who had spied out the places, admits his guilt. In April 2025 India gets his friend Tahawwur Rana from there. In December 2026 a court in Delhi was hearing arguments on whether he is to be charged. Pakistan has charged seven men since 2009.",
+     "s": [
+      "w-2611",
+      "k-dd-rana26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-aj-2008-11-27"
+   ],
+   "h": "Troops fight Mumbai attackers",
+   "t": [
+    "“They kept shouting: ‘Who has US or UK passports?’”",
+    "“Mumbai is not new to terror but this has really shocked people.”"
+   ],
+   "note": {
+    "t": "The first voice is a British guest who fled from the Taj hotel, the second a reporter of NDTV.",
+    "s": [
+     "n-aj-2008-11-27"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-dawn-2008-11-29"
+   ],
+   "h": "Two militants holed up in Taj",
+   "t": [
+    "[...] one terrorist was hiding in the ballroom and was shuttling between two floors, avoiding the commandos."
+   ],
+   "note": {
+    "t": "The paper from Karachi passed on what General N. Thamburaj had said.",
+    "s": [
+     "n-dawn-2008-11-29"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2008-12-12"
+   ],
+   "h": "Sorry Mumbai happened: PM",
+   "t": [
+    "“On behalf of the government, I would like to apologise to our people”",
+    "“The forces behind these attacks wanted to destabilise our secular polity”"
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "26 November 2008",
+    "t": "Ten armed men attack Mumbai.",
+    "s": [
+     "w-2611"
+    ]
+   },
+   {
+    "d": "29 November 2008",
+    "t": "The last of them is killed.",
+    "s": [
+     "w-2611"
+    ]
+   },
+   {
+    "d": "11 December 2008",
+    "t": "Parliament debates for seven hours and condemns the attack unanimously.",
+    "s": [
+     "p-ls-2008-12-11",
+     "p-ls-2008-12-12"
+    ]
+   },
+   {
+    "d": "17 December 2008",
+    "t": "The Lok Sabha passes the two laws against terror.",
+    "s": [
+     "n-tri-2008-12-18"
+    ]
+   },
+   {
+    "d": "21 November 2012",
+    "t": "Ajmal Kasab is hanged.",
+    "s": [
+     "w-2611"
+    ]
+   },
+   {
+    "d": "April 2025",
+    "t": "America hands over Tahawwur Rana.",
+    "s": [
+     "w-2611"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed",
+    "v": "166",
+    "note": "Without the nine attackers",
+    "s": [
+     "w-2611"
+    ]
+   },
+   {
+    "k": "Attackers",
+    "v": "10",
+    "note": "Nine died, one was caught",
+    "s": [
+     "w-2611"
+    ]
+   },
+   {
+    "k": "Days a suspect may be held without a charge",
+    "v": "180",
+    "note": "An amendment for 90 was voted down",
+    "s": [
+     "n-tri-2008-12-18",
+     "l-pd-terror08"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Safety without fear",
+  "right": "A government asleep"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), 30 November 2008, Mohammad Salim and Basudeb Acharia of the CPI(M), December 2008, and People’s Democracy, 17 December 2008.",
+  "right": "L. K. Advani and Arun Shourie, December 2008, and the core committee of the BJP, December 2008."
+ },
+ "agree": [
+  {
+   "t": "Pakistan must take apart the groups that carried out this attack.",
+   "s": [
+    "p-ls-2008-12-11",
+    "r-org-core08",
+    "l-cpim-mumbai08"
+   ]
+  },
+  {
+   "t": "Policemen and soldiers did great things in those days.",
+   "s": [
+    "p-ls-2008-12-11",
+    "p-ls-2008-12-11hm"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "How could ten men do this?",
+   "left": {
+    "by": [
+     {
+      "n": "Mohammad Salim, CPI(M)",
+      "w": "2008"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2008"
+     }
+    ],
+    "t": "Because the watch was bad, said the Left. “Prevention is better than cure”, said Mohammad Salim in the Lok Sabha. One had to ask questions, about the coast, about the secret services, about warnings that were put aside. The Polit Bureau asked for the right lessons, “correctly and promptly”. It warned against mixing up sorrow and party quarrels. In the first days it wanted one thing above all: that the people of all faiths should stand together.",
+    "s": [
+     "p-ls-2008-12-11",
+     "l-cpim-mumbai08",
+     "l-cpim-pbnov08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2008"
+     },
+     {
+      "n": "Core committee of the BJP",
+      "w": "2008"
+     }
+    ],
+    "t": "Because the government had slept, said the Right. “It is not just a failure of intelligence”, said L. K. Advani. In a democracy not only a home minister should have to answer. His party counted 48 attacks in 18 cities in that one year and spoke of a “gross failure of the UPA”. But it too set quarrels aside for some days: “As a nationalist party, the BJP shall stand by the government in the effective steps it takes in this regard.”",
+    "s": [
+     "p-ls-2008-12-11",
+     "n-bs-2008-12-05"
+    ]
+   }
+  },
+  {
+   "q": "What should India do about Pakistan?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2008"
+     }
+    ],
+    "t": "Go to the world and not to war, said the Left. The Polit Bureau wanted the matter before the United Nations: “The Security Council can decide on the measures to be adopted to identify and curb such terrorist activities.” If India went alone, two countries with atomic weapons would stand against each other, and the men behind the attack would have just what they wanted. The government went this way. It laid its evidence before the world and did not go to war.",
+    "s": [
+     "l-cpim-pbnov08",
+     "w-2611"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Arun Shourie, BJP",
+      "w": "2008"
+     },
+     {
+      "n": "Core committee of the BJP",
+      "w": "2008"
+     }
+    ],
+    "t": "Show strength, said the Right. “Not an eye for any eye, but both eyes for one eye and a whole jaw for a tooth”, {arun-shourie|Arun Shourie} called out in the Rajya Sabha. The leaders of the BJP warned Pakistan to leave “this road of confrontation”. “A blanket denial of the obvious is not and cannot be a worthwhile policy”, they told the rulers there. America and its allies should no longer hold a hand over Pakistan. That India should start a war, the statement did not say.",
+    "s": [
+     "n-tri-2008-12-12",
+     "r-org-core08",
+     "p-ls-2008-12-11"
+    ]
+   }
+  },
+  {
+   "q": "Were the new laws right?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "2008"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2008"
+     }
+    ],
+    "t": "An agency yes, but not like this, said the Left. The states should have been asked, for the police belongs to them. And nobody should sit for 180 days without a charge. In America it was two, its weekly wrote. “This has the potential for gross misuse.” Basudeb Acharia wanted 90 days and lost the vote. When the Congress and the BJP raised their hands together, members of the CPI(M) called across: “Now you truly stand with the BJP.”",
+    "s": [
+     "n-tri-2008-12-18",
+     "l-pd-terror08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Arun Shourie, BJP",
+      "w": "2008"
+     },
+     {
+      "n": "Resolution of the BJP",
+      "w": "2007"
+     }
+    ],
+    "t": "At last, said the Right, and still too weak. Arun Shourie welcomed the new agency, but “you can’t have a toothless agency without a federal law”. For four years the BJP had said that it was wrong to take away POTA. Now much of it came back under another name. The home minister called it “a fair balance”. He was tough on terror, he said, but could not throw human rights “into the dustbin”.",
+    "s": [
+     "n-bs-2008-12-05",
+     "r-bjp-votebank07",
+     "n-tri-2008-12-18"
+    ]
+   }
+  },
+  {
+   "q": "What has it to do with religion?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2009"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2008"
+     }
+    ],
+    "t": "Nothing, said the Left. Murderers are murderers. “All forms of terrorist violence must be firmly combated”, says the appeal of the four parties of 2009, whoever commits it. Muslims lay among the dead, and the Muslims of Mumbai refused the nine gunmen a grave. “We strongly believe terrorists have no religion”, said one of their scholars. A government that suspects a whole community, the Left warned, does the work of those who sent the boat.",
+    "s": [
+     "l-left-appeal09",
+     "l-cpim-mumbai08",
+     "k-dawn-burial08",
+     "w-2611"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2008"
+     }
+    ],
+    "t": "One must name what drives them, said the Right. L. K. Advani made a difference: “Spiritual Islam is to be respected, but political Islam of this kind has to be countered and combated.” The heart of the storm was Pakistan, he said, where a group that is banned on paper goes on working. Whoever looks away for fear of losing votes puts everybody in danger, the Muslims of India too. In the end he told the people of Mumbai that he was sorry.",
+    "s": [
+     "p-ls-2008-12-11"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Mohammad Salim",
+    "role": "CPI(M), Calcutta North East, in the Lok Sabha",
+    "when": "11 December 2008",
+    "text": "Prevention is better than cure.",
+    "s": [
+     "p-ls-2008-12-11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Leader of the opposition, in the Lok Sabha",
+    "when": "11 December 2008",
+    "text": "It is not just a failure of intelligence.",
+    "s": [
+     "p-ls-2008-12-11"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left spoke of misuse three weeks after 166 people had been killed. Was that the moment?",
+    "a": "It thought so, because laws made in anger stay when the anger has gone. In 2008 hardly anybody listened, and the two laws passed without a real fight. And the first people who have to bear such a law are often the wrong ones. The Left did not dispute that an agency was needed. It wanted the states to be asked, the time in custody to be halved and doubt to count for the accused. With this it lost the vote.",
+    "s": [
+     "l-pd-terror08",
+     "n-tri-2008-12-18",
+     "w-uapa"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP called for strength and spoke of failure. Would it have been able to prevent the attack?",
+    "a": "Nobody can say that. In its own years in office gunmen had come into Parliament and into the temple of Akshardham, and a hijacked plane had been ransomed with three prisoners. Then as now there had been warnings. In government again, from 2014 on, the party answered attacks with strikes across the line. The attacks have not stopped with that either.",
+    "s": [
+     "w-parlattack",
+     "w-akshardham",
+     "w-ic814",
+     "w-2611",
+     "w-uri16"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Milind Deora, Congress, member for South Mumbai, 11 December 2008",
+   "t": "“We should see terrorists as terrorists and we should not defend anyone belonging to any community.”",
+   "s": [
+    "p-ls-2008-12-11"
+   ]
+  },
+  {
+   "who": "P. Chidambaram, home minister, 11 December 2008",
+   "t": "“Nothing should divide us not religion, not language, not caste.”",
+   "s": [
+    "p-ls-2008-12-11hm"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who gave the orders?",
+   "t": "Kasab, Headley and the telephone calls that were overheard point to men of Lashkar-e-Taiba in Pakistan. How much officers of the Pakistani secret service knew is disputed. Pakistan denies any part of the state in it.",
+   "s": [
+    "w-2611"
+   ]
+  }
+ ],
+ "people": [
+  "manmohan-singh",
+  "p-chidambaram",
+  "l-k-advani",
+  "arun-shourie"
+ ]
+}

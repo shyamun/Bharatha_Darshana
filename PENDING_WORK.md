@@ -34,7 +34,9 @@ Chapter 8 (1989–1998) is written: fifteen events at the Centre and twelve stor
 
 Chapter 9 (1998–2004) is written: sixteen events at the Centre and thirteen stories from the states (Delhi, Odisha, Bihar, West Bengal, Telangana, Manipur, Maharashtra, Tamil Nadu, Gujarat, Jammu and Kashmir, Haryana, Kerala, Uttar Pradesh). Version 0.13. It ends on 22 May 2004, when Manmohan Singh was sworn in.
 
-Every one of these 228 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the nine chapters.
+Chapter 10 (2004–2014) is written: seventeen events at the Centre and fourteen stories from the states (Gujarat, Bihar, Chhattisgarh, Maharashtra, West Bengal, Tamil Nadu, Uttar Pradesh twice, Odisha, Jammu and Kashmir, Karnataka, Assam, Kerala, Telangana). Version 0.14. It ends on 26 May 2014, when Narendra Modi was sworn in.
+
+Every one of these 259 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the ten chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -53,13 +55,16 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 | | Years | Working title |
 |---|---|---|
-| 10 | 2004–2014 | The UPA decade |
 | 11 | 2014–2019 | Modi's first term |
 | 12 | 2019–2026 | Modi's second and third terms |
 
-Chapter 10 begins with the government of Manmohan Singh, sworn in on 22 May 2004. The election of 2004 and Sonia Gandhi’s no are told in Chapter 9.
+Chapter 11 begins with the government of Narendra Modi, sworn in on 26 May 2014. The election of 2014 is told in Chapter 10.
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+
+### Chapter 10
+
+All planned stories are written.
 
 ### Chapter 9
 
@@ -143,7 +148,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 204 of the 277 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 219 of the 292 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

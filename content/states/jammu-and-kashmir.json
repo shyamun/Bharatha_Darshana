@@ -272,6 +272,30 @@
      "k-aj-ceasefire03"
     ]
    }
+  ],
+  "10": [
+   {
+    "d": "8 October 2005",
+    "t": "The earth shakes on both sides of the line. In Jammu and Kashmir at least 1,360 people die, in Pakistan more than 87,000.",
+    "s": [
+     "w-quake05"
+    ]
+   },
+   {
+    "d": "5 January 2009",
+    "t": "Omar Abdullah becomes chief minister at 38. His party has 28 of 87 seats and governs together with the Congress.",
+    "s": [
+     "w-e08",
+     "w-omar"
+    ]
+   },
+   {
+    "d": "9 February 2013",
+    "t": "Afzal Guru, convicted because of the attack on Parliament, is hanged in Delhi. The whole valley is under curfew. The letter that tells his family arrives two days later.",
+    "s": [
+     "w-afzal"
+    ]
+   }
   ]
  },
  "people": [
@@ -284,6 +308,7 @@
   "karan-singh",
   "farooq-abdullah",
   "jagmohan",
-  "mufti-mohammad-sayeed"
+  "mufti-mohammad-sayeed",
+  "omar-abdullah"
  ]
 }

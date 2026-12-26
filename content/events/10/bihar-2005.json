@@ -1,0 +1,344 @@
+{
+ "id": "bihar-2005",
+ "chapter": 10,
+ "n": 2,
+ "state": "bihar",
+ "when": "27 February 2005 to 14 April 2026",
+ "start": "2005-11-22",
+ "place": "Patna, Bihar",
+ "touches": [
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.59
+  }
+ ],
+ "title": "The girls on bicycles",
+ "oneLine": "Bihar votes twice in one year. An engineer takes over a state where people do not dare to go out in the evening, and he gives every schoolgirl a bicycle.",
+ "story": [
+  {
+   "h": "Nobody wins",
+   "d": "February to May 2005",
+   "p": [
+    {
+     "t": "For fifteen years {lalu-prasad|Lalu Prasad} and his wife {rabri-devi|Rabri Devi} have governed Bihar. He has given the lower castes pride. But the roads have fallen to pieces, teachers go unpaid for months, and gangs live from kidnapping. In February 2005 nobody gets a majority. In May the Centre dissolves the new house before it has met even once.",
+     "s": [
+      "w-bihar05",
+      "w-nitish",
+      "l-cpim-biharsc05",
+      "r-org-dissolution05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty-second of November",
+   "d": "October and November 2005",
+   "p": [
+    {
+     "t": "The people vote again. In the middle of the election the Supreme Court finds that the dissolution broke the constitution, but lets the voting go on. On 22 November the alliance of {nitish-kumar|Nitish Kumar} and the BJP has 143 of 243 seats. “We happily accept the mandate”, says Lalu Prasad.",
+     "s": [
+      "w-bihar05",
+      "n-tri-2005-11-23",
+      "n-arab-2005-11-23",
+      "l-cpim-biharsc05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Police, roads, wheels",
+   "d": "From 2006",
+   "p": [
+    {
+     "t": "Nitish Kumar, an engineer, has offenders tried quickly under the law on weapons, and more than 70,000 are jailed over the years. Roads are built. In the villages half of the seats in the councils go to women. And every girl who enters the ninth class gets money for a bicycle. In the mornings long rows of girls in school dress now ride along the new roads.",
+     "s": [
+      "k-bs-nitish26",
+      "w-nitish",
+      "k-cycle"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "He changes sides",
+   "d": "2010 to 2026",
+   "p": [
+    {
+     "t": "In 2010 he wins almost everything. In 2013 he leaves the BJP because of {narendra-modi|Narendra Modi}, then goes back, leaves again and comes back once more. In April 2026, at 75, he gives up the office and moves to the Rajya Sabha. For the first time a man of the BJP governs Bihar, Samrat Choudhary.",
+     "s": [
+      "w-nitish",
+      "k-bs-nitish26",
+      "k-bt-samrat26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-arab-2005-11-23"
+   ],
+   "h": "Lalu’s Party Defeated in Bihar Poll",
+   "t": [
+    "“We happily accept the mandate that has been given in the assembly election.”",
+    "“Bihar has voted for development.”",
+    "“This is a major political earthquake in Bihar.”"
+   ],
+   "note": {
+    "t": "The speakers are Lalu Prasad, Nitish Kumar and the historian Mahesh Rangarajan.",
+    "s": [
+     "n-arab-2005-11-23"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 February 2005",
+    "t": "The first election has no winner.",
+    "s": [
+     "w-bihar05"
+    ]
+   },
+   {
+    "d": "7 October 2005",
+    "t": "The Supreme Court calls the dissolution unlawful.",
+    "s": [
+     "l-cpim-biharsc05",
+     "k-bs-biharsc05"
+    ]
+   },
+   {
+    "d": "22 November 2005",
+    "t": "The votes of the second election are counted.",
+    "s": [
+     "w-bihar05"
+    ]
+   },
+   {
+    "d": "14 April 2026",
+    "t": "Nitish Kumar resigns.",
+    "s": [
+     "k-bt-samrat26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Alliance of Nitish Kumar",
+    "v": "143 of 243 seats",
+    "s": [
+     "n-tri-2005-11-23"
+    ]
+   },
+   {
+    "k": "Party of Lalu Prasad",
+    "v": "54 seats",
+    "note": "After 75 in February",
+    "s": [
+     "l-pd-bihar05"
+    ]
+   },
+   {
+    "k": "More girls in secondary school",
+    "v": "32 per cent",
+    "note": "The effect of the bicycles, according to a study",
+    "s": [
+     "k-cycle"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Lost because we were divided",
+  "right": "Light after fifteen years of darkness"
+ },
+ "speakers": {
+  "left": "People’s Democracy, the weekly of the CPI(M), November 2005, and the Polit Bureau, October 2005.",
+  "right": "R. Balashankar in Organiser, October and December 2005."
+ },
+ "agree": [
+  {
+   "t": "The people of Bihar wanted another government.",
+   "s": [
+    "l-pd-bihar05",
+    "r-org-bihar05"
+   ]
+  },
+  {
+   "t": "The state needed schools, roads and police that one can trust.",
+   "s": [
+    "l-pd-bihar05",
+    "r-org-bihar05"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did Lalu Prasad fall?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2005"
+     }
+    ],
+    "t": "Because his opponents stood together and his friends did not, said the Left. “The division in the secular votes did play the primary role”, its weekly wrote. The CPI(M) had stood with him, the other communists against him. But it also admitted a “general dissatisfaction against the style and content of governance”. Social pride alone does not pave a road. The lower castes had been divided among themselves as well.",
+    "s": [
+     "l-pd-bihar05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. Balashankar in Organiser",
+      "w": "2005"
+     }
+    ],
+    "t": "Because he had ruined the state, said the Right. “Lalu courted all forces of darkness”, wrote Organiser about the man whose sign was a lantern, and: “It blew out the lantern.” The votes had come “above caste, class and communal divide”. Fear in the streets and a scandal about fodder had weighed more in the end than the call to one’s own caste.",
+    "s": [
+     "r-org-bihar05"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to send the new house home in May?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2005"
+     }
+    ],
+    "t": "Yes, said the Left, since “no party or combination of parties were in a position to form a government”. A new vote was “the only democratic option available”. That the Supreme Court saw it differently it noted, and it asked that the paragraph of the constitution be changed which lets Delhi send a state government home. It had been misused too often.",
+    "s": [
+     "l-cpim-biharsc05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "nitish-kumar",
+      "w": "2005"
+     },
+     {
+      "n": "R. Balashankar in Organiser",
+      "w": "2005"
+     }
+    ],
+    "t": "It was a robbery, said the Right. Nitish Kumar had been about to put together a majority when the governor had the house dissolved overnight. “We stand vindicated”, he said after the judgment. Organiser called it “a slap on the face of the Manmohan Singh government”. The governor, Buta Singh, went in January 2006.",
+    "s": [
+     "r-org-dissolution05",
+     "k-bs-buta06"
+    ]
+   }
+  },
+  {
+   "q": "What did Nitish Kumar make of Bihar?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2005"
+     }
+    ],
+    "t": "The Left warned in 2005 that with him the “communal combination” had come to power in Bihar as well, and that the rich would profit. About the bicycles we have found no judgment of its own. Critics of every colour hold against Nitish Kumar that hardly any industry came. The bicycle takes a girl to school, but afterwards she often finds no work near home.",
+    "s": [
+     "k-bs-nitish26",
+     "l-pd-bihar05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2005"
+     }
+    ],
+    "t": "“A new dawn for Bihar, for India”, Organiser had hoped in 2005. The Right claims half of the credit, for the BJP sat in his government nearly all the time. The gangs that lived from ransom are gone. The bicycles have been copied in other states and abroad. That Bihar is still among the poorest states nobody disputes, only who is to blame.",
+    "s": [
+     "r-org-bihar05",
+     "k-bs-nitish26",
+     "k-cycle"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Weekly of the CPI(M)",
+    "when": "27 November 2005",
+    "text": "The division in the secular votes did play the primary role in ensuring the defeat of the RJD-led front.",
+    "s": [
+     "l-pd-bihar05"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "R. Balashankar",
+    "role": "Editor of Organiser",
+    "when": "4 December 2005",
+    "text": "Nitish Kumar with BJP in the saddle is a new dawn for Bihar, for India.",
+    "s": [
+     "r-org-bihar05"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left had held up Lalu Prasad for years although the state fell apart. Why?",
+    "a": "For the CPI(M) he was the wall against the BJP. In 1990 he had stopped {#8-rath-yatra-1990|Advani’s march} and had him arrested. That this wall had holes, its weekly admitted only after the defeat, and then in one careful sentence.",
+    "s": [
+     "l-pd-bihar05",
+     "w-nitish"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If Nitish Kumar was the new dawn, why did the BJP fight him twice?",
+    "a": "Because he twice went over to its opponents, it says, in 2013 and in 2022. Each time it took him back, in 2017 and 2024, for without him it could not win Bihar. What one side had said about the other in between, both then passed over in silence.",
+    "s": [
+     "w-nitish",
+     "k-bs-nitish26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Supreme Court, 7 October 2005",
+   "t": "It held “the proclamation dissolving the Bihar Assembly unconstitutional”, as the CPI(M) reported, but allowed the election to be held.",
+   "s": [
+    "l-cpim-biharsc05"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it the bicycles?",
+   "t": "A careful study compared Bihar with the state next door, which had no such scheme, and found a clear effect of the bicycles. Whether the girls also learned more at school is less certain.",
+   "s": [
+    "k-cycle"
+   ]
+  }
+ ],
+ "people": [
+  "nitish-kumar",
+  "lalu-prasad",
+  "rabri-devi",
+  "narendra-modi"
+ ]
+}

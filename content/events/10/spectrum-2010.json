@@ -1,0 +1,464 @@
+{
+ "id": "spectrum-2010",
+ "chapter": 10,
+ "n": 12,
+ "when": "10 January 2008 to 24 September 2014",
+ "start": "2010-11-16",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "tamil-nadu",
+  "jharkhand",
+  "odisha",
+  "chhattisgarh"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "A number with thirteen digits",
+ "oneLine": "The auditors of the state work out what India might have earned from radio waves and coal. The sum is so great that nobody forgets it.",
+ "care": "Several people named here were accused in court. Read to the end how the cases came out.",
+ "story": [
+  {
+   "h": "First come, first served",
+   "d": "10 January 2008",
+   "p": [
+    {
+     "t": "Mobile phones need radio waves, and these belong to the state. The minister A. Raja of the DMK, an ally from the south, gives out 122 licences in 2008. He holds no auction. Whoever is first gets one, at the price of 2001. Letters of warning go to the Prime Minister.",
+     "s": [
+      "w-2g",
+      "n-bs-2010-11-16",
+      "l-cpim-cag10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "1,76,000 crore",
+   "d": "November 2010",
+   "p": [
+    {
+     "t": "The Comptroller and Auditor General, the CAG, checks the books. The state, says the report, may have missed as much as 1.76 lakh crore rupees, that is 1,760,000,000,000. And 85 of the 122 licences went to firms that did not even meet the rules. Raja gives up his post and says that he did nothing wrong. All through the winter the opposition lets Parliament do no work.",
+     "s": [
+      "n-bs-2010-11-16",
+      "n-oi-2010-11-16",
+      "n-tri-2010-11-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Coal too",
+   "d": "August 2012",
+   "p": [
+    {
+     "t": "In 2012 comes a second report. It is about coal fields that were given to companies without an auction, and it speaks of 1.86 lakh crore. For part of that time {manmohan-singh|Manmohan Singh} had led the ministry himself. He takes “full responsibility” and calls the figures disputable. Again Parliament hardly sits.",
+     "s": [
+      "w-coal",
+      "n-oi-2012-08-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the judges said",
+   "d": "2012 to 2026",
+   "p": [
+    {
+     "t": "The Supreme Court cancels all 122 licences in February 2012 and 214 coal blocks in September 2014, because they were handed out arbitrarily. But a crime is another matter. In December 2017 a judge acquits Raja and all the others: he had seen no evidence. The appeal has been lying before the High Court since 2018. In the coal cases the agency had won 19 convictions by June 2025, and other accused were acquitted. In July 2026 the Supreme Court closes the case against Singh, who had died in 2024.",
+     "s": [
+      "w-2g",
+      "w-coal",
+      "k-bs-2gappeal24",
+      "k-bs-coal25",
+      "k-air-coal26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-oi-2010-11-16"
+   ],
+   "h": "2G scam: CAG report tabled in Parliament",
+   "t": [
+    "85 out of 122 licenses issued in 2008 were found to be given to companies [that did not meet the conditions]"
+   ]
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2010-11-17"
+   ],
+   "h": "Opposition doesn’t budge from demand for JPC probe into 2G scam",
+   "t": [
+    "“No solution yet. They (the Opposition) want a JPC probe.”",
+    "“Raja is pointing fingers at the PM. The truth must come out and the JPC is the right committee.”"
+   ],
+   "note": {
+    "t": "The first speaker is the finance minister, Pranab Mukherjee, the second Sitaram Yechury of the CPI(M). A JPC is a committee of both houses.",
+    "s": [
+     "n-tri-2010-11-17"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-oi-2012-08-28"
+   ],
+   "h": "PM says CAG report misleading, targets BJP",
+   "t": [
+    "[...] “any allegation of impropriety is without any basis and unsupported by facts”"
+   ],
+   "note": {
+    "t": "The speaker is Manmohan Singh.",
+    "s": [
+     "n-oi-2012-08-28"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "10 January 2008",
+    "t": "122 licences are given out.",
+    "s": [
+     "w-2g"
+    ]
+   },
+   {
+    "d": "14 November 2010",
+    "t": "A. Raja resigns.",
+    "s": [
+     "w-2g"
+    ]
+   },
+   {
+    "d": "2 February 2011",
+    "t": "Raja is arrested.",
+    "s": [
+     "w-2g"
+    ]
+   },
+   {
+    "d": "2 February 2012",
+    "t": "The Supreme Court cancels the licences.",
+    "s": [
+     "w-2g"
+    ]
+   },
+   {
+    "d": "17 August 2012",
+    "t": "The report on coal is laid before Parliament.",
+    "s": [
+     "w-coal"
+    ]
+   },
+   {
+    "d": "24 September 2014",
+    "t": "The Supreme Court cancels 214 coal blocks.",
+    "s": [
+     "w-coal"
+    ]
+   },
+   {
+    "d": "21 December 2017",
+    "t": "Raja and all the others are acquitted.",
+    "s": [
+     "w-2g"
+    ]
+   },
+   {
+    "d": "29 July 2026",
+    "t": "The Supreme Court closes the coal case against Manmohan Singh.",
+    "s": [
+     "k-air-coal26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Missed income from radio waves",
+    "v": "1.76 lakh crore rupees",
+    "note": "The highest of the auditor’s estimates",
+    "s": [
+     "n-bs-2010-11-16"
+    ]
+   },
+   {
+    "k": "Missed gain from coal",
+    "v": "1.86 lakh crore rupees",
+    "note": "The draft report had said 10.7 lakh crore",
+    "s": [
+     "w-coal"
+    ]
+   },
+   {
+    "k": "Licences cancelled",
+    "v": "122",
+    "s": [
+     "w-2g"
+    ]
+   },
+   {
+    "k": "Coal blocks cancelled",
+    "v": "214 of 218",
+    "note": "Given out since 1993",
+    "s": [
+     "w-coal"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The state gave its treasure to the companies",
+  "right": "A government for sale, a Prime Minister who looked on"
+ },
+ "speakers": {
+  "left": "Sitaram Yechury and the Polit Bureau of the CPI(M), 2010, 2012 and 2017, and Gurudas Dasgupta of the CPI, 2010.",
+  "right": "Sushma Swaraj, 2010, Ravi Shankar Prasad, 2012, and Arun Jaitley of the BJP, 2017."
+ },
+ "agree": [
+  {
+   "t": "Radio waves and coal belong to the public and must not be handed out by favour.",
+   "s": [
+    "l-cpim-coal12",
+    "r-bs-jaitley2g"
+   ]
+  },
+  {
+   "t": "A committee of both houses had to look into it.",
+   "s": [
+    "n-tri-2010-11-17",
+    "n-tri-2010-11-23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What went wrong?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2012"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2010"
+     }
+    ],
+    "t": "Goods of the people were given to private companies, said the Left, and that was no accident. “The entire exercise was nothing but playing favourites”, wrote {sitaram-yechury|Sitaram Yechury} about the licences. In coal too somebody wanted “to privatize the coal industry through the backdoor”. The remedy was plain to the party: “The allocations made to the private companies should be cancelled”. Two years later the judges did that.",
+    "s": [
+     "l-cpim-cag10",
+     "l-cpim-coal12",
+     "w-coal"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ravi Shankar Prasad, BJP",
+      "w": "2012"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2017"
+     }
+    ],
+    "t": "A government enriched its friends, said the Right. {arun-jaitley|Arun Jaitley} put it into a play on words: first come, first served had become “first-come-first-pay”. That private firms dig for coal and run telephones was not the mistake in its eyes. They should have had to bid for it. When the BJP governed again, it held auctions, for coal and for radio waves.",
+    "s": [
+     "r-bs-jaitley2g",
+     "n-oi-2012-08-21",
+     "w-coal"
+    ]
+   }
+  },
+  {
+   "q": "Did Manmohan Singh share the guilt?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2010"
+     }
+    ],
+    "t": "He had to answer for it, said the Left. “The Prime Minister should explain in Parliament how this murky affair was allowed to go on for so long”, it demanded on 17 November 2010. Gurudas Dasgupta of the CPI recalled that he had sent two letters about it. “Why’s he afraid now?”, he asked, when the government would not have a committee. That Singh had taken money, nobody on the Left claimed.",
+    "s": [
+     "l-cpim-2g10",
+     "n-tri-2010-11-23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ravi Shankar Prasad, BJP",
+      "w": "2012"
+     },
+     {
+      "p": "sushma-swaraj",
+      "w": "2010"
+     }
+    ],
+    "t": "Yes, and he must go, said the Right in 2012. Its spokesman pointed out that “Shri Manmohan Singh himself was the Coal Minister for a long time”. For days the BJP shouted down every debate until he should resign. In July 2026 the Supreme Court found that there had been no ground to call him before a court at all. By then he had been dead for a year and a half.",
+    "s": [
+     "n-oi-2012-08-21",
+     "w-coal",
+     "k-air-coal26"
+    ]
+   }
+  },
+  {
+   "q": "Was the giant figure right?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "Whether it was one figure or another, said the Left, the loss was there. In 2017 the CPI(M) still named the sum of 1,76,000 crore. The CAG itself had set several estimates side by side and called the loss “presumptive”. For the communists the real question was another one: why should common property be sold to the highest bidder at all, when the poor then pay for it with every call?",
+    "s": [
+     "l-cpim-2gverdict17",
+     "n-bs-2010-11-16",
+     "l-cpim-coal12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2017"
+     }
+    ],
+    "t": "The auctions have proved it, said the Right. “The fact that the policy caused loss is clear from the fact that the subsequent auctions got a much higher price”, Jaitley argued. The Congress held against this that nobody lost anything, for cheap licences had made cheap calls. The auctions of later years brought very different sums. The highest figure of the auditors stayed an estimate.",
+    "s": [
+     "r-bs-jaitley2g",
+     "n-oi-2012-08-28",
+     "n-bs-2010-11-16"
+    ]
+   }
+  },
+  {
+   "q": "What does the acquittal of 2017 mean?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "That somebody did poor work, said the Left. The judgment “raises more questions than answers”, declared the Polit Bureau on the same day. The Supreme Court had after all found the licences unlawful. The government of {narendra-modi|Narendra Modi} should at once take legal steps. In this the communists and the BJP wanted the same thing for once.",
+    "s": [
+     "l-cpim-2gverdict17",
+     "w-2g"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2017"
+     }
+    ],
+    "t": "Not that all was well, said the Right. Nobody should treat the judgment “as some kind of a badge of honour”. It had been “a corrupt and dishonest policy”, and the highest court had said so in 2012. The agency appealed in March 2018. In 2025 it told the High Court that the matter was ripe for hearing. We have found no decision.",
+    "s": [
+     "r-bs-jaitley2g",
+     "w-2g",
+     "k-pio-2g25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "sitaram-yechury",
+    "who": "Sitaram Yechury",
+    "role": "CPI(M), member of the Rajya Sabha",
+    "when": "4 November 2010",
+    "text": "The entire exercise was nothing but playing favourites and awarding licenses to a hand-picked set of parties.",
+    "s": [
+     "l-cpim-cag10"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister of finance, BJP",
+    "when": "21 December 2017",
+    "text": "This was a corrupt and dishonest policy, which has already been upheld by the Supreme Court in 2012.",
+    "s": [
+     "r-bs-jaitley2g"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The coal of West Bengal was given out in the same way while the Left governed there. Did it object then?",
+    "a": "Coal blocks were shared out since 1993 on proposals of the states, and the Supreme Court cancelled those of all states alike. In its statement of 2012 the CPI(M) speaks of the Centre only. About its own proposals from Kolkata we have found nothing in it.",
+    "s": [
+     "w-coal",
+     "l-cpim-coal12"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP drove Manmohan Singh out of office with this too. Does it owe him a word now that he has been cleared?",
+    "a": "The coal cases go back to 1993, and blocks were given out under the BJP’s own government as well. After the order of July 2026 we have found no apology. It could say that the court cancelled the coal blocks all the same, and that this was the core of its charge.",
+    "s": [
+     "w-coal",
+     "k-air-coal26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Manmohan Singh, Prime Minister, 27 August 2012",
+   "t": "He takes “full responsibility” for the decisions of the coal ministry, but the calculations of the auditors “can be questioned on a number of technical points”.",
+   "s": [
+    "n-oi-2012-08-28"
+   ]
+  },
+  {
+   "who": "O. P. Saini, judge in the 2G case, 21 December 2017",
+   "t": "He had found “no evidence” of a crime. The charge, he wrote, rested on a misreading of the files.",
+   "s": [
+    "w-2g"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the two reports bring down the government?",
+   "t": "Many think that they decided the election of 2014 more than anything else. Vinod Rai, the head of the auditors, was hailed for them by some. Others accuse him of having thrown a figure into the world that no court could use.",
+   "s": [
+    "w-coal",
+    "w-2g",
+    "w-vinodrai"
+   ]
+  }
+ ],
+ "people": [
+  "manmohan-singh",
+  "sitaram-yechury",
+  "arun-jaitley",
+  "sushma-swaraj",
+  "narendra-modi"
+ ]
+}
