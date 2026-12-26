@@ -1,0 +1,541 @@
+{
+ "id": "election-1977",
+ "chapter": 5,
+ "n": 11,
+ "when": "18 January to 24 March 1977",
+ "start": "1977-01-18",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "bihar",
+  "rajasthan",
+  "haryana",
+  "punjab",
+  "madhya-pradesh",
+  "himachal-pradesh",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.24,
+   "lat": 28.64
+  },
+  {
+   "n": "Rae Bareli",
+   "lon": 81.24,
+   "lat": 26.23
+  },
+  {
+   "n": "Raipur",
+   "lon": 81.63,
+   "lat": 21.25
+  }
+ ],
+ "title": "So let us go to the polls",
+ "oneLine": "Nobody has forced her to it. In January 1977 the Prime Minister calls an election. She may have known that she would lose.",
+ "story": [
+  {
+   "h": "Ten minutes on the radio",
+   "d": "18 January 1977",
+   "p": [
+    {
+     "t": "Nothing points to an election. The day before, {jyoti-basu|Jyoti Basu} of the CPI(M) tells a reporter in Bengal that a one-party state has come to stay. Then {indira-gandhi|Indira Gandhi} speaks on the radio for ten minutes. Parliament must report back to the people. “So let us go to the polls to reaffirm the power of the people.” A few hours earlier {morarji-desai|Morarji Desai} has come out of detention. He is 80 and says that nothing she does can surprise him.",
+     "s": [
+      "n-chp-1977-01-18-p19",
+      "n-chp-1977-01-20-p7"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four parties in one",
+   "d": "20 January to 1 February 1977",
+   "p": [
+    {
+     "t": "The opposition has eight weeks, no money and most of its people still in jail. Within days four parties become one: the Congress (O), the Jana Sangh, the Bharatiya Lok Dal of {charan-singh|Charan Singh} and the socialists. {jayaprakash-narayan|Jayaprakash Narayan}, who is very ill, has made it his condition. Their name is Janata, the people. At first many are afraid to be seen with them. Then in Delhi a great crowd comes to the Ramlila ground.",
+     "s": [
+      "n-chp-1977-01-20-p7",
+      "n-chp-1977-03-22-p8",
+      "r-jaitley3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The oldest minister leaves",
+   "d": "2 February 1977",
+   "p": [
+    {
+     "t": "{jagjivan-ram|Jagjivan Ram} has been in nearly every government since 1946. Millions of Dalits see him as their man. Now he goes, with five others, and founds a party of his own. Many who have kept quiet for twenty months begin to talk. In the villages of the north they talk of the vans that came for the men.",
+     "s": [
+      "n-chp-1977-02-11-p6",
+      "w-jagjivan",
+      "n-chp-1977-03-23-p8"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The night of 20 March",
+   "d": "20 and 21 March 1977",
+   "p": [
+    {
+     "t": "Crowds stand before the boards on which the newspapers write the results. In Rae Bareli {raj-narain|Raj Narain} beats her by more than 55,000 votes. In Amethi her son loses as well. In Uttar Pradesh, Bihar, Punjab, Haryana and Delhi the Congress does not win a single seat. The south votes for her. In the small hours the cabinet ends the Emergency.",
+     "s": [
+      "w-ge1977",
+      "n-chp-1977-03-22-p8",
+      "w-rajnarain-p",
+      "n-chp-1977-03-23-p8"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An old man and an oath",
+   "d": "24 March 1977",
+   "p": [
+    {
+     "t": "On the morning of the 22nd she drives to the acting President and resigns. Two days later Morarji Desai becomes Prime Minister, at eighty-one. For the first time since 1947 somebody other than the Congress governs India. In Raipur people march and shout: “Victory of free press!”",
+     "s": [
+      "n-chp-1977-03-23-p8",
+      "w-ge1977"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-chp-1977-01-20-p7"
+   ],
+   "from": "New Delhi",
+   "h": "Mrs Gandhi’s new policy will lead to election",
+   "t": [
+    "In a 10-minute radio broadcast, in which she also promised a relaxation of the 19-month-old state of emergency, Mrs Gandhi said the election was an act of faith and an opportunity to cleanse public life of confusion."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-chp-1977-03-22-p8"
+   ],
+   "from": "By Leslie Murphy, New Delhi",
+   "h": "Stunning Opposition win sweeps Gandhi out",
+   "t": [
+    "The Congress Party’s 30-year grip on power in India collapsed yesterday as the opposition Janata group scored giant gains in a General Election in which the Prime Minister (Mrs Indira Gandhi) suffered humiliating defeat in her own constituency."
+   ],
+   "note": {
+    "t": "The paper wrote that she lost by 155,000 votes. It was about 55,000.",
+    "s": [
+     "w-rajnarain-p"
+    ]
+   },
+   "front": 2
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-chp-1977-03-23-p8"
+   ],
+   "from": "New Delhi",
+   "h": "Opposition jubilant as Gandhi quits",
+   "t": [
+    "Mrs Gandhi’s resignation ended three decades of Congress Party rule in India since independence. She had been Prime Minister for 11 years and two months."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 January 1977",
+    "t": "Indira Gandhi calls an election.",
+    "s": [
+     "n-chp-1977-01-20-p7"
+    ]
+   },
+   {
+    "d": "January 1977",
+    "t": "Four parties join as the Janata Party.",
+    "s": [
+     "n-chp-1977-03-22-p8",
+     "r-jaitley3"
+    ]
+   },
+   {
+    "d": "2 February 1977",
+    "t": "Jagjivan Ram leaves the government.",
+    "s": [
+     "w-jagjivan"
+    ]
+   },
+   {
+    "d": "16 to 20 March 1977",
+    "t": "India votes.",
+    "s": [
+     "w-ge1977"
+    ]
+   },
+   {
+    "d": "21 March 1977",
+    "t": "The Emergency ends after 21 months.",
+    "s": [
+     "w-ge1977"
+    ]
+   },
+   {
+    "d": "22 March 1977",
+    "t": "Indira Gandhi resigns.",
+    "s": [
+     "n-chp-1977-03-23-p8"
+    ]
+   },
+   {
+    "d": "24 March 1977",
+    "t": "Morarji Desai becomes Prime Minister.",
+    "s": [
+     "w-ge1977"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Janata Party",
+    "v": "298",
+    "note": "Seats of 542, with 43 percent of the votes",
+    "s": [
+     "w-ge1977"
+    ]
+   },
+   {
+    "k": "Congress",
+    "v": "154",
+    "note": "It had won 352 in 1971",
+    "s": [
+     "w-ge1977"
+    ]
+   },
+   {
+    "k": "CPI(M) and CPI",
+    "v": "22 and 7",
+    "note": "One had been against the Emergency, the other for it",
+    "s": [
+     "w-ge1977"
+    ]
+   },
+   {
+    "k": "Voters who came",
+    "v": "60 of 100",
+    "note": "Of 321 million",
+    "s": [
+     "w-ge1977"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The poor saved the vote",
+  "right": "The nation breaks its chains"
+ },
+ "speakers": {
+  "left": "Jyoti Basu of the CPI(M) in January 1977 and the socialist Tariq Ali in New Left Review in spring 1977. Later: the CPI(M), 1981.",
+  "right": "Jayaprakash Narayan, who led the alliance of which the Jana Sangh was the largest part. Later: Arun Jaitley of the BJP, 2018, who was in jail until 25 January 1977."
+ },
+ "agree": [
+  {
+   "t": "The poor of the villages wanted their freedom as much as any lawyer in the towns. After 1977 nobody could say that democracy is a luxury.",
+   "s": [
+    "l-ali-nlr77",
+    "r-jaitley3"
+   ]
+  },
+  {
+   "t": "The forced sterilisations cost the Congress the north.",
+   "s": [
+    "n-chp-1977-03-23-p8",
+    "l-ali-nlr77"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who won this election?",
+   "left": {
+    "by": [
+     {
+      "n": "Tariq Ali",
+      "w": "1977"
+     }
+    ],
+    "t": "The poor did, writes Tariq Ali, a socialist who watched from London. Strikes and marches were forbidden, so the ballot was the only stone that one could throw. He calls the result “a veritable political earthquake which shook India”. It showed that “questions of basic civil rights were not merely urban middle-class preoccupations”. But the fruit went to others, to “a heteroclite cartel dominated by right-wing parties”. The voters had chased one ruler away and had not chosen a new way of life.",
+    "s": [
+     "l-ali-nlr77"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "The people who had resisted, says the Right. For nineteen months men of the RSS and the Jana Sangh had carried papers from house to house and filled the jails. When the election came, they were the only ones with helpers in every town. Arun Jaitley came out of jail on 25 January and saw the change with his own eyes. “The fear was cracking up. People were willing to speak and come out.” Of the four parties in the new one, the Jana Sangh brought the most members into the house.",
+    "s": [
+     "r-jaitley3",
+     "l-ali-nlr77"
+    ]
+   }
+  },
+  {
+   "q": "Why did she call it?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1977"
+     },
+     {
+      "n": "Tariq Ali",
+      "w": "1977"
+     }
+    ],
+    "t": "Not out of love for freedom, says the Left. On the eve of her speech Jyoti Basu still spoke of “the establishment of one-party dictatorship”. He feared that even an election would be won with fists, as in Bengal in 1972. She had read reports that promised her an easy win, and she thought the opposition too weak to gather. A ruler who has forbidden everybody to speak hears only flatterers. That she was wrong about this is not to her credit.",
+    "s": [
+     "n-chp-1977-01-18-p19",
+     "l-ali-nlr77",
+     "k-open-election22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "She miscalculated, says the Right as well. Some around her advised her to wait, others to strike before the opposition could unite. “The latter view prevailed,” writes Jaitley. She wanted a clean name in the world and a seat for her son. That a dictator falls over her own election does not make her a democrat. But the Right admits one thing that many rulers would not have done. When the votes had been counted, she went, and no soldier stood at the door.",
+    "s": [
+     "r-jaitley3",
+     "n-chp-1977-03-23-p8"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to stand together with everybody against her?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1977"
+     },
+     {
+      "n": "The CPI(M)",
+      "w": "1981"
+     }
+    ],
+    "t": "Yes, said the CPI(M), and it paid for it with questions later. It did not join the new party, but it shared out seats with it, although the Jana Sangh sat inside. The danger of a one-party state came first. In 1981 the party still wrote that the Janata had been seen as “the main bulwark against one-party dictatorship”. The CPI went the other way. It stayed at the side of the Congress in this election and shrank from 23 seats to 7.",
+    "s": [
+     "w-ge1977",
+     "l-cpim-81",
+     "n-chp-1977-02-11-p6"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jayaprakash-narayan",
+      "w": "1977"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "It was the only way, says this side. Jayaprakash Narayan told the parties that he would speak for them only if they became one. The Jana Sangh gave up its name, its lamp and its flag for that, at a time when others kept every seat for themselves. Critics called it a union of enemies, and it broke after two years. But without it the Emergency would have been blessed by the voters. For the BJP this is the day on which its own way to power begins.",
+    "s": [
+     "r-jaitley3",
+     "n-chp-1977-03-22-p8",
+     "w-bjp"
+    ]
+   }
+  },
+  {
+   "q": "What is the lesson of 1977?",
+   "left": {
+    "by": [
+     {
+      "n": "Tariq Ali",
+      "w": "1977"
+     }
+    ],
+    "t": "That rights do not come from above. The mill hand and the farm worker had been told for years that bread matters more than the vote. They wanted both. But the Left also saw that the south, where the communists were strong in Kerala, had voted for the government. There the Emergency had looked milder, and the land reform was real. And it saw that a hated ruler can come back when her enemies quarrel. In January 1980 Indira Gandhi was Prime Minister again.",
+    "s": [
+     "l-ali-nlr77",
+     "n-chp-1977-03-23-p8",
+     "w-ge1977"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "That freedom must live in people and not on paper. “There was an air of freedom in the entire country,” Jaitley remembers. He ends with the words of an old American judge about liberty in the hearts of men: “When it dies there, no Constitution can save it and no judge can protect it.” The press, the courts and the officials had bent. The voter with an ink mark on the finger had not. This side has made 25 June a day of memory, so that every new generation hears of it.",
+    "s": [
+     "r-jaitley3",
+     "r-modi-hatya24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "jyoti-basu",
+    "who": "Jyoti Basu",
+    "role": "Leader of the CPI(M) in West Bengal",
+    "when": "January 1977",
+    "text": "We can’t confront the Government when all freedoms have been suppressed.",
+    "s": [
+     "n-chp-1977-01-18-p19"
+    ]
+   },
+   {
+    "who": "Tariq Ali",
+    "role": "Socialist writer, New Left Review",
+    "when": "Spring 1977",
+    "text": "Questions of basic civil rights were not merely urban middle-class preoccupations.",
+    "s": [
+     "l-ali-nlr77"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "jayaprakash-narayan",
+    "who": "Jayaprakash Narayan",
+    "role": "On the defeat of Indira Gandhi",
+    "when": "March 1977",
+    "text": "She had got her deserts. She deserves it.",
+    "s": [
+     "n-chp-1977-03-23-p8"
+    ]
+   },
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "BJP, minister of finance",
+    "when": "26 June 2018",
+    "text": "The fear was cracking up. People were willing to speak and come out.",
+    "s": [
+     "r-jaitley3"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI(M) helped the Jana Sangh into power in 1977. Did it open the door for the BJP?",
+    "a": "It voted with the Janata against the Congress, and Vajpayee and Advani became ministers. For the first time men of the RSS sat in the cabinet of India. The CPI(M) says that nobody could know in 1977 what would grow out of this, and that a state without elections would have been worse. That is a strong answer. But the same party later accused others who made pacts with the BJP to stop somebody else. The question comes back again and again.",
+    "s": [
+     "w-ge1977",
+     "l-cpim-81",
+     "n-chp-1977-02-11-p6"
+    ]
+   },
+   {
+    "q": "Kerala and the south voted for her, even where the Left was strong. Were they wrong?",
+    "a": "In Kerala the CPI governed together with the Congress, and that front won all twenty seats for Parliament. Prices were calm, land had been given out, and the papers wrote little about beatings in the camps. When the story of a student named Rajan came out weeks later, a chief minister had to go. Voters judge what they can see. That is no excuse for the parties that knew more and kept quiet.",
+    "s": [
+     "w-ge1977",
+     "n-chp-1977-03-23-p8"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the Emergency was tyranny, how could Indira Gandhi lose a fair election in it?",
+    "a": "It was no classic dictatorship, and serious people on the Right say so. She kept the ballot, and when she used it, the officials counted honestly. But the vote came after nineteen months, and thousands of helpers of the opposition were still in jail when the campaign began. She believed that she would win. A system in which freedom depends on the mistake of one person is a tyranny with a lucky end.",
+    "s": [
+     "r-jaitley3",
+     "n-chp-1977-01-20-p7",
+     "k-open-election22"
+    ]
+   },
+   {
+    "q": "The Janata Party broke in 1979 over the RSS. Was the unity of 1977 honest?",
+    "a": "It was honest against her and vague about everything else. The socialists soon demanded that no minister may be a member of the Janata and of the RSS at the same time. The men of the Jana Sangh refused and left in 1980 to found the BJP. This side says that nobody asks a man to give up his family. The others say that they had never been told whose family was moving in. Both had known it on 20 January 1977.",
+    "s": [
+     "w-bjp",
+     "w-rajnarain-p",
+     "r-jaitley3"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi to two of her closest officials, November 1976, as the son of one of them tells it",
+   "t": "“I know that I will lose, but this is something which I absolutely need to do.”",
+   "s": [
+    "k-open-election22"
+   ]
+  },
+  {
+   "who": "Raj Narain, the winner of Rae Bareli, 21 March 1977",
+   "t": "“The defeat of Mrs Gandhi is a victory for democracy, civil liberties, and independence of the judiciary.”",
+   "s": [
+    "n-chp-1977-03-22-p8"
+   ]
+  },
+  {
+   "who": "TIME, New York, 4 April 1977",
+   "t": "It called the result a powerful vote for freedom.",
+   "s": [
+    "n-tm-1977-04-04"
+   ]
+  },
+  {
+   "who": "The CPI, February 1977",
+   "t": "Its election programme attacked Sanjay Gandhi sharply, three days after the party had agreed to work with the Congress.",
+   "s": [
+    "n-chp-1977-02-11-p6"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why did she really call the election?",
+   "t": "Some say that her spies promised a victory. Some say that she was tired of the Emergency or afraid of her son’s friends. The son of her press adviser writes that she expected to lose. She never gave a full answer.",
+   "s": [
+    "k-open-election22",
+    "r-jaitley3"
+   ]
+  },
+  {
+   "q": "How many seats did the Janata win?",
+   "t": "Lists differ between 295 and 298, because some members stood under the signs of their old parties. With the party of Jagjivan Ram and other friends it had well over 300.",
+   "s": [
+    "w-ge1977",
+    "n-chp-1977-03-23-p8"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "jayaprakash-narayan",
+  "morarji-desai",
+  "jagjivan-ram",
+  "raj-narain",
+  "jyoti-basu",
+  "charan-singh",
+  "arun-jaitley",
+  "sanjay-gandhi"
+ ]
+}

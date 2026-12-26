@@ -1,0 +1,520 @@
+{
+ "id": "sterilisation-1976",
+ "chapter": 5,
+ "n": 9,
+ "when": "April 1976 to March 1977",
+ "start": "1976-04-29",
+ "place": "Delhi",
+ "touches": [
+  "haryana",
+  "uttar-pradesh",
+  "madhya-pradesh",
+  "delhi",
+  "karnataka",
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Muzaffarnagar",
+   "lon": 77.7,
+   "lat": 29.47
+  },
+  {
+   "n": "Uttawar",
+   "lon": 77.17,
+   "lat": 27.93
+  },
+  {
+   "n": "Bhalki",
+   "lon": 77.21,
+   "lat": 18.04
+  }
+ ],
+ "title": "A number for every village",
+ "oneLine": "Every teacher, every policeman and every clerk gets a number to fill. The number stands for men on an operating table.",
+ "care": "This page tells how the state used force against the bodies of its people, and of deaths that followed.",
+ "story": [
+  {
+   "h": "Poverty first",
+   "d": "April 1976",
+   "p": [
+    {
+     "t": "In 1974 the minister of health, {karan-singh|Karan Singh}, told the world that development is the best way to smaller families. Now he says that India cannot wait. The marriage age is to go up, and money goes to states that bring down births. There will be no law from Delhi that forces anybody. But if a state wants one, “we will not stand in their way”.",
+     "s": [
+      "p-ls-1976-04-29f",
+      "w-karansingh2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The race",
+   "d": "Summer 1976",
+   "p": [
+    {
+     "t": "Delhi asks for 4.3 million operations in a year. The states outbid each other. Officials get numbers and hand them down, to the teacher and the man who sells ration grain. Who does not bring two or three cases gets no salary. Without a certificate there is no job, no plot of land, no licence for a rickshaw. A camp in Karnataka does 2,050 men in one day, and the news agency calls it a national record.",
+     "s": [
+      "n-chp-1977-01-27-p17",
+      "p-ls-1976-11-03f",
+      "n-tm-1977-04-04-p2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Beggars at the Taj Mahal",
+   "d": "Autumn 1976",
+   "p": [
+    {
+     "t": "Near the Taj Mahal the police round up 2,000 beggars, and 1,800 are sterilised. Boys who have never been married are taken, and old men. In {#5-muzaffarnagar-1976|Muzaffarnagar} and Kairana people fight back, and the police shoot. In {#5-uttawar-1976|Uttawar} the police surround a whole village before dawn. The papers may not write about it.",
+     "s": [
+      "n-chp-1977-01-27-p17",
+      "n-tm-1977-04-04-p2",
+      "p-ls-steril25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One word against it",
+   "d": "3 November 1976",
+   "p": [
+    {
+     "t": "Most of the opposition has left Parliament. Dinen Bhattacharyya of the CPI(M) stands up and speaks of hospitals in Delhi that ask the sick for their certificate. “There is a fear psychosis in the ordinary people.” A member of the Congress answers that three children are enough for anybody.",
+     "s": [
+      "p-ls-1976-11-03f"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "March 1977",
+   "p": [
+    {
+     "t": "In twelve months there have been 8.1 million operations, three times as many as the year before. The judge who looks into it later finds 1,774 deaths linked to them and 548 complaints from people who had never been married. In the villages of the north the voters have their own {#5-election-1977|answer}.",
+     "s": [
+      "p-ls-steril25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-chp-1977-01-27-p17"
+   ],
+   "from": "By Leslie Murphy, of Reuters",
+   "h": "India relentlessly enforcing control on population",
+   "t": [
+    "India’s controversial sterilisation programme is being pushed relentlessly in spite of occasional violent opposition. Some four million family planning operations have been performed in the last seven months.",
+    "Computation of the latest figures for vasectomy and tubectomy operations has become something of a national numbers game."
+   ],
+   "front": 2
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-tm-1977-04-04-p2"
+   ],
+   "h": "The World: The Issue that Inflamed India",
+   "t": [
+    "With a target of 4.3 million sterilizations, the campaign actually produced 7.8 million between April 1976 and January 1977"
+   ],
+   "note": {
+    "t": "With the last weeks the judge later counted 8.1 million.",
+    "s": [
+     "p-ls-steril25"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1952",
+    "t": "India begins the first family planning programme of a developing country.",
+    "s": [
+     "w-famplan"
+    ]
+   },
+   {
+    "d": "April 1976",
+    "t": "The new population policy.",
+    "s": [
+     "p-ls-1976-04-29f",
+     "n-chp-1977-01-27-p17"
+    ]
+   },
+   {
+    "d": "September 1976",
+    "t": "In one month Rajasthan does two thirds of its number for the year.",
+    "s": [
+     "n-chp-1977-01-27-p17"
+    ]
+   },
+   {
+    "d": "October 1976",
+    "t": "The police shoot at protesters in Muzaffarnagar and Kairana.",
+    "s": [
+     "n-chp-1977-01-27-p17"
+    ]
+   },
+   {
+    "d": "3 November 1976",
+    "t": "A debate in the Lok Sabha on force.",
+    "s": [
+     "p-ls-1976-11-03f"
+    ]
+   },
+   {
+    "d": "March 1977",
+    "t": "The campaign ends with the election.",
+    "s": [
+     "p-ls-steril25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Operations, 1976 to 1977",
+    "v": "81,32,209",
+    "note": "8.1 million in one year",
+    "s": [
+     "p-ls-steril25"
+    ]
+   },
+   {
+    "k": "Operations, 1975 to 1976",
+    "v": "26,24,755",
+    "note": "2.6 million",
+    "s": [
+     "p-ls-steril25"
+    ]
+   },
+   {
+    "k": "Deaths linked to them",
+    "v": "1,774",
+    "note": "As the Shah Commission counted",
+    "s": [
+     "p-ls-steril25"
+    ]
+   },
+   {
+    "k": "Madhya Pradesh",
+    "v": "10,01,000",
+    "note": "The highest number of any state, asked for were 2,67,500",
+    "s": [
+     "p-ls-steril25"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The poor pay for a plan of the rich",
+  "right": "The state in the bedroom"
+ },
+ "speakers": {
+  "left": "Dinen Bhattacharyya of the CPI(M) and C. K. Chandrappan of the CPI in the Lok Sabha on 3 November 1976. Later: Brinda Karat of the CPI(M), 2021.",
+  "right": "The opposition in jail could hardly print a line; its leaders outside went to the President. Later: Organiser, 2024 and 2025, and Rasal Singh, 2023."
+ },
+ "agree": [
+  {
+   "t": "Nobody may be operated on by force. Communists said it in Parliament in 1976, and the Right says it today.",
+   "s": [
+    "p-ls-1976-11-03f",
+    "r-org-ford24"
+   ]
+  },
+  {
+   "t": "The campaign did great harm to family planning itself. For years no minister dared to speak of it.",
+   "s": [
+    "w-famplan",
+    "k-outlook-steril25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the aim wrong or only the method?",
+   "left": {
+    "by": [
+     {
+      "n": "C. K. Chandrappan",
+      "w": "1976"
+     },
+     {
+      "n": "Brinda Karat",
+      "w": "2021"
+     }
+    ],
+    "t": "The aim was put upside down, says the Left. C. K. Chandrappan held the minister’s own words of 1974 against him: “The path of family planning in every country lies through the eradication of poverty.” People have many children because children die, and because nobody else cares for the old. Give them schools, doctors and land, and families become smaller by themselves. Kerala showed it without force. In 2021 Brinda Karat of the CPI(M) called such plans “retrograde Malthusian frameworks” that should have stayed buried.",
+    "s": [
+     "p-ls-1976-11-03f",
+     "l-brinda-pop21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "Many on this side think that India’s numbers were and are a real problem. What they condemn is the method and the teachers behind it. Organiser points to American foundations and to the World Bank, whose president Robert McNamara was pleased: “At long last, India is moving to effectively address its population problem.” Foreign money and a government without control were a bad pair. The campaign, it writes, was “a grave human rights abuse perpetrated onto the masses”. A free people decides on its families itself.",
+    "s": [
+     "r-org-ford24"
+    ]
+   }
+  },
+  {
+   "q": "Who suffered most?",
+   "left": {
+    "by": [
+     {
+      "n": "Dinen Bhattacharyya",
+      "w": "1976"
+     }
+    ],
+    "t": "Those who could not say no. The rich man had a doctor who wrote a paper for him. The rickshaw driver needed his licence and the landless man his plot. Dinen Bhattacharyya told the House that teachers “are given a quota that they have to bring 2-3 cases. If they fail, they will not get their salary.” So the poor were driven by people who were almost as poor. In Parliament he called forced sterilisation “a criminal offence on the part of the Government”.",
+    "s": [
+     "p-ls-1976-11-03f"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "The villages of the Hindi belt, says the Right, Hindus and Muslims alike. The campaign was “one of the most infamous” acts of the time, “launched under the guise of family planning”. In the south it was milder. In Kashmir it hardly took place. The police came at night into places that had always voted for the Congress. That is why this side sees here more than cruelty. It sees how little a ruler without elections knows about her own people.",
+    "s": [
+     "r-org-sanjay25",
+     "n-chp-1977-01-27-p17",
+     "p-ls-steril25"
+    ]
+   }
+  },
+  {
+   "q": "Who gave the order?",
+   "left": {
+    "by": [
+     {
+      "n": "Dinen Bhattacharyya",
+      "w": "1976"
+     },
+     {
+      "n": "C. K. Chandrappan",
+      "w": "1976"
+     }
+    ],
+    "t": "On paper nobody, and that was the trick, says this side. “Every time, we were assured by the Government that there will be no forced sterilization,” said Bhattacharyya. Yet every state had its number, and every official feared for his post. Chandrappan of the CPI, whose party was still an ally, warned the government that it was making “an explosive situation”, which the forces of reaction would use. Most of the opposition had stayed away, and bad news about the campaign could not be printed.",
+    "s": [
+     "p-ls-1976-11-03f"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2025"
+     },
+     {
+      "n": "Rasal Singh",
+      "w": "2023"
+     }
+    ],
+    "t": "{sanjay-gandhi|Sanjay Gandhi}, says the Right, and his mother let him. It was the best known of his five points. He had no office and signed nothing. Chief ministers who wanted to please him set their numbers higher than Delhi had asked. Rasal Singh, a professor, speaks of a “harrowing state-sponsored program of forced sterilisations”. For this side the minister of health does not get off lightly. He knew it and wrote letters to the states, and he stayed in the government until the end.",
+    "s": [
+     "r-org-sanjay25",
+     "r-org-rasal23",
+     "n-chp-1977-01-27-p17"
+    ]
+   }
+  },
+  {
+   "q": "What did it change?",
+   "left": {
+    "by": [
+     {
+      "n": "Brinda Karat",
+      "w": "2021"
+     }
+    ],
+    "t": "It moved the burden to women. After 1977 no party wanted to touch the men again. Since then nearly all sterilisations have been done on women, often in poor camps, although the operation is harder for them. “All population control policies are centred on control over a woman’s body,” writes Brinda Karat. In 2021 the government of Uttar Pradesh planned to punish parents of three children again, by taking jobs and food aid from them. To her that was the old spirit in a new law.",
+    "s": [
+     "l-brinda-pop21",
+     "k-outlook-steril25",
+     "w-famplan"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rasal Singh",
+      "w": "2023"
+     }
+    ],
+    "t": "It ended a government, says the Right. In the north the Congress lost nearly every seat in 1977. Rasal Singh calls this “a testament to the power of the people’s resistance”. It also ended the talk about numbers for a generation, and that this side regrets. For the RSS the question came back later in another form. Its chief Mohan Bhagwat asked in 2022 whether there would be enough food in fifty years, and for a policy that treats all communities alike. He also told his listeners to look at what had happened in China.",
+    "s": [
+     "r-org-rasal23",
+     "r-bhagwat-pop22"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Dinen Bhattacharyya",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "3 November 1976",
+    "text": "This is how the poor people are being forced to undergo this stringent measure.",
+    "s": [
+     "p-ls-1976-11-03f"
+    ]
+   },
+   {
+    "who": "Brinda Karat",
+    "role": "CPI(M), in People’s Democracy",
+    "when": "18 July 2021",
+    "text": "All population control policies are centred on control over a woman’s body.",
+    "s": [
+     "l-brinda-pop21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Organiser",
+    "role": "Weekly close to the RSS",
+    "when": "26 June 2024",
+    "text": "A grave human rights abuse perpetrated onto the masses by Congress government.",
+    "s": [
+     "r-org-ford24"
+    ]
+   },
+   {
+    "who": "Rasal Singh",
+    "role": "Professor, in Organiser",
+    "when": "25 June 2023",
+    "text": "Emergency also witnessed a harrowing state-sponsored program of forced sterilisations.",
+    "s": [
+     "r-org-rasal23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "West Bengal and Kerala also filled their numbers. Did states close to the left behave better?",
+    "a": "West Bengal was ruled by the Congress in 1976, and it did 8.8 lakh operations, far more than asked. Kerala had a chief minister of the CPI, C. Achutha Menon. It stayed a little below its number, and there are fewer reports of force. But the first great sterilisation camp of India was held in Kerala, in Ernakulam in 1970, and other states copied it. Men got money and goods for coming. A gift for a hungry man is also a kind of pressure.",
+    "s": [
+     "p-ls-steril25",
+     "k-dte-fatal14"
+    ]
+   },
+   {
+    "q": "China, a communist state, later forced its people even harder. What does the Left say to that?",
+    "a": "The one-child rule began in 1979 and brought forced abortions to millions of women. What Indian communists said about it at the time is hard to find. Brinda Karat now uses China as a warning: it got too few young people and gave the rule up. That is a reason of use and not of right. The clearer sentence is the one that her party spoke in 1976, that force against the body is a crime, whoever orders it.",
+    "s": [
+     "l-brinda-pop21",
+     "p-ls-1976-11-03f",
+     "w-onechild"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Leaders of the Right have asked for laws on the number of children. How does that go with 1976?",
+    "a": "The Right says that a rule which takes away an advantage is not a knife. Several states, some of them ruled by the BJP, have barred parents of three children from village councils. Uttar Pradesh wrote a stricter draft in 2021, and it did not become law. But the losses in such drafts, a job, a ration, a loan, are the same that officials held over people in 1976. Who praises the resistance of that year should know where that road begins.",
+    "s": [
+     "l-brinda-pop21",
+     "r-bhagwat-pop22",
+     "n-chp-1977-01-27-p17"
+    ]
+   },
+   {
+    "q": "In 1976 Muslims were said to be hit hardest. Today the same side says that they have too many children. Is that fair?",
+    "a": "Reuters wrote then that the resistance was strongest among Muslims, and in Old Delhi and Uttar Pradesh they had good reason. Mohan Bhagwat says that there must be “a balance among the communities”. The figures say that births among Muslims have fallen sharply for thirty years. The government of the BJP has told the Supreme Court itself that force is of no use. This side is therefore on firmer ground when it speaks of 1976 than when it speaks of numbers.",
+    "s": [
+     "n-chp-1977-01-27-p17",
+     "r-bhagwat-pop22",
+     "l-brinda-pop21"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Karan Singh, minister of health, 29 April 1976",
+   "t": "“Our main enemy is not people, it is poverty.” And: “We are not going to be a party to unnecessary harassment and coercion.”",
+   "s": [
+    "p-ls-1976-04-29f"
+   ]
+  },
+  {
+   "who": "Indira Gandhi, 1976",
+   "t": "“Some personal rights have to be held in abeyance for the human rights of the nation.” And later: “We would rather do these things by persuasion, but we do not have all the time in the world.”",
+   "s": [
+    "n-chp-1977-01-27-p17",
+    "k-dte-fatal14"
+   ]
+  },
+  {
+   "who": "Ebrahim Sulaiman Sait, Muslim League, 29 April 1976",
+   "t": "“While trying to fight poverty, you are actually making people your enemies.”",
+   "s": [
+    "p-ls-1976-04-29f"
+   ]
+  },
+  {
+   "who": "A man in Pipli, Haryana, to TIME, spring 1977",
+   "t": "“I feel neither a man nor a woman.”",
+   "s": [
+    "n-tm-1977-04-04-p2"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many were forced?",
+   "t": "Nobody can say. The judge counted operations and complaints. Many went for the money or for a radio, some of their own will. But where a salary, a house or a licence hangs on it, the line between will and force is thin.",
+   "s": [
+    "p-ls-steril25",
+    "n-chp-1977-01-27-p17",
+    "k-open-scalpels25"
+   ]
+  },
+  {
+   "q": "How many died in the protests?",
+   "t": "The police spoke of at least 35 dead in more than a dozen places. The opposition said that more than 50 had died in Muzaffarnagar and Kairana alone. The Prime Minister called this greatly exaggerated.",
+   "s": [
+    "n-chp-1977-01-27-p17"
+   ]
+  },
+  {
+   "q": "Did the campaign lower the number of births?",
+   "t": "Hardly. Many of the men were old, or had their children already. The number of children per woman fell slowly before 1976 and fell slowly after it. Schools for girls did more.",
+   "s": [
+    "w-famplan",
+    "k-outlook-steril25"
+   ]
+  }
+ ],
+ "people": [
+  "sanjay-gandhi",
+  "karan-singh",
+  "indira-gandhi",
+  "bansi-lal"
+ ]
+}

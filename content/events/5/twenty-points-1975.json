@@ -1,0 +1,542 @@
+{
+ "id": "twenty-points-1975",
+ "chapter": 5,
+ "n": 3,
+ "when": "1 July 1975 to 1976",
+ "start": "1975-07-01",
+ "place": "All India",
+ "touches": [
+  "delhi",
+  "maharashtra",
+  "west-bengal",
+  "gujarat",
+  "uttar-pradesh",
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.2,
+   "lat": 28.6
+  },
+  {
+   "n": "Ahmedabad",
+   "lon": 72.58,
+   "lat": 23.03
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.35,
+   "lat": 22.56
+  }
+ ],
+ "title": "Trains on time",
+ "oneLine": "Prices fall, offices fill by nine o’clock and nobody goes on strike. Was this the good side of the Emergency, and who paid for it?",
+ "story": [
+  {
+   "h": "Twenty points",
+   "d": "1 July 1975",
+   "p": [
+    {
+     "t": "Five days after the arrests {indira-gandhi|Indira Gandhi} speaks on the radio again. She has a programme of twenty points. Land for those who have none, and a plot for a house. An end to old debts and to bonded labour, in which a man works for years to pay off a loan. Cheaper cloth. Less tax for the middle class, and prison for smugglers.",
+     "s": [
+      "r-jaitley2",
+      "p-ls-1975-07-21",
+      "p-ls-1975-07-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Queues like in England",
+   "d": "Summer 1975",
+   "p": [
+    {
+     "t": "Officials come on time. Buses fill in orderly lines, and the trains keep to the clock, “more or less”, notes an American magazine. Senior railwaymen answer with their careers for every delay. The monsoon is kind. Between September 1974 and January 1976 prices fall by a tenth. They had begun to fall months before the Emergency. {vinoba-bhave|Vinoba Bhave}, who is keeping a year of silence, shows a minister a page of the Mahabharata: “Anushasan Parva”, the book of discipline. Soon the words stand on walls everywhere.",
+     "s": [
+      "n-tm-1975-07-14-p2",
+      "k-rail-veterans25",
+      "p-president-1976",
+      "p-shah1",
+      "k-godbole-anushasan90"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The bonus",
+   "d": "25 September 1975",
+   "p": [
+    {
+     "t": "Every autumn before the festivals the workers of a factory get a bonus. The law promises at least 8.33 per cent of a year’s pay, about one month. On 25 September the government cuts it to 4 per cent for this year. After that there is only something if the books show a profit. No union has been asked, not even the one of the Congress. In Calcutta the shopkeepers sit before full shelves.",
+     "s": [
+      "p-ls-1976-02-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Free on paper",
+   "d": "October 1975 to 1976",
+   "p": [
+    {
+     "t": "In October a decree frees all bonded labourers and wipes out their debts. In Parliament everybody is for it, and nearly everybody doubts it. How many are there? The minister of labour cannot say. In March 1976 the highest rate of income tax falls from 77 to 66 per cent.",
+     "s": [
+      "p-ls-1976-01-27b",
+      "p-budget-1976"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And then",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "In 1975–76 the economy grows by nine per cent. The next year it slows down again. In Delhi the days lost in strikes fall by 88 per cent. The number of lock-outs, in which owners shut out their workers, rises. When strikes are allowed again in 1977, they come back at once. The twenty points stay as well. New governments give them new numbers. The words “at least the trains ran on time” are still in use.",
+     "s": [
+      "w-indiraecon",
+      "p-ls-1976-04-29",
+      "k-strikes-libcom13"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1975-08-04"
+   ],
+   "h": "INDIA: The Joys of Dictatorship",
+   "t": [
+    "Businessmen, delighted that strikes have been declared illegal, [say that] routine banking procedures that used to take four days can now be concluded in four hours.",
+    "A crackdown on black marketeers has caused prices on such basic commodities as rice and cloth to drop as much as 25%."
+   ],
+   "note": {
+    "t": "Prices fell by about a tenth in all, by the government’s own count. The quarter is for single goods.",
+    "s": [
+     "p-president-1976"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 July 1975",
+    "t": "The Prime Minister announces twenty points.",
+    "s": [
+     "r-jaitley2"
+    ]
+   },
+   {
+    "d": "25 September 1975",
+    "t": "A decree cuts the workers’ bonus.",
+    "s": [
+     "p-ls-1976-02-03"
+    ]
+   },
+   {
+    "d": "24 October 1975",
+    "t": "A decree ends bonded labour.",
+    "s": [
+     "p-ls-1976-01-27b"
+    ]
+   },
+   {
+    "d": "5 January 1976",
+    "t": "The President says that prices have fallen by ten per cent since September 1974.",
+    "s": [
+     "p-president-1976"
+    ]
+   },
+   {
+    "d": "27 January 1976",
+    "t": "Parliament makes the decree on bonded labour a law.",
+    "s": [
+     "p-ls-1976-01-27b"
+    ]
+   },
+   {
+    "d": "3 February 1976",
+    "t": "The Lok Sabha debates the bonus. Both communist parties speak against it.",
+    "s": [
+     "p-ls-1976-02-03"
+    ]
+   },
+   {
+    "d": "March 1976",
+    "t": "The highest income tax falls from 77 to 66 per cent.",
+    "s": [
+     "p-budget-1976"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Growth in 1975–76",
+    "v": "9%",
+    "note": "After a good monsoon",
+    "s": [
+     "w-indiraecon"
+    ]
+   },
+   {
+    "k": "Inflation in 1974",
+    "v": "25.2%",
+    "note": "At the end of 1975–76 it was minus 1.1%",
+    "s": [
+     "w-indiraecon"
+    ]
+   },
+   {
+    "k": "Bonus promised by law",
+    "v": "8.33% to 4%",
+    "note": "For one year, afterwards only from profits",
+    "s": [
+     "p-ls-1976-02-03"
+    ]
+   },
+   {
+    "k": "Days lost in strikes, Delhi",
+    "v": "55,457 to 6,576",
+    "note": "Nine months before and nine months after",
+    "s": [
+     "p-ls-1976-04-29"
+    ]
+   },
+   {
+    "k": "Lock-outs in Delhi",
+    "v": "525 to 640",
+    "note": "In the same months",
+    "s": [
+     "p-ls-1976-04-29"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Discipline for workers, holidays for Birla",
+  "right": "Good trains need no jail"
+ },
+ "speakers": {
+  "left": "A. K. Gopalan and Dinen Bhattacharyya of the CPI(M), and Indrajit Gupta of the CPI, who had welcomed the Emergency, in Parliament in 1975 and 1976.",
+  "right": "Jagannathrao Joshi of the Jana Sangh and H. M. Patel in Parliament in July 1975. Later: Arun Jaitley, 2018, and Organiser, 2026."
+ },
+ "agree": [
+  {
+   "t": "There was nothing new in the twenty points. {a-k-gopalan|A. K. Gopalan}, {indrajit-gupta|Indrajit Gupta} and {jagannathrao-joshi|Jagannathrao Joshi} all said so in the same debate.",
+   "s": [
+    "p-ls-1975-07-21"
+   ]
+  },
+  {
+   "t": "Nobody had to lock up the opposition in order to open offices on time.",
+   "s": [
+    "p-ls-1975-07-21",
+    "p-ls-1975-07-22"
+   ]
+  },
+  {
+   "t": "The law against bonded labour was right, and too few officials carried it out.",
+   "s": [
+    "p-ls-1976-01-27b"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the poor gain?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1975"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1975"
+     }
+    ],
+    "t": "Little, said the Left. A. K. Gopalan asked what was new in it. “Who prevented the implementation of the ceiling laws all these years?” The land was in the hands of the men who carried the ruling party in the villages. “Is an emergency necessary to distribute house sites to the landless?” Indrajit Gupta believed in the programme and wanted more of it. The points “do not by any means go far enough”, he said. The big houses had to be taken over, and yet she promised them that nothing more would be nationalised. It might be “the last opportunity”.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1975"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Little, said the Right too. In 1,16,000 villages people had no clean water to drink. Which opposition party, asked Jagannathrao Joshi, had ever stood in the way of a well? Her lists had grown from ten points to thirteen and to twenty-one, and he mocked them. “Which of them is a good charm and which a bad one?” For Arun Jaitley many of the points were worse than nothing. They were “retrograde economic measures” of controls and permits, which had to be undone in the reforms after 1991. The programme was there to turn eyes away from the jails.",
+    "s": [
+     "p-ls-1975-07-21",
+     "r-jaitley2"
+    ]
+   }
+  },
+  {
+   "q": "Who paid for the quiet in the factories?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1976"
+     },
+     {
+      "n": "Dinen Bhattacharyya",
+      "w": "1976"
+     }
+    ],
+    "t": "The workers, said the Left, and here the CPI changed its tone. The cut of the bonus was “a coup d’état against the organised working class”, said Indrajit Gupta, who had voted for the Emergency. “Working class is not a herd of cattle.” The pressure came from “monopoly capital, both domestic and foreign”. Dinen Bhattacharyya of the CPI(M) was almost cheerful. This decree had convinced the workers of all parties of “the real purpose behind the proclamation of the emergency”. It was a government of big business and big landlords.",
+    "s": [
+     "p-ls-1976-02-03"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1975"
+     },
+     {
+      "n": "Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "Everybody who produces, said H. M. Patel. Fear can fill an office, but it cannot fill a warehouse. Behind the corruption and the shortages stood “the licensing and permit system”, and the Emergency did not touch it. The Sangh had its own union, the Bharatiya Mazdoor Sangh of {dattopant-thengadi|Dattopant Thengadi}. He led the underground committee against the Emergency after others were caught. In September 1975 he told friends in Calcutta that the government would fall in seventeen months, because people had stopped trusting it. He was one month out.",
+    "s": [
+     "p-ls-1975-07-22",
+     "r-org-thengadi26"
+    ]
+   }
+  },
+  {
+   "q": "Can fear make a country efficient?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1975"
+     },
+     {
+      "n": "Dinen Bhattacharyya",
+      "w": "1976"
+     }
+    ],
+    "t": "Efficient for whom, asks the Left. A. K. Gopalan pointed to the factories. Strikes were forbidden, while lock-outs went on. The numbers of the government itself bear him out: in Delhi the workers stopped striking, and the owners locked out more often. Dinen Bhattacharyya told of a firm where the secretary of the union asked for more than the owner offered, and was arrested without trial. A worker who may not speak works, he said, but he remembers. Whoever counts only the trains does not count him.",
+    "s": [
+     "p-ls-1975-07-21",
+     "p-ls-1976-02-03",
+     "p-ls-1976-04-29"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1975"
+     },
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1975"
+     }
+    ],
+    "t": "Only for a while, says the Right. “One does not need emergency to be efficient”, said H. M. Patel, “and if one does, emergency will have to be a permanent feature!” He had been a high official himself. Was it really necessary to suspend the Constitution so that offices were swept and clerks came on time? Jagannathrao Joshi wanted discipline as well, but it should be there with or without an emergency. A people learns it from its leaders. If ministers do not keep the law, nobody else will keep it for long.",
+    "s": [
+     "p-ls-1975-07-22",
+     "p-ls-1975-07-21"
+    ]
+   }
+  },
+  {
+   "q": "Why do so many remember these months as good?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1976"
+     }
+    ],
+    "t": "Because those who remember were not the ones who paid, answers this side. The middle class got lower taxes, lower prices and clean streets. J. R. D. Tata told an American reporter that the parliamentary system was not suited to India’s needs. The worker in Bengal went without the clothes and the sweets for his children at the festival. Indrajit Gupta told the minister to go and ask him. “I can tell you how bitter the working class is.” Emergency would not last for ever, he warned, and the workers would find their own way to answer.",
+    "s": [
+     "p-ls-1976-02-03",
+     "k-guha-dents07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Because nobody could tell them anything else, says the Right. The newspapers printed only good news. A tenth off the price of rice is easy to see, and a neighbour in jail is something one whispers about. Arun Jaitley describes a country in which “dissent became a sin and sycophancy the rule”. He grants that the first months were quiet. But the prices had been falling since the autumn before, and the rain of 1975 was not sent by the government. When the people could judge freely, in March 1977, they did.",
+    "s": [
+     "r-jaitley2",
+     "p-shah1"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "3 February 1976",
+    "text": "If the country is threatened again, who is going to save you? Mr. Tata and Mr. Birla?",
+    "s": [
+     "p-ls-1976-02-03"
+    ]
+   },
+   {
+    "who": "Dinen Bhattacharyya",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "3 February 1976",
+    "text": "It is rather a good service done by the government. Otherwise, the workers would not be in a position to know the real motive behind the emergency.",
+    "s": [
+     "p-ls-1976-02-03"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "h-m-patel",
+    "who": "H. M. Patel",
+    "role": "Bharatiya Lok Dal, in the Lok Sabha",
+    "when": "22 July 1975",
+    "text": "One does not need emergency to be efficient, and if one does, emergency will have to be a permanent feature!",
+    "s": [
+     "p-ls-1975-07-22"
+    ]
+   },
+   {
+    "p": "jagannathrao-joshi",
+    "who": "Jagannathrao Joshi",
+    "role": "Jana Sangh, in the Lok Sabha",
+    "when": "21 July 1975",
+    "text": "We want a strong leader. But a strong leader does not mean locking opponents in jail.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The prices fell and the economy grew. Is it fair to see only the bonus?",
+    "a": "The good numbers are true. In 1975–76 the economy grew by nine per cent, and grain was cheaper than for years. A poor family gains more from cheap rice than from a debate in Parliament. But {indrajit-gupta|Indrajit Gupta} showed the other end of it. If the wages are cut, nobody buys the cloth, the goods pile up, and then workers are sent home because the goods pile up. In the following year this began. Growth fell back, and hundreds of thousands lost their work.",
+    "s": [
+     "p-ls-1976-02-03",
+     "w-indiraecon",
+     "k-strikes-libcom13"
+    ]
+   },
+   {
+    "q": "The CPI helped to make this possible. When did it notice?",
+    "a": "Late. In July 1975 {indrajit-gupta|Indrajit Gupta} called the Emergency “fully justified”. The decree on the bonus in September hit his own unions, and from then on his speeches grew sharp. Still his party did not leave the government’s side until the end. The CPI(M) could enjoy it. Dinen Bhattacharyya said he was glad that “our AITUC friends have at least now realised” what game was being played. At the election of 1977 the CPI paid for the delay.",
+    "s": [
+     "p-ls-1976-02-03",
+     "p-ls-1975-07-21",
+     "k-cpi-stumble16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Businessmen cheered the Emergency. Are they not your people?",
+    "a": "Many of them did cheer, and J. R. D. Tata said that things had “gone too far” before it. The Swatantra tradition had always warned them. A merchant who thanks the state for a quiet factory will one day need the state’s leave to breathe. {h-m-patel|H. M. Patel}, who came from that school, spoke for no factory owner in July 1975. He spoke about Parliament and the courts. But this side should admit that the voices of the rich were missing when others went to jail.",
+    "s": [
+     "k-guha-dents07",
+     "p-ls-1975-07-22"
+    ]
+   },
+   {
+    "q": "Your side also promises trains on time and praises hard decisions. What is the difference?",
+    "a": "The vote, it says. {arun-jaitley|Arun Jaitley} praised speed and order all his life, and he had also spent 19 months in jail for a protest. Order that a people has chosen can be voted out again. In 1975 the one who gave the order had also shut the mouth of everybody who might object. Critics are not at ease with this answer. They hear the same praise of discipline today and ask who is allowed to object now. It is a fair question to every government.",
+    "s": [
+     "r-jaitley2",
+     "r-jaitley1"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "J. R. D. Tata, head of the Tata companies, to an American reporter",
+   "t": "Things “had gone too far”, he said of the time before. “The parliamentary system is not suited to our needs.”",
+   "s": [
+    "k-guha-dents07"
+   ]
+  },
+  {
+   "who": "P. Vijaykumar, engine driver",
+   "t": "The trains were on time because he worked 14 to 16 hours, sometimes 24. “We were not able to negotiate with the government, hold meetings or do anything.”",
+   "s": [
+    "k-rail-veterans25"
+   ]
+  },
+  {
+   "who": "Vinoba Bhave",
+   "t": "The government used his word as a blessing. He said later that he had meant a discipline set by wise teachers without a party, which the state only had to follow.",
+   "s": [
+    "k-godbole-anushasan90"
+   ]
+  },
+  {
+   "who": "C. Subramaniam, minister of finance, March 1976",
+   "t": "“The country has had the unique distinction of sustaining a declining trend in prices since October 1974.” That was eight months before the Emergency.",
+   "s": [
+    "p-budget-1976"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the trains really run on time?",
+   "t": "The minister spoke of better punctuality in March 1976, but he gave no figure. Old railwaymen say yes, and they remember the fear.",
+   "s": [
+    "p-rail-1976",
+    "k-rail-veterans25"
+   ]
+  },
+  {
+   "q": "Did the Emergency bring the prices down?",
+   "t": "They had been falling since October 1974, after hard steps of the year before. A good monsoon followed. Raids on hoarders helped, but how much nobody can separate.",
+   "s": [
+    "p-budget-1976",
+    "p-shah1"
+   ]
+  },
+  {
+   "q": "How many bonded labourers were freed?",
+   "t": "In January 1976 the government had no count of how many there were. The states were asked to look for them. “There has not been an extensive survey”, the minister said.",
+   "s": [
+    "p-ls-1976-01-27b"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "indrajit-gupta",
+  "a-k-gopalan",
+  "jagannathrao-joshi",
+  "h-m-patel",
+  "arun-jaitley",
+  "dattopant-thengadi",
+  "vinoba-bhave",
+  "c-subramaniam"
+ ]
+}

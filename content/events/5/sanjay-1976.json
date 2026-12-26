@@ -1,0 +1,554 @@
+{
+ "id": "sanjay-1976",
+ "chapter": 5,
+ "n": 6,
+ "when": "December 1975 to February 1977",
+ "start": "1975-12-01",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "haryana",
+  "odisha",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.6
+  },
+  {
+   "n": "Gurgaon",
+   "lon": 77.03,
+   "lat": 28.46
+  },
+  {
+   "n": "Amethi",
+   "lon": 81.8,
+   "lat": 26.15
+  }
+ ],
+ "title": "The younger son",
+ "oneLine": "He is 29 and holds no office. Ministers wait for his calls, and a young party member who wants to rise must bring two men to the surgeon.",
+ "story": [
+  {
+   "h": "The car that never came",
+   "d": "1970 to 1975",
+   "p": [
+    {
+     "t": "{sanjay-gandhi|Sanjay Gandhi} has no degree, but he has learned about engines at Rolls-Royce in England. In 1970 his mother’s government lets him plan a small Indian car, up to 50,000 a year. {bansi-lal|Bansi Lal}, chief minister of Haryana, finds him 297 acres near Gurgaon. Dealers pay in advance. Five years later nobody drives a Maruti. A dealer who wants his money back sits in jail for two months.",
+     "s": [
+      "w-sanjay",
+      "k-bs-maruti15",
+      "w-bansilal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "At the elbow",
+   "d": "25 June to August 1975",
+   "p": [
+    {
+     "t": "On the night of the arrests he walks in and out while {indira-gandhi|Indira Gandhi} dictates her speech. In August he gives an interview. Free business is “the quickest way to grow”, he says, and of the leaders of the CPI, his mother’s ally in Parliament, “I don’t think you will find a richer or more corrupt people anywhere.” She calls this “exceedingly stupid”. The police buy up the evening papers.",
+     "s": [
+      "p-shah1",
+      "k-guha-sanjay07",
+      "k-open-election22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five points",
+   "d": "December 1975 to June 1976",
+   "p": [
+    {
+     "t": "Bansi Lal becomes minister of defence. The Youth Congress now has a programme of its own: teach people to read, plant trees, take no dowry, forget caste, have fewer children. It sounds good. Then it gets numbers. Whoever wants to rise in the Youth Congress must bring two men to be sterilised, plant one tree and teach one adult to read. A well-known weekly makes Sanjay its “Indian of the Year”.",
+     "s": [
+      "w-bansilal",
+      "w-sanjay",
+      "n-chp-1976-03-31-p17",
+      "k-guha-sanjay07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is not for him",
+   "d": "December 1976",
+   "p": [
+    {
+     "t": "Now even chief ministers can fall. {nandini-satpathy|Nandini Satpathy} of Odisha is a loyal follower of his mother. She quarrels with him over the Youth Congress in her state. Her ministers leave her one after the other, and on 16 December she is out.",
+     "s": [
+      "n-chp-1976-12-18-p8",
+      "w-satpathy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A mother defends her son",
+   "d": "February 1977",
+   "p": [
+    {
+     "t": "Elections are coming, and {jagjivan-ram|Jagjivan Ram} has left the government in protest. Hundreds of workers come to the Prime Minister’s house. Sanjay stands beside her. The papers, she says, have “spun a long tale” that he will be Prime Minister some day. A week later the Congress gives him a seat next to her own, in Amethi. In March the voters there {#5-election-1977|send him home}.",
+     "s": [
+      "n-chp-1977-02-11-p6",
+      "n-chp-1977-02-17-p5",
+      "w-sanjay"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-chp-1976-03-31-p17"
+   ],
+   "from": "New Delhi",
+   "h": "Youth targets",
+   "t": [
+    "To win promotion in the youth wing of India’s ruling Congress Party, candidates must henceforth accomplish three tasks: Bring about two vasectomies: plant one sapling; and teach one illiterate adult Indian to read and write. The targets have been set by the Youth Congress leader, Mr Sanjay Gandhi, aged 30"
+   ],
+   "note": {
+    "t": "He was 29. He was born in December 1946.",
+    "s": [
+     "w-sanjay"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-chp-1976-06-07-p14"
+   ],
+   "from": "From “The Economist”, London",
+   "h": "Rising son intrudes on Mrs Gandhi’s iron rule",
+   "t": [
+    "Sanjay’s ever-increasing authority during the past 11 months has not been based on any formal position; his only official job is on the executive of the Congress party’s youth wing."
+   ],
+   "front": 1
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-chp-1976-12-18-p8"
+   ],
+   "from": "New Delhi",
+   "h": "Indian state leader has tendered resignation",
+   "t": [
+    "Mrs Satpathy’s resignation followed reports of differences between her and the Youth Congress leader, Mr Sanjay Gandhi, in running the affairs of the Youth Congress wing in the state."
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-chp-1977-02-11-p6"
+   ],
+   "from": "New Delhi",
+   "h": "Mrs Gandhi defends son",
+   "t": [
+    "“Newspapers in India and abroad have spun a long tale that Sanjay Gandhi is becoming the Prime Minister some day,” the Indian leader told hundreds of labourers who came to her residence to pledge their loyalty"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "September 1970",
+    "t": "The government allows him to plan a small car.",
+    "s": [
+     "k-bs-maruti15"
+    ]
+   },
+   {
+    "d": "June 1971",
+    "t": "Maruti Motors is founded with him as its head.",
+    "s": [
+     "w-sanjay"
+    ]
+   },
+   {
+    "d": "July 1974",
+    "t": "The firm gets the full licence for 50,000 cars a year.",
+    "s": [
+     "k-bs-maruti15"
+    ]
+   },
+   {
+    "d": "August 1975",
+    "t": "His interview for private business and against the CPI embarrasses his mother.",
+    "s": [
+     "k-guha-sanjay07"
+    ]
+   },
+   {
+    "d": "December 1975",
+    "t": "Bansi Lal, his friend, becomes minister of defence.",
+    "s": [
+     "w-bansilal"
+    ]
+   },
+   {
+    "d": "December 1976",
+    "t": "The chief minister of Odisha resigns after a quarrel with him.",
+    "s": [
+     "n-chp-1976-12-18-p8"
+    ]
+   },
+   {
+    "d": "February 1977",
+    "t": "He becomes a candidate in Amethi.",
+    "s": [
+     "n-chp-1977-02-17-p5"
+    ]
+   },
+   {
+    "d": "1977",
+    "t": "The new government closes Maruti and has it investigated.",
+    "s": [
+     "w-sanjay"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Cars allowed",
+    "v": "50,000",
+    "note": "A year, licence of 1974",
+    "s": [
+     "k-bs-maruti15"
+    ]
+   },
+   {
+    "k": "Cars sold in his lifetime",
+    "v": "None",
+    "s": [
+     "w-sanjay"
+    ]
+   },
+   {
+    "k": "Land for the factory",
+    "v": "297 acres",
+    "note": "Near Gurgaon, Haryana",
+    "s": [
+     "w-bansilal"
+    ]
+   },
+   {
+    "k": "His age in June 1975",
+    "v": "28",
+    "note": "Without any office",
+    "s": [
+     "w-sanjay"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A businessman’s son in a palace of permits",
+  "right": "An unelected prince beside the throne"
+ },
+ "speakers": {
+  "left": "Jyotirmoy Bosu of the CPI(M) in the Lok Sabha, 1973 and 1974, the election programme of the CPI, 1977. Later: the CPI(M), 1981, and M. A. Baby, 2025.",
+  "right": "Arun Jaitley of the BJP, who was in jail then and looked back in 2017. Later: the weekly Organiser, close to the RSS, 2025."
+ },
+ "agree": [
+  {
+   "t": "Nobody had elected him to anything, and still his power was one of the main questions of the election of 1977.",
+   "s": [
+    "n-chp-1977-02-11-p6",
+    "n-chp-1977-02-17-p5"
+   ]
+  },
+  {
+   "t": "Maruti was a scandal. A judge who looked into it after 1977 was very critical.",
+   "s": [
+    "w-sanjay",
+    "k-bs-maruti15"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "How did a man without an office get such power?",
+   "left": {
+    "by": [
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1974"
+     },
+     {
+      "n": "The CPI",
+      "w": "1977"
+     }
+    ],
+    "t": "Through property first, says the CPI(M). Long before the Emergency Jyotirmoy Bosu had stood up again and again about “the Maruti car of the Prime Minister’s son”. Land, permits and advance money came to him because everybody wanted to please her. The Emergency only took away those who asked. The CPI had stayed silent for a long time. In February 1977 its election programme attacked him sharply, three days after the party had agreed to fight the same election on the side of the Congress.",
+    "s": [
+     "p-ls-1973-08-22m",
+     "p-ls-1974-04-17m",
+     "n-chp-1977-02-11-p6"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2017"
+     },
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Through his birth, says the Right, and through nothing else. Arun Jaitley remembers that he “was proclaimed as the de facto successor”. The Emergency was for Indira Gandhi “an ideal opportunity” to keep the rule in her family. Organiser calls him “the unelected son who had more power than most ministers”. In the end, it writes, she herself became “a puppet in Sanjay’s hands”. A party that has no elections of its own any more cannot refuse a son.",
+    "s": [
+     "r-jaitley-42",
+     "r-org-sanjay25"
+    ]
+   }
+  },
+  {
+   "q": "What was Maruti?",
+   "left": {
+    "by": [
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1973"
+     }
+    ],
+    "t": "A lesson about the state and the rich, says this side. Bosu asked for the papers on the land near Gurgaon, and officials would not show them to members of Parliament. The farmers got “a little over Rs. 11,000 an acre”, which was “not more than a fraction of the actual price”. In 1974 he said that the firm took at least 300,000 rupees from each dealer. “Don’t allow the Prime Minister to take shelter.” That a government which talked of socialism did this made it worse.",
+    "s": [
+     "p-ls-1973-08-22m",
+     "p-ls-1974-04-17m"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "A lesson about permits, says the Right. In India nobody could build a car without a paper from the ministry, and the paper went to the Prime Minister’s house. A man “who had never built even a toy car, became its Managing Director”, writes Organiser. Where the state decides who may work, the family of the ruler will always be first in the line. That is not a mistake in the system of licences. It is what the system is for.",
+    "s": [
+     "r-org-sanjay25",
+     "k-bs-maruti15"
+    ]
+   }
+  },
+  {
+   "q": "Did his five points want something good?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "1981"
+     },
+     {
+      "n": "M. A. Baby",
+      "w": "2025"
+     }
+    ],
+    "t": "The aims did not matter to this side, only who carried them out. {#5-twenty-points-1975|His mother’s twenty points} had at least spoken of land, debts and wages. His five asked nothing of landlords or mill owners. For the CPI(M) his young men were part of a “collusion between the police, the bureaucracy and anti-socials”, and the “Sanjay gang typified” it. M. A. Baby adds a charge against others: the RSS, he writes, had praised Sanjay’s family planning drive, above all where it was forced on Muslims.",
+    "s": [
+     "l-cpim-81",
+     "l-baby-emer25",
+     "n-chp-1977-02-17-p5"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Reading, trees, no dowry, no caste: nobody on this side has anything against it. Its own volunteers had worked for some of these things for years. But a good aim with a number behind it and the police behind the number is no longer good. Two men for the surgeon, or no promotion: that is how it began. “Under the guise of family planning”, writes Organiser, came one of the darkest campaigns of these years. A nation can be persuaded. It is not a factory with a manager.",
+    "s": [
+     "r-org-sanjay25",
+     "n-chp-1976-03-31-p17"
+    ]
+   }
+  },
+  {
+   "q": "Why did the Congress bow to him?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI",
+      "w": "1977"
+     },
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1974"
+     }
+    ],
+    "t": "Because the party had lost its members and kept only its offices, says this side. After 1969 chief ministers were chosen in Delhi. A person who has been appointed can be dismissed, as Nandini Satpathy learned, who was counted on the left of the Congress. The communists of the CPI had hoped to move this party from inside. In the end they had to watch how their own friends in it were removed by a young man who called them corrupt.",
+    "s": [
+     "n-chp-1976-12-18-p8",
+     "n-chp-1977-02-11-p6",
+     "k-guha-sanjay07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2017"
+     }
+    ],
+    "t": "Because it had stopped being a party, says the Right, and had become the property of a family. Jaitley, who was a student leader in jail at that time, looks back on ministers with grey hair who praised a man of twenty-nine. Those with some pride left: {jagjivan-ram|Jagjivan Ram} in February 1977, others only after the defeat. Since then the leaders of the Congress have come from the same house most of the time. For the BJP this is the longest shadow of the Emergency, longer than the censor and the jails.",
+    "s": [
+     "r-jaitley-42",
+     "n-chp-1977-02-11-p6"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "jyotirmoy-bosu",
+    "who": "Jyotirmoy Bosu",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "22 August 1973",
+    "text": "Don’t allow the Prime Minister to take shelter.",
+    "s": [
+     "p-ls-1973-08-22m"
+    ]
+   },
+   {
+    "p": "jyotirmoy-bosu",
+    "who": "Jyotirmoy Bosu",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "17 April 1974",
+    "text": "For the distributorship of Maruti they are collecting a minimum of Rs 3 lakhs.",
+    "s": [
+     "p-ls-1974-04-17m"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "BJP, minister of finance",
+    "when": "2017",
+    "text": "The younger son of the prime minister, Mr Sanjay Gandhi, was proclaimed as the de facto successor.",
+    "s": [
+     "r-jaitley-42"
+    ]
+   },
+   {
+    "who": "Organiser",
+    "role": "Weekly close to the RSS",
+    "when": "13 July 2025",
+    "text": "Sanjay Gandhi, who had never built even a toy car, became its Managing Director.",
+    "s": [
+     "r-org-sanjay25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "He insulted the CPI in August 1975. Why did the party stay with his mother for another year and a half?",
+    "a": "It looked at Moscow and at its enemies. The Soviet Union praised Indira Gandhi, and across the hall stood the RSS. So the CPI made two persons out of one house, a progressive mother and a bad son. That was comfortable and false, for she gave him his power and defended him in public. When the programme of 1977 at last attacked him, the voters remembered the silence before it. The party went down with the government that it had begun to criticise.",
+    "s": [
+     "n-chp-1977-02-11-p6",
+     "k-guha-sanjay07",
+     "k-cpi-stumble16"
+    ]
+   },
+   {
+    "q": "The small car came in 1983 and millions love it. Was the idea so bad?",
+    "a": "The idea was good, and the way was rotten. The car that people know was not built by Sanjay Gandhi. After his death the state took over the empty factory and brought in Suzuki of Japan. It was a public company with real engineers. The Left can point out that the state succeeded where the son had failed. Others answer that it was the foreign partner. Neither had anything to do with the test model of 1974.",
+    "s": [
+     "w-sanjay",
+     "w-marutisuzuki",
+     "k-bs-maruti15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "He wanted free business and hated communists. Was he not a man of the Right?",
+    "a": "In economics he said some things that the Swatantra Party had said before him, and in 1975 there were factory owners who liked him for it. But the Right that stood for freedom had two halves, the free market and the free citizen. He took the first half and laughed at the second. He also wanted one firm to get what others were refused, which is no market at all. This side rejects him, and it should not forget who applauded.",
+    "s": [
+     "k-guha-sanjay07",
+     "k-bs-maruti15",
+     "r-org-sanjay25"
+    ]
+   },
+   {
+    "q": "His widow sat for the BJP in Parliament and in its government. How does that fit?",
+    "a": "Maneka Gandhi broke with her mother-in-law after his death. She joined the party in 2004 and was minister for women and children from 2014 to 2019. The BJP says that she stands for her own work, for animals and for children, and that nobody inherits guilt. That is right. But then nobody should inherit fame either. When the party speaks of families in politics, its rivals point to such names on its own benches, and that is a fair remark.",
+    "s": [
+     "w-maneka"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Economist, June 1976, printed in Christchurch",
+   "t": "Did she take away freedom of speech “not just to preserve a throne but to build a dynasty? The answer, after 11 months of one-mother-one-son rule, seems to be yes.”",
+   "s": [
+    "n-chp-1976-06-07-p14"
+   ]
+  },
+  {
+   "who": "Sanjay Gandhi himself, in the Illustrated Weekly",
+   "t": "The papers “constantly told blatant, malicious lies. Censorship was the only way to put an end to this.” The greatest gain was “a sense of discipline and the speeding of work”.",
+   "s": [
+    "k-guha-sanjay07"
+   ]
+  },
+  {
+   "who": "Khushwant Singh, editor and admirer, during the Emergency",
+   "t": "He called Sanjay “The Man Who Gets Things Done”.",
+   "s": [
+    "k-guha-sanjay07"
+   ]
+  },
+  {
+   "who": "Indira Gandhi, February 1977",
+   "t": "“Newspapers in India and abroad have spun a long tale that Sanjay Gandhi is becoming the Prime Minister some day.”",
+   "s": [
+    "n-chp-1977-02-11-p6"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did he give orders, or did others use his name?",
+   "t": "Both happened. The judge who looked into the Emergency wrote of his influence without any office, and also of officials who gave up their own judgment. Some writers blame the officials more, because no law made them obey him.",
+   "s": [
+    "w-sanjay",
+    "k-sentinel-shah26"
+   ]
+  },
+  {
+   "q": "What did the court say about the film?",
+   "t": "{#5-press-1975|A satire on power} was taken from the censor’s office and burned at the Maruti factory. In 1979 a court in Delhi sentenced him and the former minister Shukla to two years and a month. A higher court later set the judgment aside.",
+   "s": [
+    "w-kissa",
+    "w-sanjay"
+   ]
+  }
+ ],
+ "people": [
+  "sanjay-gandhi",
+  "indira-gandhi",
+  "jyotirmoy-bosu",
+  "bansi-lal",
+  "nandini-satpathy",
+  "jagjivan-ram",
+  "arun-jaitley"
+ ]
+}

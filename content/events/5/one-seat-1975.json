@@ -1,0 +1,553 @@
+{
+ "id": "one-seat-1975",
+ "chapter": 5,
+ "n": 5,
+ "when": "July to November 1975",
+ "start": "1975-08-07",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Rae Bareli",
+   "lon": 81.24,
+   "lat": 26.23
+  },
+  {
+   "n": "Allahabad",
+   "lon": 81.85,
+   "lat": 25.43
+  }
+ ],
+ "title": "A law for one seat",
+ "oneLine": "On Monday the Supreme Court will hear the case against the Prime Minister. By Sunday the Constitution has been changed, and there is no case any more.",
+ "story": [
+  {
+   "h": "Nobody left to object",
+   "d": "23 July 1975",
+   "p": [
+    {
+     "t": "The Lok Sabha has said yes to the Emergency. Then a member stands up for most of the opposition. No newspaper prints what they say here, and many of them are in jail. “No useful purpose” will be served by staying. They leave the hall. Of the larger parties against the Congress only the CPI stays, and it is on the government’s side.",
+     "s": [
+      "p-ls-1975-07-23v",
+      "n-chp-1975-08-09-p15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Before Monday",
+   "d": "4 to 10 August 1975",
+   "p": [
+    {
+     "t": "The case of {raj-narain|Raj Narain} against {indira-gandhi|Indira Gandhi} is to begin in the Supreme Court on Monday, 11 August. In the week before, Parliament changes the law on elections and makes it valid for the past. On Thursday morning the members find a new amendment at their doors. The election of a Prime Minister is no matter for courts any more, not even in cases that are already running. By evening it has passed, by 336 votes to none. On Friday the upper house agrees, on Saturday the states, on Sunday the President.",
+     "s": [
+      "p-ls-1975-08-07",
+      "n-chp-1975-08-09-p15",
+      "w-indiravraj"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "For life",
+   "d": "9 August 1975",
+   "p": [
+    {
+     "t": "On the same Saturday the upper house passes one more bill. Nobody may ever bring a Prime Minister before a criminal court, not even after the time in office. The lower house is to vote on it in some days. It never does.",
+     "s": [
+      "n-dawn-1975-08-10",
+      "r-vif-swaran18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five judges",
+   "d": "7 November 1975",
+   "p": [
+    {
+     "t": "The judges read for hours. Her election stands, they say, because under the changed law nothing was wrong with it. But the paragraph that threw the case out of court is itself void. Not even Parliament may decide by a law who has won one certain lawsuit. A free election and a judge to watch over it belong to the frame of the Constitution.",
+     "s": [
+      "p-sc-indira75",
+      "w-indiravraj",
+      "n-chp-1975-11-08-p17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "This bench is dissolved",
+   "d": "10 to 12 November 1975",
+   "p": [
+    {
+     "t": "Three days later Chief Justice A. N. Ray calls thirteen judges together. They shall look again at {#4-judges-1973|the ruling of 1973}, which says that this frame cannot be changed at all. {nani-palkhivala|Nani Palkhivala}, once her own lawyer, speaks against it. Who has asked for this, he wants to know. Nobody can say. On the third morning Ray sits down and speaks four words: “This Bench Is Dissolved.” In 1978 Parliament takes the paragraph out of the Constitution.",
+     "s": [
+      "k-livelaw-dissolved25",
+      "k-parsi-palkhivala15",
+      "w-emerg-india"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-chp-1975-08-09-p15"
+   ],
+   "from": "NEW DELHI, August 8",
+   "h": "Indian P.M.’s seat returned",
+   "t": [
+    "India’s Parliament gave final approval today to a constitutional amendment overturning the conviction for corrupt electoral practices of the Prime Minister (Mrs Gandhi). The upper house voted 161 to none in favour of the amendment, which the lower house passed 336 to none yesterday."
+   ],
+   "front": 1
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-dawn-1975-08-10"
+   ],
+   "from": "NEW DELHI, August 9",
+   "h": "Immunity for Indira",
+   "t": [
+    "The Upper House of the Indian Legislature here today approved another constitutional amendment"
+   ],
+   "note": {
+    "t": "The lower house never voted on it, so it did not become law.",
+    "s": [
+     "r-vif-swaran18"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-chp-1975-11-08-p17"
+   ],
+   "from": "NEW DELHI, Nov. 7",
+   "h": "Mrs Gandhi’s appeal upheld",
+   "t": [
+    "India’s Chief Justice, Mr A. N. Ray, today upheld the election of the Prime Minister (Mrs Indira Gandhi) to Parliament in 1971 and set aside a High Court conviction against her for election offences."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "12 June 1975",
+    "t": "A judge in Allahabad declares her election void.",
+    "s": [
+     "w-rajnarain"
+    ]
+   },
+   {
+    "d": "23 July 1975",
+    "t": "Most of the opposition leaves Parliament in protest.",
+    "s": [
+     "p-ls-1975-07-23v"
+    ]
+   },
+   {
+    "d": "5 August 1975",
+    "t": "The Lok Sabha changes the law on elections, also for the past.",
+    "s": [
+     "p-ls-1975-08-07"
+    ]
+   },
+   {
+    "d": "7 August 1975",
+    "t": "The amendment passes the Lok Sabha on the day on which it arrives.",
+    "s": [
+     "p-ls-1975-08-07"
+    ]
+   },
+   {
+    "d": "10 August 1975",
+    "t": "The President signs it.",
+    "s": [
+     "w-indiravraj"
+    ]
+   },
+   {
+    "d": "7 November 1975",
+    "t": "Five judges uphold her election and strike down the paragraph made for it.",
+    "s": [
+     "w-indiravraj"
+    ]
+   },
+   {
+    "d": "12 November 1975",
+    "t": "The Chief Justice dissolves the bench that was to look at the ruling of 1973 again.",
+    "s": [
+     "k-livelaw-dissolved25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Vote in the Lok Sabha",
+    "v": "336 to 0",
+    "note": "7 August 1975, the opposition was not there",
+    "s": [
+     "n-chp-1975-08-09-p15"
+    ]
+   },
+   {
+    "k": "Vote in the upper house",
+    "v": "161 to 0",
+    "note": "8 August 1975",
+    "s": [
+     "n-chp-1975-08-09-p15"
+    ]
+   },
+   {
+    "k": "From the bill to the signature",
+    "v": "4 days",
+    "note": "Thursday to Sunday",
+    "s": [
+     "p-ls-1975-08-07",
+     "w-indiravraj"
+    ]
+   },
+   {
+    "k": "Judges called for the review",
+    "v": "13",
+    "note": "Sent home on the third day",
+    "s": [
+     "k-livelaw-dissolved25"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Parliament had better things to change",
+  "right": "A Constitution cut to fit one person"
+ },
+ "speakers": {
+  "left": "Bhogendra Jha and Indrajit Gupta of the CPI in the Lok Sabha on 7 August 1975. The CPI(M) had left the hall in protest. Later: Sitaram Yechury of the CPI(M), 2023.",
+  "right": "H. M. Patel in July 1975 and Nani Palkhivala, the lawyer. Later: Arun Jaitley, 2018, Jagdeep Dhankhar, 2023, and Aditya Kashyap in Organiser, 2025."
+ },
+ "agree": [
+  {
+   "t": "Nobody had time to read what he voted for. The members of the CPI said it openly, although they voted yes.",
+   "s": [
+    "p-ls-1975-08-07"
+   ]
+  },
+  {
+   "t": "The judges were right to strike down the paragraph that was made for one lawsuit.",
+   "s": [
+    "l-yechury-basic23",
+    "r-org-dynastic25"
+   ]
+  },
+  {
+   "t": "A Prime Minister is not a President. {indrajit-gupta|Indrajit Gupta} asked why the leader of a party should be treated like the head of the state, and the Right asked the same.",
+   "s": [
+    "p-ls-1975-08-07",
+    "r-jaitley1"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to help the Prime Minister with a law?",
+   "left": {
+    "by": [
+     {
+      "n": "Bhogendra Jha",
+      "w": "1975"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1975"
+     }
+    ],
+    "t": "The CPI voted for it and was unhappy. Bhogendra Jha thought the judgment of Allahabad unimportant for the office. But to amend “bit by bit” while a case is running “creates a bad taste”. “We are still groping in the dark.” Indrajit Gupta said that the law minister needed some rest. Why should the Prime Minister stand above the courts and no other member? “Let us understand what we are passing.” After her the chief ministers would want the same, and then “there will be no end to it”.",
+    "s": [
+     "p-ls-1975-08-07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1975"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "No, says the Right without any but. Already in July H. M. Patel had said that “to some extent she was personally involved” in these laws. A ruler who changes the rules after she has lost the game is no democrat. Arun Jaitley calls it the rule of one idea, “that Indira Gandhi was indispensable”. The law on elections was made valid for the past in order to clean one old campaign. And who voted against it? No one, for those who would have done so sat in jail or had left in protest.",
+    "s": [
+     "p-ls-1975-07-22",
+     "r-jaitley1",
+     "r-jaitley2"
+    ]
+   }
+  },
+  {
+   "q": "Who is above, Parliament or the Constitution?",
+   "left": {
+    "by": [
+     {
+      "n": "Bhogendra Jha",
+      "w": "1975"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2023"
+     }
+    ],
+    "t": "This side has changed its answer. In 1975 Bhogendra Jha wanted Parliament to go through the whole Constitution. It had been made after Partition as a compromise and was “not an instrument at all for the establishment of socialism”. Judges should not stand in the way. In 2023 Sitaram Yechury of the CPI(M) defended the judges. “If you elevate Parliament above the Constitution, it will then negate people’s sovereignty.” Any government with a large majority could wreck it. The basic structure is the wall that still stands.",
+    "s": [
+     "p-ls-1975-08-07",
+     "l-yechury-basic23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "nani-palkhivala",
+      "w": "1975"
+     },
+     {
+      "n": "Jagdeep Dhankhar",
+      "w": "2023"
+     }
+    ],
+    "t": "This side has changed as well. In November 1975 Nani Palkhivala defended the frame of the Constitution before thirteen judges. Without it a majority could end free elections by a vote. His own party, the Swatantra, had always said so. In January 2023 Jagdeep Dhankhar, then Vice President and long a man of the BJP, called the ruling of 1973 a wrong precedent. “With due respect to the judiciary, I cannot subscribe to this.” The sovereignty of Parliament must not be “diluted or compromised by the executive or the judiciary”.",
+    "s": [
+     "k-parsi-palkhivala15",
+     "r-dhankhar-basic23",
+     "k-wire-dhankhar23"
+    ]
+   }
+  },
+  {
+   "q": "Did the judges stand up?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1975"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2023"
+     }
+    ],
+    "t": "Halfway, says this side. They kept the frame and let her keep her seat. The communists had never trusted these courts, which had stopped land laws for years. Indrajit Gupta complained on the same day that good laws for tenants were left out of the bill, though many cases about them were waiting in the courts. Forty-eight years later Sitaram Yechury saw the courts with other eyes. As long as the basic structure remains, he said, “the RSS cannot be successful in implementing its political project”.",
+    "s": [
+     "p-ls-1975-08-07",
+     "l-yechury-basic23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "nani-palkhivala",
+      "w": "1975"
+     },
+     {
+      "n": "Aditya Kashyap",
+      "w": "2025"
+     }
+    ],
+    "t": "Once, and not for long, says the Right. In November 1975 they found the courage to strike down one paragraph. When Ray wanted to bury the ruling of 1973, Palkhivala talked it back to life in two days. Judge Khanna, who sat there, wrote that such eloquence had “seldom been equaled”. But five months later the same court “abdicated its duty”, writes Aditya Kashyap, when it left the prisoners of the Emergency alone. A court is as strong as its bravest judge, and in 1977 he was passed over.",
+    "s": [
+     "w-hrkhanna",
+     "k-parsi-palkhivala15",
+     "k-livelaw-dissolved25",
+     "r-org-dynastic25"
+    ]
+   }
+  },
+  {
+   "q": "What did the partner of the government get?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1975"
+     }
+    ],
+    "t": "A place at the back, and Indrajit Gupta knew it. His party had said yes to everything in this session. Now it got the most important bill at breakfast. “Do you want our cooperation or don’t you want it?” Whoever believes that the CPI is “nothing but the B team of the Congress” would soon run into trouble. He gave what he called “a friendly warning”. Even the words of ministers were cut by the censor, and that “helps nobody except the enemies of democracy”. But he voted with the government, and his party did so for another year and a half.",
+    "s": [
+     "p-ls-1975-08-07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Aditya Kashyap",
+      "w": "2025"
+     }
+    ],
+    "t": "Contempt, says the Right, and it was deserved. The CPI lent its votes to a law that placed one woman above every court. It had an eye on power and called this progress. Aditya Kashyap counts the amendment among the acts that killed the spirit of the Constitution and gave the highest office “de facto impunity”. Whoever defends the Constitution today in the name of the Left should remember who sat in the hall on 7 August 1975 and voted yes, when nobody else was there to protest.",
+    "s": [
+     "r-org-dynastic25",
+     "p-ls-1975-08-07"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "7 August 1975",
+    "text": "Let us understand what we are passing. Are we not entitled to at least know this much?",
+    "s": [
+     "p-ls-1975-08-07"
+    ]
+   },
+   {
+    "p": "sitaram-yechury",
+    "who": "Sitaram Yechury",
+    "role": "General secretary of the CPI(M)",
+    "when": "12 January 2023",
+    "text": "If you elevate Parliament above the Constitution, it will then negate people’s sovereignty.",
+    "s": [
+     "l-yechury-basic23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "h-m-patel",
+    "who": "H. M. Patel",
+    "role": "Bharatiya Lok Dal, in the Lok Sabha",
+    "when": "22 July 1975",
+    "text": "What is the Parliament for? It is the guardian of the rights and liberties of the people.",
+    "s": [
+     "p-ls-1975-07-22"
+    ]
+   },
+   {
+    "who": "Jagdeep Dhankhar",
+    "role": "Vice President of India",
+    "when": "11 January 2023",
+    "text": "With due respect to the judiciary, I cannot subscribe to this.",
+    "s": [
+     "k-wire-dhankhar23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI voted for the amendment. Were its doubts worth anything?",
+    "a": "They are honest reading, but they stopped nothing. {indrajit-gupta|Indrajit Gupta} saw every weak point: the haste, the special right for one person, the law on arrests that was slipped in for all time. The home minister had promised the opposite some days before. Then he said that his party would not make trouble in this session. A warning without a vote is only a speech, and the censor cut even the speech. The CPI(M) had at least left the hall.",
+    "s": [
+     "p-ls-1975-08-07",
+     "p-ls-1975-07-23v"
+    ]
+   },
+   {
+    "q": "Communists wanted a strong Parliament and weak judges. Why do they praise the basic structure now?",
+    "a": "Because they have been in the other place. In the 1950s and 1960s courts struck down land reforms, also in Kerala, and communists asked who had elected the judges. Since then they have seen what a large majority can do in other hands. {sitaram-yechury|Sitaram Yechury} said that any government with enough votes can now undermine the Constitution. Critics call the change convenient. It may also be called learning, if it lasts when the majority is one’s own.",
+    "s": [
+     "l-yechury-basic23",
+     "p-ls-1975-08-07"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right cheered the basic structure in 1975. Why does it doubt it now?",
+    "a": "Since 2014 it has the majority itself, and in 2015 the Supreme Court struck down its law on the choice of judges, with the words of 1973. Jagdeep Dhankhar said that nobody may cut down the will of the people. Others on this side disagree with him. Organiser has printed that the doctrine is vague, and also that it keeps Parliament from destroying the Constitution. It is a strange exchange of roles. Each side loves this wall when it stands outside the government.",
+    "s": [
+     "k-wire-dhankhar23",
+     "r-dhankhar-basic23",
+     "r-org-basic23"
+    ]
+   },
+   {
+    "q": "Nani Palkhivala had been her lawyer until 25 June. Is he a good witness?",
+    "a": "He thought that the judge in Allahabad had been wrong. The faults were small, and he won for her the order that let her stay in office. When he heard of the arrests, he sent the papers of the case back. That makes him a better witness, says this side, and not a worse one. He could tell a bad judgment from a bad government. He never said that she had stolen the election. He said that no one may change the Constitution to win a lawsuit.",
+    "s": [
+     "k-parsi-palkhivala15",
+     "k-livelaw-dissolved25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mohan Dharia, a rebel in her own party, 7 August 1975",
+   "t": "“Since the decision goes against a particular individual, if you go in for making amendments to the Constitution, then I cannot support that.”",
+   "s": [
+    "p-ls-1975-08-07"
+   ]
+  },
+  {
+   "who": "H. R. Gokhale, minister of law, 7 August 1975",
+   "t": "Nobody can drag a President before a court for what is done in office. For the Prime Minister and the Speaker the position is “in no way different”.",
+   "s": [
+    "p-ls-1975-08-07"
+   ]
+  },
+  {
+   "who": "Tridib Chaudhuri, for most of the opposition, 23 July 1975",
+   "t": "“No useful purpose will be served by our taking part in the further proceedings.”",
+   "s": [
+    "p-ls-1975-07-23v"
+   ]
+  },
+  {
+   "who": "Chief Justice A. N. Ray, 7 November 1975",
+   "t": "The clause has “passed a declaratory judgment and not a law”. A Parliament can make laws. It cannot act as a judge in one case.",
+   "s": [
+    "p-sc-indira75"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Had Indira Gandhi done anything serious?",
+   "t": "The judge in Allahabad found that an official had worked for her campaign too early and that officers had built her platforms. Many lawyers thought this too little for such a punishment. The law of the time left the judge no choice.",
+   "s": [
+    "w-rajnarain",
+    "k-parsi-palkhivala15"
+   ]
+  },
+  {
+   "q": "Why did Chief Justice Ray want the review?",
+   "t": "He said that the state of Tamil Nadu had asked for it. Its lawyer stood up and denied it. Whether the government had asked him, nobody has proved.",
+   "s": [
+    "k-livelaw-dissolved25"
+   ]
+  },
+  {
+   "q": "Why did the bill of 9 August never become law?",
+   "t": "It would have protected a Prime Minister for life. No reason was given when it was dropped. By then the other amendment had done what was needed.",
+   "s": [
+    "n-dawn-1975-08-10"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "raj-narain",
+  "indrajit-gupta",
+  "nani-palkhivala",
+  "h-r-khanna",
+  "h-m-patel",
+  "arun-jaitley",
+  "sitaram-yechury"
+ ]
+}

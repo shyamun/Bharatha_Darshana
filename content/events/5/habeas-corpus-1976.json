@@ -1,0 +1,497 @@
+{
+ "id": "habeas-corpus-1976",
+ "chapter": 5,
+ "n": 7,
+ "when": "December 1975 to January 1977",
+ "start": "1976-04-28",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "karnataka",
+  "madhya-pradesh",
+  "assam"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Jabalpur",
+   "lon": 79.94,
+   "lat": 23.17
+  },
+  {
+   "n": "Bangalore",
+   "lon": 77.59,
+   "lat": 12.97
+  }
+ ],
+ "title": "Four judges and one",
+ "oneLine": "May the state lock up a man, and even kill him, without any court asking why? In April 1976 five judges have to say yes or no.",
+ "story": [
+  {
+   "h": "An old Latin rule",
+   "d": "June to December 1975",
+   "p": [
+    {
+     "t": "Habeas corpus is an old order from a judge to a jailer: bring me the prisoner and tell me why you hold him. Two days after the Emergency begins, the President suspends the right to go to court for one’s freedom. Yet judges in seven high courts still open their doors. In Bangalore {l-k-advani|L. K. Advani}, {atal-bihari-vajpayee|Atal Bihari Vajpayee} and the socialist {madhu-dandavate|Madhu Dandavate} may argue against their arrest. In Delhi the wife of the journalist {kuldip-nayar|Kuldip Nayar} wins. The government goes to the Supreme Court.",
+     "s": [
+      "k-leaflet-adm26",
+      "k-bb-judges26",
+      "k-print-judges25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No reasons",
+   "d": "January 1976",
+   "p": [
+    {
+     "t": "Meanwhile Parliament changes the law. A prisoner need not be told why he is in jail, and neither need the judge. {indrajit-gupta|Indrajit Gupta} of the CPI, whose party stands by the government, can hardly believe it. “You lock me up. You do not give me any grounds.” Two girls have been in jail since June, he says. “What was their crime?”",
+     "s": [
+      "p-ls-1976-01-21m"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No halfway house",
+   "d": "The hearing",
+   "p": [
+    {
+     "t": "Judge {h-r-khanna|H. R. Khanna} has a question for the government’s lawyer, Niren De. The article on freedom speaks of life as well. Does what he says hold for life too? “There is no halfway house,” De answers. “Even if life was taken away illegally, courts are helpless.” He says that this shocks his own conscience.",
+     "s": [
+      "k-leaflet-adm26",
+      "r-jaitley2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four to one",
+   "d": "28 April 1976",
+   "p": [
+    {
+     "t": "Four judges side with the government. As long as the order stands, nobody can go to court for his freedom. Khanna alone says no. Life and freedom are older than the Constitution, and no order can take them away. “Detention without trial is an anathema to all those who love personal liberty.” Before that he told his sister at Haridwar what this judgment would cost him.",
+     "s": [
+      "n-chp-1976-04-30-p9",
+      "w-admjab",
+      "w-hrkhanna",
+      "k-livelaw-khanna20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The price",
+   "d": "June 1976 to January 1977",
+   "p": [
+    {
+     "t": "In June and July judges who had helped prisoners are moved to far-off courts, one from Delhi to Assam. In January 1977 Khanna is next in line for Chief Justice. On the 28th he hears on the radio that a younger colleague, one of the four, has got the post. He sits down and types his resignation. Forty years later nine judges declare that the four were wrong.",
+     "s": [
+      "k-bb-judges26",
+      "k-livelaw-khanna20",
+      "w-admjab"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-chp-1976-04-30-p9"
+   ],
+   "from": "NEW DELHI, April 29",
+   "h": "No release for gaoled Indians",
+   "t": [
+    "Tens of thousands of people imprisoned under India’s internal emergency today face the prospect of continued detention, their hopes of court appeals finally wiped out. The Supreme Court of India ruled by a four-one majority yesterday"
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 June 1975",
+    "t": "The President suspends the right to go to court for one’s life, freedom and equality.",
+    "s": [
+     "k-leaflet-adm20"
+    ]
+   },
+   {
+    "d": "15 December 1975",
+    "t": "Five judges of the Supreme Court begin to hear the case.",
+    "s": [
+     "k-leaflet-adm26"
+    ]
+   },
+   {
+    "d": "January 1976",
+    "t": "Parliament frees the government from giving reasons for an arrest.",
+    "s": [
+     "p-ls-1976-01-21m",
+     "p-ls-1976-01-22m"
+    ]
+   },
+   {
+    "d": "28 April 1976",
+    "t": "Four judges against one: no court can help.",
+    "s": [
+     "w-admjab"
+    ]
+   },
+   {
+    "d": "June and July 1976",
+    "t": "High court judges are moved against their will.",
+    "s": [
+     "k-bb-judges26"
+    ]
+   },
+   {
+    "d": "28 January 1977",
+    "t": "M. H. Beg becomes Chief Justice, and Khanna resigns.",
+    "s": [
+     "k-livelaw-khanna20"
+    ]
+   },
+   {
+    "d": "24 August 2017",
+    "t": "Nine judges overrule the judgment in a case on privacy.",
+    "s": [
+     "w-admjab"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "The judges",
+    "v": "4 to 1",
+    "note": "Ray, Beg, Chandrachud and Bhagwati against Khanna",
+    "s": [
+     "w-admjab"
+    ]
+   },
+   {
+    "k": "High courts that had let prisoners in",
+    "v": "7",
+    "s": [
+     "k-leaflet-adm26"
+    ]
+   },
+   {
+    "k": "Judges moved without their consent",
+    "v": "21",
+    "note": "As Shanti Bhushan, minister of law from 1977, counted",
+    "s": [
+     "k-print-judges25"
+    ]
+   },
+   {
+    "k": "Until it was overruled",
+    "v": "41 years",
+    "note": "1976 to 2017",
+    "s": [
+     "w-admjab"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A state that locks up workers and calls it security",
+  "right": "The day the highest court fell silent"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta of the CPI and Somnath Chatterjee of the CPI(M) in the Lok Sabha on 21 January 1976. Later: Sitaram Yechury of the CPI(M), 2019.",
+  "right": "H. M. Patel of the Bharatiya Lok Dal in the Lok Sabha on 22 January 1976. Later: Arun Jaitley of the BJP, 2018, and Aditya Kashyap in Organiser, 2025."
+ },
+ "agree": [
+  {
+   "t": "Even the CPI, the friend of the government, spoke against arrests without reasons in January 1976.",
+   "s": [
+    "p-ls-1976-01-21m"
+   ]
+  },
+  {
+   "t": "Khanna was right and the four were wrong. Today no party in India says anything else.",
+   "s": [
+    "r-jaitley2",
+    "k-bb-tenfathoms19"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What is wrong with a law that gives no reasons?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1976"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "1976"
+     }
+    ],
+    "t": "It eats everybody, say the communists. Indrajit Gupta told the House that at least seven members of his own party were in jail under it, although his party backed the government. He took the thought of the government’s lawyer to its end: “Somebody can shoot you, but you cannot go to the court.” Somnath Chatterjee said that thousands of trade union workers were held. Even a man arrested by mistake, because he had the name of another, had no way out.",
+    "s": [
+     "p-ls-1976-01-21m"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1976"
+     }
+    ],
+    "t": "It turns a citizen into a subject, says this side. H. M. Patel had been an officer of the state for most of his life. He granted that a country may sometimes need such arrests, but “only in exceptional circumstances”. Then somebody must check. “Who is going to judge that the reasons are adequate or satisfactory?” If the government alone does it, there is “no natural law, no natural justice” any more. The Constitution, he told the ministers, had no meaning for them.",
+    "s": [
+     "p-ls-1976-01-22m"
+    ]
+   }
+  },
+  {
+   "q": "Why did four judges give in?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1976"
+     }
+    ],
+    "t": "The Left was not surprised. For years these courts had been quick to protect land and mills and slow to protect poor people. Communists had sat in jail without trial in 1948, in 1962 and in 1964. Somnath Chatterjee, himself a lawyer, praised the few judges in the states who had said that “the rule of law will not permit arbitrary executive action”. One of them was sent to Assam for it.",
+    "s": [
+     "p-ls-1976-01-21m",
+     "k-bb-judges26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     },
+     {
+      "n": "Aditya Kashyap",
+      "w": "2025"
+     }
+    ],
+    "t": "Out of fear and ambition, says the Right. In 1973 three judges had been passed over for the post of Chief Justice, and every judge had understood it. Arun Jaitley, who was in jail at that time, put it in one line: “The High Court stood firm but the Supreme Court capitulated.” Aditya Kashyap writes that it “abdicated its duty”. Who lets the government choose obedient judges gets an obedient court. That is why this side speaks of 1973 and 1976 in one breath.",
+    "s": [
+     "r-jaitley2",
+     "r-org-dynastic25"
+    ]
+   }
+  },
+  {
+   "q": "What does the lonely vote of H. R. Khanna tell us?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1976"
+     }
+    ],
+    "t": "That one voice can keep a door open, but that one voice is not enough. Indrajit Gupta asked in Parliament what most judges did not ask: where is the review, first in the state and then in Delhi? He asked it in public, and then his party went on supporting the government. Khanna gave up the highest post in his profession. For the Left the lesson is that rights live only as long as people outside the court also stand up for them, in unions, parties and newspapers.",
+    "s": [
+     "p-ls-1976-01-21m",
+     "p-ls-1976-01-22m",
+     "w-hrkhanna"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "That character counts more than any paragraph. “Justice Khanna became a living legend after his dissent,” says Jaitley. The others were clever men too, and they wrote long judgments. He knew the price and paid it. In 1982 the opposition wanted him as President of India. For the Right he also proves something about the Constitution. Freedom does not come from it. It was there before, and a state that forgets this will always find a clever lawyer.",
+    "s": [
+     "r-jaitley2",
+     "w-hrkhanna"
+    ]
+   }
+  },
+  {
+   "q": "Is this judgment dead?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2019"
+     }
+    ],
+    "t": "On paper, says the CPI(M). In August 2019 its leader in Kashmir, M. Y. Tarigami, was kept in his house without any charge. Sitaram Yechury went to the Supreme Court with the same old Latin rule. The judges let him travel to see his friend and later had the sick man brought to a hospital. But whether the arrest was lawful they left open for four years. Then they closed the case with the words “You are free now.” So nobody ever had to answer.",
+    "s": [
+     "l-cpim-tarigami19",
+     "k-livelaw-tarigami23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Yes, says the Right, and it was buried twice. In 1978 the Janata government, with later leaders of the BJP in it, changed the Constitution: life and freedom can no longer be suspended, not even in an emergency. In 2017 nine judges overruled the four, among them the son of one of the four. To compare arrests in a region with terror, which courts can review, with the closed doors of 1976 is wrong, this side says. Then there was no judge to go to. Now there is.",
+    "s": [
+     "k-bb-tenfathoms19",
+     "w-44th",
+     "k-livelaw-tarigami23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "21 January 1976",
+    "text": "You lock me up. You do not give me any grounds.",
+    "s": [
+     "p-ls-1976-01-21m"
+    ]
+   },
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "21 January 1976",
+    "text": "Thousands of trade union workers have been detained.",
+    "s": [
+     "p-ls-1976-01-21m"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "h-m-patel",
+    "who": "H. M. Patel",
+    "role": "Bharatiya Lok Dal, in the Lok Sabha",
+    "when": "22 January 1976",
+    "text": "Detention without trial is only justifiable in exceptional circumstances.",
+    "s": [
+     "p-ls-1976-01-22m"
+    ]
+   },
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "BJP, minister of finance",
+    "when": "25 June 2018",
+    "text": "The High Court stood firm but the Supreme Court capitulated.",
+    "s": [
+     "r-jaitley2"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI saw all this in January 1976. Why did it not break with the government?",
+    "a": "It hoped to change the government from near by. Indrajit Gupta spoke with great force on arrests without reasons, but his party did not leave the alliance over them. Seven of its own members were in jail, and it still believed that the greater danger stood on the other side of the hall. Two years later the CPI called its support for the Emergency a mistake. The speeches of January show that the mistake was not a lack of knowledge.",
+    "s": [
+     "p-ls-1976-01-21m",
+     "k-cpi-stumble16"
+    ]
+   },
+   {
+    "q": "Communist states also held people without giving reasons. Can communists defend habeas corpus?",
+    "a": "The question is fair. The Soviet Union of 1976, which the CPI admired, also held people for their opinions. Indian communists knew the jail from the inside and used the Latin rule for themselves more than once. Most of them spoke little about Moscow’s prisoners. The CPI(M) answers that it defends the rights in India’s Constitution and has ruled three states under it. A right is worth most when one also grants it to one’s opponent.",
+    "s": [
+     "p-ls-1976-01-21m",
+     "l-cpim-tarigami19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right honours Khanna. Did it follow him in Kashmir in 2019?",
+    "a": "Many politicians there were held in August 2019, and M. Y. Tarigami was only one of them. The government said that it saved lives in this way and that courts were open all the time. That is a real difference to 1976. But the Supreme Court did not decide whether the arrest of Tarigami had been lawful. A side that praises the judge who asked at once should not be content with an answer that comes after four years, or never.",
+    "s": [
+     "k-livelaw-tarigami23",
+     "l-cpim-tarigami19"
+    ]
+   },
+   {
+    "q": "The Janata government kept preventive arrest in the Constitution. Why?",
+    "a": "It ended the special law of the Emergency and made sure that life and freedom can never be suspended again. That was its great work, and Shanti Bhushan wrote it. But arrest without a trial stayed possible for some months, as the Constitution of 1950 allows it, and every government since has made use of it, those of the BJP too. The Right says that a country with terror needs this. H. M. Patel would have asked who checks the reasons.",
+    "s": [
+     "w-44th",
+     "w-shantibhushan",
+     "p-ls-1976-01-22m"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "H. R. Khanna, the one judge, 28 April 1976",
+   "t": "Without such a right “the distinction between a lawless society and one governed by laws would cease to have any meaning”.",
+   "s": [
+    "k-leaflet-adm20"
+   ]
+  },
+  {
+   "who": "P. G. Mavalankar, member without a party, 22 January 1976",
+   "t": "“Has the Parliament or this country no right to know at least the number of persons who have been arrested?”",
+   "s": [
+    "p-ls-1976-01-22m"
+   ]
+  },
+  {
+   "who": "The New York Times, April 1976",
+   "t": "If India ever finds its way back to freedom, “someone will surely erect a monument to Justice H.R. Khanna of the Supreme Court.”",
+   "s": [
+    "k-print-judges25"
+   ]
+  },
+  {
+   "who": "P. N. Bhagwati, one of the four judges, 2011",
+   "t": "He said that the judgment had been short-sighted, and he apologised.",
+   "s": [
+    "w-admjab"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many judges were moved as a punishment?",
+   "t": "Arun Jaitley counts fourteen, Shanti Bhushan twenty-one. The government of the time spoke of national unity: judges should come from other states. Many of those moved had ruled for prisoners, but not all.",
+   "s": [
+    "r-jaitley2",
+    "k-print-judges25",
+    "k-bb-judges26"
+   ]
+  },
+  {
+   "q": "Did the four judges act out of fear?",
+   "t": "Nobody can look into their hearts. They wrote that the order of the President was clear and that a judge must follow it. Two of the four, Chandrachud and Bhagwati, later became Chief Justice, and in later years both wrote judgments that widened freedom.",
+   "s": [
+    "w-admjab",
+    "w-pnbhagwati"
+   ]
+  }
+ ],
+ "people": [
+  "h-r-khanna",
+  "indrajit-gupta",
+  "somnath-chatterjee",
+  "h-m-patel",
+  "arun-jaitley",
+  "sitaram-yechury",
+  "shanti-bhushan",
+  "kuldip-nayar"
+ ]
+}

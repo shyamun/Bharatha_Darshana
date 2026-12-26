@@ -1,0 +1,504 @@
+{
+ "id": "baroda-dynamite-1976",
+ "chapter": 5,
+ "n": 8,
+ "when": "July 1975 to March 1977",
+ "start": "1976-06-10",
+ "place": "Delhi",
+ "touches": [
+  "gujarat",
+  "west-bengal",
+  "karnataka",
+  "bihar",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Vadodara",
+   "lon": 73.18,
+   "lat": 22.31
+  },
+  {
+   "n": "Kolkata",
+   "lon": 88.35,
+   "lat": 22.54
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Muzaffarpur",
+   "lon": 85.39,
+   "lat": 26.12
+  }
+ ],
+ "title": "Chains in the courtroom",
+ "oneLine": "A union leader wants to wake the country with dynamite. A year later he is found in the back room of a church.",
+ "story": [
+  {
+   "h": "In hiding",
+   "d": "25 June to July 1975",
+   "p": [
+    {
+     "t": "{george-fernandes|George Fernandes} led {#4-railway-strike-1974|the great rail strike} of 1974. On the night of the arrests he is in a fishing village in Odisha. A friend warns him, and he disappears. Three weeks later a paper of his goes from hand to hand in Delhi, in Hindi, Urdu and English. He calls for strikes, posters and blocked railways, all without violence. “We should be prepared for what may be a long struggle.”",
+     "s": [
+      "n-chp-1975-07-21-p17",
+      "k-dh-gf19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The quarry at Halol",
+   "d": "Mid-July 1975 to March 1976",
+   "p": [
+    {
+     "t": "In Gujarat, which is still ruled by the opposition, he is shown how a quarry is blasted. This is what he has been looking for. The police say later that his friends got ten bags of dynamite sticks and 200 detonators and sent some of them to other states. Bridges and rails in lonely places are to be blown up, so that the world hears of it. Nobody is to be killed. In Baroda the police find a store.",
+     "s": [
+      "k-quint-dyn19",
+      "r-swarajya-gf19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The professor",
+   "d": "10 June 1976",
+   "p": [
+    {
+     "t": "The police look for him everywhere. They take his brother Lawrence in Bangalore and beat him for days, as a judge finds later. On an afternoon in June officers walk into a back room of St Paul’s Cathedral in Calcutta. In the guest book the man there is a professor from Allahabad. In his suitcase lies a card with his real name. An aircraft of the state brings him to Delhi. From Europe, Willy Brandt, Olof Palme and Bruno Kreisky ask that he be kept alive.",
+     "s": [
+      "k-asianage-gf22",
+      "k-scroll-gf",
+      "p-shah3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Holding up his hands",
+   "d": "October 1976",
+   "p": [
+    {
+     "t": "He and 21 others are led into a court in Delhi, each chained to a policeman. The charge is conspiracy to overthrow the government by force. He raises his hands. “These chains are the chains of the dictatorship into which the country has been plunged.”",
+     "s": [
+      "n-chp-1976-10-06-p9"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Elected in jail",
+   "d": "March 1977",
+   "p": [
+    {
+     "t": "He is not let out for the election. Friends carry a picture of him in chains through Muzaffarpur, a town he has not visited in the campaign. He wins there by more than 300,000 votes. The new government drops the case. Some days later the prisoner is a minister.",
+     "s": [
+      "w-georgef",
+      "w-baroda-dyn"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-chp-1975-07-21-p17"
+   ],
+   "from": "NEW DELHI, July 20",
+   "h": "Fight Gandhi, says Socialist",
+   "t": [
+    "One of India’s leading union leaders has called for the mobilisation of an underground resistance movement to overthrow what he called the Fascist dictatorship of the Prime Minister (Mrs Indira Gandhi)."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-chp-1976-10-06-p9"
+   ],
+   "from": "New Delhi",
+   "h": "Conspiracy charge",
+   "t": [
+    "A packed Court in Delhi has heard a severe indictment of Mrs Gandhi’s Government by a Socialist leader charged with conspiracy to overthrow the Government by violence."
+   ],
+   "note": {
+    "t": "The report stood under a longer one about the locked presses of the Indian Express.",
+    "s": [
+     "n-chp-1976-10-06-p9"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "July 1975",
+    "t": "Fernandes reaches Gujarat and meets his friends in secret.",
+    "s": [
+     "k-quint-dyn19"
+    ]
+   },
+   {
+    "d": "March 1976",
+    "t": "The police arrest the first of them.",
+    "s": [
+     "k-scroll-gf"
+    ]
+   },
+   {
+    "d": "1 May 1976",
+    "t": "His brother Lawrence is taken in Bangalore.",
+    "s": [
+     "k-scroll-gf",
+     "p-shah3"
+    ]
+   },
+   {
+    "d": "10 June 1976",
+    "t": "He is arrested in Calcutta.",
+    "s": [
+     "k-asianage-gf22"
+    ]
+   },
+   {
+    "d": "October 1976",
+    "t": "The case begins in Delhi.",
+    "s": [
+     "n-chp-1976-10-06-p9"
+    ]
+   },
+   {
+    "d": "March 1977",
+    "t": "He is elected from jail, and the case is dropped.",
+    "s": [
+     "w-georgef",
+     "w-baroda-dyn"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "People accused",
+    "v": "25",
+    "note": "Fernandes was number one",
+    "s": [
+     "k-quint-dyn19"
+    ]
+   },
+   {
+    "k": "Time in hiding",
+    "v": "Nearly a year",
+    "note": "June 1975 to June 1976",
+    "s": [
+     "k-asianage-gf22"
+    ]
+   },
+   {
+    "k": "Dynamite, as the police said",
+    "v": "10 bags",
+    "note": "And 200 detonators, eight rolls of wire",
+    "s": [
+     "k-quint-dyn19"
+    ]
+   },
+   {
+    "k": "His lead at Muzaffarpur",
+    "v": "Over 300,000",
+    "note": "Votes, March 1977",
+    "s": [
+     "w-georgef"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A socialist who went too far for freedom",
+  "right": "A strange friend who did not kneel"
+ },
+ "speakers": {
+  "left": "George Fernandes and the other socialists themselves in 1975 and 1976. Later: G. G. Parikh, who was accused with him, 2018, and Nikhil Wagle in NewsClick, 2019.",
+  "right": "The Jana Sangh and the RSS chose peaceful protest at the time. Later: Narendra Modi, Organiser and Pratyasha Rath in Swarajya, all in January 2019."
+ },
+ "agree": [
+  {
+   "t": "The beating of Lawrence Fernandes was a crime, whatever his brother had planned.",
+   "s": [
+    "p-shah3",
+    "k-scroll-gf",
+    "r-swarajya-gf19"
+   ]
+  },
+  {
+   "t": "Nobody is known to have died through this dynamite.",
+   "s": [
+    "k-quint-dyn19",
+    "l-parikh18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "May one use dynamite against a dictatorship?",
+   "left": {
+    "by": [
+     {
+      "p": "george-fernandes",
+      "w": "1975"
+     },
+     {
+      "n": "G. G. Parikh",
+      "w": "2018"
+     }
+    ],
+    "t": "Against rails, yes, against people, no: so the socialists answered. Fernandes said that his fight “never entitled killing”. G. G. Parikh, a doctor who had hidden him, put it this way: “The socialists’ credo was, no harm to life.” They thought of 1942, when their teachers had cut telegraph wires against the British. All papers were censored and all leaders in jail. A bang on an empty bridge, they hoped, would at least tell the world that not every Indian agreed.",
+    "s": [
+     "k-quint-dyn19",
+     "l-parikh18",
+     "n-chp-1975-07-21-p17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Pratyasha Rath",
+      "w": "2019"
+     }
+    ],
+    "t": "This side doubts it and admires him anyway. Pratyasha Rath writes in Swarajya that Fernandes saw this government as no more lawful than the British one. But a free country is not a colony. The rail and the bridge belong to the people who use them. Even his allies found the plan hard to defend. “But for a romantic like Fernandes, it was the right path to take.” The RSS went another way in those months. Its men stood in market squares, shouted one sentence and let themselves be led away.",
+    "s": [
+     "r-swarajya-gf19",
+     "r-org-resist25"
+    ]
+   }
+  },
+  {
+   "q": "Was the case real or made up?",
+   "left": {
+    "by": [
+     {
+      "p": "george-fernandes",
+      "w": "1976"
+     }
+    ],
+    "t": "In court he called it “trumped up” and said that he expected no justice from this government. That was the right word for the charge, say his friends. To make some noise at night is not a war against the state. The law could have given a sentence for life. But the store in Baroda was no invention, and later nobody claimed that. For the socialists the real crime lay elsewhere, in a jail in Bangalore where a brother was beaten for days, because he would not say where George was.",
+    "s": [
+     "n-chp-1976-10-06-p9",
+     "k-quint-dyn19",
+     "k-scroll-gf"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "It was real, and the Right has said so openly. Organiser wrote in 2019 who had given the explosives: “The dynamite was supplied by Viren Shah”, head of the steel firm Mukand and a friend of Fernandes. Shah later became treasurer of the BJP and governor of West Bengal. So a man of industry and a man of the unions stood in the same dock. For this side that shows how broad the resistance was. The state, it adds, had started the lawless game itself.",
+    "s": [
+     "r-org-gf19",
+     "w-virenshah"
+    ]
+   }
+  },
+  {
+   "q": "Should the new government have dropped the case?",
+   "left": {
+    "by": [
+     {
+      "n": "Nikhil Wagle",
+      "w": "2019"
+     }
+    ],
+    "t": "Here the Left is divided. The socialist Madhu Limaye said in 1977 that his friend must become a minister, and then the case would have to end. Nikhil Wagle, a journalist of the Left who once admired Fernandes, looks back with more doubt. “He was ready to go to any lengths to save democracy.” But a man who is ready for everything, Wagle writes, had begun to lose his way. A court could have cleared him. So a question stayed open that came back whenever others used bombs for a good cause.",
+    "s": [
+     "k-janata-gf19",
+     "l-newsclick-wagle19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     }
+    ],
+    "t": "Yes, says the Right, for the people had judged. In Muzaffarpur the voters saw a picture of a man in chains and sent him to Parliament. A government that grew out of the resistance could not put the resistance on trial. When he died in 2019, Narendra Modi, who had been a young helper of the underground in Gujarat, wrote: “He resisted the Emergency tooth and nail.” About the dynamite the Prime Minister said nothing. That silence is honest in its way.",
+    "s": [
+     "r-modi-gf19",
+     "w-georgef"
+    ]
+   }
+  },
+  {
+   "q": "What became of the rebel?",
+   "left": {
+    "by": [
+     {
+      "n": "Nikhil Wagle",
+      "w": "2019"
+     }
+    ],
+    "t": "A sad story, says the Left. In 1977 he sent Coca-Cola and IBM out of the country, and workers cheered. In 1979 he spoke for the government in the morning and helped to break it soon after. From 1994 he went together with the BJP, whose friends in the RSS he had fought for years. “Allying with Bharatiya Janata Party (BJP) was a desperate move for him to stay relevant,” writes Wagle. In 2002 he defended the government of Gujarat, and many old comrades never spoke with him again.",
+    "s": [
+     "l-newsclick-wagle19",
+     "k-janata-gf19",
+     "w-georgef"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "A story with a good end, says the Right. In 1979 “Fernandes was the most vocal opponent of RSS”, Organiser recalls. Twenty years later he sat beside Atal Bihari Vajpayee as minister of defence and visited soldiers on the ice of Siachen again and again. He held a coalition of more than twenty parties together. He had learned that the people of the Sangh, with whom he had shared the jail, were not the fascists of his pamphlets. A man may change his mind, if he does it in the open.",
+    "s": [
+     "r-org-gf19",
+     "w-georgef"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "george-fernandes",
+    "who": "George Fernandes",
+    "role": "Chairman of the Socialist Party, before the court",
+    "when": "October 1976",
+    "text": "These chains are the chains of the dictatorship into which the country has been plunged.",
+    "s": [
+     "n-chp-1976-10-06-p9"
+    ]
+   },
+   {
+    "who": "G. G. Parikh",
+    "role": "Socialist, accused with him",
+    "when": "26 June 2018",
+    "text": "The socialists’ credo was, no harm to life.",
+    "s": [
+     "l-parikh18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister",
+    "when": "29 January 2019",
+    "text": "He resisted the Emergency tooth and nail.",
+    "s": [
+     "r-modi-gf19"
+    ]
+   },
+   {
+    "who": "Pratyasha Rath",
+    "role": "Writer in Swarajya",
+    "when": "29 January 2019",
+    "text": "He considered the government as illegitimate as the British government.",
+    "s": [
+     "r-swarajya-gf19"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If Naxalites blow up a railway line, it is called terror. Why was this resistance?",
+    "a": "The difference the socialists name is the aim: no harm to life, and an end to the fight once there are free elections. Fernandes gave up at that moment and went to Parliament. The Naxalites rejected elections as such. But a driver on a night train does not know which bridge is meant only as a signal. The law makes no difference between good and bad dynamite. This side should at least admit that it was lucky.",
+    "s": [
+     "l-parikh18",
+     "k-quint-dyn19"
+    ]
+   },
+   {
+    "q": "Where were the communists?",
+    "a": "The CPI stood with the government and called such men tools of foreign powers. Fernandes gave the answer back and called the Russians the “foreign masters” of Mrs Gandhi. The CPI(M) had leaders in jail and others in hiding. It believed in the masses and not in small groups with explosives. So the socialists were rather alone with this idea, and that is one reason why it never became more than a few bangs.",
+    "s": [
+     "n-chp-1975-07-21-p17",
+     "k-cpi-stumble16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right honours its peaceful protest of 1975. Then why does it celebrate the man with the dynamite?",
+    "a": "Because in 1977 all who had been in jail became one family, and later he was an important partner. His picture in chains is the strongest image of the Emergency, stronger than any from the Right’s own ranks. So it is shown, and the reason for the chains is mentioned in a low voice. Organiser and Swarajya, to be fair, have told the whole story. One can honour a man’s courage and still say that the plan was wrong.",
+    "s": [
+     "r-swarajya-gf19",
+     "r-org-gf19",
+     "r-modi-gf19"
+    ]
+   },
+   {
+    "q": "Viren Shah brought the explosives and later held high office for the BJP. Would the party forgive that today?",
+    "a": "Hardly, if somebody else had done it. The party is hard on people who are charged with acts against the state, and it often says that a charge is enough to stay away from office. Shah was never sentenced, since the case was dropped by a government of friends. This side answers that 1975 cannot be compared with any other year. Then it should also be careful when it calls the protest of others a war against the nation.",
+    "s": [
+     "r-org-gf19",
+     "w-virenshah",
+     "w-baroda-dyn"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The charge of the police, 1976",
+   "t": "He “entered into criminal conspiracy to do illegal acts to overthrow the government”.",
+   "s": [
+    "k-quint-dyn19"
+   ]
+  },
+  {
+   "who": "The government on the beating of his brother",
+   "t": "It called the reports “totally false, baseless and mischievous”.",
+   "s": [
+    "k-scroll-gf"
+   ]
+  },
+  {
+   "who": "The union of transport workers of the world, 1976",
+   "t": "If he came to harm, it would “most probably respond by organising an international boycott of Indian ships and aircraft”.",
+   "s": [
+    "k-scroll-gf"
+   ]
+  },
+  {
+   "who": "Prakash Shah, who met him in hiding in Gujarat",
+   "t": "“There was no intention of killing anybody by triggering mild explosions.”",
+   "s": [
+    "k-quint-dyn19"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Fernandes think of killing the Prime Minister?",
+   "t": "Nikhil Wagle writes that he spoke of it and that his friends stopped him. Fernandes himself always said that killing was never part of the plan. No court has looked at it.",
+   "s": [
+    "l-newsclick-wagle19",
+    "k-quint-dyn19"
+   ]
+  },
+  {
+   "q": "How many explosions were there?",
+   "t": "The police spoke of several in Bihar, Maharashtra and Karnataka. Because of the censor nobody had read about them before. How many of them belonged to this group was never cleared up.",
+   "s": [
+    "n-chp-1976-10-06-p9"
+   ]
+  }
+ ],
+ "people": [
+  "george-fernandes",
+  "narendra-modi",
+  "madhu-limaye"
+ ]
+}

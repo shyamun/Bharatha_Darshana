@@ -1,0 +1,481 @@
+{
+ "id": "muzaffarnagar-1976",
+ "chapter": 5,
+ "n": 2,
+ "state": "uttar-pradesh",
+ "when": "June 1976 to March 1977",
+ "start": "1976-10-18",
+ "place": "Muzaffarnagar",
+ "touches": [
+  "uttar-pradesh",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Muzaffarnagar",
+   "lon": 77.7,
+   "lat": 29.47
+  },
+  {
+   "n": "Lucknow",
+   "lon": 80.95,
+   "lat": 26.85
+  },
+  {
+   "n": "Sultanpur",
+   "lon": 82.07,
+   "lat": 26.26
+  },
+  {
+   "n": "Faizabad",
+   "lon": 82.14,
+   "lat": 26.77
+  },
+  {
+   "n": "Gorakhpur",
+   "lon": 83.37,
+   "lat": 26.76
+  }
+ ],
+ "title": "The seventeen men of Muzaffarnagar",
+ "oneLine": "Lucknow promises Delhi four times as many operations as it was asked for. In a town in the west a crowd stands in the way.",
+ "care": "This page tells of force against people’s bodies and of police firing with many dead.",
+ "story": [
+  {
+   "h": "Fifteen lakhs",
+   "d": "June 1976",
+   "p": [
+    {
+     "t": "Delhi asks Uttar Pradesh for four lakh sterilisations in a year. That is already more than three times what the state did before. But the cabinet of {n-d-tiwari|N. D. Tiwari} hears that ten would please Delhi more, and in June it decides on fifteen. Every office gets its share, the schools alone five lakhs. Even the prisons get a number for their prisoners.",
+     "s": [
+      "p-shah3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three children",
+   "d": "July 1976",
+   "p": [
+    {
+     "t": "From now on teachers and clerks without cases may lose their pay. Families with three children or more lose part of their ration, their licences and the state hospital, unless father or mother is sterilised. In Faizabad three teachers refuse, and one of them speaks of his faith. They are held without trial. They come out when they are operated on and have written that they did it of their own will.",
+     "s": [
+      "p-shah3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seventeen men",
+   "d": "18 October 1976",
+   "p": [
+    {
+     "t": "In Muzaffarnagar the camps do 1,200 to 1,800 operations a day. A man with a tea shop is told that his shop will burn if he does not come. Then the police pick up seventeen men from the street. Two are 75, two are not yet 18. A crowd gathers and wants them back. The police shoot, on that day and on the next.",
+     "s": [
+      "n-tm-1977-04-04-p2",
+      "p-shah3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Some massacre”",
+   "d": "3 November 1976",
+   "p": [
+    {
+     "t": "The papers may not write how many died. In Parliament Dinen Bhattacharyya of the CPI(M) says that “some massacre took place” and speaks of sixty dead. A member of the Congress says that people who are against family planning make such numbers up. The minister promises to ask the states.",
+     "s": [
+      "p-ls-1976-11-03f"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The stone",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Two weeks later Lucknow writes to its officers that there should be no force. By the end of March the state has 8,37,000 operations in its books. In the same month {#5-election-1977|Uttar Pradesh votes}. The Congress loses all of its 85 seats, {indira-gandhi|Indira Gandhi’s} too. At a crossing in Muzaffarnagar, called Shaheed Chowk, stands a stone with 25 names. The youngest was eleven.",
+     "s": [
+      "p-shah3",
+      "p-ls-steril25",
+      "w-ge1977",
+      "k-tcn-muzaff"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1977-04-04-p2"
+   ],
+   "h": "The World: The Issue that Inflamed India",
+   "t": [
+    "In Muzaffarnagar, as elsewhere, the smoldering anger inevitably turned to violence.",
+    "A crowd quickly gathered in the street and demanded that the 17 be released."
+   ],
+   "note": {
+    "t": "The magazine wrote of “as many as 56 people” killed.",
+    "s": [
+     "n-tm-1977-04-04-p2"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "2 June 1976",
+    "t": "The cabinet in Lucknow makes fifteen lakhs out of four.",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "d": "3 July 1976",
+    "t": "The order against families with three or more children.",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "d": "27 August 1976",
+    "t": "The police shoot in Sultanpur.",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "d": "16 October 1976",
+    "t": "The police shoot in Gorakhpur district.",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "d": "18 and 19 October 1976",
+    "t": "The police shoot in Muzaffarnagar.",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "d": "16 November 1976",
+    "t": "Lucknow forbids force.",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "d": "March 1977",
+    "t": "The Congress loses all 85 seats.",
+    "s": [
+     "w-ge1977"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Operations, 1976 to 1977",
+    "v": "8,37,000",
+    "note": "In the year before 1,28,000",
+    "s": [
+     "p-shah3",
+     "p-ls-steril25"
+    ]
+   },
+   {
+    "k": "Times the police shot",
+    "v": "At least 8",
+    "note": "From August to December 1976, in six districts",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "Held for being against it",
+    "v": "1,159 arrests",
+    "note": "And 62 people without trial",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "Deaths after operations",
+    "v": "201 reported",
+    "note": "The state itself put 114 down to the operation",
+    "s": [
+     "p-shah3"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Shot for saying no",
+  "right": "The arrogance of power"
+ },
+ "speakers": {
+  "left": "Dinen Bhattacharyya of the CPI(M) and Sarjoo Pandey of the CPI in Parliament in November 1976. Later: Brinda Karat of the CPI(M), 2021, and Qurban Ali, 2023.",
+  "right": "The chief minister Yogi Adityanath in 2026 and Mohsin Raza of the BJP in 2025. Also Amit Malviya of the BJP, 2022, and Rasal Singh, professor, 2023."
+ },
+ "agree": [
+  {
+   "t": "The people in the street had a right to be angry, and the police should not have shot.",
+   "s": [
+    "p-ls-1976-11-03f",
+    "r-org-rasal23"
+   ]
+  },
+  {
+   "t": "The order came from above. Clerks and policemen were pushed, and they pushed others.",
+   "s": [
+    "p-ls-1976-11-03f",
+    "p-shah3",
+    "r-org-rasal23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the police shoot?",
+   "left": {
+    "by": [
+     {
+      "n": "Dinen Bhattacharyya",
+      "w": "1976"
+     },
+     {
+      "n": "Sarjoo Pandey",
+      "w": "1976"
+     }
+    ],
+    "t": "Because a quota does not know people. When officers must bring so many men by the end of the month, they will catch whoever is in the street, and when a crowd wants them back, they shoot. Sarjoo Pandey of the CPI, member for Ghazipur, named Sultanpur and Muzaffarnagar in Parliament: people objected, and the answer was a bullet. Dinen Bhattacharyya said that “at least sixty persons were killed there by the police”. The minister answered that force was never meant, and that she would ask the states.",
+    "s": [
+     "p-ls-1976-11-03f",
+     "p-shah3"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Yogi Adityanath",
+      "w": "2026"
+     },
+     {
+      "n": "Rasal Singh",
+      "w": "2023"
+     }
+    ],
+    "t": "Because nobody was left who could say stop. The leaders of the opposition sat in jail. Uttar Pradesh held 6,956 people without trial, more than any other state. Even “writing a single word against the government was treated as a crime”, as Organiser reports the words of Yogi Adityanath. He speaks of “the arrogance of power”. For Rasal Singh the sterilisations were a program of the state itself, “harrowing” and run from the top. A government that fears no voter and no judge does not stop at a crowd.",
+    "s": [
+     "r-yogi26",
+     "r-yogi26x",
+     "r-org-rasal23",
+     "p-shah3"
+    ]
+   }
+  },
+  {
+   "q": "Was it meant for Muslims?",
+   "left": {
+    "by": [
+     {
+      "n": "Qurban Ali",
+      "w": "2023"
+     },
+     {
+      "n": "Sarjoo Pandey",
+      "w": "1976"
+     }
+    ],
+    "t": "It hit the poor, says the Left, and Muslims resisted most, as Reuters wrote at the time. Qurban Ali speaks of “large-scale forced sterilisations” in all of northern India, with Uttar Pradesh first on his list. Sarjoo Pandey spoke in the same speech of land that the landless had been promised and did not get. For him both belonged together: the state came to the poor man not with a field but with a number. Another member warned that Hindus and Muslims could be driven against each other by it.",
+    "s": [
+     "l-newsclick-qali23",
+     "p-ls-1976-11-03f",
+     "n-chp-1977-01-27-p17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mohsin Raza",
+      "w": "2025"
+     },
+     {
+      "n": "Amit Malviya",
+      "w": "2022"
+     }
+    ],
+    "t": "It was done by the Congress, says the Right, and to everybody. “We cannot forget the era when Congress was forcibly sterilising people,” says Mohsin Raza, who was a minister of the BJP in Lucknow. He asked the head of the state’s Congress whether he had forgotten “when his own government was forcibly sterilising people”. No Congress worker, he said, has a right to speak about population. Amit Malviya of the BJP does name the Muslims. When they protested against the operations in Delhi, he wrote in 2022, “bulldozers were rolled in at {#5-turkman-gate-1976|Turkman Gate}”. It was the Congress that sent them.",
+    "s": [
+     "r-raza25",
+     "r-malviya22"
+    ]
+   }
+  },
+  {
+   "q": "What is left of it in Uttar Pradesh?",
+   "left": {
+    "by": [
+     {
+      "n": "Brinda Karat",
+      "w": "2021"
+     }
+    ],
+    "t": "The temptation, says the Left. In 2021 the state wrote a draft for a new law. Whoever has more than two children should get no government job and no promotion. Brinda Karat of the CPI(M) called it “a draconian proposal”. “Subsidised rations will be given to only four units”, she wrote, that is, to four people of a family. In the order of July 1976 the number was four as well. A third child might even get no meal at school. The poor would pay for it, and women first of all.",
+    "s": [
+     "l-brinda-pop21",
+     "p-shah3"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Yogi Adityanath",
+      "w": "2026"
+     }
+    ],
+    "t": "The memory of those who resisted, says the Right. Uttar Pradesh honours the people who went to jail for democracy as fighters. In June 2026 Yogi Adityanath promised them free treatment for up to five lakh rupees a year and a funeral with the honours of the state. The Emergency, he wrote, “dealt a deep blow to the freedom of expression and civil rights”. And he turned to the Congress of today: “the very same people” who once locked up the Constitution now wave it in the air.",
+    "s": [
+     "r-yogi26",
+     "r-yogi26x"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Dinen Bhattacharyya",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "3 November 1976",
+    "text": "At least sixty persons were killed there by the police.",
+    "s": [
+     "p-ls-1976-11-03f"
+    ]
+   },
+   {
+    "who": "Qurban Ali",
+    "role": "Journalist, in Newsclick",
+    "when": "25 June 2023",
+    "text": "Large-scale forced sterilisations were carried out in North India, especially Uttar Pradesh.",
+    "s": [
+     "l-newsclick-qali23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Mohsin Raza",
+    "role": "BJP, former minister in Uttar Pradesh",
+    "when": "29 August 2025",
+    "text": "We cannot forget the era when Congress was forcibly sterilising people.",
+    "s": [
+     "r-raza25"
+    ]
+   },
+   {
+    "who": "Yogi Adityanath",
+    "role": "BJP, chief minister of Uttar Pradesh",
+    "when": "25 June 2026",
+    "text": "The darkness of the Emergency dealt a deep blow to the freedom of expression and civil rights.",
+    "s": [
+     "r-yogi26x"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Sixty dead, said the member of the CPI(M). The state counted far fewer. Did he exaggerate?",
+    "a": "Perhaps, and he could not know. He said himself that he was passing on what was reported. The papers were censored, and the minister gave no number at all. The state later told the judge of 12 dead for Gorakhpur, Muzaffarnagar and Pratapgarh together. The stone in the town has 25 names, and TIME wrote of up to 56. So his number is probably too high, and the number of the state is surely too low. A government that forbids the truth has to live with rumours.",
+    "s": [
+     "p-ls-1976-11-03f",
+     "p-shah3",
+     "k-tcn-muzaff",
+     "n-tm-1977-04-04-p2"
+    ]
+   },
+   {
+    "q": "The CPI was an ally of this government. What did Sarjoo Pandey’s speech change?",
+    "a": "Nothing. He spoke well and bravely, and his party still stood by {indira-gandhi|Indira Gandhi} when the election came. In March 1977 it paid for that. The CPI lost all its seats in the north, and his own went to the Janata Party. It later called its support for the Emergency a mistake. Still, an ally of the government had said aloud in Parliament that people were shot because they objected. No newspaper of those weeks could print as much.",
+    "s": [
+     "p-ls-1976-11-03f",
+     "k-cpi-stumble16",
+     "w-ge1977",
+     "w-ghazipur"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Your state wrote a law on the number of children itself. How does that go with the anger about 1976?",
+    "a": "The draft of 2021 came from the law commission of Uttar Pradesh, under a government of the BJP. It would have taken jobs, promotions and food aid from parents of more than two children. Its friends say that nobody was to be forced onto a table, and that is a real difference. But the list of what a family could lose reads much like the order of 3 July 1976. The draft did not become law. Who calls 1976 a crime should be able to say where the line runs.",
+    "s": [
+     "l-brinda-pop21",
+     "p-shah3"
+    ]
+   },
+   {
+    "q": "The Right honours its prisoners of 1975. Does it honour the dead of Muzaffarnagar?",
+    "a": "Much less, it seems. The free treatment and the state funeral are for those who went to jail for the movement. In what Organiser printed of the chief minister’s words in June 2026, the word sterilisation does not appear, and Muzaffarnagar does not either. The people in that crowd were in the street because the police had taken their neighbours, and not for a party. The town keeps the names of its dead itself, on a stone at a crossing.",
+    "s": [
+     "r-yogi26",
+     "r-yogi26x",
+     "k-tcn-muzaff"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The home secretary of Uttar Pradesh, in a letter to Delhi, 18 November 1976",
+   "t": "“The words, family planning and sterilisation have almost become synonymous.” Without the Emergency, he thought, teachers and students would by now have stood together against it.",
+   "s": [
+    "p-shah3"
+   ]
+  },
+  {
+   "who": "Shibban Lal Saksena, independent member, 3 November 1976",
+   "t": "“I warn the Government that this will create communal problem.”",
+   "s": [
+    "p-ls-1976-11-03f"
+   ]
+  },
+  {
+   "who": "Mukul Banerjee of the Congress, the same day",
+   "t": "She said that the numbers of the dead were blown up by those who were against the government.",
+   "s": [
+    "p-ls-1976-11-03f"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many died in Muzaffarnagar?",
+   "t": "The state gave 12 for three towns together. The stone in the town has 25 names. TIME wrote of up to 56, and in Parliament a member spoke of 60.",
+   "s": [
+    "p-shah3",
+    "k-tcn-muzaff",
+    "n-tm-1977-04-04-p2",
+    "p-ls-1976-11-03f"
+   ]
+  },
+  {
+   "q": "Did the state only do what Delhi wanted?",
+   "t": "Delhi asked for four lakhs. Lucknow made fifteen out of it, and believed that this was what Delhi really wanted. In November it forbade force, one month too late.",
+   "s": [
+    "p-shah3"
+   ]
+  }
+ ],
+ "people": [
+  "n-d-tiwari",
+  "indira-gandhi",
+  "sanjay-gandhi"
+ ]
+}

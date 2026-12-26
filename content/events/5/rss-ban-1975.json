@@ -1,0 +1,556 @@
+{
+ "id": "rss-ban-1975",
+ "chapter": 5,
+ "n": 4,
+ "when": "4 July 1975 to March 1977",
+ "start": "1975-07-04",
+ "place": "Nagpur, Poona and all India",
+ "touches": [
+  "maharashtra",
+  "gujarat",
+  "delhi",
+  "uttar-pradesh",
+  "madhya-pradesh",
+  "karnataka"
+ ],
+ "pins": [
+  {
+   "n": "Nagpur",
+   "lon": 79.09,
+   "lat": 21.15
+  },
+  {
+   "n": "Poona",
+   "lon": 73.86,
+   "lat": 18.52
+  },
+  {
+   "n": "Ahmedabad",
+   "lon": 72.58,
+   "lat": 23.03
+  }
+ ],
+ "title": "The branch goes underground",
+ "oneLine": "The state bans the RSS and 25 other groups. Its chief writes friendly letters from jail, and its men go to prison in tens of thousands. Both are true.",
+ "story": [
+  {
+   "h": "Twenty-six at once",
+   "d": "30 June to 4 July 1975",
+   "p": [
+    {
+     "t": "{balasaheb-deoras|Balasaheb Deoras}, the head of the RSS, is arrested at the railway station of Nagpur. Four days later the government bans his movement and 25 other groups: the Jamaat-e-Islami, the Anand Marg, the Naxalites. {indira-gandhi|Indira Gandhi} says that the opposition had given its work to the RSS, and that it stirs up hatred. The branches on the playing fields close. The men go on meeting in secret, some with a new name and in disguise.",
+     "s": [
+      "r-org-ban26",
+      "r-org-led19",
+      "n-tm-1975-07-14-p2",
+      "p-ls-1975-07-21",
+      "p-ls-1975-07-22",
+      "r-org-resist26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Prakash",
+   "d": "Summer 1975 to 1977",
+   "p": [
+    {
+     "t": "{jayaprakash-narayan|Jayaprakash Narayan} has left a committee for the struggle, and {nanaji-deshmukh|Nanaji Deshmukh} leads it from hiding until the police find him. In Gujarat a man of 25 signs his letters “Prakash”. He has forbidden papers printed and brings them across the country, sometimes dressed as a Sikh, sometimes as a holy man. His real name is {narendra-modi|Narendra Modi}. The police never catch him.",
+     "s": [
+      "r-org-led19",
+      "r-balashankar24",
+      "k-print-modi21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Letters from Yerwada",
+   "d": "22 August and 10 November 1975",
+   "p": [
+    {
+     "t": "From the jail near Poona Deoras writes to the Prime Minister. He has liked her speech on the day of independence. The Sangh has nothing to do with violence, so may the ban be lifted? In November he congratulates her, because five judges of the Supreme Court have declared her election valid. If the ban goes, the “selfless endeavours” of his workers can help the government’s programmes. She does not answer.",
+     "s": [
+      "k-wire-rssletters24",
+      "r-org-resist26",
+      "l-cpim-emer25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Arrest me",
+   "d": "14 November 1975 to January 1976",
+   "p": [
+    {
+     "t": "Four days after the second letter the marches begin. Men and women walk into the street and let the police take them away. They ask for an end of the Emergency and the censorship, for free prisoners and for the RSS. The movement itself counts more than one lakh of them in two months, most from the Sangh. Akalis, socialists and followers of Gandhi are among them.",
+     "s": [
+      "r-pachpore-emer15",
+      "r-org-led19",
+      "r-jaitley3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And then",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "The ban falls in March 1977 with the government. For the Jana Sangh the jail years open a door. Socialists have shared cells with its men, and it enters the Janata Party and the cabinet. Deoras asks his people to forgive and forget. Later the letters from Yerwada are printed in Hindi, in a book under his own name. Since then both halves of the story exist, and each side usually tells one of them.",
+     "s": [
+      "r-org-kashyap26",
+      "k-wire-rssletters24",
+      "w-emergency"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tm-1975-07-14-p2"
+   ],
+   "h": "INDIA: Indira Gandhi’s Dictatorship Digs In",
+   "t": [
+    "Banned were 26 minor political factions representing the most extreme leftist and rightist movements."
+   ],
+   "note": {
+    "t": "Minor was the wrong word for the RSS. Historians put the RSS and the groups around it at two to three million members.",
+    "s": [
+     "l-cpim-emer25"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "30 June 1975",
+    "t": "Balasaheb Deoras is arrested in Nagpur.",
+    "s": [
+     "r-org-led19"
+    ]
+   },
+   {
+    "d": "4 July 1975",
+    "t": "The government bans the RSS and 25 other groups.",
+    "s": [
+     "r-org-resist26",
+     "n-tm-1975-07-14-p2"
+    ]
+   },
+   {
+    "d": "22 August 1975",
+    "t": "The first letter of Deoras to Indira Gandhi.",
+    "s": [
+     "k-wire-rssletters24",
+     "r-org-deorasletter18"
+    ]
+   },
+   {
+    "d": "10 November 1975",
+    "t": "The second letter.",
+    "s": [
+     "k-wire-rssletters24",
+     "r-org-resist26"
+    ]
+   },
+   {
+    "d": "14 November 1975",
+    "t": "The marches of volunteers begin.",
+    "s": [
+     "r-pachpore-emer15"
+    ]
+   },
+   {
+    "d": "January 1976",
+    "t": "The marches end.",
+    "s": [
+     "r-pachpore-emer15"
+    ]
+   },
+   {
+    "d": "March 1977",
+    "t": "The ban ends with the Emergency.",
+    "s": [
+     "w-emergency"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Groups banned on one day",
+    "v": "26",
+    "note": "From both ends of politics",
+    "s": [
+     "n-tm-1975-07-14-p2"
+    ]
+   },
+   {
+    "k": "Members of the Sangh held without trial",
+    "v": "23,015",
+    "note": "By a book that its own writers use",
+    "s": [
+     "r-pachpore-emer15"
+    ]
+   },
+   {
+    "k": "Arrested in the marches",
+    "v": "44,965",
+    "note": "Of the RSS, and 9,655 of others, by the same book",
+    "s": [
+     "r-pachpore-emer15"
+    ]
+   },
+   {
+    "k": "Months in hiding",
+    "v": "19",
+    "note": "Narendra Modi, by his own account",
+    "s": [
+     "k-print-modi21"
+    ]
+   },
+   {
+    "k": "Letters from the jail",
+    "v": "At least 4",
+    "note": "Two to the Prime Minister and two to Vinoba Bhave",
+    "s": [
+     "r-org-resist26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Letters of surrender",
+  "right": "Between dictatorship and democracy stood the Sangh"
+ },
+ "speakers": {
+  "left": "A. K. Gopalan of the CPI(M) and Indrajit Gupta of the CPI in July 1975. Later: People’s Democracy, 2018, and Savera of the CPI(M), 2025.",
+  "right": "Jagannathrao Joshi of the Jana Sangh in July 1975. Later: Virag Pachpore, 2015, R. Balashankar, 2024, and Shaan Kashyap in Organiser, 2026."
+ },
+ "agree": [
+  {
+   "t": "The letters are genuine. The RSS has printed them itself.",
+   "s": [
+    "r-org-deorasletter18",
+    "r-org-resist26",
+    "k-wire-rssletters24"
+   ]
+  },
+  {
+   "t": "Tens of thousands of its members sat in jail. The CPI(M) grants it too.",
+   "s": [
+    "l-pd-undeclared18",
+    "r-pachpore-emer15"
+   ]
+  },
+  {
+   "t": "A ban does not end an idea. {a-k-gopalan|A. K. Gopalan} said that such movements must be defeated by politics, and the RSS came out of 1977 stronger than before.",
+   "s": [
+    "p-ls-1975-07-21"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the ban right?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1975"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1975"
+     }
+    ],
+    "t": "No party of the Left mourned the RSS, and still they did not agree. A. K. Gopalan was against the ban. The RSS had “no mass base” and could not threaten a country. Such groups “have to be fought and defeated politically and ideologically”. He reminded her that Shastri had let the RSS direct the traffic of Delhi in the war of 1965. For Indrajit Gupta the RSS had been given “the main role” in a plan to paralyse the state. He was for the ban. But he warned that the danger does not go away “by arresting a few people”.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1975"
+     },
+     {
+      "n": "Shaan Kashyap",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said Jagannathrao Joshi. He read to Parliament from the report of a judge that the RSS “as such” had not been violent in Delhi. Let a neutral committee look into everything. “We are prepared for that.” What followed was a ban without a charge and without a court. Shaan Kashyap calls the whole thing a revenge on the only body with men in every town. The president of the Congress is said to have announced that the RSS would be destroyed completely. An organisation that Nehru had banned and released in 1949 stood there again.",
+    "s": [
+     "p-ls-1975-07-21",
+     "r-org-kashyap26",
+     "r-org-resist26"
+    ]
+   }
+  },
+  {
+   "q": "What do the letters show?",
+   "left": {
+    "by": [
+     {
+      "n": "Savera",
+      "w": "2025"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "Surrender, says the CPI(M). “Set free thousands of RSS workers and remove the restrictions on the Sangh”, wrote Deoras, and they would help to build up the nation. Critics find not one word in the letters against censorship or for the other prisoners. He even congratulated her on the judgment that had saved her. Many members signed papers and went home. The famous “doughty fighters” of the Emergency were “craven and vacillating in the face of State repression”. These words come from its weekly paper.",
+    "s": [
+     "l-cpim-emer25",
+     "l-pd-undeclared18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shaan Kashyap",
+      "w": "2026"
+     },
+     {
+      "n": "Organiser",
+      "w": "2018"
+     }
+    ],
+    "t": "Patience, says the RSS. A prisoner writes to the one who holds the key. Deoras asked for the release of his men and for an end of the ban, politely, as Gandhi too had written to viceroys. He denied that the Sangh hates Muslims and promised nothing against his conviction. Organiser says that he refused the condition that was offered to him. And the best witness against a surrender is the calendar. Four days after the second letter thousands of his men went into the streets to be arrested.",
+    "s": [
+     "r-org-kashyap26",
+     "r-org-deorasletter18",
+     "r-pachpore-emer15"
+    ]
+   }
+  },
+  {
+   "q": "Who carried the resistance?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1975"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "Many, says this side, and the RSS did not start it. When A. K. Gopalan spoke in July 1975, more than 3,000 of his own party were in jail already, and he counted peasants and strikers among them. In Bengal the CPI(M) had been hunted for years before. Socialists, Naxalites, students and old followers of Gandhi risked their necks too. People’s Democracy calls the story of the BJP “economising with the truth”. The strongest answer came from people without any uniform, at the ballot box of 1977.",
+    "s": [
+     "p-ls-1975-07-21",
+     "l-pd-undeclared18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Virag Pachpore",
+      "w": "2015"
+     },
+     {
+      "n": "R. Balashankar",
+      "w": "2024"
+     }
+    ],
+    "t": "The Sangh above all, says the Right, and it counts. Of 54,620 people arrested in the marches, 44,965 were its own. The Economist wrote at the time of cells of four men down to the villages, most of them from the RSS. Millions of forbidden leaflets were printed and carried from house to house. R. Balashankar names the go-between of Gujarat, who was 25 years old. “One man Jai Prakash and the RSS stood between the dictatorship and democracy”, said Deoras afterwards.",
+    "s": [
+     "r-pachpore-emer15",
+     "r-balashankar24"
+    ]
+   }
+  },
+  {
+   "q": "What did the RSS gain from it?",
+   "left": {
+    "by": [
+     {
+      "n": "Savera",
+      "w": "2025"
+     }
+    ],
+    "t": "Respect that it had never had, says the CPI(M). Since the murder of Gandhi in 1948 decent parties had kept away from it. In the cells it met them. In 1977 its men became ministers. Forty years later they hold the state. But they have not learned to love freedom, says this side. People’s Democracy speaks of an “undeclared Emergency”, which works without any signature at midnight. Whoever once wrote “Set free thousands” should remember it now, when others write from jail.",
+    "s": [
+     "l-cpim-emer25",
+     "l-pd-undeclared18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. Balashankar",
+      "w": "2024"
+     }
+    ],
+    "t": "Proof, says the Right. For decades it had been called a private army. When the test came, it did not use one bomb. It carried leaflets, collected money for the families of prisoners and filled the jails. R. Balashankar contrasts it with the dynamite of others. Whoever says that the Sangh threatens democracy must explain who went to prison for democracy. Deoras told his men in 1977 to forgive and forget. They could have asked for revenge and did not. From those nineteen months came a Prime Minister.",
+    "s": [
+     "r-balashankar24",
+     "r-org-kashyap26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "a-k-gopalan",
+    "who": "A. K. Gopalan",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "21 July 1975",
+    "text": "They have to be fought and defeated politically and ideologically.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   },
+   {
+    "who": "Savera",
+    "role": "CPI(M)",
+    "when": "25 June 2025",
+    "text": "Deoras asked her: “Set free thousands of RSS workers and remove the restrictions on the Sangh.”",
+    "s": [
+     "l-cpim-emer25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "jagannathrao-joshi",
+    "who": "Jagannathrao Joshi",
+    "role": "Jana Sangh, in the Lok Sabha",
+    "when": "21 July 1975",
+    "text": "I have been in the jail of Goa. There is nothing to fear in going to jail.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   },
+   {
+    "p": "balasaheb-deoras",
+    "who": "Balasaheb Deoras",
+    "role": "Head of the RSS",
+    "when": "after the Emergency",
+    "text": "One man Jai Prakash and the RSS stood between the dictatorship and democracy.",
+    "s": [
+     "r-pachpore-emer15"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI sat with the government while these men went to jail. Can the Left mock their letters?",
+    "a": "The CPI hardly can. In July 1975 {indrajit-gupta|Indrajit Gupta} called the Emergency “fully justified”, and his party stayed on her side to the end. A prisoner’s letter is a small thing next to that. The CPI(M) may speak more freely, for it was against the Emergency from the first day. More than 3,000 of its members were in jail by the middle of July. But it too marched less than the Sangh in these months, and it does not like to say so.",
+    "s": [
+     "p-ls-1975-07-21",
+     "l-pd-undeclared18"
+    ]
+   },
+   {
+    "q": "Does one polite letter outweigh tens of thousands of prisoners?",
+    "a": "No, and the serious critics do not say so. People’s Democracy itself writes that many RSS members were jailed. The question is what the leaders wanted. They asked for their own freedom, and of the others they said nothing. The men in the market with their leaflets knew nothing of the letters. The quarrel is about the top and not about them. Whoever uses the word “surrender” for all of them does them wrong.",
+    "s": [
+     "l-pd-undeclared18",
+     "k-wire-rssletters24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why did Deoras congratulate the Prime Minister on the judgment that saved her seat?",
+    "a": "This is the sentence that nobody on this side likes to quote. In 2018 Organiser printed parts of the letters and left it out. Shaan Kashyap says that all this was the tone of a dialogue, and that critics have used “the same set of letters” for fifty years. That does not explain the congratulation. A man who wants his people out of jail says things that he does not believe. Perhaps it was no more than that. But then one should say so.",
+    "s": [
+     "k-wire-rssletters24",
+     "r-org-kashyap26",
+     "r-org-deorasletter18"
+    ]
+   },
+   {
+    "q": "A member of your own family says that a paper of surrender was ready for January 1977. Is he lying?",
+    "a": "{subramanian-swamy|Subramanian Swamy} wrote it in The Hindu in June 2000. Madhavrao Muley, the general secretary, had told him with tears that the paper would be signed at the end of January. A former chief of the Intelligence Bureau says something similar in his memoirs. The RSS denies it, and nobody has shown the paper. In January 1977 she called an election, and the question was gone. Muley cannot be asked any more. Whoever is honest says that we do not know.",
+    "s": [
+     "k-scroll-swamy16",
+     "k-print-muley20",
+     "l-cpim-emer25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, in the Lok Sabha, 22 July 1975",
+   "t": "Democracy “would have been destroyed had the Opposition Front been allowed to launch the direct action and its plan of sabotage under RSS guidance”.",
+   "s": [
+    "p-ls-1975-07-22"
+   ]
+  },
+  {
+   "who": "Subramanian Swamy, then of the Jana Sangh, 2000",
+   "t": "In his memory most leaders were ready to give in. He names three who were not: Madhavrao Muley, Dattopant Thengadi and Moropant Pingle.",
+   "s": [
+    "k-scroll-swamy16"
+   ]
+  },
+  {
+   "who": "Kota Shivaram Karanth, novelist from Karnataka",
+   "t": "The Sangh likes to quote him, because he was not one of its men. More than 80 per cent of the fighters in the resistance had come from the RSS, he said.",
+   "s": [
+    "r-pachpore-emer15"
+   ]
+  },
+  {
+   "who": "Arun Jaitley of the BJP, 2018",
+   "t": "He was in the same jails. The Jana Sangh and the RSS were “the main participants in the Satyagraha”, he writes, and the Akalis sent men every day.",
+   "s": [
+    "r-jaitley3"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many members of the RSS were in jail?",
+   "t": "A book of the movement counts 23,015 held without trial. Organiser says more than 25,000 of 30,000. A figure of the government gives the RSS only four of every hundred. The lists of the time do not name the movement for each man.",
+   "s": [
+    "r-pachpore-emer15",
+    "r-org-resist25",
+    "l-cpim-emer25"
+   ]
+  },
+  {
+   "q": "Did Atal Bihari Vajpayee give a promise?",
+   "t": "Subramanian Swamy writes that he was on parole for most of the time, after a written assurance. The paper itself has not been published.",
+   "s": [
+    "k-scroll-swamy16",
+    "l-cpim-emer25"
+   ]
+  },
+  {
+   "q": "What did Narendra Modi do in these months?",
+   "t": "Nearly all of it comes from his own book of 1978 and from friends. Nobody doubts that he was in hiding in Gujarat and that he looked after forbidden papers.",
+   "s": [
+    "k-print-modi21",
+    "r-balashankar24"
+   ]
+  }
+ ],
+ "people": [
+  "balasaheb-deoras",
+  "nanaji-deshmukh",
+  "narendra-modi",
+  "jayaprakash-narayan",
+  "indira-gandhi",
+  "jagannathrao-joshi",
+  "a-k-gopalan",
+  "indrajit-gupta",
+  "dattopant-thengadi",
+  "subramanian-swamy",
+  "atal-bihari-vajpayee",
+  "arun-jaitley"
+ ]
+}

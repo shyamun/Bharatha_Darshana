@@ -1,0 +1,513 @@
+{
+ "id": "forty-second-1976",
+ "chapter": 5,
+ "n": 10,
+ "when": "September to December 1976",
+ "start": "1976-09-01",
+ "place": "Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Fifty-nine clauses",
+ "oneLine": "A Parliament whose time is over writes half of the Constitution anew. Two of the new words are still argued about today.",
+ "story": [
+  {
+   "h": "A committee",
+   "d": "February to August 1976",
+   "p": [
+    {
+     "t": "{indira-gandhi|Indira Gandhi} lets her party think aloud about a new Constitution. {swaran-singh|Swaran Singh}, an old and careful minister, sits down with a committee. Until now courts have thrown out one law after the other. That is to end. The voters are not asked. The time of this Parliament ran out in March, and it has given itself another year.",
+     "s": [
+      "w-42nd",
+      "r-vif-swaran18",
+      "n-chp-1976-11-11-p9"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "You refused to talk",
+   "d": "1 September 1976",
+   "p": [
+    {
+     "t": "The bill is there. {h-m-patel|H. M. Patel} stands up for most of the opposition. “The national dialogue has reduced itself to a convenient monologue,” he says. His group will not take part. {samar-mukherjee|Samar Mukherjee} of the CPI(M) asks for a break, so that the country can speak about it. He gets no for an answer and leaves too. {indrajit-gupta|Indrajit Gupta} of the CPI stays, but he grumbles: “It is a huge omnibus Bill.”",
+     "s": [
+      "p-ls-1976-09-01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Socialist, secular",
+   "d": "25 October to 2 November 1976",
+   "p": [
+    {
+     "t": "The benches of the opposition are empty. The minister of law speaks of the finest hour of this House. India becomes a “sovereign, socialist, secular, democratic republic”. Citizens get ten duties. No court may touch a change of the Constitution any more, not on any ground. High courts lose powers. Parliament and assemblies live for six years instead of five. On 2 November it is done, by 366 votes to 4.",
+     "s": [
+      "n-chp-1976-10-27-p8",
+      "w-42nd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One more year",
+   "d": "5 November 1976",
+   "p": [
+    {
+     "t": "Three days later this Parliament gives itself yet another year. Now the CPI votes against it as well. A member of the Congress says it plainly: “Elections are not necessary now.” On 18 December the President signs the great amendment.",
+     "s": [
+      "p-ls-1976-11-05",
+      "w-42nd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What stayed",
+   "d": "1977 to 2026",
+   "p": [
+    {
+     "t": "The next government takes most of it back. In 1980 the Supreme Court strikes out the sentence that no court may judge an amendment. The duties stay, and so do the two words. In December 2026 the Supreme Court is asked once more to delete them. “We see no ground to entertain this petition. Dismissed.”",
+     "s": [
+      "w-42nd",
+      "w-44th",
+      "k-bb-preamble26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-chp-1976-10-27-p8"
+   ],
+   "from": "New Delhi",
+   "h": "Indian parties boycott bill",
+   "t": [
+    "Opposition parties have boycotted the Indian Parliament when it began debating a bill to make major changes in the nation’s Constitution."
+   ],
+   "front": 1
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-chp-1976-11-11-p9"
+   ],
+   "from": "By William Borders, of the “New York Times”",
+   "h": "Indians see no light at the end of the tunnel",
+   "t": [
+    "In the move towards a permanent alteration of India’s political order, these have been some of the most significant milestones: The enactment, early this year, of a stringent code of press censorship.",
+    "The revision of the Constitution, through structural amendments, to concentrate power in the Parliament, which is controlled by the Prime Minister."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "February 1976",
+    "t": "The Lok Sabha gives itself a sixth year.",
+    "s": [
+     "p-ls-1976-02-03"
+    ]
+   },
+   {
+    "d": "1 September 1976",
+    "t": "The bill is brought in. Most of the opposition stays away from then on.",
+    "s": [
+     "p-ls-1976-09-01"
+    ]
+   },
+   {
+    "d": "25 October 1976",
+    "t": "The debate begins. The CPI(M) walks out.",
+    "s": [
+     "p-ls-1976-10-25"
+    ]
+   },
+   {
+    "d": "2 November 1976",
+    "t": "The Lok Sabha passes it.",
+    "s": [
+     "w-42nd"
+    ]
+   },
+   {
+    "d": "5 November 1976",
+    "t": "The Lok Sabha gives itself a seventh year.",
+    "s": [
+     "p-ls-1976-11-05"
+    ]
+   },
+   {
+    "d": "18 December 1976",
+    "t": "The President signs.",
+    "s": [
+     "w-42nd"
+    ]
+   },
+   {
+    "d": "1977 and 1978",
+    "t": "The Janata government takes back most of it with two amendments.",
+    "s": [
+     "w-42nd",
+     "w-44th"
+    ]
+   },
+   {
+    "d": "31 July 1980",
+    "t": "The Supreme Court strikes down two of its clauses.",
+    "s": [
+     "w-42nd"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Clauses of the bill",
+    "v": "59",
+    "s": [
+     "n-chp-1976-10-27-p8"
+    ]
+   },
+   {
+    "k": "The vote in the Lok Sabha",
+    "v": "366 to 4",
+    "note": "2 November 1976",
+    "s": [
+     "w-42nd"
+    ]
+   },
+   {
+    "k": "New duties for citizens",
+    "v": "10",
+    "s": [
+     "w-42nd"
+    ]
+   },
+   {
+    "k": "Life of a Parliament",
+    "v": "6 years",
+    "note": "It had been five, and since 1978 it is five again",
+    "s": [
+     "w-42nd",
+     "w-44th"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Fine words on a bill against the people",
+  "right": "A Constitution written behind closed doors"
+ },
+ "speakers": {
+  "left": "Samar Mukherjee of the CPI(M), who walked out, and Indrajit Gupta of the CPI, who voted yes, in the Lok Sabha in autumn 1976. A pamphlet of the CPI(M), 1976. Later: Pinarayi Vijayan, 2025.",
+  "right": "H. M. Patel for the parties of the People’s Front in the Lok Sabha on 1 September 1976. Later: Arun Jaitley, 2018, and Dattatreya Hosabale of the RSS, 2025."
+ },
+ "agree": [
+  {
+   "t": "A Parliament past its time had no right to change so much. {samar-mukherjee|Samar Mukherjee} and {h-m-patel|H. M. Patel} said it on the same day.",
+   "s": [
+    "p-ls-1976-09-01"
+   ]
+  },
+  {
+   "t": "The clause that shut out the courts had to go.",
+   "s": [
+    "w-42nd",
+    "r-jaitley2"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the amendment for?",
+   "left": {
+    "by": [
+     {
+      "p": "samar-mukherjee",
+      "w": "1976"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1976"
+     }
+    ],
+    "t": "To make the Emergency last, said the CPI(M). A pamphlet of that year called the fine words an old trick: ruling classes often used such things “to conceal their reactionary, exploitative policies”. “We are not against any amendments of the Constitution,” Samar Mukherjee said. But this one came without a debate among the people. The CPI saw it otherwise. It wanted Parliament to be stronger than the judges, who had protected landlords. It fought against some clauses and then voted yes.",
+    "s": [
+     "p-ls-1976-09-01",
+     "r-org-cpmrss25",
+     "n-chp-1976-10-27-p8"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1976"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "To put one office above everything, said the Right. “The executive will become an omnipotent, omnipresent and omniscient God,” warned H. M. Patel. “While the people of India will have all duties and no rights, the rulers will have all rights and no duties.” Arun Jaitley listed later what had been lost: high courts could no longer protect a citizen as before, and no court could look at an amendment. It was a coup with a pen. Nobody had to break a single window.",
+    "s": [
+     "p-ls-1976-09-01",
+     "r-jaitley2"
+    ]
+   }
+  },
+  {
+   "q": "Should this Parliament have touched the Constitution at all?",
+   "left": {
+    "by": [
+     {
+      "p": "samar-mukherjee",
+      "w": "1976"
+     }
+    ],
+    "t": "No, not in this way, said the CPI(M). When the debate began, Samar Mukherjee demanded that the bill be taken back and that Parliament return to normal days with questions to ministers. If one really wanted a new Constitution, then a new assembly had to write it, one “directly elected by the people”. “We are walking out in protest.” He called the bill a matter for the whole people and not for a house whose members had been chosen in 1971 for five years.",
+    "s": [
+     "p-ls-1976-09-01",
+     "p-ls-1976-10-25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1976"
+     }
+    ],
+    "t": "Never, said the opposition around H. M. Patel. Its leaders sat in jail, the papers could not print what it said, and meetings were forbidden. In such a time every debate is a play. So these parties decided “to abstain from participating in the proceedings”. The Right still likes to quote the old lawyers who warned then. One cannot tear up a contract while the other side is locked in the cellar. And whoever governs with such a house, it adds, will sooner or later fear the voters.",
+    "s": [
+     "p-ls-1976-09-01"
+    ]
+   }
+  },
+  {
+   "q": "Do “socialist” and “secular” belong in the Preamble?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "1976"
+     },
+     {
+      "n": "Pinarayi Vijayan",
+      "w": "2025"
+     }
+    ],
+    "t": "In 1976 the CPI(M) was not grateful for them. Tridib Chaudhuri, a socialist from Bengal, said that a socialist republic that keeps private property holy “is a fraud”. Today this side defends both words with all its strength. “Secularism and socialism are not additions; they define India,” said Pinarayi Vijayan, chief minister of Kerala, in 2025. The Constitution had been secular from the first day, it says. The word only gave a name to what was there. Who wants to delete the name wants to delete the thing.",
+    "s": [
+     "p-ls-1976-09-01",
+     "r-org-cpmrss25",
+     "k-bs-preamble25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Dattatreya Hosabale",
+      "w": "2025"
+     }
+    ],
+    "t": "No, or at least one must be allowed to ask, says the RSS. “These two words were not in Dr Ambedkar’s Constitution,” said Dattatreya Hosabale in June 2025. They were put in when “the country had no functioning Parliament, no rights, no judiciary”. B. R. Ambedkar himself had refused to write socialism into it: people should decide on their economy anew in every age. For this side a state in a Hindu land is tolerant by nature and needs no borrowed word for it.",
+    "s": [
+     "r-org-cpmrss25",
+     "k-bs-preamble25"
+    ]
+   }
+  },
+  {
+   "q": "Why did the words survive the Janata government?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Because in 1978 nobody on the Right dared to be against them, says this side. Atal Bihari Vajpayee and L. K. Advani sat in that cabinet. It threw out dozens of changes of 1976, line by line, and it kept these two. Its own paper spoke of the “secular or democratic character” of the Constitution as something to be protected. So the Left says: you had your chance, with a large majority and in freedom. The CPI(M) calls the new interest of the RSS “the height of hypocrisy”.",
+    "s": [
+     "k-wire-preamble25",
+     "k-bs-preamble25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Dattatreya Hosabale",
+      "w": "2025"
+     }
+    ],
+    "t": "Because there was little time and there were more urgent things, answers this side. Courts, elections and the freedom of the papers had to be saved first. The Janata Party was full of socialists, and a fight over one word would have broken it even earlier. “Debates whether these words should remain or not must be held,” says Hosabale, and that is all he asks for. The judges have said no several times. But judges answer whether something is lawful, not whether it is wise.",
+    "s": [
+     "r-org-cpmrss25",
+     "k-wire-preamble25",
+     "k-bb-preamble26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "samar-mukherjee",
+    "who": "Samar Mukherjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "1 September 1976",
+    "text": "We are not against any amendments of the Constitution.",
+    "s": [
+     "p-ls-1976-09-01"
+    ]
+   },
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "1 September 1976",
+    "text": "It is a huge omnibus Bill; such a Bill should never have come before the House.",
+    "s": [
+     "p-ls-1976-09-01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "h-m-patel",
+    "who": "H. M. Patel",
+    "role": "For the parties of the People’s Front",
+    "when": "1 September 1976",
+    "text": "The executive will become an omnipotent, omnipresent and omniscient God.",
+    "s": [
+     "p-ls-1976-09-01"
+    ]
+   },
+   {
+    "who": "Dattatreya Hosabale",
+    "role": "General secretary of the RSS",
+    "when": "26 June 2025",
+    "text": "These two words were not in Dr Ambedkar’s Constitution.",
+    "s": [
+     "r-org-cpmrss25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI voted for the amendment that shut out the courts. What does it say today?",
+    "a": "Today it speaks of the Constitution as a shield and of the judges as its guard. In 1976 it wanted the shield thinner, because it trusted a strong Parliament on the way to socialism. It fought some clauses, and three days later it voted against another year without elections. That was late and it was honest. But a party that helped to write “no court on any ground” should tell this story itself when it accuses others.",
+    "s": [
+     "n-chp-1976-10-27-p8",
+     "p-ls-1976-11-05",
+     "k-bs-preamble25"
+    ]
+   },
+   {
+    "q": "In 1976 the CPI(M) mocked the two words. Why does it now fight for them?",
+    "a": "Organiser likes to ask this, and it has a point. The pamphlet of that year saw in them sugar on a bitter pill. The Left answers that the pill is gone and that the words have grown up. Judges have used them to protect equal rights, and millions have learned them at school. One may mistrust a gift and later need it. It would still be fairer to say openly: we were wrong about the words and right about the bill.",
+    "s": [
+     "r-org-cpmrss25",
+     "k-bb-preamble26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "BJP governments keep nearly everything of 1976 that the Janata left. Is the anger real?",
+    "a": "The duties of the citizen, for example, come from the Emergency, and Narendra Modi speaks of them often and warmly. The BJP wrote “positive secularism” and “Gandhian socialism” into its own first programme in 1980. The government says that it has no plan to change the Preamble. So the RSS speaks and the government waits. This side should decide whether it wants a debate or a change. For the second it would need two thirds of Parliament.",
+    "s": [
+     "w-42nd",
+     "w-bjp",
+     "k-bs-preamble25"
+    ]
+   },
+   {
+    "q": "Did Ambedkar really stand against a secular state?",
+    "a": "No. In 1948 he spoke against the word socialist, because a Constitution should not tie later generations to one way of life. On religion he left no doubt: the state may not treat citizens differently because of their faith. The Supreme Court has said that this was in the text from the start. So the RSS is right about the date on which the word came in. It is not right if it means that the thing was foreign to him.",
+    "s": [
+     "k-bb-preamble26",
+     "r-org-cpmrss25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "H. R. Gokhale, minister of law, 1976",
+   "t": "Parliament “has the fullest competence to amend any provisions of the Constitution”. This country “will not deviate from the path of democracy”.",
+   "s": [
+    "p-ls-1976-11-05"
+   ]
+  },
+  {
+   "who": "P. G. Mavalankar, member without a party, 1 September 1976",
+   "t": "“It is the people who are the masters of the constitution, and not vice versa.”",
+   "s": [
+    "p-ls-1976-09-01"
+   ]
+  },
+  {
+   "who": "M. C. Chagla, a judge and minister of earlier years, 76 years old, autumn 1976",
+   "t": "“I used to have some hope, but now, search as I will, I can see no light at the end of this tunnel.”",
+   "s": [
+    "n-chp-1976-11-11-p9"
+   ]
+  },
+  {
+   "who": "The Supreme Court, November 2024",
+   "t": "“Neither the Constitution nor the Preamble mandates a specific economic policy or structure, whether left or right.”",
+   "s": [
+    "k-bb-preamble26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who wrote the two words into the Preamble?",
+   "t": "They came with the government’s bill after the work of the Swaran Singh committee. No protocol says who thought of them first. Swaran Singh told Parliament that India’s secularism was not the one that stands in the dictionary.",
+   "s": [
+    "p-ls-1976-10-26",
+    "w-42nd"
+   ]
+  },
+  {
+   "q": "How much of the amendment is still in force?",
+   "t": "Six years became five again, and the courts got their powers back. The duties, the two words, the courts for civil servants and a number of guiding principles stayed. Lawyers still argue about the rest.",
+   "s": [
+    "w-42nd",
+    "w-44th"
+   ]
+  },
+  {
+   "q": "Did Indira Gandhi want to stay without elections for ever?",
+   "t": "Many believed it in autumn 1976, and some of her own members talked like that. A few weeks after the President had signed, she called an election.",
+   "s": [
+    "p-ls-1976-11-05",
+    "n-chp-1976-11-11-p9"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "swaran-singh",
+  "h-m-patel",
+  "samar-mukherjee",
+  "indrajit-gupta",
+  "arun-jaitley",
+  "b-r-ambedkar"
+ ]
+}

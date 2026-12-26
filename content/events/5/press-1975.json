@@ -1,0 +1,547 @@
+{
+ "id": "press-1975",
+ "chapter": 5,
+ "n": 2,
+ "when": "26 June 1975 to 1977",
+ "start": "1975-06-28",
+ "place": "Delhi and Bombay",
+ "touches": [
+  "delhi",
+  "maharashtra",
+  "west-bengal",
+  "gujarat",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.24,
+   "lat": 28.63
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.84,
+   "lat": 18.94
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.35,
+   "lat": 22.56
+  }
+ ],
+ "title": "The empty column",
+ "oneLine": "A minister tells the newspapers what may not be printed. Some obey more than he asks. Some print nothing, and everybody understands.",
+ "story": [
+  {
+   "h": "No light in the printing house",
+   "d": "26 to 28 June 1975",
+   "p": [
+    {
+     "t": "In the night of the arrests the electricity goes off in the street of newspapers in Delhi. Next day a censor sits over every page. On 28 June the Indian Express leaves the place of its editorial white. In Bombay The Times of India prints a small notice of a death. It mourns “D’Ocracy, D.E.M.”, husband of T. Ruth and father of L. I. Bertie. Read it aloud.",
+     "s": [
+      "p-shah1",
+      "k-cause-press25",
+      "r-jaitley1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "I will fix them up",
+   "d": "28 June to July 1975",
+   "p": [
+    {
+     "t": "{kuldip-nayar|Kuldip Nayar} of the Indian Express calls his colleagues to the Press Club, and 103 of them sign a letter against censorship. The new minister of information, {vidya-charan-shukla|Vidya Charan Shukla}, telephones. Where is that “love letter”? “I will fix them up.” Soon Nayar is in jail. {k-r-malkani|K. R. Malkani}, whose paper The Motherland alone brought the news on 26 June, has been there since the first night.",
+     "s": [
+      "k-quint-nayar17",
+      "r-org-malkani25",
+      "r-org-press23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Disappointed, not shocked",
+   "d": "From July 1975",
+   "p": [
+    {
+     "t": "Rules come on paper, and more come by telephone. No white spaces any more. No quotations from Tagore or Gandhi that could mean something. No word that benches in Parliament are empty. Of a protest abroad the papers may say “disappointed”, but not “shocked”. In Madras a birthday greeting to {morarji-desai|Morarji Desai} is cut. An office sorts the papers into friends and enemies, from A plus to B plus. The enemies get no advertisements from the state.",
+     "s": [
+      "p-shah1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bread or freedom",
+   "d": "1976",
+   "p": [
+    {
+     "t": "The four news agencies become one. Parliament makes a law against “objectionable matter” and abolishes the Press Council. The Indian Express and The Statesman hold out, though they lose money every day. In September 1976 the Express loses its electricity as well. The small magazine of {minoo-masani|Minoo Masani} goes to court. In Bombay two judges say that even in an emergency a censor must obey the law.",
+     "s": [
+      "p-shah1",
+      "p-ls-1976-01-28",
+      "k-cause-press25",
+      "k-irani-statesman79",
+      "p-binodrao76",
+      "r-masani-ff21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And then",
+   "d": "1977",
+   "p": [
+    {
+     "t": "In March 1977 the voters send the government away. Shukla has to explain himself before the Shah Commission. The new minister of information is {l-k-advani|L. K. Advani}, himself just out of jail. “This Government’s position is that censorship no longer exists”, he tells Parliament. The law of 1976 goes, and the four agencies separate again. To the editors he says one sentence that nobody in the trade has forgotten. They had been asked to bend, and they had crawled.",
+     "s": [
+      "p-shah1",
+      "p-ls-1977-04-06",
+      "k-rahman-crawl15",
+      "k-cause-press25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-toi-1975-06-28"
+   ],
+   "from": "BOMBAY",
+   "h": "Deaths",
+   "t": [
+    "D’Ocracy, D.E.M., beloved husband of T. Ruth, loving father of L. I. Bertie, brother of Faith, Hope and Justicia, expired on 26th June."
+   ],
+   "note": {
+    "t": "The notice slipped past the censor among the small advertisements. “Read it aloud” is the whole trick: Democracy, Truth, Liberty, Justice.",
+    "s": [
+     "k-cause-press25"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1975-07-14-p2"
+   ],
+   "h": "INDIA: Indira Gandhi’s Dictatorship Digs In",
+   "t": [
+    "Strict censorship has prevented the once lively Indian press [...] from printing anything other than official handouts about the crisis."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "26 June 1975",
+    "t": "Censorship begins. The presses of Delhi have no electricity.",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "d": "28 June 1975",
+    "t": "The Indian Express leaves its editorial white. The next rules forbid white spaces.",
+    "s": [
+     "p-shah1",
+     "k-cause-press25"
+    ]
+   },
+   {
+    "d": "July 1975",
+    "t": "Kuldip Nayar is arrested.",
+    "s": [
+     "k-quint-nayar17"
+    ]
+   },
+   {
+    "d": "1 January 1976",
+    "t": "The Press Council is no more.",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "d": "January 1976",
+    "t": "A law against “objectionable matter” passes Parliament.",
+    "s": [
+     "p-ls-1976-01-28"
+    ]
+   },
+   {
+    "d": "10 February 1976",
+    "t": "The High Court of Bombay decides for the magazine Freedom First.",
+    "s": [
+     "p-binodrao76"
+    ]
+   },
+   {
+    "d": "6 April 1977",
+    "t": "L. K. Advani says in Parliament that censorship is over.",
+    "s": [
+     "p-ls-1977-04-06"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Journalists arrested",
+    "v": "253",
+    "note": "110 of them without trial, by a report of 1977",
+    "s": [
+     "k-cause-press25"
+    ]
+   },
+   {
+    "k": "Papers without advertisements",
+    "v": "89",
+    "note": "Shut out from the money of the state",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "k": "Adverts for the Congress paper",
+    "v": "Rs 1,11,740",
+    "note": "Socialist India, against Rs 3,188 before",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "k": "News agencies",
+    "v": "4 to 1",
+    "note": "All news of India came from Samachar",
+    "s": [
+     "p-shah1"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "First the owners were the censors, then the government",
+  "right": "Bend or crawl: a test of character"
+ },
+ "speakers": {
+  "left": "Hiren Mukerjee and S. M. Banerjee of the CPI and Saroj Mukherjee of the CPI(M), all in Parliament in January 1976. Later: Sitaram Yechury of the CPI(M), 2015.",
+  "right": "Virendra Agarwal of the Jana Sangh in Parliament in January 1976, and Minoo Masani. Later: L. K. Advani, 1977, and Organiser."
+ },
+ "agree": [
+  {
+   "t": "The censor did not protect the country. He protected the government from bad news. The Shah Commission found it, and nobody on either side denies it.",
+   "s": [
+    "p-shah1"
+   ]
+  },
+  {
+   "t": "A free Parliament needs a free press. {hiren-mukerjee|Hiren Mukerjee} of the CPI and Virendra Agarwal of the Jana Sangh both said so on the same afternoon.",
+   "s": [
+    "p-ls-1976-01-28"
+   ]
+  },
+  {
+   "t": "The big houses gave in more quickly than the small papers.",
+   "s": [
+    "p-ls-1976-01-28",
+    "k-rahman-crawl15"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Had the press earned a bridle?",
+   "left": {
+    "by": [
+     {
+      "p": "hiren-mukerjee",
+      "w": "1976"
+     },
+     {
+      "n": "Saroj Mukherjee",
+      "w": "1976"
+     }
+    ],
+    "t": "The rich press yes, and it got none, said the Left. “The press is largely controlled by big money interests”, said Hiren Mukerjee. He would have understood a law against the “press barons who have been behind every damage done to our aspirations”. But the government was coming to terms with exactly these people and punished “decent, honest, independent reporting”. Its censorship was “utterly ridiculous”. Saroj Mukherjee of the CPI(M) called freedom of the press “the corner stone of our democracy”. And yet the ministers were talking “as if the Press is the villain of the piece”.",
+    "s": [
+     "p-ls-1976-01-28"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Virendra Agarwal",
+      "w": "1976"
+     },
+     {
+      "p": "minoo-masani",
+      "w": "1975"
+     }
+    ],
+    "t": "No, said Virendra Agarwal of the Jana Sangh. “It is always the despotic ruler who has been afraid of public opinion.” Insults should be stopped, but corrupt ministers must be exposed. The papers were calling the opposition traitors and fascists, and nobody could answer. “What we need today is freedom plus discipline and not discipline minus freedom which leads to slavery.” For Minoo Masani the excuse was old and false. “There is no clash between bread and freedom”, he wrote. A poor country needs a free press more, because it cannot afford bad rulers.",
+    "s": [
+     "p-ls-1976-01-28",
+     "r-masani-ff21"
+    ]
+   }
+  },
+  {
+   "q": "Who bent, and who stood?",
+   "left": {
+    "by": [
+     {
+      "n": "Saroj Mukherjee",
+      "w": "1976"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2015"
+     }
+    ],
+    "t": "The owners bent, says the Left. “Previously, the owners were censoring, and now the Government is censoring”, said Saroj Mukherjee. For the men who own newspapers little had changed, and they were soon reconciled. The working journalists were not. His own party’s weekly, People’s Democracy, printed white columns as long as it could. “The eloquence of silence is at times more powerful than the tyranny of words”, wrote Sitaram Yechury forty years later. The empty spaces told the comrades that somebody was still resisting.",
+    "s": [
+     "p-ls-1976-01-28",
+     "l-yechury-pd50"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1977"
+     },
+     {
+      "n": "Organiser",
+      "w": "2023"
+     }
+    ],
+    "t": "Too many crawled, says the Right, and it remembers the names of those who did not. {k-r-malkani|K. R. Malkani}, editor of The Motherland and of Organiser, was the first journalist in jail and stayed there to the end. L. K. Advani’s sentence about bending and crawling hit the great papers of Delhi and Bombay. Two of them stood, the Indian Express of {ramnath-goenka|Ramnath Goenka} and The Statesman of Cushrow Irani. Goenka had sat in Parliament for the Jana Sangh. He had come into business with a brass pot, he used to say, and he could leave with a brass pot.",
+    "s": [
+     "r-org-press23",
+     "r-org-malkani25",
+     "k-rahman-crawl15",
+     "k-kapoor-goenka15"
+    ]
+   }
+  },
+  {
+   "q": "Who should own the news?",
+   "left": {
+    "by": [
+     {
+      "n": "S. M. Banerjee",
+      "w": "1976"
+     },
+     {
+      "n": "Saroj Mukherjee",
+      "w": "1976"
+     }
+    ],
+    "t": "Not Birla and Goenka, said S. M. Banerjee of the CPI. He was also the head of a union of agency workers. He welcomed one agency in place of four and congratulated the minister for ending the Press Council. Now the minister should also take the papers away from big industry, and journalists should have a say in them. Here the two communist parties parted. Saroj Mukherjee wanted to loosen the grip of the rich as well. But he saw what this government was doing: “It is a step towards authoritarian rule.”",
+    "s": [
+     "p-ls-1976-01-28"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1977"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Not the government, said L. K. Advani. As minister he promised that nobody should lose advertisements for his politics, and he dissolved the single agency. Whoever hands out the money can also write the headlines. Arun Jaitley saw the plan in the years before the Emergency. The state had wanted to limit the pages of the newspapers, he wrote, in order “to pinch the pocket of the media”. The Supreme Court stopped it. A paper is free when it can live from its readers and its customers.",
+    "s": [
+     "p-ls-1977-04-06",
+     "r-jaitley1"
+    ]
+   }
+  },
+  {
+   "q": "How free is the press now?",
+   "left": {
+    "by": [
+     {
+      "n": "S. K. Pande",
+      "w": "2018"
+     }
+    ],
+    "t": "Less than it looks, says the Left. S. K. Pande, a union man among the journalists of Delhi, speaks of an “undeclared press censorship”. No official with a red pencil is needed any more. Large companies own the channels, reporters work on short contracts, and the state’s advertisements are the carrot and the stick. Whoever asks too much has police at the door or an angry crowd on the telephone. For him “real freedom of the press today is indeed a chimera”.",
+    "s": [
+     "l-pande-press18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Pankaj Jagannath Jayswal",
+      "w": "2026"
+     }
+    ],
+    "t": "Free, says the Right, and the proof is printed every day. Pankaj Jagannath Jayswal in Organiser asks for a comparison. In 1975 the electricity was cut and foreign reporters were sent home. Today papers and channels attack the Prime Minister as they like, and “no strict actions are taken”. Would anybody have printed under Indira Gandhi that there was an emergency? Whoever may shout every evening that he is silenced, says this side, has answered himself. Courts are open to all who have a complaint.",
+    "s": [
+     "r-org-reel26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "hiren-mukerjee",
+    "who": "Hiren Mukerjee",
+    "role": "CPI, in the Lok Sabha",
+    "when": "28 January 1976",
+    "text": "If the dogs bark in Parliament, why are you afraid? If the dogs do not bark here, they would bite you elsewhere. Parliament is an insurance against revolution.",
+    "s": [
+     "p-ls-1976-01-28"
+    ]
+   },
+   {
+    "who": "Saroj Mukherjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "28 January 1976",
+    "text": "Previously, the owners were censoring, and now the Government is censoring. What will they write then?",
+    "s": [
+     "p-ls-1976-01-28"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Virendra Agarwal",
+    "role": "Jana Sangh, in the Lok Sabha",
+    "when": "28 January 1976",
+    "text": "If you do not allow free press it implies that you are determined to throttle public opinion.",
+    "s": [
+     "p-ls-1976-01-28"
+    ]
+   },
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Minister of information, in the Lok Sabha",
+    "when": "6 April 1977",
+    "text": "We are committed to the policy of not discriminating against anyone on political grounds.",
+    "s": [
+     "p-ls-1977-04-06"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Part of your side applauded when the Press Council was abolished. Was that no help for the censor?",
+    "a": "It was. S. M. Banerjee of the CPI congratulated the minister in January 1976, because he hoped for a blow against the owners. The blow never came. {hiren-mukerjee|Hiren Mukerjee} of the same party spoke against the government on the same day and begged it to leave the freedom to report from Parliament alone. The CPI(M) voted against all three laws. The Left learned here that a government which breaks the rich press will not stop at the poor one.",
+    "s": [
+     "p-ls-1976-01-28"
+    ]
+   },
+   {
+    "q": "Is the press freer in the countries that you admired?",
+    "a": "No. In the Soviet Union nobody needed a censor’s office like the one in Delhi, because no other paper existed. {hiren-mukerjee|Hiren Mukerjee} said openly that his side were “not votaries of parliamentary democracy for ever and ever in every context”. That sentence is honest, and it is the weak point. Today both parties say without conditions that they defend a free press. Critics answer that in Bengal and Kerala their own governments did not love reporters either.",
+    "s": [
+     "p-ls-1976-01-28",
+     "l-yechury-pd50"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "L. K. Advani blamed the papers for crawling. How do the papers near your side treat your own government?",
+    "a": "Gently, as a rule. Many great channels hardly ever ask the Prime Minister a hard question. Critics borrow {l-k-advani|L. K. Advani}’s own words for them. This side answers that nobody has ordered it. In 1975 a policeman stood behind the censor. Today an owner decides, and a reader can choose another paper. Both things can be true at once. No official telephones, and still there are owners who guess what would please. That was the meaning of the word “crawl”.",
+    "s": [
+     "l-pande-press18",
+     "r-org-reel26"
+    ]
+   },
+   {
+    "q": "Are private owners really brave? Most of them gave in.",
+    "a": "Most did. The group of The Times of India accepted the rules without a protest, and the Hindustan Times dismissed its editor B. G. Verghese in September 1975. The Express and The Statesman are two exceptions, and both nearly died of it. But All India Radio, which belonged to the state, was no braver. Two brave owners are few, this side admits.",
+    "s": [
+     "k-rahman-crawl15",
+     "k-irani-statesman79",
+     "k-leaflet-press22",
+     "r-jaitley1"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Vidya Charan Shukla, minister of information, 28 January 1976",
+   "t": "The new law was “only meant to fortify those people who believe in self-discipline”. Of the reports from Parliament he said that there was no bar on them. The same day a member read out the order of the censor.",
+   "s": [
+    "p-ls-1976-01-28"
+   ]
+  },
+  {
+   "who": "Judge D. P. Madon, High Court of Bombay, 10 February 1976",
+   "t": "“Censorship does not mean prohibiting the publication of all materials submitted to the censor for his scrutiny.” An emergency does not put an official above the law.",
+   "s": [
+    "p-binodrao76"
+   ]
+  },
+  {
+   "who": "Nikhil Chakravartty, editor of Mainstream",
+   "t": "He was close to the Left and knew Indira Gandhi well. In his first number after 26 June he printed a poem by Tagore instead of an editorial. Later he stopped his paper rather than show it to the censor.",
+   "s": [
+    "k-dasgupta-nikhil15",
+    "w-nikhilc"
+   ]
+  },
+  {
+   "who": "Cushrow Irani, publisher of The Statesman, 1979",
+   "t": "Three secret letters told all offices of the state not to advertise in his paper and in the Express. He went to court against it.",
+   "s": [
+    "k-irani-statesman79"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many papers left white spaces?",
+   "t": "The Indian Express did, and so did Himmat, a weekly of Bombay, and several others. The rules of July 1975 forbade it. How many followed in the villages and the small towns nobody has counted.",
+   "s": [
+    "k-sharma-blank24",
+    "k-cause-press25",
+    "p-shah1"
+   ]
+  },
+  {
+   "q": "How many journalists were arrested?",
+   "t": "A report of the government in 1977 says 253. Organiser writes 7,000 and names the home ministry, but it shows no list.",
+   "s": [
+    "k-cause-press25",
+    "r-org-reel26"
+   ]
+  },
+  {
+   "q": "Did the readers believe the papers?",
+   "t": "Nobody asked them at the time. The election of 1977 surprised those who had read only what was printed. Many think that nobody was deceived more than the Prime Minister herself.",
+   "s": [
+    "w-emergency"
+   ]
+  }
+ ],
+ "people": [
+  "vidya-charan-shukla",
+  "kuldip-nayar",
+  "ramnath-goenka",
+  "l-k-advani",
+  "k-r-malkani",
+  "hiren-mukerjee",
+  "minoo-masani",
+  "sitaram-yechury",
+  "arun-jaitley",
+  "indira-gandhi"
+ ]
+}

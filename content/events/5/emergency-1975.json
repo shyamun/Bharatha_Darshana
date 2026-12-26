@@ -1,0 +1,564 @@
+{
+ "id": "emergency-1975",
+ "chapter": 5,
+ "n": 1,
+ "when": "12 to 26 June 1975",
+ "start": "1975-06-25",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "west-bengal",
+  "haryana",
+  "karnataka"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.23,
+   "lat": 28.64
+  },
+  {
+   "n": "Allahabad",
+   "lon": 81.85,
+   "lat": 25.43
+  },
+  {
+   "n": "Bangalore",
+   "lon": 77.59,
+   "lat": 12.97
+  }
+ ],
+ "title": "A signature before midnight",
+ "oneLine": "A judge takes her seat away. Thirteen days later the Prime Minister wakes a country without rights. Was India in danger, or only she?",
+ "story": [
+  {
+   "h": "The judge and the stay",
+   "d": "12 to 24 June 1975",
+   "p": [
+    {
+     "t": "In Allahabad Judge Jagmohanlal Sinha declares the election of {indira-gandhi|Indira Gandhi} in Rae Bareli void. Officers of the state have helped her in the campaign of 1971. For six years she may hold no elected office. {#4-total-revolution-1974|On the same day} her party loses Gujarat. She goes to the Supreme Court. On 24 June it lets her stay Prime Minister until it has decided, but without a vote in Parliament.",
+     "s": [
+      "w-rajnarain",
+      "w-navnirman"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A shock treatment",
+   "d": "25 June 1975",
+   "p": [
+    {
+     "t": "In the morning she calls {siddhartha-shankar-ray|Siddhartha Shankar Ray}, chief minister of West Bengal and a lawyer. India needs a “shock treatment”, she has told him. In the afternoon he comes back with Article 352 of the Constitution. They drive to the President. In the evening {jayaprakash-narayan|Jayaprakash Narayan} speaks to a huge crowd on the Ramlila ground. She must go, he says. Soldiers and policemen should not obey orders that are against the law.",
+     "s": [
+      "p-shah1",
+      "k-quint-ramlila17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not possible tonight",
+   "d": "25 June, before midnight",
+   "p": [
+    {
+     "t": "Her ministers know nothing. Only the home minister is called, at half past ten. There is an emergency already, he says, since the war of 1971. He signs all the same. “I would have liked to have taken this to Cabinet”, she writes to the President, “but unfortunately this is not possible tonight.” Fakhruddin Ali Ahmed signs a few minutes before midnight.",
+     "s": [
+      "p-shah1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The knock",
+   "d": "26 June 1975",
+   "p": [
+    {
+     "t": "The jail in Delhi has been told to expect two hundred “Naga political prisoners”. In Haryana two huts have been reserved since noon for two “VIPs”. Jayaprakash Narayan and {morarji-desai|Morarji Desai} are woken and taken away. In Bangalore the police fetch {atal-bihari-vajpayee|Atal Bihari Vajpayee} and {l-k-advani|L. K. Advani} from breakfast. From two in the morning the printing houses of Delhi have no electricity. At six the cabinet meets and agrees. Then she speaks on the radio.",
+     "s": [
+      "p-shah1",
+      "r-advani-diary",
+      "w-emergency"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And then",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "It lasts 21 months. More than one lakh people are arrested under two special laws, 34,988 of them without any trial. In 1978 a commission under J. C. Shah, once Chief Justice of India, finds that no office had reported a danger. The decision was “exclusively” hers. In the same year Parliament changes the Constitution. Since then only war, attack or armed rebellion can bring an emergency, and the cabinet must ask for it in writing.",
+     "s": [
+      "p-shah1",
+      "w-emergency",
+      "w-emerg-india"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-dawn-1975-06-27"
+   ],
+   "from": "NEW DELHI",
+   "h": "Emergency in India",
+   "t": [
+    "The Indian Government, headed by Prime Minister Mrs Indira Gandhi, today [June 26] arrested all top Opposition leaders. Two leading critics in her own ruling Congress Party [were also arrested]. Among the arrested were also a number of newspaper editors. Total censorship has been imposed."
+   ],
+   "note": {
+    "t": "Not every leader was in jail. Some had gone into hiding, and 59 members still voted against the Emergency in July.",
+    "s": [
+     "p-ls-1975-07-23v",
+     "p-ls-1975-07-21"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1975-07-07"
+   ],
+   "h": "INDIA: Mrs. Gandhi’s Dangerous Gamble",
+   "t": [
+    "“The President has proclaimed a state of emergency. This is nothing to panic about.”",
+    "It was, both for Mrs. Gandhi and for India, a dangerous gamble that caught her political opposition off guard and shocked much of the rest of the world."
+   ],
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "12 June 1975",
+    "t": "A judge in Allahabad declares the election of Indira Gandhi void.",
+    "s": [
+     "w-rajnarain"
+    ]
+   },
+   {
+    "d": "24 June 1975",
+    "t": "The Supreme Court lets her stay in office for the time being, without a vote.",
+    "s": [
+     "w-rajnarain"
+    ]
+   },
+   {
+    "d": "25 June, afternoon",
+    "t": "She and Siddhartha Shankar Ray visit the President.",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "d": "25 June, before midnight",
+    "t": "The President signs the Emergency.",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "d": "26 June, 6 a.m.",
+    "t": "The cabinet hears of it and agrees.",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "d": "27 June 1975",
+    "t": "Nobody may go to a court for three basic rights any more: equality, life and freedom, and protection from arrest.",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "d": "23 July 1975",
+    "t": "The Lok Sabha approves the Emergency by 336 votes to 59.",
+    "s": [
+     "p-ls-1975-07-23v"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Arrested under the two special laws",
+    "v": "1,10,806",
+    "note": "34,988 under MISA, without trial, and 75,818 under the Defence of India rules",
+    "s": [
+     "w-emergency"
+    ]
+   },
+   {
+    "k": "The Emergency",
+    "v": "21 months",
+    "note": "25 June 1975 to 21 March 1977",
+    "s": [
+     "w-emergency"
+    ]
+   },
+   {
+    "k": "Vote in the Lok Sabha",
+    "v": "336 to 59",
+    "note": "23 July 1975",
+    "s": [
+     "p-ls-1975-07-23v"
+    ]
+   },
+   {
+    "k": "Members of the cabinet who knew that evening",
+    "v": "1",
+    "note": "The home minister, called at half past ten",
+    "s": [
+     "p-shah1"
+    ]
+   },
+   {
+    "k": "Prices before the Emergency",
+    "v": "7.4% lower",
+    "note": "Between December 1974 and March 1975, by the government’s own survey",
+    "s": [
+     "p-shah1"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A dictatorship for the rich, or a blow against the Right?",
+  "right": "A constitutional dictatorship to save one chair"
+ },
+ "speakers": {
+  "left": "A. K. Gopalan of the CPI(M), against the Emergency, and Indrajit Gupta of the CPI, for it. Later: M. A. Baby of the CPI(M), 2025.",
+  "right": "Jagannathrao Joshi of the Jana Sangh and H. M. Patel of the Bharatiya Lok Dal in July 1975. Later: Arun Jaitley, 2018, and Narendra Modi, 2024."
+ },
+ "agree": [
+  {
+   "t": "She alone decided. The Shah Commission says so, and so do M. A. Baby of the CPI(M) and Arun Jaitley of the BJP.",
+   "s": [
+    "p-shah1",
+    "l-baby-emer25",
+    "r-jaitley1"
+   ]
+  },
+  {
+   "t": "Existing laws were enough. The home minister said it that night, and even {indrajit-gupta|Indrajit Gupta}, who was for the Emergency, granted that all the measures “could have been carried out” without a new one.",
+   "s": [
+    "p-shah1",
+    "p-ls-1975-07-21"
+   ]
+  },
+  {
+   "t": "The newspapers did not tell the people what was said against it. {a-k-gopalan|A. K. Gopalan}, {jagannathrao-joshi|Jagannathrao Joshi} and {h-m-patel|H. M. Patel} all complained of it in Parliament.",
+   "s": [
+    "p-ls-1975-07-21",
+    "p-ls-1975-07-22"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was India in danger?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1975"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1975"
+     }
+    ],
+    "t": "The two communist parties gave opposite answers. No, said A. K. Gopalan. He named the RSS, the Anand Marg and the Naxalites. Had such groups “with no mass base” suddenly become a threat to the country? She had “developed cold feet after the verdict in Gujarat”. Yes, said Indrajit Gupta. America wanted to overthrow governments that it did not like, as in Chile. Behind the call to disobey “violent disturbances” were being prepared, and the RSS was to play the main role. “We do not want an American-backed government to sit in Delhi.”",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1975"
+     },
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1975"
+     }
+    ],
+    "t": "No, said the Right. If there was such a powerful conspiracy, asked H. M. Patel, why did ordinary people not react when it was struck down? “Nowhere was there any violence.” People were stunned “that in a situation which was normal, emergency was declared”. He asked for proof of the American hand and got none. Jagannathrao Joshi of the Jana Sangh offered a test. The government should name an impartial committee to look into all the charges against the RSS. “We are prepared for that.” Nobody took up the offer.",
+    "s": [
+     "p-ls-1975-07-21",
+     "p-ls-1975-07-22"
+    ]
+   }
+  },
+  {
+   "q": "Whom did it hit?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-gopalan",
+      "w": "1975"
+     },
+     {
+      "n": "M. A. Baby",
+      "w": "2025"
+     }
+    ],
+    "t": "The working people, said A. K. Gopalan. “In whose interest is this dictatorship imposed?” Not theirs, for strikes were now forbidden, while factories went on locking out their workers. It served “the chambers of commerce who went to the Prime Minister and supported her”. More than 3,000 of his party had been arrested in three weeks, and some were beaten and stripped. M. A. Baby, who was a student then and went to jail himself, sees one form of rule by the same class replaced by another.",
+    "s": [
+     "p-ls-1975-07-21",
+     "l-baby-emer25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1975"
+     },
+     {
+      "n": "Pankaj Jagannath Jayswal",
+      "w": "2025"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Every opponent, and the Sangh most of all, says the Right. “Our party is the only target now”, said Jagannathrao Joshi. Organiser counts that of 30,000 people held without trial more than 25,000 belonged to the Sangh. The CPI(M) lost little, wrote Arun Jaitley, who spent 19 months in jail as a student leader: “Only two of its MPs were arrested.” Fear was the aim, says this side. Democracy was turned into “a constitutional dictatorship”, and the Constitution itself was the tool.",
+    "s": [
+     "p-ls-1975-07-21",
+     "r-org-resist25",
+     "r-jaitley3",
+     "r-jaitley1"
+    ]
+   }
+  },
+  {
+   "q": "Did the opposition bring it on itself?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1975"
+     },
+     {
+      "p": "a-k-gopalan",
+      "w": "1975"
+     }
+    ],
+    "t": "Partly, said Indrajit Gupta. “If you want to play the game of parliamentary democracy, you have to abide by rules also.” Whoever calls on soldiers and policemen to disobey plays with fire. But he blamed the Congress as well. The Right had grown because the ruling party did not keep its promises of land and work. A. K. Gopalan would not hear of it. Strikes and marches are “legitimate weapons in the hands of the people”. His party differed with Jayaprakash Narayan, and still it defended his right to protest.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jagannathrao-joshi",
+      "w": "1975"
+     },
+     {
+      "p": "h-m-patel",
+      "w": "1975"
+     }
+    ],
+    "t": "No, said the Right. Which law had been broken? “What unlawful work have we done? Tell us, and we are ready to accept it”, said Jagannathrao Joshi in Hindi. Whoever has proof should go to a court and not only talk. His party had praised her in 1971 for Bangladesh and in 1974 for the bomb. It wanted a strong leader. But a strong leader does not lock up his opponents. H. M. Patel thought sit-ins on one side and rallies on the other undignified. To stop them, the laws of the land were quite enough.",
+    "s": [
+     "p-ls-1975-07-21",
+     "p-ls-1975-07-22"
+    ]
+   }
+  },
+  {
+   "q": "Could it happen again?",
+   "left": {
+    "by": [
+     {
+      "n": "M. A. Baby",
+      "w": "2025"
+     }
+    ],
+    "t": "It is happening, says the CPI(M). M. A. Baby speaks of an “undeclared emergency” under Narendra Modi. For him 1975 was no accident of one bad evening, but a sign of where rule by the few can lead. The lesson of those years is that “the people are supreme”. They will not bear a government that tramples over them, however mighty it may be. He draws comfort from 1977. No court ended the Emergency. “It was the ordinary people of India, especially the poor and rural sections of our population”, he writes. Whoever wants to protect freedom must fight beside them.",
+    "s": [
+     "l-baby-emer25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "Hardly, thought Arun Jaitley. The change of 1978 closed the door through which she had come. But he added a warning. When the love of freedom dies in people’s hearts, “no Constitution can save it and no judge can protect it”. For Narendra Modi the answer is to remember. Since 2024 the government marks 25 June as the day on which the Constitution was murdered. It should remind the country “of what happens when the Constitution of India was trampled over”, he wrote, and honour everyone who suffered.",
+    "s": [
+     "r-jaitley3",
+     "r-modi-hatya24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "a-k-gopalan",
+    "who": "A. K. Gopalan",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "21 July 1975",
+    "text": "We cannot betray the interests of the people and give our assent to the obliteration of all vestiges of democracy in India.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   },
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, in the Lok Sabha",
+    "when": "21 July 1975",
+    "text": "We do not want an American-backed government to sit in Delhi.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "jagannathrao-joshi",
+    "who": "Jagannathrao Joshi",
+    "role": "Jana Sangh, in the Lok Sabha",
+    "when": "21 July 1975",
+    "text": "I know that nothing is going to the press. I know it. Still, I should express myself.",
+    "s": [
+     "p-ls-1975-07-21"
+    ]
+   },
+   {
+    "p": "h-m-patel",
+    "who": "H. M. Patel",
+    "role": "Bharatiya Lok Dal, in the Lok Sabha",
+    "when": "22 July 1975",
+    "text": "People were stunned at the fact that in a situation which was normal, emergency was declared.",
+    "s": [
+     "p-ls-1975-07-22"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI supported the Emergency. How does the Left explain that today?",
+    "a": "With difficulty. {indrajit-gupta|Indrajit Gupta} believed that America stood behind the crowds, and Chile was only two years old. In July 1975 he called the steps “fully justified”. By 1976 his party was uneasy, for the government jailed opponents and forgot the poor. In 1977 the voters punished it. The CPI(M) had been on the other side from the first day, and {a-k-gopalan|A. K. Gopalan} called the CPI “wretched traitors to the working class”. The two never became one party again.",
+    "s": [
+     "p-ls-1975-07-21",
+     "k-cpi-stumble16"
+    ]
+   },
+   {
+    "q": "The CPI(M) had ruled Bengal with strikes and sieges. Did it love democracy only when it lost?",
+    "a": "{indira-gandhi|Indira Gandhi} asked exactly this. Could people walk in the streets after dark when the Marxists governed Calcutta? “The Marxist Party’s adherence to democracy is very new.” Samar Mukherjee called back that thousands of his comrades had been jailed and murdered under her party, and that the last election there had been stolen. Both had a point. {#4-west-bengal-1967|The years from 1967 in Bengal} had taught nobody there to be gentle.",
+    "s": [
+     "p-ls-1975-07-22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The RSS had been banned before. Was it unfair to be careful with it?",
+    "a": "{indira-gandhi|Indira Gandhi} said that the movement had handed its work to the RSS, which stirred up hatred between communities. {jagannathrao-joshi|Jagannathrao Joshi} answered with the report of the Kapur Commission: the RSS “as such” was not responsible for the murder of Gandhi. She had meant more than that one murder, and many riots of these years are still disputed. But a careful state asks who has done what. This one banned them all at once, and it locked up thousands without telling them why.",
+    "s": [
+     "p-ls-1975-07-22",
+     "p-ls-1975-07-21"
+    ]
+   },
+   {
+    "q": "Your side loves a strong leader too. What is the difference?",
+    "a": "Jagannathrao Joshi had said it openly: “We want a strong India, we want a strong Centre.” He drew the line at locking up opponents. Critics like M. A. Baby say that this line has become thin under {narendra-modi|Narendra Modi}. His supporters answer that courts, newspapers and elections work today. But one voice from this side’s own house was less sure. In June 2015 {l-k-advani|L. K. Advani}, who had spent 19 months in jail, was asked whether it could come back. “I don’t have the confidence that it cannot happen again”, he said.",
+    "s": [
+     "p-ls-1975-07-21",
+     "l-baby-emer25",
+     "k-advani-emer15"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, 22 July 1975",
+   "t": "“It was undertaken not to destroy the Constitution but to preserve the Constitution.” And to those who called her a dictator: “You have been calling me dictator all these four years. So what is the change?”",
+   "s": [
+    "p-ls-1975-07-22"
+   ]
+  },
+  {
+   "who": "P. G. Mavalankar, member without a party for Ahmedabad, 22 July 1975",
+   "t": "“A constitutional Government means a limited Government.” If nobody may question a ruler’s satisfaction any more, that is “the end of democracy not only in letter but in spirit as well”.",
+   "s": [
+    "p-ls-1975-07-22"
+   ]
+  },
+  {
+   "who": "Jayaprakash Narayan, prison diary, 21 July 1975",
+   "t": "“My world lies in a shambles all around me. I am afraid I shall not see it put together in my lifetime.”",
+   "s": [
+    "k-jpdiary-dh"
+   ]
+  },
+  {
+   "who": "Siddhartha Shankar Ray, before the Shah Commission",
+   "t": "He had found the article, he said, but he had not known of the arrests without rules or of the power cuts. She stopped the plan to lock the High Courts when he told her of it.",
+   "s": [
+    "p-shah1"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Jayaprakash Narayan call for mutiny?",
+   "t": "He asked policemen and soldiers not to obey orders that are against the law and their conscience. His friends call that every man’s duty. She called it a plan to make the army revolt. Nobody has found a unit that refused an order.",
+   "s": [
+    "k-quint-ramlila17",
+    "w-jp",
+    "p-ls-1975-07-22"
+   ]
+  },
+  {
+   "q": "Who had the idea?",
+   "t": "Indira Gandhi spoke of a “shock treatment” before 12 June. Siddhartha Shankar Ray found the article of the law. Lists of names were ready in several states by noon. How large the part of her son {sanjay-gandhi|Sanjay} was, the commission could not settle.",
+   "s": [
+    "p-shah1"
+   ]
+  },
+  {
+   "q": "How many were arrested?",
+   "t": "The commission counted 1,10,806 under two laws, and some of them were ordinary criminals. Amnesty International estimated 1,40,000.",
+   "s": [
+    "w-emergency"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "siddhartha-shankar-ray",
+  "jayaprakash-narayan",
+  "morarji-desai",
+  "a-k-gopalan",
+  "indrajit-gupta",
+  "jagannathrao-joshi",
+  "h-m-patel",
+  "arun-jaitley",
+  "atal-bihari-vajpayee",
+  "l-k-advani",
+  "sanjay-gandhi",
+  "narendra-modi"
+ ]
+}
