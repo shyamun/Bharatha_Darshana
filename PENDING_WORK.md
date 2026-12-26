@@ -32,7 +32,9 @@ Chapter 7 (1984–1989) is written: thirteen events at the Centre and thirteen s
 
 Chapter 8 (1989–1998) is written: fifteen events at the Centre and twelve stories from the states (Jammu and Kashmir, Chhattisgarh, Maharashtra, Gujarat, West Bengal, Karnataka, Tamil Nadu, Uttarakhand, Uttar Pradesh, Punjab, Rajasthan, Bihar). Version 0.12. It ends on 19 March 1998, when Atal Bihari Vajpayee was sworn in.
 
-Every one of these 199 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. All 36 states and union territories have facts for each of the eight chapters.
+Chapter 9 (1998–2004) is written: sixteen events at the Centre and thirteen stories from the states (Delhi, Odisha, Bihar, West Bengal, Telangana, Manipur, Maharashtra, Tamil Nadu, Gujarat, Jammu and Kashmir, Haryana, Kerala, Uttar Pradesh). Version 0.13. It ends on 22 May 2004, when Manmohan Singh was sworn in.
+
+Every one of these 228 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the nine chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -51,14 +53,24 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 | | Years | Working title |
 |---|---|---|
-| 9 | 1998–2004 | The Vajpayee years |
 | 10 | 2004–2014 | The UPA decade |
 | 11 | 2014–2019 | Modi's first term |
 | 12 | 2019–2026 | Modi's second and third terms |
 
-Chapter 9 begins with the vote of confidence of 28 March 1998 and the bombs of Pokhran. The election of 1998 and the oath of 19 March are told in Chapter 8.
+Chapter 10 begins with the government of Manmohan Singh, sworn in on 22 May 2004. The election of 2004 and Sonia Gandhi’s no are told in Chapter 9.
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+
+### Chapter 9
+
+All planned stories are written.
+
+Also open:
+
+- One of the 29 stories has no newspaper report of the time yet: Malom (November 2000). For Dulina the oldest report found is from six days after the killing.
+- Not found: words of the BJP in Kerala from 2003 on Muthanga, a statement of the Assam Rifles on Malom, a result of the inquiry into the shots of Basheerbagh, a trial about the death of Jogi at Muthanga, a judgment of the Supreme Court on Senari. The pages say so where it matters.
+- More stories from the states and the Centre, if the owner wants them: the earthquake in Kutch (2001), the talks with the Nagas (1997 to 2004), the war of armed groups in Tripura and Assam, the kidnapping of the actor Rajkumar (2000), Maikanch and the mines of Kashipur (2000), Marad (2003), Best Bakery and the Gujarat cases, the talks with the Hurriyat (2004), the highways and Satyendra Dubey (2003).
+- Pictures for people who have none.
 
 ### Chapter 8
 
@@ -131,7 +143,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 192 of the 265 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 204 of the 277 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

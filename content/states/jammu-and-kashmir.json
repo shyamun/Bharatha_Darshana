@@ -248,6 +248,30 @@
      "w-e96"
     ]
    }
+  ],
+  "9": [
+   {
+    "d": "May to July 1999",
+    "t": "Soldiers from Pakistan have crept over the line at Kargil. India takes the heights back.",
+    "s": [
+     "w-kargilwar"
+    ]
+   },
+   {
+    "d": "2 November 2002",
+    "t": "Mufti Mohammad Sayeed becomes chief minister. The National Conference has fallen to 28 of 87 seats.",
+    "s": [
+     "w-e02",
+     "w-mufti"
+    ]
+   },
+   {
+    "d": "Night of 25 to 26 November 2003",
+    "t": "The guns fall silent along the whole line between India and Pakistan, on the glacier of Siachen too. It is the first formal ceasefire since the revolt began in 1989.",
+    "s": [
+     "k-aj-ceasefire03"
+    ]
+   }
   ]
  },
  "people": [
@@ -259,6 +283,7 @@
   "prem-nath-dogra",
   "karan-singh",
   "farooq-abdullah",
-  "jagmohan"
+  "jagmohan",
+  "mufti-mohammad-sayeed"
  ]
 }

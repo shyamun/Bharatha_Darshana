@@ -1,5 +1,32 @@
 # Changes
 
+## 0.13: Chapter 9 (26 December 2026)
+
+**Chapter 9, The Vajpayee years, 1998–2004**
+- The chapter page: the story of the six years, six numbers, the headlines of the time, both sides in short, and a table of who stood where on the bombs of Pokhran, on the sale of Balco and on the law against terror.
+- **1998: The desert shakes.** The bombs of Pokhran and the answer of Pakistan.
+- **1999: 269 to 270.** How the government fell by one vote and came back.
+- **1999: The peaks above the road.** The bus to Lahore and the war in the mountains.
+- **1999: A week in Kandahar.** The plane from Kathmandu and the three prisoners.
+- **2000: Has it failed us, or we it?.** The commission that looked over the Constitution.
+- **2000: Three new names on the map.** Chhattisgarh, Uttaranchal and Jharkhand.
+- **2001: The aluminium of Korba.** The sale of the aluminium company in Korba and the strike.
+- **2001: A hidden camera.** The film with the head of the BJP, and George Fernandes.
+- **2001: Full barns, empty pots.** Full stores, deaths in Kashipur, and the warm meal in the schools.
+- **2001: What did you learn in school today?.** The quarrel about the history books.
+- **2001: Thirty minutes in December.** The attack on Parliament, the army at the border, and Afzal Guru.
+- **2002: 425 against 296.** The law against terror.
+- **2002: What have you done before?.** The form that every candidate has to fill in.
+- **2002: The rocket man and the captain.** The election of the President.
+- **2003: Seventeen thousand soldiers.** The soldiers whom America wanted.
+- **2004: Shining, says the poster.** The election of 2004 and Sonia Gandhi’s no.
+- **Thirteen stories from the states**, with three or four questions each: Delhi (the price of onions), Odisha (the murder of Graham Staines and his sons), Bihar (three villages in Jehanabad), West Bengal (Nanoor and the end of Jyoti Basu’s rule), Telangana (the shots of Basheerbagh), Manipur (Malom and Irom Sharmila), Maharashtra (Enron at Dabhol), Tamil Nadu (the arrest of M. Karunanidhi), Gujarat (the killings of 2002), Jammu and Kashmir (the election of 2002), Haryana (the five men of Dulina), Kerala (Muthanga) and Uttar Pradesh (the dig in Ayodhya).
+- 56 newspaper reports.
+- 12 new people.
+- Facts from March 1998 to May 2004 for all 36 states and union territories, 88 in all, each with a date and a source.
+- After the writing every story and every fact was read once more against its sources, and then every story a second time. The first reading changed 28 of the 29 stories, the second 20. Sentences without a good source are gone, and where a court has decided a case, the page tells the last outcome that was found.
+- The chapter runs from the vote of confidence of 28 March 1998 to 22 May 2004, when Manmohan Singh was sworn in. What his government did belongs to Chapter 10.
+
 ## 0.12: Chapter 8 (26 December 2026)
 
 **Chapter 8, Mandal, Mandir, Market, 1989–1998**
