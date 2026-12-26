@@ -26,7 +26,9 @@ Chapter 4 (1964–1975) is written: sixteen events at the Centre and fifteen sto
 
 Chapter 5 (1975–1977) is written: eleven events at the Centre and eleven stories from the states (Punjab, Nagaland, Telangana, Maharashtra, Tamil Nadu, Kerala, Gujarat, Delhi, Karnataka, Uttar Pradesh, Haryana). Version 0.9.
 
-Every one of these 119 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), and inside all stories from the Centre in Chapters 4 and 5. The stories from the states in these two chapters mostly have none yet. All 36 states and union territories have facts for each of the five chapters.
+Chapter 6 (1977–1984) is written: thirteen events at the Centre and fourteen stories from the states (Punjab, West Bengal twice, Bihar, Jharkhand, Kerala, Tripura, Uttar Pradesh, Gujarat, Tamil Nadu, Maharashtra, Assam, Jammu and Kashmir, Andhra Pradesh). Version 0.10. It ends in the first days of November 1984.
+
+Every one of these 146 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, and inside most of them in Chapter 6. The stories from the states in Chapters 4 to 6 often have none yet. All 36 states and union territories have facts for each of the six chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -45,7 +47,6 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 | | Years | Working title |
 |---|---|---|
-| 6 | 1977–1984 | Janata, Punjab and Blue Star |
 | 7 | 1984–1989 | The Rajiv years |
 | 8 | 1989–1998 | Mandal, Mandir, Market |
 | 9 | 1998–2004 | The Vajpayee years |
@@ -53,7 +54,21 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 | 11 | 2014–2019 | Modi's first term |
 | 12 | 2019–2026 | Modi's second and third terms |
 
+Chapter 7 begins with the gas of Bhopal and the election of December 1984. The murder of Indira Gandhi and the killing of Sikhs in November 1984 are told in Chapter 6.
+
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+
+### Chapter 6
+
+All planned stories are written.
+
+Also open:
+
+- 11 of the 27 stories have no newspaper report of the time yet: Vajpayee abroad, the forty-fourth amendment, the Mandal Commission, the birth of the BJP, Punjab 1978, the sharecroppers of West Bengal, Bihar 1978, Marichjhapi, Jamshedpur, Silent Valley and Gujarat 1981. The search of Papers Past in New Zealand asks a visitor to prove that he is human. A person can read it.
+- More stories from the states, if the owner wants them: the renaming of the university of Aurangabad (1978), the dam of Morbi (1979), Rajasthan and its plan for the poorest, the language movement of Karnataka (1982), Bhiwandi (1984), the glacier of Siachen (1984).
+- One empty cell in the table of the chapter page: the words of the Akali Dal on the loan of 1981.
+- Some statements of the Right in Tamil Nadu and of the Left in Gujarat rest on articles written much later. Reports of those months would be better.
+- Pictures for people who have none.
 
 ### Chapter 5
 
@@ -89,7 +104,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 135 of the 208 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 157 of the 230 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

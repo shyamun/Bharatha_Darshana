@@ -1,5 +1,29 @@
 # Changes
 
+## 0.10: Chapter 6 (26 December 2026)
+
+**Chapter 6, Janata, Punjab and Blue Star, 1977–1984**
+- The chapter page: the story of the seven years, six numbers, the headlines of the time, both sides in short, and a table of who stood where on the government of Morarji Desai, on the loan of the Monetary Fund and on the army in the Golden Temple.
+- **1977: The prisoners take over.** The first government without the Congress, and the dead of Belchi.
+- **1977: Sixty percent and a secret.** George Fernandes and Coca-Cola.
+- **1977: A man of the Jana Sangh in Islamabad.** Atal Bihari Vajpayee as foreign minister.
+- **1978: The woman on the elephant.** How Indira Gandhi came back, and how the Lok Sabha sent her to jail.
+- **1978: Two words instead of two others.** The forty-fourth amendment.
+- **1978: Eleven questions about a caste.** The Mandal Commission.
+- **1979: Twenty-three days, and no Parliament.** The end of the Janata government.
+- **1980: A government that works.** The election, the nine dismissed states and the National Security Act.
+- **1980: A lotus on a cricket ground.** The birth of the BJP.
+- **1981: The largest loan in the world.** India and the International Monetary Fund.
+- **1984: Tanks before the holiest house.** Operation Blue Star.
+- **1984: The wicket gate.** The murder of Indira Gandhi.
+- **1984: Three days without police.** The killing of Sikhs in November 1984.
+- **Fourteen stories from the states**, with three questions each: Punjab (Amritsar 1978), West Bengal (the names of the sharecroppers, and the island of Marichjhapi), Bihar (Karpoori Thakur), Jharkhand (Jamshedpur), Kerala (Silent Valley), Tripura (Mandai), Uttar Pradesh (Moradabad), Gujarat (the quarrel over reserved seats), Tamil Nadu (Meenakshipuram), Maharashtra (the strike of the mills), Assam (Nellie), Jammu and Kashmir (Farooq Abdullah) and Andhra Pradesh (N. T. Rama Rao).
+- 27 newspaper reports. The Christian Science Monitor of Boston is new. Its reporters wrote from Assam, Punjab and Delhi, and its archive is free to read.
+- 22 new people.
+- Facts from 1977 to 1984 for all 36 states and union territories, 104 in all, each with a date and a source.
+- No page names a person who was hurt in a riot or a massacre, and pages that tell of killings say so before they begin.
+- The chapter ends in the first days of November 1984. The gas of Bhopal and the election of December 1984 belong to Chapter 7.
+
 ## 0.9: Chapter 5 (26 December 2026)
 
 **Chapter 5, The Emergency, 1975–1977**
