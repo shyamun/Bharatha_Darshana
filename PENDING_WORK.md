@@ -30,7 +30,9 @@ Chapter 6 (1977–1984) is written: thirteen events at the Centre and fourteen s
 
 Chapter 7 (1984–1989) is written: thirteen events at the Centre and thirteen stories from the states (Gujarat, Odisha, Andhra Pradesh, Assam, West Bengal, Mizoram, Goa, Jammu and Kashmir, Uttar Pradesh, Rajasthan, Tamil Nadu, Karnataka, Bihar). Version 0.11. It ends on 2 December 1989, when V. P. Singh was sworn in.
 
-Every one of these 172 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, and inside most of them in Chapters 6 and 7. The stories from the states in Chapters 4 to 7 often have none yet. All 36 states and union territories have facts for each of the seven chapters.
+Chapter 8 (1989–1998) is written: fifteen events at the Centre and twelve stories from the states (Jammu and Kashmir, Chhattisgarh, Maharashtra, Gujarat, West Bengal, Karnataka, Tamil Nadu, Uttarakhand, Uttar Pradesh, Punjab, Rajasthan, Bihar). Version 0.12. It ends on 19 March 1998, when Atal Bihari Vajpayee was sworn in.
+
+Every one of these 199 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. All 36 states and union territories have facts for each of the eight chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -49,15 +51,26 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 | | Years | Working title |
 |---|---|---|
-| 8 | 1989–1998 | Mandal, Mandir, Market |
 | 9 | 1998–2004 | The Vajpayee years |
 | 10 | 2004–2014 | The UPA decade |
 | 11 | 2014–2019 | Modi's first term |
 | 12 | 2019–2026 | Modi's second and third terms |
 
-Chapter 8 begins with the government of V. P. Singh in December 1989: the Mandal report, the march to Ayodhya and the flight of the Hindus from the valley of Kashmir. The first stone at Ayodhya in November 1989 is told in Chapter 7.
+Chapter 9 begins with the vote of confidence of 28 March 1998 and the bombs of Pokhran. The election of 1998 and the oath of 19 March are told in Chapter 8.
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+
+### Chapter 8
+
+All planned stories are written.
+
+Also open:
+
+- 15 of the 27 stories in this chapter have no newspaper report of the time yet: the law on places of worship, the judgment on Mandal, the village councils, the vote of 1993, the treaty on world trade, the bill for women, Niyogi, the Narmada, Calcutta 1993, Hubli, the 69 per cent, Uttarakhand, Mayawati, Beawar and Lalu Prasad.
+- Words of the BJP from those very days were not found on the shots in Calcutta in 1993 and on the murder of Shankar Guha Niyogi in 1991. Words of the Left were not found on the night of Rampur Tiraha in 1994 and on Rabri Devi in 1997. The pages say so.
+- Two empty cells in the table of the chapter page: the Congress on the jobs for the backward castes in 1990, and the Janata Dal on the opening of the market in 1991.
+- More stories from the states and the Centre, if the owner wants them: the earthquake of Latur (1993), the war between Nagas and Kukis in Manipur (1992 to 1998), the plague in Surat (1994), N. T. Rama Rao and his son-in-law (1995), the people’s plan in Kerala (1996), Bhanwari Devi and the rules against harassment at work (1992 to 1997), Laxmanpur Bathe (1997).
+- Pictures for people who have none.
 
 ### Chapter 7
 
@@ -118,7 +131,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 168 of the 241 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 192 of the 265 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

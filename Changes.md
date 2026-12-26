@@ -1,5 +1,31 @@
 # Changes
 
+## 0.12: Chapter 8 (26 December 2026)
+
+**Chapter 8, Mandal, Mandir, Market, 1989–1998**
+- The chapter page: the story of the eight years, six numbers, the headlines of the time, both sides in short, and a table of who stood where on the jobs for the backward castes, on the opening of the market and on the treaty on world trade.
+- **1990: Twenty-seven per cent.** The 27 per cent for the backward castes.
+- **1990: A chariot with a motor.** Advani’s journey to Ayodhya, and the fall of V. P. Singh.
+- **1991: Between two days of voting.** The murder of Rajiv Gandhi in the middle of an election.
+- **1991: Forty-seven tonnes of gold.** The gold of the Reserve Bank and the opening of the economy.
+- **1991: As it was on 15 August 1947.** The law on places of worship.
+- **1992: Fifty per cent, and not one more.** The judgment on Mandal.
+- **1992: The sixth of December.** The fall of the mosque.
+- **1993: A third of the chairs.** The village councils and the seats for women.
+- **1993: Fourteen votes.** The vote of confidence for Rao and the money.
+- **1994: A treaty without a vote.** The treaty on world trade.
+- **1995: A way of life.** The judgment on the word Hindutva.
+- **1996: The diary with the initials.** The case that failed in court.
+- **1996: Thirteen days.** Vajpayee’s first government, and Jyoti Basu, who was not allowed to be Prime Minister.
+- **1996: Every third seat.** The bill for women in Parliament.
+- **1998: The door opens.** From the fall of Deve Gowda to Vajpayee’s oath.
+- **Twelve stories from the states**, with three or four questions each: Jammu and Kashmir (the flight of the Hindus), Chhattisgarh (Shankar Guha Niyogi), Maharashtra (the riots and the bombs of Bombay), Gujarat (the dam on the Narmada), West Bengal (the shots of 21 July 1993), Karnataka (Hubli), Tamil Nadu (the 69 per cent), Uttarakhand (Rampur Tiraha), Uttar Pradesh (Mayawati), Punjab (the end of the terror and Jaswant Singh Khalra), Rajasthan (Beawar and the right to know) and Bihar (Lalu Prasad and Rabri Devi).
+- 12 newspaper reports.
+- 24 new people.
+- Facts from 1990 to March 1998 for all 36 states and union territories, 111 in all, each with a date and a source.
+- After the writing every story was read once more against its sources. Sentences without a good source are gone, and where a court has decided a case, the page tells the last outcome that was found.
+- The chapter runs from December 1989 to 19 March 1998, when Atal Bihari Vajpayee was sworn in for the second time. What his government did belongs to Chapter 9.
+
 ## 0.11: Chapter 7 (26 December 2026)
 
 **Chapter 7, The Rajiv years, 1984–1989**
