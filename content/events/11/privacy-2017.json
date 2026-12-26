@@ -1,0 +1,404 @@
+{
+ "id": "privacy-2017",
+ "chapter": 11,
+ "n": 6,
+ "when": "3 March 2016 to 26 September 2018",
+ "start": "2016-03-03",
+ "place": "New Delhi and Jharkhand",
+ "touches": [
+  "delhi",
+  "jharkhand"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Simdega",
+   "lon": 84.5,
+   "lat": 22.62
+  }
+ ],
+ "title": "Twelve digits",
+ "oneLine": "Everybody in India gets a number, tied to his fingers and eyes. Then the judges have to say whether a citizen may have secrets from the state.",
+ "care": "This page speaks of deaths from hunger.",
+ "story": [
+  {
+   "h": "The number",
+   "d": "2009 to 2016",
+   "p": [
+    {
+     "t": "Many poor people in India have no paper that proves who they are. In 2009 the Congress government begins to give everybody a number, called Aadhaar: twelve digits, ten fingerprints, two eyes. In April 2014 {narendra-modi|Narendra Modi} still calls it a “political gimmick”. In office he makes the number his own. In March 2016 a law on it goes through Parliament as a money bill, and so the upper house cannot stop it.",
+     "s": [
+      "w-aadhaar",
+      "r-jaitley-aadhaar19",
+      "k-bs-gimmick17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A number for everything",
+   "d": "2016 to 2017",
+   "p": [
+    {
+     "t": "Soon one needs it for rice at the ration shop, for the gas bottle, the bank account, the telephone, the school. In villages the machine often does not know worn-out fingers, or there is no net. In 2017 the numbers of about 130 million people stand open on pages of the state itself. In Jharkhand cards are struck off because they are not tied to a number, and the opposition reports that people have starved.",
+     "s": [
+      "w-aadhaar",
+      "l-cpim-hunger18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine judges",
+   "d": "24 August 2017",
+   "p": [
+    {
+     "t": "Is there a right to privacy at all? The Constitution does not name it. On 24 August 2017 nine judges of the Supreme Court answer with one voice. It is a part of life and freedom, and every citizen has it.",
+     "s": [
+      "n-aj-2017-08-24",
+      "l-cpim-privacy17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four to one",
+   "d": "26 September 2018",
+   "p": [
+    {
+     "t": "A year later comes the judgment about the number itself. Four of five judges let it stand: for aid from the state and for taxes one may ask for it. Banks, telephone firms and schools may not. Justice D. Y. Chandrachud alone would have thrown out the whole. The law should never have been passed as a money bill, he writes, and the project “has led to exclusion”.",
+     "s": [
+      "n-aj-2018-09-26",
+      "w-aadhaar",
+      "k-scr-majority18"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2017-08-24"
+   ],
+   "h": "India’s top court rules privacy is a fundamental right",
+   "t": [
+    "Any fundamental right is subject to reasonable restrictions by law."
+   ],
+   "note": {
+    "t": "The speaker is the lawyer Prashant Bhushan.",
+    "s": [
+     "n-aj-2017-08-24"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2018-09-26"
+   ],
+   "h": "India’s top court upholds constitution validity of Aadhaar card",
+   "t": [
+    "It’s disappointing that Aadhaar has not been held unconstitutional",
+    "The people at large know what the government of the day is trying"
+   ],
+   "note": {
+    "t": "The first speaker is Nikhil Pahwa of the Internet Freedom Foundation, the second Shaina NC of the BJP.",
+    "s": [
+     "n-aj-2018-09-26"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "28 January 2009",
+    "t": "The office for the number is founded.",
+    "s": [
+     "w-aadhaar"
+    ]
+   },
+   {
+    "d": "3 March 2016",
+    "t": "The law is brought in as a money bill.",
+    "s": [
+     "w-aadhaar"
+    ]
+   },
+   {
+    "d": "24 August 2017",
+    "t": "Nine judges declare privacy a basic right.",
+    "s": [
+     "n-aj-2017-08-24"
+    ]
+   },
+   {
+    "d": "26 September 2018",
+    "t": "The Supreme Court upholds Aadhaar within limits.",
+    "s": [
+     "n-aj-2018-09-26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Numbers given out",
+    "v": "1,220 million",
+    "note": "By January 2019, according to the minister",
+    "s": [
+     "k-scr-aadhaar19"
+    ]
+   },
+   {
+    "k": "Numbers open on pages of the state",
+    "v": "About 130 million",
+    "note": "2017",
+    "s": [
+     "w-aadhaar"
+    ]
+   },
+   {
+    "k": "Saved, according to the government",
+    "v": "90,000 crore rupees",
+    "note": "By March 2018; experts have doubted it",
+    "s": [
+     "k-scr-aadhaar19"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A leash for the poor, an eye for the state",
+  "right": "A key to one’s own rights"
+ },
+ "speakers": {
+  "left": "The CPI(M), 2017 and 2018, R. Ramakumar in People’s Democracy, March 2016, and Jharna Das in Parliament.",
+  "right": "Arun Jaitley of the BJP, in the upper house in March 2016 and in his articles of January 2019."
+ },
+ "agree": [
+  {
+   "t": "Privacy is a basic right.",
+   "s": [
+    "l-cpim-privacy17",
+    "r-jaitley-aadhaar19"
+   ]
+  },
+  {
+   "t": "Aid must reach those for whom it is meant.",
+   "s": [
+    "l-cpim-hunger18",
+    "k-scr-aadhaar19"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What is the number for?",
+   "left": {
+    "by": [
+     {
+      "n": "R. Ramakumar, People’s Democracy",
+      "w": "2016"
+     }
+    ],
+    "t": "It is meant to make the state small, said the Left. “Aadhaar, as claimed, is not a tool of empowerment”, wrote the economist R. Ramakumar. The state wanted to spend less, and so it moved “from universalism to targeting”: help no longer for all, but only for those who can prove that they are poor. Congress and BJP were alike in this, he found.",
+    "s": [
+     "l-pd-aadhaar16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2019"
+     }
+    ],
+    "t": "It gives the poor what is theirs, said the Right. “With the elimination of middlemen, the benefits go directly to the bank accounts”, wrote {arun-jaitley|Arun Jaitley}. Dead people and invented people had drawn rice and gas for years. “The monies saved through Aadhaar is money fruitfully employed for the poor elsewhere.”",
+    "s": [
+     "k-scr-aadhaar19"
+    ]
+   }
+  },
+  {
+   "q": "Do people go hungry because of it?",
+   "left": {
+    "by": [
+     {
+      "n": "Jharna Das, CPI(M)",
+      "w": "2018"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2018"
+     }
+    ],
+    "t": "Yes, said the Left. In Jharkhand 1,130,000 names were struck off the lists for want of the number, Jharna Das told Parliament, and she spoke of five people who had died of hunger. The party demanded that it “should not be mandatory for any welfare scheme”. A machine must never stand between a person and food.",
+    "s": [
+     "l-cpim-hunger18",
+     "l-cpim-ccoct18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2019"
+     }
+    ],
+    "t": "The Right spoke of those whom it helps. More than 99 of a hundred adults had the number, wrote Jaitley, and aid worth 1.7 lakh crore rupees had been paid by it. The officials in Jharkhand said of the best-known case that it had been malaria and not hunger; the mother denied it. More care was needed, and not less order.",
+    "s": [
+     "k-scr-aadhaar19",
+     "r-jaitley-aadhaar19",
+     "k-scr-jhark17"
+    ]
+   }
+  },
+  {
+   "q": "Does the state know too much?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), political resolution",
+      "w": "2018"
+     },
+     {
+      "n": "R. Ramakumar, People’s Democracy",
+      "w": "2016"
+     }
+    ],
+    "t": "Far too much, said the Left. Aadhaar “has become a comprehensive system of surveillance”, said the party in 2018. A stolen password can be changed, a stolen fingerprint can’t. “Privacy is not something that people feel, except in its absence”, wrote Ramakumar, and the poor need it as much as anybody.",
+    "s": [
+     "l-cpim-res18",
+     "l-pd-aadhaar16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2019"
+     }
+    ],
+    "t": "It knows very little, said the Right: who somebody is, and not what he does. The majority of the judges found the data that are taken minimal, and the checks good enough. “The Supreme Court upheld the whole concept of unique identity”, wrote Jaitley. They had rejected the charge that it breaks into private life, he added, and built in safeguards against misuse.",
+    "s": [
+     "r-jaitley-aadhaar19",
+     "k-scr-majority18"
+    ]
+   }
+  },
+  {
+   "q": "Was the law made in the right way?",
+   "left": {
+    "by": [
+     {
+      "n": "R. Ramakumar, People’s Democracy",
+      "w": "2016"
+     }
+    ],
+    "t": "No, said the Left. “It has been fraudulently introduced as a money bill in the Lok Sabha”, wrote Ramakumar, because the government had no majority in the upper house. It also ran ahead of the judges, who had not yet decided about privacy. One of the five judges of 2018 said the same.",
+    "s": [
+     "l-pd-aadhaar16",
+     "k-scr-majority18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2019"
+     }
+    ],
+    "t": "Yes, said the Right. “The purpose of this bill is distribution of government money by subsidies and the rest is incidental”, Jaitley told the upper house in 2016. Four of five judges saw it that way. The Congress had begun with the number but been “a divided house”, wrote Jaitley. “Instead of taking credit for it, Congress lawyers challenged it in court.”",
+    "s": [
+     "r-jaitley-aadhaar19",
+     "k-scr-majority18",
+     "k-scr-moneybill16"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "R. Ramakumar",
+    "role": "Economist, in People’s Democracy",
+    "when": "20 March 2016",
+    "text": "privacy is not something that people feel, except in its absence",
+    "s": [
+     "l-pd-aadhaar16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister, BJP",
+    "when": "January 2019",
+    "text": "The monies saved through Aadhaar is money fruitfully employed for the poor elsewhere.",
+    "s": [
+     "r-jaitley-aadhaar19"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Would the Left rather go back to lists full of dead people?",
+    "a": "It wants rice for everybody who asks for it, without a test. Then nobody has a reason to cheat, it says. Machines that do not know a worn-out finger make mistakes too, it says, and those go at the cost of the poor.",
+    "s": [
+     "l-cpim-ccoct18",
+     "l-cpim-hunger18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP was against the number before 2014. What changed?",
+    "a": "Jaitley said that the old government had been half-hearted and had no law for it. Modi listened to Nandan Nilekani, who had built the system up, asked the others in the room and decided. He had made something useful out of an unfinished thing.",
+    "s": [
+     "r-jaitley-aadhaar19",
+     "w-aadhaar"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Shyam Divan, lawyer of the opponents",
+   "t": "“My fingerprints and iris are my own. As far as I am concerned, the state cannot take away my body.”",
+   "s": [
+    "n-aj-2018-09-26"
+   ]
+  },
+  {
+   "who": "Congress, 2016 to 2018",
+   "t": "It had invented the number, and said that it had meant it as an offer and not as a duty. Its members went to court against the law of 2016.",
+   "s": [
+    "r-jaitley-aadhaar19",
+    "w-aadhaar"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people were wrongly struck off?",
+   "t": "The government counts everybody who was struck off as a saving. Studies found that some were real people without the right paper. A full count does not exist.",
+   "s": [
+    "k-scr-aadhaar19",
+    "w-aadhaar"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "arun-jaitley"
+ ]
+}

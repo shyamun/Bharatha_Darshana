@@ -1,0 +1,393 @@
+{
+ "id": "dadri-2015",
+ "chapter": 11,
+ "n": 4,
+ "state": "uttar-pradesh",
+ "when": "28 September 2015 to today",
+ "start": "2015-09-28",
+ "place": "Bisahda near Dadri, Uttar Pradesh",
+ "touches": [
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Bisahda",
+   "lon": 77.61,
+   "lat": 28.55
+  }
+ ],
+ "title": "A voice from the temple",
+ "oneLine": "At night a loudspeaker says that a family has eaten beef. Within minutes a crowd stands at the door of Mohammad Akhlaq.",
+ "care": "This page tells of a killing by a crowd. The trial has not ended.",
+ "story": [
+  {
+   "h": "The night",
+   "d": "28 September 2015",
+   "p": [
+    {
+     "t": "Bisahda lies an hour from Delhi. Mohammad Akhlaq, 52 years old, lives there with his family among Hindus. On the night of 28 September 2015 somebody announces over the loudspeaker of the temple that the family has killed a calf and eaten it. A crowd breaks down the door. Akhlaq is beaten to death with bricks. His son Danish is so badly hurt that he lies in hospital for weeks. Another son serves in the air force.",
+     "s": [
+      "w-dadri",
+      "n-dawn-2015-09-30"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Whose meat?",
+   "d": "October 2015 to 2016",
+   "p": [
+    {
+     "t": "The police send the meat from the kitchen to be examined. A doctor for animals calls it mutton, a second report from Mathura calls it beef. In 2016 a court orders a case against the family too. In law it makes no difference to the murder what lay in the pot. In Uttar Pradesh the slaughter of cows is forbidden, not the eating of beef.",
+     "s": [
+      "w-dadri"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who says what",
+   "d": "October 2015",
+   "p": [
+    {
+     "t": "The state is governed by {akhilesh-yadav|Akhilesh Yadav}, India by {narendra-modi|Narendra Modi}. Mahesh Sharma, minister in Delhi and member for the place, calls the killing a misunderstanding. Writers {#11-awards-2015|give back their prizes}. Modi is silent for more than two weeks. Then he tells a newspaper that the event is “undesirable and unfortunate”, and that the Centre has nothing to do with it.",
+     "s": [
+      "n-dh-2015-09-30",
+      "k-bs-modidadri15",
+      "w-dadri",
+      "w-cowvig"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ten years later",
+   "d": "2021 to 2026",
+   "p": [
+    {
+     "t": "Nineteen men are accused of the murder; all are out on bail. After ten years the court is still hearing the evidence. In October 2025 the state, now governed by the BJP, asks the court to drop the case. On 23 December 2025 the judge refuses: the request is “irrelevant and baseless”. It is to be heard day by day from now on. In January 2026 another court refuses to move the trial, as the accused had wished. We have found no verdict since then.",
+     "s": [
+      "w-dadri",
+      "k-wire-dadri25",
+      "k-pt-dadri26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-dawn-2015-09-30"
+   ],
+   "h": "Indian man beaten to death, son injured over ‘beef eating rumours’",
+   "t": [
+    "after a local temple allegedly announced the family had been consuming beef."
+   ],
+   "note": {
+    "t": "The words are those of the report.",
+    "s": [
+     "n-dawn-2015-09-30"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2015-09-30"
+   ],
+   "h": "Dadri killing result of misunderstanding: Sharma",
+   "t": [
+    "Nobody should take law into his hand.",
+    "I do not think it was done in a planned way."
+   ],
+   "note": {
+    "t": "The speaker is Mahesh Sharma of the BJP.",
+    "s": [
+     "n-dh-2015-09-30"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "28 September 2015",
+    "t": "Mohammad Akhlaq is killed.",
+    "s": [
+     "w-dadri"
+    ]
+   },
+   {
+    "d": "July 2016",
+    "t": "A court orders a case against the family for slaughter.",
+    "s": [
+     "w-dadri"
+    ]
+   },
+   {
+    "d": "15 October 2025",
+    "t": "The state asks to drop the case against the accused.",
+    "s": [
+     "w-dadri"
+    ]
+   },
+   {
+    "d": "23 December 2025",
+    "t": "The court refuses.",
+    "s": [
+     "k-wire-dadri25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Accused",
+    "v": "19",
+    "note": "Fourteen still have to answer to the court",
+    "s": [
+     "w-dadri",
+     "k-wire-dadri25"
+    ]
+   },
+   {
+    "k": "Verdicts",
+    "v": "None",
+    "note": "Ten years after the killing",
+    "s": [
+     "k-wire-dadri25"
+    ]
+   },
+   {
+    "k": "Attacks in the name of the cow",
+    "v": "63",
+    "note": "2010 to June 2017, as counted in 2017; 28 people were killed",
+    "s": [
+     "w-cowvig"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Murder with an announcement",
+  "right": "A crime, and not a sign"
+ },
+ "speakers": {
+  "left": "Brinda Karat and People’s Democracy, October 2015.",
+  "right": "Mahesh Sharma of the BJP, September 2015, and two articles in Organiser, October 2015."
+ },
+ "agree": [
+  {
+   "t": "Nobody may take the law into his own hands.",
+   "s": [
+    "l-pd-dadri15",
+    "n-dh-2015-09-30"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why was Akhlaq killed?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2015"
+     }
+    ],
+    "t": "Because somebody had prepared it, said the Left. {brinda-karat|Brinda Karat} went to the village and spoke with the family. “The announcement was only the public declaration of the intent to kill”, she wrote. Small new groups had been stirring for a long time, and three months before three cattle traders had been killed not far away. The death was “a dreadful symbol of the wider plan”.",
+    "s": [
+     "l-pd-dadri15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mahesh Sharma, BJP",
+      "w": "2015"
+     },
+     {
+      "n": "Abhitosh Rathore in Organiser",
+      "w": "2015"
+     }
+    ],
+    "t": "Out of a rumour and out of rage, said the Right. “I do not think it was done in a planned way”, said the minister Mahesh Sharma. “Dadri is an unfortunate incident, no less, no more than any crime motivated by religious factors”, wrote Organiser. Such deeds had happened before Modi and under every party.",
+    "s": [
+     "n-dh-2015-09-30",
+     "r-org-dadri15"
+    ]
+   }
+  },
+  {
+   "q": "Is the RSS to blame?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2015"
+     },
+     {
+      "p": "brinda-karat",
+      "w": "2015"
+     }
+    ],
+    "t": "For the climate, said the Left. Whoever preaches for years that the cow is worth more than a man should not wonder when somebody acts on it. “This is a result of the RSS sponsored campaign which has been going on for years”, wrote the party’s paper. The accused included the son of a local BJP man.",
+    "s": [
+     "l-pd-cow15",
+     "w-dadri"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Manmohan Vaidya, RSS",
+      "w": "2015"
+     }
+    ],
+    "t": "No, said the RSS. “RSS never supported any incident of violence”, declared its spokesman Manmohan Vaidya, after an article in the weekly Panchjanya had quoted old scriptures on the punishment for killing a cow. That had been one writer’s opinion. The law must punish the guilty, whoever they are.",
+    "s": [
+     "n-bs-2015-10-18",
+     "n-dawn-2015-10-19"
+    ]
+   }
+  },
+  {
+   "q": "Should the killing of cows be forbidden everywhere?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2015"
+     }
+    ],
+    "t": "No, said the Left. “There can be no blanket ban at the national level on the slaughter of cows and other forms of cattle.” Farmers must be able to sell an old animal. Dealers, skinners and tanners live from it, Muslims and Dalits above all. Where a sale is forbidden, the old animals are driven out and starve.",
+    "s": [
+     "l-pd-cow15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Abhitosh Rathore in Organiser",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes, said the Right, but by law and not by fists. “Hindus’ belief that Cow is a sacred animal is a fact”, wrote Organiser, and one who lives among Hindus should respect it. The Constitution itself asks the states to protect cows. Whoever slaughters secretly at night knows what he is doing.",
+    "s": [
+     "r-org-dadri15"
+    ]
+   }
+  },
+  {
+   "q": "Has the state failed?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2015"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2018"
+     }
+    ],
+    "t": "Twice, said the Left. First under the Samajwadi Party: “The failure of the UP government to track and take action against organisations spreading hatred is glaring.” Then under the BJP, whose states “openly patronise and back cow vigilantes”, as the party wrote in 2018. That it later wished to drop the murder case fits in with that.",
+    "s": [
+     "l-pd-dadri15",
+     "l-cpim-res18",
+     "k-wire-dadri25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser, editorial",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes, said the Right, the state of {akhilesh-yadav|Akhilesh Yadav}. “Uttar Pradesh has been the centre of communal incidents for a while due to utter failure of governance.” Order is a matter for the state, and yet everybody pointed at Delhi. Those who gave back prizes over Dadri had kept quiet when Hindus were killed.",
+    "s": [
+     "r-org-dadried15"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "brinda-karat",
+    "who": "Brinda Karat",
+    "role": "CPI(M), after her visit to the family",
+    "when": "11 October 2015",
+    "text": "The announcement was only the public declaration of the intent to kill.",
+    "s": [
+     "l-pd-dadri15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Manmohan Vaidya",
+    "role": "Spokesman of the RSS",
+    "when": "18 October 2015",
+    "text": "RSS never supported any incident of violence.",
+    "s": [
+     "n-bs-2015-10-18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Would the Left also have come to the door if the dead man had been a Hindu?",
+    "a": "It is asked this often. In Dadri, it says, a man was killed for a rumour about his food, and his neighbours had been told from a temple to hate him for it. The state has to protect everybody in the same way.",
+    "s": [
+     "l-pd-dadri15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the law is to punish the guilty, why did a BJP government ask to drop the case?",
+    "a": "It gave the peace of the village as a reason. It also said that the witnesses contradicted each other, that no weapon had been found and that there had been no old enmity. The judge found that these were no grounds for ending a trial for murder.",
+    "s": [
+     "w-dadri",
+     "k-wire-dadri25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Akhilesh Yadav, chief minister then",
+   "t": "His government raised the money for the family from ten to twenty lakh rupees within three days. In 2015 he too was blamed because the police had come too late.",
+   "s": [
+    "w-dadri"
+   ]
+  },
+  {
+   "who": "Mohammad Sartaj, son of the dead man and an airman",
+   "t": "He took the family away from Dadri.",
+   "s": [
+    "w-dadri"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it beef?",
+   "t": "The two reports contradict each other, and the family has always said that it was goat. For the trial for murder the question has no weight.",
+   "s": [
+    "w-dadri"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "akhilesh-yadav",
+  "brinda-karat"
+ ]
+}

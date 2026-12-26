@@ -1,0 +1,405 @@
+{
+ "id": "delhi-2015",
+ "chapter": 11,
+ "n": 1,
+ "state": "delhi",
+ "when": "7 February 2015 to 4 July 2018",
+ "start": "2015-02-07",
+ "place": "Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.23,
+   "lat": 28.65
+  }
+ ],
+ "title": "Sixty-seven of seventy",
+ "oneLine": "Nine months after the great victory of Narendra Modi the capital votes. A party that is not even three years old takes nearly everything.",
+ "story": [
+  {
+   "h": "The man who ran away",
+   "d": "February 2014 to January 2015",
+   "p": [
+    {
+     "t": "{arvind-kejriwal|Arvind Kejriwal} has already been chief minister of Delhi once, for 49 days. Then he threw down the office because his law against corruption did not get through. Many laughed at him. For a year the capital has no government of its own. Kejriwal says that he is sorry. He promises electricity at half the price and water for nothing.",
+     "s": [
+      "w-delhi15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The policewoman",
+   "d": "January 2015",
+   "p": [
+    {
+     "t": "The BJP has won all seven Delhi seats in the spring of 2014. Now it takes a new face: Kiran Bedi, once a famous police officer, who marched with Kejriwal against corruption in 2011. She enters the party a few days before she is named as its candidate for chief minister. Old party workers grumble.",
+     "s": [
+      "w-delhi15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "10 February 2015",
+   "p": [
+    {
+     "t": "On 10 February the machines are opened. The Aam Aadmi Party has 67 of the 70 seats and 54 per cent of the votes. The BJP keeps about a third of the votes but gets only three seats. Bedi loses her own. The Congress, which governed Delhi until 2013, has none. “Such a big mandate is very scary”, says Kejriwal to his people. {narendra-modi|Narendra Modi} calls him up and wishes him well.",
+     "s": [
+      "w-delhi15",
+      "n-aj-2015-02-10",
+      "n-dawn-2015-02-10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is master in the capital?",
+   "d": "2015 to 2018",
+   "p": [
+    {
+     "t": "Delhi is only half a state. The police and the land belong to the Centre, and a lieutenant governor speaks for it. He and Kejriwal quarrel over every post. In June 2018 the chief minister sits down in the house of the governor and stays there for nine days. On 4 July 2018 the Supreme Court decides: except for police, order and land the governor must follow the elected government.",
+     "s": [
+      "l-pd-delhi15",
+      "n-dh-2018-07-04",
+      "w-kejriwal",
+      "k-quint-dharna18"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2015-02-10"
+   ],
+   "h": "Anti-corruption party wins Delhi poll in landslide",
+   "t": [
+    "Such a big mandate is very scary, and we should live up to people’s expectations."
+   ],
+   "note": {
+    "t": "The speaker is Arvind Kejriwal.",
+    "s": [
+     "n-aj-2015-02-10"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-dawn-2015-02-10"
+   ],
+   "h": "Narendra Modi concedes defeat in Delhi state election",
+   "t": [
+    "Assured him Centre’s complete support in the development of Delhi.",
+    "There is a local election where local factors dominated."
+   ],
+   "note": {
+    "t": "The first words are Narendra Modi’s, the second those of G. V. L. Narasimha Rao of the BJP.",
+    "s": [
+     "n-dawn-2015-02-10"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "14 February 2014",
+    "t": "Kejriwal resigns after 49 days.",
+    "s": [
+     "w-delhi15"
+    ]
+   },
+   {
+    "d": "7 February 2015",
+    "t": "Delhi votes.",
+    "s": [
+     "w-delhi15"
+    ]
+   },
+   {
+    "d": "10 February 2015",
+    "t": "The votes are counted.",
+    "s": [
+     "w-delhi15"
+    ]
+   },
+   {
+    "d": "14 February 2015",
+    "t": "Kejriwal takes the oath for the second time.",
+    "s": [
+     "w-delhi15"
+    ]
+   },
+   {
+    "d": "4 July 2018",
+    "t": "The Supreme Court limits the power of the lieutenant governor.",
+    "s": [
+     "n-dh-2018-07-04"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the Aam Aadmi Party",
+    "v": "67 of 70",
+    "note": "54.3 per cent of the votes",
+    "s": [
+     "w-delhi15"
+    ]
+   },
+   {
+    "k": "Seats of the BJP",
+    "v": "3",
+    "note": "About 32 per cent of the votes",
+    "s": [
+     "w-delhi15"
+    ]
+   },
+   {
+    "k": "Seats of the Congress",
+    "v": "0",
+    "note": "It had governed the city until 2013",
+    "s": [
+     "w-delhi15"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Modi can be beaten",
+  "right": "Promises that nobody can pay for"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), February 2015, Prakash Karat, January 2014, and People’s Democracy, June 2015.",
+  "right": "Organiser, and Shanmukh and Saswati Sarkar in Swarajya, February 2015."
+ },
+ "agree": [
+  {
+   "t": "The people of Delhi had made a clear choice, and nobody should scold them for it.",
+   "s": [
+    "l-cpim-aap15",
+    "r-swj-delhi15"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the result say about Modi?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2015"
+     },
+     {
+      "p": "prakash-karat",
+      "w": "2015"
+     }
+    ],
+    "t": "That he can be beaten, said the Left. It thanked the people of Delhi for “decisively rejecting the Bharatiya Janata Party”. {prakash-karat|Prakash Karat} called it a total rejection of the leadership of {narendra-modi|Narendra Modi}, who had spoken in the city himself again and again. After nine months the spell was broken.",
+    "s": [
+     "l-cpim-aap15",
+     "w-delhi15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "G. V. L. Narasimha Rao, BJP",
+      "w": "2015"
+     },
+     {
+      "n": "Organiser",
+      "w": "2015"
+     }
+    ],
+    "t": "Very little, said the Right. “There is a local election where local factors dominated”, said the party’s spokesman. The votes of the BJP had hardly become fewer: it “has retained its around 33% vote share”, reckoned Organiser. What had moved were the voters of the Congress, who now all stood behind one man.",
+    "s": [
+     "n-dawn-2015-02-10",
+     "r-org-delhi15"
+    ]
+   }
+  },
+  {
+   "q": "Why did Kejriwal win?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2015"
+     },
+     {
+      "n": "Usha, People’s Democracy",
+      "w": "2015"
+     }
+    ],
+    "t": "Because he spoke of what poor people pay for, said the Left: water, light, schools and hospitals. The new government should now make its policy “in favour of the aam aadmi”, the small man. That a party without big money could beat the richest one was a good sign for the whole country.",
+    "s": [
+     "l-cpim-aap15",
+     "l-pd-delhi15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shanmukh in Swarajya",
+      "w": "2015"
+     },
+     {
+      "n": "Organiser",
+      "w": "2015"
+     }
+    ],
+    "t": "Because the BJP had slept, said many on the Right. It had named its candidates late and set a stranger before its own people. Whoever now scolds the voters is like parents who “blame all the world except their own offspring” for a failed exam, wrote Swarajya. Nobody may scold people for not having chosen a certain party.",
+    "s": [
+     "r-org-delhi15",
+     "r-swj-delhi15"
+    ]
+   }
+  },
+  {
+   "q": "Are cheap light and free water good politics?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2014"
+     }
+    ],
+    "t": "Yes, said the Left, but not enough. A year before, Karat had already asked what the new party thinks of the rule of the big firms and of the hatred between religions. “It has so far been silent” on the first. Who wants to be a real alternative must say on whose side he stands.",
+    "s": [
+     "l-karat-aap14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2015"
+     }
+    ],
+    "t": "No, said the Right. “It is almost impossible to fulfill the promises”, wrote Organiser: the city has only 37,000 crore rupees, and electricity, water, cameras and the net for everybody cost far more. A state that gives everything away has nothing left for roads and pipes. Presents are paid for by the next generation.",
+    "s": [
+     "r-org-delhi15"
+    ]
+   }
+  },
+  {
+   "q": "Who should govern the capital?",
+   "left": {
+    "by": [
+     {
+      "n": "Usha, People’s Democracy",
+      "w": "2015"
+     }
+    ],
+    "t": "Those whom the people have chosen, said the Left. After its “drubbing” the BJP was using the governor, the police and the town councils to tie the hands of the government. Even the wages of the street sweepers had been held back. The BJP itself had always asked for a full state, she recalled, until it came to power.",
+    "s": [
+     "l-pd-delhi15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2015"
+     },
+     {
+      "n": "Organiser",
+      "w": "2015"
+     }
+    ],
+    "t": "Both together, said the Right. On the evening of the count {narendra-modi|Narendra Modi} promised the winner the “Centre’s complete support in the development of Delhi”. The police and the land stayed with the Centre, as the Constitution has it. Whoever promises more than he can pay, Organiser hinted, will soon look for somebody to blame.",
+    "s": [
+     "n-dawn-2015-02-10",
+     "r-org-delhi15"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "Statement on the evening of the count",
+    "when": "10 February 2015",
+    "text": "The CPI(M) congratulates the people of Delhi for decisively rejecting the Bharatiya Janata Party.",
+    "s": [
+     "l-cpim-aap15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Shanmukh and Saswati Sarkar",
+    "role": "Writers in Swarajya",
+    "when": "10 February 2015",
+    "text": "The people cannot be held responsible for not voting in a particular party.",
+    "s": [
+     "r-swj-delhi15"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why does the Left cheer when it did not win a single vote more itself?",
+    "a": "It was glad of the defeat of the BJP, which it held to be the greater danger. It kept its doubts about the new party.",
+    "s": [
+     "l-cpim-aap15",
+     "l-karat-aap14"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the BJP lost only a few votes, why did it lose nearly all its seats?",
+    "a": "Because the opponents no longer shared their votes among two parties. That was the lesson that others drew from Delhi as well: nine months later {#11-bihar-2015|Bihar} showed it again.",
+    "s": [
+     "r-org-delhi15",
+     "w-delhi15"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mamata Banerjee, West Bengal",
+   "t": "She spoke of “a big defeat for the arrogant” and those who take revenge on their opponents.",
+   "s": [
+    "w-delhi15"
+   ]
+  },
+  {
+   "who": "Uddhav Thackeray, Shiv Sena, an ally of the BJP",
+   "t": "He said that a tsunami is bigger than any wave.",
+   "s": [
+    "w-delhi15"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did he keep his promises?",
+   "t": "Electricity and water became cheaper, and the state schools got more money. In 2025 the party lost Delhi to the BJP, after charges of corruption over the sale of liquor. In February 2026 a court discharged Kejriwal and 22 others; the CBI has gone to the High Court against that.",
+   "s": [
+    "w-kejriwal"
+   ]
+  }
+ ],
+ "people": [
+  "arvind-kejriwal",
+  "narendra-modi",
+  "prakash-karat",
+  "mamata-banerjee"
+ ]
+}

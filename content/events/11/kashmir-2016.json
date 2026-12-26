@@ -1,0 +1,403 @@
+{
+ "id": "kashmir-2016",
+ "chapter": 11,
+ "n": 2,
+ "state": "jammu-and-kashmir",
+ "when": "1 March 2015 to 19 June 2018",
+ "start": "2015-03-01",
+ "place": "Srinagar, Jammu and Kashmir",
+ "touches": [
+  "jammu-and-kashmir"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Kokernag",
+   "lon": 75.3,
+   "lat": 33.59
+  }
+ ],
+ "title": "North Pole and South Pole",
+ "oneLine": "In Kashmir two parties govern together that want the opposite of each other. Then a young man with a gun and a telephone dies, and the valley is on fire.",
+ "care": "This page tells of many dead and of people who lost their sight.",
+ "story": [
+  {
+   "h": "An odd couple",
+   "d": "2014 to 2016",
+   "p": [
+    {
+     "t": "In December 2014 the state votes. In the valley, where nearly all are Muslims, the PDP of {mufti-mohammad-sayeed|Mufti Mohammad Sayeed} is ahead, in Hindu Jammu the BJP. Neither can govern alone. Mufti calls it a meeting of the North Pole and the South Pole. On 1 March 2015 he takes the oath, and {narendra-modi|Narendra Modi} embraces him. In January 2016 Mufti dies. His daughter {mehbooba-mufti|Mehbooba} follows him in April, the first woman in the office.",
+     "s": [
+      "w-jk14",
+      "w-mehbooba",
+      "w-mufti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Burhan",
+   "d": "8 July 2016",
+   "p": [
+    {
+     "t": "Burhan Wani is 21 and leads men of the Hizbul Mujahideen. He shows his face on the internet, and boys in the south of the valley look up to him. On 8 July 2016 soldiers and police kill him and two others in a village. A vast crowd comes to the burial.",
+     "s": [
+      "w-kashmir16",
+      "r-swj-wani16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A summer without school",
+   "d": "July 2016 to February 2017",
+   "p": [
+    {
+     "t": "The next day crowds attack police stations, and the forces shoot. For 53 days running there is a curfew. The forces fire cartridges full of small lead balls. Doctors speak of more than a hundred people who may never see again. In all some ninety protesters die, and several policemen and soldiers. The schools stay shut for months.",
+     "s": [
+      "w-kashmir16",
+      "n-aj-2016-07-13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The end of the marriage",
+   "d": "19 June 2018",
+   "p": [
+    {
+     "t": "Two years later the BJP leaves. It had become “untenable” to go on, says {ram-madhav|Ram Madhav}. On the same day Mehbooba resigns. With a “muscular policy” one gets nowhere in Kashmir, she says. A governor sent from Delhi takes over. An elected government comes only in October 2024, and then the state is no longer a state.",
+     "s": [
+      "n-aj-2018-06-19",
+      "l-pd-jk18",
+      "w-jk"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2016-07-13"
+   ],
+   "h": "Kashmiri doctors lament injuries by pellets in protests",
+   "t": [
+    "It does not kill, but it is brutal and destroys entire families",
+    "The use of pellets proved to be effective"
+   ],
+   "note": {
+    "t": "The first speaker is an eye doctor in Srinagar, Sajjad Khanday, the second a police officer.",
+    "s": [
+     "n-aj-2016-07-13"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2018-06-19"
+   ],
+   "h": "Kashmir: Mehbooba Mufti resigns after BJP withdraws support",
+   "t": [
+    "the muscular policy will not work in Kashmir",
+    "it was an incompatible alliance from the beginning"
+   ],
+   "note": {
+    "t": "The first speaker is Mehbooba Mufti, the second Noor Ahmad Baba, who studies politics.",
+    "s": [
+     "n-aj-2018-06-19"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 March 2015",
+    "t": "The PDP and the BJP form a government.",
+    "s": [
+     "w-jk14"
+    ]
+   },
+   {
+    "d": "8 July 2016",
+    "t": "Burhan Wani is killed.",
+    "s": [
+     "w-kashmir16"
+    ]
+   },
+   {
+    "d": "31 August 2016",
+    "t": "The curfew is lifted for the first time.",
+    "s": [
+     "w-kashmir16"
+    ]
+   },
+   {
+    "d": "19 June 2018",
+    "t": "The BJP ends the alliance.",
+    "s": [
+     "n-aj-2018-06-19"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats in December 2014",
+    "v": "28 and 25",
+    "note": "PDP and BJP, of 87",
+    "s": [
+     "w-jk14"
+    ]
+   },
+   {
+    "k": "Protesters killed",
+    "v": "About 90",
+    "note": "July 2016 to February 2017; the counts differ",
+    "s": [
+     "w-kashmir16"
+    ]
+   },
+   {
+    "k": "Days of curfew without a break",
+    "v": "53",
+    "note": "In the summer of 2016",
+    "s": [
+     "w-kashmir16"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Lead balls instead of talks",
+  "right": "A terrorist is not a hero"
+ },
+ "speakers": {
+  "left": "The CPI(M) and the CPI, September 2016, and People’s Democracy, June 2018.",
+  "right": "Ram Madhav and Sunil Sethi of the BJP, June 2018, Syed Ata Hasnain in Swarajya and Anil Gupta in Organiser, July 2016."
+ },
+ "agree": [
+  {
+   "t": "Kashmir is a part of India.",
+   "s": [
+    "l-cpim-kashmir16",
+    "r-org-kashmir16"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did so many go into the streets?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M) and CPI",
+      "w": "2016"
+     }
+    ],
+    "t": "Because they had lost all hope in Delhi, said the Left. “The main force driving these protests are the youth”, wrote the two communist parties, boys who had known nothing but checkposts all their lives. “At no time has the gulf between India and the Kashmiri people been so wide.” Pakistan used it but had not made it.",
+    "s": [
+     "l-cpim-kashmir16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Anil Gupta in Organiser",
+      "w": "2016"
+     },
+     {
+      "n": "Syed Ata Hasnain in Swarajya",
+      "w": "2016"
+     }
+    ],
+    "t": "Because they had been led astray, said the Right. Wani was “the most-wanted terrorist in Kashmir Valley”, wrote the former general Hasnain, and had made heroes of killers on the internet. Preachers, money from Pakistan and idleness did the rest. “‘New Militancy’ is part of a well-planned strategy”, wrote Organiser.",
+    "s": [
+     "r-swj-wani16",
+     "r-org-kashmir16"
+    ]
+   }
+  },
+  {
+   "q": "Was the force justified?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M) and CPI",
+      "w": "2016"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "No, said the Left. “Pellet guns used by the security forces have blinded and maimed many.” Nowhere else in India are they turned on protesters. After two years the party’s paper counted more than 500 young people who had been blinded or hurt in the eyes. Such pictures bring the next recruit to the armed groups.",
+    "s": [
+     "l-cpim-kashmir16",
+     "l-pd-jk18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sunil Sethi, BJP",
+      "w": "2018"
+     }
+    ],
+    "t": "The forces were attacked by thousands with stones, said the Right. The lead balls were not meant to kill, and they “proved to be effective”, as a police officer in Srinagar put it. “We can’t tie the hands of security forces”, said the BJP in Jammu. More than four thousand of their men had been hurt in that summer.",
+    "s": [
+     "n-aj-2018-06-19",
+     "w-kashmir16"
+    ]
+   }
+  },
+  {
+   "q": "Why did the BJP govern with the PDP at all?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "Out of greed for power, said the Left. The two had never fitted together. The BJP wanted to sit in the government of the only state with a Muslim majority, and left when it was of more use to be against the Kashmiris: “For the BJP, Kashmir is expendable, for the larger design of mobilising Hindu sentiments”.",
+    "s": [
+     "l-pd-jk18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "ram-madhav",
+      "w": "2018"
+     }
+    ],
+    "t": "Because the voters had wanted it so, said the Right. Jammu and the valley had chosen differently, and one had to try to bring them together. {ram-madhav|Ram Madhav} had bargained for weeks over the paper. When a well-known newspaper man was shot dead in Srinagar and the terror grew, “we decided that we cannot continue”.",
+    "s": [
+     "n-aj-2018-06-19",
+     "w-jk14"
+    ]
+   }
+  },
+  {
+   "q": "What would help?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M) and CPI",
+      "w": "2016"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "Talks with all, without conditions, said the Left. Kashmir was “a test of the secular, democratic and federal nature of the Indian Republic”. First the lead balls must go, and then people should be asked what they want. In September 2016 {sitaram-yechury|Sitaram Yechury} knocked in vain at the door of a separatist leader.",
+    "s": [
+     "l-cpim-kashmir16",
+     "w-kashmir16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Anil Gupta in Organiser",
+      "w": "2016"
+     },
+     {
+      "n": "Syed Ata Hasnain in Swarajya",
+      "w": "2016"
+     }
+    ],
+    "t": "Firmness first, said the Right. “A terrorist/militant without local support is like a fish out of water”: one must take the water from him, close the passes and dry up the money. Hasnain also asked for a better answer on the internet, and for ripe judgment in the leaders, in politics as well as in the army.",
+    "s": [
+     "r-org-kashmir16",
+     "r-swj-wani16"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M) and CPI",
+    "role": "Joint statement before the journey of all parties",
+    "when": "3 September 2016",
+    "text": "At no time has the gulf between India and the Kashmiri people been so wide.",
+    "s": [
+     "l-cpim-kashmir16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Syed Ata Hasnain",
+    "role": "Former general, in Swarajya",
+    "when": "9 July 2016",
+    "text": "The maturity of the leadership (both political and security-related) will decide which way the cookie crumbles.",
+    "s": [
+     "r-swj-wani16"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Can one talk with people who will not even open the door?",
+    "a": "The leaders of the separatists did refuse the visitors from Delhi. The Left said that the door had been shut by years of broken promises and that one has to knock more than once.",
+    "s": [
+     "w-kashmir16",
+     "l-cpim-kashmir16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the alliance was a mistake, who answers for the three years?",
+    "a": "Ram Madhav spoke of a government that had been right for its time. He named the PDP as the one that had failed. That the two did not fit had been plain to everybody in 2015: Mufti himself had spoken of the two poles.",
+    "s": [
+     "n-aj-2018-06-19"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mehbooba Mufti, PDP, June 2018",
+   "t": "“Jammu and Kashmir is not an enemy territory.”",
+   "s": [
+    "n-aj-2018-06-19"
+   ]
+  },
+  {
+   "who": "Amnesty International, July 2016",
+   "t": "The cartridges “cannot ensure well-targeted shots” and should not be used against crowds.",
+   "s": [
+    "n-aj-2016-07-13"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many died, and how many lost their sight?",
+   "t": "The counts of the dead go from 84 to more than a hundred. The state named the number of eye injuries only in part. No officer is known to have been convicted for them.",
+   "s": [
+    "w-kashmir16"
+   ]
+  }
+ ],
+ "people": [
+  "mufti-mohammad-sayeed",
+  "mehbooba-mufti",
+  "narendra-modi",
+  "ram-madhav",
+  "sitaram-yechury"
+ ]
+}

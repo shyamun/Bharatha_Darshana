@@ -1,0 +1,474 @@
+{
+ "id": "accounts-2014",
+ "chapter": 11,
+ "n": 1,
+ "when": "26 May 2014 to 2 October 2019",
+ "start": "2014-05-26",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "gujarat"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Ballia",
+   "lon": 84.15,
+   "lat": 25.76
+  },
+  {
+   "n": "Ahmedabad",
+   "lon": 72.58,
+   "lat": 23.03
+  }
+ ],
+ "title": "A bank book, a toilet, a gas flame",
+ "oneLine": "A new Prime Minister speaks from the Red Fort, and he speaks about toilets.",
+ "story": [
+  {
+   "h": "The oath",
+   "d": "26 May 2014",
+   "p": [
+    {
+     "t": "In the evening {narendra-modi|Narendra Modi} takes the oath before the palace of the President. The heads of the neighbouring countries have been invited, and even Prime Minister Nawaz Sharif comes, from Pakistan. Modi has 23 ministers of full rank, five fewer than the last government.",
+     "s": [
+      "n-aj-2014-05-26",
+      "n-dawn-2014-05-26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“The Prime Servant”",
+   "d": "15 August 2014",
+   "p": [
+    {
+     "t": "On Independence Day he calls himself the first servant of the people. Then he speaks of plain things, and at length. Women have to go into the open, because the house has no toilet. Parents question their daughters, but not their sons. Millions of families own a mobile phone but no bank account. And he calls to the companies of the world: “Come, make in India”.",
+     "s": [
+      "p-pm-2014-08-15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Accounts and brooms",
+   "d": "August to October 2014",
+   "p": [
+    {
+     "t": "On 28 August the banks open 15 million accounts in one day. On 2 October, Gandhi’s birthday, the campaign for a clean India begins. The state pays part of the cost of each toilet. In five years the villages are to be free of open defecation. In some places officials shame people or threaten to take away their rations.",
+     "s": [
+      "w-jandhan",
+      "n-bs-2014-08-28",
+      "w-swachh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The blue flame",
+   "d": "1 May 2016",
+   "p": [
+    {
+     "t": "In Ballia on the Ganga Modi hands out the first gas connections for poor women, so that they need not cook over smoking wood any more. By 2019 seventy-two million households have one. The auditors of the state praise the number and find a gap: these families burn about three cylinders a year, others almost seven.",
+     "s": [
+      "w-ujjwala",
+      "k-prs-ujjwala"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The day of the reckoning",
+   "d": "2 October 2019",
+   "p": [
+    {
+     "t": "Five years later Modi declares in Ahmedabad that nobody goes into the open any more. More than 110 million toilets have been built, he says. A survey of the state from the year before had found something else: 71 of 100 households in the villages had a toilet.",
+     "s": [
+      "n-aj-2019-10-02",
+      "k-dh-nss19"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-dawn-2014-05-26"
+   ],
+   "h": "Narendra Modi sworn in as India’s 15th prime minister",
+   "t": [
+    "It is a great moment and a great opportunity",
+    "This is a chance to reach out to each other."
+   ],
+   "note": {
+    "t": "The speaker is Nawaz Sharif, the Prime Minister of Pakistan.",
+    "s": [
+     "n-dawn-2014-05-26"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-dh-2014-08-15"
+   ],
+   "h": "Modi scraps Plan Comm; announces financial inclusion scheme",
+   "t": [
+    "Sell the products anywhere in the world but manufacture here"
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-aj-2019-10-02"
+   ],
+   "h": "Modi declares India open defecation free, claim questioned",
+   "t": [
+    "more than 110 million toilets have been built",
+    "almost achieved its goal"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "26 May 2014",
+    "t": "Narendra Modi is sworn in.",
+    "s": [
+     "n-aj-2014-05-26"
+    ]
+   },
+   {
+    "d": "28 August 2014",
+    "t": "The accounts for the poor begin.",
+    "s": [
+     "w-jandhan"
+    ]
+   },
+   {
+    "d": "2 October 2014",
+    "t": "The campaign for a clean India begins.",
+    "s": [
+     "w-swachh"
+    ]
+   },
+   {
+    "d": "1 May 2016",
+    "t": "The first gas connections are handed out in Ballia.",
+    "s": [
+     "w-ujjwala"
+    ]
+   },
+   {
+    "d": "2 October 2019",
+    "t": "Modi declares India free of open defecation.",
+    "s": [
+     "n-aj-2019-10-02"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Bank accounts for the poor",
+    "v": "368 million",
+    "note": "August 2019",
+    "s": [
+     "w-jandhan"
+    ]
+   },
+   {
+    "k": "Toilets built",
+    "v": "More than 110 million",
+    "note": "The Prime Minister’s figure, 2019",
+    "s": [
+     "n-aj-2019-10-02"
+    ]
+   },
+   {
+    "k": "Village households with a toilet",
+    "v": "71 of 100",
+    "note": "Survey of the state, second half of 2018",
+    "s": [
+     "k-dh-nss19"
+    ]
+   },
+   {
+    "k": "Gas connections for poor women",
+    "v": "72 million",
+    "note": "March 2019",
+    "s": [
+     "w-ujjwala",
+     "k-prs-ujjwala"
+    ]
+   },
+   {
+    "k": "Cylinders a year in these households",
+    "v": "3.0",
+    "note": "Other households: 6.7. Year 2018–19",
+    "s": [
+     "k-prs-ujjwala"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Slogans and empty accounts",
+  "right": "Dignity for the poor at last"
+ },
+ "speakers": {
+  "left": "People’s Democracy, 2015, the CPI(M) in its appeal to women, 2019, and AIDWA and other unions, 2019.",
+  "right": "Narendra Modi, 2014, Vinit Goenka in Swarajya, 2018, and Arun Jaitley of the BJP, 2018."
+ },
+ "agree": [
+  {
+   "t": "Every household needs a toilet, clean fuel and a bank account.",
+   "s": [
+    "l-cpim-women19",
+    "p-pm-2014-08-15"
+   ]
+  },
+  {
+   "t": "A toilet that nobody can use helps nobody.",
+   "s": [
+    "l-pd-hollow15",
+    "w-swachh"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did these schemes change for the poor?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2015"
+     },
+     {
+      "n": "CPI(M), appeal to women",
+      "w": "2019"
+     }
+    ],
+    "t": "Less than the posters said, wrote the Left. The campaign for toilets was the most attractive of the slogans, but it had “not found any worthwhile implementation”, wrote its weekly after the first year. Many of the new toilets had no running water. In 2019 the CPI(M) told women voters to look at their own kitchens: “There is no free cylinder under the Ujjwala Yojana.”",
+    "s": [
+     "l-pd-hollow15",
+     "l-cpim-women19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2014"
+     },
+     {
+      "n": "Vinit Goenka in Swarajya",
+      "w": "2018"
+     }
+    ],
+    "t": "Their daily life, said the Right. “Presently, our mothers and sisters are forced to defecate in open”, Modi had said, and no Prime Minister had made that his first subject before. Four years later a writer of the Right counted 47 million gas connections. They had “liberated women from the confines of their kitchens”, he wrote, and given them new dreams.",
+    "s": [
+     "p-pm-2014-08-15",
+     "r-swa-women18"
+    ]
+   }
+  },
+  {
+   "q": "What is a bank account worth?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2015"
+     },
+     {
+      "n": "CPI(M), appeal to women",
+      "w": "2019"
+     }
+    ],
+    "t": "Little, if there is nothing in it, said the Left. Modi boasted of the number, “but he did not say that nearly half of these accounts have a zero balance and are lying dormant”. In 2019 the party said that two thirds of the accounts of women were still asleep. The government’s own figure for all of them was one in five.",
+    "s": [
+     "l-pd-hollow15",
+     "l-cpim-women19",
+     "w-jandhan"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2014"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "It ends a kind of untouchability, said the Right, and Modi used that very word: “financial untouchability”. The account was only the beginning. Money from the state could now go straight to the person and past the middleman. {arun-jaitley|Arun Jaitley} counted what had grown out of it by 2018: more people in the formal economy, and small loans for 130 million enterprises.",
+    "s": [
+     "n-bs-2014-08-28",
+     "r-jaitley-demo18"
+    ]
+   }
+  },
+  {
+   "q": "Why did the poor buy so few cylinders?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), appeal to women",
+      "w": "2019"
+     }
+    ],
+    "t": "Because they cannot pay for them, said the Left. A cylinder had cost 505 rupees and now cost 800 to 950, wrote the CPI(M). “Two thirds of the families are not able to refill their cylinders because of the huge hike in prices”. So the women went back to wood. For the party this showed the pattern of the whole government: a gift for the camera, and the bill afterwards.",
+    "s": [
+     "l-cpim-women19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vinit Goenka in Swarajya",
+      "w": "2018"
+     }
+    ],
+    "t": "The Right spoke more of the first step than of the second. Within four years, wrote Goenka, the gas had reached 715 districts. In 2016 only 62 of 100 households in the country had cooked with gas, in 2019 it was 94, and that figure comes from the auditors themselves. A habit of centuries does not end with the first cylinder, one can say for this view.",
+    "s": [
+     "r-swa-women18",
+     "k-prs-ujjwala"
+    ]
+   }
+  },
+  {
+   "q": "Were the schemes there for the people or for the elections?",
+   "left": {
+    "by": [
+     {
+      "n": "AIKS, CITU and AIDWA",
+      "w": "2019"
+     }
+    ],
+    "t": "For the elections, said the Left. When the last budget before the vote promised every farmer’s family 6,000 rupees a year, the farmers’ union of the CPI(M) did the sum: “Rs 500 per month”. About the gas the women’s union wrote that most of the new money for it was “spent on advertisements”. The young needed work, the unions said, and unemployment stood at its highest in 45 years.",
+    "s": [
+     "l-pd-budget19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2014"
+     },
+     {
+      "n": "Vinit Goenka in Swarajya",
+      "w": "2018"
+     }
+    ],
+    "t": "For the people, said the Right, and they noticed it. “I am here amidst you not as a Prime Minister but as the Prime Servant”, Modi had said in 2014. The writer in Swarajya listed one by one what women had got in four years: toilets in the schools of their daughters, gas, small loans for a business of their own. This, he held, was what the critics of the government would not see.",
+    "s": [
+     "p-pm-2014-08-15",
+     "r-swa-women18"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Weekly of the CPI(M)",
+    "when": "23 August 2015",
+    "text": "But he did not say that nearly half of these accounts have a zero balance and are lying dormant.",
+    "s": [
+     "l-pd-hollow15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, from the Red Fort",
+    "when": "15 August 2014",
+    "text": "Crores of families have mobile phones but not a bank account.",
+    "s": [
+     "p-pm-2014-08-15"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Three hundred million people got an account who never had one. Why did the Left find so little good in that?",
+    "a": "It counted the empty and sleeping accounts and said little about the others. By 2018 the government itself put the sleeping ones at a fifth of the whole. And Kerala, where the Left is strong, was one of the first two states in which every household had an account.",
+    "s": [
+     "l-pd-hollow15",
+     "w-jandhan"
+    ]
+   },
+   {
+    "q": "The Left governed West Bengal for 34 years. Why did so many villages there still lack toilets and gas in 2014?",
+    "a": "We have found no answer of the party to that in these papers. The gap was one of the whole country: in 2016 four of ten Indian households had no gas, under governments of every colour. The Left looks at the price: it rose just when the poor began to buy.",
+    "s": [
+     "k-prs-ujjwala",
+     "l-cpim-women19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Prime Minister said that nobody goes into the open any more. His own statisticians had counted otherwise. Who was right?",
+    "a": "The survey was made in the second half of 2018, the declaration came a year later, and building went on in between. But researchers found that even among those with a toilet almost one in four went outside. A spokesman of the BJP said that day that the mission had “almost achieved its goal”.",
+    "s": [
+     "k-dh-nss19",
+     "n-aj-2019-10-02"
+    ]
+   },
+   {
+    "q": "What became of the millions who built the toilets and clean the sewers?",
+    "a": "This is a weak spot. Critics say that men still climbed down into the sewers and died there while the campaign for a clean India went on. We have found no answer to that in the speeches quoted here.",
+    "s": [
+     "w-swachh"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Bimal Jalan, economist, August 2014",
+   "t": "The time of planning from above was over, he said on the day of the speech: “Planning has become outdated concept now.”",
+   "s": [
+    "n-dh-2014-08-15"
+   ]
+  },
+  {
+   "who": "The auditors of the state, 2019",
+   "t": "They found no measure of what the gas did for the health of the women. Four of ten connections, they wrote, had been given out on the number of the Aadhaar card alone.",
+   "s": [
+    "k-prs-ujjwala"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people really stopped going into the open?",
+   "t": "The state counted toilets. Two surveys of the government itself, made within months of each other, came to different results. That the number fell greatly, nobody disputes.",
+   "s": [
+    "w-swachh",
+    "n-aj-2019-10-02"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "arun-jaitley"
+ ]
+}

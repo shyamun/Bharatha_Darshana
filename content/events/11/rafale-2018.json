@@ -1,0 +1,410 @@
+{
+ "id": "rafale-2018",
+ "chapter": 11,
+ "n": 13,
+ "when": "10 April 2015 to 14 November 2019",
+ "start": "2018-09-21",
+ "place": "New Delhi and Paris",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Thirty-six aircraft",
+ "oneLine": "India needs new fighters. A visit to Paris changes the order, and a sentence from Paris starts a quarrel that lasts through an election.",
+ "care": "Accusations are made on this page. No court has found anybody guilty.",
+ "story": [
+  {
+   "h": "A hundred and twenty-six",
+   "d": "2012 to 2015",
+   "p": [
+    {
+     "t": "The air force of India has been waiting for new aircraft for years. In 2012 the choice falls on the French Rafale: 126 of them, most to be built in India by the state company HAL. Then the talks get stuck over price and warranty. On 10 April 2015 {narendra-modi|Narendra Modi} says in Paris that India will buy 36, ready to fly. In September 2016 the contract is signed: 7.87 billion euros.",
+     "s": [
+      "w-rafale"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The partner",
+   "d": "September 2018",
+   "p": [
+    {
+     "t": "The French firm must spend half of the sum again in India. One of its partners there is a company of the businessman Anil Ambani, founded, according to the Congress, twelve days before Modi’s visit. On 21 September 2018 a news site prints words of François Hollande, who had been president of France then: “We did not have a choice, we took the interlocutor who was given to us”. The firm says that it chose the partner itself.",
+     "s": [
+      "w-rafale",
+      "n-dawn-2018-09-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The watchman",
+   "d": "2018 to 2019",
+   "p": [
+    {
+     "t": "{rahul-gandhi|Rahul Gandhi} carries it into the election. Modi had called himself the watchman of the country. The watchman, says Gandhi, is a thief. The government answers that the aircraft are cheaper than those of the old offer, and that the full price must stay secret by treaty.",
+     "s": [
+      "w-rafale",
+      "k-ll-chowk19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Judges and auditors",
+   "d": "December 2018 to November 2019",
+   "p": [
+    {
+     "t": "The Supreme Court sees no reason to doubt the way the deal was made, and no proof of favour. In February 2019 the auditors of the state find that it was 2.86 per cent cheaper than the old offer, not nine or twenty as the ministers had said. In November 2019 the judges confirm their decision. In France a judge has been looking into the sale since 2021. According to a report of 2023 India has not helped him.",
+     "s": [
+      "n-aj-2018-12-14",
+      "k-scr-cag19",
+      "w-rafale",
+      "k-wire-rafale23"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dawn-2018-09-22"
+   ],
+   "h": "Former French president fuels Rafale fighter jet controversy in India",
+   "t": [
+    "We did not have a say in that",
+    "The PM has betrayed India. He has dishonoured the blood of our soldiers"
+   ],
+   "note": {
+    "t": "The first speaker is François Hollande, the second Rahul Gandhi.",
+    "s": [
+     "n-dawn-2018-09-22"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2018-12-14"
+   ],
+   "h": "India’s top court dismisses demands for France jet deal probe",
+   "t": [
+    "We do not find any substantial material on record to show that this is a case of commercial favouritism"
+   ],
+   "note": {
+    "t": "The words are those of the Supreme Court.",
+    "s": [
+     "n-aj-2018-12-14"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "10 April 2015",
+    "t": "Modi announces the purchase of 36 aircraft in Paris.",
+    "s": [
+     "w-rafale"
+    ]
+   },
+   {
+    "d": "23 September 2016",
+    "t": "The contract is signed.",
+    "s": [
+     "w-rafale"
+    ]
+   },
+   {
+    "d": "21 September 2018",
+    "t": "The words of François Hollande are printed.",
+    "s": [
+     "n-dawn-2018-09-22"
+    ]
+   },
+   {
+    "d": "14 December 2018",
+    "t": "The Supreme Court dismisses the petitions.",
+    "s": [
+     "n-aj-2018-12-14"
+    ]
+   },
+   {
+    "d": "13 February 2019",
+    "t": "The report of the auditors is laid before Parliament.",
+    "s": [
+     "k-scr-cag19"
+    ]
+   },
+   {
+    "d": "14 November 2019",
+    "t": "The Supreme Court confirms its decision.",
+    "s": [
+     "w-rafale"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Aircraft planned and bought",
+    "v": "126 and 36",
+    "note": "2012 and 2016",
+    "s": [
+     "w-rafale"
+    ]
+   },
+   {
+    "k": "Price of the contract",
+    "v": "7.87 billion euros",
+    "note": "With weapons and changes for India",
+    "s": [
+     "w-rafale"
+    ]
+   },
+   {
+    "k": "Cheaper than the old offer, say the auditors",
+    "v": "2.86 per cent",
+    "note": "The government had spoken of 9 and of 20",
+    "s": [
+     "k-scr-cag19",
+     "r-jaitley-rafale18"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A favour for a friend",
+  "right": "A lie with a short life"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), September 2018, and the party’s booklet of autumn 2018.",
+  "right": "Arun Jaitley of the BJP in Organiser, December 2018, and Zafar Islam, BJP, December 2018."
+ },
+ "agree": [
+  {
+   "t": "The air force needed new aircraft.",
+   "s": [
+    "l-cpim-rafalebook18",
+    "r-jaitley-rafale18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the order change?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), booklet",
+      "w": "2018"
+     }
+    ],
+    "t": "Because one man wanted it so, said the Left. The Prime Minister had thrown over a nearly finished contract in Paris “without any consultations or discussions”, wrote the party, and “violating all norms of defence procurement”. Neither the air force nor the cabinet had been asked in time. India got 36 aircraft instead of 126, and none of them built at home.",
+    "s": [
+     "l-cpim-rafalebook18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Because the old plan was dead, said the Right. For years the Congress had bargained and bought nothing, while the squadrons grew old. The court had looked at the way of the decision, wrote {arun-jaitley|Arun Jaitley}, and noted “with satisfaction that procedural compliances have been done”. The government had bought from government to government, with no agent between them.",
+    "s": [
+     "r-jaitley-rafale18",
+     "w-rafale"
+    ]
+   }
+  },
+  {
+   "q": "Was a friend of the powerful helped to the business?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), booklet",
+      "w": "2018"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2018"
+     }
+    ],
+    "t": "Yes, said the Left. “Anil Ambani was in Paris at the time the original contract was cancelled, and a new one struck.” The state company HAL, which had built aircraft for decades, came away empty. After the words of Hollande the Polit Bureau demanded that a committee of both houses “must be formed without delay”.",
+    "s": [
+     "l-cpim-rafalebook18",
+     "l-cpim-rafale18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "No, said the Right. The French firm chose its partners by itself, and there are dozens of them. “The Government has nothing to do with the choice of the offset suppliers”: that was how Jaitley summed up what the judges had seen. Hollande had not said it as president, and the firm and the French government contradicted him.",
+    "s": [
+     "r-jaitley-rafale18",
+     "n-dawn-2018-09-22",
+     "w-rafale"
+    ]
+   }
+  },
+  {
+   "q": "Did India pay too much?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), booklet",
+      "w": "2018"
+     }
+    ],
+    "t": "The Left held the price to be far too high. That was why the government had “doggedly refused to give the price details in Parliament”. It hid behind the clause of secrecy, said the party. The auditors came to another result in 2019: a little cheaper than before, but by much less than the ministers had claimed.",
+    "s": [
+     "l-cpim-rafalebook18",
+     "k-scr-cag19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Less than the old government would have paid, said the Right. “Government negotiated a 9% cheaper deal for a bare aircraft and 20% cheaper for a weaponised aircraft”, wrote Jaitley. The report of the auditors later said 2.86 per cent. Jaitley was content with that too: truth had won, his party declared.",
+    "s": [
+     "r-jaitley-rafale18",
+     "k-scr-cag19"
+    ]
+   }
+  },
+  {
+   "q": "Is the matter closed?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2018"
+     }
+    ],
+    "t": "No, said the Left. The judges had relied on a report of the auditors which did not exist yet, it pointed out the day after. Only a committee of Parliament can call for all files and ask about “the role of the Prime Minister”. Three petitioners, two of them former ministers of the BJP, said much the same after the judgment. Since 2021 a judge in Paris has been asking questions as well.",
+    "s": [
+     "l-cpim-rafalebook18",
+     "l-cpim-rafaleverdict18",
+     "w-rafale",
+     "k-wire-rafale23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     },
+     {
+      "n": "Zafar Islam, BJP",
+      "w": "2018"
+     }
+    ],
+    "t": "Yes, said the Right. “The Court’s verdict is final”, wrote Jaitley. How should members of parliament, who vote by party, judge better than the highest court? “We stand vindicated today”, a spokesman of the BJP said in December 2018. In May 2019 the voters gave the party even more seats than before.",
+    "s": [
+     "r-jaitley-rafale18",
+     "n-aj-2018-12-14",
+     "w-ge19"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Booklet on the deal",
+    "when": "Autumn 2018",
+    "text": "It is to hide this fact that the Modi government has doggedly refused to give the price details in Parliament.",
+    "s": [
+     "l-cpim-rafalebook18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister of finance, BJP",
+    "when": "December 2018",
+    "text": "Truth has once again established its primacy.",
+    "s": [
+     "r-jaitley-rafale18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The highest court found nothing. Does the Left not accept its judgments?",
+    "a": "It accepts that the judges saw no proof. It points out that they did not check the price and relied on what the government told them under seal. A mistake about the report of the auditors stood in the first judgment and had to be explained afterwards.",
+    "s": [
+     "w-rafale",
+     "l-cpim-rafalebook18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If there is nothing to hide, why not a committee of both houses, and why no help for the judge in Paris?",
+    "a": "Jaitley said that no committee can go into what the court has already decided. To the report about the French judge the ministry gave no answer. In the affair of {#7-bofors-1987|the guns from Sweden} there had been such a committee, and it had found nothing.",
+    "s": [
+     "r-jaitley-rafale18",
+     "k-wire-rafale23"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress, September 2018",
+   "t": "“The PM has betrayed India.” In 2019 he apologised to the Supreme Court because he had put the slogan about the thief into its mouth. The judges closed the case and told him to be more careful.",
+   "s": [
+    "n-dawn-2018-09-22",
+    "k-ll-chowk19"
+   ]
+  },
+  {
+   "who": "Arun Shourie, Yashwant Sinha and Prashant Bhushan, 2018",
+   "t": "Two former ministers of the BJP and a lawyer had asked the court for an inquiry. They “only sought a probe”, said Bhushan.",
+   "s": [
+    "w-rafale",
+    "n-aj-2018-12-14"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who proposed the partner?",
+   "t": "Hollande said: the Indian government. The firm said: we did. The French government said that it had nothing to do with it. No paper that settles it has been made public.",
+   "s": [
+    "n-dawn-2018-09-22",
+    "w-rafale"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi",
+  "arun-jaitley"
+ ]
+}

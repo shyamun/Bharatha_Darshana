@@ -1,0 +1,425 @@
+{
+ "id": "bonds-2017",
+ "chapter": 11,
+ "n": 8,
+ "when": "1 February 2017 to 15 February 2024",
+ "start": "2017-02-01",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The giver without a name",
+ "oneLine": "A new paper from the state bank lets anybody give money to a party, and nobody outside may know who it was. Seven years later the judges tear it up.",
+ "story": [
+  {
+   "h": "A paper from the bank",
+   "d": "2017 and 2018",
+   "p": [
+    {
+     "t": "Parties in India live from money whose origin few can name, much of it in cash. On 1 February 2017 {arun-jaitley|Arun Jaitley} announces a new way: the electoral bond. Whoever wants to give buys a paper from the State Bank of India, for anything from a thousand to ten million rupees, and hands it to a party. The paper bears no name. Cash gifts to a party are limited to 2,000 rupees at a time.",
+     "s": [
+      "w-bonds",
+      "k-scr-bonds18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the small print changes",
+   "d": "2017",
+   "p": [
+    {
+     "t": "The rules come in a law on money, on which the upper house has no real vote. Companies may now give as much as they like; until then 7.5 per cent of their profit was the limit. The parties need not say who gave a bond. The central bank objects, and at first the Election Commission too.",
+     "s": [
+      "w-bonds",
+      "n-bs-2018-01-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who gets how much",
+   "d": "2018 to 2024",
+   "p": [
+    {
+     "t": "The first papers are sold in March 2018. In that first year {narendra-modi|Narendra Modi}’s BJP gets 215 crore rupees by this way, and the Congress five. From April 2019 to the end it is 6,061 crore for the BJP. The party of {mamata-banerjee|Mamata Banerjee} comes next with 1,610, then the Congress with 1,422. The Communist Party (Marxist) takes none and goes to court.",
+     "s": [
+      "w-bonds",
+      "l-cpim-bonds18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five judges",
+   "d": "15 February 2024",
+   "p": [
+    {
+     "t": "The judges take their time. In 2019 they order only that the names be handed to the Election Commission in closed envelopes. On 15 February 2024 five of them decide with one voice that voters have a right to know who pays the parties. The bonds end that day. In March the bank must lay open the lists. The greatest giver is a man who sells lottery tickets.",
+     "s": [
+      "w-bonds",
+      "n-bs-2019-04-18",
+      "n-bs-2024-02-15"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-bs-2018-01-08"
+   ],
+   "h": "Electoral bonds: Jaitley alleges most parties opposing political cleanup",
+   "t": [
+    "Most political groups seem fairly satisfied with the present arrangement"
+   ],
+   "note": {
+    "t": "The speaker is Arun Jaitley.",
+    "s": [
+     "n-bs-2018-01-08"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-bs-2019-04-18"
+   ],
+   "h": "Scrap electoral bonds now, says CPI-M",
+   "t": [
+    "This is a half-hearted and disappointing order",
+    "Up to November 2018, the BJP got 95 per cent of the electoral bonds issued."
+   ],
+   "note": {
+    "t": "The words are from the party’s paper and are about the order of April 2019.",
+    "s": [
+     "n-bs-2019-04-18"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-bs-2024-02-15"
+   ],
+   "h": "SC strikes down electoral bond scheme as ‘unconstitutional’, against rights",
+   "t": [
+    "Contributions by companies are purely business transactions.",
+    "State Bank of India shall furnish the details of donations through electoral bonds."
+   ],
+   "note": {
+    "t": "The words are those of the Supreme Court.",
+    "s": [
+     "n-bs-2024-02-15"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 February 2017",
+    "t": "Jaitley announces the bonds in his budget speech.",
+    "s": [
+     "w-bonds"
+    ]
+   },
+   {
+    "d": "2 January 2018",
+    "t": "The rules come into force.",
+    "s": [
+     "k-scr-bonds18",
+     "w-bonds"
+    ]
+   },
+   {
+    "d": "March 2018",
+    "t": "The first bonds are sold.",
+    "s": [
+     "w-bonds"
+    ]
+   },
+   {
+    "d": "12 April 2019",
+    "t": "The Supreme Court orders the names into closed envelopes.",
+    "s": [
+     "w-bonds",
+     "n-bs-2019-04-18"
+    ]
+   },
+   {
+    "d": "15 February 2024",
+    "t": "The Supreme Court strikes the bonds down.",
+    "s": [
+     "n-bs-2024-02-15"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Bonds cashed by the BJP",
+    "v": "6,061 crore rupees",
+    "note": "April 2019 to January 2024",
+    "s": [
+     "w-bonds"
+    ]
+   },
+   {
+    "k": "By the Trinamool Congress",
+    "v": "1,610 crore rupees",
+    "note": "The same years",
+    "s": [
+     "w-bonds"
+    ]
+   },
+   {
+    "k": "By the Congress",
+    "v": "1,422 crore rupees",
+    "note": "The same years",
+    "s": [
+     "w-bonds"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Bribes with a receipt",
+  "right": "Clean money instead of sacks of cash"
+ },
+ "speakers": {
+  "left": "The CPI(M), February 2018 and February 2024, and Nilotpal Basu in People’s Democracy, December 2019.",
+  "right": "Arun Jaitley of the BJP, January 2018, and Narendra Modi, April 2024."
+ },
+ "agree": [
+  {
+   "t": "Money without a name is a danger to elections.",
+   "s": [
+    "l-cpim-bonds18",
+    "r-jaitley-bonds18"
+   ]
+  },
+  {
+   "t": "The old way, with cash from unknown hands, was bad.",
+   "s": [
+    "r-jaitley-bonds18",
+    "l-pd-bonds19"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the bonds make things more open?",
+   "left": {
+    "by": [
+     {
+      "n": "Nilotpal Basu, People’s Democracy",
+      "w": "2019"
+     }
+    ],
+    "t": "They did the opposite, said the Left. “The secrecy of the donor is the core objective of the scheme of electoral bonds”, wrote Nilotpal Basu. The voter learned from the books of the party only that some paper had come. But the state bank could tell who had bought it, and the bank belongs to the government.",
+    "s": [
+     "l-pd-bonds19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "Yes, said the Right, compared with what went before. The old system brought “unclean money coming from unidentifiable sources”. The bond went through the bank and into “a pre-declared account of a political party”. {narendra-modi|Narendra Modi} said in 2024 that it was only thanks to the bonds that one could follow the money at all.",
+    "s": [
+     "r-jaitley-bonds18",
+     "k-scr-bonds24"
+    ]
+   }
+  },
+  {
+   "q": "Why should the name stay secret?",
+   "left": {
+    "by": [
+     {
+      "n": "Nilotpal Basu, People’s Democracy",
+      "w": "2019"
+     }
+    ],
+    "t": "For the good of those who rule, said the Left. It was said that a businessman who gives to the opposition must be shielded from revenge. “A charade!”, wrote Basu, since the government can find the name and the opposition can’t. In this way everybody learns to whom it is wise to give.",
+    "s": [
+     "l-pd-bonds19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Because otherwise nobody would give by cheque, said the Right. “Donors fear the consequences” when their name is linked to a party, {arun-jaitley|Arun Jaitley} wrote in 2019. Without the shield “the cash system will be back”. He called the bond “a substantial improvement in transparency over the present system”, not a perfect answer, and said he was open to better ideas.",
+    "s": [
+     "r-jaitley-bonds18",
+     "n-bs-2018-01-08",
+     "k-dh-anon24"
+    ]
+   }
+  },
+  {
+   "q": "Did money buy favours?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2018"
+     },
+     {
+      "n": "Nilotpal Basu, People’s Democracy",
+      "w": "2019"
+     }
+    ],
+    "t": "It was made for that, said the Left. With the limit gone, a company “can finance a political party in India to an unlimited extent”, even one that makes no profit. The party spoke of “quid-pro-quo arrangements”: a gift today, a contract tomorrow. For Basu the bond strengthened “cronyism between the government and corporates”.",
+    "s": [
+     "l-cpim-bonds18",
+     "l-pd-bonds19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "No, said the Right. In 2024 reporters found that some firms had bought bonds after visits by the police. Modi had an answer: only 16 companies had bought around the time of a raid, and “37% of the money went to the Bharatiya Janata Party, while 63% went to the BJP’s opponents”. Would one raid a firm so that it pays the opposition?",
+    "s": [
+     "k-scr-bonds24"
+    ]
+   }
+  },
+  {
+   "q": "Was the judgment right?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "The Left cheered. “The Polit Bureau of the CPI(M) hails the historic judgment of the Supreme Court.” It had gone to court together with others, and as the only national party it had never taken a bond. What it had said for six years stood now in the judgment.",
+    "s": [
+     "l-cpim-bonds24",
+     "l-cpim-bonds18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     },
+     {
+      "n": "Nalin Kohli, BJP",
+      "w": "2024"
+     }
+    ],
+    "t": "The party bowed to it but did not agree. A judgment “has to be accepted and respected”, said its spokesman Nalin Kohli. Modi said in an interview that everybody would come to regret it when they thought honestly about it: the country was being pushed back to black money.",
+    "s": [
+     "n-bs-2024-02-15",
+     "k-scr-bonds24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Nilotpal Basu",
+    "role": "CPI(M), in People’s Democracy",
+    "when": "8 December 2019",
+    "text": "the electoral bond reinforces the relationship of cronyism between the government and corporates",
+    "s": [
+     "l-pd-bonds19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister of finance, BJP",
+    "when": "7 January 2018",
+    "text": "It is a wholly non-transparent system.",
+    "s": [
+     "r-jaitley-bonds18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Is it easy to refuse bonds when nobody offers any?",
+    "a": "The party declared at the outset that it would accept none, because “this scheme legalizes corruption”. What it would have been offered nobody can know. The other national parties all took them, those included that spoke against the bonds.",
+    "s": [
+     "l-cpim-bonds18",
+     "w-bonds"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the aim was openness, why did the law forbid the voter to know the name?",
+    "a": "Jaitley said that a name in public would drive the giver back to cash. The judges did not accept this: there were gentler ways to protect him, they found.",
+    "s": [
+     "r-jaitley-bonds18",
+     "n-bs-2024-02-15"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Congress, January 2018",
+   "t": "It spoke of “unlimited access to ruling party to misuse information and state machinery to coerce the donors”. It cashed bonds itself all the same.",
+   "s": [
+    "n-bs-2018-01-08",
+    "w-bonds"
+   ]
+  },
+  {
+   "who": "Jagdeep Chhokar, one of those who brought the case, 2024",
+   "t": "“In the euphoria of this judgment, we must not forget or overlook the ground reality”, he warned on the evening of the victory.",
+   "s": [
+    "n-bs-2024-02-15"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did firms give because they were threatened?",
+   "t": "The lists show that some bought bonds soon after a raid. Whether one led to the other has not been examined by any court. A petition for an inquiry was turned down in August 2024.",
+   "s": [
+    "w-bonds",
+    "k-ll-bonds24"
+   ]
+  }
+ ],
+ "people": [
+  "arun-jaitley",
+  "narendra-modi",
+  "mamata-banerjee"
+ ]
+}

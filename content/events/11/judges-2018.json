@@ -1,0 +1,379 @@
+{
+ "id": "judges-2018",
+ "chapter": 11,
+ "n": 12,
+ "when": "12 January to 23 April 2018",
+ "start": "2018-01-12",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.23,
+   "lat": 28.62
+  }
+ ],
+ "title": "Four judges on a lawn",
+ "oneLine": "Never before have judges of the highest court called the press. Four of them do, in the garden of a house in Delhi.",
+ "care": "This page tells of a death. The Supreme Court found no foul play in it.",
+ "story": [
+  {
+   "h": "The lawn",
+   "d": "12 January 2018",
+   "p": [
+    {
+     "t": "On a Friday four men stand before the microphones: Jasti Chelameswar, Ranjan Gogoi, Madan Lokur and Kurian Joseph. After the Chief Justice, Dipak Misra, they are the highest judges of the country. They hand out a letter to him. He gives weighty cases to chosen benches without a rule that anybody could see, it says. Such steps “have already damaged the image of this institution to some extent”.",
+     "s": [
+      "n-aj-2018-01-12",
+      "k-quint-letter18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A dead judge",
+   "d": "2014 to 2018",
+   "p": [
+    {
+     "t": "One of the cases is about the death of the judge B. H. Loya. He had been hearing a murder case in which {amit-shah|Amit Shah} was accused when he died in December 2014, of a stopped heart. Four weeks later another judge let Shah go without a trial. Then a magazine printed doubts of the family. On 19 April 2018 three judges, Misra among them, find that he died a natural death.",
+     "s": [
+      "w-loya",
+      "n-bs-2018-04-19",
+      "w-gogoi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The motion",
+   "d": "20 to 23 April 2018",
+   "p": [
+    {
+     "t": "The next day seven opposition parties hand in a motion to remove Misra from office. Seventy-one members of parliament have signed, seven of whom have since left the house. On 23 April the chairman of the upper house, Venkaiah Naidu, throws it out. The members, he writes, are not sure of their own case.",
+     "s": [
+      "n-bs-2018-04-20",
+      "w-fourjudges"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Afterwards",
+   "d": "2018 to 2020",
+   "p": [
+    {
+     "t": "In October 2018 Gogoi himself becomes Chief Justice. In 2019 a woman who had worked for him accuses him of sexual harassment. He denies it, and a committee of three judges finds “no substance” in it. In March 2020, four months after he has left the court, the President names him a member of the upper house. Two of the men from the lawn, Lokur and Joseph, protest.",
+     "s": [
+      "w-gogoi"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-aj-2018-01-12"
+   ],
+   "h": "Supreme Court judges lash out at chief justice",
+   "t": [
+    "Sometimes, the administration of the Supreme Court is not in order.",
+    "unless this institution is preserved and it maintains its equanimity, democracy will not survive"
+   ],
+   "note": {
+    "t": "The speaker is Jasti Chelameswar.",
+    "s": [
+     "n-aj-2018-01-12"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 December 2014",
+    "t": "B. H. Loya dies in Nagpur.",
+    "s": [
+     "w-loya"
+    ]
+   },
+   {
+    "d": "12 January 2018",
+    "t": "Four judges speak to the press.",
+    "s": [
+     "w-fourjudges",
+     "n-aj-2018-01-12"
+    ]
+   },
+   {
+    "d": "19 April 2018",
+    "t": "The Supreme Court turns down an inquiry into the death of Loya.",
+    "s": [
+     "n-bs-2018-04-19"
+    ]
+   },
+   {
+    "d": "20 April 2018",
+    "t": "Seven parties hand in the motion against Dipak Misra.",
+    "s": [
+     "n-bs-2018-04-20"
+    ]
+   },
+   {
+    "d": "23 April 2018",
+    "t": "Venkaiah Naidu rejects it.",
+    "s": [
+     "w-fourjudges"
+    ]
+   },
+   {
+    "d": "3 October 2018",
+    "t": "Ranjan Gogoi becomes Chief Justice.",
+    "s": [
+     "w-gogoi"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Judges who spoke",
+    "v": "4",
+    "note": "The first such meeting with the press",
+    "s": [
+     "n-aj-2018-01-12",
+     "w-gogoi"
+    ]
+   },
+   {
+    "k": "Signatures under the motion",
+    "v": "71",
+    "note": "From seven parties",
+    "s": [
+     "n-bs-2018-04-20"
+    ]
+   },
+   {
+    "k": "From the bench to the upper house",
+    "v": "4 months",
+    "note": "Ranjan Gogoi, March 2020",
+    "s": [
+     "w-gogoi"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A cry from inside the court",
+  "right": "Revenge by motion"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), November 2017 and January 2018, and March 2020, and People’s Democracy, April 2018.",
+  "right": "Arun Jaitley of the BJP, minister of finance and himself a lawyer, in a long text of 20 April 2018."
+ },
+ "agree": [
+  {
+   "t": "The courts must be independent.",
+   "s": [
+    "l-cpim-court18",
+    "r-jaitley-imp18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the four judges want to say?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2018"
+     }
+    ],
+    "t": "That something was badly wrong, said the Left. “The integrity and independence of the judiciary, particularly the Supreme Court, is a vital pillar of the Constitution”, declared the Polit Bureau on the same day. Its paper printed the words of Jasti Chelameswar: “We do not want it to be said. So, we place it before the people of this country.” When such men see no other way, the matter must be cleared up.",
+    "s": [
+     "l-cpim-court18",
+     "l-pd-court18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "The Right looked at what others made of it. In April {arun-jaitley|Arun Jaitley} asked aloud: “Is the impeachment motion filed today a direct result of the press conference?” A quarrel among judges about the sharing out of cases should not become a weapon in the hands of parties: so he saw the four men’s step from its end.",
+    "s": [
+     "r-jaitley-imp18"
+    ]
+   }
+  },
+  {
+   "q": "How did the judge Loya die?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "The Left did not claim to know. The family had asked questions, and they concerned a trial against the president of the ruling party. So in November 2017 the Polit Bureau demanded “that a high level judicial enquiry be instituted immediately”. In April 2018 the Supreme Court refused one. In July a petition to look at that decision again failed as well.",
+    "s": [
+     "l-cpim-loya17",
+     "n-bs-2018-04-19",
+     "k-scr-loya18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "By a heart attack, said the Right. Four judges who had been with him had told the court about that night. “This conclusively was a death because of natural reasons and there was no suspicious circumstance”, wrote Jaitley. The reports of the magazine were for him “a textbook example of fake news”, made to hurt {amit-shah|Amit Shah}.",
+    "s": [
+     "r-jaitley-imp18"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to try to remove the Chief Justice?",
+   "left": {
+    "by": [
+     {
+      "n": "Som Dutta Sharma, People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "The Left wanted more than the fall of one man. The head of the court is only “first among equals”, wrote its paper in those weeks, and somebody must be able to call judges to account. It asked for a National Judicial Commission that would choose them and hear complaints. A motion in Parliament is the only way that the law offers until then.",
+    "s": [
+     "l-pd-court18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "No, said the Right. “It is a revenge petition after the falsehood of the Congress Party has been established in the Justice Loya death case.” A judge can only be removed for proven misconduct, not for a judgment that one dislikes. “Trivialising the use of that power is a dangerous event.”",
+    "s": [
+     "r-jaitley-imp18"
+    ]
+   }
+  },
+  {
+   "q": "Is the court free?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2020"
+     },
+     {
+      "n": "Som Dutta Sharma, People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "Not as it should be, said the Left. The head of the High Court in Karnataka had given in to pressure from the government about a judge, its paper wrote. And when Ranjan Gogoi was named to the upper house, the Polit Bureau reminded him of a sentence of his own: such posts are “a scar on independence of judiciary”. It asked the President to take the nomination back.",
+    "s": [
+     "l-pd-court18",
+     "l-cpim-gogoi20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "The danger comes from the other side, said the Right. Jaitley saw lawyers and parties at work who attack a judge as soon as he does not decide as they wish. The motion was meant to frighten the next judges as well. The government, for its part, had bowed even when the court threw out its own law {#11-judges-2015|on the choice of judges}.",
+    "s": [
+     "r-jaitley-imp18",
+     "w-njac"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "Statement on the press meeting",
+    "when": "12 January 2018",
+    "text": "The integrity and independence of the judiciary, particularly the Supreme Court, is a vital pillar of the Constitution",
+    "s": [
+     "l-cpim-court18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister of finance, BJP",
+    "when": "20 April 2018",
+    "text": "Trivialising the use of that power is a dangerous event.",
+    "s": [
+     "r-jaitley-imp18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Was the motion not hopeless from the start, and so only meant for the headlines?",
+    "a": "A removal needs two thirds in both houses, and the opposition was far from that. Its leader in the upper house, Ghulam Nabi Azad, said that enough members had signed to open an inquiry. That was the aim.",
+    "s": [
+     "n-bs-2018-04-20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why did the government give a seat to a Chief Justice four months after he had judged its cases?",
+    "a": "Gogoi said that lawmakers and judges must work together to build the nation, and that one does not refuse when the President calls. The minister of law called the protest in the house grossly unfair.",
+    "s": [
+     "w-gogoi"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Kurian Joseph, one of the four, 13 January 2018",
+   "t": "“Stood up for justice and judiciary”, he told reporters at his home in Kerala. “Nothing beyond that.”",
+   "s": [
+    "n-bs-2018-01-13"
+   ]
+  },
+  {
+   "who": "The Supreme Court, 19 April 2018",
+   "t": "“There is no reason for the court to doubt the clear and consistent statements of the four judicial officers.”",
+   "s": [
+    "n-bs-2018-04-19"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the government have a hand in the choice of benches?",
+   "t": "The four judges did not say it. Dipak Misra gave out the work anew after the meeting, and none of the four sat on the benches for the greatest cases.",
+   "s": [
+    "w-fourjudges"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah",
+  "arun-jaitley"
+ ]
+}

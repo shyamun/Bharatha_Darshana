@@ -1,0 +1,398 @@
+{
+ "id": "doklam-2017",
+ "chapter": 11,
+ "n": 9,
+ "when": "16 June to 28 August 2017",
+ "start": "2017-06-16",
+ "place": "Doklam, Bhutan and China",
+ "touches": [
+  "sikkim",
+  "ladakh"
+ ],
+ "pins": [
+  {
+   "n": "Doklam",
+   "lon": 88.92,
+   "lat": 27.3
+  }
+ ],
+ "title": "A road that was not built",
+ "oneLine": "Three countries meet on a bare height in the Himalayas. For seventy-two days soldiers stand there face to face and do not shoot.",
+ "story": [
+  {
+   "h": "The diggers",
+   "d": "16 and 18 June 2017",
+   "p": [
+    {
+     "t": "On the plateau of Doklam Chinese soldiers begin to lengthen a road. The land is claimed by China and by Bhutan, a small kingdom which leans on India. South of it lies the narrow strip that joins India with its Northeast. Two days later about 270 Indian soldiers walk over from Sikkim with two bulldozers and stand in the way.",
+     "s": [
+      "w-doklam",
+      "l-cpim-dev17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Whose land?",
+   "d": "June and July 2017",
+   "p": [
+    {
+     "t": "China appeals to a treaty of 1890 and to a letter that {jawaharlal-nehru|Jawaharlal Nehru} wrote in 1959. Bhutan protests against the road and says that it was never asked about that treaty. Foreign minister Wang Yi advises the Indians to “behave themselves and withdraw”. In Shanghai a researcher speaks of a small military operation within two weeks.",
+     "s": [
+      "w-doklam",
+      "k-bs-pla17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“War cannot resolve problems”",
+   "d": "3 August 2017",
+   "p": [
+    {
+     "t": "The foreign minister {sushma-swaraj|Sushma Swaraj} speaks in the upper house. She does not threaten, and she does not give way: she asks for patience. Diplomats talk with each other in quiet. On 15 August soldiers of both armies are said to have come to blows far away, at the lake Pangong in Ladakh.",
+     "s": [
+      "k-quint-sushma17",
+      "w-doklam"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Both step back",
+   "d": "28 August 2017",
+   "p": [
+    {
+     "t": "A few days before {narendra-modi|Narendra Modi} is to fly to China, both sides withdraw from the spot. Beijing says that the Indians have gone home. Delhi says that it was agreed upon. The road at this place is not built any further. But China stays on the plateau. By 2024 satellites have counted eight new villages in the west of Bhutan, not far from Doklam. Bhutan denies that they stand on its land.",
+     "s": [
+      "n-aj-2017-08-28",
+      "n-dawn-2017-08-28",
+      "w-doklam",
+      "k-bs-doklam24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2017-08-28"
+   ],
+   "h": "India and China agree on Doklam troop ‘disengagement’",
+   "t": [
+    "expeditious disengagement of border personnel at the face-off site at Doklam has been agreed to"
+   ],
+   "note": {
+    "t": "The words are those of the Indian foreign ministry.",
+    "s": [
+     "n-aj-2017-08-28"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-dawn-2017-08-28"
+   ],
+   "h": "India says troops ‘disengaging’ from stand-off with China",
+   "t": [
+    "I am pleased to confirm that trespassing Indian personnel have all pulled back to the Indian side of the boundary"
+   ],
+   "note": {
+    "t": "The speaker is Hua Chunying of the Chinese foreign ministry.",
+    "s": [
+     "n-dawn-2017-08-28"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "16 June 2017",
+    "t": "Chinese soldiers begin with the road.",
+    "s": [
+     "w-doklam"
+    ]
+   },
+   {
+    "d": "18 June 2017",
+    "t": "Indian soldiers stop them.",
+    "s": [
+     "w-doklam"
+    ]
+   },
+   {
+    "d": "29 June 2017",
+    "t": "Bhutan protests against the road.",
+    "s": [
+     "w-doklam"
+    ]
+   },
+   {
+    "d": "28 August 2017",
+    "t": "Both sides withdraw from the spot.",
+    "s": [
+     "w-doklam"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Days face to face",
+    "v": "72",
+    "note": "From 18 June to 28 August",
+    "s": [
+     "w-doklam"
+    ]
+   },
+   {
+    "k": "Indian soldiers at the beginning",
+    "v": "About 270",
+    "note": "China spoke of about 40 in August",
+    "s": [
+     "w-doklam"
+    ]
+   },
+   {
+    "k": "Villages built by China near Doklam",
+    "v": "8",
+    "note": "Since 2020, from satellite pictures",
+    "s": [
+     "k-bs-doklam24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Talk, and do not play America’s game",
+  "right": "Firm, and without shouting"
+ },
+ "speakers": {
+  "left": "The Central Committee of the CPI(M), July 2017, and Prakash Karat, 2026.",
+  "right": "Sushma Swaraj of the BJP, August 2017, Prerna Kumari in Organiser and Ashok Sajjanhar in Swarajya, August 2017."
+ },
+ "agree": [
+  {
+   "t": "The quarrel must be settled by talking.",
+   "s": [
+    "k-quint-sushma17",
+    "l-cpim-dev17"
+   ]
+  },
+  {
+   "t": "The strip of land south of Doklam is vital for India.",
+   "s": [
+    "l-cpim-dev17",
+    "r-swa-doklam17"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to send soldiers to Doklam?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "The Left made a point of saying whose quarrel it was. “This is an issue between China and Bhutan”, stated the report of the party, not one about the border of India. It admitted that India has an interest there, because the narrow strip to the Northeast lies close by. But Bhutan should speak for itself, and India should help it to find a peaceful way.",
+    "s": [
+     "l-cpim-dev17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashok Sajjanhar in Swarajya",
+      "w": "2017"
+     }
+    ],
+    "t": "Yes, said the Right, and just in time. India had stood by a friend and by its own safety at once. “While India has been discreet in speech, it has been firm and unwavering in action”, wrote a former ambassador after two months. China had threatened with a second 1962, he wrote, and had counted on Bhutan to give in. “Relations with China will never be the same again.”",
+    "s": [
+     "r-swa-doklam17"
+    ]
+   }
+  },
+  {
+   "q": "What did China want?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2017"
+     },
+     {
+      "p": "prakash-karat",
+      "w": "2026"
+     }
+    ],
+    "t": "The Left looked at India’s own steps too. In the same report it regretted that the “pro-US tilt in its foreign policy” had “become more pronounced”. Years later {prakash-karat|Prakash Karat} called it the core of Modi’s foreign policy to deepen “the strategic alliance with the US”. He names the Quad, the round table of America, India, Japan and Australia, as a part of it. A second round table, in West Asia, was to hold back “the growing influence of China in the region”.",
+    "s": [
+     "l-cpim-dev17",
+     "l-karat-foreign26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prerna Kumari in Organiser",
+      "w": "2017"
+     }
+    ],
+    "t": "To harm India, said the Right. China had come out openly against its interests, “that too, not once but thrice in recent times”. It shields men in Pakistan whom India calls terrorists, and it sells far more to India than it buys. “Friends can be chosen but not neighbours”, the writer in Organiser sighed.",
+    "s": [
+     "r-org-doklam17",
+     "r-swa-doklam17"
+    ]
+   }
+  },
+  {
+   "q": "How should India answer China?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "With talks, and with a policy of its own, said the Left. It saw the visit of the Prime Minister to Israel in the same summer as a turn away from an independent path. An axis of America, Israel and India was an old wish of the RSS, it claimed. India gained more from good terms with all neighbours, the big one included.",
+    "s": [
+     "l-cpim-dev17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prerna Kumari in Organiser",
+      "w": "2017"
+     },
+     {
+      "p": "sushma-swaraj",
+      "w": "2017"
+     }
+    ],
+    "t": "In the shop, said many on the Right. “Pressurising China economically, is always a better option for country like India”, wrote Organiser, and called on people to leave Chinese goods on the shelf. The government did not go that far. “War cannot resolve problems. Wisdom lies in resolving issues peacefully”, said Swaraj in Parliament.",
+    "s": [
+     "r-org-doklam17",
+     "k-quint-sushma17"
+    ]
+   }
+  },
+  {
+   "q": "Who won?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2026"
+     }
+    ],
+    "t": "The Left did not speak of a victory. In its eyes the lesson was a different one: whoever leans on one great power has less room with the other. The years after gave it an argument. In 2020 soldiers of both armies died in Ladakh, and in the west of Bhutan China built one village after the other. Karat still calls the policy of Modi that of “a subordinate ally” of America.",
+    "s": [
+     "l-karat-foreign26",
+     "l-cpim-dev17",
+     "k-bs-doklam24",
+     "w-galwan"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashok Sajjanhar in Swarajya",
+      "w": "2017"
+     }
+    ],
+    "t": "India, said the Right. The road was not built at this place, and not a shot was fired. China had got its way with South Korea, Vietnam and the Philippines, by threats or by money, wrote the ambassador. Here it had met a neighbour who does not give way. The ambassador did warn against false hopes: the goodwill of China had been “evident more by its absence”. The satellite pictures of later years have proved the warning right.",
+    "s": [
+     "r-swa-doklam17",
+     "n-dawn-2017-08-28",
+     "k-bs-doklam24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Central Committee of the CPI(M)",
+    "role": "Report on political developments",
+    "when": "July 2017",
+    "text": "This is a dispute that does not pertain to the border between India and China.",
+    "s": [
+     "l-cpim-dev17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "sushma-swaraj",
+    "who": "Sushma Swaraj",
+    "role": "Minister of foreign affairs, BJP, in the Rajya Sabha",
+    "when": "3 August 2017",
+    "text": "War cannot resolve problems. Wisdom lies in resolving issues peacefully.",
+    "s": [
+     "k-quint-sushma17"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Is the CPI(M) too gentle with China because a communist party rules there?",
+    "a": "Its opponents have said so since 1962. In its report of 2017 it says nothing against the building of the road itself. It speaks of the rights of Bhutan, of the narrow strip that matters to India, and of talks.",
+    "s": [
+     "l-cpim-dev17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If India won, why does China build villages near Doklam today?",
+    "a": "What was stopped was one road at one spot. Bhutan itself denies that the villages stand on its land, and India cannot be louder than Bhutan. It is a point that the praise of August 2017 did not foresee.",
+    "s": [
+     "k-bs-doklam24",
+     "w-doklam"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Bhutan, 29 June and 9 August 2017",
+   "t": "It protested against the road and later said: “Our position on the border issue of Doklam is very clear.” Above all it did not want to be the place of a war between two giants.",
+   "s": [
+    "w-doklam"
+   ]
+  },
+  {
+   "who": "Hua Chunying, Chinese foreign ministry, 28 August 2017",
+   "t": "“Chinese troops continue to patrol on the Chinese side of the boundary.”",
+   "s": [
+    "n-dawn-2017-08-28"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What was agreed on 28 August?",
+   "t": "Delhi spoke of a withdrawal by both, Beijing of a withdrawal by the Indians. Neither has shown a paper. Whether China promised to leave the road alone, nobody has said openly.",
+   "s": [
+    "n-aj-2017-08-28",
+    "n-dawn-2017-08-28",
+    "w-doklam"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "sushma-swaraj",
+  "prakash-karat",
+  "jawaharlal-nehru"
+ ]
+}

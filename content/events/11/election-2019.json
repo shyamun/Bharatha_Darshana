@@ -1,0 +1,413 @@
+{
+ "id": "election-2019",
+ "chapter": 11,
+ "n": 16,
+ "when": "11 April to 30 May 2019",
+ "start": "2019-04-11",
+ "place": "All India",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "kerala",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Amethi",
+   "lon": 81.81,
+   "lat": 26.15
+  },
+  {
+   "n": "Wayanad",
+   "lon": 76.08,
+   "lat": 11.61
+  }
+ ],
+ "title": "A second time, and stronger",
+ "oneLine": "Nine hundred million people may vote. When the machines are opened, the party of Narendra Modi has more seats than five years before.",
+ "story": [
+  {
+   "h": "Two subjects",
+   "d": "January to April 2019",
+   "p": [
+    {
+     "t": "At the turn of the year the government has trouble. The BJP has just lost three states to the Congress. Farmers march, and a survey of the state’s own office says that work has not been so scarce for four decades. The government calls the survey unfinished. Then come {#11-balakot-2019|Pulwama and Balakot}, and the talk changes.",
+     "s": [
+      "w-ge19",
+      "l-cpim-ccjun19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seven weeks",
+   "d": "11 April to 19 May 2019",
+   "p": [
+    {
+     "t": "The country votes in seven rounds. {narendra-modi|Narendra Modi} asks for votes for himself in every town. {rahul-gandhi|Rahul Gandhi} speaks of the price of fighter aircraft and promises money for the poorest. In Uttar Pradesh two old enemies, the parties of {akhilesh-yadav|Akhilesh Yadav} and {mayawati|Mayawati}, stand together. One of the three election commissioners stays away from meetings, because his objections to clearing Modi and {amit-shah|Amit Shah} of breaking the rules are not written down.",
+     "s": [
+      "w-ge19",
+      "n-bs-2019-05-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "23 May 2019",
+   "p": [
+    {
+     "t": "The BJP wins 303 of 543 seats, 21 more than in 2014. With its allies it has 353. The Congress has 52. In Amethi, the seat of his family for decades, Gandhi loses to the actress and minister Smriti Irani; he enters the house through Wayanad in Kerala. In West Bengal the BJP jumps from two seats to eighteen. The Communist Party (Marxist), once 43 strong, keeps three.",
+     "s": [
+      "n-aj-2019-05-24",
+      "n-aj-2019-05-23",
+      "w-ge19",
+      "w-ls17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The oath",
+   "d": "30 May 2019",
+   "p": [
+    {
+     "t": "On 30 May Modi is sworn in for the second time before guests from the countries around the Bay of Bengal. {arun-jaitley|Arun Jaitley} and {sushma-swaraj|Sushma Swaraj} are not among the ministers any more; both are ill and die in August. Amit Shah takes over the police and the borders. What he and Modi will do with their majority, the next months will show.",
+     "s": [
+      "w-ge19",
+      "w-jaitley",
+      "w-shah"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2019-05-23"
+   ],
+   "h": "Rahul Gandhi loses Amethi seat in the biggest upset of 2019 polls",
+   "t": [
+    "don’t worry, don’t lose confidence. We will fight together for our ideology"
+   ],
+   "note": {
+    "t": "The speaker is Rahul Gandhi.",
+    "s": [
+     "n-aj-2019-05-23"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2019-05-24"
+   ],
+   "h": "India votes Modi back with landmark mandate",
+   "t": [
+    "There is no denying that this is the result of a formidable Modi wave"
+   ],
+   "note": {
+    "t": "The speaker is Nilanjan Sirdar, who studies politics.",
+    "s": [
+     "n-aj-2019-05-24"
+    ]
+   },
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "11 April 2019",
+    "t": "The first round of voting.",
+    "s": [
+     "w-ge19"
+    ]
+   },
+   {
+    "d": "19 May 2019",
+    "t": "The last round.",
+    "s": [
+     "w-ge19"
+    ]
+   },
+   {
+    "d": "23 May 2019",
+    "t": "The votes are counted.",
+    "s": [
+     "w-ge19",
+     "n-aj-2019-05-24"
+    ]
+   },
+   {
+    "d": "30 May 2019",
+    "t": "Narendra Modi takes the oath for the second time.",
+    "s": [
+     "w-ge19"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Turnout",
+    "v": "67.4 per cent",
+    "note": "The highest in a general election until then",
+    "s": [
+     "w-ge19"
+    ]
+   },
+   {
+    "k": "Seats of the BJP",
+    "v": "303",
+    "note": "37.3 per cent of the votes",
+    "s": [
+     "w-ge19"
+    ]
+   },
+   {
+    "k": "Women in the new house",
+    "v": "78",
+    "note": "About one in seven, more than ever before",
+    "s": [
+     "w-ls17"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Fear and money, and our own failure",
+  "right": "A stamp on five years of work"
+ },
+ "speakers": {
+  "left": "The Polit Bureau and the Central Committee of the CPI(M), May and June 2019.",
+  "right": "Narendra Modi and Amit Shah of the BJP, 23 and 25 May 2019, and Aashish Chandorkar in Swarajya, 27 May 2019."
+ },
+ "agree": [
+  {
+   "t": "The result was clear.",
+   "s": [
+    "l-cpim-ls19",
+    "r-swj-verdict19"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did Modi win?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2019"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "Because the talk was turned away from daily bread, said the Left. The BJP “could successfully shift, post Pulwama and Balakot,” to nation and enemy. That “brushed aside all other issues of day-to-day concerns of the people”. The Congress had failed to bring the parties together against it, the Central Committee added.",
+    "s": [
+     "l-cpim-ccjun19",
+     "l-cpim-ls19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2019"
+     },
+     {
+      "n": "Aashish Chandorkar in Swarajya",
+      "w": "2019"
+     }
+    ],
+    "t": "Because he had delivered, said the Right. The result was “a stamp on the politics of performance”, said {amit-shah|Amit Shah}. Gas, toilets and bank accounts had reached the poor of every caste. The voters no longer cared for famous families, wrote Chandorkar: “Just saying that the incumbent has flaws is no longer acceptable.”",
+    "s": [
+     "n-bs-2019-05-25",
+     "r-swj-verdict19"
+    ]
+   }
+  },
+  {
+   "q": "What does the result mean for the old parties?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "The Left spoke of “a severe setback”, and of itself as well. In West Bengal it was “not seen as the alternative” to {mamata-banerjee|Mamata Banerjee}, and many of its voters had gone to the BJP. In Kerala the quarrel over {#11-sabarimala-2018|the temple of Sabarimala} had cost it believers. It would have to begin again at the bottom, with work among the people.",
+    "s": [
+     "l-cpim-ccjun19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2019"
+     },
+     {
+      "n": "Aashish Chandorkar in Swarajya",
+      "w": "2019"
+     }
+    ],
+    "t": "They had been stuck in the past, said the Right. Since the sixties, said Shah, “dynasty, casteism and appeasement” had made the country ill, and the voters had now “liberated the country from these ailments”. The rules of the game had changed, wrote Chandorkar, but not the thinking of the opposition.",
+    "s": [
+     "n-bs-2019-05-25",
+     "r-swj-verdict19"
+    ]
+   }
+  },
+  {
+   "q": "Was the election fair?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2019"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "Not quite, said the Left. The BJP had won with “unprecedented money power”, helped by {#11-bonds-2017|the bonds without a name}. Most of the media had served it, and the Election Commission had looked away. In Tripura and West Bengal supporters of the party had been kept from voting by force.",
+    "s": [
+     "l-cpim-ccjun19",
+     "l-cpim-ls19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     }
+    ],
+    "t": "Yes, said the Right, and the world should learn from it. More people had voted than ever before, in heat of more than forty degrees, said {narendra-modi|Narendra Modi}. “It is not Modi’s victory, but a win of people’s hope and aspirations”, he told his supporters. In his eyes every party had to accept the word of the voters now.",
+    "s": [
+     "r-modi-win19",
+     "w-ge19"
+    ]
+   }
+  },
+  {
+   "q": "What about those who did not vote for him?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "The Left was afraid for them. In the days after the count minorities had been attacked in Haryana and Madhya Pradesh, it reported. It hoped that “the new government will be inclusive”, and called on everybody to defend the peace between the religions. It would measure the government by its deeds and not by the speech of the evening.",
+    "s": [
+     "l-cpim-ls19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     }
+    ],
+    "t": "They belong to it, said the Right. “We have to look forward and move forward along with everyone”, said Modi on the evening of the count. The Constitution was supreme. From now on there were only two castes: the poor, and those who help them out of poverty. For “secularism” he had only scorn: a false label, which nobody had dared to use this time.",
+    "s": [
+     "r-modi-win19"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Central Committee of the CPI(M)",
+    "role": "Report on the election",
+    "when": "10 June 2019",
+    "text": "The BJP has won this decisive victory on the basis of unprecedented money power",
+    "s": [
+     "l-cpim-ccjun19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP, on the evening of the count",
+    "when": "23 May 2019",
+    "text": "I might make mistakes but none of them would be with a bad intention.",
+    "s": [
+     "r-modi-win19"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Is it not easier to blame money and the media than one’s own ideas?",
+    "a": "The report names both. It says openly that the party’s own strength has become less and that it did not look like a choice in West Bengal. It ordered a review from booth to booth.",
+    "s": [
+     "l-cpim-ccjun19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Work had not been so scarce for four decades. Why did the government not say so before the vote?",
+    "a": "It said that the survey was not final. It was published on 31 May, the day after the oath, with the same number: 6.1 per cent. The government said that the way of counting was new and could not be compared.",
+    "s": [
+     "w-ge19",
+     "k-bs-jobs19",
+     "k-bs-plfs20"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress, 23 May 2019",
+   "t": "“I congratulate Narendra Modi and BJP for their victory in this election.” Soon afterwards he gave up the leadership of his party.",
+   "s": [
+    "n-aj-2019-05-24",
+    "w-rahulgandhi"
+   ]
+  },
+  {
+   "who": "Mohammad Ansari, who sells meat in Delhi, 24 May 2019",
+   "t": "“If this is not a clear message of hate against Muslims, what is?”",
+   "s": [
+    "n-aj-2019-05-24"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Balakot decide the election?",
+   "t": "The Left says so, and many observers too. Others point to the poor who had got something in the five years. Nobody can count what moved each voter.",
+   "s": [
+    "l-cpim-ccjun19",
+    "r-swj-verdict19",
+    "w-ge19"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "amit-shah",
+  "rahul-gandhi",
+  "mamata-banerjee"
+ ]
+}

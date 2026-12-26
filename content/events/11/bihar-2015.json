@@ -1,0 +1,396 @@
+{
+ "id": "bihar-2015",
+ "chapter": 11,
+ "n": 5,
+ "state": "bihar",
+ "when": "12 October 2015 to 27 July 2017",
+ "start": "2015-10-12",
+ "place": "Patna, Bihar",
+ "touches": [
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.61
+  }
+ ],
+ "title": "Two old rivals, one table",
+ "oneLine": "Two men who have fought each other for twenty years join hands to stop Narendra Modi. They win. Twenty months later one of them goes over to him.",
+ "story": [
+  {
+   "h": "The great alliance",
+   "d": "2014 and 2015",
+   "p": [
+    {
+     "t": "{lalu-prasad|Lalu Prasad} and {nitish-kumar|Nitish Kumar} both come from the movement of 1974 against Indira Gandhi and later became rivals. In 2014 the BJP and its friends win 31 of the 40 Bihar seats against both. Reckoned together the two would have had more votes. So in 2015 they stand together with the Congress. Nitish is to govern, though Lalu brings the larger flock.",
+     "s": [
+      "w-bihar15",
+      "w-nitish",
+      "w-ge14bihar",
+      "w-lalu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A word about places",
+   "d": "September and October 2015",
+   "p": [
+    {
+     "t": "In the middle of the campaign {mohan-bhagwat|Mohan Bhagwat}, the head of the RSS, tells the weekly Organiser that politics has been made with the places kept for castes, and that one should look them over. Lalu goes from village to village with it: they want to take them away from you. The BJP says at once that it will touch nothing. {amit-shah|Amit Shah} says that if the BJP loses, firecrackers will go off in Pakistan.",
+     "s": [
+      "k-nl-bhagwat15",
+      "n-dawn-2015-11-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "8 November 2015",
+   "p": [
+    {
+     "t": "The alliance wins 178 of 243 seats, the BJP and its friends 58. The single party with the most votes is the BJP all the same, with 24 of a hundred. Nitish Kumar takes the oath on 20 November. Lalu’s younger son Tejashwi becomes his deputy.",
+     "s": [
+      "w-bihar15",
+      "n-dh-2015-11-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The evening of 26 July",
+   "d": "2017",
+   "p": [
+    {
+     "t": "In July 2017 the CBI, the police of the Centre, brings a case against Lalu and his son: as minister of railways he is said to have given away two hotels for land. Tejashwi says that it is revenge and stays in office. On the evening of 26 July Nitish resigns, for the sake of his conscience, he says. {narendra-modi|Narendra Modi} congratulates him within minutes. The next morning Nitish is sworn in again, now with the BJP.",
+     "s": [
+      "n-bs-2017-07-26",
+      "w-bihar15"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dawn-2015-11-08"
+   ],
+   "h": "Bihar voters put Modi out to pasture",
+   "t": [
+    "This is not a verdict against (Modi’s) National Democratic Alliance only"
+   ],
+   "note": {
+    "t": "The speaker is Rahul Gandhi, who saw it as a verdict against the RSS.",
+    "s": [
+     "n-dawn-2015-11-08"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-bs-2017-07-26"
+   ],
+   "h": "Nitish dumps RJD, Congress; to form government with BJP",
+   "t": [
+    "I heeded to the call of my conscience and decided to resign."
+   ],
+   "note": {
+    "t": "The speaker is Nitish Kumar.",
+    "s": [
+     "n-bs-2017-07-26"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "12 October 2015",
+    "t": "The first of five rounds of voting.",
+    "s": [
+     "w-bihar15"
+    ]
+   },
+   {
+    "d": "8 November 2015",
+    "t": "The votes are counted.",
+    "s": [
+     "w-bihar15"
+    ]
+   },
+   {
+    "d": "20 November 2015",
+    "t": "Nitish Kumar takes the oath.",
+    "s": [
+     "w-bihar15"
+    ]
+   },
+   {
+    "d": "26 July 2017",
+    "t": "He resigns and breaks the alliance.",
+    "s": [
+     "n-bs-2017-07-26"
+    ]
+   },
+   {
+    "d": "27 July 2017",
+    "t": "He is sworn in again with the support of the BJP.",
+    "s": [
+     "w-bihar15"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the alliance",
+    "v": "178 of 243",
+    "note": "Lalu 80, Nitish 71, the Congress 27",
+    "s": [
+     "w-bihar15"
+    ]
+   },
+   {
+    "k": "Seats of the BJP and its friends",
+    "v": "58",
+    "note": "53 of them for the BJP",
+    "s": [
+     "w-bihar15"
+    ]
+   },
+   {
+    "k": "How long the alliance lasted in office",
+    "v": "20 months",
+    "note": "November 2015 to July 2017",
+    "s": [
+     "n-bs-2017-07-26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Bihar shows the way, and is robbed of it",
+  "right": "Beaten by arithmetic"
+ },
+ "speakers": {
+  "left": "People’s Democracy and the CPI(M) in Bihar, November and December 2015, and the party’s appeal of 2019.",
+  "right": "Amit Shah, November 2015, Narendra Modi and Sushil Modi of the BJP, July 2017, and Sudip Kar Purkayastha in Swarajya, March 2017."
+ },
+ "agree": [
+  {
+   "t": "It was a clear defeat for the BJP.",
+   "s": [
+    "l-pd-bihar15",
+    "n-dh-2015-11-08"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the BJP lose in 2015?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2015"
+     }
+    ],
+    "t": "Because its two songs no longer worked, said the Left. It promised growth by day and stirred up hatred at night. But lentils cost 200 rupees a kilo: “‘Har Har Modi’ had become ‘Arhar Modi’”. “The BJP totally miscalculated the mood of the people.” And the word of {mohan-bhagwat|Mohan Bhagwat} about the quotas opened many eyes.",
+    "s": [
+     "l-pd-bihar15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sudip Kar Purkayastha in Swarajya",
+      "w": "2017"
+     }
+    ],
+    "t": "Because three parties had added up their votes, said many on the Right. Swarajya looked deeper: “Prime Minister Narendra Modi had got some vital facts wrong in Bihar.” He had painted ten years of misrule, and yet his own party had governed there with {nitish-kumar|Nitish Kumar} for most of them. The voters knew better.",
+    "s": [
+     "r-swj-bihar17"
+    ]
+   }
+  },
+  {
+   "q": "Does the RSS want to end the quotas?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes, said the Left, and from time to time it lets it slip. The call to look the quotas over again was no accident; the upper castes who carry the RSS have never made their peace with {#8-mandal-1990|Mandal}. The people of Bihar had understood it well and given the answer at the ballot box.",
+    "s": [
+     "l-pd-bihar15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "mohan-bhagwat",
+      "w": "2015"
+     }
+    ],
+    "t": "No, said the Right. Bhagwat had said in the same month: “We support reservation. Till the time there is inequality in the society, reservation is needed.” He only objected to “politics on that”. Shah and Modi swore that no place would be taken away. Lalu had twisted a sentence and won an election with it.",
+    "s": [
+     "k-nl-bhagwat15"
+    ]
+   }
+  },
+  {
+   "q": "What did the Left gain from it?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M) in Bihar",
+      "w": "2015"
+     }
+    ],
+    "t": "Three seats, all for the most radical of its parties, and four per cent of the votes. Six parties of the Left had stood on their own. “The unity at the state level did not percolate down to the grassroots level”, wrote the CPI(M) in its report. Still it was glad of the “crushing defeat” of the other side.",
+    "s": [
+     "l-pd-biharcpm15",
+     "l-pd-bihar15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2015"
+     }
+    ],
+    "t": "The Right hardly noticed the Left in Bihar any more. It looked at the two winners. “We respect the mandate of the people of Bihar”, said {amit-shah|Amit Shah} and wished them well. Seshadri Chari of the RSS spoke of “serious introspection”. Less than two years later the BJP governed in Patna all the same.",
+    "s": [
+     "n-dh-2015-11-08",
+     "n-bs-2017-07-26"
+    ]
+   }
+  },
+  {
+   "q": "Was Nitish Kumar allowed to change sides?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), election appeal",
+      "w": "2019"
+     }
+    ],
+    "t": "No, said the Left. The people had voted against the BJP, and he brought it into the government. The BJP had “lured away” the chief minister and stolen a result that it could not win. It did the same in Goa, Manipur and Arunachal Pradesh. Whoever wants another partner should ask the voters.",
+    "s": [
+     "l-cpim-reclaim19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2017"
+     },
+     {
+      "n": "Sushil Modi, BJP",
+      "w": "2017"
+     }
+    ],
+    "t": "He had to, said the Right. A chief minister who has staked his name on clean hands can’t sit beside a deputy with a case of corruption. “Many many congratulations to Nitish Kumar for joining the fight against corruption”, wrote {narendra-modi|Narendra Modi}. With the BJP he had governed well once before.",
+    "s": [
+     "n-bs-2017-07-26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Weekly of the CPI(M)",
+    "when": "10 November 2015",
+    "text": "The BJP totally miscalculated the mood of the people.",
+    "s": [
+     "l-pd-bihar15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP",
+    "when": "26 July 2017",
+    "text": "Many many congratulations to Nitish Kumar for joining the fight against corruption.",
+    "s": [
+     "n-bs-2017-07-26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Lalu Prasad had been convicted of corruption in 2013. Did that not trouble the Left?",
+    "a": "Its parties stood apart from the alliance in 2015, also for that reason. Its papers praised the result and not the man. In 2020 the Left joined hands with his party after all.",
+    "s": [
+     "l-pd-biharcpm15",
+     "l-pd-bihar20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Would the BJP also have been so glad if one of its own men had been charged?",
+    "a": "A newspaper counted in 2024: of 25 politicians of other parties who had joined the BJP or its friends while cases ran against them, 23 had seen those cases closed or put to sleep. The minister Nirmala Sitharaman said that her party “welcomes everybody”.",
+    "s": [
+     "k-scr-23of25",
+     "l-cpim-reclaim19"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Lalu Prasad, August 2017",
+   "t": "He called his old friend “paltu Ram”, the man who turns over. All had been planned long before, he said.",
+   "s": [
+    "k-bs-paltu17",
+    "n-bs-2017-07-26"
+   ]
+  },
+  {
+   "who": "Seshadri Chari of the RSS, November 2015",
+   "t": "“We have to do serious introspection”, he said on the day of the count.",
+   "s": [
+    "n-dawn-2015-11-08"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Nitish stay with the BJP?",
+   "t": "In August 2022 he went back to Lalu’s party, and in January 2024 again to the BJP. Chapters 12 and 13 will tell of it.",
+   "s": [
+    "w-nitish"
+   ]
+  },
+  {
+   "q": "What became of the case of the hotels?",
+   "t": "In October 2025 a court in Delhi put the charges to Lalu Prasad, his wife and Tejashwi, and in November 2026 the High Court let them stand. All three say that they are not guilty. There is no verdict.",
+   "s": [
+    "k-np-hotel26",
+    "k-etv-hotel26"
+   ]
+  }
+ ],
+ "people": [
+  "nitish-kumar",
+  "lalu-prasad",
+  "narendra-modi",
+  "amit-shah",
+  "mohan-bhagwat"
+ ]
+}

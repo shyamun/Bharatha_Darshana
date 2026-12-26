@@ -1,0 +1,437 @@
+{
+ "id": "gst-2017",
+ "chapter": 11,
+ "n": 10,
+ "when": "3 August 2016 to 1 July 2017",
+ "start": "2017-07-01",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "gujarat",
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Surat",
+   "lon": 72.83,
+   "lat": 21.17
+  }
+ ],
+ "title": "One tax at midnight",
+ "oneLine": "The great hall of Parliament is lit up in the night as in August 1947. This time a tax is born.",
+ "story": [
+  {
+   "h": "Seventeen taxes",
+   "d": "Until 2016",
+   "p": [
+    {
+     "t": "A lorry that drove across India stood still at every state border, because each state had taxes of its own. For more than fifteen years governments had worked on one tax for all, the GST. The first draft came from a committee under a communist, Asim Dasgupta of West Bengal. The Congress wanted it, and the BJP held it up; among those against it was the chief minister of Gujarat, {narendra-modi|Narendra Modi}.",
+     "s": [
+      "w-gst",
+      "r-jaitley-gst18",
+      "k-dc-gst13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nobody against it",
+   "d": "3 August 2016",
+   "p": [
+    {
+     "t": "Now Modi is Prime Minister and wants it himself. In the upper house 203 members vote for the change of the Constitution, and nobody votes against it. Only the party from Tamil Nadu walks out. From then on a council of the ministers of finance of all the states decides about the rates. For five years Delhi promises to make good what a state loses.",
+     "s": [
+      "n-bs-2016-08-03",
+      "w-gst",
+      "r-jaitley-gst18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Midnight",
+   "d": "30 June to 1 July 2017",
+   "p": [
+    {
+     "t": "The President and the Prime Minister start it at the stroke of twelve. “With GST, the dream of one India, great India, will come true”, says Modi. The Congress, the communists and others have stayed at home. Outside, traders ask which rate they should put on their bills tomorrow. There are five of them, from nothing to 28 per cent.",
+     "s": [
+      "w-gst",
+      "n-dawn-2017-07-01",
+      "n-aj-2017-06-30"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The small ones",
+   "d": "July 2017 to 2025",
+   "p": [
+    {
+     "t": "Whoever sells goods for more than two million rupees a year must now send forms over the internet, several times a year. Millions of small firms are not ready for that, says Mamata Banerjee. {rahul-gandhi|Rahul Gandhi} names the tax after the robber chief of a famous film: Gabbar Singh. The council lowers one rate after the other. In September 2025 two main rates remain, five and eighteen per cent.",
+     "s": [
+      "l-pd-gst17",
+      "w-gst",
+      "n-bs-2017-10-24",
+      "k-bs-gst26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-bs-2016-08-03"
+   ],
+   "h": "Constitution Amendment Bill on GST passed by Rajya Sabha",
+   "t": [
+    "The rate has to come down, the rate must be reasonable."
+   ],
+   "note": {
+    "t": "The speaker is Arun Jaitley.",
+    "s": [
+     "n-bs-2016-08-03"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2017-06-30"
+   ],
+   "h": "Indian businesses brace for chaos amid GST tax reform",
+   "t": [
+    "What tax rate will be applicable in such a scenario? We don’t know yet."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-dawn-2017-07-01"
+   ],
+   "h": "While people have reservations India launches national tax",
+   "t": [
+    "The old India was economically fragmented. The new India will create one tax, one market for one nation"
+   ],
+   "note": {
+    "t": "The speaker is Arun Jaitley.",
+    "s": [
+     "n-dawn-2017-07-01"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-bs-2017-10-24"
+   ],
+   "h": "Rahul calls GST ‘Gabbar Singh Tax’, says people are tormented by Modi",
+   "t": [
+    "The people are tormented by Narendra Modi and they will no longer remain silent. They will speak out."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "3 August 2016",
+    "t": "The upper house votes for the change of the Constitution.",
+    "s": [
+     "n-bs-2016-08-03"
+    ]
+   },
+   {
+    "d": "1 July 2017",
+    "t": "The tax begins at midnight.",
+    "s": [
+     "w-gst"
+    ]
+   },
+   {
+    "d": "23 October 2017",
+    "t": "Rahul Gandhi speaks of the “Gabbar Singh Tax”.",
+    "s": [
+     "n-bs-2017-10-24"
+    ]
+   },
+   {
+    "d": "22 September 2025",
+    "t": "Two main rates remain.",
+    "s": [
+     "w-gst"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Votes in the upper house",
+    "v": "203 to 0",
+    "s": [
+     "n-bs-2016-08-03"
+    ]
+   },
+   {
+    "k": "Old taxes replaced",
+    "v": "17",
+    "s": [
+     "r-jaitley-gst18"
+    ]
+   },
+   {
+    "k": "Firms that pay the tax",
+    "v": "6.65 million, then 16 million",
+    "note": "2017 and 2026",
+    "s": [
+     "k-bs-gst26"
+    ]
+   },
+   {
+    "k": "Rates at the beginning",
+    "v": "0, 5, 12, 18 and 28 per cent",
+    "s": [
+     "w-gst"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The states lose their purse",
+  "right": "One nation, one market"
+ },
+ "speakers": {
+  "left": "The CPI(M): Polit Bureau, June 2017, and Central Committee, July 2017, and Thomas Isaac of Kerala, 2016.",
+  "right": "Narendra Modi and Arun Jaitley of the BJP, July 2017, and Jaitley in his article of December 2018."
+ },
+ "agree": [
+  {
+   "t": "Many taxes on top of each other were bad for everybody.",
+   "s": [
+    "r-jaitley-gst18",
+    "k-itv-isaac16"
+   ]
+  },
+  {
+   "t": "The rates had to come down.",
+   "s": [
+    "n-bs-2016-08-03",
+    "l-pd-gst17"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who carries the burden?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "The small people, said the Left. The tax put new burdens on “small and tiny enterprises, traders and unorganised sector occupations”. A rich man and a day labourer pay the same rate on their soap. The Polit Bureau had warned the evening before of “an all-round increase in the prices of consumer goods”. Where a rate went down, the big firms kept the difference.",
+    "s": [
+     "l-pd-gst17",
+     "l-cpim-gst17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "Less than before, said the Right. “The Congress legacy of indirect tax was a 31% tax”, wrote {arun-jaitley|Arun Jaitley}, hidden in the price so that nobody saw it. Whoever sold goods for less than two million rupees a year paid nothing at all, and up to ten million one could pay a flat one per cent. The council had lowered the rates again and again.",
+    "s": [
+     "r-jaitley-gst18"
+    ]
+   }
+  },
+  {
+   "q": "Do the states keep their freedom?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2017"
+     },
+     {
+      "n": "Thomas Isaac",
+      "w": "2016"
+     }
+    ],
+    "t": "Hardly, said the party in Delhi. A state could no longer decide by itself what it taxes, and “the GST regime has undermined the federal structure”. But the Left was not of one mind. Its own minister of finance in Kerala was for it: “Kerala is a consumer State”, said Thomas Isaac, and the tax goes to the place where people buy.",
+    "s": [
+     "l-pd-gst17",
+     "k-itv-isaac16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2017"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "They decide together, said the Right. Modi praised the tax as a model of states and Centre working hand in hand. As {vallabhbhai-patel|Sardar Patel} had once joined the country, he said, so this joined the economy. And nobody went short: “The States were guaranteed that for the first five years they will be ensured a 14% annual revenue increase.”",
+    "s": [
+     "p-pib-gst17",
+     "r-jaitley-gst18"
+    ]
+   }
+  },
+  {
+   "q": "Was it done too fast?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "Yes, said the Left. On the last day before the start the Centre “has not yet framed the rules” that were to keep prices from rising. And the small workshops lost a shelter: up to now they had been free of the old tax until 15 million rupees a year, now it would be half of that. The communists stayed away from the feast at midnight.",
+    "s": [
+     "l-cpim-gst17",
+     "w-gst"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2017"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2017"
+     }
+    ],
+    "t": "After seventeen years one could not speak of haste, said the Right. “The old India was economically fragmented”, said Jaitley in the hall. Somebody had to have the courage to begin. Modi promised an administration of taxes that would be simpler and easier to see through, and that helps against corruption. He gave the three letters a meaning of his own: Good and Simple Tax.",
+    "s": [
+     "n-dawn-2017-07-01",
+     "p-pib-gst17",
+     "w-gst"
+    ]
+   }
+  },
+  {
+   "q": "Why so many rates?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "The Left did not complain about the number of rates. It complained about what stood in which list. In its eyes the whole tax was “part of the neo-liberal drive of the Modi government”, because it rests on what people buy and not on what they own. It asked for low rates on what the poor need and relief for the smallest firms.",
+    "s": [
+     "l-pd-gst17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "The Congress wanted one rate for everything. The Right found that unjust as long as so many are poor. Food should be free of tax and a luxury should not. But in time the rates could come together, wrote Jaitley: “A future road map could well be to work towards a single standard rate instead of two standard rates of 12% and 18%.” In 2025 it came to that.",
+    "s": [
+     "r-jaitley-gst18",
+     "k-bs-slab18",
+     "k-bs-gst26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Central Committee of the CPI(M)",
+    "role": "Resolution on the tax",
+    "when": "July 2017",
+    "text": "There is an imminent threat of inflation and all-round increase in the prices of consumer goods.",
+    "s": [
+     "l-pd-gst17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, in the Central Hall of Parliament",
+    "when": "1 July 2017",
+    "text": "With GST, the dream of one India, great India, will come true.",
+    "s": [
+     "n-dawn-2017-07-01"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "A communist had drafted the first version of the tax. Why did his party stay away from the birth?",
+    "a": "Because the tax of 2017 was not the one it had wanted, it says: it took too much from the states and protected the small too little. Its government in Kerala joined in all the same and has sat in the council ever since.",
+    "s": [
+     "w-gst",
+     "l-pd-gst17",
+     "k-itv-isaac16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "As chief minister Modi had fought against this tax. What had changed?",
+    "a": "In 2013 he had reckoned that Gujarat would lose 14,000 crore rupees a year. His government had called the draft “completely against the tenets of fiscal federalism”. The tax of 2017 came with a promise: for five years Delhi would make good the losses.",
+    "s": [
+     "k-dc-gst13",
+     "r-jaitley-gst18"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mamata Banerjee, Trinamool Congress, June 2017",
+   "t": "She warned of a “chaotic situation”, and her party stayed away from the midnight hour.",
+   "s": [
+    "n-aj-2017-06-30",
+    "w-gst"
+   ]
+  },
+  {
+   "who": "Praveen Khandelwal, for the traders, June 2017",
+   "t": "He asked which rate would apply to which goods: “We don’t know yet.”",
+   "s": [
+    "n-aj-2017-06-30"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much did the tax slow the economy down?",
+   "t": "Growth had fallen to 5.7 per cent in the spring of 2017, before the tax began. Some economists blame the end of the old notes, others the firms that emptied their stores before 1 July. Both came so close together that one can hardly separate them.",
+   "s": [
+    "w-demon16"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "arun-jaitley",
+  "rahul-gandhi",
+  "vallabhbhai-patel"
+ ]
+}

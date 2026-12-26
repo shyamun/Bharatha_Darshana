@@ -1,0 +1,400 @@
+{
+ "id": "land-2015",
+ "chapter": 11,
+ "n": 2,
+ "when": "31 December 2014 to 31 August 2015",
+ "start": "2014-12-31",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Suit and boot",
+ "oneLine": "A government with a great majority wants land for roads and factories. The farmers do not let it have its way.",
+ "story": [
+  {
+   "h": "A decree on the last day of the year",
+   "d": "31 December 2014",
+   "p": [
+    {
+     "t": "A law of 2013 has made it hard to take land from farmers. Private firms need the consent of eighty per cent of the owners, and somebody has to find out first what will become of the village. On the last day of 2014 the government changes this by decree. For five purposes, from defence to roads, cheap flats and industrial corridors, neither is needed any more.",
+     "s": [
+      "w-larr",
+      "l-cpim-land15",
+      "r-jaitley-land15",
+      "p-prs-land15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In the two houses",
+   "d": "March and April 2015",
+   "p": [
+    {
+     "t": "In the Lok Sabha the government has the votes, in the upper house it does not. So it issues the decree a second time. {arun-jaitley|Arun Jaitley} offers talks: “It is not a prestige issue for us”. On 20 April {rahul-gandhi|Rahul Gandhi} stands up. This, he says, is a government of the “suit and boot”. In January {narendra-modi|Narendra Modi} had received the American president in a suit with his own name woven into it. The word sticks.",
+     "s": [
+      "k-li-land15",
+      "n-bs-2015-03-28",
+      "k-gn-suit15",
+      "k-quint-suit"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A death at the rally",
+   "d": "22 April 2015",
+   "p": [
+    {
+     "t": "At a rally against the bill in the middle of Delhi a farmer from Rajasthan takes his own life. He leaves a note about his ruined harvest. The parties accuse each other and the police of having looked on.",
+     "s": [
+      "n-aj-2015-04-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Friends who say no",
+   "d": "May and June 2015",
+   "p": [
+    {
+     "t": "The decree is issued a third time, and a committee of both houses looks at the bill. Now farmers’ and workers’ unions that belong to the family of the RSS speak against it too. They want the consent of the owners back.",
+     "s": [
+      "k-li-land15",
+      "n-bs-2015-06-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On the radio",
+   "d": "30 August 2015",
+   "p": [
+    {
+     "t": "On a Sunday Modi speaks on the radio, as he does every month. The decree shall lapse, he says: the voice of the farmers is the most important for him. The next day it is over. The law of 2013 stands. Several states governed by the BJP now want land laws of their own.",
+     "s": [
+      "n-dh-2015-08-30",
+      "k-li-land15",
+      "k-bs-stateland15"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-bs-2015-03-28"
+   ],
+   "h": "Not making it ‘prestige’ issue: Govt on Land Ordinance",
+   "t": [
+    "We brought nine amendments to our original Bill and are still willing to sit with opposition parties"
+   ],
+   "note": {
+    "t": "The speaker is Arun Jaitley.",
+    "s": [
+     "n-bs-2015-03-28"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-bs-2015-05-12"
+   ],
+   "h": "Land bill back in LS, Rahul leads oppn attack",
+   "t": [
+    "This government wants to give land to crony capitalists and its industrialist friends"
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-dh-2015-08-30"
+   ],
+   "h": "Modi Lets Land Acquisition Ordinance Lapse Amid Opposition Pressure",
+   "t": [
+    "There is no confusion now",
+    "Now, there is neither any need to be scared nor should anybody try to scare (farmers)."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "31 December 2014",
+    "t": "The first decree.",
+    "s": [
+     "k-li-land15"
+    ]
+   },
+   {
+    "d": "3 April 2015",
+    "t": "The second.",
+    "s": [
+     "k-li-land15"
+    ]
+   },
+   {
+    "d": "20 April 2015",
+    "t": "Rahul Gandhi speaks of the “suit and boot”.",
+    "s": [
+     "k-gn-suit15"
+    ]
+   },
+   {
+    "d": "30 May 2015",
+    "t": "The third decree.",
+    "s": [
+     "k-li-land15"
+    ]
+   },
+   {
+    "d": "31 August 2015",
+    "t": "The decree lapses.",
+    "s": [
+     "k-li-land15"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Consent needed for private projects",
+    "v": "80 per cent of the owners",
+    "note": "Law of 2013. The decree dropped it for five purposes",
+    "s": [
+     "p-prs-land15"
+    ]
+   },
+   {
+    "k": "Decrees in eight months",
+    "v": "3",
+    "s": [
+     "k-li-land15"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The land belongs to those who till it",
+  "right": "Without land no road, no school, no work"
+ },
+ "speakers": {
+  "left": "The CPI(M) in its note of January 2015 and its Central Committee, March 2015.",
+  "right": "Arun Jaitley of the BJP, January and March 2015, and Narendra Modi, August 2015."
+ },
+ "agree": [
+  {
+   "t": "The law of 1894 was unjust to farmers.",
+   "s": [
+    "l-cpim-land15",
+    "r-jaitley-land15"
+   ]
+  },
+  {
+   "t": "Whoever loses land must be paid well for it.",
+   "s": [
+    "r-jaitley-land15",
+    "l-cpim-land15"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whom did the change serve?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "The companies, said the Left. The changes were “deeply anti-farmer and pro-corporate and must be opposed”, and the party made a play on words of it: “Modi Raj is Company Raj.” The list of the five purposes was so long that it covered almost everything, it argued. A road or a corridor needs land for its builders, and the farmer would no longer be asked. For the party this led back towards the law of the British of 1894.",
+    "s": [
+     "l-cpim-land15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     }
+    ],
+    "t": "The villages, said the Right. “Almost all the exempted purposes benefit rural India”, wrote Jaitley four days after the decree. Roads, power lines, water and houses for the poor were built there. “The State needs land for any form of development.” Nobody touched the money that the owners get. On the contrary, it would now also be paid under thirteen other laws, for railways and highways for instance, which the old rule had left out.",
+    "s": [
+     "r-jaitley-land15",
+     "k-li-land15"
+    ]
+   }
+  },
+  {
+   "q": "Should the farmer be able to say no?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes, said the Left. Without the inquiry nobody would ask any more what becomes of tenants and farm workers, who live from land that they do not own. The chapter of the law on food, which protects good fields, was “nullified” too, it wrote. The decree “ignores genuine concerns of farmers and millions of persons dependent on land”.",
+    "s": [
+     "l-cpim-land15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     }
+    ],
+    "t": "Not always, said the Right. “A larger public interest always prevails over private interest”, wrote Jaitley. But he set a condition: whoever loses the land “has to be more than adequately compensated”. A law must not “mandate that India does not grow”. It was the way that the law of 2013 went about it which made it nearly impossible to build a hospital or a school.",
+    "s": [
+     "r-jaitley-land15"
+    ]
+   }
+  },
+  {
+   "q": "Why did the government give in?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "Because the farmers stood up, said the Left. In March the party had called for the “anti-farmer piece of legislation” to be stopped and had joined the marches of many unions. It would join the agitation of the farmers’ and workers’ unions, it promised. In the upper house the government had no majority, and there the opposition blocked the bill until the session ended. When the decree ran out, the parties of the opposition celebrated it at a rally in Patna as their victory.",
+    "s": [
+     "l-pd-cc15",
+     "k-li-land15",
+     "n-dh-2015-08-30"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2015"
+     }
+    ],
+    "t": "Because it listens, said Modi. “I have said time and again I am ready to accept any suggestion that is in farmers’ interest”, he told the country on the radio. People had been frightened with untruths, and he wanted to take away the fear. The better pay for the owners under the thirteen other laws stayed, by an order of the same days.",
+    "s": [
+     "n-dh-2015-08-30",
+     "k-li-land15"
+    ]
+   }
+  },
+  {
+   "q": "Did the government know the villages?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "It knew the owners of the factories better, said the Left. Land could be kept for years without a brick being laid, the party warned, and that would “encourage speculative activity”. The old rule had said: what lies idle for five years goes back. The decree opened the time limit. Whoever wants to deal in land, not to build on it, gains by that.",
+    "s": [
+     "l-cpim-land15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Unions of the RSS family",
+      "w": "2015"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     }
+    ],
+    "t": "Here the Right was of two minds. The farmers’ union and the workers’ union close to the RSS demanded that the owners be asked again. Jaitley held against his critics that a new town without schools and hospitals was “inherently incomplete”, and the law of 2013 forbade the state to take land for private ones. In the end his own camp helped to stop him.",
+    "s": [
+     "n-bs-2015-06-22",
+     "r-jaitley-land15"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Note of the party on the decree",
+    "when": "17 January 2015",
+    "text": "This amendment widens the scope of those who can grab land.",
+    "s": [
+     "l-cpim-land15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister of finance, BJP",
+    "when": "4 January 2015",
+    "text": "Development and justice to the land owner must coexist.",
+    "s": [
+     "r-jaitley-land15"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left itself took land by force for factories in Singur and Nandigram. Could it speak for farmers?",
+    "a": "Its opponents asked that often. {#10-nandigram-2007|Fourteen people had died there} under a communist government, and the party lost West Bengal over it. In its note of 2015 it says nothing about its own past. The law of 2013 was partly an answer to those very events.",
+    "s": [
+     "w-nandigram-v",
+     "l-cpim-land15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP had voted for the law of 2013 in Parliament. Why did it want to change it fifteen months later?",
+    "a": "Jaitley said that the law had proved impossible to work with and was full of mistakes in drafting. In 2013 his party had supported it in the Lok Sabha, and in this article he does not say why it saw no mistakes then.",
+    "s": [
+     "r-jaitley-land15",
+     "k-oi-land13"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress, 20 April 2015",
+   "t": "“The land price is increasing at a fast rate and your corporate friends want that land.”",
+   "s": [
+    "k-gn-suit15"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Has the strict law slowed down the building of roads and factories?",
+   "t": "The supporters of the change said yes. A list of the finance ministry from February 2015 named 804 projects that stood still. Land was given as the reason for 66 of them. For a third no clear reason was named.",
+   "s": [
+    "r-jaitley-land15",
+    "k-factly-land15"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "arun-jaitley",
+  "rahul-gandhi"
+ ]
+}

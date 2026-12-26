@@ -36,7 +36,9 @@ Chapter 9 (1998–2004) is written: sixteen events at the Centre and thirteen st
 
 Chapter 10 (2004–2014) is written: seventeen events at the Centre and fourteen stories from the states (Gujarat, Bihar, Chhattisgarh, Maharashtra, West Bengal, Tamil Nadu, Uttar Pradesh twice, Odisha, Jammu and Kashmir, Karnataka, Assam, Kerala, Telangana). Version 0.14. It ends on 26 May 2014, when Narendra Modi was sworn in.
 
-Every one of these 259 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the ten chapters.
+Chapter 11 (2014–2019) is written: sixteen events at the Centre and sixteen stories from the states (Delhi twice, Jammu and Kashmir, Telangana, Uttar Pradesh twice, Bihar, Assam, Gujarat, Rajasthan, Madhya Pradesh, Karnataka, Maharashtra, Tamil Nadu, Tripura, Kerala). Version 0.15. It ends on 30 May 2019, when Narendra Modi was sworn in again.
+
+Every one of these 291 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the eleven chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -55,13 +57,23 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 | | Years | Working title |
 |---|---|---|
-| 11 | 2014–2019 | Modi's first term |
 | 12 | 2019–2024 | Modi's second term |
 | 13 | 2024–2026 | Modi's third term |
 
-Chapter 11 begins with the government of Narendra Modi, sworn in on 26 May 2014. The election of 2014 is told in Chapter 10.
+Chapter 12 begins with the second government of Narendra Modi, sworn in on 30 May 2019. The election of 2019 is told in Chapter 11.
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+
+### Chapter 11
+
+All planned stories are written. Every story and every fact for the states was checked twice against its sources.
+
+Also open:
+
+- Cases that are still before the courts and will need a new look: Dadri, Pehlu Khan (the appeal), Una (appeals, if any), Gauri Lankesh, M. M. Kalburgi, Bhima Koregaon (the trial, and the report of the commission), Kanhaiya Kumar and others (JNU), Rohith Vemula (the new inquiry), the hotels of the railways (Lalu Prasad and Tejashwi Yadav), the inspector of Thoothukudi, the report on Mandsaur before the Supreme Court, the nine judges on Sabarimala, the slips for the register in Assam, the punishment for the instant divorce, the law on judges.
+- Words that were looked for and not found are named on the pages.
+- More stories from the states and the Centre, if the owner wants them: Bargari (2015), Jallikattu (2017), the Patels and the Marathas (2015 to 2018), Vyapam (2013 to 2015), Kathua (2018), the flood in Kerala (2018), Panchkula (2017), Nirav Modi and Vijay Mallya (2016 to 2018), the CBI at midnight (2018).
+- Pictures for people who have none.
 
 ### Chapter 10
 
@@ -157,7 +169,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 219 of the 292 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 223 of the 296 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

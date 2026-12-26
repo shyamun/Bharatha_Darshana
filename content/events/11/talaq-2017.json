@@ -1,0 +1,385 @@
+{
+ "id": "talaq-2017",
+ "chapter": 11,
+ "n": 11,
+ "when": "22 August 2017 to 30 July 2019",
+ "start": "2017-08-22",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "uttarakhand"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Kashipur",
+   "lon": 78.96,
+   "lat": 29.21
+  }
+ ],
+ "title": "The word said three times",
+ "oneLine": "A letter ends a marriage of many years. The woman who gets it does not burn it. She takes it to the highest court.",
+ "story": [
+  {
+   "h": "The letter",
+   "d": "2015",
+   "p": [
+    {
+     "t": "Shayara Bano from Kashipur in the north has been married since 2002 and has two children. In October 2015 her husband sends her a paper on which stands three times the word talaq: divorce. Among many Sunni Muslims in India that is enough. The Koran does not know this way, and Pakistan and Bangladesh have long forbidden it. She goes to the Supreme Court, and women’s groups and other divorced women join her.",
+     "s": [
+      "w-talaq",
+      "k-open-shayara"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three to two",
+   "d": "22 August 2017",
+   "p": [
+    {
+     "t": "Five judges sit, each of another faith. Three of them reject the instant divorce. Two want to leave the matter to Parliament. The council of scholars that speaks for many Muslims had defended the custom before the court. “This is a historic day”, says Shayara Bano. She asks the politicians not to make politics of it.",
+     "s": [
+      "w-talaq",
+      "n-dawn-2017-08-22",
+      "n-bs-2017-08-22",
+      "r-org-talaq17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Prison for the husband?",
+   "d": "December 2017",
+   "p": [
+    {
+     "t": "The government brings in a law. Whoever pronounces the three words may go to prison for up to three years. The Lok Sabha passes it on the day on which it is brought in. In the upper house the opposition holds it up. The divorce is void anyway, it says: why should a man be locked up for a word that has no effect?",
+     "s": [
+      "w-talaq",
+      "p-ls-talaq17",
+      "l-karat-talaq18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "By decree and by vote",
+   "d": "September 2018 to July 2019",
+   "p": [
+    {
+     "t": "Twice the government puts the law in force by decree. After the election of 2019 {narendra-modi|Narendra Modi}’s government brings it in again, and the upper house agrees by 99 votes to 84. The wife or her relatives must bring the complaint, and only a judge may grant bail. Since then men have asked the Supreme Court to strike down the punishment. In January 2025 it demanded to know how many had been charged. We have found no judgment.",
+     "s": [
+      "w-talaq",
+      "w-talaqact",
+      "k-onm-talaq25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dawn-2017-08-22"
+   ],
+   "h": "India’s top court rules instant ‘triple talaq’ divorce unconstitutional",
+   "t": [
+    "I appeal to the people to not politicise this issue and accept Supreme Court’s verdict on triple talaq"
+   ],
+   "note": {
+    "t": "The speaker is Shayara Bano.",
+    "s": [
+     "n-dawn-2017-08-22"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-bs-2017-12-29"
+   ],
+   "h": "Triple Talaq bill bats for women’s right: Ravi Shankar Prasad",
+   "t": [
+    "This law was needed as our Muslim sisters and daughters were being thrown out."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "22 August 2017",
+    "t": "The Supreme Court ends the instant divorce, three to two.",
+    "s": [
+     "w-talaq"
+    ]
+   },
+   {
+    "d": "28 December 2017",
+    "t": "The Lok Sabha passes the law for the first time.",
+    "s": [
+     "n-bs-2017-12-29"
+    ]
+   },
+   {
+    "d": "September 2018",
+    "t": "The law comes by decree.",
+    "s": [
+     "w-talaq"
+    ]
+   },
+   {
+    "d": "30 July 2019",
+    "t": "The upper house agrees, 99 to 84.",
+    "s": [
+     "w-talaq"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "The judges",
+    "v": "3 to 2",
+    "s": [
+     "w-talaq"
+    ]
+   },
+   {
+    "k": "Punishment in the law",
+    "v": "Up to 3 years in prison",
+    "s": [
+     "w-talaqact"
+    ]
+   },
+   {
+    "k": "The vote in the upper house, 30 July 2019",
+    "v": "99 to 84",
+    "s": [
+     "w-talaq"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Yes to the judgment, no to the prison",
+  "right": "Justice after thirty years"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), August 2017, and Brinda Karat, January 2018.",
+  "right": "Prafulla Ketkar in Organiser, August 2017, and Ravi Shankar Prasad of the BJP, 2017 and 2018."
+ },
+ "agree": [
+  {
+   "t": "The instant divorce was unjust and had to go.",
+   "s": [
+    "l-cpim-talaq17",
+    "r-org-talaq17"
+   ]
+  },
+  {
+   "t": "Muslim women brought this about themselves.",
+   "s": [
+    "r-org-talaq17",
+    "l-karat-talaq18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the judgment mean?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "A gain for women, said the Left on the same day. The Polit Bureau “welcomes the Supreme Court verdict treating arbitrary and instant triple talaq as illegal”. It wanted to read the judgments of all five before it said more. That three judges out of five were enough did not trouble it. The next question for the party was whether the government would now help these women or use them.",
+    "s": [
+     "l-cpim-talaq17",
+     "l-karat-talaq18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prafulla Ketkar in Organiser",
+      "w": "2017"
+     }
+    ],
+    "t": "The end of an injustice of 1986, said the Right. In that year {rajiv-gandhi|Rajiv Gandhi} had cancelled a judgment in favour of a divorced woman, {#7-shah-bano-1985|Shah Bano}. Organiser called his law “the most gender insensitive move undertaken to appease the Muslim fundamentalists”. The credit now should go “to the collective efforts of the Muslim women”. It was a question of justice, not of votes.",
+    "s": [
+     "r-org-talaq17"
+    ]
+   }
+  },
+  {
+   "q": "Should a husband go to prison for it?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2018"
+     }
+    ],
+    "t": "No, said the Left. “The right to divorce or the act of divorce itself is not a criminal offence”, wrote {brinda-karat|Brinda Karat}. A Hindu who leaves his wife is not locked up. And who shall pay for the children when the father sits in jail? The law had been made “without any discussion at all with those who are affected”. It was “fundamentally flawed”.",
+    "s": [
+     "l-karat-talaq18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ravi Shankar Prasad, BJP",
+      "w": "2017"
+     }
+    ],
+    "t": "Yes, said the Right, or the judgment stays on paper. Even after August 2017 women were turned out with three words. “This law was needed as our Muslim sisters and daughters were being thrown out”, said the minister of law. The government told the Supreme Court later that only the threat of punishment stops the custom. It called it a wrong against the public, not only against one wife.",
+    "s": [
+     "n-bs-2017-12-29",
+     "k-onm-talaq25"
+    ]
+   }
+  },
+  {
+   "q": "Was it about women or about Muslims?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2018"
+     }
+    ],
+    "t": "About Muslims, said the Left. “The credentials of the Modi government in being concerned about women’s rights are questionable”, wrote Karat. If it cared for women, it would have asked the groups that had worked for years for a just law. For the party this was one more way to set the majority against a minority.",
+    "s": [
+     "l-karat-talaq18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ravi Shankar Prasad, BJP",
+      "w": "2017"
+     }
+    ],
+    "t": "About women, said the Right. “The issue is not of religion, the issue is not of faith”, the minister told the Lok Sabha. “It is only about women’s right, dignity and equality.” Muslim countries had abolished the custom long ago. Why should a republic that calls itself secular be the last to keep it?",
+    "s": [
+     "p-ls-talaq17",
+     "n-bs-2017-12-29",
+     "w-talaq"
+    ]
+   }
+  },
+  {
+   "q": "What should come next?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2018"
+     }
+    ],
+    "t": "Reform from within and with the women, said the Left. “Personal laws of all communities give the right to divorce to both men and women”, wrote Karat, and all of them still treat women worse than men in some way. A single code imposed from above the party does not want: “Uniformity does not guarantee equality.”",
+    "s": [
+     "l-karat-talaq18",
+     "l-karat-uniform16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prafulla Ketkar in Organiser",
+      "w": "2017"
+     }
+    ],
+    "t": "One law for all, says the Right in the long run. For the moment Organiser turned to the Muslims: “It is time for the reformist voices in the Muslim community to come forward”. A lack of courage among politicians had kept the women waiting for three decades, “in the name of secularism”. In 2020 Shayara Bano joined the BJP.",
+    "s": [
+     "r-org-talaq17",
+     "k-bs-shayara20"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "brinda-karat",
+    "who": "Brinda Karat",
+    "role": "CPI(M), in People’s Democracy",
+    "when": "7 January 2018",
+    "text": "The bill is fundamentally flawed.",
+    "s": [
+     "l-karat-talaq18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ravi Shankar Prasad",
+    "role": "Minister of law, BJP",
+    "when": "28 December 2017",
+    "text": "It is only about women’s right, dignity and equality.",
+    "s": [
+     "n-bs-2017-12-29"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left welcomed the judgment and voted against the law. Did it leave the women alone with their judgment?",
+    "a": "It answers that the judgment itself made the divorce void: whoever utters the words is still married and must pay. The state should help the woman to get her money. A man in jail earns none.",
+    "s": [
+     "l-karat-talaq18",
+     "l-cpim-talaq17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The government speaks of the dignity of deserted wives. Why only of the Muslim ones?",
+    "a": "Its answer is that only there a man could end a marriage in a minute. Its critics say that women of every faith are left by their husbands without any divorce, and that no law threatens those men with prison.",
+    "s": [
+     "p-ls-talaq17",
+     "w-talaq"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Asaduddin Owaisi, member for Hyderabad, December 2018",
+   "t": "“If your faith is your faith, then my faith should also be my faith.”",
+   "s": [
+    "k-quint-talaq18"
+   ]
+  },
+  {
+   "who": "Shayara Bano, 22 August 2017",
+   "t": "“The Supreme Court judges must have understood all the issues.”",
+   "s": [
+    "n-bs-2017-08-22"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Has the law helped?",
+   "t": "The government says that the threat works. Some of the women who had sued told reporters five years later that they were neither married nor divorced and lived without money. How many men have been charged or convicted, nobody has published in full.",
+   "s": [
+    "k-onm-talaq25",
+    "w-talaqact"
+   ]
+  }
+ ],
+ "people": [
+  "brinda-karat",
+  "narendra-modi",
+  "rajiv-gandhi"
+ ]
+}

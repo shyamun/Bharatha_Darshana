@@ -1,0 +1,429 @@
+{
+ "id": "awards-2015",
+ "chapter": 11,
+ "n": 4,
+ "when": "30 August to 27 November 2015",
+ "start": "2015-10-06",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "karnataka",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Dharwad",
+   "lon": 75.0,
+   "lat": 15.46
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The prizes go back",
+ "oneLine": "A scholar is shot at his door. Writers send their medals back to the state, one after the other.",
+ "story": [
+  {
+   "h": "Two students at the door",
+   "d": "30 August 2015",
+   "p": [
+    {
+     "t": "In Dharwad in Karnataka two young men ring the bell of the scholar M. M. Kalburgi and say that they are his students. His wife goes for coffee, and they shoot him. He was 76 and had questioned old stories about the founders of his own faith, the Lingayats. Two other critics of superstition had been shot before him in Maharashtra, Narendra Dabholkar and Govind Pansare.",
+     "s": [
+      "w-kalburgi",
+      "n-dawn-2015-11-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first ones",
+   "d": "September and October 2015",
+   "p": [
+    {
+     "t": "The Hindi writer Uday Prakash returns the prize of the Sahitya Akademi, the academy of literature, because it says nothing. On 6 October {nayantara-sahgal|Nayantara Sahgal} follows, 88 years old and a niece of {jawaharlal-nehru|Jawaharlal Nehru}. A week earlier a crowd at Dadri has killed a man over a rumour about beef. The Prime Minister is silent, she says. Within weeks at least 35 writers do the same, and film-makers follow.",
+     "s": [
+      "w-awardwapsi",
+      "n-aj-2015-10-06",
+      "n-oi-2015-10-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Black cloths",
+   "d": "23 October 2015",
+   "p": [
+    {
+     "t": "The academy meets, and outside writers stand with black cloths over their mouths. Another group shouts against them. After almost two hours it condemns the murder and asks the writers to take their prizes back.",
+     "s": [
+      "n-oi-2015-10-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The other march",
+   "d": "7 November 2015",
+   "p": [
+    {
+     "t": "The actor Anupam Kher leads a march to the palace of the President. India is a tolerant country, they say, and those who return prizes damage its name. The President receives them, and in the evening they have an appointment with {narendra-modi|Narendra Modi}.",
+     "s": [
+      "n-bs-2015-11-07",
+      "k-bs-kher15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In Parliament",
+   "d": "November 2015",
+   "p": [
+    {
+     "t": "The houses celebrate the Constitution and quarrel for days about one word: intolerance. In the case of Kalburgi six men stand accused. When two of them were released on bail in 2024, ten of 138 witnesses had been heard.",
+     "s": [
+      "l-yech-ambedkar15",
+      "k-scr-kalburgi24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2015-10-06"
+   ],
+   "h": "Indian writer protests ‘reign of terror’ against dissent",
+   "t": [
+    "[She called the killings a] vicious assault [on India’s] culture of diversity and debate"
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-oi-2015-10-23"
+   ],
+   "h": "Akademi condemns writer’s killing, appeals to take back awards",
+   "t": [
+    "The Akademi strongly condemns the killing of writer Kalburgi",
+    "with black gags and arm bands, writers and their supporters held a solidarity march here ahead of the Akademi’s meeting"
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-bs-2015-11-07"
+   ],
+   "h": "Anupam Kher leads march against ‘awards wapsi’, meets president",
+   "t": [
+    "Such award returning actions are ruining India’s image on an international level."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "30 August 2015",
+    "t": "M. M. Kalburgi is shot dead.",
+    "s": [
+     "w-kalburgi"
+    ]
+   },
+   {
+    "d": "4 September 2015",
+    "t": "Uday Prakash is the first to return his prize.",
+    "s": [
+     "w-awardwapsi"
+    ]
+   },
+   {
+    "d": "6 October 2015",
+    "t": "Nayantara Sahgal returns hers.",
+    "s": [
+     "n-aj-2015-10-06"
+    ]
+   },
+   {
+    "d": "23 October 2015",
+    "t": "The academy condemns the murder.",
+    "s": [
+     "n-oi-2015-10-23"
+    ]
+   },
+   {
+    "d": "7 November 2015",
+    "t": "Anupam Kher leads the march of the others.",
+    "s": [
+     "n-bs-2015-11-07"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Writers who returned the prize of the academy",
+    "v": "At least 35",
+    "note": "By 23 October 2015. Other counts are higher",
+    "s": [
+     "n-oi-2015-10-23"
+    ]
+   },
+   {
+    "k": "Accused in the case of Kalburgi",
+    "v": "6",
+    "note": "Ten of 138 witnesses heard when two of them got bail",
+    "s": [
+     "k-scr-kalburgi24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Silence is consent",
+  "right": "A paper rebellion"
+ },
+ "speakers": {
+  "left": "Nayantara Sahgal and other writers in People’s Democracy, October 2015, and Sitaram Yechury, November 2015.",
+  "right": "Arun Jaitley of the BJP, October 2015, and Organiser, October and November 2015."
+ },
+ "agree": [
+  {
+   "t": "Nobody may be killed for what he writes.",
+   "s": [
+    "l-pd-writers15",
+    "r-jaitley-revolt15"
+   ]
+  },
+  {
+   "t": "The academy of literature had to condemn the murder.",
+   "s": [
+    "n-oi-2015-10-23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Has India become less tolerant?",
+   "left": {
+    "by": [
+     {
+      "n": "Krishna Sobti",
+      "w": "2015"
+     },
+     {
+      "n": "Shashi Deshpande",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes, said the writers whom the Left stood by. “Our country is fast becoming intolerant towards minorities, their beliefs and values”, the novelist Krishna Sobti told a meeting in Delhi. The communist weekly printed their letters. In one of them Shashi Deshpande reminds the readers that “difference of opinion cannot be ended with a bullet”. That one has to say this at all, she found, was sad enough.",
+    "s": [
+     "l-pd-pratirodh15",
+     "l-pd-writers15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     }
+    ],
+    "t": "No, said the Right. “There is no atmosphere of intolerance in the country”, wrote {arun-jaitley|Arun Jaitley}. The murders were crimes, and “no right thinking person can ever rationalise and condone such an action”. But they had happened in states which the BJP did not govern. To hang them round the neck of the Prime Minister was politics. Intolerant were those who could not bear that the BJP had won.",
+    "s": [
+     "r-jaitley-revolt15"
+    ]
+   }
+  },
+  {
+   "q": "Why did the writers send back their prizes?",
+   "left": {
+    "by": [
+     {
+      "n": "Nayantara Sahgal",
+      "w": "2015"
+     },
+     {
+      "n": "Uday Prakash",
+      "w": "2015"
+     }
+    ],
+    "t": "Because the state said nothing, said the Left with them. “The prime minister remains silent about this reign of terror”, wrote Sahgal. Uday Prakash, who began it, wrote that this was not the moment “to be silent and find a safe corner to hide in”. A poet explained later that writers have nothing to throw at the powerful except their own prizes.",
+    "s": [
+     "l-pd-writers15",
+     "n-dawn-2015-11-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     },
+     {
+      "n": "Bhagyashree Pande in Organiser",
+      "w": "2015"
+     }
+    ],
+    "t": "Out of dislike of the BJP, said the Right. Jaitley spoke of “a manufactured revolt” and “a paper rebellion”, of politics by other means. Many of the writers had been close to the old government or to the Left, in his view. In Organiser a writer found that most of them had not even said why they did it: they were “showing solidarity only to be counted”.",
+    "s": [
+     "r-jaitley-revolt15",
+     "r-jaitley-revolt15b",
+     "r-org-awards15"
+    ]
+   }
+  },
+  {
+   "q": "Where had they been before?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2015"
+     }
+    ],
+    "t": "The Left did not let itself be drawn into this. {sitaram-yechury|Sitaram Yechury} spoke in the upper house about the present. To place one’s creed above the country was what {b-r-ambedkar|B. R. Ambedkar} had warned against, he said. “Today, when I stand up against this intolerance, I am doing exactly what Dr Ambedkar asked us to do.” Whoever protests today is not wrong because others kept silent yesterday.",
+    "s": [
+     "l-yech-ambedkar15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     },
+     {
+      "n": "Organiser",
+      "w": "2015"
+     }
+    ],
+    "t": "That was the Right’s favourite question. About Sahgal, who had taken her prize two years after the killing of the Sikhs, Jaitley wrote: “It took thirty one years for this writer’s conscience to be aroused by the genocide of 1984.” Organiser asked why nobody questioned the record of the Samajwadi Party, which governed Uttar Pradesh, where the man at Dadri had died.",
+    "s": [
+     "r-jaitley-revolt15",
+     "r-org-protests15",
+     "n-aj-2015-10-06"
+    ]
+   }
+  },
+  {
+   "q": "Did the protest harm the country?",
+   "left": {
+    "by": [
+     {
+      "n": "Resolution of the meeting Pratirodh",
+      "w": "2015"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2015"
+     }
+    ],
+    "t": "It did it a service, said the Left. At the meeting in Delhi on 1 November writers and scholars asked “all thinking people across the country to be alive and alert”. The historian Irfan Habib went very far there and compared the RSS with the Islamic State. Yechury chose another tone: Ambedkar “did not leave the country. But he stayed here and struggled.”",
+    "s": [
+     "l-pd-pratirodh15",
+     "l-yech-ambedkar15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Anupam Kher",
+      "w": "2015"
+     },
+     {
+      "n": "Nupur Sharma, BJP",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes, said the marchers of 7 November. “When you return an award, you insult the people who gave you that award”, said Kher, and he spoke of “selective outrage”. He did not want to judge anybody’s motives. Nupur Sharma of the BJP saw the name of India damaged abroad. “Where was freedom of expression in danger?”, asked Kher.",
+    "s": [
+     "k-bs-kher15",
+     "n-bs-2015-11-07"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Nayantara Sahgal",
+    "role": "Writer, in her statement, printed in People’s Democracy",
+    "when": "October 2015",
+    "text": "The prime minister remains silent about this reign of terror.",
+    "s": [
+     "l-pd-writers15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister of finance, BJP",
+    "when": "14 October 2015",
+    "text": "The manufactured revolt is a case of an ideological intolerance towards the BJP.",
+    "s": [
+     "r-jaitley-revolt15"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Most of the crimes happened in states that the Congress or the Samajwadi Party governed. Why was the protest against Delhi?",
+    "a": "The writers held it against the Prime Minister that he said nothing, and against the academy that it hid. They did not claim that Delhi had sent the killers. Brinda Karat blamed the government of Uttar Pradesh in the same weeks for doing nothing against the preachers of hate.",
+    "s": [
+     "l-pd-writers15",
+     "l-pd-dadri15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "A scholar of 76 is shot at his door, and the minister speaks of a manufactured revolt. Was that the right word?",
+    "a": "Jaitley condemned the murder in the same article. Even so many heard only the mockery. The academy itself, which belongs to the state, condemned the killing in the end, just as the writers had asked, and called on the governments to prevent such things.",
+    "s": [
+     "r-jaitley-revolt15",
+     "n-oi-2015-10-23"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Keki Daruwalla, poet, November 2015",
+   "t": "He did not take his prize back: “what you do, you do once and you can’t be seen as giving back an award and then taking it back.”",
+   "s": [
+    "n-dawn-2015-11-11"
+   ]
+  },
+  {
+   "who": "Pranab Mukherjee, President",
+   "t": "“Awards are given by nation not by governments”, he told the marchers, as Anupam Kher passed on.",
+   "s": [
+    "n-bs-2015-11-07"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the academy keep silent?",
+   "t": "It said that it had mourned Kalburgi at a meeting in Bengaluru, a month after his death. The writers wanted to hear it in Delhi and aloud. Its former president later called the whole protest a campaign for the election in Bihar.",
+   "s": [
+    "k-scr-akademi15",
+    "w-awardwapsi"
+   ]
+  }
+ ],
+ "people": [
+  "nayantara-sahgal",
+  "narendra-modi",
+  "arun-jaitley",
+  "sitaram-yechury",
+  "jawaharlal-nehru"
+ ]
+}

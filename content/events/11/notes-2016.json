@@ -1,0 +1,429 @@
+{
+ "id": "notes-2016",
+ "chapter": 11,
+ "n": 7,
+ "when": "8 November 2016 to 2 January 2023",
+ "start": "2016-11-08",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Mumbai",
+   "lon": 72.88,
+   "lat": 19.08
+  }
+ ],
+ "title": "Worthless at midnight",
+ "oneLine": "At a quarter past eight in the evening the Prime Minister speaks. Less than four hours later most of the money in the country is paper.",
+ "story": [
+  {
+   "h": "Four hours",
+   "d": "8 November 2016",
+   "p": [
+    {
+     "t": "{narendra-modi|Narendra Modi} appears on television without warning. From midnight, he says, the notes of 500 and 1,000 rupees will be “just worthless pieces of paper”. That hits those who have hidden money from the tax office, those who print false notes and those who pay terrorists with them. By value it is almost everything that people carry in their pockets: 15.4 lakh crore rupees. The Reserve Bank had agreed the same day and warned that few keep their secret wealth in cash.",
+     "s": [
+      "p-pm-2016-11-08",
+      "w-demon16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The queues",
+   "d": "November and December 2016",
+   "p": [
+    {
+     "t": "People stand before the banks from early morning. At first each may change 4,000 rupees, later 2,000. Then the changing stops, and one may only pay in. The machines do not fit the new notes. Traders have no customers, labourers no wages. By the end of the year the opposition speaks of a hundred dead, some in the queue, some because a hospital would not take their notes. In 2018 the government names four.",
+     "s": [
+      "w-demon16",
+      "n-aj-2016-11-17",
+      "l-cpim-respond16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The question of the numbers",
+   "d": "30 August 2017",
+   "p": [
+    {
+     "t": "Many in the government had expected that a part of the notes would never come back, because their owners would not dare to bring them. The Reserve Bank counts for months. Then it says that 99 of every hundred rupees have returned.",
+     "s": [
+      "w-demon16",
+      "n-bs-2017-08-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The voters and the judges",
+   "d": "March 2017 to January 2023",
+   "p": [
+    {
+     "t": "Four months after that evening the BJP wins Uttar Pradesh, the largest state, with 312 of 403 seats. The economy grows more slowly for a while; how much of that is due to the notes is disputed. In January 2023 four of five judges of the Supreme Court find that the decision was lawfully made. The fifth, B. V. Nagarathna, holds that Parliament should have decided it.",
+     "s": [
+      "w-up17",
+      "w-demon16",
+      "k-ll-demon23"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-dawn-2016-11-09"
+   ],
+   "h": "India pulls 500, 1,000 rupee notes to fight graft",
+   "t": [
+    "Many of India’s wealthiest citizens channel money to tax havens and convert it into jewellery and antiques to avoid tax."
+   ],
+   "front": 2
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-arab-2016-11-10"
+   ],
+   "h": "Indian banks call in police as people rush to ditch old banknotes",
+   "t": [
+    "‘Why is there no-one here to manage anything?’ shouted one man, as he jostled with others in the line."
+   ]
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2016-11-17"
+   ],
+   "h": "Anger intensifies over India’s demonetisation move",
+   "t": [
+    "People in Mumbai said grocers were charging 10 times the price of salt in return for accepting the old cash notes."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-bs-2017-08-31"
+   ],
+   "h": "Note ban objectives met: FM Arun Jaitley on RBI annual report",
+   "t": [
+    "The real objective of demonetisation was formalisation, attack on black money, less cash currency"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "8 November 2016",
+    "t": "Modi announces the end of the notes.",
+    "s": [
+     "p-pm-2016-11-08"
+    ]
+   },
+   {
+    "d": "25 November 2016",
+    "t": "Old notes can no longer be changed, only paid in.",
+    "s": [
+     "w-demon16"
+    ]
+   },
+   {
+    "d": "30 December 2016",
+    "t": "The last day for paying in.",
+    "s": [
+     "w-demon16"
+    ]
+   },
+   {
+    "d": "30 August 2017",
+    "t": "The Reserve Bank: almost everything has come back.",
+    "s": [
+     "n-bs-2017-08-31"
+    ]
+   },
+   {
+    "d": "2 January 2023",
+    "t": "The Supreme Court upholds the decision, four to one.",
+    "s": [
+     "w-demon16"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Value of the old notes",
+    "v": "15.41 lakh crore rupees",
+    "s": [
+     "w-demon16"
+    ]
+   },
+   {
+    "k": "Came back to the banks",
+    "v": "99.3 per cent",
+    "note": "Reserve Bank, 2018",
+    "s": [
+     "w-demon16"
+    ]
+   },
+   {
+    "k": "Expected not to come back",
+    "v": "About 20 per cent",
+    "note": "Estimate of the government before it began",
+    "s": [
+     "w-demon16"
+    ]
+   },
+   {
+    "k": "Growth of the economy",
+    "v": "8 per cent, then 7.1 per cent",
+    "note": "2015–16 and 2016–17",
+    "s": [
+     "w-demon16"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A blow against those who live from hand to mouth",
+  "right": "A festival of honesty"
+ },
+ "speakers": {
+  "left": "The CPI(M): Polit Bureau, 14 November and 30 December 2016, and its booklet of November 2016.",
+  "right": "Narendra Modi, November 2016, Arun Jaitley, 2017 and 2018, and Organiser, 2026."
+ },
+ "agree": [
+  {
+   "t": "Untaxed money harms the country.",
+   "s": [
+    "l-cpim-currency16",
+    "p-pm-2016-11-08"
+   ]
+  },
+  {
+   "t": "The first weeks were hard for ordinary people.",
+   "s": [
+    "l-pd-chaos16",
+    "p-pm-2016-11-08"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did it hit the black money?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), booklet",
+      "w": "2016"
+     }
+    ],
+    "t": "No, said the Left from the start. “The main issue is that the big companies and rich individuals do not keep their black money in cash.” Only three to five per cent of it, it estimated, lay in notes. The rest was in land, gold and accounts abroad. When the notes came back to the banks, the Polit Bureau drew the conclusion: then “all the black money has been converted into white”.",
+    "s": [
+     "l-cpim-currency16",
+     "l-cpim-respond16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "It dragged it into the light, said the Right. That the notes came back was no failure. “Confiscation of currency was not an objective of demonetisation”, wrote {arun-jaitley|Arun Jaitley}. The holders had to bring their money to the bank, and there it had a name and could be taxed. In 2017–18 a quarter more people sent in a tax return than in the year before.",
+    "s": [
+     "r-jaitley-demo18"
+    ]
+   }
+  },
+  {
+   "q": "Who paid for it?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2016"
+     },
+     {
+      "n": "CPI(M), booklet",
+      "w": "2016"
+     }
+    ],
+    "t": "The poor, said the Left. “Workers are not being paid wages, people are unable to purchase essential commodities”, wrote the Polit Bureau after six days. Farmers could not buy seed, and the village banks were not allowed to change notes. At the end of the year the party spoke of a hundred people who had died “in their efforts to withdraw their own hard earned money”.",
+    "s": [
+     "l-pd-chaos16",
+     "l-cpim-currency16",
+     "l-cpim-respond16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2016"
+     }
+    ],
+    "t": "The honest paid with patience, said the Right, the dishonest with their hoard. “There may be temporary hardships to be faced by honest citizens”, Modi had said in his speech, and he asked for fifty days. Ordinary people give up much for the good of the country, he said. He called it a “festival of integrity and credibility” and a great sacrifice in which everybody takes part.",
+    "s": [
+     "p-pm-2016-11-08"
+    ]
+   }
+  },
+  {
+   "q": "Did it stop the terrorists and the forgers?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), booklet",
+      "w": "2016"
+     }
+    ],
+    "t": "Hardly, said the Left. “But terrorists are not carrying around bags of currency.” What mattered were the ways by which the money reached them. False notes were a tiny part of all notes, and one could have fought them without punishing the whole people. New ones turned up soon enough, critics noted.",
+    "s": [
+     "l-cpim-currency16",
+     "w-demon16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2016"
+     },
+     {
+      "n": "Shashank Kumar Dwivedi in Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, in part, said the Right. “Enemies from across the border run their operations using fake currency notes”, Modi had declared. Ten years later a writer in Organiser counted how many false notes are found among ten million: a fall of about 81 per cent.",
+    "s": [
+     "p-pm-2016-11-08",
+     "r-org-demo26"
+    ]
+   }
+  },
+  {
+   "q": "What is left of it?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2018"
+     }
+    ],
+    "t": "Damage and a lesson, said the Left. The measure had pushed the “beleaguered and stumbling Indian economy into a tailspin”, the Polit Bureau wrote in 2016. In 2018 the party called it “a calculated move to open up profitable business opportunities for international finance capital”: for firms, that is, which earn from payments without cash.",
+    "s": [
+     "l-cpim-respond16",
+     "l-cpim-res18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     },
+     {
+      "n": "Shashank Kumar Dwivedi in Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "A new habit, said the Right. “The system required to be shaken in order to make India move from cash to digital transactions”, wrote Jaitley. Payments over the telephone had been worth half a billion rupees in October 2016 and 598 billion two years later. The number of people who pay income tax has more than doubled since 2014, Organiser wrote in 2026.",
+    "s": [
+     "r-jaitley-demo18",
+     "r-org-demo26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Booklet on the end of the notes",
+    "when": "26 November 2016",
+    "text": "The cash component of black money is just 3-5 per cent of total black money wealth.",
+    "s": [
+     "l-cpim-currency16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, on television",
+    "when": "8 November 2016",
+    "text": "The rights and the interests of honest, hard-working people will be fully protected.",
+    "s": [
+     "p-pm-2016-11-08"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If it hit the poor so hard, why did the poor of Uttar Pradesh vote for the BJP four months later?",
+    "a": "The opponents of the BJP say that other things decided that election, and that some of the poor took the measure for a blow against the rich and the corrupt. The papers of the CPI(M) quoted here do not go into it.",
+    "s": [
+     "w-up17",
+     "k-aj-demon17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The government had expected a fifth of the notes never to return. Why did it say afterwards that this had not been the aim?",
+    "a": "On the evening of 8 November Modi spoke of black money, false notes and terror. Of taxes and of paying by telephone much more was said later. Jaitley called that the broader aim from the beginning. Critics call it moving the goal after the shot.",
+    "s": [
+     "w-demon16",
+     "r-jaitley-demo18",
+     "p-pm-2016-11-08"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Manmohan Singh, November 2016",
+   "t": "In the upper house he spoke of “organised loot, legalised plunder of the common people”.",
+   "s": [
+    "w-demon16"
+   ]
+  },
+  {
+   "who": "Amartya Sen, economist, 2016",
+   "t": "He called it a “despotic action” that destroys trust in money.",
+   "s": [
+    "w-demon16"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people died because of it?",
+   "t": "A news site listed 82 deaths in the first month. The opposition spoke of more than a hundred. The government said in 2017 that it had no report, and in 2018 it named four: three bank clerks and a customer. Nobody has looked into every case.",
+   "s": [
+    "w-demon16"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "arun-jaitley",
+  "manmohan-singh"
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "id": "balakot-2019",
+ "chapter": 11,
+ "n": 15,
+ "when": "18 September 2016 to 1 March 2019",
+ "start": "2019-02-14",
+ "place": "Pulwama, Kashmir, and Balakot, Pakistan",
+ "touches": [
+  "jammu-and-kashmir"
+ ],
+ "pins": [
+  {
+   "n": "Pulwama",
+   "lon": 74.92,
+   "lat": 33.87
+  },
+  {
+   "n": "Balakot",
+   "lon": 73.35,
+   "lat": 34.46
+  }
+ ],
+ "title": "Aircraft over the border",
+ "oneLine": "A car full of explosives kills forty policemen in Kashmir. Twelve days later Indian aircraft drop bombs in Pakistan, and the next day a pilot falls into its hands.",
+ "care": "This page tells of attacks and of many dead.",
+ "story": [
+  {
+   "h": "First Uri",
+   "d": "September 2016",
+   "p": [
+    {
+     "t": "On 18 September 2016 four armed men attack a camp of the army at Uri in Kashmir. Nineteen soldiers die. Eleven days later the army says that its men have crossed the line in the night and struck at the starting points of such groups. Pakistan says that there was no such strike, only firing across the line, in which two of its soldiers died.",
+     "s": [
+      "w-loc16",
+      "n-dawn-2016-09-29"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The road at Pulwama",
+   "d": "14 February 2019",
+   "p": [
+    {
+     "t": "On 14 February 2019 a young man from the district drives a car full of explosives into a column of the police force CRPF. Forty men die. The group Jaish-e-Mohammed in Pakistan says that it was behind it. Pakistan condemns the attack and denies any part in it. In several towns of India students from Kashmir are threatened and driven from their rooms.",
+     "s": [
+      "w-pulwama"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Balakot",
+   "d": "26 February 2019",
+   "p": [
+    {
+     "t": "Before dawn on 26 February Indian aircraft fly over the line and drop bombs near Balakot. {narendra-modi|Narendra Modi}’s government speaks of a camp of the Jaish and of very many dead. Pakistan speaks of a few broken trees. Pictures from satellites, looked at by several institutes, show the buildings standing.",
+     "s": [
+      "w-balakot"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The pilot",
+   "d": "27 February to 1 March 2019",
+   "p": [
+    {
+     "t": "The next day aircraft of both countries meet. An Indian one is shot down over the Pakistani side, and its pilot, Abhinandan Varthaman, is caught. On the same morning Indian guns hit an Indian helicopter by mistake; six airmen and a man on the ground die. The air force admits it in October. On 1 March Pakistan lets the pilot walk home over the border. Six weeks later India begins to vote.",
+     "s": [
+      "w-balakot",
+      "n-aj-2019-03-01"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-dawn-2016-09-29"
+   ],
+   "h": "Army rubbishes Indian ‘surgical strikes’ claim as two Pakistani soldiers killed at LoC",
+   "t": [
+    "The notion of surgical strike linked to alleged terrorists’ bases is an illusion"
+   ],
+   "note": {
+    "t": "The words are those of the Pakistani army.",
+    "s": [
+     "n-dawn-2016-09-29"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2019-03-01"
+   ],
+   "h": "Captured Indian pilot at centre of Kashmir crisis to be released",
+   "t": [
+    "As a peace gesture we will release him tomorrow",
+    "We are extremely happy to have him back."
+   ],
+   "note": {
+    "t": "The first speaker is Imran Khan, the second Air Vice Marshal R. G. K. Kapoor of India.",
+    "s": [
+     "n-aj-2019-03-01"
+    ]
+   },
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 September 2016",
+    "t": "Attack on the camp at Uri.",
+    "s": [
+     "w-loc16"
+    ]
+   },
+   {
+    "d": "29 September 2016",
+    "t": "The army reports its strike across the line.",
+    "s": [
+     "w-loc16",
+     "n-dawn-2016-09-29"
+    ]
+   },
+   {
+    "d": "14 February 2019",
+    "t": "The attack near Pulwama.",
+    "s": [
+     "w-pulwama"
+    ]
+   },
+   {
+    "d": "26 February 2019",
+    "t": "Bombs near Balakot.",
+    "s": [
+     "w-balakot"
+    ]
+   },
+   {
+    "d": "27 February 2019",
+    "t": "An Indian aircraft is shot down, and its pilot is caught.",
+    "s": [
+     "w-balakot"
+    ]
+   },
+   {
+    "d": "1 March 2019",
+    "t": "The pilot comes home.",
+    "s": [
+     "n-aj-2019-03-01",
+     "w-balakot"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead at Pulwama",
+    "v": "40",
+    "note": "Policemen of the CRPF",
+    "s": [
+     "w-pulwama"
+    ]
+   },
+   {
+    "k": "Dead at Balakot, according to Amit Shah",
+    "v": "More than 250",
+    "note": "Pakistan speaks of none",
+    "s": [
+     "k-quint-shah19",
+     "w-balakot"
+    ]
+   },
+   {
+    "k": "Dead in the helicopter",
+    "v": "6",
+    "note": "And one man on the ground",
+    "s": [
+     "w-balakot"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Forty dead men are no election posters",
+  "right": "At last a price for terror"
+ },
+ "speakers": {
+  "left": "The Polit Bureau and the Central Committee of the CPI(M), 2016 and 2019, Sitaram Yechury, and Raghu in People’s Democracy.",
+  "right": "Narendra Modi, Amit Shah and Arun Jaitley of the BJP, and a former head of the foreign service in Organiser, all of early 2019."
+ },
+ "agree": [
+  {
+   "t": "Groups in Pakistan send armed men into Kashmir, and Pakistan must stop it.",
+   "s": [
+    "l-cpim-uri16",
+    "r-org-paradigm19"
+   ]
+  },
+  {
+   "t": "The men at Uri and Pulwama were murdered, and the soldiers did their duty.",
+   "s": [
+    "l-cpim-uri16",
+    "k-quint-pulwama19"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to strike in Pakistan?",
+   "left": {
+    "by": [
+     {
+      "n": "Raghu, People’s Democracy",
+      "w": "2019"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2016"
+     }
+    ],
+    "t": "The Left did not blame the airmen. It warned of the road that such strikes open. “Any potential escalatory spiral can certainly not be considered any kind of normal”, wrote Raghu: two countries with atom bombs stood one step from war. As early as 2016 the party had asked Pakistan to stop helping the armed groups, and asked India to talk all the same.",
+    "s": [
+     "l-pd-raghu19",
+     "l-cpim-uri16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     },
+     {
+      "n": "Former foreign secretary in Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "Yes, said the Right. For thirty years India had counted its dead and sent letters. “Previous governments have been reluctant to make Pakistan pay a real price for its sponsorship of terror”, wrote a former head of the foreign service. Now this had changed, and he called it a turning point. The Prime Minister was right to say that he would not let the country bow its head.",
+    "s": [
+     "r-org-paradigm19"
+    ]
+   }
+  },
+  {
+   "q": "What did the bombs hit?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2019"
+     },
+     {
+      "n": "Raghu, People’s Democracy",
+      "w": "2019"
+     }
+    ],
+    "t": "Nobody knows, said the Left, and the government should say it. {sitaram-yechury|Sitaram Yechury} asked it to take the country “into confidence”. The numbers of dead came from ministers and party leaders, not from the air force. The pictures from space were “inconclusive, to say the least”, wrote Raghu, and the government held its own pictures back.",
+    "s": [
+     "k-quint-pulwama19",
+     "w-balakot",
+     "l-pd-raghu19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2019"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     }
+    ],
+    "t": "A camp of murderers, said the Right. {amit-shah|Amit Shah} spoke of more than 250 dead. Whoever asked for proofs insulted the soldiers, it was said on many stages. “My proof is the faith that 130 crore Indians have placed in me”, said {narendra-modi|Narendra Modi}. The other parties should stop “playing games that will make Pakistan happy”.",
+    "s": [
+     "k-quint-shah19",
+     "k-scr-modi19"
+    ]
+   }
+  },
+  {
+   "q": "Was the strike used to win votes?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2019"
+     },
+     {
+      "n": "Raghu, People’s Democracy",
+      "w": "2019"
+     }
+    ],
+    "t": "Yes, said the Left. The Central Committee saw an “orchestrated effort by the BJP and Sangh Parivar outfits to rouse jingoistic nationalism”. The government cared “only about earning brownie points from the domestic audience during the election season”, wrote Raghu. Twenty-one parties together spoke of the sacrifices of the soldiers being misused.",
+    "s": [
+     "l-cpim-ccmar19",
+     "l-pd-raghu19",
+     "n-dawn-2019-02-28"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2019"
+     }
+    ],
+    "t": "The others brought politics into it, said the Right. {arun-jaitley|Arun Jaitley} told the parties of the opposition: “Your ill advised statement is being used by Pakistan to bolster its case.” After Uri even Rahul Gandhi had praised the Prime Minister. A government that defends the country may speak of it, also before an election.",
+    "s": [
+     "k-quint-pulwama19",
+     "n-bs-2016-09-30"
+    ]
+   }
+  },
+  {
+   "q": "How could Pulwama happen?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "Force alone had failed in Kashmir, said the Left. The young man who drove the car came from a village near by. Instead of talking, the government had let the valley slide away, and after the attack it had looked on while mobs were “targeting” Kashmiris elsewhere. The party asked for talks with everybody in the state.",
+    "s": [
+     "l-cpim-ccmar19",
+     "w-pulwama"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Former foreign secretary in Organiser",
+      "w": "2019"
+     },
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "Because Pakistan wanted it, said the Right. In 2023 the man who had been governor of the state in 2019, Satya Pal Malik, said that the police had asked for aircraft and been refused. {amit-shah|Amit Shah} replied: “If he had information about irregularities, he should have spoken during his tenure.”",
+    "s": [
+     "r-org-paradigm19",
+     "n-dawn-2023-04-23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Raghu",
+    "role": "Writer on defence in People’s Democracy",
+    "when": "17 March 2019",
+    "text": "Any potential escalatory spiral can certainly not be considered any kind of normal.",
+    "s": [
+     "l-pd-raghu19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP, at a rally",
+    "when": "March 2019",
+    "text": "I tell the Opposition parties that my proof is the faith that 130 crore Indians have placed in me",
+    "s": [
+     "k-scr-modi19"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Is it wise to doubt the word of one’s own army in front of the enemy?",
+    "a": "The Left said that it doubted the word of politicians and not of soldiers. The head of the air force himself had said: “We don’t count human casualties”. In a democracy a government must answer questions about war as well.",
+    "s": [
+     "k-quint-pulwama19",
+     "k-dawn-iaf19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why did the country hear only after the election that its own guns had shot down the helicopter?",
+    "a": "The inquiry took months, and the new head of the air force called it a big mistake in October 2019. He announced steps against two officers. The government did not explain why nothing was said earlier.",
+    "s": [
+     "w-balakot",
+     "k-scr-budgam19"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Imran Khan, Prime Minister of Pakistan, 28 February 2019",
+   "t": "“We have an Indian pilot. As a peace gesture we will release him tomorrow.” In India many read this as a sign of pressure from abroad.",
+   "s": [
+    "n-aj-2019-03-01"
+   ]
+  },
+  {
+   "who": "Twenty-one opposition parties, 27 February 2019",
+   "t": "They praised the air force and condemned the “blatant politicisation of the sacrifices made by our armed forces”.",
+   "s": [
+    "n-dawn-2019-02-28"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did India shoot down a Pakistani F-16?",
+   "t": "India says yes and has honoured the pilot for it. Pakistan says no. An American magazine wrote that all Pakistani F-16 had been counted and none was missing. The question has never been settled.",
+   "s": [
+    "w-balakot"
+   ]
+  },
+  {
+   "q": "How many died at Balakot?",
+   "t": "The numbers named in India go from 200 to 350. Pakistan speaks of none. Reporters were led to the place by the Pakistani army only weeks later.",
+   "s": [
+    "w-balakot"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "amit-shah",
+  "arun-jaitley",
+  "sitaram-yechury"
+ ]
+}

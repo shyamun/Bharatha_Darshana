@@ -1,5 +1,32 @@
 # Changes
 
+## 0.15: Chapter 11 (26 December 2026)
+
+**Chapter 11, Modi’s first term, 2014–2019**
+- The chapter page: the story of the five years, six numbers, the headlines of the time, both sides in short, and a table of who stood where on the end of the banknotes, on the tax GST and on the ten per cent for the poor.
+- **2014: A bank book, a toilet, a gas flame.** Bank accounts, toilets and gas for the poor.
+- **2015: Suit and boot.** The decree about land and its end.
+- **2015: The end of the plan.** The end of the Planning Commission.
+- **2015: The prizes go back.** M. M. Kalburgi, and the writers who gave back their prizes.
+- **2015: Who chooses the judges?.** The law on the choice of judges.
+- **2017: Twelve digits.** The number called Aadhaar and the right to be left alone.
+- **2016: Worthless at midnight.** The end of the banknotes.
+- **2017: The giver without a name.** Gifts to parties without a name.
+- **2017: A road that was not built.** Seventy-two days on a height in Bhutan.
+- **2017: One tax at midnight.** One tax for all of India.
+- **2017: The word said three times.** The end of the instant divorce.
+- **2018: Four judges on a lawn.** The four judges before the press.
+- **2018: Thirty-six aircraft.** The quarrel about 36 aircraft.
+- **2019: Ten in a hundred for the others.** Places for the poor of the upper castes.
+- **2019: Aircraft over the border.** Uri, Pulwama and Balakot.
+- **2019: A second time, and stronger.** The election of 2019.
+- **Sixteen stories from the states**, with three or four questions each: Delhi (Kejriwal’s victory), Jammu and Kashmir (the PDP with the BJP, and Burhan Wani), Telangana (Rohith Vemula), Uttar Pradesh (Dadri, and Yogi Adityanath), Bihar (the great alliance), Delhi again (JNU), Assam (the register of citizens), Gujarat (Una), Rajasthan (Pehlu Khan), Madhya Pradesh (Mandsaur), Karnataka (Gauri Lankesh), Maharashtra (Bhima Koregaon), Tamil Nadu (Thoothukudi), Tripura (the end of the Left Front) and Kerala (Sabarimala).
+- 71 newspaper reports.
+- 4 new people.
+- Facts from May 2014 to May 2019 for all 36 states and union territories, 71 in all, each with a date and a source.
+- Every story and every fact for the states was checked twice against its sources before it went live.
+- The chapter runs from 26 May 2014 to 30 May 2019, when Narendra Modi was sworn in for the second time. What came after that belongs to Chapter 12.
+
 ## 0.14: Chapter 10 (26 December 2026)
 
 **Chapter 10, The UPA decade, 2004–2014**

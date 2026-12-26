@@ -127,7 +127,7 @@
    "years": "2014–2019",
    "title": "Modi’s first term",
    "about": "A clear majority after thirty years, demonetisation, GST, mob killings and the Balakot strike.",
-   "ready": false
+   "ready": true
   },
   {
    "n": 12,
@@ -325,6 +325,14 @@
    "t": "OneIndia, a news site from Bengaluru, printed in these years what the agency United News of India sent from Delhi and the states.",
    "s": [
     "w-oneindia"
+   ]
+  },
+  "dh": {
+   "name": "Deccan Herald",
+   "noPage": true,
+   "t": "Deccan Herald, a daily in English from Bengaluru, was founded in 1948. It belongs to the family of the Kannada paper Prajavani and is read above all in Karnataka.",
+   "s": [
+    "w-dh"
    ]
   }
  }

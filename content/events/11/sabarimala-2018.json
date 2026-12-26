@@ -1,0 +1,403 @@
+{
+ "id": "sabarimala-2018",
+ "chapter": 11,
+ "n": 16,
+ "state": "kerala",
+ "when": "28 September 2018 to 3 January 2019",
+ "start": "2018-09-28",
+ "place": "Sabarimala, Kerala",
+ "touches": [
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "Sabarimala",
+   "lon": 77.08,
+   "lat": 9.43
+  },
+  {
+   "n": "Thiruvananthapuram",
+   "lon": 76.95,
+   "lat": 8.52
+  }
+ ],
+ "title": "The eighteen steps",
+ "oneLine": "The highest court opens a temple on a mountain to women of every age. Whoever wants to go up has to pass through a crowd that will not have it.",
+ "story": [
+  {
+   "h": "The god who does not marry",
+   "d": "until September 2018",
+   "p": [
+    {
+     "t": "Millions climb every winter to Lord Ayyappa on the hill of Sabarimala. He is held to have sworn never to touch a woman. So girls and women between ten and fifty are kept out; in 1991 a court in Kerala made it binding. On 28 September 2018 the Supreme Court decides by four to one: the ban breaks the Constitution. The one judge who disagrees is the only woman on the bench, Indu Malhotra.",
+     "s": [
+      "w-sabari",
+      "n-aj-2018-09-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Under siege",
+   "d": "October to December 2018",
+   "p": [
+    {
+     "t": "The government of {pinarayi-vijayan|Pinarayi Vijayan} says that it must carry out the judgment. When the temple opens in October, thousands of believers block the road, many women among them. They sing, and some throw stones. Reporters are beaten, and no young woman gets to the top. The police arrest more than three thousand people. The BJP and the Congress of Kerala both stand with the protest.",
+     "s": [
+      "w-sabari",
+      "l-pd-sabari18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Lamps and a wall",
+   "d": "26 December 2018 and 1 January 2019",
+   "p": [
+    {
+     "t": "On 26 December devotees light lamps along the roads from the north of Kerala to the south. On New Year’s Day women answer with a wall of bodies, 620 kilometres long, called for by the government. The party speaks of five and a half million.",
+     "s": [
+      "r-org-jyothi18",
+      "l-pd-wall19",
+      "w-sabari"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Before dawn",
+   "d": "2 January 2019 to today",
+   "p": [
+    {
+     "t": "At a quarter to four in the morning on 2 January two women in their forties, Bindu Ammini and Kanakadurga, come to the shrine by a side gate, with policemen to guard them. The priest shuts the temple and cleans it. The next day Kerala stands still. More than a hundred buses are damaged, and a man who was hit by a stone dies. In November 2019 the Supreme Court passes the great questions on to more judges. Nine of them heard the matter in the spring of 2026; their judgment is still awaited at the end of that year.",
+     "s": [
+      "n-aj-2019-01-02",
+      "w-sabari",
+      "k-ll-cb26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-aj-2018-09-28"
+   ],
+   "h": "India Supreme Court overturns ban on women at Sabarimala temple",
+   "t": [
+    "Religion cannot be a cover to deny women the right to worship",
+    "What constitutes essential religious practice is for the religious community to decide, not for the court"
+   ],
+   "note": {
+    "t": "The first words are those of Justice D. Y. Chandrachud, the second those of Justice Indu Malhotra, who disagreed.",
+    "s": [
+     "n-aj-2018-09-28"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2019-01-02"
+   ],
+   "h": "Two Indian women enter Sabarimala temple in Kerala amid protests",
+   "t": [
+    "Today, two women entered Sabarimala Temple.",
+    "It’s not over yet and we will win."
+   ],
+   "note": {
+    "t": "The first speaker is Pinarayi Vijayan, the second Rahul Easwar, one of the leaders of the protest.",
+    "s": [
+     "n-aj-2019-01-02"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "28 September 2018",
+    "t": "The Supreme Court opens the temple to all women.",
+    "s": [
+     "n-aj-2018-09-28"
+    ]
+   },
+   {
+    "d": "1 January 2019",
+    "t": "The wall of women across Kerala.",
+    "s": [
+     "w-sabari",
+     "l-pd-wall19"
+    ]
+   },
+   {
+    "d": "2 January 2019",
+    "t": "Two women reach the shrine.",
+    "s": [
+     "n-aj-2019-01-02"
+    ]
+   },
+   {
+    "d": "14 November 2019",
+    "t": "The Supreme Court passes the questions on to a larger bench.",
+    "s": [
+     "w-sabari"
+    ]
+   },
+   {
+    "d": "14 May 2026",
+    "t": "Nine judges end the hearing and prepare their judgment.",
+    "s": [
+     "k-ll-cb26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Judges for and against",
+    "v": "4 to 1",
+    "note": "28 September 2018",
+    "s": [
+     "n-aj-2018-09-28"
+    ]
+   },
+   {
+    "k": "Arrested by the end of October 2018",
+    "v": "More than 3,000",
+    "note": "Kerala police",
+    "s": [
+     "w-sabari"
+    ]
+   },
+   {
+    "k": "Women in the wall",
+    "v": "Three to five million",
+    "note": "The counts differ",
+    "s": [
+     "w-sabari"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "No god shuts out women",
+  "right": "Leave the temple to those who believe"
+ },
+ "speakers": {
+  "left": "Pinarayi Vijayan, November 2018, and Subin Dennis and Kodiyeri Balakrishnan in People’s Democracy.",
+  "right": "Bhaiyaji Joshi of the RSS, October 2018, and Organiser, December 2018."
+ },
+ "agree": [
+  {
+   "t": "The judgment of the court must be respected.",
+   "s": [
+    "l-pd-sabari18",
+    "r-rss-sabari18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is the ban wrong?",
+   "left": {
+    "by": [
+     {
+      "p": "pinarayi-vijayan",
+      "w": "2018"
+     }
+    ],
+    "t": "Yes, said the Left. A woman is not unclean, and a rule that says so does not belong to any god. “Human beings should be considered human beings and there should be no discrimination among them”, said {pinarayi-vijayan|Pinarayi Vijayan}. Not a hundred years ago people of the lower castes had to fight in Kerala to be let into the temples, and that was called a break with custom too.",
+    "s": [
+     "l-pd-sabari18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Bhaiyaji Joshi, RSS",
+      "w": "2018"
+     }
+    ],
+    "t": "No, said the Right, it is a matter of a local tradition and of faith. The judgment had to be respected. But the feelings of “millions of devotees, including women”, could not be passed over, declared the RSS; they had a “right to worship in a manner which best suits their faith and devotion”.",
+    "s": [
+     "r-rss-sabari18",
+     "k-tnm-rss18"
+    ]
+   }
+  },
+  {
+   "q": "Did the government do right?",
+   "left": {
+    "by": [
+     {
+      "p": "pinarayi-vijayan",
+      "w": "2018"
+     },
+     {
+      "n": "Kodiyeri Balakrishnan, CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "It did what the law demands, said the Left. “Threatening a government that is performing its constitutional responsibilities is the real unconstitutional act”, wrote the head of the party in Kerala. One can’t obey the judges only when it is convenient. “There is only one thing that concerns us – retaining the progressive character of Kerala.”",
+    "s": [
+     "l-pd-sabari18",
+     "l-pd-wall19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Bhaiyaji Joshi, RSS",
+      "w": "2018"
+     }
+    ],
+    "t": "It was in a strange hurry, said the Right. The government had begun to carry out the judgment “with immediate effect”, without asking the believers what they feel. That was “unfortunate”. The RSS called on leaders of the faith and of the communities to come together, to look at what could still be done before the court, and to make their worries heard in peace.",
+    "s": [
+     "r-rss-sabari18",
+     "k-tnm-rss18"
+    ]
+   }
+  },
+  {
+   "q": "Who stood on the road?",
+   "left": {
+    "by": [
+     {
+      "n": "Subin Dennis, People’s Democracy",
+      "w": "2018"
+     },
+     {
+      "n": "Kodiyeri Balakrishnan, CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "The RSS and its family of groups, said the Left: they had “assaulted women devotees and journalists”. The head of the BJP in Kerala had said himself: “Our agitation is not about women coming to Sabarimala”; it was about the communists. On 3 January offices of the communists were attacked all over the state, and the Congress had run along behind.",
+    "s": [
+     "l-pd-sabari18",
+     "l-pd-wall19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2018"
+     }
+    ],
+    "t": "Ordinary believers, said the Right. Of those with the lamps “70 % of the participants everywhere was women and young girls”, wrote Organiser. At several places in the north a hundred men had set upon them, women and children included. It was “a clear warning that Hindus can no more be taken for granted”. The chain had been more than 800 kilometres long, and over 22 lakh people had taken part, it said.",
+    "s": [
+     "r-org-jyothi18"
+    ]
+   }
+  },
+  {
+   "q": "What came of it?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "A wall of women such as India had never seen, said the Left, and a defeat a few months later. In May 2019 it kept one of Kerala’s twenty seats. Its stand had been correct, wrote the Central Committee, but the BJP and the Congress had used it “to create misgivings amongst a section of believers”; those it wanted to win back.",
+    "s": [
+     "l-pd-wall19",
+     "l-cpim-ccjun19",
+     "w-ge19kerala"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2018"
+     }
+    ],
+    "t": "The Hindus of Kerala had woken up, said the Right. In December the temple had taken 59 crore rupees instead of 165 the year before, counted Organiser. In May 2019 the BJP and its friends won no seat there, but fifteen votes in a hundred, more than ever before. And in November the court itself passed the matter on to more judges.",
+    "s": [
+     "r-org-jyothi18",
+     "w-sabari",
+     "w-ge19kerala"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "pinarayi-vijayan",
+    "who": "Pinarayi Vijayan",
+    "role": "Chief minister of Kerala, CPI(M)",
+    "when": "November 2018",
+    "text": "Human beings should be considered human beings and there should be no discrimination among them.",
+    "s": [
+     "l-pd-sabari18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Bhaiyaji Joshi",
+    "role": "General secretary of the RSS",
+    "when": "3 October 2018",
+    "text": "They must convey their concerns on their right to worship in a manner which best suits their faith and devotion",
+    "s": [
+     "r-rss-sabari18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If it was a matter of principle, why has the CPI(M) become so quiet about it?",
+    "a": "In 2026 its government asked for time to speak beside those who defend the old rule. That was days before an election. Both the Congress and the BJP demanded that it apologise first. A leader of the old protest welcomed the change and spoke of “electoral calculations”.",
+    "s": [
+     "k-week-sabari26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "At first the RSS had welcomed the judgment, wrote People’s Democracy. Why did it turn round?",
+    "a": "In its statement five days after the judgment it said both: that the judgment should be respected, and that the feelings of the believers could not be ignored. The Left saw it otherwise: when the anger grew, there was suddenly something to win.",
+    "s": [
+     "r-rss-sabari18",
+     "l-pd-sabari18"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Congress in Kerala, 2018",
+   "t": "It stood by the old custom, while {rahul-gandhi|Rahul Gandhi} said that in his own opinion men and women are equal and may go everywhere.",
+   "s": [
+    "l-pd-sabari18"
+   ]
+  },
+  {
+   "who": "Flavia Agnes, women’s rights lawyer",
+   "t": "She pointed out that the ruling could touch other religions as well, for instance the rule that Christian women can’t become priests.",
+   "s": [
+    "n-aj-2018-09-28"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Do the nine judges decide about Sabarimala itself?",
+   "t": "No. They answer seven general questions about faith and law. Only after that will the case of the temple be taken up again.",
+   "s": [
+    "k-ll-cb26"
+   ]
+  }
+ ],
+ "people": [
+  "pinarayi-vijayan",
+  "rahul-gandhi"
+ ]
+}

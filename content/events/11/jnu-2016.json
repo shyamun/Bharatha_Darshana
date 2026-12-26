@@ -1,0 +1,391 @@
+{
+ "id": "jnu-2016",
+ "chapter": 11,
+ "n": 6,
+ "state": "delhi",
+ "when": "9 February to 2 March 2016",
+ "start": "2016-02-09",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.17,
+   "lat": 28.54
+  }
+ ],
+ "title": "What may one shout?",
+ "oneLine": "At a university in Delhi somebody shouts that India shall break to pieces. The leader of the students goes to jail for it, and nobody can show that he said it.",
+ "story": [
+  {
+   "h": "An evening on the campus",
+   "d": "9 February 2016",
+   "p": [
+    {
+     "t": "The Jawaharlal Nehru University is known for its Left. On 9 February 2016 some students remember Afzal Guru there, who was hanged for {#9-parliament-2001|the attack on Parliament}. A few hours before, the university has taken back its permission. Students of the ABVP come to stop it. In the crush some people, their faces hidden, call for the destruction of India. A television station shows it again and again.",
+     "s": [
+      "w-jnu16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Arrested",
+   "d": "12 to 17 February 2016",
+   "p": [
+    {
+     "t": "On 12 February the police take away Kanhaiya Kumar, the elected head of the students, for sedition: a law from the time of the British. {rajnath-singh|Rajnath Singh}, minister of the interior, speaks of the head of a terror group in Pakistan behind it; the proof turns out to be a false account on the internet. When Kumar is brought to court, men in the black coats of lawyers beat reporters, teachers and him. The police look on.",
+     "s": [
+      "w-jnu16",
+      "k-bs-jnuchron19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thousands",
+   "d": "18 February to 3 March 2016",
+   "p": [
+    {
+     "t": "The campus fills with people. {sitaram-yechury|Sitaram Yechury} and {rahul-gandhi|Rahul Gandhi} come to speak. An inquiry finds that three of seven films of the evening have been tampered with, and no proof that Kumar shouted the words. On 2 March he is let out on bail. That night he speaks on the steps of the university: we do not want freedom from India, but freedom in India. Television carries it into the whole country.",
+     "s": [
+      "w-jnu16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And the case?",
+   "d": "2017 to today",
+   "p": [
+    {
+     "t": "The High Court throws out the punishments of the university in 2017. In January 2019, weeks before the election, the police bring their charge against Kumar, Umar Khalid, Anirban Bhattacharya and seven others. In 2021 a court calls the ten before it. Early in 2026 the news site Scroll calls the case a “legal stalemate”. Kumar has twice stood for parliament and lost.",
+     "s": [
+      "w-jnu16",
+      "k-bs-jnuchron19",
+      "k-federal-jnu21",
+      "w-kanhaiya"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2016-02-12"
+   ],
+   "h": "Indian police arrest student leader on sedition charges",
+   "t": [
+    "The university is a place where debate and discussion are allowed.",
+    "We have a culture of dissent. But there are limits."
+   ],
+   "note": {
+    "t": "The first speaker is a friend of Kanhaiya Kumar, the second Saurabh Kumar Sharma of the ABVP.",
+    "s": [
+     "n-aj-2016-02-12"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "9 February 2016",
+    "t": "The evening for Afzal Guru at the university.",
+    "s": [
+     "w-jnu16"
+    ]
+   },
+   {
+    "d": "12 February 2016",
+    "t": "Kanhaiya Kumar is arrested.",
+    "s": [
+     "k-bs-jnuchron19"
+    ]
+   },
+   {
+    "d": "2 March 2016",
+    "t": "The High Court lets him out on bail.",
+    "s": [
+     "k-bs-jnuchron19"
+    ]
+   },
+   {
+    "d": "14 January 2019",
+    "t": "The police bring the charge of sedition.",
+    "s": [
+     "k-bs-jnuchron19"
+    ]
+   },
+   {
+    "d": "15 February 2021",
+    "t": "A court in Delhi calls ten accused to trial.",
+    "s": [
+     "k-federal-jnu21"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Accused",
+    "v": "10",
+    "note": "Sedition, conspiracy, rioting and more",
+    "s": [
+     "k-federal-jnu21"
+    ]
+   },
+   {
+    "k": "Films found to be tampered with",
+    "v": "3 of 7",
+    "note": "Inquiry of March 2016",
+    "s": [
+     "w-jnu16"
+    ]
+   },
+   {
+    "k": "From arrest to charge",
+    "v": "3 years",
+    "note": "February 2016 to January 2019",
+    "s": [
+     "k-bs-jnuchron19"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "An attack on free thought",
+  "right": "Freedom ends where the country is to break"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M) and Prakash Karat, February 2016.",
+  "right": "Amit Shah of the BJP, March 2016, Maroof Raza in Organiser and R. Jagannathan in Swarajya, February 2016."
+ },
+ "agree": [
+  {
+   "t": "The call to destroy India was wrong.",
+   "s": [
+    "l-cpim-jnu16",
+    "n-bs-2016-03-19"
+   ]
+  },
+  {
+   "t": "The film of the evening was not to be trusted.",
+   "s": [
+    "l-karat-jnu16",
+    "r-swj-jnu16"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Were the slogans a crime?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2016"
+     }
+    ],
+    "t": "They were foolish and wrong, said the Left, but not a matter for jail. It was “an isolated incident, which does not reflect the opinion of the vast majority of the students”. Sedition is a law of the colonial masters against Gandhi and Tilak. Who breaks the peace can be punished without it.",
+    "s": [
+     "l-cpim-jnu16",
+     "w-jnu16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2016"
+     }
+    ],
+    "t": "Yes, said the Right. {amit-shah|Amit Shah} drew the line like this: one may criticise the party, the government and its leaders, but not the nation. “Blatant anti-national activities are taking place in the pretext of freedom of expression.” No state in the world looks on when somebody calls for its end on its own land.",
+    "s": [
+     "n-bs-2016-03-19"
+    ]
+   }
+  },
+  {
+   "q": "Why this university?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2016"
+     }
+    ],
+    "t": "Because it thinks for itself, said the Left. “The Modi government is aiding and abetting the BJP-RSS drive to impose the Hindutva ideology in all spheres of society”, wrote {prakash-karat|Prakash Karat}. First Hyderabad, where {#11-vemula-2016|Rohith Vemula} had died, then Delhi. For the RSS the university had long been a “den of anti-nationals”.",
+    "s": [
+     "l-karat-jnu16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Maroof Raza in Organiser",
+      "w": "2016"
+     },
+     {
+      "n": "Smriti Irani, BJP",
+      "w": "2016"
+     }
+    ],
+    "t": "Because for decades nobody there has been allowed to think differently, said the Right. That young officers of the army get their degrees from there was “contradictory” to Organiser: “Such support for traitors in any educational institution is painful for the entire nation”, it wrote.",
+    "s": [
+     "r-org-jnu16",
+     "n-bs-2016-02-24"
+    ]
+   }
+  },
+  {
+   "q": "Did the state go too far?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2016"
+     },
+     {
+      "p": "prakash-karat",
+      "w": "2016"
+     }
+    ],
+    "t": "Yes, said the Left. The police had “raided hostels without any arrest warrant”, and in the court house they had let a mob have its way. The head of the students was the son of a woman who looks after small children in a village in Bihar. In him one wanted to frighten all who come from below and open their mouths.",
+    "s": [
+     "l-cpim-jnu16",
+     "l-karat-jnu16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. Jagannathan in Swarajya",
+      "w": "2016"
+     }
+    ],
+    "t": "Some on the Right thought so as well. The case had “already made him a hero”, wrote Swarajya after ten days, and advised the BJP to “make a quick retreat”. “The BJP should know that nationalism is not a card to be played every other day.” Whoever cries wolf too often is not believed when the wolf comes.",
+    "s": [
+     "r-swj-jnu16"
+    ]
+   }
+  },
+  {
+   "q": "What does it mean to love one’s country?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2016"
+     }
+    ],
+    "t": "To care for its people, said the Left, for the hungry, the Dalits and the Muslims. “Their nationalism is not Indian nationalism but Hindu nationalism”, wrote Karat of the RSS. It had stood aside when others went to jail for freedom. It should be the last to hand out certificates.",
+    "s": [
+     "l-karat-jnu16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2016"
+     },
+     {
+      "n": "Maroof Raza in Organiser",
+      "w": "2016"
+     }
+    ],
+    "t": "Above all, to stand by it, said the Right. Shah asked by what right the Congress and the Left teach others about freedom of speech: the one had made {#5-emergency-1975|the Emergency}, and the other revered Stalin and Mao. Soldiers were dying at the border so that students could talk, it was said again and again in those weeks.",
+    "s": [
+     "n-bs-2016-03-19",
+     "r-org-jnu16"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "CPI(M), in People’s Democracy",
+    "when": "28 February 2016",
+    "text": "Their nationalism is not Indian nationalism but Hindu nationalism.",
+    "s": [
+     "l-karat-jnu16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "President of the BJP",
+    "when": "19 March 2016",
+    "text": "Blatant anti-national activities are taking place in the pretext of freedom of expression",
+    "s": [
+     "n-bs-2016-03-19"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Would the Left also defend a student who cheers the murderer of Gandhi?",
+    "a": "It says that words alone should not be punished as sedition. It does call for the law when somebody stirs up hatred against a religion. Where the one ends and the other begins is a quarrel among its own friends too.",
+    "s": [
+     "l-karat-jnu16",
+     "l-cpim-jnu16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the case is so clear, why has nobody been convicted after ten years?",
+    "a": "The BJP blamed the Delhi government of {arvind-kejriwal|Arvind Kejriwal}, which took a year to allow the trial. That was in February 2020. In 2022 the Supreme Court told the police not to use the law on sedition for the time being.",
+    "s": [
+     "k-federal-jnu21",
+     "w-sedition"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The lawyers who struck",
+   "t": "In a secret recording by a news channel three of them boasted of the beating. Nobody has gone to jail for it for long.",
+   "s": [
+    "w-jnu16"
+   ]
+  },
+  {
+   "who": "The head of the university, Jagadesh Kumar, February 2016",
+   "t": "He spoke of “fringe elements” that had misused the evening.",
+   "s": [
+    "n-aj-2016-02-12"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who shouted?",
+   "t": "The masked people from the first film have never been named by a court. The university thought that they came from outside.",
+   "s": [
+    "w-jnu16"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah",
+  "prakash-karat",
+  "sitaram-yechury",
+  "rahul-gandhi",
+  "rajnath-singh",
+  "arvind-kejriwal"
+ ]
+}

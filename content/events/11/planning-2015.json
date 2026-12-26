@@ -1,0 +1,434 @@
+{
+ "id": "planning-2015",
+ "chapter": 11,
+ "n": 3,
+ "when": "15 August 2014 to 8 February 2015",
+ "start": "2015-01-01",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The end of the plan",
+ "oneLine": "For 65 years a commission in Delhi has planned the economy. Its house stays. The commission goes.",
+ "story": [
+  {
+   "h": "The house of the plans",
+   "d": "1950 to 2014",
+   "p": [
+    {
+     "t": "In March 1950 {jawaharlal-nehru|Jawaharlal Nehru} founded the Planning Commission, and the Prime Minister sat at its head ever since. It wrote the five-year plans and shared out money for great schemes among the states. No law and no article of the Constitution had created it. When a state wanted money for its schemes, it had to talk to the commission.",
+     "s": [
+      "w-plancomm",
+      "k-isas-niti15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An old house",
+   "d": "15 August 2014",
+   "p": [
+    {
+     "t": "In his first speech from the Red Fort {narendra-modi|Narendra Modi} compares the commission to an old house. To repair it costs much and does not satisfy anybody in the end. So one builds a new one. “We need a new body with a new soul”, he says.",
+     "s": [
+      "n-dh-2014-08-15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "NITI Aayog",
+   "d": "1 January 2015",
+   "p": [
+    {
+     "t": "On New Year’s Day a decision of the cabinet replaces the commission. The new body is called NITI Aayog. The Prime Minister is the chairman here too. All chief ministers sit on its council. It is to think, to compare and to advise. It has no money to give away.",
+     "s": [
+      "p-pmo-niti15",
+      "k-isas-niti15",
+      "l-nc-niti17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Around one table",
+   "d": "8 February 2015",
+   "p": [
+    {
+     "t": "The council meets for the first time. Modi speaks of “Team India”. The states should have more freedom in choosing their schemes. Manik Sarkar, the communist chief minister of Tripura, answers him: without a fixed time a plan means nothing.",
+     "s": [
+      "p-pmo-niti15b",
+      "l-pd-sarkar15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who has the money now?",
+   "d": "From February 2015",
+   "p": [
+    {
+     "t": "In the same month another commission proposes that the states should get 42 rupees out of every hundred of the shared taxes, instead of 32, and the government agrees. The money for the schemes of the Centre is now shared out by the ministry of finance. A year later a business paper calls the new body a poor relation of the old one.",
+     "s": [
+      "k-bs-ffc15",
+      "l-nc-niti17",
+      "k-bs-niti16"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dh-2014-08-15"
+   ],
+   "h": "Modi scraps Plan Comm; announces financial inclusion scheme",
+   "t": [
+    "We need a new body with a new soul",
+    "Sometime it becomes necessary to repair a house. It costs a lot of money."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-bs-2015-01-07"
+   ],
+   "h": "Idea behind Niti Aayog is to empower states: Jaitley",
+   "t": [
+    "The same central scheme which is applicable to Punjab may not be applicable to Tripura"
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-bs-2015-11-20"
+   ],
+   "h": "Abolishing PlanCom ‘harmful’ to India: Manmohan Singh",
+   "t": [
+    "[The old commission had been] a positive dynamic instrument of steering the country’s economy"
+   ],
+   "note": {
+    "t": "Manmohan Singh had been its deputy chairman himself, from 1985 to 1987.",
+    "s": [
+     "w-manmohan"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "15 March 1950",
+    "t": "The Planning Commission is founded.",
+    "s": [
+     "w-plancomm"
+    ]
+   },
+   {
+    "d": "15 August 2014",
+    "t": "Modi announces its end.",
+    "s": [
+     "n-dh-2014-08-15"
+    ]
+   },
+   {
+    "d": "1 January 2015",
+    "t": "NITI Aayog takes its place.",
+    "s": [
+     "p-pmo-niti15"
+    ]
+   },
+   {
+    "d": "8 February 2015",
+    "t": "The council of the chief ministers meets for the first time.",
+    "s": [
+     "p-ls-niti15"
+    ]
+   },
+   {
+    "d": "24 February 2015",
+    "t": "The states are to have 42 per cent of the shared taxes.",
+    "s": [
+     "k-bs-ffc15"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Years of the Planning Commission",
+    "v": "64",
+    "s": [
+     "w-plancomm"
+    ]
+   },
+   {
+    "k": "Share of the states in the shared taxes",
+    "v": "42 per cent",
+    "note": "Before that 32 per cent. From 2015",
+    "s": [
+     "k-bs-ffc15"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "From planning to a think tank without power",
+  "right": "Away from the Soviet model"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), January 2015, and Manik Sarkar, chief minister of Tripura, February 2015.",
+  "right": "Narendra Modi, 2014, Arun Jaitley, January 2015, and Rajiv Kumar of NITI Aayog in Organiser, 2018."
+ },
+ "agree": [
+  {
+   "t": "The states must have more say.",
+   "s": [
+    "l-cpim-niti15",
+    "n-bs-2015-01-07"
+   ]
+  },
+  {
+   "t": "One scheme does not suit every state.",
+   "s": [
+    "l-pd-sarkar15",
+    "p-pmo-niti15b"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did India still need a planning commission?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2015"
+     },
+     {
+      "n": "Manik Sarkar",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes, a better one, said the Left. The party did not defend the old commission: it had been “an instrument of the Central Government”. But to abolish it was “a regressive step”. Manik Sarkar told the Prime Minister to his face why somebody has to plan: “There has to be a definite time frame for solving the problem of poverty.” The gulf between those who have and those who have not was growing wider.",
+    "s": [
+     "l-cpim-niti15",
+     "l-pd-sarkar15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2014"
+     },
+     {
+      "n": "Rajiv Kumar",
+      "w": "2018"
+     }
+    ],
+    "t": "No, said the Right. “Government is no longer the centre of economic development”, Modi declared from the Red Fort. A body from the days when the state ran everything did not fit a country of private companies. After more than six decades the old commission “had run out of the stream”, said Rajiv Kumar, later the vice-chairman of NITI Aayog. Now there was “a brand new organisation with a new vision and mandate”.",
+    "s": [
+     "n-dh-2014-08-15",
+     "r-org-kumar18"
+    ]
+   }
+  },
+  {
+   "q": "Are the states stronger now?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2015"
+     },
+     {
+      "n": "Sam Philip Mathew in NewsClick",
+      "w": "2017"
+     }
+    ],
+    "t": "No, weaker, said the Left. The new council of the chief ministers was “a powerless body of a think-tank”, and the think tank sat under the Prime Minister’s office. “This is a centralized unitarian structure.” The money for the schemes was now handed out by a ministry, and the party expected “political bargaining and deal making”. Two years later a writer of the Left found that the states had nowhere to press their claims.",
+    "s": [
+     "l-cpim-niti15",
+     "l-nc-niti17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     },
+     {
+      "n": "Rajiv Kumar",
+      "w": "2018"
+     }
+    ],
+    "t": "Yes, said the Right, and one can count it. “There has to be a greater empowerment of the states”, said {arun-jaitley|Arun Jaitley} in the first week. Earlier 130 schemes had been forced on every state, and that was “no longer acceptable”. The states now got 42 per cent of the taxes directly and could decide for themselves. NITI Aayog, said Kumar, was “a partner with other States and not as a donor of resources”.",
+    "s": [
+     "n-bs-2015-01-07",
+     "r-org-kumar18",
+     "k-bs-ffc15"
+    ]
+   }
+  },
+  {
+   "q": "What does it mean that the state plans less?",
+   "left": {
+    "by": [
+     {
+      "n": "Manik Sarkar",
+      "w": "2015"
+     },
+     {
+      "n": "Sam Philip Mathew in NewsClick",
+      "w": "2017"
+     }
+    ],
+    "t": "That the market decides, said the Left. “Public resources should not be put at the disposal of the private sector and the market forces”, Sarkar demanded in the first meeting. A writer of the Left saw a mandate to lead India further “down the path of free markets, privatisation”. In 2018 the party called NITI Aayog the prime mover of the sale of state companies.",
+    "s": [
+     "l-pd-sarkar15",
+     "l-nc-niti17",
+     "l-cpim-res18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prime Minister’s Office",
+      "w": "2015"
+     }
+    ],
+    "t": "That nobody in Delhi pretends to know everything, said the Right. The decision of 1 January 2015 says it so: “The one-size-fits-all approach, often inherent in central planning, has the potential of creating needless tensions”. No model could simply be brought in from abroad. India should find out for itself what works there, and the states should learn from each other.",
+    "s": [
+     "p-pmo-niti15",
+     "p-pmo-niti15b"
+    ]
+   }
+  },
+  {
+   "q": "Was the old commission a work of Nehru that had to go because it was his?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2015"
+     },
+     {
+      "n": "B. V. Raghavulu, CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "The Left looked less at the name than at the power. What bothered it was that the National Development Council, where the chief ministers had sat, was given up too. The old commission had at least given the states grants, wrote B. V. Raghavulu later. The new one “symbolizes a consolidation of power within the central government”. The party’s statement of 2015 names no Nehru either. It speaks of the rights of the states.",
+    "s": [
+     "l-cpim-niti15",
+     "l-marx-fed24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2014"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     }
+    ],
+    "t": "Modi did not name Nehru when he spoke of it. He spoke of an old house. Jaitley gave the change of the world as the reason: India “has today changed”, and so the structure of command had to change with it. The paper of the new body quotes {b-r-ambedkar|B. R. Ambedkar}, who had warned against taking powers to the Centre where that was not clearly needed.",
+    "s": [
+     "n-dh-2014-08-15",
+     "n-bs-2015-01-07",
+     "p-pmo-niti15"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Manik Sarkar",
+    "role": "Chief minister of Tripura, CPI(M), in the first meeting",
+    "when": "8 February 2015",
+    "text": "Without any time frame, a plan means nothing.",
+    "s": [
+     "l-pd-sarkar15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister of finance, BJP, in Kolkata",
+    "when": "7 January 2015",
+    "text": "The same central scheme which is applicable to Punjab may not be applicable to Tripura.",
+    "s": [
+     "n-bs-2015-01-07"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left had complained for decades that the Planning Commission commanded the states. Why did it mourn it now?",
+    "a": "It says in the same statement that the old commission was a tool of the Centre. It wanted a council in which the states have a real voice, and saw instead “a powerless body of a think-tank” under the Prime Minister’s office.",
+    "s": [
+     "l-cpim-niti15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the new body is so useful, why do even friends of reform ask what it is for?",
+    "a": "A business paper wrote after a year that no important proposal had come out of its “pink-and-grey portals”, and that the leaders of the country had not given it enough power. Rajiv Kumar said in 2018 that it was a partner of the states and not a giver of money.",
+    "s": [
+     "k-bs-niti16",
+     "r-org-kumar18"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Manmohan Singh, former Prime Minister, November 2015",
+   "t": "To abolish the commission had harmed the country, he said. The economic policy of the new government “has no sense of direction”.",
+   "s": [
+    "n-bs-2015-11-20"
+   ]
+  },
+  {
+   "who": "Harish Rawat’s office, Congress, Uttarakhand, June 2015",
+   "t": "The letters NITI stood for “National Confusion Commission”, his spokesman mocked. The hill state feared for the extra money that Delhi used to give it.",
+   "s": [
+    "n-bs-2015-06-11"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Do the states really have more money?",
+   "t": "Their share of the common taxes rose. But the Centre raises more and more of its money through special levies that it need not share, and it cut some of its schemes. So the states and Delhi do different sums to this day.",
+   "s": [
+    "k-bs-cess15",
+    "l-marx-fed24"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "arun-jaitley",
+  "manmohan-singh",
+  "jawaharlal-nehru"
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "judges-2015",
+ "chapter": 11,
+ "n": 5,
+ "when": "13 August 2014 to 16 October 2015",
+ "start": "2015-10-16",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Who chooses the judges?",
+ "oneLine": "Nearly the whole Parliament votes for a new law. Four judges out of five throw it out.",
+ "story": [
+  {
+   "h": "Judges choose judges",
+   "d": "1993 to 2014",
+   "p": [
+    {
+     "t": "Since 1993 the highest judges of India have chosen the new ones themselves, in a small circle called the collegium. No word of it stands in the Constitution. It was meant to keep governments away from the courts after {indira-gandhi|Indira Gandhi} had {#4-judges-1973|passed over three judges} in 1973. Critics say that friends and relatives are preferred, and that nobody learns why one was taken and another was not.",
+     "s": [
+      "w-collegium"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One voice against nobody",
+   "d": "13 and 14 August 2014",
+   "p": [
+    {
+     "t": "The new government brings in a commission of six: three judges, the minister of law and two “eminent persons”. The Prime Minister, the chief justice and the leader of the opposition would choose these two. In the Lok Sabha 367 members vote for it and none against, on the next day the upper house agrees. More than half of the states follow.",
+     "s": [
+      "k-bb-njac14",
+      "w-njac"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four to one",
+   "d": "16 October 2015",
+   "p": [
+    {
+     "t": "Five judges examine the law. Four of them find that it takes away the independence of the courts, and that belongs to the foundations of the Constitution, which no parliament may touch. Justice Jasti Chelameswar disagrees. The commission could have been a check on “unwholesome trade-offs” among the judges themselves, he writes. The old way returns. The judges admit that it needs more light.",
+     "s": [
+      "w-njac",
+      "n-dh-2015-10-16",
+      "w-collegium"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two who do not trust each other",
+   "d": "2015 to 2026",
+   "p": [
+    {
+     "t": "Since then the judges propose, and the government often leaves the names lying for months. In 2018 it holds back a judge who had once decided against it in Uttarakhand. A few months later he is appointed after all. In November 2025 the chief justice says that he will look at a petition to bring the commission back.",
+     "s": [
+      "l-pd-pocket26",
+      "l-cpim-joseph18",
+      "w-kmjoseph",
+      "k-out-njac25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-bs-2014-08-14"
+   ],
+   "h": "CPM warns govt not to do anything that courts can strike down",
+   "t": [
+    "This in itself is sufficient ground for the Supreme Court to strike it down as ultra vires"
+   ],
+   "note": {
+    "t": "The speaker is Sitaram Yechury. He objected to the order in which the two bills were passed.",
+    "s": [
+     "n-bs-2014-08-14"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2015-10-16"
+   ],
+   "h": "SC declares NJAC unconstitutional, collegium system to continue",
+   "t": [
+    "If we can have laymen in some other Commissions and Tribunals then why not in the six-member NJAC."
+   ],
+   "note": {
+    "t": "The speaker is Mukul Rohatgi, who defended the law for the government.",
+    "s": [
+     "n-dh-2015-10-16"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1993",
+    "t": "The Supreme Court gives itself the first word in choosing judges.",
+    "s": [
+     "w-collegium"
+    ]
+   },
+   {
+    "d": "13 August 2014",
+    "t": "The Lok Sabha passes the law on the commission.",
+    "s": [
+     "w-njac"
+    ]
+   },
+   {
+    "d": "14 August 2014",
+    "t": "The upper house agrees.",
+    "s": [
+     "w-njac"
+    ]
+   },
+   {
+    "d": "16 October 2015",
+    "t": "The Supreme Court throws the law out, four to one.",
+    "s": [
+     "w-njac"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Votes for the law in the Lok Sabha",
+    "v": "367 to 0",
+    "s": [
+     "k-bb-njac14"
+    ]
+   },
+   {
+    "k": "Judges against the law",
+    "v": "4 of 5",
+    "s": [
+     "w-njac"
+    ]
+   },
+   {
+    "k": "Members of the planned commission",
+    "v": "6",
+    "note": "Three of them judges",
+    "s": [
+     "w-njac"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Neither judges alone nor the government",
+  "right": "No tyranny of the unelected"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), October 2015 and April 2018, and Sitaram Yechury, August 2014.",
+  "right": "Arun Jaitley of the BJP, in the upper house in August 2014 and in his article of October 2015."
+ },
+ "agree": [
+  {
+   "t": "The way in which judges choose judges is not open enough.",
+   "s": [
+    "l-cpim-njac15",
+    "r-nl-njac15"
+   ]
+  },
+  {
+   "t": "The courts must be independent.",
+   "s": [
+    "l-cpim-njac15",
+    "r-nl-njac15"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should judges choose judges?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "Not alone, said the Left. “The collegium of judges for appointing judges is not a transparent and democratic process”, declared the Polit Bureau on the day of the judgment. But the government must not have the last word either. What was needed was a commission “which is not dominated either by the judiciary or the executive”. Parliament should make a new law for it, with a broader circle.",
+    "s": [
+     "l-cpim-njac15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     }
+    ],
+    "t": "No, said the Right. According to the text of the Constitution the chief justice is “only a ‘Consultee’”, {arun-jaitley|Arun Jaitley} pointed out: somebody who is asked. The judges had turned this into a right to decide. “The Court can only interpret: it cannot be the third chamber of the legislature to rewrite a law.” Nowhere, he argued, does the text say what they read into it.",
+    "s": [
+     "r-nl-njac15"
+    ]
+   }
+  },
+  {
+   "q": "Was the planned commission a good one?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2014"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "Half good, said the Left. The CPI(M) wanted a commission, but not quite this one. It “was not satisfactory in terms of its representative character and independent status”, it wrote, and it disliked the two “eminent” persons. {sitaram-yechury|Sitaram Yechury} had asked in 2014 why everything had to be done in such a hurry, and foretold that the court might strike the law down.",
+    "s": [
+     "l-cpim-njac15",
+     "n-bs-2014-08-14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2014"
+     }
+    ],
+    "t": "Yes, said the Right. Three of the six were judges, one was a minister, and two came from outside. “The balancing act is to let this power be collectively exercised”, said Jaitley in the upper house in August 2014. No one side could decide alone. And the houses had been all but unanimous, which happens seldom enough in India.",
+    "s": [
+     "n-bs-2014-08-15",
+     "w-njac",
+     "k-bb-njac14"
+    ]
+   }
+  },
+  {
+   "q": "May five judges overrule a whole Parliament?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "The Left accepted the judgment and looked ahead. The party did not call it an attack on Parliament. It agreed with the judges on one point: to give the government a part in choosing the judges “is detrimental to the integrity and independence of the judiciary”. So the houses should start again and make a better law, instead of quarrelling with the court.",
+    "s": [
+     "l-cpim-njac15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     }
+    ],
+    "t": "It went too far, said the Right. “The Indian democracy cannot be a tyranny of the unelected”, wrote Jaitley, and the sentence went round the country. The judges had saved one pillar of the Constitution, their own, and damaged others: Parliament, the elected government, the opposition. “The Supreme Court opinion is final”, he added. “It is not infallible.”",
+    "s": [
+     "r-nl-njac15",
+     "k-quint-njac15"
+    ]
+   }
+  },
+  {
+   "q": "Who presses the courts today?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2018"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2026"
+     }
+    ],
+    "t": "The government, said the Left. When it held back the name of Justice K. M. Joseph in 2018, the Polit Bureau spoke of “an unwarranted intrusion into the selection process of a judge”. In 2026 its weekly described the method: the government does not say no, it “simply sits on the file”, until some candidates give up.",
+    "s": [
+     "l-cpim-joseph18",
+     "l-pd-pocket26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2015"
+     }
+    ],
+    "t": "Nobody should press them, said the Right, and an elected government is not an enemy of the courts. “There is no constitutional principle that democracy and its institutions have to be saved from elected representatives”, wrote Jaitley. The judges had argued as if every politician were a danger. That was like “Politician-bashing” on evening television.",
+    "s": [
+     "r-nl-njac15"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "Statement on the day of the judgment",
+    "when": "16 October 2015",
+    "text": "The collegium of judges for appointing judges is not a transparent and democratic process.",
+    "s": [
+     "l-cpim-njac15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister of finance, BJP, and lawyer",
+    "when": "18 October 2015",
+    "text": "The Supreme Court opinion is final. It is not infallible.",
+    "s": [
+     "r-nl-njac15"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left found the old way undemocratic and the new law unsatisfactory. What had it done to get a better one?",
+    "a": "It had demanded a commission for years, and Yechury spoke on the bills of 2014. In the Lok Sabha nobody voted against them, the communists included. The fresh law that the party asked for in October 2015 has not been made to this day.",
+    "s": [
+     "n-bs-2014-08-14",
+     "k-bb-njac14",
+     "l-cpim-njac15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The government has had a majority since 2014. Why has it not tried a second law?",
+    "a": "The court ruled that the independence of the judges cannot be touched even by a change of the Constitution. A new law would have to meet that test. In 2022 the Vice President, Jagdeep Dhankhar, still called the judgment an encroachment on Parliament.",
+    "s": [
+     "w-njac",
+     "l-pd-pocket26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jasti Chelameswar, the judge who disagreed, October 2015",
+   "t": "He would have kept the commission “as a check on unwholesome trade-offs within the collegium”.",
+   "s": [
+    "w-njac"
+   ]
+  },
+  {
+   "who": "Arvind Kejriwal, chief minister of Delhi, 18 October 2015",
+   "t": "“Jaitley ji, this is exactly what we have been demanding in Delhi”, he teased: there a governor whom nobody had elected stood above him.",
+   "s": [
+    "k-quint-njac15"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Does the government use the waiting to choose?",
+   "t": "The judges have complained about names left lying, and in December 2022 five proposals were confirmed only after 53 days and a warning from the bench. The rules for the choice were to be written anew after 2015. According to a petition of November 2026 they are still not finished.",
+   "s": [
+    "l-pd-pocket26",
+    "k-ll-mop26"
+   ]
+  }
+ ],
+ "people": [
+  "arun-jaitley",
+  "sitaram-yechury",
+  "indira-gandhi",
+  "arvind-kejriwal"
+ ]
+}
