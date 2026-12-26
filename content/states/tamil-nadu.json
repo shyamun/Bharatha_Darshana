@@ -211,6 +211,29 @@
      "w-midday"
     ]
    }
+  ],
+  "7": [
+   {
+    "d": "December 1984",
+    "t": "MGR wins again, though he lies ill in a hospital in America. His ally is Rajiv Gandhi’s Congress.",
+    "s": [
+     "w-mgr"
+    ]
+   },
+   {
+    "d": "24 December 1987",
+    "t": "MGR dies. His party breaks into two halves.",
+    "s": [
+     "w-mgr"
+    ]
+   },
+   {
+    "d": "21 January 1989",
+    "t": "M. Karunanidhi and the DMK come back after thirteen years, with 150 seats.",
+    "s": [
+     "w-tn89"
+    ]
+   }
   ]
  },
  "people": [
@@ -225,6 +248,7 @@
   "m-karunanidhi",
   "m-g-ramachandran",
   "m-k-stalin",
-  "r-venkataraman"
+  "r-venkataraman",
+  "jayalalithaa"
  ]
 }

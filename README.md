@@ -4,7 +4,7 @@
 
 **Read it here: <https://shyamun.github.io/Bharatha_Darshana/>**
 
-> **Draft.** Chapters 1 to 6 (1942–1984) are written and checked against the sources listed on each page. The site was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
+> **Draft.** Chapters 1 to 7 (1942–1989) are written and checked against the sources listed on each page. The site was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
 
 ![The home page on a laptop: the story of each chapter with its numbers and the headlines of those years](docs/pictures/laptop.webp)
 
@@ -22,12 +22,13 @@
 - **Chapter 4, From Shastri to Indira (1964–1975)**: sixteen events at the Centre and fifteen stories from the states.
 - **Chapter 5, The Emergency (1975–1977)**: eleven events at the Centre and eleven stories from the states.
 - **Chapter 6, Janata, Punjab and Blue Star (1977–1984)**: thirteen events at the Centre and fourteen stories from the states.
-- **276 newspaper reports of the time**, word for word and with a link to each report. They come from 263 issues of thirteen papers, among them The Bombay Chronicle, The Economic Weekly, The Modern Review, TIME, The Press of New Zealand and The Christian Science Monitor.
+- **Chapter 7, The Rajiv years (1984–1989)**: thirteen events at the Centre and thirteen stories from the states.
+- **292 newspaper reports of the time**, word for word and with a link to each report. They come from 279 issues, among them The Bombay Chronicle, The Economic Weekly, The Modern Review, TIME, The Press of New Zealand and The Christian Science Monitor.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **230 people**, each with one life story and then how each side sees that person.
-- **2,750 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
-- The other six chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
+- **241 people**, each with one life story and then how each side sees that person.
+- **3,150 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- The other five chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 

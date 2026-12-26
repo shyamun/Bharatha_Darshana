@@ -1,5 +1,29 @@
 # Changes
 
+## 0.11: Chapter 7 (26 December 2026)
+
+**Chapter 7, The Rajiv years, 1984–1989**
+- The chapter page: the story of the five years, six numbers, the headlines of the time, both sides in short, and a table of who stood where on the law after the case of Shah Bano, on the soldiers in Sri Lanka and on the government of V. P. Singh.
+- **1984: Forty tons in a tank.** The gas of Bhopal, and the long way through the courts.
+- **1984: Four hundred and four.** The greatest majority of the Congress.
+- **1985: Who changes sides loses his seat.** The law against defection.
+- **1985: The computer boys.** Lower taxes, fewer licences and the quarrel over machines.
+- **1985: 179 rupees and 20 paise.** Shah Bano and the law of 1986.
+- **1985: Peace for 27 days.** Rajiv Gandhi, Longowal and Punjab.
+- **1986: Half an hour after the order.** The lock at Ayodhya, up to the first stone of 1989.
+- **1987: Sunday morning, one channel.** The Ramayan on state television, and Tamas.
+- **1987: Winding-up charges.** Bofors.
+- **1987: Peacekeepers at war.** The Indian soldiers in Sri Lanka.
+- **1988: Twenty-four days.** The defamation bill and the strike of the newspapers.
+- **1989: Power to the village.** The bill on the village councils that failed by three votes.
+- **1989: From 414 to 197.** The election, and a government which the communists and the BJP both kept in office.
+- **Thirteen stories from the states**, with three questions each: Gujarat (the violence over reserved places), Odisha (hunger in Kalahandi), Andhra Pradesh (Karamchedu), Assam (the accord), West Bengal (Gorkhaland), Mizoram (Laldenga), Goa (language and state), Jammu and Kashmir (the election of 1987), Uttar Pradesh (Hashimpura), Rajasthan (Deorala), Tamil Nadu (after MGR), Karnataka (Bommai) and Bihar (Bhagalpur).
+- 16 newspaper reports.
+- 11 new people.
+- Facts from December 1984 to 1989 for all 36 states and union territories, 93 in all, each with a date and a source.
+- After the writing every story was read once more against its sources. Sentences without a good source are gone, and where a court has decided a case against a living person, the page tells the last outcome that was found.
+- The chapter runs from the night of Bhopal, 2 December 1984, to 2 December 1989, when V. P. Singh was sworn in. What his government did belongs to Chapter 8.
+
 ## 0.10: Chapter 6 (26 December 2026)
 
 **Chapter 6, Janata, Punjab and Blue Star, 1977–1984**
