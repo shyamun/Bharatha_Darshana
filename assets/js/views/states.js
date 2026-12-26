@@ -37,7 +37,7 @@ export async function state(id) {
   const parts = ready.map((c) => {
     const steps = dayList(page.chapters[c.n]);
     const stories = storiesOf(events, id).filter(([, e]) => e.c === c.n).map(([key, e]) => eventRow(key, e)).join('');
-    const near = Object.entries(events).filter(([, e]) => e.c === c.n && e.touches?.includes(id))
+    const near = Object.entries(events).filter(([, e]) => e.c === c.n && e.state !== id && e.touches?.includes(id))
       .map(([key, e]) => `<li><a href="#${key}"><span class="when">${esc(e.when)}</span><b>${esc(e.title)}</b>${icon('next')}</a></li>`).join('');
     return `<section class="band" id="years-${c.n}"><div class="in"><h2>${esc(c.years)}</h2><p class="lede"><a href="#chapter-${c.n}">${t('ch.word')} ${c.n}: ${esc(c.title)}</a></p>
       ${stories ? `<div class="state-story"><h3>${t('state.story')}</h3><ol class="rows">${stories}</ol></div>` : ''}

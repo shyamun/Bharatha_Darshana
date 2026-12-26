@@ -3,7 +3,7 @@
 ## 0.8: Chapter 4 (25 and 26 December 2026)
 
 **Chapter 4, From Shastri to Indira, 1964–1975**
-- The chapter page: the story of these years, six numbers, three headlines, both sides in short, and a table of who stood where on Hindi, on the governments of 1967 and on the banks.
+- The chapter page: the story of these years, six numbers, nine headlines of the time, both sides in short, and a table of who stood where on Hindi, on the governments of 1967 and on the banks.
 - **1965: Hindi and English.** The fire in Madras, Shastri’s promise and the law of 1967.
 - **1965: The war with Pakistan** and the peace of Tashkent.
 - **1966: Hunger.** Two failed harvests, the ships with American wheat, and the fall of the rupee.
@@ -37,6 +37,7 @@
 - **Views from each side** for George Fernandes and Vijaya Raje Scindia, and a chapter page that now speaks of all the years up to 1975.
 - 46 newspaper reports, among them the first ones from The Modern Review of Calcutta. Twenty-eight new people.
 - Facts from 1964 to 1975 for all 36 states and union territories, 110 in all, each with a date and a source.
+- Fixed after a look at the live pages: Amit Shah stands among the voices from later years, a state’s own story is no longer listed a second time under the national events, and three names of papers are joined with a comma.
 
 ## 0.7: More stories from the states (from 24 December 2026)
 
