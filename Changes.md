@@ -25,6 +25,7 @@
 - Facts from 1990 to March 1998 for all 36 states and union territories, 111 in all, each with a date and a source.
 - After the writing every story was read once more against its sources. Sentences without a good source are gone, and where a court has decided a case, the page tells the last outcome that was found.
 - The chapter runs from December 1989 to 19 March 1998, when Atal Bihari Vajpayee was sworn in for the second time. What his government did belongs to Chapter 9.
+- After it had gone live, every story was checked a second time against its sources. Twenty-six of the twenty-seven stories were corrected in small points: words that had been moved to another subject, claims that the source did not carry, wrong numbers.
 
 ## 0.11: Chapter 7 (26 December 2026)
 
