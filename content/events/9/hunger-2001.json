@@ -1,0 +1,450 @@
+{
+ "id": "hunger-2001",
+ "chapter": 9,
+ "n": 9,
+ "when": "April to November 2001",
+ "start": "2001-04-16",
+ "place": "Jaipur, Kashipur and New Delhi",
+ "touches": [
+  "rajasthan",
+  "odisha",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Jaipur",
+   "lon": 75.79,
+   "lat": 26.92
+  },
+  {
+   "n": "Kashipur",
+   "lon": 83.12,
+   "lat": 19.38
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Full barns, empty pots",
+ "oneLine": "India has never stored so much grain, and in its dry villages people eat what they can find. A few citizens go to court, and out of it comes a warm meal for millions of children.",
+ "care": "This page speaks of people who died in a time of hunger.",
+ "story": [
+  {
+   "h": "A mountain of wheat",
+   "d": "2000 to 2001",
+   "p": [
+    {
+     "t": "The state buys wheat and rice from the farmers and is supposed to sell them cheaply to the poor. But the ration shops have become dearer, and many of the poor stay away. By the summer of 2001 some 60 million tonnes lie in the stores, some of it under plastic sheets in the open. On his birthday in December 2000 {atal-bihari-vajpayee|Atal Bihari Vajpayee} has started a plan with very cheap grain for ten million of the poorest families.",
+     "s": [
+      "p-ls-2001-08-30",
+      "l-cpim-hunger04",
+      "w-antyodaya",
+      "k-outl-ironic01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The third dry year",
+   "d": "Spring 2001",
+   "p": [
+    {
+     "t": "In Rajasthan the rain has failed again. In 30,583 villages of the state the fields are bare. Seventy-five kilometres from the hungry villages the stores are bursting. “There is so much grain that the state government has run out of storage space”, says an official. In April the People’s Union for Civil Liberties asks the Supreme Court: does the right to life not include food?",
+     "s": [
+      "k-outl-ironic01",
+      "k-wider-food07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Kashipur",
+   "d": "August and September 2001",
+   "p": [
+    {
+     "t": "In the hills of Odisha more than twenty people die within weeks, almost all of them Adivasis. They had eaten a mash made of the kernels of mangoes. Poisoned, says the doctor of the block. Starved, say others. The Human Rights Commission wants an answer within one week. In the Lok Sabha members of all parties demand that the stores be opened.",
+     "s": [
+      "n-tri-2001-09-10",
+      "n-tri-2001-09-12",
+      "p-nhrc-kashipur",
+      "p-ls-2001-08-food"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An order for a meal",
+   "d": "July to 28 November 2001",
+   "p": [
+    {
+     "t": "In July the court orders that closed ration shops be opened again within a week. On 28 November it goes much further. Every child in every primary school run by the state is to get a cooked meal. Eight programmes for the poor, which had often stood only on paper, become a duty.",
+     "s": [
+      "k-wider-food07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How it went on",
+   "d": "2002 to 2005",
+   "p": [
+    {
+     "t": "Many states say that they have no money for it. The court sends its own inspectors through the country. In the autumn of 2002 more than forty Sahariyas, a people of the forest in Rajasthan, die. The authorities speak of illness there too. By January 2005 almost all schools of India cook at noon.",
+     "s": [
+      "k-wider-food07",
+      "k-guardian-sahariya"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2001-09-10"
+   ],
+   "h": "Starvation stalks Kashipur",
+   "t": [
+    "At least 20,000 persons, mostly the old and children, are in urgent need of help in Kashipur block of Rayagada district,"
+   ],
+   "note": {
+    "t": "The paper counted 23 dead on that day. The government of the state denied that they had starved.",
+    "s": [
+     "n-tri-2001-09-10"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2001-09-12"
+   ],
+   "h": "Six more die after eating mango kernel",
+   "t": [
+    "“By no stretch of imagination can it be called a starvation death.”"
+   ],
+   "note": {
+    "t": "The doctor of the block, Parameshwar Sethi, said this. The same report calls the block hunger-ridden.",
+    "s": [
+     "n-tri-2001-09-12"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "25 December 2000",
+    "t": "Vajpayee starts the plan for the poorest families.",
+    "s": [
+     "w-antyodaya"
+    ]
+   },
+   {
+    "d": "April 2001",
+    "t": "A petition for a right to food reaches the Supreme Court.",
+    "s": [
+     "k-wider-food07"
+    ]
+   },
+   {
+    "d": "29 August 2001",
+    "t": "The Human Rights Commission writes to Odisha.",
+    "s": [
+     "p-nhrc-kashipur"
+    ]
+   },
+   {
+    "d": "30 August 2001",
+    "t": "The Lok Sabha debates about hunger and full stores.",
+    "s": [
+     "p-ls-2001-08-30"
+    ]
+   },
+   {
+    "d": "28 November 2001",
+    "t": "The court orders a cooked meal in the schools.",
+    "s": [
+     "k-wider-food07"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Grain in the stores of the state",
+    "v": "About 60 million tonnes",
+    "note": "In the summer of 2001",
+    "s": [
+     "p-ls-2001-08-30",
+     "l-cpim-hunger04"
+    ]
+   },
+   {
+    "k": "Villages without a harvest in Rajasthan",
+    "v": "30,583",
+    "note": "In the spring of 2001",
+    "s": [
+     "k-outl-ironic01"
+    ]
+   },
+   {
+    "k": "Deaths reported from Kashipur",
+    "v": "29",
+    "note": "By 11 September 2001. The state denied that they had starved",
+    "s": [
+     "n-tri-2001-09-12"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Rats eat while people starve",
+  "right": "We opened the stores"
+ },
+ "speakers": {
+  "left": "Rupchand Pal and Somnath Chatterjee of the CPI(M) in the Lok Sabha, August 2001, Santosh Das in People’s Democracy, September 2001, and a booklet of the CPI(M), 2004.",
+  "right": "Bikram Keshari Deo and Vijay Kumar Malhotra of the BJP in the Lok Sabha, August 2001, resolutions of the BJP, 2001, and the government, 2000 and 2003."
+ },
+ "agree": [
+  {
+   "t": "Nobody in India should have to die of hunger while the stores are full.",
+   "s": [
+    "p-ls-2001-08-food",
+    "p-ls-2001-08-30"
+   ]
+  },
+  {
+   "t": "The cheap grain does not reach many of those for whom it is meant.",
+   "s": [
+    "l-cpim-hunger04",
+    "r-bjp-ecores04"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did people go hungry beside full stores?",
+   "left": {
+    "by": [
+     {
+      "n": "Rupchand Pal, CPI(M)",
+      "w": "2001"
+     },
+     {
+      "n": "Booklet of the CPI(M)",
+      "w": "2004"
+     }
+    ],
+    "t": "Because they had no money, and because the state wanted to save on them, said the Left. “Bursting godowns and starving deaths”, Rupchand Pal called it. The ration shops had been there for everybody. Then only those below a poverty line got cheap grain, and the prices went up. In four years the amount sold there fell from 19.7 to 12 million tonnes, says the booklet of 2004. That was for the CPI(M) a “virtual dismantling” of the system.",
+    "s": [
+     "p-ls-2001-08-30",
+     "l-cpim-hunger04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Economic resolution of the BJP",
+      "w": "2001"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2000"
+     }
+    ],
+    "t": "Because the old system had failed, said the Right. It had cost a great deal, and much of the grain ended with dealers. In January 2001 the BJP itself spoke of a “paradoxical situation of surplus food stock”, while “millions of people go hungry”. Its answer was to help the poorest directly. On 25 December 2000 Vajpayee had begun to give ten million families 25 kilograms a month, wheat for two rupees a kilo and rice for three.",
+    "s": [
+     "r-bjp-ecores04",
+     "w-antyodaya"
+    ]
+   }
+  },
+  {
+   "q": "What happened in Kashipur?",
+   "left": {
+    "by": [
+     {
+      "n": "Santosh Das, CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "People starved, said the CPI(M), and those who governed lied about it. “Starvation deaths are nothing new for Orissa”, wrote Santosh Das. Officials claimed that mango kernels were a dish of the Adivasis. But nobody eats them all day who has rice in the house. The two governments, in the state and in Delhi, were busy with an “Operation Cover-up”. The party asked for an independent inquiry of the Human Rights Commission.",
+    "s": [
+     "l-pd-kashipur01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Bikram Keshari Deo, BJP",
+      "w": "2001"
+     }
+    ],
+    "t": "People were poisoned, said the government’s side. Bikram Keshari Deo, who sat for the neighbouring Kalahandi, quoted the officer of the district: they had eaten bad food. “We will not allow starvation deaths in Orissa under the present BJP Government”, he promised. For decades others had governed there, and “the sole blame should not be upon the Government”. The minister of agriculture denied that anybody had starved, anywhere in the country.",
+    "s": [
+     "p-ls-2001-08-30",
+     "p-ls-2001-08-food",
+     "n-tri-2001-09-10"
+    ]
+   }
+  },
+  {
+   "q": "What should be done with the mountain of grain?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "2001"
+     },
+     {
+      "n": "Booklet of the CPI(M)",
+      "w": "2004"
+     }
+    ],
+    "t": "Give it away, said the Left, against work or for nothing. “It is a question of life and death of people of our country”, said Somnath Chatterjee. Instead the government sold 17 million tonnes abroad, far below its cost, complained the CPI(M) later. With that grain one could have paid millions of people for building roads, ponds and schools. The rats alone, it reckoned, ate grain for 308 crore rupees a year.",
+    "s": [
+     "p-ls-2001-08-food",
+     "l-cpim-hunger04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vijay Kumar Malhotra, BJP",
+      "w": "2001"
+     },
+     {
+      "n": "Pramod Mahajan, BJP",
+      "w": "2001"
+     }
+    ],
+    "t": "Bring it to the poor, but together, said the Right. It was a shame if anybody died of hunger, said Vijay Kumar Malhotra in Hindi, and one should not make politics out of it. The shops, the cards and the lists were in the hands of the states, many of them ruled by others. Pramod Mahajan promised that Delhi would not hold back: “we all have to find some way together”. The stores were too full, that nobody denied.",
+    "s": [
+     "p-ls-2001-08-food"
+    ]
+   }
+  },
+  {
+   "q": "Who brought the warm meal into the schools?",
+   "left": {
+    "by": [
+     {
+      "n": "Booklet of the CPI(M)",
+      "w": "2004"
+     }
+    ],
+    "t": "Not the government, says the Left. Citizens had to drag it before a court, and economists like Jean Drèze and thousands of volunteers counted pots in the schools until something moved. The booklet of 2004 does not praise the ministers for this. It speaks of “near starvation” in which the bulk of the villages still lived. A meal at noon is good. But the family at home also has to eat in the evening.",
+    "s": [
+     "l-cpim-hunger04",
+     "k-wider-food07",
+     "k-outl-ironic01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Government of India",
+      "w": "2003"
+     }
+    ],
+    "t": "The court gave the order, and the states cook, says the Right, but it was also the Centre’s grain. For the poorest the government widened its own plan in 2003, to fifteen million families. In August of that year it told Parliament that from the areas of the Adivasis no death by hunger had been reported to it. Critics called this blind. Its supporters say that after 2001 the great stores really became smaller.",
+    "s": [
+     "w-antyodaya",
+     "p-pib-tribal03",
+     "k-wider-food07"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Rupchand Pal",
+    "role": "CPI(M), Hooghly, in the Lok Sabha",
+    "when": "30 August 2001",
+    "text": "Bursting godowns and starving deaths.",
+    "s": [
+     "p-ls-2001-08-30"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Bikram Keshari Deo",
+    "role": "BJP, Kalahandi, in the Lok Sabha",
+    "when": "30 August 2001",
+    "text": "We will not allow starvation deaths in Orissa under the present BJP Government.",
+    "s": [
+     "p-ls-2001-08-30"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left had governed West Bengal since 1977. Did nobody go hungry there?",
+    "a": "People did. In the spring of 2004 five Adivasis died in the village of Amlasole in the west of the state. Chief Minister Buddhadeb Bhattacharjee admitted in June: “the starvation situation exists because of hunger, poverty, lack of safe drinking water, and poor health care system”. Whether hunger had killed the five, he left open. That is what the governments of others had said about Kashipur. After 27 years in office the Left could blame nobody else.",
+    "s": [
+     "k-asianews-amlasole",
+     "k-ie-amlasole"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The government says that nobody starved. How can it know?",
+    "a": "It asked the states, and the states asked their own officials. An official who reports a death by hunger accuses himself. So in the papers of the state people die of fever, of bad food or of old age. Jean Drèze said that a government can no longer get away with a great famine, “but it can get away with chronic hunger”. The Human Rights Commission did not trust the reports either.",
+    "s": [
+     "p-pib-tribal03",
+     "k-guardian-sahariya",
+     "p-nhrc-kashipur"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jean Drèze, economist, 2002",
+   "t": "“The government can’t get away with large-scale famine but it can get away with chronic hunger.”",
+   "s": [
+    "k-guardian-sahariya"
+   ]
+  },
+  {
+   "who": "Sonia Gandhi, Congress, August 2001",
+   "t": "She said that “the poorest people in several of our States have been facing the prospect of starvation”. In Rajasthan her own party governed.",
+   "s": [
+    "p-ls-2001-08-food",
+    "k-guardian-sahariya"
+   ]
+  },
+  {
+   "who": "Kandra Mahji, from Kashipur, September 2001",
+   "t": "“Faced with hunger, these people ate mango kernel, which is a traditional food of the area.”",
+   "s": [
+    "n-tri-2001-09-12"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the people of Kashipur starve?",
+   "t": "Doctors and the state spoke of poisoning. Reporters, the opposition and helpers spoke of hunger. Both may be true: only somebody without rice eats bad kernels.",
+   "s": [
+    "n-tri-2001-09-12",
+    "l-pd-kashipur01",
+    "p-nhrc-kashipur"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "somnath-chatterjee",
+  "sonia-gandhi"
+ ]
+}

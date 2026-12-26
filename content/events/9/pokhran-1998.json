@@ -1,0 +1,523 @@
+{
+ "id": "pokhran-1998",
+ "chapter": 9,
+ "n": 1,
+ "when": "11 and 13 May 1998",
+ "start": "1998-05-11",
+ "place": "Pokhran, Rajasthan",
+ "touches": [
+  "rajasthan",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Pokhran",
+   "lon": 71.91,
+   "lat": 26.92
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The desert shakes",
+ "oneLine": "Eight weeks after its oath the new government sets off atomic bombs under the sand of Rajasthan. Within seventeen days Pakistan does the same.",
+ "story": [
+  {
+   "h": "A door left open",
+   "d": "1974 to April 1998",
+   "p": [
+    {
+     "t": "{#4-pokhran-1974|In 1974} India set off one nuclear device and then stopped. In 1995 {p-v-narasimha-rao|P. V. Narasimha Rao} had a new test prepared, and dropped the plan. In the election of 1998 the BJP promises not to be “dictated to by anybody” in the use of “the nuclear option”. On 28 March {atal-bihari-vajpayee|Atal Bihari Vajpayee} wins the confidence of the Lok Sabha. Hardly anybody is told what he orders next.",
+     "s": [
+      "w-pokhran2",
+      "k-print-rao95",
+      "r-bjp-mani98",
+      "p-ls-1998-03-28",
+      "k-outl-dissent98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A quarter to four",
+   "d": "11 and 13 May 1998",
+   "p": [
+    {
+     "t": "On 11 May, at 3:45 in the afternoon, three devices explode deep under the desert near Pokhran. In the villages around, walls crack. In Delhi Vajpayee reads out a few sentences to the reporters. On 13 May two smaller devices follow. One of the men behind the work is {a-p-j-abdul-kalam|A. P. J. Abdul Kalam}, who builds India’s missiles. Crowds celebrate in the streets.",
+     "s": [
+      "w-pokhran2",
+      "k-week-khetolai21",
+      "n-csm-1998-05-13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The world answers",
+   "d": "12 to 28 May 1998",
+   "p": [
+    {
+     "t": "America and Japan stop loans and aid. In a letter to President Clinton Vajpayee names his reasons: a neighbour with atomic weapons which attacked India in 1962, and another one which got help from it. The first is China, the second Pakistan. On 28 May Pakistan sets off devices of its own, and once more on the 30th. On 6 June the Security Council of the United Nations condemns both countries.",
+     "s": [
+      "w-pokhran2",
+      "p-acronym-ind98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not first, and not again",
+   "d": "27 May 1998",
+   "p": [
+    {
+     "t": "Vajpayee tells the Lok Sabha that India is now a state with nuclear weapons. He offers Pakistan talks on a promise never to use them first, and he will have no more tests for the time being. The debate lasts for three days. Almost everybody praises the scientists. Many ask why it had to be now, and what it will cost.",
+     "s": [
+      "p-pm-1998-05-27",
+      "p-ls-1998-05-28",
+      "p-ls-1998-05-29"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A quarrel about the size",
+   "d": "2009",
+   "p": [
+    {
+     "t": "Eleven years later K. Santhanam, who had helped to run the tests, says that the biggest of the bombs was much weaker than claimed. The government and Kalam deny it. In Khetolai, the village next to the test ground, people are proud of 1998. They also speak of cracked houses and of cases of cancer. It is not proved that the tests caused them.",
+     "s": [
+      "k-act-santhanam09",
+      "k-week-khetolai21",
+      "w-pokhran2"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-csm-1998-05-13"
+   ],
+   "h": "News In Brief",
+   "t": [
+    "Indians exulted in their government’s first nuclear weapons tests in 24 years [...] reaction from around the world was swift and negative."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-csm-1998-05-15"
+   ],
+   "h": "Defiant India May Ignore Economic Sanctions",
+   "t": [
+    "The message from prime ministerial adviser Pramod Mahajan could not be more clear. “This says we will do what we want to do. We don’t bother about threats,” he said after Wednesday’s second round of tests"
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "28 March 1998",
+    "t": "The new government wins the vote of confidence.",
+    "s": [
+     "p-ls-1998-03-28"
+    ]
+   },
+   {
+    "d": "11 May 1998",
+    "t": "Three devices explode near Pokhran at 3:45 in the afternoon.",
+    "s": [
+     "w-pokhran2"
+    ]
+   },
+   {
+    "d": "13 May 1998",
+    "t": "Two more follow. India says that the series is finished.",
+    "s": [
+     "w-pokhran2"
+    ]
+   },
+   {
+    "d": "27 May 1998",
+    "t": "Vajpayee explains the tests to Parliament.",
+    "s": [
+     "p-pm-1998-05-27"
+    ]
+   },
+   {
+    "d": "28 and 30 May 1998",
+    "t": "Pakistan carries out its own tests.",
+    "s": [
+     "w-pokhran2"
+    ]
+   },
+   {
+    "d": "6 June 1998",
+    "t": "The Security Council condemns the tests of both countries.",
+    "s": [
+     "w-pokhran2"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Devices set off",
+    "v": "5",
+    "note": "Three on 11 May and two on 13 May",
+    "s": [
+     "w-pokhran2"
+    ]
+   },
+   {
+    "k": "Days until Pakistan’s answer",
+    "v": "17",
+    "note": "From 11 to 28 May",
+    "s": [
+     "w-pokhran2"
+    ]
+   },
+   {
+    "k": "Years since the first test",
+    "v": "24",
+    "note": "The first was on 18 May 1974",
+    "s": [
+     "w-pokhran2"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A bomb for a party",
+  "right": "What strength is owed"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee of the CPI(M) and Indrajit Gupta of the CPI in the Lok Sabha, 27 and 28 May 1998, E. Balanandan of the CPI(M) in the same month, Vinod Mishra of the CPI(ML), June 1998, and the manifesto of the CPI(M), 1999.",
+  "right": "Atal Bihari Vajpayee, 27 and 29 May 1998 and 17 April 1999, L. K. Advani, 28 May 1998, and a resolution of the BJP, April 2003."
+ },
+ "agree": [
+  {
+   "t": "The scientists and engineers did great work.",
+   "s": [
+    "p-ls-1998-05-28",
+    "p-ls-1998-05-29"
+   ]
+  },
+  {
+   "t": "India has real worries about its security.",
+   "s": [
+    "p-ls-1998-05-28",
+    "p-pm-1998-05-27"
+   ]
+  },
+  {
+   "t": "India should not sign a treaty that leaves the great powers their bombs.",
+   "s": [
+    "l-cpim-mani99",
+    "r-bjp-mani98"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did India need the bomb?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1998"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "1998"
+     }
+    ],
+    "t": "Not this step, said the Left. “Yes, there is a security problem”, admitted Somnath Chatterjee. But a “bomb by itself cannot provide security”, said Indrajit Gupta, and even the home minister repeated his sentence and agreed. For 24 years India had shown that it could build the weapon and had left it at that. Half of the people were still poor, Chatterjee reminded the house. The manifesto of the CPI(M) for 1999 mourns a policy that had been given up without need.",
+    "s": [
+     "p-ls-1998-05-28",
+     "l-cpim-mani99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1998"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     }
+    ],
+    "t": "Yes, said the Right, and for a long time already. “Deterrence itself is defence”, L. K. Advani told the house. Pakistan’s nuclear policy was “India-specific”. India had been attacked three times in fifty years, said Atal Bihari Vajpayee, and it could not depend on the mercy of others. “We possess the nuclear weapons so that they do not dare to attack us.” The world had one rule for five powers and another for India. A country of this size need not put up with that.",
+    "s": [
+     "p-ls-1998-05-28",
+     "p-ls-1998-05-29",
+     "p-pm-1998-05-27"
+    ]
+   }
+  },
+  {
+   "q": "Why just in May 1998?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1998"
+     },
+     {
+      "n": "E. Balanandan, CPI(M)",
+      "w": "1998"
+     }
+    ],
+    "t": "Because a weak government wanted applause, said the Left. “Such a momentous decision has been taken on such narrow, partisan political purpose”, complained Somnath Chatterjee. He saw “a rickety coalition of all sorts of political parties” that needed a success. And the reason kept changing. The world was told in a letter that China was the danger. When communists asked the Prime Minister in Delhi, he answered that China was not the reason. So reported E. Balanandan of the CPI(M).",
+    "s": [
+     "p-ls-1998-05-28",
+     "k-outl-dissent98",
+     "p-acronym-ind98"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     }
+    ],
+    "t": "Because it was high time, said the Right. The party had written it into its programme and kept its word. “The touchstone that has guided us in making the correct choice clear was national security”, said Vajpayee. He recalled that he had supported Indira Gandhi’s test in 1974, though he sat in the opposition. And Pakistan? No country could prepare such a test within two weeks, he said. “This preparation has been going on for years together.”",
+    "s": [
+     "p-pm-1998-05-27",
+     "p-ls-1998-05-29",
+     "r-bjp-mani98",
+     "k-outl-deterred98"
+    ]
+   }
+  },
+  {
+   "q": "Whose bomb is it?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1998"
+     },
+     {
+      "n": "Vinod Mishra, CPI(ML)",
+      "w": "1998"
+     }
+    ],
+    "t": "The work of the scientists, said the Left, and nobody else may hang it on his own flag. “We yield to none in accepting the signal contribution made by the scientists and engineers”, said Somnath Chatterjee. But the ruling party should not claim it for its political purposes. Vinod Mishra of the CPI(ML) put it more sharply. In the hands of this party, he wrote, “the atom bomb is nothing but a Hindu bomb”, because its whole programme was aimed at Pakistan.",
+    "s": [
+     "p-ls-1998-05-28",
+     "l-mishra-blasts98"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     },
+     {
+      "n": "Resolution of the BJP",
+      "w": "2003"
+     }
+    ],
+    "t": "The whole nation’s, said the Right. Behind the test lay “50 years of research and hard work by our scientists”, said Vajpayee, and so the work of all governments before him. He spoke of “the overwhelming support of our citizens” and of Indians abroad. A partisan bomb it was not for him. Five years later the BJP nevertheless counted it among its own deeds. It had “fulfilled the longstanding aspiration of our people”, says a resolution of April 2003.",
+    "s": [
+     "p-ls-1998-05-29",
+     "p-pm-1998-05-27",
+     "r-bjp-polres04"
+    ]
+   }
+  },
+  {
+   "q": "Did it make India safer?",
+   "left": {
+    "by": [
+     {
+      "n": "Vinod Mishra, CPI(ML)",
+      "w": "1998"
+     },
+     {
+      "n": "Manifesto of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "No, says the Left. The tests would “trigger an arms race in South Asia”, warned Vinod Mishra five days after the first blast. Twelve days later Pakistan had the same weapons in the eyes of the world. A year later there was fighting at Kargil. The CPI(M) asked for the way back: no weapons on missiles and in the barracks, no more tests, and a ban that also holds for the great powers.",
+    "s": [
+     "l-greenleft-98",
+     "w-pokhran2",
+     "l-cpim-mani99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     }
+    ],
+    "t": "Yes, says the Right. “We do not intend to engage in an arms race”, said Vajpayee, and he offered a promise not to strike first. Pakistan already had the bomb in secret, now it lay on the table. In April 1999 he looked back: India had a “minimum” to frighten others off, and it had taken no decision “under international pressure”. In February 1999 he himself went to Lahore by bus.",
+    "s": [
+     "p-pm-1998-05-27",
+     "p-ls-1999-04-17",
+     "w-lahore99"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), Bolpur, in the Lok Sabha",
+    "when": "28 May 1998",
+    "text": "Such a momentous decision has been taken on such narrow, partisan political purpose.",
+    "s": [
+     "p-ls-1998-05-28"
+    ]
+   },
+   {
+    "who": "Vinod Mishra",
+    "role": "General secretary of the CPI(ML)",
+    "when": "16 May 1998",
+    "text": "We oppose the nuclear tests conducted by the Indian government because it will trigger an arms race in South Asia.",
+    "s": [
+     "l-greenleft-98"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, in the Lok Sabha",
+    "when": "27 May 1998",
+    "text": "India is now a nuclear weapon state. This is a reality that cannot be denied.",
+    "s": [
+     "p-pm-1998-05-27"
+    ]
+   },
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Home minister, in the Lok Sabha",
+    "when": "28 May 1998",
+    "text": "Deterrence itself is defence.",
+    "s": [
+     "p-ls-1998-05-28"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left praised the scientists and refused what they had built. Is that honest?",
+    "a": "It is a thin line, and the Left has walked on it since 1974. It says: a country can know how to do a thing and still leave it. In 1998 this became harder, because the thing was done. The CPI(M) asked for the way back, but no large party followed it. In 2009 it still demanded that the weapons should not be put to use, and it wanted a law against new tests.",
+    "s": [
+     "l-cpim-mani99",
+     "p-ls-1998-05-28",
+     "l-cpim-ctbt09"
+    ]
+   },
+   {
+    "q": "Did the Left speak as clearly about China’s bombs?",
+    "a": "Not in this debate, as far as we have read it. Indrajit Gupta complained that the defence minister was “shouting against China”. The Left feared a quarrel with a neighbour with whom India had just begun to get along. But China had tested its own weapons for decades. Whoever warns India of an arms race has to explain why it was not India that began it.",
+    "s": [
+     "p-ls-1998-05-28",
+     "p-acronym-ind98"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Prime Minister wrote to the world that China was the reason, and told the communists the opposite. Which was true?",
+    "a": "The letter to President Clinton speaks of an open nuclear state on India’s border, and only China fits. A few days later Vajpayee told members of the CPI and the CPI(M) that China was not the reason. The home minister spoke in Parliament mostly about Pakistan. The government never cleared this up. One can read it as tact towards Beijing. One can also read it as a reason that was found afterwards.",
+    "s": [
+     "p-acronym-ind98",
+     "k-outl-dissent98",
+     "p-ls-1998-05-28"
+    ]
+   },
+   {
+    "q": "The bomb was to keep war away. Why did Pakistan’s soldiers come to Kargil a year later?",
+    "a": "The committee which the government itself appointed after that war looked at this question. It found that Pakistan felt covered by the bomb when it crept over the line. It also found that the fighting stayed small, and that Pakistan’s threats had failed. So the bomb did not prevent the attack. Supporters say that it prevented something worse. That can be neither proved nor refuted.",
+    "s": [
+     "p-kargilreview"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Arundhati Roy, writer, in July 1998",
+   "t": "Nuclear weapons are “purveyors of madness”, she wrote. It was folly to believe that they are deadly only if they are used.",
+   "s": [
+    "k-outl-roy98"
+   ]
+  },
+  {
+   "who": "Chandra Shekhar, former Prime Minister, 27 May 1998",
+   "t": "“A nuclear race is being triggered off.”",
+   "s": [
+    "p-acronym-ind98"
+   ]
+  },
+  {
+   "who": "P. Chidambaram, Congress, 27 May 1998",
+   "t": "“The Government has not discovered a new threat. It has invented one”.",
+   "s": [
+    "p-acronym-ind98"
+   ]
+  },
+  {
+   "who": "Kishna, a man from the village of Khetolai",
+   "t": "“The tests were a matter of pride for us.”",
+   "s": [
+    "k-week-khetolai21"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the hydrogen bomb work?",
+   "t": "The government and Abdul Kalam say yes. K. Santhanam, who had been responsible for part of the tests, said in 2009 that its force was much lower than claimed. Outsiders cannot check it.",
+   "s": [
+    "k-act-santhanam09",
+    "w-pokhran2"
+   ]
+  },
+  {
+   "q": "Are the people near Pokhran ill because of the tests?",
+   "t": "Villagers report more cancer. A later study found traces of radiation, but no link has been proved.",
+   "s": [
+    "w-pokhran2",
+    "k-week-khetolai21"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "l-k-advani",
+  "a-p-j-abdul-kalam",
+  "p-v-narasimha-rao",
+  "somnath-chatterjee",
+  "indrajit-gupta",
+  "chandra-shekhar"
+ ]
+}

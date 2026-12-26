@@ -1,0 +1,487 @@
+{
+ "id": "three-states-2000",
+ "chapter": 9,
+ "n": 6,
+ "when": "1, 9 and 15 November 2000",
+ "start": "2000-11-01",
+ "place": "Raipur, Dehradun and Ranchi",
+ "touches": [
+  "chhattisgarh",
+  "uttarakhand",
+  "jharkhand",
+  "madhya-pradesh",
+  "uttar-pradesh",
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Raipur",
+   "lon": 81.63,
+   "lat": 21.25
+  },
+  {
+   "n": "Dehradun",
+   "lon": 78.03,
+   "lat": 30.32
+  },
+  {
+   "n": "Ranchi",
+   "lon": 85.33,
+   "lat": 23.34
+  }
+ ],
+ "title": "Three new names on the map",
+ "oneLine": "Within fifteen days India gets three new states. People in the hills and in the forests have asked for them for decades.",
+ "story": [
+  {
+   "h": "Far from the capital",
+   "d": "1924 to 1998",
+   "p": [
+    {
+     "t": "The hills of Uttar Pradesh, the rice land of Chhattisgarh and the plateau of Jharkhand have something in common: the governments that rule them sit far away. In Jharkhand {jaipal-singh-munda|Jaipal Singh Munda} and later {shibu-soren|Shibu Soren} lead the Adivasis. In the hills {#8-uttarakhand-1994|people died for a state of their own in 1994}. In Raipur the wish was first spoken in 1924. In its programme of 1998 the BJP promises all three.",
+     "s": [
+      "w-jkp",
+      "w-ukmov",
+      "w-chhattisgarh",
+      "r-bjp-mani98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three bills",
+   "d": "July and August 2000",
+   "p": [
+    {
+     "t": "Home minister {l-k-advani|L. K. Advani} brings three bills into the Lok Sabha. The Congress is for them. The CPI(M) and the parties of {mulayam-singh-yadav|Mulayam Singh Yadav} and {lalu-prasad|Lalu Prasad} protest. One evening after another the house divides a state: on 31 July Madhya Pradesh, on 1 August Uttar Pradesh, on 2 August Bihar.",
+     "s": [
+      "p-ls-2000-07-25",
+      "p-ls-2000-07-31",
+      "p-ls-2000-08-01",
+      "p-ls-2000-08-02",
+      "p-ls-2000-08-bills"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fireworks at midnight",
+   "d": "1 to 15 November 2000",
+   "p": [
+    {
+     "t": "On 1 November Chhattisgarh is born, with {ajit-jogi|Ajit Jogi} of the Congress as chief minister. On 9 November Uttaranchal follows, which is called Uttarakhand since 2007. On 15 November comes Jharkhand. It is the birthday of Birsa Munda, the hero of the Adivasis. {babulal-marandi|Babulal Marandi} of the BJP governs there. Soren wants to be chief minister himself and holds up the oath for half an hour.",
+     "s": [
+      "w-chhattisgarh",
+      "n-tri-2000-11-01",
+      "w-ukmov",
+      "n-tri-2000-11-15",
+      "w-jharkhand"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who gets the coal?",
+   "d": "November 2000",
+   "p": [
+    {
+     "t": "Bihar keeps 65 per cent of its people, but loses almost half of the income of the state with the mines and the steel works. It asks for money. In Dehradun the new chief minister comes from the plain, and the people of the hills are not amused. In Jharkhand most villages have no road.",
+     "s": [
+      "p-ls-2000-08-02",
+      "k-tri-newstates00",
+      "k-wsws-states00"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rich earth, poor villages",
+   "d": "2000 to today",
+   "p": [
+    {
+     "t": "Jharkhand supplies more than 40 per cent of the minerals of India, and 39 per cent of its people are poor. Forests in all the new states become the battlefield of armed Maoists. Whether small states govern better is a question on which people still disagree.",
+     "s": [
+      "w-jharkhand",
+      "k-tri-newstates00"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2000-11-01"
+   ],
+   "h": "Ajit Jogi to be first Chhattisgarh CM",
+   "t": [
+    "[His] first priority would be irrigation and then the tightening of the administrative set-up."
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2000-11-15"
+   ],
+   "h": "Marandi sworn in CM Jharkhand comes into being",
+   "t": [
+    "RANCHI, Nov 14 — Jharkhand, the 28th state of the Indian Union, was born shortly past midnight tonight"
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "31 July 2000",
+    "t": "The Lok Sabha passes the bill for Chhattisgarh.",
+    "s": [
+     "p-ls-2000-08-bills"
+    ]
+   },
+   {
+    "d": "1 August 2000",
+    "t": "It passes the bill for Uttaranchal.",
+    "s": [
+     "p-ls-2000-08-bills"
+    ]
+   },
+   {
+    "d": "2 August 2000",
+    "t": "It passes the bill for Jharkhand.",
+    "s": [
+     "p-ls-2000-08-02"
+    ]
+   },
+   {
+    "d": "1 November 2000",
+    "t": "Chhattisgarh becomes a state.",
+    "s": [
+     "w-chhattisgarh"
+    ]
+   },
+   {
+    "d": "9 November 2000",
+    "t": "Uttaranchal becomes a state.",
+    "s": [
+     "w-ukmov"
+    ]
+   },
+   {
+    "d": "15 November 2000",
+    "t": "Jharkhand becomes the 28th state of India.",
+    "s": [
+     "n-tri-2000-11-15",
+     "w-jharkhand"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "States of India after it",
+    "v": "28",
+    "note": "Before it were 25",
+    "s": [
+     "n-tri-2000-11-15"
+    ]
+   },
+   {
+    "k": "Area of Chhattisgarh",
+    "v": "135,192 sq km",
+    "note": "The largest of the three",
+    "s": [
+     "w-chhattisgarh"
+    ]
+   },
+   {
+    "k": "Area of Jharkhand",
+    "v": "79,716 sq km",
+    "note": "With more than 40 per cent of India’s minerals",
+    "s": [
+     "w-jharkhand"
+    ]
+   },
+   {
+    "k": "Area of Uttaranchal",
+    "v": "55,845 sq km",
+    "note": "Thirteen districts, as counted in 2000",
+    "s": [
+     "k-tri-newstates00"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A country is not a cake",
+  "right": "Nearer to the people"
+ },
+ "speakers": {
+  "left": "Basudeb Acharia and Rupchand Pal of the CPI(M) and Indrajit Gupta of the CPI in the Lok Sabha, July and August 2000, Baju Ban Riyan of the CPI(M), July 2000, and Liberation of the CPI(ML), 1996.",
+  "right": "L. K. Advani, B. C. Khanduri and Kariya Munda of the BJP in the Lok Sabha, July and August 2000, and the manifesto of the BJP, 1998."
+ },
+ "agree": [
+  {
+   "t": "The hills and the lands of the Adivasis had been neglected.",
+   "s": [
+    "p-ls-2000-07-31",
+    "p-ls-2000-08-02",
+    "l-ml-fed96"
+   ]
+  },
+  {
+   "t": "What remained of Bihar needed special help.",
+   "s": [
+    "p-ls-2000-08-02"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Do small states serve the people better?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "2000"
+     },
+     {
+      "n": "Baju Ban Riyan, CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "No, said the CPI(M). In the North-East one small state after another had been founded, argued Baju Ban Riyan, a member from Tripura, and the poverty had stayed. What was missing was land for those who work on it, and money from Delhi. “We want a united India”, called Basudeb Acharia when the bills were introduced. “Do not divide this country.” Somnath Chatterjee and others left the hall in protest.",
+    "s": [
+     "p-ls-2000-07-31",
+     "p-ls-2000-07-25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "B. C. Khanduri, BJP",
+      "w": "2000"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2000"
+     }
+    ],
+    "t": "Yes, said the Right. A government that sits closer hears better. The people there had wished for it for a long time, said L. K. Advani about Chhattisgarh. B. C. Khanduri, a general from the hills, spoke of the towns that were to belong to his state as of a body and a soul. For the BJP it was also a kept promise. In its manifesto of 1998 all three names stood in one line.",
+    "s": [
+     "p-ls-2000-07-25",
+     "p-ls-2000-08-01",
+     "r-bjp-mani98"
+    ]
+   }
+  },
+  {
+   "q": "Was the Left of one mind?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "2000"
+     },
+     {
+      "n": "Liberation, CPI(ML)",
+      "w": "1996"
+     }
+    ],
+    "t": "No. While the CPI(M) voted against all three, Indrajit Gupta rose for the CPI. He was “fully in support of the proposed new State of Chhattisgarh”. The CPI had stood by the Adivasis and the miners there for decades. The CPI(ML) had mocked already in 1996 that the CPI(M) was the only great party against a state in the hills. It suspected fear behind it: in West Bengal the Gorkhas wanted a state of their own too.",
+    "s": [
+     "p-ls-2000-07-31",
+     "l-ml-fed96"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prabhunath Singh, Samata Party",
+      "w": "2000"
+     },
+     {
+      "n": "Kariya Munda, BJP",
+      "w": "2000"
+     }
+    ],
+    "t": "Nor was the government. Its partners from Bihar feared for what would be left of their state. Such a division was not in the programme of his party, said Prabhunath Singh of the Samata Party in July. In August he voted for it, on the condition that Bihar got help. Kariya Munda of the BJP, an Adivasi from Khunti, spoke of the long struggle of his people. For him no condition was needed.",
+    "s": [
+     "p-ls-2000-07-25",
+     "p-ls-2000-08-02"
+    ]
+   }
+  },
+  {
+   "q": "Was it done in the right way?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "2000"
+     },
+     {
+      "n": "Rupchand Pal, CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "In haste and for gain, said the Left. “This is a very important Bill, and it should not be brought in this way”, complained Basudeb Acharia. He asked for a committee, and for a commission that would look at all the borders of India together, as in 1953. Rupchand Pal feared for “the unity and integrity of this country”: after three wishes would come thirty. And it was no accident, critics said, that the BJP hoped to govern in all three.",
+    "s": [
+     "p-ls-2000-08-02",
+     "p-ls-2000-08-01",
+     "p-ls-2000-07-25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2000"
+     }
+    ],
+    "t": "Orderly and with the consent of those concerned, said the Right. The assembly of Madhya Pradesh had agreed, and that of Bihar had itself asked for Jharkhand in 1997. The government had chosen by a fixed rule, L. K. Advani explained in Hindi: a state only came where people broadly agreed. A commission for all the borders of India he refused. That would open a Pandora’s box.",
+    "s": [
+     "p-ls-2000-07-25",
+     "w-chhattisgarh",
+     "w-jkp"
+    ]
+   }
+  },
+  {
+   "q": "Is the plateau of Jharkhand robbed, or Bihar?",
+   "left": {
+    "by": [
+     {
+      "n": "Subodh Roy, CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "Both will be poorer, said the CPI(M). Subodh Roy, a member from Bihar, spoke in Hindi for those whom nobody had asked. The division was not in the interest of the Dalits, the poor, the Adivasis and the minorities. About the many who had lost their land to dams, mines and factories not a word had been said all day. And who still thought of the poor of Bihar? What was left to it was a state without mines.",
+    "s": [
+     "p-ls-2000-08-02",
+     "k-wsws-states00"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kariya Munda, BJP",
+      "w": "2000"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2000"
+     }
+    ],
+    "t": "The plateau was robbed, said Kariya Munda in Hindi, and for fifty years. “We have fed all of Bihar.” Four fifths of its income came from there, by his count, and in return Adivasis became at best ministers for Adivasis. “Is that all we are fit for?” L. K. Advani promised help to the rest of Bihar as well. Such “exclusive attention” to what is left of a state was new in the history of India, he said.",
+    "s": [
+     "p-ls-2000-08-02"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Basudeb Acharia",
+    "role": "CPI(M), Bankura, in the Lok Sabha",
+    "when": "July 2000",
+    "text": "We want a united India.",
+    "s": [
+     "p-ls-2000-07-25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "L. K. Advani",
+    "role": "Home minister, in the Lok Sabha",
+    "when": "2 August 2000",
+    "text": "This exclusive attention given to the rest of Bihar is for the first time in the history of the States reorganisation.",
+    "s": [
+     "p-ls-2000-08-02"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 1956 the Left had fought for states by language. Why not for states of the poor?",
+    "a": "Because language, it said, binds rich and poor of one region together, while a small state only gives the rich of the region a capital. The CPI did not agree, and it had more members among the miners. Sceptics suspected that the CPI(M) thought of Darjeeling. In the debate its speakers did not deny that a state for the Gorkhas would be the next wish.",
+    "s": [
+     "l-ml-fed96",
+     "p-ls-2000-07-31",
+     "p-ls-2000-07-25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP divided three states in which it was strong. Was that chance?",
+    "a": "It was at least no loss. In Uttaranchal it governed at once, in Jharkhand too, though not for long without partners. In Chhattisgarh the Congress came first. Delhi was also promised a state of its own in the manifesto, and Vidarbha. These two never came. Where partners or the party’s own people were against it, the promise was forgotten.",
+    "s": [
+     "r-bjp-mani98",
+     "k-tri-newstates00",
+     "n-tri-2000-11-15"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "N. D. Tiwari, Congress, 1 August 2000",
+   "t": "The development of Uttaranchal will also be the development of Uttar Pradesh, he said in Hindi.",
+   "s": [
+    "p-ls-2000-08-01"
+   ]
+  },
+  {
+   "who": "Mayawati, Bahujan Samaj Party, July and August 2000",
+   "t": "Her party was for small states and supported the bills.",
+   "s": [
+    "p-ls-2000-07-31",
+    "p-ls-2000-08-01"
+   ]
+  },
+  {
+   "who": "Raghuvansh Prasad Singh, Rashtriya Janata Dal, July 2000",
+   "t": "He accused the government in Hindi of wanting to break the country.",
+   "s": [
+    "p-ls-2000-07-25"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did all the partners of the BJP agree?",
+   "t": "In Parliament most of them voted with the government in the end. One left-wing paper writes that several were against it. The records of the debate show doubts above all in the Samata Party.",
+   "s": [
+    "k-wsws-states00",
+    "p-ls-2000-08-02",
+    "p-ls-2000-07-25"
+   ]
+  },
+  {
+   "q": "What did Bihar lose?",
+   "t": "The mines, the steel works and a great part of the taxes. How much of its later misery comes from that is disputed.",
+   "s": [
+    "p-ls-2000-08-02",
+    "k-wsws-states00"
+   ]
+  }
+ ],
+ "people": [
+  "l-k-advani",
+  "shibu-soren",
+  "jaipal-singh-munda",
+  "ajit-jogi",
+  "babulal-marandi",
+  "indrajit-gupta",
+  "mulayam-singh-yadav",
+  "lalu-prasad",
+  "n-d-tiwari",
+  "mayawati",
+  "atal-bihari-vajpayee"
+ ]
+}

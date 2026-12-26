@@ -1,0 +1,471 @@
+{
+ "id": "tehelka-2001",
+ "chapter": 9,
+ "n": 8,
+ "when": "13 to 16 March 2001",
+ "start": "2001-03-13",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "A hidden camera",
+ "oneLine": "Two reporters invent an arms company and carry cash through Delhi. Officers and politicians take it, and a camera is running.",
+ "story": [
+  {
+   "h": "A company that did not exist",
+   "d": "August 2000 to January 2001",
+   "p": [
+    {
+     "t": "Aniruddha Bahal and Mathew Samuel work for Tehelka, a small news page on the internet. They pretend to sell thermal cameras to the army for a firm in London called West End. The firm does not exist. For more than seven months they go from door to door. Clerks take money, then officers, then people who know people. On 1 January 2001 Bangaru Laxman, president of the BJP, accepts one lakh rupees in his office.",
+     "s": [
+      "w-westend",
+      "w-bangaru"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four days in March",
+   "d": "13 to 16 March 2001",
+   "p": [
+    {
+     "t": "On 13 March 2001 Tehelka shows the films. The whole country watches on television. Laxman, the first Dalit at the head of the BJP, resigns on the same evening. The money was for the party, he says. Jaya Jaitly, president of the Samata Party, had received a man of the firm in the house of the minister of defence, and money had changed hands. She resigns too. On 15 March so does the minister, {george-fernandes|George Fernandes}. {mamata-banerjee|Mamata Banerjee} takes her party out of the government.",
+     "s": [
+      "w-westend",
+      "n-tri-2001-03-14",
+      "n-tri-2001-03-16",
+      "w-bangaru"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A judge is to find out",
+   "d": "16 March 2001",
+   "p": [
+    {
+     "t": "{atal-bihari-vajpayee|Atal Bihari Vajpayee} speaks to the nation. A judge shall look into the matter within four months, he promises. In Parliament nothing goes on for days, because the opposition demands that the government resign.",
+     "s": [
+      "n-tri-2001-03-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The hunters are hunted",
+   "d": "2001 to 2004",
+   "p": [
+    {
+     "t": "In October 2001, before the judge has finished, Fernandes is minister of defence again. Tax officers and the police search Tehelka, two of its reporters are arrested, and the man who had lent it money goes to jail for months. Hardly anybody dares to give it more. Early in 2004 a second judge is said to have found nothing against the minister. He himself says later that he never called him innocent. The new government of 2004 gives the case to the police of the Centre.",
+     "s": [
+      "w-westend",
+      "k-cpj-ind03",
+      "n-bs-2001-10-16",
+      "k-print-westend20",
+      "l-cpim-tehelka04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In court",
+   "d": "2012 to 2020",
+   "p": [
+    {
+     "t": "In April 2012 a court sentences Laxman to four years in prison for bribery. He is free on bail when he dies in 2014. In July 2020 a court sentences Jaitly and a general to four years as well. A few hours later the High Court suspends the punishment and takes up her appeal. A verdict on it we have not found. Fernandes was never charged in this case.",
+     "s": [
+      "w-bangaru",
+      "k-nh-jaitly20",
+      "w-westend"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2001-03-14"
+   ],
+   "h": "BJP chief Bangaru Laxman quits, Cabinet rejects George’s offer to resign",
+   "t": [
+    "[Laxman] resigned from the post following the exposure of his alleged involvement in a defence deal"
+   ],
+   "note": {
+    "t": "On the day of the films the prices at the stock market in Bombay fell to a new low.",
+    "s": [
+     "n-tri-2001-03-14"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2001-03-16"
+   ],
+   "h": "Resignations of George, Mamata, Panja accepted",
+   "t": [
+    "“I am more concerned about the morale of the armed forces who are defending the borders of the country”"
+   ],
+   "note": {
+    "t": "George Fernandes said this when he went.",
+    "s": [
+     "n-tri-2001-03-16"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2001-03-17"
+   ],
+   "h": "PM orders judicial probe into expose",
+   "t": [
+    "“Parliament is in session. Unfortunately, it is not being allowed to function”"
+   ],
+   "note": {
+    "t": "These are words of the Prime Minister in his speech to the nation.",
+    "s": [
+     "n-tri-2001-03-17"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 January 2001",
+    "t": "Bangaru Laxman takes one lakh rupees.",
+    "s": [
+     "w-westend"
+    ]
+   },
+   {
+    "d": "13 March 2001",
+    "t": "Tehelka shows its films. Laxman resigns.",
+    "s": [
+     "w-westend",
+     "n-tri-2001-03-14"
+    ]
+   },
+   {
+    "d": "15 March 2001",
+    "t": "George Fernandes resigns.",
+    "s": [
+     "n-tri-2001-03-16"
+    ]
+   },
+   {
+    "d": "15 October 2001",
+    "t": "Fernandes is minister of defence once more.",
+    "s": [
+     "n-bs-2001-10-16",
+     "l-cpim-fernandes01"
+    ]
+   },
+   {
+    "d": "28 April 2012",
+    "t": "Laxman is sentenced to four years in prison.",
+    "s": [
+     "w-bangaru"
+    ]
+   },
+   {
+    "d": "30 July 2020",
+    "t": "Jaitly is sentenced, and the High Court suspends the sentence.",
+    "s": [
+     "k-nh-jaitly20"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Money taken by the president of the BJP",
+    "v": "1 lakh rupees",
+    "note": "For a word in favour of a firm that did not exist",
+    "s": [
+     "w-westend",
+     "w-bangaru"
+    ]
+   },
+   {
+    "k": "Length of the hidden research",
+    "v": "More than 7 months",
+    "note": "From the first clerk to the last film",
+    "s": [
+     "w-westend"
+    ]
+   },
+   {
+    "k": "Years until the first sentence",
+    "v": "11",
+    "note": "March 2001 to April 2012",
+    "s": [
+     "w-bangaru"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Rotten to the top",
+  "right": "One man fell, not the government"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), March and October 2001 and 2004, Somnath Chatterjee of the CPI(M) in the Lok Sabha, autumn 2001, and a booklet of the CPI(M), 2004.",
+  "right": "Atal Bihari Vajpayee, 16 March 2001, L. K. Advani and a resolution of the BJP, 24 March 2001."
+ },
+ "agree": [
+  {
+   "t": "Whoever took money has to be punished.",
+   "s": [
+    "r-bjp-polres04",
+    "l-cpim-tehelka01"
+   ]
+  },
+  {
+   "t": "Bangaru Laxman had to resign.",
+   "s": [
+    "r-bjp-polres04",
+    "l-cpim-tehelka01"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the films show?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "That everything is for sale, said the Left. The films confirm “the worst apprehensions about how deep and widespread is the rot of corruption”, wrote the Polit Bureau in the same week. The weapons of the soldiers, whom this government praised every day, went to whoever paid. In its booklet for the election of 2004 the CPI(M) wrote that “the self-proclaimed champions of a strong nation” had been exposed.",
+    "s": [
+     "l-cpim-tehelka01",
+     "l-cpim-scams04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2001"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2001"
+     }
+    ],
+    "t": "The weakness of single people, said the Right, and no deal. The camera firm was invented, nothing was ever bought, and no minister had a part in it, said Vajpayee to the nation. The BJP praised its president for going “the moment a charge was levelled against him”. The dirt of public life must be removed wherever it is found. But the party had learned about scandals from others: “The Congress is known for its institutionalisation of corruption in politics.”",
+    "s": [
+     "n-tri-2001-03-17",
+     "r-bjp-polres04"
+    ]
+   }
+  },
+  {
+   "q": "Did the whole government have to go?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "Yes, said the Left, “forthwith”. If the president of the ruling party, the president of its partner and people in the house of the defence minister take money, then it is not a matter of some bad apples. “There can be no compromise with criminal and illegal activities.” For the CPI(M) an inquiry under the same Prime Minister would only sweep things under the carpet. The Congress also asked for his resignation, and Parliament stood still.",
+    "s": [
+     "l-cpim-tehelka01",
+     "n-tri-2001-03-14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2001"
+     },
+     {
+      "n": "Resolution of the BJP",
+      "w": "2001"
+     }
+    ],
+    "t": "No, said the Right. L. K. Advani saw behind it “a sinister conspiracy to destabilise the Vajpayee Government by anti-democratic means”. If the opposition had been interested in the truth, it would have debated in Parliament. Instead it shouted there. The government had set up an inquiry “within 72 hours of the disclosures”, the party counted. Who wants a new government has to win an election, as Vajpayee had done twice.",
+    "s": [
+     "r-bjp-leaders04",
+     "r-bjp-polres04"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to take Fernandes back?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "2001"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "No, said the Left. The commission had not even heard him to the end, and it had sent him a notice. Somnath Chatterjee asked whether that was not meant to influence the judge. “Is there no other person in this country who could become the Minister of Defence?” The opposition refused to listen to him in the house for a long time. “The BJP-led government has lost all credibility”, wrote the Polit Bureau.",
+    "s": [
+     "p-ls-2001-fernandes",
+     "l-cpim-fernandes01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Pramod Mahajan, BJP",
+      "w": "2001"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2001"
+     }
+    ],
+    "t": "Yes, answered the government. He was not to be seen in any of the films with money in his hand. He had resigned to make the inquiry easier, and not because he was guilty. The notice of the commission asked him nothing, Pramod Mahajan told the house: “Nothing has been asked to be explained.” After the attacks of September in America the country needed an experienced man there. In the end no court has charged him.",
+    "s": [
+     "p-ls-2001-fernandes",
+     "n-tri-2001-03-17",
+     "w-westend"
+    ]
+   }
+  },
+  {
+   "q": "May reporters use such tricks?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2004"
+     }
+    ],
+    "t": "Without them nobody would know, says the Left. “The Tehelka tapes exposed corruption at high levels in the system”, wrote the CPI(M) in 2004. Worse than the trick was the answer of the state: Tehelka became “the subject of an official vendetta campaign”. Two reporters were arrested, a lender was jailed, the page nearly died. When the government changed, the party asked for a quick investigation of those who had taken the money.",
+    "s": [
+     "l-cpim-tehelka04",
+     "k-cpj-ind03"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2001"
+     },
+     {
+      "n": "The BJP and the Samata Party",
+      "w": "2001"
+     }
+    ],
+    "t": "Not everything is allowed, says the Right. The party spoke of “conspiratorial propaganda” and of people who live on such methods. Later it came out that the reporters had also sent prostitutes to officers so that their game would not be found out. This met with anger beyond the government as well. And somebody who offers money for months, its people argued, will find somebody who takes it in any country in the world.",
+    "s": [
+     "r-bjp-polres04",
+     "w-westend"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "On the day after the films",
+    "when": "March 2001",
+    "text": "There can be no compromise with criminal and illegal activities.",
+    "s": [
+     "l-cpim-tehelka01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, to the nation",
+    "when": "16 March 2001",
+    "text": "The government has acted decisively and swiftly.",
+    "s": [
+     "n-tri-2001-03-17"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left demanded a trial at once. From 2004 it had influence in Delhi. What came of it?",
+    "a": "The CPI(M) supported the new government from outside until 2008. It had asked for “a quick investigation”. The police of the Centre took over the case, and it took until 2012 before the first politician was sentenced. The Left did not make a condition of its support out of it. In this it was no quicker than the courts of the country are in general.",
+    "s": [
+     "l-cpim-tehelka04",
+     "w-bangaru",
+     "w-upa1"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the government had nothing to hide, why did it pursue Tehelka?",
+    "a": "It never admitted that it did. The searches, it said, had to do with taxes, with a case of poaching and with secret papers. But an organisation that defends reporters all over the world saw it as revenge. In the house itself members of the ruling parties had demanded in August 2001 that the reporters be arrested. Whoever shows bribes on film should not be the first to land in jail. This damaged the government as much as the films.",
+    "s": [
+     "k-cpj-ind03",
+     "k-print-westend20"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mamata Banerjee, Trinamool Congress, 15 March 2001",
+   "t": "“We cannot compromise on security and national interest of the country”. She came back to the alliance later.",
+   "s": [
+    "n-tri-2001-03-16"
+   ]
+  },
+  {
+   "who": "Chandra Shekhar, former Prime Minister, autumn 2001",
+   "t": "“This is something which makes the whole position ridiculous.” He meant the return of the minister.",
+   "s": [
+    "p-ls-2001-fernandes"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the money for Laxman or for the party?",
+   "t": "He said it was a gift to the party. The court did not believe him.",
+   "s": [
+    "w-bangaru",
+    "w-westend"
+   ]
+  },
+  {
+   "q": "Did Jaya Jaitly take money?",
+   "t": "A court said so in 2020. She contests it, and the High Court has suspended the sentence.",
+   "s": [
+    "k-nh-jaitly20"
+   ]
+  }
+ ],
+ "people": [
+  "george-fernandes",
+  "atal-bihari-vajpayee",
+  "mamata-banerjee",
+  "l-k-advani",
+  "somnath-chatterjee",
+  "nitish-kumar",
+  "chandra-shekhar"
+ ]
+}

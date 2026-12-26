@@ -1,0 +1,434 @@
+{
+ "id": "balco-2001",
+ "chapter": 9,
+ "n": 7,
+ "when": "March to May 2001",
+ "start": "2001-03-01",
+ "place": "Korba, Chhattisgarh",
+ "touches": [
+  "chhattisgarh",
+  "delhi",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Korba",
+   "lon": 82.68,
+   "lat": 22.35
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The aluminium of Korba",
+ "oneLine": "For the first time the government sells the greater part of a large company of its own to a private owner. The workers in Korba lay down their tools for 67 days.",
+ "story": [
+  {
+   "h": "A ministry for selling",
+   "d": "1999 to February 2001",
+   "p": [
+    {
+     "t": "Since Nehru’s days the state has owned steel works, mines, hotels and airlines. The government of {atal-bihari-vajpayee|Atal Bihari Vajpayee} wants to give up many of them and sets up a department for it, later a whole ministry. {arun-shourie|Arun Shourie} leads it. The first large case is Bharat Aluminium, called Balco, which makes 15 per cent of India’s aluminium in Korba. Sterlite, a company of Anil Agarwal, offers 551.5 crore rupees for 51 per cent.",
+     "s": [
+      "n-bs-2001-06-04",
+      "n-tri-2001-03-05",
+      "w-disinv"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A debate in Delhi",
+   "d": "1 March 2001",
+   "p": [
+    {
+     "t": "On 1 March the opposition brings a motion against the sale. The price is a joke, says Rupchand Pal of the CPI(M). The company earns money, so why sell it? {arun-jaitley|Arun Jaitley} answers for the government: the worth of a thing is what somebody pays for it. The motion is lost.",
+     "s": [
+      "p-ls-2001-03-01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sixty-seven days",
+   "d": "3 March to 9 May 2001",
+   "p": [
+    {
+     "t": "On 3 March the morning shift stays outside. All unions of Korba stand together, those of the communists, of the Congress and of the RSS. In the evening of the next day thousands of women march with torches. Chief minister {ajit-jogi|Ajit Jogi} of the Congress threatens to cut off water and electricity and offers to buy the works for his state. In the furnaces the metal turns solid. After the Supreme Court has stepped in, the unions sign an agreement of 25 points on 9 May: nobody is to be dismissed.",
+     "s": [
+      "l-pd-balco01",
+      "n-bs-2001-06-04",
+      "k-icmr-balco",
+      "n-tri-2001-03-05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judges stay out",
+   "d": "December 2001",
+   "p": [
+    {
+     "t": "In December the Supreme Court decides. Whether the state sells its companies is a matter for the government and not for judges. The workers had no right to be asked first, though it would have been good manners. That the works stand on land of Adivasis does not make the sale invalid.",
+     "s": [
+      "p-sc-balco01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And then the next ones",
+   "d": "2002 to 2004",
+   "p": [
+    {
+     "t": "A zinc company, hotels and others follow. But two oil companies were made by laws, and so only Parliament can give them away, says the Supreme Court in September 2003. With that the great sale comes to a stop. In 2021 the same court orders the police to look into the sale of Hindustan Zinc of 2002.",
+     "s": [
+      "k-dh-hzl21",
+      "l-cpim-scams04",
+      "k-upi-oil03"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2001-03-05"
+   ],
+   "h": "After Balco, IPCL in firing-line",
+   "t": [
+    "“There is no production” [said Makhan Lal Razak of the committee to save Balco. The sale is] the first big sale in a decade of reforms."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-bs-2001-06-04"
+   ],
+   "h": "It’s Business As Usual At Balco",
+   "t": [
+    "About 240 frozen smelting pots out of a total 408 have been revived"
+   ],
+   "note": {
+    "t": "A man of the company told the paper this a month after the strike.",
+    "s": [
+     "n-bs-2001-06-04"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 March 2001",
+    "t": "The Lok Sabha votes down the motion against the sale.",
+    "s": [
+     "p-ls-2001-03-01"
+    ]
+   },
+   {
+    "d": "3 March 2001",
+    "t": "The strike begins in Korba.",
+    "s": [
+     "l-pd-balco01",
+     "n-bs-2001-06-04"
+    ]
+   },
+   {
+    "d": "9 May 2001",
+    "t": "Unions and owners sign an agreement.",
+    "s": [
+     "k-icmr-balco"
+    ]
+   },
+   {
+    "d": "10 December 2001",
+    "t": "The Supreme Court lets the sale stand.",
+    "s": [
+     "p-sc-balco01"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Price for 51 per cent",
+    "v": "551.5 crore rupees",
+    "note": "The reserve price had been 514.4 crore",
+    "s": [
+     "n-bs-2001-06-04",
+     "p-sc-balco01"
+    ]
+   },
+   {
+    "k": "Days on strike",
+    "v": "67",
+    "note": "From 3 March to 9 May 2001",
+    "s": [
+     "n-bs-2001-06-04",
+     "k-icmr-balco"
+    ]
+   },
+   {
+    "k": "Workers on strike",
+    "v": "More than 5,500",
+    "note": "At the smelter in Korba",
+    "s": [
+     "n-bs-2001-06-04"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The family silver",
+  "right": "The state is no shopkeeper"
+ },
+ "speakers": {
+  "left": "Rupchand Pal of the CPI(M) in the Lok Sabha, 1 March 2001, Tapan Sen of the CPI(M) and its unions, March 2001, and a booklet of the CPI(M), 2004.",
+  "right": "Arun Jaitley and Arun Shourie of the BJP, March 2001, a resolution of the BJP, 2003, and Dattopant Thengadi of the RSS, April 2001."
+ },
+ "agree": [
+  {
+   "t": "The workers must not lose their jobs because of the sale.",
+   "s": [
+    "p-sc-balco01",
+    "p-ls-2001-03-01"
+   ]
+  },
+  {
+   "t": "The price must be found in the open.",
+   "s": [
+    "p-ls-2001-03-01",
+    "l-cpim-scams04"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should the state sell a company that earns money?",
+   "left": {
+    "by": [
+     {
+      "n": "Rupchand Pal, CPI(M)",
+      "w": "2001"
+     },
+     {
+      "n": "Tapan Sen, CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "No, said the Left. “BALCO is a profit-making company”, Rupchand Pal began his speech. It had been built with the money of all, in a poor corner of the country, to bring work there. “Bauxite mines are like gold mines.” Whoever sells them has one good year and then nothing. Tapan Sen saw in Korba more than a strike. It was a movement of the people against selling the country, he wrote.",
+    "s": [
+     "p-ls-2001-03-01",
+     "l-pd-balco01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Arun Jaitley, BJP",
+      "w": "2001"
+     },
+     {
+      "n": "Economic resolution of the BJP",
+      "w": "2003"
+     }
+    ],
+    "t": "Yes, said the government, and best while it still earns. The state should look after schools and roads, not after aluminium. “The object is, you improve performances”, said Arun Jaitley. A private owner can put in money that the state does not have. “The company is not being wound up.” Two years later the BJP felt confirmed: “Production in the disinvested units has increased very substantially.”",
+    "s": [
+     "p-ls-2001-03-01",
+     "r-bjp-ecores04"
+    ]
+   }
+  },
+  {
+   "q": "Was the price a joke?",
+   "left": {
+    "by": [
+     {
+      "n": "Rupchand Pal, CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "Yes, said the Left. The company with its mines, its power plant and its town was worth “no less than” 5,000 crore rupees, reckoned Rupchand Pal. The government had only looked at future profits, and this method was “not at all applicable”. In its booklet for the election of 2004 the CPI(M) called it a scandal: a company worth 5,500 crore, given “to a single bidder” for a tenth of that.",
+    "s": [
+     "p-ls-2001-03-01",
+     "l-cpim-scams04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Arun Jaitley, BJP",
+      "w": "2001"
+     }
+    ],
+    "t": "No, said the government. “Values are determined what you will get from the market.” There had been a call for offers, several companies had looked at the books, and Sterlite had paid more than the reserve price. “Proof of valuation is in producing a better valuer.” One must also not set the whole against the half: only 51 per cent were sold. The Supreme Court later saw no reason to doubt the price.",
+    "s": [
+     "p-ls-2001-03-01",
+     "p-sc-balco01"
+    ]
+   }
+  },
+  {
+   "q": "Whose side was the family of the RSS on?",
+   "left": {
+    "by": [
+     {
+      "n": "Tapan Sen, CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "For once on that of the workers, noted the Left with satisfaction. In Korba the unions of all colours sat on one committee to save Balco, that of the RSS among them. “Hundred per cent of the workers stayed away from duty”, wrote Tapan Sen. They sat in front of the plant round the clock, and the people of the town with them. Even the local traders joined in. Only the government in Delhi, he meant, stood alone.",
+    "s": [
+     "l-pd-balco01",
+     "k-icmr-balco"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "dattopant-thengadi",
+      "w": "2001"
+     }
+    ],
+    "t": "Not on that of its own government. Dattopant Thengadi, who had founded the union of the RSS, spoke to a huge crowd in Delhi in April 2001. He attacked the budget and the plans to make dismissals easier, and he accused the finance minister of a crime. The minister, Yashwant Sinha, complained to Vajpayee. Thengadi took nothing back. For him selling to foreigners and to the rich had nothing to do with a proud nation.",
+    "s": [
+     "k-outl-whiplash01",
+     "k-print-sjm20"
+    ]
+   }
+  },
+  {
+   "q": "Who had the right to decide?",
+   "left": {
+    "by": [
+     {
+      "n": "Rupchand Pal, CPI(M)",
+      "w": "2001"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "2001"
+     }
+    ],
+    "t": "Parliament and those concerned, said the Left. A government without a majority of its own sold what belonged to all, and it let the house talk only when everything was settled. It was “speaking in two voices”, said Pal: one for the voters and one for the buyers. When ministers pointed to the courts, Somnath Chatterjee got angry: “Please do not try to misuse the Judiciary for your political purposes.”",
+    "s": [
+     "p-ls-2001-03-01",
+     "p-ls-2001-03-balco"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Arun Jaitley, BJP",
+      "w": "2001"
+     },
+     {
+      "p": "arun-shourie",
+      "w": "2001"
+     }
+    ],
+    "t": "The elected government, said the Right, and the house had just backed it with its vote. “Reforms are not a very easy process”, said Arun Jaitley. A chief minister who threatens to turn off the water is not a defender of workers. “We went to the Court to safeguard the plant”, said Arun Shourie. The Supreme Court agreed with the government in December. It was a decision of policy, and judges should not second-guess it.",
+    "s": [
+     "p-ls-2001-03-01",
+     "p-ls-2001-03-balco",
+     "p-sc-balco01",
+     "n-bs-2001-06-04"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Rupchand Pal",
+    "role": "CPI(M), Hooghly, in the Lok Sabha",
+    "when": "1 March 2001",
+    "text": "BALCO is a profit-making company.",
+    "s": [
+     "p-ls-2001-03-01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Arun Jaitley",
+    "role": "BJP, minister, in the Lok Sabha",
+    "when": "1 March 2001",
+    "text": "Values are determined what you will get from the market.",
+    "s": [
+     "p-ls-2001-03-01"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In West Bengal the Left itself owned many companies. How did it do as an owner?",
+    "a": "Badly, wrote a journalist from Calcutta around 2000. He counted 28 companies of the state that lost money year after year. Only five of them had shown a small profit. When a famous old hotel was to go to a French firm, the unions and the party stopped it. So the jobs stayed, and the losses too. Jyoti Basu himself said that one had to plan “within the existing capitalist system of our country”.",
+    "s": [
+     "k-soas-ray2000"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If everything was in order, why does the police still look into these sales?",
+    "a": "Because the courts were not sure. For Balco the Supreme Court found no fault. But in November 2021 it ordered an inquiry into the sale of Hindustan Zinc of 2002, which went to the same buyer, since the prices there raised questions. The police had wanted to close the case, and the judges did not accept that. The government of 2021, again one of the BJP, did not agree with the judges. We have found no conviction.",
+    "s": [
+     "p-sc-balco01",
+     "k-dh-hzl21",
+     "k-print-hzl22"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Ajit Jogi, chief minister of Chhattisgarh, Congress",
+   "t": "He stood behind the strike and wanted the state to take over the works.",
+   "s": [
+    "n-bs-2001-06-04",
+    "n-tri-2001-03-05"
+   ]
+  },
+  {
+   "who": "Priya Ranjan Dasmunsi, Congress, 1 March 2001",
+   "t": "“How can there be a partner having 51 per cent equity?”",
+   "s": [
+    "p-ls-2001-03-01"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What was Balco worth?",
+   "t": "The opposition said more than 5,000 crore rupees for the whole, the government took the highest offer. The Supreme Court did not want to calculate itself.",
+   "s": [
+    "p-ls-2001-03-01",
+    "p-sc-balco01"
+   ]
+  },
+  {
+   "q": "Did the sale do the workers good?",
+   "t": "Production rose, says the BJP. Many workers left with a payment in the first year.",
+   "s": [
+    "r-bjp-ecores04",
+    "n-bs-2001-06-04"
+   ]
+  }
+ ],
+ "people": [
+  "arun-shourie",
+  "arun-jaitley",
+  "ajit-jogi",
+  "atal-bihari-vajpayee",
+  "dattopant-thengadi",
+  "somnath-chatterjee"
+ ]
+}

@@ -1,0 +1,450 @@
+{
+ "id": "pota-2002",
+ "chapter": 9,
+ "n": 12,
+ "when": "March 2002 to September 2004",
+ "start": "2002-03-26",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "tamil-nadu",
+  "jharkhand",
+  "gujarat"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Madras",
+   "lon": 80.17,
+   "lat": 12.98
+  },
+  {
+   "n": "Ranchi",
+   "lon": 85.31,
+   "lat": 23.36
+  }
+ ],
+ "title": "425 against 296",
+ "oneLine": "The government wants a hard law against terror. One chamber of Parliament says no. So both have to sit together, for only the third time in the history of the republic.",
+ "story": [
+  {
+   "h": "A law from the desk",
+   "d": "24 October 2001",
+   "p": [
+    {
+     "t": "Six weeks after the towers fell in New York the government issues a new rule against terror, without Parliament. The older law, TADA, had run out in 1995, after tens of thousands had been arrested under it and very few convicted. The new one is called POTO, and later POTA. Police may hold a suspect for up to 180 days without a charge. A confession before a high police officer counts in court.",
+     "s": [
+      "w-pota",
+      "w-tada"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No from the upper house",
+   "d": "21 March 2002",
+   "p": [
+    {
+     "t": "The Lok Sabha agrees. In the Rajya Sabha the opposition is stronger, and there the bill falls with 98 votes against 113. For such cases the Constitution knows a way that has been used only twice before: both houses sit in one hall and count together.",
+     "s": [
+      "w-pota",
+      "k-voa-pota02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A day of anger",
+   "d": "26 March 2002",
+   "p": [
+    {
+     "t": "They talk from morning till evening. {sonia-gandhi|Sonia Gandhi} says that the Prime Minister gives in to pressure from his own people. {atal-bihari-vajpayee|Vajpayee} answers in anger that he does not work under pressure. The home minister, {l-k-advani|L. K. Advani}, says that terror is a kind of war. Then 425 vote for the law and 296 against it.",
+     "s": [
+      "p-ls-2002-03-26",
+      "k-voa-pota02",
+      "n-tri-2002-03-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The wrong ones?",
+   "d": "From July 2002",
+   "p": [
+    {
+     "t": "In July police wait at the airport of Madras. They arrest Vaiko, a member of Parliament whose party belongs to the government in Delhi. In a speech he had supported the rebels of Sri Lanka. He sits for 19 months. In Jharkhand a child of 13 and a man of 81 are charged. By the autumn of 2003 a committee counts 301 cases with more than 1,600 people.",
+     "s": [
+      "k-arab-vaiko02",
+      "w-pota",
+      "n-csm-2003-10-30",
+      "k-outl-pota03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Gone and not gone",
+   "d": "September 2004",
+   "p": [
+    {
+     "t": "The government changes, and the new one takes the law away. But in the same season it writes many of its sentences into another, older law, the UAPA. That one has no date on which it ends.",
+     "s": [
+      "w-pota",
+      "k-hrw-pota04",
+      "w-uapa"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2002-03-27"
+   ],
+   "h": "Joint session okays POTO",
+   "t": [
+    "“The Vajpayee government had its way when the controversial Prevention of Terrorism Ordinance, 2002 was passed”",
+    "“425 vote in favour, 296 against.”"
+   ],
+   "note": {
+    "t": "The second line stood under the headline. It gives the result of the joint sitting.",
+    "s": [
+     "n-tri-2002-03-27"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 October 2001",
+    "t": "The government issues the rule without Parliament.",
+    "s": [
+     "w-pota"
+    ]
+   },
+   {
+    "d": "21 March 2002",
+    "t": "The Rajya Sabha rejects the bill.",
+    "s": [
+     "w-pota",
+     "k-outl-notpota02"
+    ]
+   },
+   {
+    "d": "26 March 2002",
+    "t": "Both houses together pass it.",
+    "s": [
+     "n-tri-2002-03-27"
+    ]
+   },
+   {
+    "d": "11 July 2002",
+    "t": "Vaiko is arrested at the airport of Madras.",
+    "s": [
+     "k-arab-vaiko02"
+    ]
+   },
+   {
+    "d": "21 September 2004",
+    "t": "The new government takes the law back.",
+    "s": [
+     "w-pota"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Votes for the law",
+    "v": "425",
+    "note": "In the joint sitting of both houses",
+    "s": [
+     "n-tri-2002-03-27"
+    ]
+   },
+   {
+    "k": "Votes against it",
+    "v": "296",
+    "note": "In the same sitting",
+    "s": [
+     "n-tri-2002-03-27"
+    ]
+   },
+   {
+    "k": "Cases by the autumn of 2003",
+    "v": "301",
+    "note": "Against more than 1,600 people. 514 of them were in jail and 885 could not be found",
+    "s": [
+     "k-outl-pota03"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A law against citizens",
+  "right": "A law against bombs"
+ },
+ "speakers": {
+  "left": "The politburo of the CPI(M), October 2001, Hannan Mollah in the Lok Sabha, March 2002, and Somnath Chatterjee in the joint sitting.",
+  "right": "Arun Jaitley and L. K. Advani, March 2002, and the BJP, December 2002 to June 2004."
+ },
+ "agree": [
+  {
+   "t": "Whoever throws bombs at people has to be caught and punished.",
+   "s": [
+    "r-jaitley-poto02",
+    "l-cpim-poto01"
+   ]
+  },
+  {
+   "t": "The earlier law, TADA, had been misused.",
+   "s": [
+    "r-jaitley-poto02",
+    "l-cpim-poto01"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did India need such a law?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2001"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "2002"
+     }
+    ],
+    "t": "No, said the Left. Murder, bombs and conspiracy had been crimes long before. What was missing were good police and quick courts. The rule was already in force when five men drove into Parliament with a car full of weapons, said Somnath Chatterjee: “They have not been able to prevent a single terrorist act”. What it would bring was seen before, under TADA: “Thousands of innocent people were subjected to loss of liberty for prolonged periods”.",
+    "s": [
+     "l-cpim-poto01",
+     "k-voa-pota02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2002"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2002"
+     }
+    ],
+    "t": "Yes, said the Right, because the ordinary law was made for ordinary crimes. A witness who fears for his children does not speak in court. For murder “the conviction rate under the so-called normal processes has come down to 6.5%”, said Arun Jaitley. So a judge must be allowed to use a tapped telephone call or a confession. For Advani this was “a kind of war, it is not just a law and order problem”.",
+    "s": [
+     "r-jaitley-poto02",
+     "k-voa-pota02"
+    ]
+   }
+  },
+  {
+   "q": "Whom would it hit?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "2002"
+     },
+     {
+      "n": "Hannan Mollah, CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "The weak and the opponents, said the Left. It had been “hastily brought to terrorize the minorities and the opposition parties”, said Somnath Chatterjee in the joint sitting. These were the weeks of the killings in Gujarat, and he did not have to explain what he meant. The government had brought the bill “with not a very honest motive”, said Hannan Mollah. Against violent groups of Hindus, the party had complained before, Delhi did nothing.",
+    "s": [
+     "k-voa-pota02",
+     "p-ls-2002-03-18",
+     "l-cpim-poto01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2002"
+     }
+    ],
+    "t": "Those who kill for a political end, and nobody else, said Jaitley. The definition was narrow: it asked for a threat to the unity of the country and for bombs or other deadly means. A strike did not fall under it. There were safeguards that TADA had not known: video recordings, a magistrate within 48 hours and “a review committee headed by a sitting or a retired judge”. An officer who abused the law could be punished himself.",
+    "s": [
+     "r-jaitley-poto02"
+    ]
+   }
+  },
+  {
+   "q": "Was the law misused?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2003"
+     },
+     {
+      "n": "Human Rights Watch",
+      "w": "2004"
+     }
+    ],
+    "t": "Yes, and at once, said its critics. In Tamil Nadu it locked up a rival, in Uttar Pradesh another one, in Jharkhand even a child. Human Rights Watch counted Dalits, Adivasis and Muslims among those who were hit. The CPI(M) asked that the law be repealed “to prevent further misuse”. In the case of the attack on the temple of Akshardham six Muslims were sentenced under it. In 2014 the Supreme Court found them innocent and let them go.",
+    "s": [
+     "k-hrw-pota04",
+     "w-pota",
+     "n-csm-2003-10-30",
+     "l-cpim-pota",
+     "w-akshardham"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2002"
+     },
+     {
+      "n": "BJP, resolution",
+      "w": "2002"
+     }
+    ],
+    "t": "Every law can be misused, said the Right, and a bad policeman is no argument against a good law. The government changed it at the end of 2003 and gave the committees of review real power over cases. The arrests were made by the states, and Vaiko was even an ally of the government in Delhi. In December 2002 the BJP turned the reproach round: states ruled by the Congress refused to use the law, which was “a mockery of Indian federalism”.",
+    "s": [
+     "w-pota",
+     "k-arab-vaiko02",
+     "r-bjp-polres04"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to give it up in 2004?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2003"
+     },
+     {
+      "n": "Human Rights Watch",
+      "w": "2004"
+     }
+    ],
+    "t": "Yes, said the Left, on whose votes the new government rested. It had demanded this for years, and Human Rights Watch called it a step forward. But the joy was mixed. Many of the paragraphs moved quietly into the UAPA. Confessions before the police no longer counted in court, that was the greatest gain. The rest stayed: the lists of banned groups and the wide words. Later, after 2008, that law became harder again.",
+    "s": [
+     "k-hrw-pota04",
+     "w-uapa",
+     "w-pota"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2004"
+     },
+     {
+      "n": "BJP, resolution",
+      "w": "2004"
+     }
+    ],
+    "t": "No, it was a gift to the wrong people, said the Right. “It is foolish to suppose that ordinary provisions of the IPC can help deter acts of terror”, said Jaitley in August 2004. In June the BJP had already condemned the plan, and in November it complained that India had thrown away its laws against terror. “The UPA’s positioning on this is all wrong”, said Jaitley. When bombs went off in the cities again, the party asked for the law back.",
+    "s": [
+     "r-jaitley-bs04",
+     "r-bjp-polres04",
+     "w-pota"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), in the joint sitting",
+    "when": "26 March 2002",
+    "text": "They have not been able to prevent a single terrorist act.",
+    "s": [
+     "k-voa-pota02"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "Minister for law, BJP, in the Lok Sabha",
+    "when": "18 March 2002",
+    "text": "It is said that TADA was misused. Probably it was misused.",
+    "s": [
+     "r-jaitley-poto02"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "After every attack the Left said what it did not want. What did it want?",
+    "a": "Better police, better secret services and politics that take the anger away. That is what its statements say, and much of it is sensible. It has little to offer to a judge before whom no witness dares to open his mouth. The new law of 2004 with its many old paragraphs was passed by a government that lived on the votes of the Left. It did not bring that government down over it.",
+    "s": [
+     "l-cpim-poto01",
+     "w-uapa",
+     "w-pota"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The law should have hit terrorists. Why did an ally of the government sit in jail for 19 months?",
+    "a": "Because any state could use it, and nobody could stop her. Vaiko had made a speech and had thrown no bomb. “She is using POTA for political vendetta”, he said about Jayalalithaa. In December 2003 the Supreme Court read the law more narrowly: “mere expression of sympathy” is no crime if it does not aim to further terror. By then Vaiko had been in jail for 17 months. A law that depends on the good will of whoever holds the key was a bad law for him too.",
+    "s": [
+     "k-arab-vaiko02",
+     "w-pota",
+     "k-bs-potasc03"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Vaiko, July 2002",
+   "t": "“She is using POTA for political vendetta.”",
+   "s": [
+    "k-arab-vaiko02"
+   ]
+  },
+  {
+   "who": "Ajai Sahni, who studies terrorism, October 2003",
+   "t": "“Most of what would be evidence in the West would not be evidence here.”",
+   "s": [
+    "n-csm-2003-10-30"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the law make India safer?",
+   "t": "Its friends say that nobody can count attacks that did not happen. Its critics point to Parliament, Akshardham and Bombay, which were all attacked while it was in force.",
+   "s": [
+    "k-voa-pota02",
+    "w-akshardham",
+    "w-pota"
+   ]
+  }
+ ],
+ "people": [
+  "l-k-advani",
+  "arun-jaitley",
+  "somnath-chatterjee",
+  "sonia-gandhi",
+  "atal-bihari-vajpayee",
+  "jayalalithaa"
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "id": "parliament-2001",
+ "chapter": 9,
+ "n": 11,
+ "when": "13 December 2001 to October 2002",
+ "start": "2001-12-13",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "jammu-and-kashmir",
+  "punjab",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Thirty minutes in December",
+ "oneLine": "A white car drives up to Parliament with five armed men in it. A week later India and Pakistan send their armies to the border, and they stay for ten months.",
+ "care": "This page speaks of an attack in which people were killed.",
+ "story": [
+  {
+   "h": "A white car",
+   "d": "13 December 2001, 11.40 in the morning",
+   "p": [
+    {
+     "t": "The houses have just broken off their sitting. More than a hundred members and ministers are still in the building when a white Ambassador with a false sticker rolls through the gate. It hits the car of the Vice President. Five men jump out and shoot. A constable, Kamlesh Kumari, sees them first and cries out, and they kill her. Somebody shuts the great doors.",
+     "s": [
+      "w-parlattack",
+      "p-advani-dec01",
+      "n-tri-2001-12-14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine dead",
+   "d": "The same day",
+   "p": [
+    {
+     "t": "The guards shoot all five. Six policemen and policewomen, two guards of Parliament and a gardener are dead or dying. The government says that the men came from Pakistan and belonged to the Lashkar-e-Taiba and the Jaish-e-Mohammed. Pakistan condemns the attack and denies that it had a hand in it.",
+     "s": [
+      "w-parlattack",
+      "p-advani-dec01",
+      "n-csm-2001-12-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two armies",
+   "d": "20 December 2001 to October 2002",
+   "p": [
+    {
+     "t": "Only five months before, {atal-bihari-vajpayee|Vajpayee} and {pervez-musharraf|Pervez Musharraf} had talked at Agra, without a result. Now India sends some 500,000 soldiers to the border, the greatest march since 1971. Pakistan answers with 300,000. In January Musharraf bans five armed groups. In May three men shoot soldiers’ wives and children in a camp near Jammu, and war seems a matter of days. It does not come. In October the armies go home.",
+     "s": [
+      "w-agra01",
+      "w-standoff01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four before the court",
+   "d": "2002 to 2005",
+   "p": [
+    {
+     "t": "A special court tries three men and a woman. It sentences the three men to death. Then it goes upwards. S. A. R. Geelani, a lecturer, is acquitted, and so is Afsan Guru. Shaukat Hussain Guru gets ten years instead of death. Only Mohammad Afzal Guru, once a fighter in Kashmir who had given up, remains condemned.",
+     "s": [
+      "n-tri-2002-12-19",
+      "k-bs-afzalsc05",
+      "w-parlattack"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A morning in Tihar",
+   "d": "9 February 2013",
+   "p": [
+    {
+     "t": "Eight years after the last judgment the President rejects the plea for mercy. Six days later Afzal Guru is hanged in the jail of Delhi and buried there. Neither his family nor his lawyer was told before. In Kashmir the government orders everybody to stay at home.",
+     "s": [
+      "k-csm-afzal13",
+      "w-parlattack"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2001-12-14"
+   ],
+   "h": "Five terrorists, 7 cops die in shootout",
+   "t": [
+    "“The sanctum sanctorum of the world’s largest democracy — Parliament — today came under attack”"
+   ],
+   "note": {
+    "t": "On the first day the paper counted seven dead among the defenders. Two more died of their wounds or were counted later.",
+    "s": [
+     "n-tri-2001-12-14",
+     "w-parlattack"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2002-12-19"
+   ],
+   "h": "3 to die for December 13 attack",
+   "t": [
+    "“It is all farce....By convicting innocent persons, you cannot supress emotions....”"
+   ],
+   "note": {
+    "t": "S. A. R. Geelani said this after the judgment. The High Court acquitted him in October 2003, and the Supreme Court let that stand in 2005.",
+    "s": [
+     "n-tri-2002-12-19",
+     "k-bs-afzalsc05"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "14 to 16 July 2001",
+    "t": "Vajpayee and Musharraf meet at Agra without a result.",
+    "s": [
+     "w-agra01"
+    ]
+   },
+   {
+    "d": "13 December 2001",
+    "t": "Five armed men attack Parliament.",
+    "s": [
+     "w-parlattack"
+    ]
+   },
+   {
+    "d": "20 December 2001",
+    "t": "India sends its army to the border.",
+    "s": [
+     "w-parlattack"
+    ]
+   },
+   {
+    "d": "12 January 2002",
+    "t": "Musharraf bans five armed groups.",
+    "s": [
+     "w-standoff01"
+    ]
+   },
+   {
+    "d": "October 2002",
+    "t": "Both armies begin to go home.",
+    "s": [
+     "w-standoff01"
+    ]
+   },
+   {
+    "d": "5 August 2005",
+    "t": "The Supreme Court confirms one sentence of death.",
+    "s": [
+     "k-bs-afzalsc05"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "People killed by the attackers",
+    "v": "9",
+    "note": "On 13 December 2001 or of their wounds afterwards",
+    "s": [
+     "w-parlattack"
+    ]
+   },
+   {
+    "k": "Indian soldiers at the border",
+    "v": "About 500,000",
+    "note": "From December 2001 to October 2002",
+    "s": [
+     "w-standoff01"
+    ]
+   },
+   {
+    "k": "Indian soldiers who died without a war",
+    "v": "798",
+    "note": "By mines, accidents and fire, by the government’s own count",
+    "s": [
+     "w-standoff01"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Do not play with war",
+  "right": "Our patience has a limit"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee of the CPI(M), December 2001, resolutions and reports of the CPI(M), March and May 2002, and Sitaram Yechury, 2013.",
+  "right": "L. K. Advani and Vijay Kumar Malhotra, December 2001, the BJP, 29 December 2001 and 2013, and Atal Bihari Vajpayee, 2001 and 2003."
+ },
+ "agree": [
+  {
+   "t": "The attack was an attack on the freedom of the whole country.",
+   "s": [
+    "p-ls-2001-12-14"
+   ]
+  },
+  {
+   "t": "The guards saved the lives of the members of Parliament.",
+   "s": [
+    "p-ls-2001-12-18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should India have answered with war?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "2001"
+     },
+     {
+      "n": "Congress of the CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "Not while anything else was left, said the Left. “Let us exhaust all the possible machinery before we take recourse to this”, Somnath Chatterjee asked in the Lok Sabha, because “our neighbour is also a nuclear country”. In March 2002 the congress of the CPI(M) condemned the attack and asked Pakistan to stop the groups behind it. In the same breath it opposed “talk of military retaliation against Pakistan and the war hysteria”.",
+    "s": [
+     "p-ls-2001-12-18",
+     "l-cpim-17cong"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2001"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2001"
+     }
+    ],
+    "t": "Pakistan had to feel that India was serious, said the Right. “Pakistan should now realize that there is a limit to patience for the people of India”, the BJP resolved on 29 December. Many of its members wanted more than words. Their own Prime Minister held them back. “We cannot take a decision on war or peace on the spur of an emotional moment”, Vajpayee said, and all efforts should be made to avert a war.",
+    "s": [
+     "r-bjp-polres04",
+     "k-dawn-vaj-dec01"
+    ]
+   }
+  },
+  {
+   "q": "How could five men get that far?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "2001"
+     }
+    ],
+    "t": "Because the government had slept, said the Left. The papers had written for weeks that Parliament was a target. “You could not stop five persons from entering the precincts of Parliament”, Chatterjee said to the ministers. “The Government owes an explanation to the nation.” A sticker on the glass had been enough. The brave ones that day had been simple policemen and a gardener. Those who were responsible for the whole sat inside behind closed doors.",
+    "s": [
+     "p-ls-2001-12-18",
+     "w-parlattack"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2001"
+     },
+     {
+      "n": "Vijay Kumar Malhotra, BJP",
+      "w": "2001"
+     }
+    ],
+    "t": "Because a neighbour had sent men who wanted to die, said the Right. All five were Pakistanis, Advani told the house, and terror in India was “the handiwork of Pakistan-based terrorist outfits”. Against somebody who wears the bomb on his own body there is no full protection. Vijay Kumar Malhotra did not want to hear a word against the guards. They had done their duty, and not one of the attackers got through a door.",
+    "s": [
+     "p-advani-dec01",
+     "p-ls-2001-12-18"
+    ]
+   }
+  },
+  {
+   "q": "What did the ten months at the border bring?",
+   "left": {
+    "by": [
+     {
+      "n": "Report of the CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "Graves without a battle, said the critics. In May 2002 the CPI(M) asked “for demobilisation of the troops from the borders”. An army that stands ready along 1,800 miles can be drawn into war by any fool, and into one “with the danger of a nuclear confrontation”. 798 Indian soldiers died in this time, by the count of the government, many of them by their own mines. The bill was several billion dollars.",
+    "s": [
+     "l-cpim-may02",
+     "w-standoff01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2003"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2003"
+     }
+    ],
+    "t": "A neighbour who had to move, said the Right. Under this pressure Musharraf stood before the cameras in January and forbade the groups that he had let work before. “Our multi-pronged strategy to combat Pak-sponsored cross-border terrorism is yielding results”, the BJP wrote in April 2003. A few weeks later Vajpayee himself reached out again. India was “committed to the improvement of relations with Pakistan”, he told Parliament, and sent an ambassador once more.",
+    "s": [
+     "r-bjp-polres04",
+     "w-standoff01",
+     "p-pib-pak03"
+    ]
+   }
+  },
+  {
+   "q": "Was Afzal Guru given a fair trial?",
+   "left": {
+    "by": [
+     {
+      "n": "Nirmalangshu Mukherji, teacher in Delhi",
+      "w": "2005"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2013"
+     }
+    ],
+    "t": "Many on the Left doubted it. The lawyer whom the court gave him did not visit him in jail, wrote Nirmalangshu Mukherji. The Supreme Court itself did not trust the confession. It spoke of “the collective conscience of the society”, which would be satisfied only by his death. The CPI(M) as a party did not take up the case. When he was hanged, Sitaram Yechury said that the law of the land “has finally been completed”.",
+    "s": [
+     "k-outl-afzal05",
+     "k-bs-afzal13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "BJP",
+      "w": "2013"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2013"
+     }
+    ],
+    "t": "Yes, said the Right, through three courts and over almost four years. The Supreme Court found that all evidence pointed to Afzal as “a key conspirator, who played an active role”. It had acquitted others of the same case, so it had looked closely. What was wrong was the waiting afterwards. “Why this sort of delay”, asked the BJP in 2013. Narendra Modi wrote in Hindi: better late than never.",
+    "s": [
+     "k-bs-afzalsc05",
+     "k-bs-afzal13",
+     "k-oneindia-afzal13"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "18 December 2001",
+    "text": "Let us exhaust all the possible machinery before we take recourse to this.",
+    "s": [
+     "p-ls-2001-12-18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Home minister, BJP, in the Lok Sabha",
+    "when": "18 December 2001",
+    "text": "The ghastly attack on Parliament House on 13th December, 2001 has shocked the entire nation.",
+    "s": [
+     "p-advani-dec01"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left warned against war. Would Musharraf have banned the armed groups without the army at his border?",
+    "a": "Probably not so soon. He spoke on 12 January 2002, and India had planned to strike two days later. Vajpayee then called it off. The pressure of America also counted in those weeks. The CPI(M) called for talks and for calm. It asked Pakistan to curb the groups, but it did not say what India should do if Pakistan did not listen. The ban did not last, and the groups came back under new names.",
+    "s": [
+     "w-standoff01",
+     "l-cpim-17cong"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The government promised a decisive battle. Why did it send the soldiers home without one?",
+    "a": "Because a strike could have ended with atom bombs, and because America, whose soldiers stood in Pakistan, was against it. So 500,000 men waited in the desert and in the snow. 798 did not come back, though nobody had declared a war. The BJP later called this a success. In May 2002, after half a year of threats, three men could still drive to a camp near Jammu and kill 34 people there.",
+    "s": [
+     "w-standoff01"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Shivraj Patil, Congress, in the Lok Sabha",
+   "t": "“War should not start before the diplomatic weapons are exhausted.”",
+   "s": [
+    "p-ls-2001-12-18"
+   ]
+  },
+  {
+   "who": "Yasin Malik, Kashmir, December 2001",
+   "t": "“I don’t think these kinds of attacks should derail the dialogue process.”",
+   "s": [
+    "k-dawn-vaj-dec01"
+   ]
+  },
+  {
+   "who": "Pakistan",
+   "t": "It condemned the attack, denied any part in it and asked India for proof.",
+   "s": [
+    "n-csm-2001-12-17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the state of Pakistan stand behind the attack?",
+   "t": "The police in Delhi said that its secret service knew of the plan. Pakistan denies it. The court in Delhi declared three men in Pakistan to be wanted, and none of them has been tried for it.",
+   "s": [
+    "n-csm-2001-12-17",
+    "n-tri-2002-12-19"
+   ]
+  },
+  {
+   "q": "Was Afzal Guru’s part in it proved?",
+   "t": "The Supreme Court said yes, mainly from his contacts with the dead men. Lawyers and writers still point to the poor defence in the first court.",
+   "s": [
+    "k-bs-afzalsc05",
+    "k-outl-afzal05"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "l-k-advani",
+  "somnath-chatterjee",
+  "pervez-musharraf",
+  "sitaram-yechury",
+  "narendra-modi"
+ ]
+}

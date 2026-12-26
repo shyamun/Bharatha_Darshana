@@ -1,0 +1,500 @@
+{
+ "id": "kargil-1999",
+ "chapter": 9,
+ "n": 3,
+ "when": "February to July 1999",
+ "start": "1999-05-03",
+ "place": "Kargil and Drass, Ladakh",
+ "touches": [
+  "ladakh",
+  "jammu-and-kashmir",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Kargil",
+   "lon": 76.13,
+   "lat": 34.56
+  },
+  {
+   "n": "Drass",
+   "lon": 75.76,
+   "lat": 34.43
+  },
+  {
+   "n": "Lahore",
+   "lon": 74.34,
+   "lat": 31.55
+  }
+ ],
+ "title": "The peaks above the road",
+ "oneLine": "In February the Prime Minister travels to Lahore by bus and is embraced. In May shepherds see strangers on the mountains of Kargil. They are soldiers of Pakistan.",
+ "care": "This page speaks of war and of many dead.",
+ "story": [
+  {
+   "h": "By bus to Lahore",
+   "d": "20 and 21 February 1999",
+   "p": [
+    {
+     "t": "Nine months after {#9-pokhran-1998|the bombs} {atal-bihari-vajpayee|Atal Bihari Vajpayee} takes the first bus from Delhi to Lahore. “We can change friends but not neighbours”, he says. With Prime Minister Nawaz Sharif he signs a declaration: both countries want to settle all quarrels by talking, that over Kashmir too. In the bazaar people wave, elsewhere the police use tear gas against protesters.",
+     "s": [
+      "n-tri-1999-02-27",
+      "w-lahore99"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Strangers on the heights",
+   "d": "May 1999",
+   "p": [
+    {
+     "t": "Every winter both armies leave their highest posts. This time Pakistan’s soldiers have moved across the line of control in secret. On 3 May shepherds report them. A patrol that goes up to look does not come back. By then the men sit on peaks above the only road to Leh.",
+     "s": [
+      "w-kargilwar",
+      "p-kargilreview"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Uphill, at night",
+   "d": "26 May to 26 July 1999",
+   "p": [
+    {
+     "t": "The army must climb steep rock under fire. The air force helps from 26 May. The government gives one strict order: nobody crosses the line, neither on foot nor by plane. In the middle of June the first important peak falls, Tololing, and in early July Tiger Hill. For the first time India sees a war on television every evening. Villages collect money, and coffins come home to every part of the country.",
+     "s": [
+      "w-kargilwar",
+      "n-csm-1999-06-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A Sunday in Washington",
+   "d": "4 to 26 July 1999",
+   "p": [
+    {
+     "t": "On 4 July Nawaz Sharif flies to President Clinton and promises to bring the men back. On 26 July the last slopes are free. India has lost 527 soldiers. Pakistan names 453 dead, and some of its own politicians speak of thousands. In October Pakistan’s army chief, {pervez-musharraf|Pervez Musharraf}, drives Sharif out of office.",
+     "s": [
+      "w-kargilwar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who should have seen it?",
+   "d": "1999 to 2015",
+   "p": [
+    {
+     "t": "A committee finds that the government, the army and the secret services were taken completely by surprise. It asks for a thorough reform. Soon there is a quarrel about coffins bought in America at far too high a price. In 2013 a court drops the case for want of proof, and in 2015 the Supreme Court clears {george-fernandes|George Fernandes}, the minister of defence.",
+     "s": [
+      "p-kargilreview",
+      "w-coffin"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tri-1999-02-27"
+   ],
+   "h": "Bus to Peace",
+   "t": [
+    "“There is hardly any difference between us. No one can make out which side of the border one belongs to”"
+   ],
+   "note": {
+    "t": "A seller in the Anarkali Bazaar of Lahore said this to the reporter.",
+    "s": [
+     "n-tri-1999-02-27"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-csm-1999-06-03"
+   ],
+   "h": "South Asia’s tinderbox",
+   "t": [
+    "Late spring in mountainous Kashmir usually means the snow and ice melt enough for troops on the contested India-Pakistan border to move up to their usual standoff positions for the summer."
+   ],
+   "front": 1
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-csm-1999-07-14"
+   ],
+   "h": "India and Pakistan - now pausing to rearm?",
+   "t": [
+    "The party was damaged by the ease with which Pakistani forces occupied the Himalyan peaks of Kashmir."
+   ],
+   "note": {
+    "t": "The party is the BJP. The paper wrote this ten days after the meeting in Washington.",
+    "s": [
+     "n-csm-1999-07-14"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "21 February 1999",
+    "t": "India and Pakistan sign the declaration of Lahore.",
+    "s": [
+     "w-lahore99"
+    ]
+   },
+   {
+    "d": "3 May 1999",
+    "t": "Shepherds report strangers in the mountains.",
+    "s": [
+     "w-kargilwar"
+    ]
+   },
+   {
+    "d": "26 May 1999",
+    "t": "The air force attacks.",
+    "s": [
+     "w-kargilwar",
+     "n-csm-1999-06-03"
+    ]
+   },
+   {
+    "d": "13 June 1999",
+    "t": "Tololing is taken.",
+    "s": [
+     "w-kargilwar"
+    ]
+   },
+   {
+    "d": "4 July 1999",
+    "t": "Nawaz Sharif promises President Clinton to withdraw.",
+    "s": [
+     "w-kargilwar"
+    ]
+   },
+   {
+    "d": "26 July 1999",
+    "t": "The fighting is over.",
+    "s": [
+     "w-kargilwar"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Indian soldiers killed",
+    "v": "527",
+    "note": "And 1,363 wounded, by the count of the government",
+    "s": [
+     "w-kargilwar"
+    ]
+   },
+   {
+    "k": "Pakistani soldiers killed",
+    "v": "453",
+    "note": "On an official list. Others in Pakistan name far higher numbers",
+    "s": [
+     "w-kargilwar"
+    ]
+   },
+   {
+    "k": "Days from the first report to the end",
+    "v": "84",
+    "note": "3 May to 26 July 1999",
+    "s": [
+     "w-kargilwar"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Asleep at the border",
+  "right": "Betrayed, and victorious"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), May to July 1999 and December 2001, and the central committee of the CPI(M), November 1999.",
+  "right": "Atal Bihari Vajpayee, 7 June 1999, L. K. Advani, August and September 1999, and Gopal Dhok in Organiser, 2019."
+ },
+ "agree": [
+  {
+   "t": "Pakistan broke its word, and its men had to leave.",
+   "s": [
+    "l-cpim-kargil99a",
+    "p-pm-1999-06-07"
+   ]
+  },
+  {
+   "t": "The soldiers deserve thanks.",
+   "s": [
+    "l-cpim-kargil99",
+    "p-pm-1999-06-07"
+   ]
+  },
+  {
+   "t": "India did well not to cross the line of control.",
+   "s": [
+    "p-pm-1999-06-07",
+    "l-cpim-kargil99a"
+   ]
+  },
+  {
+   "t": "Kashmir is a matter between India and Pakistan, not for a third power.",
+   "s": [
+    "l-cpim-clinton99",
+    "p-pm-1999-06-07"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "How could nobody notice?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "Because the government was asleep, said the Left. It condemned the “systematic and large-scale infiltration” by Pakistan as sharply as all others. But that it “went unnoticed and unchecked” for so long came from “major lapses on the side of the Indian authorities”. In August the magazine Outlook printed what a commander in Kargil had asked for in vain a year before: radar, small planes to look over the peaks, clothes for the winter. He was called an alarmist.",
+    "s": [
+     "l-cpim-kargil99",
+     "k-outl-neverwar99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "1999"
+     }
+    ],
+    "t": "Because Pakistan lied, said the Right. While the two Prime Ministers embraced each other in Lahore, its soldiers were already on the way. It was “a repudiation of the letter and spirit of the Lahore Declaration”, said Vajpayee to the nation on 7 June. His government had a committee look into it within days after the end, and published most of its report. That committee found faults everywhere, and it found nobody who had foreseen such an attack.",
+    "s": [
+     "p-pm-1999-06-07",
+     "p-kargilreview"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to go to Lahore?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "Yes, said the Left, and the talks have to go on. It called it unfortunate that Pakistan had done this “at a time when efforts were on to improve relations”. In the middle of the war it held fast to the agreement of Simla and to the Declaration of Lahore. After the fighting the two countries should talk again, alone with each other. A bus was not the mistake. The mistake was to put away the field glasses at the same time.",
+    "s": [
+     "l-cpim-kargil99a",
+     "l-cpim-kargil99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     }
+    ],
+    "t": "Yes, said Vajpayee, and nobody can blame India for having wanted peace. “We can change friends but not neighbours”, he had said on the way. In June 1999 he said it once more: “India wants peace.” In the family of the Right not everybody agrees. India’s patience, wrote Organiser twenty years later, was read by Pakistan as weakness. The same page finds that Pakistan had counted India’s guns well, but not what its people would give.",
+    "s": [
+     "n-tri-1999-02-27",
+     "p-pm-1999-06-07",
+     "r-org-kargil19"
+    ]
+   }
+  },
+  {
+   "q": "Was it good that America stepped in?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "No, said the Left. There should be “no excessive reliance on the United States”, it warned in June, or the powerful would soon settle Kashmir. After the paper of 4 July it saw this fear come true. Washington had become a “de-facto third party on Kashmir”. And the text did not even say clearly that Pakistan had to take its own troops back. The government “should not project” this as a great victory for India.",
+    "s": [
+     "l-cpim-kargil99",
+     "l-cpim-clinton99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1999"
+     }
+    ],
+    "t": "It was a success without a price, said the Right. India had not gone to Washington, Pakistan had, and it came home with nothing but the order to leave. “For the first time in 50 years, Pakistan suffered a double defeat”, said Advani: once on the mountains and once before the world. The Kargil committee judged in the same way. The world, it wrote, does not favour a change of borders “through nuclear blackmail”.",
+    "s": [
+     "n-tri-1999-08-31",
+     "w-kargilwar",
+     "p-kargilreview"
+    ]
+   }
+  },
+  {
+   "q": "Who may wear the victory?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "1999"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "The soldiers, said the Left, and not a party. The success “was exploited by the BJP to enhance the image of the Prime Minister”, wrote the CPI(M) after the election. In December 2001 it added a second charge. The auditors had found that a large part of what was bought for the war came only when it was over. Half of the money had been “frittered away”, and the minister had to go. The courts have found nothing against him since.",
+    "s": [
+     "l-cpim-rev99",
+     "l-cpim-coffin",
+     "w-coffin"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1999"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     }
+    ],
+    "t": "All of India, said Vajpayee. In June he told the soldiers that “the entire country stands with you”. In August he spoke of them again and again before crowds, and the newspapers called Kargil the highlight of his speeches. The Right saw nothing wrong in this. A government that is blamed for the surprise may also be praised for the end, thought Advani. Thanks to Kargil, he said, nobody was tired of this government.",
+    "s": [
+     "p-pm-1999-06-07",
+     "n-tri-1999-08-31",
+     "n-tri-1999-09-07"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "After its meeting in New Delhi",
+    "when": "16 June 1999",
+    "text": "There should be no excessive reliance on the United States to buttress India’s case.",
+    "s": [
+     "l-cpim-kargil99"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, to the nation",
+    "when": "7 June 1999",
+    "text": "It is a repudiation of the letter and spirit of the Lahore Declaration.",
+    "s": [
+     "p-pm-1999-06-07"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In the middle of a war the CPI(M) blamed its own government. Was that the right hour?",
+    "a": "It thought so, and it was not alone. It called for all steps, military and diplomatic, to get the intruders out. Then it spoke of the lapses. It also spoke against putting off the election because of the fighting, as the president of the BJP had suggested. A democracy that stops asking in wartime, it held, asks too late. In the election this brought it no thanks.",
+    "s": [
+     "l-cpim-kargil99",
+     "l-cpim-rev99"
+    ]
+   },
+   {
+    "q": "The Left called the ministers thieves of coffins. The courts found nothing. Did it ever take that back?",
+    "a": "We have not found it. The auditors had really found strange prices. The police of the Centre brought a case against three officers and an American in 2009, but not against the minister. In 2013 a court let all of them go. In 2015 the Supreme Court cleared Fernandes and Vajpayee. The word about the coffins had long since passed into the language of politics.",
+    "s": [
+     "l-cpim-coffin",
+     "w-coffin"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The government says that nobody could have known. What about the letters from Kargil?",
+    "a": "A brigadier in Kargil had warned his superiors from August 1998 on, wrote Outlook. He was later removed from his post. The magazine says that reports of the secret services also spoke of camps across the line. The Kargil committee read all this. It did not find a clear warning of such a large attack in it, but many pieces that nobody had put together. That is a gentler word for the same thing.",
+    "s": [
+     "k-outl-neverwar99",
+     "p-kargilreview"
+    ]
+   },
+   {
+    "q": "Was the order not to cross the line paid for with the lives of soldiers?",
+    "a": "It made the task harder. The enemy could not be cut off from behind, and the men had to go straight up, under fire. The government feared that a small war between two nuclear powers could become a great one, and it wanted the world on its side. The Kargil committee later found this right. In Organiser one can still read that Pakistan took it for weakness.",
+    "s": [
+     "w-kargilwar",
+     "p-kargilreview",
+     "r-org-kargil19"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Moin Hussain, seller in Lahore, February 1999",
+   "t": "“There is hardly any difference between us.”",
+   "s": [
+    "n-tri-1999-02-27"
+   ]
+  },
+  {
+   "who": "Sonia Gandhi, Congress, September 1999",
+   "t": "She accused the government of asking for votes in the name of the dead of Kargil, and said that it had known of the intruders since September 1998.",
+   "s": [
+    "n-tri-1999-09-07"
+   ]
+  },
+  {
+   "who": "Tariq Altaf, foreign ministry of Pakistan, June 1999",
+   "t": "He said that the war had been started by “Indian repression in Kashmir”. Pakistan claimed for a long time that the men on the peaks were not its soldiers.",
+   "s": [
+    "n-csm-1999-06-03",
+    "w-kargilwar"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Nawaz Sharif know?",
+   "t": "He says that his army chief Musharraf kept the plan from him. Musharraf says that he was told.",
+   "s": [
+    "w-kargilwar"
+   ]
+  },
+  {
+   "q": "How many Pakistanis died?",
+   "t": "Musharraf named 357, an official list 453. Sharif himself later spoke of more than four thousand.",
+   "s": [
+    "w-kargilwar"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "pervez-musharraf",
+  "george-fernandes",
+  "l-k-advani",
+  "sonia-gandhi"
+ ]
+}

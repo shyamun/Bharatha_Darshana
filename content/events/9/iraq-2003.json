@@ -1,0 +1,426 @@
+{
+ "id": "iraq-2003",
+ "chapter": 9,
+ "n": 15,
+ "when": "March to July 2003",
+ "start": "2003-03-12",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Seventeen thousand soldiers",
+ "oneLine": "America marches into Iraq and asks India for a whole division. Delhi hesitates for weeks.",
+ "story": [
+  {
+   "h": "Before the storm",
+   "d": "12 March 2003",
+   "p": [
+    {
+     "t": "America wants to bring down Saddam Hussein, with or without the United Nations. “We are against war. It should not take place”, says {atal-bihari-vajpayee|Atal Bihari Vajpayee} in the Lok Sabha. In the Gulf more than three and a half million Indians earn their living. He calls his line a middle path. The communists call it silent consent.",
+     "s": [
+      "p-ls-2003-03-12",
+      "l-cpim-mar03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A quarrel about one word",
+   "d": "April 2003",
+   "p": [
+    {
+     "t": "On 20 March the war begins. In Parliament all parties are against it, but for two days they fight about a word. The government will “deplore” the war. The communists and the Congress want to “condemn” it. In the end the text is read in Hindi, and there the word is “ninda”. It can mean both, and everybody can live with it.",
+     "s": [
+      "p-ls-2003-04-07",
+      "n-dawn-2003-04-09",
+      "n-tri-2003-04-10",
+      "w-iraqwar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A wish from Washington",
+   "d": "June 2003",
+   "p": [
+    {
+     "t": "Baghdad has fallen. Now America needs soldiers who keep order. It asks India for 17,000 men for the north of Iraq. India’s generals begin to plan. The deputy prime minister, {l-k-advani|L. K. Advani}, hears the wish at the White House. Some experts say: this is how one becomes a great power.",
+     "s": [
+      "k-dawn-fix03",
+      "k-voa-iraq03",
+      "k-arab-dirtywar",
+      "k-wire-iraq23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No",
+   "d": "14 July 2003",
+   "p": [
+    {
+     "t": "The committee for security sits for two hours. Then the foreign minister, Yashwant Sinha, steps before the press. Without a clear mandate of the United Nations no Indian soldier will go. America is disappointed and says so politely.",
+     "s": [
+      "k-voa-iraq03",
+      "k-dawn-nonstarter"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Weapons of mass destruction, the reason for the war, are never found. The occupation costs thousands of foreign soldiers their lives, and far more Iraqis. In India nearly all are glad about the no. Even so, America and India come closer in the following years.",
+     "s": [
+      "w-iraqwar",
+      "k-dawn-nonstarter"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dawn-2003-04-09"
+   ],
+   "h": "India slams US-UK invasion of Iraq",
+   "t": [
+    "“This house also demands the war in Iraq end immediately and the coalition forces should withdraw,”"
+   ],
+   "note": {
+    "t": "Speaker Manohar Joshi read the resolution. The words are from the report of a French agency.",
+    "s": [
+     "n-dawn-2003-04-09"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2003-07-16"
+   ],
+   "h": "Saying ‘No’ is right",
+   "t": [
+    "“There was no logic in Indian troops serving the cause of the occupying powers”"
+   ],
+   "note": {
+    "t": "This is the opinion of the editors of The Tribune, two days after the decision.",
+    "s": [
+     "n-tri-2003-07-16"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "12 March 2003",
+    "t": "The Prime Minister speaks against a war.",
+    "s": [
+     "p-ls-2003-03-12"
+    ]
+   },
+   {
+    "d": "20 March 2003",
+    "t": "The war begins.",
+    "s": [
+     "w-iraqwar"
+    ]
+   },
+   {
+    "d": "8 April 2003",
+    "t": "The Lok Sabha passes the resolution.",
+    "s": [
+     "p-ls-2003-04-08"
+    ]
+   },
+   {
+    "d": "14 July 2003",
+    "t": "India declines to send troops.",
+    "s": [
+     "k-voa-iraq03"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Soldiers America asked for",
+    "v": "About 17,000",
+    "note": "For the north of Iraq",
+    "s": [
+     "k-voa-iraq03"
+    ]
+   },
+   {
+    "k": "Indians at work in the Gulf",
+    "v": "3.5 million",
+    "note": "In 2003, by the count of the government",
+    "s": [
+     "p-ls-2003-03-12"
+    ]
+   },
+   {
+    "k": "Indian soldiers in missions of the United Nations",
+    "v": "About 60,000",
+    "note": "In 36 missions from 1947 to 2003",
+    "s": [
+     "k-dawn-nonstarter"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Not for a foreign war",
+  "right": "First ask what helps India"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee, April 2003, and the CPI(M), March and June 2003.",
+  "right": "Atal Bihari Vajpayee, March 2003, Vijay Kumar Malhotra, April 2003, L. K. Advani and Yashwant Sinha, July 2003, all of the BJP."
+ },
+ "agree": [
+  {
+   "t": "The war against Iraq was wrong without the United Nations.",
+   "s": [
+    "p-ls-2003-04-08",
+    "n-dawn-2003-04-09"
+   ]
+  },
+  {
+   "t": "Indian soldiers go abroad only for the United Nations or for India itself.",
+   "s": [
+    "k-voa-iraq03",
+    "k-dawn-nonstarter"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the government speak out clearly enough before the war?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "2003"
+     }
+    ],
+    "t": "No, said the CPI(M). “The BJP-led government has refused to take a firm and categorical position in opposition to the US war efforts”, its central committee wrote in early March. The “middle path” of the Prime Minister was for the party only a finer word for silent consent. India had once led the countries that belonged to no bloc. Now it looked at Washington first and spoke afterwards, and even at the meeting of these countries it stayed vague.",
+    "s": [
+     "l-cpim-mar03"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2003"
+     }
+    ],
+    "t": "It did what a government has to do, said Vajpayee. He warned that the United Nations would be “deeply scarred” if one power acted alone. “It is wrong if some outside power changes the regime of any country arbitrarily with force”, he told the house. But he also thought of three and a half million Indians in the Gulf, and of what comes after a war. He named the talks in New York as the right place, and no soldiers of anybody.",
+    "s": [
+     "p-ls-2003-03-12"
+    ]
+   }
+  },
+  {
+   "q": "“Condemn” or “deplore”: did the word matter?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "2003"
+     }
+    ],
+    "t": "Very much, said the Left. Bombs were falling on Baghdad, and the government looked into the dictionary. “They could only go up to the word ‘deplore’”, mocked Somnath Chatterjee. “We oppose this, we condemn this and we demand withdrawal of American forces.” For him it was about oil. That the house in the end called for an end of the war and for the withdrawal of the troops, the Left saw as the fruit of its own pressure.",
+    "s": [
+     "p-ls-2003-04-07",
+     "p-ls-2003-04-08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vijay Kumar Malhotra, BJP",
+      "w": "2003"
+     },
+     {
+      "n": "Resolution of the BJP",
+      "w": "2003"
+     }
+    ],
+    "t": "One can be against a war and still weigh one’s words, said the government. Its own people were angry too. In the Lok Sabha Vijay Kumar Malhotra condemned the attack in Hindi, in harder words, as he said, than those before him. The BJP had “deplored” the war in a resolution a few days earlier, after its ally George Fernandes had pressed for it. The foreign minister added that Pakistan would have been the “fitter case” for such a strike.",
+    "s": [
+     "p-ls-2003-04-07",
+     "k-bs-bjpiraq03",
+     "n-tri-2003-04-10"
+    ]
+   }
+  },
+  {
+   "q": "Should India have sent its soldiers?",
+   "left": {
+    "by": [
+     {
+      "n": "Report of the CPI(M)",
+      "w": "2003"
+     }
+    ],
+    "t": "Never, said the Left. “Our soldiers cannot be made to act as paid mercenaries of the US”, the CPI(M) wrote in June. Parliament had asked for the withdrawal of the foreign troops. How could India then send some of its own to help them? The party believed that a division stood ready. A campaign under the name “No Indian Troops for Iraq” found friends among students, teachers and doctors. The Congress too said no, as long as the United Nations did not lead.",
+    "s": [
+     "l-cpim-june03",
+     "k-dawn-fix03",
+     "k-dawn-nonstarter"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2003"
+     },
+     {
+      "n": "Yashwant Sinha, BJP",
+      "w": "2003"
+     }
+    ],
+    "t": "Here the Right was of two minds. Advani had been in Washington and thought that India’s interest should decide, and not the noise of the opposition. In his party some dreamed of a new friendship with America. Others, in the RSS too, wanted nothing to do with it. In the end Yashwant Sinha read out the decision. He named “our long-term national interest, our concern for the people of Iraq”, and the troops stayed at home.",
+    "s": [
+     "k-dawn-fix03",
+     "k-betterindia-iraq",
+     "k-dawn-nonstarter",
+     "k-voa-iraq03"
+    ]
+   }
+  },
+  {
+   "q": "Who may take the credit for the no?",
+   "left": {
+    "by": [
+     {
+      "n": "Report of the CPI(M)",
+      "w": "2003"
+     }
+    ],
+    "t": "The people in the streets, says the Left. The government had played a “double-faced” game all through the war, wrote the CPI(M). It would have given in, the party was sure, had there not been so much protest. An editor told a story that fits this. Vajpayee called two leaders of the communists and asked how their protests were going. Very well, they said. “But I can’t hear anything”, answered the Prime Minister. They understood.",
+    "s": [
+     "l-cpim-june03",
+     "k-betterindia-iraq"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2003"
+     }
+    ],
+    "t": "Vajpayee, say his admirers, and they tell the same story. Ministers, generals and large papers pushed him to say yes. The President of America called him on the telephone. He argued with nobody. He asked questions: who commands, how long, for what purpose? He let the weeks go by and the resistance grow, until nobody could ask him any more. That is how one says no to a great power without making an enemy of it.",
+    "s": [
+     "k-betterindia-iraq",
+     "k-wire-iraq23",
+     "k-dawn-nonstarter"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "April 2003",
+    "text": "We oppose this, we condemn this and we demand withdrawal of American forces.",
+    "s": [
+     "p-ls-2003-04-07"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, in the Lok Sabha",
+    "when": "12 March 2003",
+    "text": "We are against war. It should not take place.",
+    "s": [
+     "p-ls-2003-03-12"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In June 2004 the Left carried a new government. Did that one keep a clear line on Iraq?",
+    "a": "Not at once. Its new foreign minister, Natwar Singh, said in Washington that India would look at the wish “very carefully” now that the United Nations had spoken. The Left protested at once. In July {manmohan-singh|Manmohan Singh} told Parliament that there were no plans to send troops. The Left had stopped the idea. But it had also learned that its friends in power could be tempted by the same wish as its opponents a year before.",
+    "s": [
+     "k-dawn-karat04",
+     "k-bs-iraq04"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the war was so wrong, why did it take the government four months to say a simple no?",
+    "a": "Because it wanted something from America: trade in high technology, and pressure on Pakistan. So it neither condemned the war at first nor refused the troops. It spoke of “grey areas” and sent people to ask questions. Its critics call that weakness, its friends call it wisdom. Both have to admit one thing: had Iraq been quiet that summer, 17,000 Indians might well have gone there.",
+    "s": [
+     "k-dawn-fix03",
+     "k-arab-dirtywar",
+     "k-voa-iraq03"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Sonia Gandhi, Congress, July 2003",
+   "t": "Her party was “totally opposed to the deployment of Indian troops under any arrangement other than a UN command”.",
+   "s": [
+    "k-dawn-nonstarter"
+   ]
+  },
+  {
+   "who": "An official in the ministry of defence, July 2003",
+   "t": "“We will not fight someone else’s dirty war.”",
+   "s": [
+    "k-arab-dirtywar"
+   ]
+  },
+  {
+   "who": "Richard Boucher, for the government of America",
+   "t": "“We would have hoped that India would have made a different choice.”",
+   "s": [
+    "k-dawn-nonstarter"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How close was India to sending troops?",
+   "t": "The CPI(M) and some reporters say that a division was ready to go. The government says that it only examined the request. Its papers on this are not open.",
+   "s": [
+    "l-cpim-june03",
+    "k-wire-iraq23",
+    "k-arab-dirtywar"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "l-k-advani",
+  "somnath-chatterjee",
+  "sonia-gandhi"
+ ]
+}

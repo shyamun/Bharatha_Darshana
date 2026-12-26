@@ -1,0 +1,479 @@
+{
+ "id": "hijack-1999",
+ "chapter": 9,
+ "n": 4,
+ "when": "24 to 31 December 1999",
+ "start": "1999-12-24",
+ "place": "Amritsar and Kandahar",
+ "touches": [
+  "delhi",
+  "punjab",
+  "jammu-and-kashmir"
+ ],
+ "pins": [
+  {
+   "n": "Kathmandu",
+   "lon": 85.36,
+   "lat": 27.7
+  },
+  {
+   "n": "Amritsar",
+   "lon": 74.8,
+   "lat": 31.71
+  },
+  {
+   "n": "Kandahar",
+   "lon": 65.85,
+   "lat": 31.51
+  }
+ ],
+ "title": "A week in Kandahar",
+ "oneLine": "Five men take over an Indian plane on its way from Kathmandu to Delhi. After eight days the government lets three prisoners go to get the passengers back.",
+ "care": "This page speaks of a murder and of people held in fear of death.",
+ "story": [
+  {
+   "h": "Christmas Eve",
+   "d": "24 December 1999",
+   "p": [
+    {
+     "t": "Flight IC-814 has left Kathmandu for Delhi with 190 people on board. Over India five masked men get up from their seats. They want to go to Lahore, but Pakistan does not let the plane land. The fuel is running out, and so it comes down in Amritsar. There it stands for about an hour. The hijackers stab two passengers. One of them, Rupin Katyal, 25 years old and just married, dies.",
+     "s": [
+      "w-ic814",
+      "n-tri-1999-12-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The plane that got away",
+   "d": "24 and 25 December 1999",
+   "p": [
+    {
+     "t": "In Amritsar the fuel truck does not come, and nobody stops the plane. It takes off without permission. When the special police arrive, it is gone. It lands in Lahore, then in Dubai, where 27 people may leave. On Christmas morning it reaches Kandahar in Afghanistan. The country belongs to the Taliban, whom India does not recognise.",
+     "s": [
+      "w-ic814",
+      "p-mea-ic814"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Waiting",
+   "d": "25 to 30 December 1999",
+   "p": [
+    {
+     "t": "The hijackers ask for the release of 36 prisoners and for 200 million dollars. In Delhi relatives of the passengers shout in front of the Prime Minister’s house. Officials bargain in Kandahar for days, among them Ajit Doval. In the end three names are left: Masood Azhar, Omar Sheikh and Mushtaq Zargar. {farooq-abdullah|Farooq Abdullah}, chief minister of Jammu and Kashmir, where some of them sit in jail, is against it. He gives in.",
+     "s": [
+      "p-mea-ic814",
+      "k-tri-ic814-24",
+      "w-ic814"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The exchange",
+   "d": "31 December 1999",
+   "p": [
+    {
+     "t": "On the last day of the year foreign minister {jaswant-singh|Jaswant Singh} flies to Kandahar, and the three prisoners sit in the same plane. “Why have you come so late?”, a young mother asks him on the way back. The passengers are home for the new year, and the hijackers disappear.",
+     "s": [
+      "w-ic814",
+      "k-dh-mishra09",
+      "r-jaswant-call06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the three did next",
+   "d": "2000 to 2008",
+   "p": [
+    {
+     "t": "In 2000 Azhar founds an armed group in Pakistan. India holds it responsible for {#9-parliament-2001|the attack on Parliament}. Omar Sheikh is convicted in Pakistan in 2002 because of the kidnapping and murder of the American reporter Daniel Pearl. In 2020 a higher court there overturns the part about the murder. In 2008 a court in India sentences three helpers of the hijackers to life in prison. Two of them get off more lightly later. The five men themselves never stand before a court in India.",
+     "s": [
+      "w-ic814",
+      "w-omarsheikh"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tri-1999-12-26"
+   ],
+   "h": "Hijacking casts shadow on PM’s birthday",
+   "t": [
+    "[The first aim is the] earliest termination of the hijacking and earliest return of the passengers and the crew"
+   ],
+   "note": {
+    "t": "These are words of the foreign minister, Jaswant Singh. The Prime Minister turned 75 on Christmas Day.",
+    "s": [
+     "n-tri-1999-12-26"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-tri-1999-12-27"
+   ],
+   "h": "Rupin Katyal cremated",
+   "t": [
+    "“For how long will you let people be killed like this ?”"
+   ],
+   "note": {
+    "t": "The father of the murdered man asked a minister this at the cremation in Gurgaon.",
+    "s": [
+     "n-tri-1999-12-27"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 December 1999",
+    "t": "The plane is hijacked. It stands in Amritsar for about an hour.",
+    "s": [
+     "w-ic814"
+    ]
+   },
+   {
+    "d": "25 December 1999",
+    "t": "It reaches Kandahar.",
+    "s": [
+     "w-ic814"
+    ]
+   },
+   {
+    "d": "27 December 1999",
+    "t": "The government calls all parties together.",
+    "s": [
+     "l-cpim-ic814"
+    ]
+   },
+   {
+    "d": "31 December 1999",
+    "t": "Three prisoners are exchanged for the passengers.",
+    "s": [
+     "w-ic814",
+     "p-mea-ic814"
+    ]
+   },
+   {
+    "d": "10 May 2000",
+    "t": "The Lok Sabha debates the hijacking.",
+    "s": [
+     "p-ls-2000-05-10"
+    ]
+   },
+   {
+    "d": "5 February 2008",
+    "t": "A court convicts three helpers.",
+    "s": [
+     "w-ic814"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "People on board",
+    "v": "190",
+    "note": "Among them the five hijackers and eleven crew",
+    "s": [
+     "w-ic814"
+    ]
+   },
+   {
+    "k": "Prisoners demanded",
+    "v": "36",
+    "note": "In the end three were freed",
+    "s": [
+     "p-mea-ic814",
+     "w-ic814"
+    ]
+   },
+   {
+    "k": "Days in captivity",
+    "v": "8",
+    "note": "24 to 31 December 1999",
+    "s": [
+     "w-ic814"
+    ]
+   },
+   {
+    "k": "Passengers murdered",
+    "v": "1",
+    "note": "A second one survived his wounds",
+    "s": [
+     "w-ic814"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The country’s interest was forgotten",
+  "right": "The least bad way out"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), January 2000. We have not yet found words of single leaders of the Left from the debate of May 2000.",
+  "right": "Jaswant Singh in both houses, 2000, the national executive of the BJP, December 1999, L. K. Advani, 2008, and Kharabela Swain of the BJP in the Lok Sabha, 10 May 2000."
+ },
+ "agree": [
+  {
+   "t": "The return of the passengers was a relief.",
+   "s": [
+    "l-cpim-ic814",
+    "p-mea-ic814"
+   ]
+  },
+  {
+   "t": "The hijackers were helped from Pakistan.",
+   "s": [
+    "l-cpim-ic814",
+    "n-tri-1999-12-28"
+   ]
+  },
+  {
+   "t": "The plane should not have got away from Amritsar.",
+   "s": [
+    "l-cpim-ic814",
+    "p-mea-ic814"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should the three have been let go?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "It was a heavy mistake, said the CPI(M). All parties had agreed with the government on 27 December: the lives of the passengers count, and so do “the overall interests of the nation”. Then “the second aspect has been ignored”. Three leaders of armed groups were free again, and in Jammu and Kashmir the soldiers would feel it. The Polit Bureau did not say what it would have done with 160 people in a plane in Kandahar. That question remains open in its text.",
+    "s": [
+     "l-cpim-ic814"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jaswant-singh",
+      "w": "2000"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "2008"
+     }
+    ],
+    "t": "There was no good way, said the Right. Jaswant Singh called it in Parliament “the best possible solution in a basket of worse alternatives”. From 36 prisoners the number had come down to three, and nothing was paid. L. K. Advani said in 2008 that he had not been happy with the decision. But one had to see “the lives of 160 passengers being at stake”. It had been taken by the ministers together, he added.",
+    "s": [
+     "p-mea-ic814",
+     "k-dawn-advani08"
+    ]
+   }
+  },
+  {
+   "q": "Why did the plane get away from Amritsar?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "Out of plain bungling, said the Left. “The inexcusable bungling in letting the plane take off from Amritsar airport cannot be explained away”, wrote the Polit Bureau. The guards at Kathmandu had been careless too, though everybody knew that the secret service of Pakistan was at work there. It accused the government of telling a different story every day. It wanted an independent inquiry of high rank, so that somebody would answer for it.",
+    "s": [
+     "l-cpim-ic814"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jaswant-singh",
+      "w": "2000"
+     },
+     {
+      "p": "jaswant-singh",
+      "w": "2006"
+     }
+    ],
+    "t": "Because nobody knew enough, the foreign minister told Parliament. At first it was not even known “that the aircraft will land at Amritsar”. There was “no way of definitively establishing relevant facts” in those minutes. In his book of 2006 Jaswant Singh sounds different. When he heard where the plane was, he shouted at the officials that it must not leave again: “Get your bloody fingers out now.” It left all the same.",
+    "s": [
+     "p-mea-ic814",
+     "r-jaswant-call06"
+    ]
+   }
+  },
+  {
+   "q": "Should a minister have travelled with the prisoners?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "The Left looked at the whole picture. India had bargained in a country whose rulers it did not even recognise. The government praised the Taliban for their help, and the CPI(M) contradicted: their part had “not been portrayed correctly”, it said. It also doubted that the great powers had been brought to India’s side, as the government claimed. A state that sends its foreign minister to such rulers pays a price, even if no money changes hands.",
+    "s": [
+     "l-cpim-ic814",
+     "w-ic814"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "jaswant-singh",
+      "w": "2006"
+     },
+     {
+      "n": "Brajesh Mishra, adviser of Vajpayee",
+      "w": "2009"
+     }
+    ],
+    "t": "He went so that nothing would fail at the last moment, said the Right. His own officials had asked for somebody who could decide on the spot, writes Jaswant Singh. He had offered it himself, reported Brajesh Mishra, the adviser of the Prime Minister. Advani said in 2008 that he had learned of the journey only shortly before. Mishra contradicted him: he had known of it, and all had agreed. On this one point the Right has not found one common story.",
+    "s": [
+     "k-dh-mishra09",
+     "k-dawn-advani08",
+     "r-jaswant-call06"
+    ]
+   }
+  },
+  {
+   "q": "Who bears the guilt?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "Armed groups in Pakistan, said the Left without hesitation. They wanted to feed the violence in Kashmir, and the hijacking came from the same hand as the intruders of Kargil. In this it agreed with the government. But a government is also there to be on its guard. The CPI(M) feared that the released men would mean “an intensification of the separatist violence in Jammu & Kashmir”. In this it was right.",
+    "s": [
+     "l-cpim-ic814",
+     "w-ic814"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "National executive of the BJP",
+      "w": "1999"
+     },
+     {
+      "n": "Kharabela Swain, BJP",
+      "w": "2000"
+     }
+    ],
+    "t": "Pakistan, said the Right. The BJP condemned “the heinous act of taking innocent passengers as hostages” while the plane still stood in Kandahar. Pakistan had let the plane land and leave in Lahore, Jaswant Singh told Parliament, and it had duties under treaties that it did not fulfil. India’s government had “done the best under a very trying situation”, said Kharabela Swain in the debate of May 2000.",
+    "s": [
+     "n-tri-1999-12-28",
+     "p-mea-ic814",
+     "p-ls-2000-05-10"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau of the CPI(M)",
+    "role": "After the end of the hijacking",
+    "when": "January 2000",
+    "text": "The inexcusable bungling in letting the plane take off from Amritsar airport cannot be explained away.",
+    "s": [
+     "l-cpim-ic814"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "jaswant-singh",
+    "who": "Jaswant Singh",
+    "role": "Foreign minister, in both houses of Parliament",
+    "when": "2000",
+    "text": "The best possible solution in a basket of worse alternatives.",
+    "s": [
+     "p-mea-ic814"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left blamed the government for giving in. Did it say so while the passengers were still in the plane?",
+    "a": "At the meeting of all parties on 27 December it asked that both be weighed, the lives and the interest of the country. That is how it tells it itself. Its sharp words came when everybody was home. In front of the Prime Minister’s house relatives had shouted for days that the prisoners should be let go. No large party told them in public that the answer had to be no.",
+    "s": [
+     "l-cpim-ic814",
+     "k-tri-ic814-24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP had always blamed others for weakness towards terror. Is this not the weakest hour of all?",
+    "a": "Many of its own followers felt it so. In 1989 the daughter of a minister had been exchanged for five prisoners, and the BJP never forgot it. Ten years later its own government did the same on a larger scale. Its answer is that no one would have forgiven it the death of 160 people. But the names of the three men came back, one after the other, in later crimes.",
+    "s": [
+     "w-ic814",
+     "k-dawn-advani08",
+     "w-rubaiya"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Farooq Abdullah, chief minister of Jammu and Kashmir",
+   "t": "He warned that the release would have long consequences, and then agreed.",
+   "s": [
+    "w-ic814"
+   ]
+  },
+  {
+   "who": "Vilas Muttemwar, Congress, 10 May 2000",
+   "t": "“Reality is that in those days there was no Government worth the name.”",
+   "s": [
+    "p-ls-2000-05-10"
+   ]
+  },
+  {
+   "who": "Surajmal Hooda, leader of a group of former soldiers, 1 January 2000",
+   "t": "He called the agreement a sign of weakness.",
+   "s": [
+    "n-tri-2000-01-02"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who agreed to the journey of the foreign minister?",
+   "t": "Advani says that he heard of it late. Others who sat in the same room say that he knew.",
+   "s": [
+    "k-dawn-advani08",
+    "k-dh-mishra09"
+   ]
+  },
+  {
+   "q": "Did the hijackers get money?",
+   "t": "The government says no, and Advani was “absolutely sure”. The price of 200 million dollars was dropped in the talks.",
+   "s": [
+    "k-dawn-advani08",
+    "p-mea-ic814"
+   ]
+  }
+ ],
+ "people": [
+  "jaswant-singh",
+  "atal-bihari-vajpayee",
+  "l-k-advani",
+  "farooq-abdullah"
+ ]
+}

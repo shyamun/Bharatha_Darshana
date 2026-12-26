@@ -1,0 +1,521 @@
+{
+ "id": "one-vote-1999",
+ "chapter": 9,
+ "n": 2,
+ "when": "17 April 1999 and the summer after",
+ "start": "1999-04-17",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "tamil-nadu",
+  "odisha",
+  "jammu-and-kashmir",
+  "karnataka",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Bellary",
+   "lon": 76.93,
+   "lat": 15.14
+  }
+ ],
+ "title": "269 to 270",
+ "oneLine": "A partner walks out, the house votes, and the government falls by a single vote. Nobody else finds a majority, and India has to vote for the third time in four years.",
+ "story": [
+  {
+   "h": "A partner who wants more",
+   "d": "March 1998 to April 1999",
+   "p": [
+    {
+     "t": "{atal-bihari-vajpayee|Atal Bihari Vajpayee} governs with more than a dozen parties. The most difficult partner is {jayalalithaa|Jayalalithaa} of Tamil Nadu. She demands that Delhi dismiss the government of her rival {m-karunanidhi|M. Karunanidhi} in Chennai. Vajpayee refuses. At the end of March 1999 she drinks tea with {sonia-gandhi|Sonia Gandhi}. On 14 April she takes her support away.",
+     "s": [
+      "w-ge99",
+      "r-swarajya-onevote"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One vote",
+   "d": "17 April 1999",
+   "p": [
+    {
+     "t": "The President asks Vajpayee to prove his majority. At the last moment {mayawati|Mayawati} turns against him, though the government had counted on her five members. Saifuddin Soz of Kashmir votes no, against the order of his party. Giridhar Gamang has been chief minister of Odisha for two months, but he still sits in the house, and he votes too. The count: 269 for the government, 270 against it.",
+     "s": [
+      "r-swarajya-onevote",
+      "k-dh-gamang15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“We have 272”",
+   "d": "21 to 26 April 1999",
+   "p": [
+    {
+     "t": "Sonia Gandhi goes to the President. “We have 272 and we hope to get more”, she tells the reporters. But {mulayam-singh-yadav|Mulayam Singh Yadav} will not have her, and two small parties of West Bengal refuse too. On 23 April she can show letters from 233 members. Others propose {jyoti-basu|Jyoti Basu}, and the Congress says no. On 26 April the cabinet asks for new elections, and the house is dissolved.",
+     "s": [
+      "k-mint-272",
+      "n-out-1999-04-24",
+      "k-wsws-may99",
+      "l-cpim-cc99",
+      "n-tri-1999-04-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Born in Italy",
+   "d": "May and June 1999",
+   "p": [
+    {
+     "t": "Now the Congress itself breaks. {sharad-pawar|Sharad Pawar}, P. A. Sangma and Tariq Anwar question whether a woman born in Italy should lead it. On 20 May they are thrown out, and on 10 June they found a party of their own.",
+     "s": [
+      "w-ncp",
+      "k-mint-272"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bellary and the rest",
+   "d": "September and October 1999",
+   "p": [
+    {
+     "t": "After {#9-kargil-1999|the war of Kargil} India votes from 5 September to 3 October. Sonia Gandhi stands in Amethi and in Bellary in Karnataka. There {sushma-swaraj|Sushma Swaraj} runs against her, learns Kannada, and loses by 56,100 votes. The BJP wins 182 seats, as many as the year before. But with its partners it now has a firm majority. The Congress falls to 114. On 13 October Vajpayee is sworn in again, and this time he stays until 2004.",
+     "s": [
+      "w-ge99",
+      "k-scroll-bellary",
+      "r-swarajya-onevote",
+      "n-tri-1999-10-14",
+      "n-tri-1999-09-07",
+      "w-vajp2"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-1999-04-20"
+   ],
+   "h": "House adjourned",
+   "t": [
+    "[The government was] defeated by one vote on the floor of the House on April 17."
+   ],
+   "note": {
+    "t": "The house met again on 19 April, for five minutes.",
+    "s": [
+     "n-tri-1999-04-20"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-1999-04-27"
+   ],
+   "h": "Cong, CPM blamed for poll",
+   "t": [
+    "“This is the second time in three years that the Congress has forced mid-term elections.”"
+   ],
+   "note": {
+    "t": "These are the words of M. Venkaiah Naidu, who spoke for the BJP.",
+    "s": [
+     "n-tri-1999-04-27"
+    ]
+   }
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-tri-1999-08-19"
+   ],
+   "h": "Sonia vs Sushma in Bellary",
+   "t": [
+    "“Choice for Bellary: An experienced Indian parliamentarian versus a person of foreign origin!”"
+   ],
+   "note": {
+    "t": "The paper quotes a leaflet that the BJP gave to reporters.",
+    "s": [
+     "n-tri-1999-08-19"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "14 April 1999",
+    "t": "Jayalalithaa withdraws the support of her party.",
+    "s": [
+     "r-swarajya-onevote"
+    ]
+   },
+   {
+    "d": "17 April 1999",
+    "t": "The government loses by one vote.",
+    "s": [
+     "r-swarajya-onevote",
+     "l-cpim-cc99"
+    ]
+   },
+   {
+    "d": "26 April 1999",
+    "t": "The cabinet asks for new elections.",
+    "s": [
+     "n-tri-1999-04-27"
+    ]
+   },
+   {
+    "d": "20 May 1999",
+    "t": "The Congress expels Pawar, Sangma and Anwar.",
+    "s": [
+     "w-ncp"
+    ]
+   },
+   {
+    "d": "5 September to 3 October 1999",
+    "t": "India votes in five rounds.",
+    "s": [
+     "w-ge99"
+    ]
+   },
+   {
+    "d": "13 October 1999",
+    "t": "Vajpayee is sworn in for the third time.",
+    "s": [
+     "n-tri-1999-10-14",
+     "w-vajp2"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "For and against",
+    "v": "269 to 270",
+    "note": "In the Lok Sabha on 17 April 1999",
+    "s": [
+     "r-swarajya-onevote",
+     "k-dh-gamang15"
+    ]
+   },
+   {
+    "k": "Letters that Sonia Gandhi could show",
+    "v": "233",
+    "note": "She needed 272",
+    "s": [
+     "n-out-1999-04-24",
+     "k-mint-272"
+    ]
+   },
+   {
+    "k": "Seats of the BJP",
+    "v": "182",
+    "note": "In 1998 it had won the same number",
+    "s": [
+     "w-ge99",
+     "w-ge98"
+    ]
+   },
+   {
+    "k": "Seats of the Congress",
+    "v": "114",
+    "note": "In 1998 it was 141",
+    "s": [
+     "w-ge99",
+     "w-ge98"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A government that had to go",
+  "right": "A throw without a plan"
+ },
+ "speakers": {
+  "left": "Reports of the central committee of the CPI(M), May and November 1999, and Harkishan Singh Surjeet of the CPI(M), April 1999, as Outlook reported.",
+  "right": "Atal Bihari Vajpayee, L. K. Advani and M. Venkaiah Naidu, April to September 1999, a leaflet of the BJP, August 1999, and S. N. Singh in Organiser, 2004."
+ },
+ "agree": [
+  {
+   "t": "Nobody else had a majority after 17 April.",
+   "s": [
+    "l-cpim-cc99",
+    "p-ls-1999-04-15"
+   ]
+  },
+  {
+   "t": "The war of Kargil helped Vajpayee in the election.",
+   "s": [
+    "l-cpim-rev99",
+    "n-tri-1999-08-31"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to bring the government down?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "Yes, said the Left. It had wanted this government to go from the first day. In its report of May 1999 the CPI(M) speaks of thirteen months “marked by widespread attacks on the Christian minorities” and of a surrender to American pressure in the talks after the bombs of Pokhran. That the last push came from Jayalalithaa, who had troubles of her own in court, did not disturb it. Whoever leaves such a government does right, whatever the reason.",
+    "s": [
+     "l-cpim-cc99",
+     "w-ge99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     }
+    ],
+    "t": "No, said the Right, not without an answer to the question of what comes next. The people had given a mandate the year before. Vajpayee recalled that Lalu Prasad had promised a new government “not in five minutes but in one minute”. Did the nation not have “a right to know” who would govern then? Uncertainty was bad for the economy. “Will this game plan continue every year?” Within ten days it was clear that there was no plan.",
+    "s": [
+     "p-ls-1999-04-17",
+     "n-tri-1999-04-27"
+    ]
+   }
+  },
+  {
+   "q": "Why did no other government come?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "1999"
+     },
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1999"
+     }
+    ],
+    "t": "Because of the vanity of a few, said the CPI(M). It was ready to help a government of the Congress from outside, though it wanted “no question” of a front with it. Harkishan Singh Surjeet talked to Mulayam Singh Yadav for two hours in vain. The report blames the “rigid stance” of Yadav’s party and also the “sectarian stance” of two of its own allies in West Bengal. And the Congress itself had declared that it would support nobody but itself.",
+    "s": [
+     "l-cpim-cc99",
+     "n-out-1999-04-24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1999"
+     },
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "1999"
+     }
+    ],
+    "t": "Because these parties had nothing in common but their dislike of us, said the Right. L. K. Advani had foretold it in the debate: no other government could come out of this house. They wanted this one to go, and quick elections. M. Venkaiah Naidu counted: for the second time in three years the Congress had forced the country to vote early. In 1997 it had let a Prime Minister fall in the same way.",
+    "s": [
+     "p-ls-1999-04-15",
+     "n-tri-1999-04-27"
+    ]
+   }
+  },
+  {
+   "q": "May somebody born abroad become Prime Minister?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "That is not the question, said the Left by its deeds. In April 1999 it was ready to support a government of the Congress, and everybody knew who would lead it. She was a citizen, and the constitution asks for no more. In its review of November the CPI(M) lists the “campaign against Sonia Gandhi’s foreign origin” among the means by which the BJP had won. It admits that some people of the middle class had been impressed by it.",
+    "s": [
+     "l-cpim-cc99",
+     "l-cpim-rev99",
+     "k-wsws-may99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1999"
+     },
+     {
+      "n": "S. N. Singh, Organiser",
+      "w": "2004"
+     }
+    ],
+    "t": "No, said the BJP and its partners in 1999. “An experienced Indian parliamentarian versus a person of foreign origin”: so its leaflet put the choice in Bellary. The highest offices should be open only to people born as Indians, promised the common manifesto, and Advani praised it. For a change of the constitution the alliance never had the numbers in the upper house. So the question was left to the voters, wrote a professor in Organiser in 2004.",
+    "s": [
+     "n-tri-1999-08-19",
+     "n-tri-1999-08-31",
+     "r-org-origin04"
+    ]
+   }
+  },
+  {
+   "q": "Why did Vajpayee win in the autumn?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "1999"
+     }
+    ],
+    "t": "Because of a war and a wide net, said the CPI(M). The success at Kargil “was exploited by the BJP to enhance the image of the Prime Minister”. The parties in the states whom it took along hid its real face. And the Congress wanted to rule alone and was weak. The party did not spare itself either. Some of its own words had left the impression that “we were adopting a pro-Congress line”. To be against the BJP was not enough of a programme.",
+    "s": [
+     "l-cpim-rev99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1999"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1999"
+     }
+    ],
+    "t": "Because people wanted a firm hand, said the Right. “For the first time in 50 years, Pakistan suffered a double defeat”, said Advani, in the mountains and before the world. Usually voters grow tired of those who govern, but here “there is no such thing”. And who had made them vote again? “We are having the third election in as many years because of the Congress”, said Vajpayee. He asked for five years, and he got them.",
+    "s": [
+     "n-tri-1999-08-31",
+     "n-tri-1999-09-07"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Central committee of the CPI(M)",
+    "role": "Report on the months of spring",
+    "when": "May 1999",
+    "text": "The failure to form an alternative government is a result of the rigid stance adopted by the Samajwadi party.",
+    "s": [
+     "l-cpim-cc99"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, in the Lok Sabha",
+    "when": "17 April 1999",
+    "text": "Will this game plan continue every year?",
+    "s": [
+     "p-ls-1999-04-17"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left fights the Congress in Kerala and West Bengal. How could it want to put it into power in Delhi?",
+    "a": "Because it held the BJP for the greater danger. The central committee wrote that it wanted no front with the Congress and would help it only from outside. Two of its allies found even that too much and refused. In November the party admitted that many voters had no longer seen a difference. In the election the Left lost seats, and the Congress lost more.",
+    "s": [
+     "l-cpim-cc99",
+     "l-cpim-rev99",
+     "k-wsws-may99"
+    ]
+   },
+   {
+    "q": "Jyoti Basu could have become Prime Minister in 1996. In 1999 his name came up again. What went wrong?",
+    "a": "This time his party would not have stood in the way. Mulayam Singh Yadav and Jayalalithaa proposed him. The leaders of the CPI(M) hesitated at first and then agreed, reports a Trotskyist paper which likes none of them. It was the Congress that refused: it wanted to lead or to stay out. So the Left lost the same chance twice, once by its own will and once by the will of others.",
+    "s": [
+     "k-wsws-may99",
+     "n-out-1999-04-24",
+     "w-ge99"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP complains of parties that let governments fall. Had it not done the same?",
+    "a": "It had. In November 1990 V. P. Singh fell because the BJP withdrew its support in the quarrel about Ayodhya. It had supported him from outside, just as others later supported Vajpayee. The difference, it said, lay in the cause: there a matter of faith, here a quarrel about ministers and court cases. Whoever stands outside sees a rule of those years. No government lasted longer than its most impatient partner.",
+    "s": [
+     "w-vpsingh",
+     "p-ls-1999-04-17",
+     "r-swarajya-onevote"
+    ]
+   },
+   {
+    "q": "If birth abroad is a bar, why did the BJP never write that into the constitution?",
+    "a": "It could not. For that it needed two thirds of both houses, and in the upper house it was far from it. The common manifesto of 1999 promised a law, and it did not come. In Bellary and Amethi the voters chose Sonia Gandhi. In 2004 the question came back, and she herself settled it, in a way that nobody had expected.",
+    "s": [
+     "n-tri-1999-08-31",
+     "r-org-origin04",
+     "k-scroll-bellary",
+     "w-sonia"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Sharad Pawar, P. A. Sangma and Tariq Anwar, Congress, May 1999",
+   "t": "They disputed the right of a woman born in Italy to lead the party. A few months later Pawar’s new party governed Maharashtra together with the Congress.",
+   "s": [
+    "w-ncp"
+   ]
+  },
+  {
+   "who": "S. R. Muthiah, AIADMK, 26 April 1999",
+   "t": "“We brought down the Government in the nation’s interest.”",
+   "s": [
+    "n-tri-1999-04-27"
+   ]
+  },
+  {
+   "who": "Saifuddin Soz, National Conference, April 1999",
+   "t": "His party expelled him for his vote. He said that he had no plans for a party of his own and favoured a government led by the Congress.",
+   "s": [
+    "n-tri-1999-04-20"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Whose was the one vote?",
+   "t": "With a margin of one, every vote decided. Some name Giridhar Gamang, who was already chief minister of Odisha. He himself names Saifuddin Soz. Others point to Mayawati, who changed her mind on the last morning.",
+   "s": [
+    "k-dh-gamang15",
+    "r-swarajya-onevote"
+   ]
+  },
+  {
+   "q": "Why did Mayawati turn round?",
+   "t": "The magazine Swarajya tells of a deal that was arranged from Tamil Nadu. It gives no proof.",
+   "s": [
+    "r-swarajya-onevote"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "jayalalithaa",
+  "sonia-gandhi",
+  "mayawati",
+  "mulayam-singh-yadav",
+  "sharad-pawar",
+  "jyoti-basu",
+  "harkishan-singh-surjeet",
+  "l-k-advani",
+  "sushma-swaraj",
+  "m-karunanidhi",
+  "lalu-prasad"
+ ]
+}

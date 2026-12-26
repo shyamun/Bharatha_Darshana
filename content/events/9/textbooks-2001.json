@@ -1,0 +1,426 @@
+{
+ "id": "textbooks-2001",
+ "chapter": 9,
+ "n": 10,
+ "when": "October 2001 to June 2004",
+ "start": "2001-10-25",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "What did you learn in school today?",
+ "oneLine": "Lines vanish from the history books of India’s schools, then whole books. Who may tell children where they come from?",
+ "story": [
+  {
+   "h": "A letter to the schools",
+   "d": "25 October 2001",
+   "p": [
+    {
+     "t": "The board that sets the examinations of many schools writes to them. Some passages in the history books for older children are not to be taught any more, and no examiner will ask about them. They say that people ate beef in the time of the Vedas. They tell what archaeologists did not find of Rama. They speak hard words about caste, about Jat rulers and about the death of the Sikh guru Tegh Bahadur.",
+     "s": [
+      "k-dhavan-books01",
+      "k-tri-books02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Old names, new minister",
+   "d": "Winter 2001",
+   "p": [
+    {
+     "t": "The books are thirty years old and more, and famous scholars wrote them: Romila Thapar, R. S. Sharma, Satish Chandra. Nobody has asked them. The minister for schools is {murli-manohar-joshi|Murli Manohar Joshi}, a professor of physics and a former head of the BJP. He says that whatever hurts the feelings of a religion or a caste has to go. Sikhs and Jains had complained too.",
+     "s": [
+      "k-tri-books02",
+      "k-mukherjee-books01",
+      "k-setalvad-books01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The court has to decide",
+   "d": "12 September 2002",
+   "p": [
+    {
+     "t": "Three citizens, among them {aruna-roy|Aruna Roy}, go to the Supreme Court against the whole new plan for the schools. It speaks of teaching about religions, and they fear one religion above the others. The judges reject the petition. Children may learn about religions, they say, if nobody preaches to them.",
+     "s": [
+      "p-sc-arunaroy02",
+      "n-dawn-2002-09-13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The new books",
+   "d": "October 2002 to 2003",
+   "p": [
+    {
+     "t": "The new books come late and in a hurry. One of them does not mention that {mahatma-gandhi|Gandhi} was murdered. Madagascar lies in the Arabian Sea. Historians publish a thick list of errors. Teachers in Delhi take the old books out of the cupboard again.",
+     "s": [
+      "k-tes-books02",
+      "k-tri-ihc03",
+      "w-ncertcontro"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And back again",
+   "d": "June 2004",
+   "p": [
+    {
+     "t": "The government changes. Three historians look through the new books and advise against them. In time the children get others. Each side has now taken a book out of the hands of the other.",
+     "s": [
+      "w-ncertcontro"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dawn-2002-09-13"
+   ],
+   "h": "Indian court okays Hindutva syllabus",
+   "t": [
+    "“Students should know about their own religion and religions of others,”",
+    "“What we’re advocating is education about religions and not religious education,”"
+   ],
+   "note": {
+    "t": "The first sentence is from the judges, the second from J. S. Rajput, the head of the office that makes the books.",
+    "s": [
+     "n-dawn-2002-09-13"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2002-09-14"
+   ],
+   "h": "SC order ‘exposes bluff of Leftist historians’",
+   "t": [
+    "“The Supreme Court has ruled that there was nothing objectionable about the study of religious education in schools.”"
+   ],
+   "note": {
+    "t": "This is how the RSS read the judgment. The BJP and the VHP cheered it as well.",
+    "s": [
+     "n-tri-2002-09-14"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "25 October 2001",
+    "t": "Schools are told to skip passages in the history books.",
+    "s": [
+     "k-dhavan-books01"
+    ]
+   },
+   {
+    "d": "21 December 2001",
+    "t": "The head of the CPI(M) complains to the Prime Minister.",
+    "s": [
+     "l-cpim-surjeet-dec01"
+    ]
+   },
+   {
+    "d": "12 September 2002",
+    "t": "The Supreme Court allows the new plan for the schools.",
+    "s": [
+     "p-sc-arunaroy02"
+    ]
+   },
+   {
+    "d": "October 2002",
+    "t": "Teachers in Delhi refuse to use the new books.",
+    "s": [
+     "k-tes-books02"
+    ]
+   },
+   {
+    "d": "June 2004",
+    "t": "A panel advises against the new history books.",
+    "s": [
+     "w-ncertcontro"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Pages with a list of errors",
+    "v": "More than 124",
+    "note": "Collected by the Indian History Congress in 2003",
+    "s": [
+     "l-pd-dhavan04"
+    ]
+   },
+   {
+    "k": "Distortions found in the old books",
+    "v": "41",
+    "note": "By a man from the schools of the RSS, in 2001",
+    "s": [
+     "k-mukherjee-books01"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Hands off our books",
+  "right": "At last the whole truth"
+ },
+ "speakers": {
+  "left": "The politburo of the CPI(M), 2001, Harkishan Singh Surjeet, December 2001, and Marxist historians such as Irfan Habib, 2003.",
+  "right": "Murli Manohar Joshi, 2001 to 2004, Atal Bihari Vajpayee, January 2003, Arun Shourie, 1998, and Sandhya Jain, 2003."
+ },
+ "agree": [
+  {
+   "t": "What children learn about the past must be true.",
+   "s": [
+    "p-pib-joshi02",
+    "l-cpim-books01"
+   ]
+  },
+  {
+   "t": "School may teach about all religions but must not preach any of them.",
+   "s": [
+    "p-sc-arunaroy02"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to take the lines out?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2001"
+     }
+    ],
+    "t": "No, it was censorship, said the CPI(M). The books contained “factual material about the vedic age” which every pupil should be able to know. The party found it shocking that “even a true depiction of the oppressive caste system has been censored”. Joshi was personally responsible for this, it said, and spoke of a “talibanisation” of the schools. Whoever strikes out what is unpleasant does not protect children. He leaves them with half a country.",
+    "s": [
+     "l-cpim-books01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "murli-manohar-joshi",
+      "w": "2002"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2003"
+     }
+    ],
+    "t": "Yes, said the government. Children of eleven should not have to read that their guru was a plunderer. “Only correct and balanced picture of history should be taught to children”, said Joshi, and nobody’s faith should be blackened without solid proof. Vajpayee defended the work in January 2003: “The attempt is to correct history as it is being currently taught”. Sikhs, Jats and Jains had complained for years, and nobody in Delhi had listened to them.",
+    "s": [
+     "p-pib-joshi02",
+     "k-dawn-vajpayee03",
+     "k-tri-books02"
+    ]
+   }
+  },
+  {
+   "q": "Who had really written politics into the books?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "2001"
+     },
+     {
+      "n": "Irfan Habib and other historians",
+      "w": "2003"
+     }
+    ],
+    "t": "The new masters, said the Left. The old authors were scholars whom one read all over the world. The report of the historians called the new books part of an “ugly project of saffronising the education system”. One of them put the war of the Mahabharata “somewhere around 6377 BC”. Muslims came up mainly as destroyers. Surjeet reminded the Prime Minister that his minister had insulted learned people instead of answering them.",
+    "s": [
+     "k-tri-ihc03",
+     "l-cpim-surjeet-dec01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-shourie",
+      "w": "1998"
+     },
+     {
+      "p": "murli-manohar-joshi",
+      "w": "2001"
+     }
+    ],
+    "t": "The old ones, said the Right. For thirty years a small circle of Marxists had handed out posts, money and orders for books, wrote Arun Shourie in 1998. Temples destroyed by Muslim rulers were passed over in silence, so that nobody had to feel hurt. Joshi called this “intellectual terrorism” and found it “more dangerous than cross-border terrorism”. A people, he meant, may also hear from its schoolbooks what it has given to the world.",
+    "s": [
+     "r-shourie-circ98",
+     "k-tri-books02",
+     "k-the-saffron02"
+    ]
+   }
+  },
+  {
+   "q": "What did the Supreme Court decide?",
+   "left": {
+    "by": [
+     {
+      "n": "Meeting of the opposition",
+      "w": "2002"
+     }
+    ],
+    "t": "Not that the books were good, said the critics. The judges had looked at a plan, not at each line in the books, and they had set limits: “no rituals, dogmas and superstitions” under the name of teaching about religions. The CPI invited the other parties of the opposition in October to talk about the judgment. What a court allows, they thought, can still be bad for children. The proof lay soon on the desks.",
+    "s": [
+     "p-sc-arunaroy02",
+     "n-tri-2002-10-16",
+     "k-tes-books02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2002"
+     },
+     {
+      "n": "RSS",
+      "w": "2002"
+     }
+    ],
+    "t": "That the whole accusation was empty, said the Right. For Arun Jaitley the judgment exposed what “politically committed Leftist historians had been propounding in the minds of young children”. The RSS spoke of a victory for Joshi over “wreckers”. The head of the office for schoolbooks was pleased that the talk of bias had been “proved baseless”. India is full of religions, and a child who learns nothing about them does not understand its own neighbours.",
+    "s": [
+     "n-tri-2002-09-14",
+     "n-dawn-2002-09-13"
+    ]
+   }
+  },
+  {
+   "q": "Were the new books any better?",
+   "left": {
+    "by": [
+     {
+      "n": "Irfan Habib and other historians",
+      "w": "2003"
+     }
+    ],
+    "t": "Far worse, said the historians. They counted wrong dates, bad grammar and whole gaps. The murder of Gandhi was missing in one book, and the man who killed him with it. In another the Congress was only a “safety valve” of the British. A report of the Indian History Congress filled a thick volume with such things. In 2004 a panel of three scholars advised that the books be withdrawn, and Delhi’s pupils went back to the old ones.",
+    "s": [
+     "k-tri-ihc03",
+     "k-tes-books02",
+     "w-ncertcontro"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sandhya Jain, journalist",
+      "w": "2003"
+     },
+     {
+      "p": "murli-manohar-joshi",
+      "w": "2004"
+     }
+    ],
+    "t": "Better than their name, said their defenders. There were mistakes, wrote Sandhya Jain, but most were small and could be put right in a new printing. The real anger was about something else: the books showed “the dark corners of the medieval era”. Joshi was proud even after the defeat. “Saffronisation means to go back to the holy traditions of this country”, he said. The number of printed books had grown from two to more than six crore.",
+    "s": [
+     "r-sjain-books03",
+     "r-sjain-errors03",
+     "r-org-joshi04"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "harkishan-singh-surjeet",
+    "who": "Harkishan Singh Surjeet",
+    "role": "Head of the CPI(M), to the Prime Minister",
+    "when": "21 December 2001",
+    "text": "He complained that the minister spoke of “intellectual terrorism” and had “called upon the Yuva Morcha activists to counter ‘both types of terrorism’ effectively”.",
+    "s": [
+     "l-cpim-surjeet-dec01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "murli-manohar-joshi",
+    "who": "Murli Manohar Joshi",
+    "role": "Minister for education, BJP",
+    "when": "8 January 2002",
+    "text": "There should be no bias in the teaching of history.",
+    "s": [
+     "p-pib-joshi02"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In West Bengal a government of the Left had rewritten schoolbooks too. Where was the outcry then?",
+    "a": "There was hardly one among its friends. In 1989 the state sent a circular to publishers with a list of passages about Muslim rulers that had to be changed. Arun Shourie printed it later and wrote that the message was: “no negative reference to Islamic rule”. Its defenders called that a correction of prejudice. That is exactly what Joshi said of his own work. We have found no word of the CPI(M) that regrets the circular.",
+    "s": [
+     "r-shourie-circ98"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "A minister who protects feelings: is a fact false because it hurts?",
+    "a": "No. The old book itself had said that the execution of the guru was “unjustified from any point of view”, wrote a reviewer in The Tribune, but that sentence was not mentioned by those who were outraged. Whether cattle were eaten in the time of the Vedas is a question for people who can read the old texts. Joshi wanted to ask heads of religions instead. A guru can say what is holy. He cannot say what was.",
+    "s": [
+     "k-tri-books02",
+     "k-setalvad-books01"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jyoti Bose, head of a school in Delhi, October 2002",
+   "t": "“There are telling omissions and imbalances. The books deprive students of a wider perspective of history.”",
+   "s": [
+    "k-tes-books02"
+   ]
+  },
+  {
+   "who": "The Supreme Court, September 2002",
+   "t": "“There is no prohibition for having study of religious philosophy and culture.”",
+   "s": [
+    "p-sc-arunaroy02"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the history in the new books false?",
+   "t": "Historians of the Left listed errors on more than a hundred pages. Defenders admitted some of them and disputed others. Which picture of the past is the fair one, scholars still argue about.",
+   "s": [
+    "k-tri-ihc03",
+    "r-sjain-errors03"
+   ]
+  }
+ ],
+ "people": [
+  "murli-manohar-joshi",
+  "harkishan-singh-surjeet",
+  "arun-shourie",
+  "arun-jaitley",
+  "atal-bihari-vajpayee",
+  "aruna-roy"
+ ]
+}

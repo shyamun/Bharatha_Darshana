@@ -1,0 +1,457 @@
+{
+ "id": "shining-2004",
+ "chapter": 9,
+ "n": 16,
+ "when": "February to 22 May 2004",
+ "start": "2004-02-06",
+ "place": "New Delhi and the whole country",
+ "touches": [
+  "delhi",
+  "andhra-pradesh",
+  "gujarat",
+  "tamil-nadu",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Shining, says the poster",
+ "oneLine": "The government feels so sure of its victory that it calls the election half a year early. Then the voters open the ballot boxes.",
+ "story": [
+  {
+   "h": "A good feeling",
+   "d": "Winter 2003 to 2004",
+   "p": [
+    {
+     "t": "The rain was good, the economy grows fast, and in December the BJP has won three large states. On television smiling farmers and engineers say that India is shining. The state itself pays for the advertisement. Against his own feeling, as his helper later tells, {atal-bihari-vajpayee|Vajpayee} agrees to vote in spring and not in autumn.",
+     "s": [
+      "w-indiashining",
+      "k-bs-pareek18",
+      "w-ge2004",
+      "w-states2003"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Another road",
+   "d": "February to May 2004",
+   "p": [
+    {
+     "t": "{sonia-gandhi|Sonia Gandhi}, born in Italy, drives through the villages. Her party has given up the thought of winning alone, and for the first time it makes friends in many states before a national election. In four rounds, from 20 April to 10 May, more than 380 million people vote, everywhere on machines.",
+     "s": [
+      "w-ge2004",
+      "n-csm-2004-05-14",
+      "n-tri-2004-05-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The boxes open",
+   "d": "13 May 2004",
+   "p": [
+    {
+     "t": "Hardly anybody has seen this coming. The BJP falls from 182 to 138 seats, the Congress gets 145. With its allies and about sixty communists and their friends it has a majority. In Delhi an old poet goes to the President in the evening and gives back his office.",
+     "s": [
+      "w-ge2004",
+      "n-tri-2004-05-14",
+      "l-cpim-review04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An inner voice",
+   "d": "18 May 2004",
+   "p": [
+    {
+     "t": "Now Sonia Gandhi could become Prime Minister. In the BJP {sushma-swaraj|Sushma Swaraj} vows to shave her head if a woman born abroad governs India, and {uma-bharti|Uma Bharti} offers to give up her office. Then Sonia Gandhi stands before her members of Parliament. Her inner voice, she says, tells her: “I must humbly decline this post”. Grown men beg her with tears. She stays with it.",
+     "s": [
+      "p-sonia-voice04",
+      "k-dawn-sonia04",
+      "k-bs-antisonia",
+      "r-org-sushma04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The professor",
+   "d": "22 May 2004",
+   "p": [
+    {
+     "t": "She proposes {manmohan-singh|Manmohan Singh}, who had opened the economy in 1991. He is the first Sikh in this office. A President who is a Muslim swears him in. The communists will not sit in the government but will hold it up from outside. That story belongs to the next chapter.",
+     "s": [
+      "n-tri-2004-05-23",
+      "l-left-verdict04",
+      "n-csm-2004-05-19"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2004-05-14"
+   ],
+   "h": "NDA voted out",
+   "sub": "Vajpayee resigns; Cong set to form government",
+   "t": [
+    "“continue till alternative arrangements are made.”",
+    "“the question of forming a government did not arise”"
+   ],
+   "note": {
+    "t": "With the first words the President asked Vajpayee to stay on for some days. With the second Vajpayee told his party, before the count was over, that below 250 seats there would be nothing to form.",
+    "s": [
+     "n-tri-2004-05-14"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-csm-2004-05-14"
+   ],
+   "h": "India’s poor bring back Gandhi clan",
+   "t": [
+    "“This was a vote against economic disparities”",
+    "“It’s not a vote against economic reforms.”"
+   ],
+   "note": {
+    "t": "Both sentences are from Rajeev Bhargava, who teaches politics.",
+    "s": [
+     "n-csm-2004-05-14"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "20 April 2004",
+    "t": "The first of four days of voting.",
+    "s": [
+     "w-ge2004"
+    ]
+   },
+   {
+    "d": "13 May 2004",
+    "t": "The votes are counted, and Vajpayee resigns.",
+    "s": [
+     "n-tri-2004-05-14"
+    ]
+   },
+   {
+    "d": "17 May 2004",
+    "t": "The CPI(M), the CPI and the Forward Bloc decide to support the new government from outside.",
+    "s": [
+     "l-left-verdict04"
+    ]
+   },
+   {
+    "d": "18 May 2004",
+    "t": "Sonia Gandhi declines.",
+    "s": [
+     "p-sonia-voice04"
+    ]
+   },
+   {
+    "d": "22 May 2004",
+    "t": "Manmohan Singh takes the oath.",
+    "s": [
+     "n-tri-2004-05-23"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the Congress",
+    "v": "145",
+    "note": "31 more than in 1999, with 26.5 per cent of the votes",
+    "s": [
+     "w-ge2004"
+    ]
+   },
+   {
+    "k": "Seats of the BJP",
+    "v": "138",
+    "note": "44 fewer than in 1999, with 22.2 per cent of the votes",
+    "s": [
+     "w-ge2004"
+    ]
+   },
+   {
+    "k": "Seats of the four Left parties and their friends",
+    "v": "61",
+    "note": "More than ever before",
+    "s": [
+     "l-left-verdict04",
+     "l-cpim-review04"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The poor have answered",
+  "right": "Good work, badly told"
+ },
+ "speakers": {
+  "left": "The CPI(M) in its booklet, its manifesto and its review of 2004, and the Left parties, 17 May 2004.",
+  "right": "L. K. Advani, May and June 2004, a resolution of the BJP, June 2004, Pramod Mahajan, May 2004, and Sushma Swaraj, May 2004."
+ },
+ "agree": [
+  {
+   "t": "The words “India Shining” did the government no good.",
+   "s": [
+    "l-cpim-shining04",
+    "k-bs-advani04"
+   ]
+  },
+  {
+   "t": "Many poor people did not feel the growth of the economy.",
+   "s": [
+    "l-cpim-shining04",
+    "k-arab-mumbai04"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was India shining?",
+   "left": {
+    "by": [
+     {
+      "n": "Booklet of the CPI(M)",
+      "w": "2004"
+     },
+     {
+      "n": "Manifesto of the CPI(M)",
+      "w": "2004"
+     }
+    ],
+    "t": "For a few, said the Left. The manifesto of the CPI(M) spoke of the top ten in a hundred. The booklet called to mind “the tragic suicides by farmers across the country” and showed that unemployment was rising. The gifts of the last weeks before the election were for the rich and would cost 9,000 crore rupees. Whoever went hungry had to see his neighbour’s new car on the poster every day, paid from the money of all.",
+    "s": [
+     "l-cpim-shining04",
+     "l-cpim-manif04",
+     "w-indiashining"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2004"
+     },
+     {
+      "n": "Pramod Mahajan, BJP",
+      "w": "2004"
+     }
+    ],
+    "t": "It had begun to, said the Right, and nobody need be ashamed of that. New roads, telephones for everybody, full stores of grain and a proud place in the world: that was real. But a slogan is not a harvest. “By making ‘feel good’ and ‘India shining’ verbal icons of our campaign we gave an opportunity to our political opponents”, said Advani. The words were valid, he found, but wrong for an election. Pramod Mahajan took the blame on himself.",
+    "s": [
+     "k-bs-advani04",
+     "w-indiashining",
+     "n-csm-2004-05-14"
+    ]
+   }
+  },
+  {
+   "q": "Why did the BJP lose?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2004"
+     },
+     {
+      "n": "Review of the CPI(M)",
+      "w": "2004"
+     }
+    ],
+    "t": "Because the people did not want it any more, said the Left. “They have decisively rejected the six-years of misrule by the BJP-led government”, it declared on 17 May. It named two reasons, hatred between the religions and a policy for the rich. “The Gujarat pogrom opened the eyes of a section of the people who had some illusions about the BJP”, wrote the CPI(M) in its review. It could point out that the BJP lost seats even in Gujarat.",
+    "s": [
+     "l-left-verdict04",
+     "l-cpim-review04",
+     "n-tri-2004-05-14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2004"
+     },
+     {
+      "n": "Resolution of the BJP",
+      "w": "2004"
+     }
+    ],
+    "t": "Because of many small things, said the BJP. “I refuse to admit that there was any large scale anti-incumbency against the central government”, said Advani. Half of the members who stood again had lost, so they had not cared for their own voters. In June the party admitted that its hopes had been “far away from the ground realities”. The RSS saw it differently: the party had forgotten what it stood for. Vajpayee spoke of Gujarat.",
+    "s": [
+     "k-bs-advani04",
+     "r-bjp-leaders04",
+     "r-bjp-polres04",
+     "n-tri-2004-05-14",
+     "k-dawn-manali04"
+    ]
+   }
+  },
+  {
+   "q": "May somebody born abroad govern India?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2004"
+     }
+    ],
+    "t": "The voters and Parliament decide on that, said the Left. Sonia Gandhi was a citizen, she had been elected, and the Constitution knows citizens of one kind only. The Left parties spoke without hesitation of a coalition “under her leadership”. They were disappointed when she declined. Behind the noise they saw the anger of people who could not bear to have lost.",
+    "s": [
+     "l-left-verdict04",
+     "k-dawn-sonia04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "2004"
+     },
+     {
+      "n": "K. N. Govindacharya",
+      "w": "2004"
+     }
+    ],
+    "t": "No, said many on the Right, and it was not about her person. After sixty years of freedom a country of a billion should find somebody born here. “For us, anyone is acceptable, but the person has to be an Indian”, said K. N. Govindacharya, who had once thought for the BJP. He named a President of Peru who had fled to Japan, whose passport he also had. Sushma Swaraj said even in 2013 that she had not changed her mind.",
+    "s": [
+     "k-bs-antisonia",
+     "k-bs-sushma13"
+    ]
+   }
+  },
+  {
+   "q": "Why did Sonia Gandhi step back?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties",
+      "w": "2004"
+     }
+    ],
+    "t": "It was a sacrifice, said most of those who supported her. “Power in itself has never attracted me”, she said herself. The country should have peace, and a secular government more than a certain person at its head. The Left had wished for her and took Manmohan Singh in her place, though it had fought his policy in 1991. What counted for it was the common programme that they were to write together.",
+    "s": [
+     "p-sonia-voice04",
+     "k-dawn-sonia04",
+     "l-left-verdict04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Resolution of the BJP",
+      "w": "2004"
+     }
+    ],
+    "t": "She gave away the chair and kept the power, said the BJP. In June it warned of “Shrimati Sonia Gandhi as an extra constitutional authority”, and of the communists as a third centre who would govern from outside without answering for it. Who decides, asked the party, the Prime Minister or the lady who chose him? This question stayed for ten years.",
+    "s": [
+     "r-bjp-polres04",
+     "k-bs-antisonia"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The Left parties",
+    "role": "Joint statement",
+    "when": "17 May 2004",
+    "text": "The verdict is for the formation of a secular government at the Centre.",
+    "s": [
+     "l-left-verdict04"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "BJP, two weeks after the count",
+    "when": "28 May 2004",
+    "text": "By making ‘feel good’ and ‘India shining’ verbal icons of our campaign we gave an opportunity to our political opponents.",
+    "s": [
+     "k-bs-advani04"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left had fought Manmohan Singh’s reforms since 1991. Now it made him Prime Minister. Why?",
+    "a": "To keep the BJP out, and it said so openly. Sixty-one seats gave it more weight in Delhi than ever before. It wanted to bind the government by a common programme, and in part it succeeded, with a law on work for the villages for example. But it carried a policy that it had called harmful for thirteen years, and it did not even take a ministry. In 2008 it left him over a treaty with America and lost most of its seats.",
+    "s": [
+     "l-left-verdict04",
+     "l-cpim-review04",
+     "w-nrega",
+     "w-ge2009"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The voters had chosen. With what right did ministers threaten to shave their heads and leave their posts?",
+    "a": "With the right of everybody to protest. But the BJP itself had governed for six years because it had a majority of the seats, and nobody else had asked for more. A citizen may be elected Prime Minister wherever she was born. The party had the time to change that in the Constitution and did not find the votes for it. That the losers shouted so loudly made a good loser out of Vajpayee, who went without a word of anger.",
+    "s": [
+     "k-bs-antisonia",
+     "r-org-sushma04",
+     "k-dawn-sonia04",
+     "n-tri-2004-05-14"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Prem Shankar Jha, who writes on the economy, May 2004",
+   "t": "“Five years of unemployment and a sharp increase in class differences are responsible for this vote.”",
+   "s": [
+    "n-csm-2004-05-14"
+   ]
+  },
+  {
+   "who": "C. Raja Mohan, May 2004",
+   "t": "“I think the trick here is to signal left but turn right.”",
+   "s": [
+    "n-csm-2004-05-19"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the poor vote the government out?",
+   "t": "Many reporters wrote so. Others count that the BJP lost above all where its partners had governed or had become weak, in Andhra Pradesh and Tamil Nadu. Both had nearly the same share of votes as before.",
+   "s": [
+    "n-csm-2004-05-14",
+    "n-tri-2004-05-14",
+    "w-ge2004"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "sonia-gandhi",
+  "manmohan-singh",
+  "l-k-advani",
+  "sushma-swaraj",
+  "uma-bharti",
+  "a-p-j-abdul-kalam"
+ ]
+}

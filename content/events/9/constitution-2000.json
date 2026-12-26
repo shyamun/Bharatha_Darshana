@@ -1,0 +1,419 @@
+{
+ "id": "constitution-2000",
+ "chapter": 9,
+ "n": 5,
+ "when": "January 2000 to March 2002",
+ "start": "2000-01-27",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Has it failed us, or we it?",
+ "oneLine": "The Constitution turns fifty. The Prime Minister wants it examined. On the same stage the President contradicts him.",
+ "story": [
+  {
+   "h": "A birthday in Parliament",
+   "d": "27 January 2000",
+   "p": [
+    {
+     "t": "India has been a republic for fifty years. In the great hall of Parliament two old men speak one after the other. {atal-bihari-vajpayee|Atal Bihari Vajpayee} praises the Constitution, but “even in the mightiest fort one has to repair the parapet from time to time”. President {k-r-narayanan|K. R. Narayanan}, the first Dalit in this office, answers. One should ask, he says, “whether it is the Constitution that has failed or whether it is we who have failed the Constitution”.",
+     "s": [
+      "n-tri-2000-01-28",
+      "w-krnarayanan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eleven people and a limit",
+   "d": "February 2000",
+   "p": [
+    {
+     "t": "The BJP had promised such a review to its voters. On 1 February the government appoints eleven people under the former Chief Justice M. N. Venkatachaliah: judges, lawyers, a newspaper man, politicians. They are not to touch the “basic structure” of the Constitution or government by Parliament. The Congress and the communists refuse to take part. Parliament was not asked, they complain.",
+     "s": [
+      "w-ncrwc",
+      "r-bjp-mani98",
+      "l-cpim-mar00",
+      "k-quint-review17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new voice from Nagpur",
+   "d": "March 2000",
+   "p": [
+    {
+     "t": "In March the RSS gets a new head, {k-s-sudarshan|K. S. Sudarshan}. He says aloud that the Constitution should be scrapped and replaced by one that grows out of India’s own spirit. The government is embarrassed. Vajpayee says that the review is no secret plan for that.",
+     "s": [
+      "k-outl-headache00",
+      "r-sudarshan-outl00",
+      "p-ls-2000-04-25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two years, two thousand pages",
+   "d": "March 2002",
+   "p": [
+    {
+     "t": "The report fills 1,979 pages. It contains 249 proposals. Among them are a right to information, eighty days of paid work a year for people in the villages, free school until fourteen, and open books for the money of the parties. Four members add that they disagree with parts of it. P. A. Sangma has walked out before.",
+     "s": [
+      "w-ncrwc",
+      "p-ncrwc-sum",
+      "p-ncrwc-dissent"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Into the drawer",
+   "d": "After 2002",
+   "p": [
+    {
+     "t": "Nobody puts the report to a vote. No government since has taken it up as a whole. Some of its ideas come back by other roads: a law on information in 2005 and one on work in the villages in the same year.",
+     "s": [
+      "w-ncrwc",
+      "k-quint-review17",
+      "w-nrega",
+      "w-rti"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tri-2000-01-28"
+   ],
+   "h": "President, PM differ on Constitution",
+   "t": [
+    "“But even in the mightiest fort one has to repair the parapet from time to time”",
+    "“We should not throw out the baby with the bathwater”"
+   ],
+   "note": {
+    "t": "The first sentence is from Prime Minister Vajpayee, the second from President Narayanan.",
+    "s": [
+     "n-tri-2000-01-28"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 January 2000",
+    "t": "President and Prime Minister speak in Parliament.",
+    "s": [
+     "n-tri-2000-01-28"
+    ]
+   },
+   {
+    "d": "1 February 2000",
+    "t": "The government appoints the commission.",
+    "s": [
+     "w-ncrwc"
+    ]
+   },
+   {
+    "d": "12 March 2000",
+    "t": "The CPI(M) refuses any help.",
+    "s": [
+     "l-cpim-mar00"
+    ]
+   },
+   {
+    "d": "31 March 2002",
+    "t": "The commission hands in its report.",
+    "s": [
+     "w-ncrwc"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Members of the commission",
+    "v": "11",
+    "note": "Under a former Chief Justice of India",
+    "s": [
+     "w-ncrwc"
+    ]
+   },
+   {
+    "k": "Pages of the report",
+    "v": "1,979",
+    "note": "In two volumes",
+    "s": [
+     "w-ncrwc"
+    ]
+   },
+   {
+    "k": "Proposals",
+    "v": "249",
+    "note": "For 58 of them the Constitution would have to be changed",
+    "s": [
+     "p-ncrwc-sum"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Hands off",
+  "right": "A house needs repairs"
+ },
+ "speakers": {
+  "left": "The central committee of the CPI(M), November 1999 and March 2000.",
+  "right": "Atal Bihari Vajpayee, January and April 2000, the manifesto of the BJP, 1998, and K. S. Sudarshan of the RSS, March 2000."
+ },
+ "agree": [
+  {
+   "t": "The Constitution may be changed, and it has been changed many times.",
+   "s": [
+    "p-ls-2000-04-25",
+    "l-cpim-mar00"
+   ]
+  },
+  {
+   "t": "Only Parliament can decide on that.",
+   "s": [
+    "l-cpim-mar00",
+    "p-ls-2000-04-25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the Constitution need a review?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "Not this one, and not by these people, said the CPI(M). It was “basically opposed to the idea of such a Commission”. If something in the Constitution hurts, one can change that single point, as has been done dozens of times. A general review puts everything on the table at once. In November 1999 the party had already warned of a plan for a stronger state in Delhi with weaker rights for the states and for the people.",
+    "s": [
+     "l-cpim-mar00",
+     "l-cpim-nov99"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2000"
+     },
+     {
+      "n": "Manifesto of the BJP",
+      "w": "1998"
+     }
+    ],
+    "t": "Yes, said the BJP, and it had promised it openly. Its manifesto of 1998 spoke of a commission “to comprehensively review the Constitution of India”. After fifty years one may ask what has worked. Vajpayee chose the picture of a fort whose wall needs mending. “It must deliver and it must be durable”, he said. In April he told Parliament that a review is a “continuous process”, and that the Constitution is no “rigid document”.",
+    "s": [
+     "r-bjp-mani98",
+     "n-tri-2000-01-28",
+     "p-ls-2000-04-25"
+    ]
+   }
+  },
+  {
+   "q": "Was there a hidden plan behind it?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "Yes, the Left was sure of it. The aim was “to legitimise change of the Constitution on anti-secular lines”, wrote the CPI(M) in March 2000. It did not have to look far for a proof. In the same days the RSS, to which the Prime Minister himself belonged, said “the Constitution should be scrapped and a new one adopted”. A commission of honourable judges was to be the friendly face of this.",
+    "s": [
+     "l-cpim-mar00",
+     "k-outl-headache00"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2000"
+     },
+     {
+      "n": "K. S. Sudarshan, RSS",
+      "w": "2000"
+     }
+    ],
+    "t": "No, said the government. The commission had been told in writing to leave the basic structure alone. Vajpayee promised that Parliament would have the last word: “When commission submits its report, it will be considered in the Parliament”. But the Right did not speak with one voice. The system would last only as long as “this Westminster model exists”, said K. S. Sudarshan of the RSS, and he did not hide that he wished for another one.",
+    "s": [
+     "w-ncrwc",
+     "p-ls-2000-04-25",
+     "r-sudarshan-outl00"
+    ]
+   }
+  },
+  {
+   "q": "Who should have been asked?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "Parliament, and nobody else, said the Left. “The most objectionable part is that parliament has been bypassed totally in this exercise”, wrote the CPI(M). It decided not to cooperate “in any manner”. The members had been picked by the government alone. Whoever sits in such a body lends it his good name. The Congress saw it in the same way. So the commission worked for two years without the parties that had written the Constitution.",
+    "s": [
+     "l-cpim-mar00",
+     "k-quint-review17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2000"
+     }
+    ],
+    "t": "Parliament was going to be asked, said the Right, but after the work and not before. At its head stood a former Chief Justice whom nobody could call a man of the BJP. Beside him sat the chairman of the Law Commission, two former attorneys-general and the editor of The Statesman. They heard people all over the country. Whoever stayed away had chosen that himself. The fears, said the government, were spread by parties that had nothing else to say.",
+    "s": [
+     "w-ncrwc",
+     "p-ls-2000-04-25",
+     "k-quint-review17"
+    ]
+   }
+  },
+  {
+   "q": "What remained of it?",
+   "left": {
+    "by": [
+     {
+      "n": "Central committee of the CPI(M)",
+      "w": "2000"
+     }
+    ],
+    "t": "The Constitution remained, and to the Left that was the success. We have found no later word of it on the report itself. Some of what stands there it could have signed: a right to work in the villages, a right to know what the government does, light on the money of the parties. From 2004 on it helped to make laws of the first two. But it had stayed away when they were written down here, and so it could not claim them.",
+    "s": [
+     "l-cpim-mar00",
+     "p-ncrwc-sum",
+     "w-rti"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sumitra Kulkarni, member of the commission",
+      "w": "2002"
+     },
+     {
+      "n": "Bhanu Dhamija, writer",
+      "w": "2017"
+     }
+    ],
+    "t": "Two thousand pages that nobody read, say disappointed voices. Sumitra Kulkarni, a granddaughter of Gandhi who sat in the commission, signed with “grave concerns and reservations”. It had dodged the hard questions, she wrote: “We have not done justice to this task as was expected of us.” Vajpayee’s government never laid the report before Parliament for a decision. A writer who wants a president with full powers mourned the lost chance in 2017.",
+    "s": [
+     "p-ncrwc-dissent",
+     "k-quint-review17",
+     "w-sumitrak"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Central committee of the CPI(M)",
+    "role": "After its meeting in New Delhi",
+    "when": "12 March 2000",
+    "text": "The most objectionable part is that parliament has been bypassed totally in this exercise.",
+    "s": [
+     "l-cpim-mar00"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, in Parliament",
+    "when": "27 January 2000",
+    "text": "Even in the mightiest fort one has to repair the parapet from time to time.",
+    "s": [
+     "n-tri-2000-01-28"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left refused to help before a single line was written. Was that not a prejudice?",
+    "a": "It called it a principle. A body which it held to be wrong should not get its name. In hindsight one can ask whether it lost something. The commission proposed no Hindu state and no president in place of a Prime Minister. It proposed more rights for the poor and more light on money. With the Left at the table these pages might have found more readers.",
+    "s": [
+     "l-cpim-mar00",
+     "p-ncrwc-sum",
+     "w-ncrwc"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the review was only about repairs, why did the government let the report disappear?",
+    "a": "It never gave a clear answer. The report came in March 2002, in the weeks when Gujarat burned. The alliance had no two thirds in both houses, and many of the 249 proposals would have hurt parties of every colour, above all those about their money. So the fears of 2000 did not come true, and the hopes did not either.",
+    "s": [
+     "w-ncrwc",
+     "p-ncrwc-sum",
+     "k-quint-review17"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "K. R. Narayanan, President of India, 27 January 2000",
+   "t": "“We should not throw out the baby with the bathwater”.",
+   "s": [
+    "n-tri-2000-01-28"
+   ]
+  },
+  {
+   "who": "C. R. Irani, editor and member of the commission, March 2002",
+   "t": "He was “seriously concerned at the abuse” of the law on defamation by politicians, and he feared for the schools of the minorities.",
+   "s": [
+    "p-ncrwc-dissent"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the RSS speak for the government?",
+   "t": "K. S. Sudarshan wanted to scrap the Constitution, Vajpayee did not. How far apart they were in truth, each side judges differently.",
+   "s": [
+    "k-outl-headache00",
+    "r-sudarshan-outl00",
+    "p-ls-2000-04-25"
+   ]
+  },
+  {
+   "q": "Did the commission lean towards a president with full powers?",
+   "t": "Its chairman later spoke in that direction, writes one author. The report itself stays with government by Parliament.",
+   "s": [
+    "k-quint-review17",
+    "w-ncrwc"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "k-r-narayanan",
+  "k-s-sudarshan"
+ ]
+}

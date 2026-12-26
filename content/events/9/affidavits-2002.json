@@ -1,0 +1,452 @@
+{
+ "id": "affidavits-2002",
+ "chapter": 9,
+ "n": 13,
+ "when": "May 2002 to March 2003",
+ "start": "2002-05-02",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "gujarat"
+ ],
+ "pins": [
+  {
+   "n": "Ahmedabad",
+   "lon": 72.53,
+   "lat": 23.03
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "What have you done before?",
+ "oneLine": "Some professors want to know whether the people on the ballot have ever stood before a judge. All parties together say: that is none of your business.",
+ "story": [
+  {
+   "h": "A question from a classroom",
+   "d": "1999 to 2000",
+   "p": [
+    {
+     "t": "In Ahmedabad some professors of a school for managers read the newspaper and shake their heads. Whoever wants a job as a clerk has to say whether he was ever before a court. Whoever wants to make laws does not. In 1999 they found a small association and go to court. In 2000 the High Court of Delhi agrees with them.",
+     "s": [
+      "w-adr"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The little man",
+   "d": "2 May 2002",
+   "p": [
+    {
+     "t": "The government appeals, and the Congress supports it. The Supreme Court thinks of the little man with a little pencil in the little booth. He may want to know, it says, before he chooses “law breakers as law makers”. From now on every candidate shall state in writing: criminal cases, property, debts and schooling.",
+     "s": [
+      "p-sc-adr02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three hours of harmony",
+   "d": "8 July 2002",
+   "p": [
+    {
+     "t": "Government and opposition have hardly agreed on anything this year. Now 21 parties sit together for three hours, and they agree at once. They will make a law that asks for much less. The members’ property, for example, is to be told only after the election, and only to the head of the house.",
+     "s": [
+      "n-tri-2002-07-09",
+      "n-tri-2002-08-17",
+      "l-cpim-sept02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twice to the President",
+   "d": "August 2002",
+   "p": [
+    {
+     "t": "Parliament rises early, so the government writes the rule as an ordinance. The new President, {a-p-j-abdul-kalam|A. P. J. Abdul Kalam}, has been in office for four weeks. He sends the paper back with questions. The government sends it to him again without changing a word. The Constitution leaves him no choice then, and he signs.",
+     "s": [
+      "k-dawn-kalam-ord02",
+      "n-tri-2002-08-17",
+      "k-seminar-jp03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Struck out",
+   "d": "13 March 2003",
+   "p": [
+    {
+     "t": "In December Parliament makes a law of it. In March the Supreme Court strikes it out. A voter has a right to know, because one cannot speak freely about something that is kept hidden. Since then every candidate fills in a form, and anybody can read it. In 2004 it shows that 125 of the new members have a case against them. In 2024 it is 251.",
+     "s": [
+      "n-tri-2003-03-14",
+      "p-ls-2002-12-17",
+      "k-adr-mps24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2002-07-09"
+   ],
+   "h": "Parties reject EC order",
+   "t": [
+    "“We do not want a confrontation with the Supreme Court.”"
+   ],
+   "note": {
+    "t": "The minister for law, K. Jana Krishnamurthi, said this after the meeting of 21 parties that rejected the order.",
+    "s": [
+     "n-tri-2002-07-09"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2003-03-14"
+   ],
+   "h": "SC: poll reforms law unconstitutional",
+   "t": [
+    "“Voters have a fundamental right to know about the criminal antecedence of their candidates.”"
+   ],
+   "note": {
+    "t": "The paper gives the words of the court in this form.",
+    "s": [
+     "n-tri-2003-03-14"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "2 May 2002",
+    "t": "The Supreme Court wants every candidate to state his cases and his property.",
+    "s": [
+     "p-sc-adr02"
+    ]
+   },
+   {
+    "d": "8 July 2002",
+    "t": "21 parties reject this together.",
+    "s": [
+     "n-tri-2002-07-09"
+    ]
+   },
+   {
+    "d": "24 August 2002",
+    "t": "President Kalam gets the ordinance for the second time.",
+    "s": [
+     "k-dawn-kalam-ord02"
+    ]
+   },
+   {
+    "d": "17 December 2002",
+    "t": "The Lok Sabha passes the law.",
+    "s": [
+     "p-ls-2002-12-17"
+    ]
+   },
+   {
+    "d": "13 March 2003",
+    "t": "The Supreme Court strikes the law out.",
+    "s": [
+     "n-tri-2003-03-14"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Parties at the table",
+    "v": "21",
+    "note": "They all wanted a law instead of the order of the court",
+    "s": [
+     "n-tri-2002-07-09"
+    ]
+   },
+   {
+    "k": "Members elected in 2004 with a criminal case",
+    "v": "125",
+    "note": "Almost one in four of the Lok Sabha. A case is not a conviction",
+    "s": [
+     "k-adr-mps24"
+    ]
+   },
+   {
+    "k": "Members elected in 2024 with a criminal case",
+    "v": "251",
+    "note": "46 of every hundred",
+    "s": [
+     "k-adr-mps24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Only a conviction counts",
+  "right": "Parliament makes the law"
+ },
+ "speakers": {
+  "left": "People’s Democracy, July 2002, a report of the CPI(M), September 2002, Somnath Chatterjee, December 2002, and Prakash Karat, March 2003.",
+  "right": "Arun Jaitley, L. K. Advani, July 2002, Shivraj Singh Chouhan, December 2002, and Vijay Kumar Malhotra and Mukhtar Abbas Naqvi, March 2003."
+ },
+ "agree": [
+  {
+   "t": "People with a grave crime behind them do not belong in Parliament.",
+   "s": [
+    "l-cpim-sept02",
+    "n-tri-2002-07-10"
+   ]
+  },
+  {
+   "t": "Parliament, and not a court, should make the laws about elections.",
+   "s": [
+    "l-pd-reforms02",
+    "n-tri-2002-07-10",
+    "p-ls-2002-12-17"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should a candidate have to tell about his cases before the vote?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2002"
+     },
+     {
+      "n": "Report of the CPI(M)",
+      "w": "2002"
+     }
+    ],
+    "t": "Only about the serious and fresh ones, said the CPI(M). In India anybody who leads a strike or sits on a road gets a case. A long list of them would put union people and crooks on the same page. “Only conviction in a court can do this”, the party wrote about shutting somebody out. It was ready to name charges that a judge had framed. But “no meaningful purpose will be served by calling for details of all convictions and all acquittals”.",
+    "s": [
+     "l-pd-reforms02",
+     "l-cpim-sept02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2002"
+     },
+     {
+      "n": "Shivraj Singh Chouhan, BJP",
+      "w": "2002"
+     }
+    ],
+    "t": "In a way that cannot be abused, said the BJP. An officer at a desk must not throw a candidate out because a rival has reported something. “The scope for misuse was unimaginable”, said Arun Jaitley about the order. The BJP praised the harmony of all parties. In the Lok Sabha Shivraj Singh Chouhan granted in Hindi that the people have a right to know. The law of the government, he argued, took care of that.",
+    "s": [
+     "n-tri-2002-07-10",
+     "p-ls-2002-12-17"
+    ]
+   }
+  },
+  {
+   "q": "Do voters care about a candidate’s money and schooling?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2002"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "2002"
+     }
+    ],
+    "t": "Not much, said the Left. Voters are “not influenced by the wealth, or, the educational qualifications of a contesting candidate”, wrote the paper of the CPI(M). In a country where many could never go to school, a question about diplomas shames the poor. Members should show their property after the election, before the house. “I am a party to the decision for declaring the assets”, said Somnath Chatterjee, and his own party had not put up anybody with a dark past.",
+    "s": [
+     "l-pd-reforms02",
+     "p-ls-2002-12-17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2002"
+     },
+     {
+      "n": "K. Jana Krishnamurthi, BJP",
+      "w": "2002"
+     }
+    ],
+    "t": "It makes a simple thing complicated, said the Right. Whoever wants to stand should not need a lawyer for the form. The way to the vote, said Advani, should not be “complicated by impractical and unnecessary road blocks”. The minister for law spoke of “practical ground realities” that the commission did not know. All parties at the table rejected the question about schooling. On this the Left and the Right cannot be told apart.",
+    "s": [
+     "n-tri-2002-07-09"
+    ]
+   }
+  },
+  {
+   "q": "Who decides about such rules, Parliament or the judges?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "2002"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2002"
+     }
+    ],
+    "t": "Parliament, said the Left, and it had fought for that for decades. “I do not want that the Parliament should lose its authority to decide”, said Somnath Chatterjee. A court that writes laws answers to nobody. In March 2003 not even the whole Left was of one mind any more. A. B. Bardhan of the CPI said that this was no question of “judiciary versus the legislature”. For the CPI(M) it was exactly that.",
+    "s": [
+     "p-ls-2002-12-17",
+     "k-outl-hide03",
+     "l-pd-reforms02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mukhtar Abbas Naqvi, BJP",
+      "w": "2003"
+     },
+     {
+      "n": "Vijay Kumar Malhotra, BJP",
+      "w": "2003"
+     }
+    ],
+    "t": "Parliament, said the Right as well. Mukhtar Abbas Naqvi agreed that the life of a public person should be open to view. But laws are made by those whom the people have elected, and not by judges. The BJP wanted to call all the parties together once more, and to decide “unanimously at an all-party meeting”. The Congress had changed its mind by then and welcomed the judgment. It was “speaking in different voices”, mocked the head of the BJP.",
+    "s": [
+     "n-tri-2003-03-14",
+     "k-outl-hide03"
+    ]
+   }
+  },
+  {
+   "q": "Has the form changed anything?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2003"
+     },
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "2003"
+     }
+    ],
+    "t": "Not the root of the matter, said the Left. “It would not solve the problem”, said Prakash Karat on the day of the judgment. Harkishan Singh Surjeet complained that it did not tell a political leader from a plain criminal. What draws crooks into politics is money, and a form does not take it out. The numbers seem to prove them right: the share of members with a case doubled within twenty years, while everybody could read it.",
+    "s": [
+     "n-tri-2003-03-14",
+     "k-outl-hide03",
+     "k-adr-mps24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mukhtar Abbas Naqvi, BJP",
+      "w": "2003"
+     }
+    ],
+    "t": "It gave the voter more light, but no party became better by it, one has to say of the Right too. The BJP accepted the judgment and fills in the forms like all the others. It likes to read out what stands in the papers of its rivals. The association of the professors counts all parties, and in 2024 it found cases with members of nearly every one of them. We have found no word of the BJP that asks for the old silence.",
+    "s": [
+     "n-tri-2003-03-14",
+     "k-adr-mps24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "CPI(M), on the judgment",
+    "when": "13 March 2003",
+    "text": "It would not solve the problem.",
+    "s": [
+     "n-tri-2003-03-14"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "BJP, on the order of the Election Commission",
+    "when": "9 July 2002",
+    "text": "The scope for misuse was unimaginable.",
+    "s": [
+     "n-tri-2002-07-10"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left said that it had nobody to hide. Why was it against the list?",
+    "a": "It feared for its own people who had been in jail for strikes and marches. That is a real worry, and a form could tell the one from the other. But the party did not ask for a better form. It sat at a table with twenty others and took part in a law that kept nearly everything from the voter. A party that wants to be different from the rest missed a fine chance that summer.",
+    "s": [
+     "l-pd-reforms02",
+     "l-cpim-sept02",
+     "n-tri-2002-07-09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP called itself a party with a difference. What was different here?",
+    "a": "Nothing. Its government went to court against the professors, then called the parties together, then sent the ordinance to the President a second time without a change, though he had asked questions. It did all this against a judgment that wanted no more than a sheet of paper. In the debate one of its own members said that the people had a right to know. He then voted for the law that took most of it away.",
+    "s": [
+     "p-sc-adr02",
+     "k-dawn-kalam-ord02",
+     "p-ls-2002-12-17"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Congress, August 2002 and March 2003",
+   "t": "It wrote to the minister that it wanted to obey the Supreme Court in full. In May its lawyer had still told the same court that this was for Parliament to decide.",
+   "s": [
+    "n-tri-2002-08-09",
+    "p-sc-adr02"
+   ]
+  },
+  {
+   "who": "T. S. Krishnamurthy, Election Commissioner, March 2003",
+   "t": "“We do sincerely hope that this judgement will pave the way for cleansing the electoral process.”",
+   "s": [
+    "n-tri-2003-03-14"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Does a criminal case say anything about a candidate?",
+   "t": "A case is only an accusation, and politics breeds false ones. The forms therefore say how grave each accusation is and whether a judge has framed charges. What to make of it is left to the voter.",
+   "s": [
+    "l-pd-reforms02",
+    "k-seminar-jp03",
+    "k-adr-mps24"
+   ]
+  }
+ ],
+ "people": [
+  "a-p-j-abdul-kalam",
+  "arun-jaitley",
+  "l-k-advani",
+  "somnath-chatterjee",
+  "prakash-karat",
+  "harkishan-singh-surjeet"
+ ]
+}
