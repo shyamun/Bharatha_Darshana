@@ -40,7 +40,7 @@ export function sourceList() {
   return `<section class="band sources" id="sources" data-keep><div class="in">
     <h2>${t('sources.title')}</h2><p class="lede">${t('sources.about')}</p>
     <ul class="src-count">${parts}</ul>
-    <details class="src-all"${open ? ' open' : ''}><summary><span class="more">${t('sources.show', { n: ids.length })}</span><span class="less">${t('sources.hide')}</span>${icon('down')}</summary>
+    <details class="src-all"${open ? ' open' : ''}><summary><span class="more">${ids.length === 1 ? t('sources.showOne') : t('sources.show', { n: ids.length })}</span><span class="less">${t('sources.hide')}</span>${icon('down')}</summary>
     <ol class="src-list">${ids.map(entry).join('')}</ol></details></div></section>`;
 }
 
