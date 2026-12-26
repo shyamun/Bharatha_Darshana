@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 26 December 2026.
+Last updated: 27 December 2026.
 
 ## 1. What the owner wants
 
@@ -38,7 +38,9 @@ Chapter 10 (2004–2014) is written: seventeen events at the Centre and fourteen
 
 Chapter 11 (2014–2019) is written: sixteen events at the Centre and sixteen stories from the states (Delhi twice, Jammu and Kashmir, Telangana, Uttar Pradesh twice, Bihar, Assam, Gujarat, Rajasthan, Madhya Pradesh, Karnataka, Maharashtra, Tamil Nadu, Tripura, Kerala). Version 0.15. It ends on 30 May 2019, when Narendra Modi was sworn in again.
 
-Every one of these 291 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the eleven chapters.
+Chapter 12 (2019–2024) is written: sixteen events at the Centre and sixteen stories from the states (Delhi, Uttar Pradesh, Kerala, West Bengal, Lakshadweep, Nagaland, Punjab, Karnataka, Maharashtra, Gujarat, Manipur, Haryana, Tamil Nadu, Bihar, Uttarakhand, Odisha). Version 0.16. It ends on 9 June 2024, when Narendra Modi was sworn in for the third time.
+
+Every one of these 323 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the twelve chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -57,12 +59,22 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 | | Years | Working title |
 |---|---|---|
-| 12 | 2019–2024 | Modi's second term |
 | 13 | 2024–2026 | Modi's third term |
 
-Chapter 12 begins with the second government of Narendra Modi, sworn in on 30 May 2019. The election of 2019 is told in Chapter 11.
+Chapter 13 begins with the third government of Narendra Modi, sworn in on 9 June 2024. The election of 2024 is told in Chapter 12.
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+
+### Chapter 12
+
+All planned stories are written. Every story was checked twice against its sources, and every fact for the states once after it was written.
+
+Also open:
+
+- Cases that are still before the courts and will need a new look: Umar Khalid and Sharjeel Imam (bail and the trial), Tahir Hussain, the appeals about Hathras, the men freed in the case of Bilkis Bano, Arvind Kejriwal and Manish Sisodia (the appeal against the end of the case), Hemant Soren, Brij Bhushan Sharan Singh, the name and symbol of the Shiv Sena, the headscarf in Karnataka (a larger bench), the citizenship law, Lakhimpur Kheri, the civil code of Uttarakhand, the 65 per cent of Bihar, the gold of Kerala, Gautam Adani in America, the policemen of Hyderabad and of Sathankulam, the donations of Ayodhya, the statehood of Jammu and Kashmir.
+- Words that were looked for and not found are named on the pages.
+- More stories from the states and the Centre, if the owner wants them: the tunnel of Silkyara (2023), Morbi (2022), Nuh (2023), Sandeshkhali (2024), Vikas Dubey and the bulldozers (2020 to 2022), Amritpal Singh (2023), the three criminal laws (2023), the education policy (2020), the meeting of the twenty states in Delhi (2023), Chandrayaan (2023), the Vedanta and Foxconn quarrel in Maharashtra (2022), Great Nicobar (2022).
+- Pictures for people who have none.
 
 ### Chapter 11
 
@@ -169,7 +181,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 223 of the 296 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 230 of the 303 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

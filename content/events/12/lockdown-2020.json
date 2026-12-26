@@ -1,0 +1,421 @@
+{
+ "id": "lockdown-2020",
+ "chapter": 12,
+ "n": 4,
+ "when": "22 March to 31 May 2020",
+ "start": "2020-03-22",
+ "place": "All India",
+ "touches": [
+  "maharashtra",
+  "delhi",
+  "uttar-pradesh",
+  "bihar",
+  "madhya-pradesh",
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Aurangabad",
+   "lon": 75.34,
+   "lat": 19.88
+  },
+  {
+   "n": "Auraiya",
+   "lon": 79.51,
+   "lat": 26.47
+  }
+ ],
+ "title": "Four hours’ notice",
+ "oneLine": "A new disease travels round the world. On an evening in March India is told to stay at home from midnight. Millions of people have no home where they are.",
+ "care": "This page tells of people who died on their way home.",
+ "story": [
+  {
+   "h": "Midnight",
+   "d": "22 to 24 March 2020",
+   "p": [
+    {
+     "t": "On Sunday, 22 March 2020, the country stays indoors for fourteen hours, as a test. On Tuesday evening {narendra-modi|Narendra Modi} speaks on television. From midnight nobody may leave the house, for 21 days. If this is not done, he says, India may fall back by 21 years. Trains, buses, building sites and factories stop.",
+     "s": [
+      "w-lockdown",
+      "r-pib-lock20",
+      "l-cpim-pand20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On foot",
+   "d": "from 25 March 2020",
+   "p": [
+    {
+     "t": "In the big cities live millions who have come from the villages: masons, cooks, tailors. Their pay ends in one night, and often their bed with it. There is no train. So they walk. Eight men set out from Kanpur for a town 250 kilometres away. A girl of fifteen takes her sick father home on a bicycle, 1,200 kilometres. On 29 March Modi asks the poor to forgive him.",
+     "s": [
+      "r-swj-walk20",
+      "w-migrants20",
+      "n-aj-2020-03-29"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The tracks",
+   "d": "8 May 2020",
+   "p": [
+    {
+     "t": "The lockdown is made longer, and longer again. On 1 May special trains begin to take workers home. Some still have to pay for the seat. In the night of 8 May sixteen men who are walking to Madhya Pradesh fall asleep on a railway line near Aurangabad. They think that nothing runs. A goods train comes.",
+     "s": [
+      "w-migrants20",
+      "w-lockdown",
+      "n-aj-2020-05-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The bill",
+   "d": "May to September 2020",
+   "p": [
+    {
+     "t": "The government gives grain, some money and cooking gas, and in May it speaks of a package of 20 lakh crore rupees. On 26 May the Supreme Court finds that the states and the Centre have failed the workers. From April to June the economy shrinks by almost a quarter, more than ever before. A study says later that some 43 million people went home. In September a member of Parliament asks how many of them died. The government has not counted.",
+     "s": [
+      "w-lockdown",
+      "w-migrants20"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2020-03-29"
+   ],
+   "h": "Modi seeks ‘forgiveness’ from India’s poor over COVID-19 lockdown",
+   "t": [
+    "I apologise for taking these harsh steps that have caused difficulties in your lives, especially the poor people.",
+    "We will die of walking and starving before getting killed by corona."
+   ],
+   "note": {
+    "t": "The first speaker is Narendra Modi on the radio, the second a worker on the road, Madhav Raj.",
+    "s": [
+     "n-aj-2020-03-29"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2020-05-08"
+   ],
+   "h": "India train crushes home-bound migrant workers sleeping on tracks",
+   "t": [
+    "the sad news about labourers coming under the train, rescue work is under way"
+   ],
+   "note": {
+    "t": "The speaker is the railway minister, Piyush Goyal. The dead had worked for a steel company.",
+    "s": [
+     "n-aj-2020-05-08"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 March 2020",
+    "t": "The lockdown is announced in the evening. It begins at midnight.",
+    "s": [
+     "w-lockdown"
+    ]
+   },
+   {
+    "d": "1 May 2020",
+    "t": "Special trains take workers home.",
+    "s": [
+     "w-lockdown"
+    ]
+   },
+   {
+    "d": "8 May 2020",
+    "t": "A goods train kills sixteen sleeping workers near Aurangabad.",
+    "s": [
+     "n-aj-2020-05-08"
+    ]
+   },
+   {
+    "d": "31 May 2020",
+    "t": "The fourth and last part of the lockdown ends.",
+    "s": [
+     "w-lockdown"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Days of the lockdown",
+    "v": "68",
+    "note": "25 March to 31 May 2020, in four parts",
+    "s": [
+     "w-lockdown"
+    ]
+   },
+   {
+    "k": "People who went home",
+    "v": "43 million",
+    "note": "By a study; some 35 million of them walked or found their own way",
+    "s": [
+     "w-migrants20"
+    ]
+   },
+   {
+    "k": "The economy, April to June 2020",
+    "v": "23.9 in a hundred less",
+    "note": "Than in the same months of the year before",
+    "s": [
+     "w-lockdown"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Locked in without a plan",
+  "right": "Hard, and in time"
+ },
+ "speakers": {
+  "left": "Sitaram Yechury and the CPI(M), letters and statements, March to July 2020.",
+  "right": "Narendra Modi, March 2020, Organiser, April 2020, Dattatreya Hosabale of the RSS, and Nirmala Sitharaman, May 2020."
+ },
+ "agree": [
+  {
+   "t": "The country had to act against the disease.",
+   "s": [
+    "l-cpim-pand20",
+    "r-pib-lock20"
+   ]
+  },
+  {
+   "t": "The workers on the roads suffered great hardship.",
+   "s": [
+    "l-cpim-pand20",
+    "r-org-hosabale20"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the lockdown right?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2020"
+     }
+    ],
+    "t": "Something had to be done, said the Left, but not like this. It came “with a mere four-hour notice”, wrote {sitaram-yechury|Sitaram Yechury} to the President. “This lockdown has been forced without any prior preparation, neither by the government nor by the people.” There were too few tests and no safe clothes for nurses.",
+    "s": [
+     "l-cpim-pand20",
+     "l-cpim-ext20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2020"
+     },
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "Yes, said the Right, and just in time. “The nation will have to certainly pay an economic cost”, said {narendra-modi|Narendra Modi} at once, but life goes first. Organiser praised “appropriate steps at the correct time”. Keeping people apart was “the only effective measure” against the disease while there was no medicine.",
+    "s": [
+     "r-pib-lock20",
+     "r-org-scare20"
+    ]
+   }
+  },
+  {
+   "q": "Who failed the workers on the roads?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2020"
+     }
+    ],
+    "t": "The government, said the Left. For Indians stuck abroad it had sent aeroplanes. “Similar arrangements could have been made through trains and buses if not planes for our brethren”, wrote Yechury. In April grain was “rotting in our central godowns” while people went hungry, he added.",
+    "s": [
+     "l-cpim-pand20",
+     "l-cpim-pm25apr"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2020"
+     },
+     {
+      "n": "Dattatreya Hosabale, RSS",
+      "w": "2020"
+     }
+    ],
+    "t": "Nobody had wished it, said the Right. “I know some of you will be angry with me”, said Modi, but the steps were “needed to win this battle”. The workers had behaved in an exemplary way, said Dattatreya Hosabale: they “did not raise slogans, nor created any ruckus”. His men had helped almost half a million of them.",
+    "s": [
+     "n-aj-2020-03-29",
+     "r-org-hosabale20"
+    ]
+   }
+  },
+  {
+   "q": "Was the help enough?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2020"
+     },
+     {
+      "p": "sitaram-yechury",
+      "w": "2020"
+     }
+    ],
+    "t": "By far not, said the Left. The first package was “very meagre”, less than one part in a hundred of what the country earns; it asked for five. Every family that pays no income tax should get 7,500 rupees a month, and grain for nothing. The states too were waiting for money that was theirs.",
+    "s": [
+     "l-cpim-ext20",
+     "l-cpim-pm25apr",
+     "l-cpim-pand20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "nirmala-sitharaman",
+      "w": "2020"
+     }
+    ],
+    "t": "It was built to last, said the Right. The state should not only hand out money but get the economy going again: “People in any sector can approach banks and get loans”, said the finance minister {nirmala-sitharaman|Nirmala Sitharaman}. The government “has not excluded anyone”. The opposition was only looking for faults.",
+    "s": [
+     "r-scr-sitha20"
+    ]
+   }
+  },
+  {
+   "q": "Did the government use the hour for itself?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2020"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2020"
+     }
+    ],
+    "t": "Yes, said the Left. It collected money in a new fund, PM CARES, which the auditors of the state may not look into. “Democratic accountability is grossly missing in your style of governance”, Yechury wrote to Modi. In the shadow of the disease laws that protect workers were to be changed or set aside.",
+    "s": [
+     "l-cpim-pm25apr",
+     "l-cpim-pand20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "It led, said the Right. {narendra-modi|Modi} was “the first leader to call for a video conference among the SAARC nations”, wrote Organiser. The new fund had the Prime Minister himself at its head, and gifts to it were free of tax. The state, the volunteers and millions of ordinary people had pulled together.",
+    "s": [
+     "r-org-scare20",
+     "r-org-hosabale20"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "sitaram-yechury",
+    "who": "Sitaram Yechury",
+    "role": "General secretary of the CPI(M), to the Prime Minister",
+    "when": "25 April 2020",
+    "text": "Hunger, malnutrition and homelessness continue to plague the lives of crores of our people.",
+    "s": [
+     "l-cpim-pm25apr"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, on the radio",
+    "when": "29 March 2020",
+    "text": "I apologise for taking these harsh steps that have caused difficulties in your lives, especially the poor people.",
+    "s": [
+     "n-aj-2020-03-29"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Kerala locked down too. Was it any better there?",
+    "a": "The party said so. The chief minister spoke to the press every day, and there were bags of food for the households. The disease came there as well.",
+    "s": [
+     "l-cpim-pand20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why did the government not know how many had died on the way?",
+    "a": "It told Parliament in September 2020 that nobody had kept such a list. A group for safe roads counted 198 workers killed in accidents until 2 June alone.",
+    "s": [
+     "w-migrants20"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Abhijit Banerjee and Esther Duflo, Nobel prize for economics 2019",
+   "t": "They argued that the poor needed far more help.",
+   "s": [
+    "n-aj-2020-03-29"
+   ]
+  },
+  {
+   "who": "Madhav Raj, worker on the road",
+   "t": "“We will die of walking and starving before getting killed by corona.”",
+   "s": [
+    "n-aj-2020-03-29"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many lives did the lockdown save, and how many did it cost?",
+   "t": "Nobody knows. The government kept no list of the workers who died on the way home.",
+   "s": [
+    "w-migrants20"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "sitaram-yechury",
+  "nirmala-sitharaman"
+ ]
+}

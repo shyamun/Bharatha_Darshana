@@ -1,0 +1,395 @@
+{
+ "id": "galwan-2020",
+ "chapter": 12,
+ "n": 5,
+ "when": "5 May 2020 to 3 December 2024",
+ "start": "2020-05-05",
+ "place": "Galwan valley, Ladakh",
+ "touches": [
+  "ladakh",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Galwan",
+   "lon": 78.17,
+   "lat": 34.76
+  },
+  {
+   "n": "Pangong Lake",
+   "lon": 78.7,
+   "lat": 33.74
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "Stones and iron in the dark",
+ "oneLine": "High in the mountains of Ladakh soldiers of India and China fight without a shot. Twenty Indians die. In Delhi they quarrel over one sentence.",
+ "care": "This page tells of soldiers who were killed.",
+ "story": [
+  {
+   "h": "Two armies on a lake",
+   "d": "May 2020",
+   "p": [
+    {
+     "t": "Between India and China there is no border that both accept, only a line on which their patrols meet. In May 2020 many more Chinese soldiers than usual stand there, in Ladakh. On the lake of Pangong men throw stones at one another. India is building a road in the valley of the Galwan, and China objects to it. Generals talk and agree to step back.",
+     "s": [
+      "w-galwan",
+      "n-aj-2020-06-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A night in June",
+   "d": "15 June 2020",
+   "p": [
+    {
+     "t": "On 15 June there is a fight in the Galwan valley, in the dark and in freezing cold. India says that Chinese tents had not been taken away as agreed. China says that the Indians crossed the line and attacked. By an old agreement nobody fires. Twenty Indian soldiers die. China says only months later that four of its own were killed; others think that it was many more. So many soldiers had not died here for decades.",
+     "s": [
+      "w-galwan",
+      "n-aj-2020-06-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Nobody has entered”",
+   "d": "19 to 21 June 2020",
+   "p": [
+    {
+     "t": "On 19 June {narendra-modi|Narendra Modi} speaks to the leaders of all parties. Nobody has entered the country, and nobody has taken a post, he says. Then why did they die, asks {rahul-gandhi|Rahul Gandhi}: “If the land was Chinese, why were our soldiers killed?” The next day Modi’s office explains that he had meant the hour after the fight, when the soldiers had thrown the others back.",
+     "s": [
+      "k-scr-surr20",
+      "r-pib-galwan20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Step by step",
+   "d": "2020 to 2026",
+   "p": [
+    {
+     "t": "India bans TikTok and more than two hundred other programs from China. In February 2021 both sides leave the lake, later other places. In between lie strips where neither may walk. In December 2024 the foreign minister tells Parliament that the armies stand apart everywhere in Ladakh. In October 2026 there is a new quarrel, in the east, in Arunachal Pradesh.",
+     "s": [
+      "w-galwan",
+      "k-aj-china26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2020-06-17"
+   ],
+   "h": "India says 20 soldiers killed in border clash with China",
+   "t": [
+    "This is extremely, extremely serious, this is going to vitiate whatever dialogue was going on.",
+    "crossed the border line twice on Monday"
+   ],
+   "note": {
+    "t": "The first speaker is a former Indian general, D. S. Hooda. The second is a spokesman of China, who blamed the Indians.",
+    "s": [
+     "n-aj-2020-06-17"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 May 2020",
+    "t": "The first fight, at the lake of Pangong.",
+    "s": [
+     "w-galwan"
+    ]
+   },
+   {
+    "d": "15 June 2020",
+    "t": "Twenty Indian soldiers die in the Galwan valley.",
+    "s": [
+     "w-galwan"
+    ]
+   },
+   {
+    "d": "19 June 2020",
+    "t": "Narendra Modi meets the leaders of all parties.",
+    "s": [
+     "r-pib-galwan20"
+    ]
+   },
+   {
+    "d": "21 February 2021",
+    "t": "Both armies have left the front at the lake.",
+    "s": [
+     "w-galwan"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Indian soldiers killed",
+    "v": "20",
+    "note": "15 June 2020",
+    "s": [
+     "w-galwan"
+    ]
+   },
+   {
+    "k": "Chinese soldiers killed",
+    "v": "4",
+    "note": "By China’s own count; others guess 35 to 45",
+    "s": [
+     "w-galwan"
+    ]
+   },
+   {
+    "k": "Chinese programs banned",
+    "v": "More than 200",
+    "note": "By November 2020",
+    "s": [
+     "w-galwan"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Too much noise, and then a false word",
+  "right": "They did not step back"
+ },
+ "speakers": {
+  "left": "The CPI(M), its Central Committee and its paper People’s Democracy, June and July 2020.",
+  "right": "The office of Narendra Modi, June 2020, J. P. Nadda, Organiser, 2020, and Tushar Gupta in Swarajya, 2022."
+ },
+ "agree": [
+  {
+   "t": "The twenty dead soldiers must be honoured.",
+   "s": [
+    "l-cpim-allparty20",
+    "r-pib-galwan20"
+   ]
+  },
+  {
+   "t": "There should be talks, and no war.",
+   "s": [
+    "l-cpim-allparty20",
+    "r-org-xi20"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the Prime Minister’s sentence do?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2020"
+     }
+    ],
+    "t": "It harmed India, said the Left. Modi had “surprised everybody at the meeting (and the country) by saying that there has been no intrusion”. The party had asked for the facts and got none. What he said “left a large number of questions not only unanswered but fuelled speculation”.",
+    "s": [
+     "l-cpim-ccjul20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prime Minister’s Office",
+      "w": "2020"
+     },
+     {
+      "n": "J. P. Nadda, BJP",
+      "w": "2020"
+     }
+    ],
+    "t": "It was twisted, said the Right. Some tried “to give a mischievous interpretation to remarks by the Prime Minister”, wrote his office. He had meant that after the bravery of the soldiers no Chinese was left on this side. The Congress “is damaging their morale with its tweets”, said J. P. Nadda.",
+    "s": [
+     "r-pib-galwan20",
+     "k-scr-surr20"
+    ]
+   }
+  },
+  {
+   "q": "Why did China come?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2020"
+     }
+    ],
+    "t": "There were reasons on both sides, said the Left. India had cut up Jammu and Kashmir and drawn Ladakh anew, and ministers had boasted of land they would take back. China had objected, and “the Indian government overlooked this response”. It also came ever nearer to America. “To dismiss all this as part of some design by China is self-delusionary.”",
+    "s": [
+     "l-pd-china20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "Because Xi Jinping wants more land, said the Right. He speaks of peace, but “his rhetoric does not match with PLA actions on the ground”, wrote Organiser. China pushes forward by small steps, everywhere, and waits to see who gives way. The fault lay in Beijing and not in Delhi.",
+    "s": [
+     "r-org-xi20"
+    ]
+   }
+  },
+  {
+   "q": "What was the right answer?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2020"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2020"
+     }
+    ],
+    "t": "Talks at the highest level, said the Left. {sitaram-yechury|Sitaram Yechury} supported the government where it wanted to calm things down. “The jingoistic cries for revenge and military retaliation can be dismissed outright”, wrote the party’s paper: there were agreements for such quarrels, and they had kept the peace for decades.",
+    "s": [
+     "l-cpim-allparty20",
+     "l-pd-china20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prime Minister’s Office",
+      "w": "2020"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2020"
+     }
+    ],
+    "t": "Firmness, said the Right. “This Government will not allow any unilateral change of the LAC”, said the office of the Prime Minister. More soldiers, more roads, and no step back until the others go. “India wants peace, but if provoked India is capable of giving a befitting reply”, {narendra-modi|Narendra Modi} told the soldiers in Leh.",
+    "s": [
+     "r-pib-galwan20",
+     "r-org-xi20"
+    ]
+   }
+  },
+  {
+   "q": "Where should India stand in the world?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2020"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2020"
+     }
+    ],
+    "t": "On its own feet, said the Left. In the campaign of the USA against China “India is taking a pro-US position”. The old foreign policy that belonged to no camp “has been abandoned by this BJP government”. A country that leans on one great power cannot speak freely with the other.",
+    "s": [
+     "l-cpim-ccjul20",
+     "l-pd-china20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Tushar Gupta, Swarajya",
+      "w": "2022"
+     }
+    ],
+    "t": "Free of China, said the Right. The night in the Galwan valley was “the tipping point for India when it came to the pursuit of Atmanirbharta”, of standing on one’s own. The firm Huawei was kept out of the new telephone net. “The days of the Chinese getting a free pass in India are long gone.”",
+    "s": [
+     "r-swj-push22"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Paper of the CPI(M)",
+    "when": "24 June 2020",
+    "text": "India must have the resilience to deal with China on an equal but independent footing.",
+    "s": [
+     "l-pd-china20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Prime Minister’s Office",
+    "role": "Statement on the meeting of all parties",
+    "when": "20 June 2020",
+    "text": "Those who tried to transgress our land were taught a befitting lesson by our brave sons of soil.",
+    "s": [
+     "r-pib-galwan20"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Does the Left always find a reason for China?",
+    "a": "Its opponents say so. In June 2020 the party mourned the dead, stood by the government’s talks and asked for the facts. It said that it judged both by the same agreements.",
+    "s": [
+     "l-cpim-allparty20",
+     "l-pd-china20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Has India lost land?",
+    "a": "The government says no. Members of the council in Ladakh say that places where Indian patrols had walked for decades are now in strips that nobody may enter.",
+    "s": [
+     "w-galwan",
+     "k-aj-china26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress",
+   "t": "“The prime minister said – neither has anyone entered the country nor has anyone captured our territory”. He called Modi “Surrender Modi”.",
+   "s": [
+    "k-scr-surr20"
+   ]
+  },
+  {
+   "who": "Zhao Lijian, spokesman of China",
+   "t": "The Indians had crossed the line twice and were “provoking and attacking Chinese personnel”.",
+   "s": [
+    "n-aj-2020-06-17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many Chinese died, and who stands where now?",
+   "t": "China named four dead. Pictures taken from space suggest that it holds some ground which it did not hold before. The government of India denies that any land was given up.",
+   "s": [
+    "w-galwan",
+    "k-aj-china26"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi",
+  "sitaram-yechury"
+ ]
+}

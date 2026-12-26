@@ -1,0 +1,413 @@
+{
+ "id": "second-wave-2021",
+ "chapter": 12,
+ "n": 7,
+ "when": "16 January to 22 October 2021",
+ "start": "2021-01-16",
+ "place": "All India",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "west-bengal",
+  "kerala",
+  "uttarakhand"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Haridwar",
+   "lon": 78.16,
+   "lat": 29.95
+  },
+  {
+   "n": "Kolkata",
+   "lon": 88.36,
+   "lat": 22.57
+  }
+ ],
+ "title": "Ninety minutes of oxygen",
+ "oneLine": "In January India begins to vaccinate and believes that the worst is over. In April the hospitals run out of air.",
+ "care": "This page speaks of many deaths from illness.",
+ "story": [
+  {
+   "h": "Over, they think",
+   "d": "January to March 2021",
+   "p": [
+    {
+     "t": "On 16 January 2021 the first nurses get a vaccine, and it is made in India. The numbers are falling. Five states are going to vote, and there are big meetings, in West Bengal above all. In Haridwar millions come to bathe in the Ganges at the feast of Kumbh Mela. In March the numbers rise again. Then they shoot up.",
+     "s": [
+      "w-covid-in",
+      "n-aj-2021-04-19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No air",
+   "d": "April and May 2021",
+   "p": [
+    {
+     "t": "At the end of April more than 300,000 people a day are found to be ill, on 30 April more than 400,000. No country has ever counted so many. The Batra hospital in Delhi reports that its oxygen will last for ninety minutes; 260 people lie there. In another hospital at least twenty die in one night. The dead are burned on car parks. “There will be a tragedy here”, says {arvind-kejriwal|Arvind Kejriwal} and begs for help. Trains and army planes bring oxygen.",
+     "s": [
+      "w-covid-in",
+      "n-aj-2021-04-24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who pays for the vaccine?",
+   "d": "May and June 2021",
+   "p": [
+    {
+     "t": "From 1 May the states are to buy a part of the vaccine themselves, and at a higher price. There is not enough. Twelve leaders of the opposition ask the government in a letter to buy for everybody. On 7 June {narendra-modi|Narendra Modi} takes the purchase back into his own hands: everyone over eighteen will be vaccinated for nothing. In October the thousand-millionth dose is given.",
+     "s": [
+      "l-pd-citu21",
+      "l-cpim-joint21",
+      "r-pib-vacc21",
+      "w-covid-in"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How many?",
+   "d": "until today",
+   "p": [
+    {
+     "t": "The official count speaks of some 534,000 dead in all the years of the pandemic. The World Health Organization estimates that 4.7 million more people died in India than in ordinary years. The government of India rejects that and “strongly objects” to such models. In May and June 2021 bodies had floated in the Ganges.",
+     "s": [
+      "w-covid-in",
+      "l-cpim-ccaug21"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-aj-2021-04-19"
+   ],
+   "h": "Modi slammed on social media amid deadly COVID-19 surge in India",
+   "t": [
+    "I think the guard was let down by Indians, but also by Indian leaders"
+   ],
+   "note": {
+    "t": "The speaker is Pallava Bagla, who writes about science.",
+    "s": [
+     "n-aj-2021-04-19"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2021-04-24"
+   ],
+   "h": "India’s COVID woes worsen amid continued oxygen shortage",
+   "t": [
+    "Please help us get oxygen, there will be a tragedy here"
+   ],
+   "note": {
+    "t": "The speaker is Arvind Kejriwal, chief minister of Delhi.",
+    "s": [
+     "n-aj-2021-04-24"
+    ]
+   },
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "16 January 2021",
+    "t": "The first vaccines are given.",
+    "s": [
+     "w-covid-in"
+    ]
+   },
+   {
+    "d": "30 April 2021",
+    "t": "More than 400,000 new cases in one day.",
+    "s": [
+     "w-covid-in"
+    ]
+   },
+   {
+    "d": "7 June 2021",
+    "t": "The Centre will buy the vaccine for all adults.",
+    "s": [
+     "r-pib-vacc21"
+    ]
+   },
+   {
+    "d": "21 October 2021",
+    "t": "A thousand million doses have been given.",
+    "s": [
+     "w-vaccind"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "New cases in one day",
+    "v": "More than 400,000",
+    "note": "30 April 2021, the most in any country until then",
+    "s": [
+     "w-covid-in"
+    ]
+   },
+   {
+    "k": "Dead by the official count",
+    "v": "533,849",
+    "note": "In all the years of the pandemic",
+    "s": [
+     "w-covid-in"
+    ]
+   },
+   {
+    "k": "Dead by the estimate of the WHO",
+    "v": "4.7 million",
+    "note": "More than in ordinary years; India rejects the number",
+    "s": [
+     "w-covid-in",
+     "k-pib-who22"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Left without air by its own government",
+  "right": "A storm that nobody saw coming"
+ },
+ "speakers": {
+  "left": "Sitaram Yechury and the Central Committee of the CPI(M), April to August 2021, and the union CITU, April 2021.",
+  "right": "Narendra Modi, June 2021, Organiser, July 2021, and Swarajya, April 2021."
+ },
+ "agree": [
+  {
+   "t": "Everybody should be vaccinated, and nobody should have to pay for it.",
+   "s": [
+    "l-cpim-joint21",
+    "r-pib-vacc21"
+   ]
+  },
+  {
+   "t": "Oxygen had to come from wherever there was any.",
+   "s": [
+    "l-cpim-oxy21",
+    "r-pib-vacc21"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who failed in April?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2021"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "The government in Delhi, said the Left. It had believed that the disease was beaten and had held election meetings. “This health and humanitarian disaster is preventable and must be averted”, wrote {sitaram-yechury|Sitaram Yechury} on 24 April. In August his party spoke of a government that had “mishandled the second wave of Covid”.",
+    "s": [
+     "l-cpim-oxy21",
+     "l-cpim-ccaug21",
+     "n-aj-2021-04-19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2021"
+     },
+     {
+      "n": "Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "Nobody could have foreseen it, said the Right. “Never in the history of India has the need for medical oxygen been felt in such quantity”, said {narendra-modi|Narendra Modi}. This was “the biggest pandemic and tragedy in the last 100 years”. In Delhi a hospital complained in court of the government of Arvind Kejriwal: “We made many SOS calls but were told off”.",
+    "s": [
+     "r-pib-vacc21",
+     "r-swj-oxy21"
+    ]
+   }
+  },
+  {
+   "q": "Who should have bought the vaccine?",
+   "left": {
+    "by": [
+     {
+      "n": "CITU, trade union",
+      "w": "2021"
+     },
+     {
+      "n": "Twelve leaders of the opposition",
+      "w": "2021"
+     }
+    ],
+    "t": "The Centre, for everybody and from the first day, said the Left. To let firms set the price was “putting profit over the precious lives of people”, wrote the union CITU. A state had to pay 400 rupees a dose. In May twelve leaders wrote together: buy centrally, vaccinate for nothing, and let more factories make it.",
+    "s": [
+     "l-pd-citu21",
+     "l-cpim-joint21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2021"
+     }
+    ],
+    "t": "The states had wanted to do it themselves, said the Right. Several governments had said “that the vaccine work should be de-centralized and left to the states”, Modi recalled. So a quarter was handed to them. When they saw how hard it was, the Centre took it back: “Only the Government of India will provide free vaccines”.",
+    "s": [
+     "r-pib-vacc21"
+    ]
+   }
+  },
+  {
+   "q": "Was the vaccination a success?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "It came too slowly, said the Left. At the end of July only 11.3 of a hundred adults had had both doses. “The main reason for this relative slow pace of vaccination is vaccine shortages.” The recipe for the Indian vaccine should have been given to other state factories long before.",
+    "s": [
+     "l-cpim-ccaug21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2021"
+     }
+    ],
+    "t": "A great one, said the Right. “India launched not one but two ‘Made in India’ vaccines within a year.” In earlier times the country had waited for decades for a vaccine from abroad, be it against polio or smallpox. Those who spread doubts about it had cost lives. In October the thousand million was reached.",
+    "s": [
+     "r-pib-vacc21",
+     "w-covid-in"
+    ]
+   }
+  },
+  {
+   "q": "How many people died?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "Many times more than the state says, said the Left. The official number “is a gross underestimation”, wrote the CPI(M) in August 2021, and quoted a study that came to between 3.4 and 4.9 million. Those who are not counted cannot be mourned, and their families get no help. Kerala looked more closely, it said.",
+    "s": [
+     "l-cpim-ccaug21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2021"
+     }
+    ],
+    "t": "Such numbers are guesses, said the Right. The Centre “only compiles and publishes data sent by the state governments”, wrote Organiser, and deaths are entered in registers everywhere. “Missing out on the deaths is unlikely.” One cannot take the dead of other countries and work out from them what happened in India.",
+    "s": [
+     "r-org-deaths21"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "sitaram-yechury",
+    "who": "Sitaram Yechury",
+    "role": "CPI(M), to the Prime Minister",
+    "when": "24 April 2021",
+    "text": "This health and humanitarian disaster is preventable and must be averted.",
+    "s": [
+     "l-cpim-oxy21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, to the nation",
+    "when": "7 June 2021",
+    "text": "Never in the history of India has the need for medical oxygen been felt in such quantity.",
+    "s": [
+     "r-pib-vacc21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In Kerala the numbers stayed high for longest. What does that say?",
+    "a": "The party said that Kerala found more of its sick than others did, and that fewer of them died. Fewer people there had caught it at all.",
+    "s": [
+     "l-cpim-ccaug21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why were there election meetings in April?",
+    "a": "The BJP pointed to its right to campaign. {narendra-modi|Modi} asked the pilgrims to keep the feast only as a sign when the numbers were already high.",
+    "s": [
+     "n-aj-2021-04-19"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress, April 2021",
+   "t": "“In view of the COVID-19 situation, I am suspending all my public rallies in West Bengal”.",
+   "s": [
+    "n-aj-2021-04-19"
+   ]
+  },
+  {
+   "who": "Vikram Patel, professor of medicine",
+   "t": "The wave had probably “been fuelled by a much more virulent strain”.",
+   "s": [
+    "n-aj-2021-04-24"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it the meetings, or a new form of the virus?",
+   "t": "Those who study it name both: people had become careless, and the new form spread faster.",
+   "s": [
+    "n-aj-2021-04-24",
+    "w-covid-in"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "sitaram-yechury",
+  "arvind-kejriwal"
+ ]
+}

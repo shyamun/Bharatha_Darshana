@@ -1,0 +1,403 @@
+{
+ "id": "pegasus-2021",
+ "chapter": 12,
+ "n": 8,
+ "when": "18 July 2021 to 29 April 2025",
+ "start": "2021-07-18",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "The horse in the telephone",
+ "oneLine": "A list with fifty thousand telephone numbers turns up. Three hundred of them belong to well-known Indians. Who wanted to read their messages?",
+ "story": [
+  {
+   "h": "A Sunday evening",
+   "d": "18 July 2021",
+   "p": [
+    {
+     "t": "Pegasus is a program from Israel. It creeps into a telephone, reads everything and can switch on the camera. The firm that makes it, NSO, says that it sells it only to states. On 18 July 2021 newspapers of several countries publish what they have found in a secret list. Among the numbers of about three hundred Indians are those of {rahul-gandhi|Rahul Gandhi}, of forty journalists, of people who were in jail, and of two ministers of the government.",
+     "s": [
+      "w-pegasus-in",
+      "n-aj-2021-07-20",
+      "l-cpim-pegasus21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Yes or no?",
+   "d": "19 July to August 2021",
+   "p": [
+    {
+     "t": "The next morning Parliament meets. The minister for computers, Ashwini Vaishnaw, calls the reports a sensation without a basis. His own number is on the list. Whether a number stands there says nothing about whether the telephone was opened, he says. Experts have looked at 22 of the phones and found traces of an attack in ten. The opposition asks one thing: has the government bought the program? It gets no answer, and the summer session goes down in shouting.",
+     "s": [
+      "w-pegasus-in",
+      "n-aj-2021-07-20",
+      "r-swj-vaishnaw21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No free pass",
+   "d": "27 October 2021",
+   "p": [
+    {
+     "t": "Journalists go to the Supreme Court. The government says that it cannot speak in public about tools against terror. Chief Justice N. V. Ramana replies that the state does not get a free pass each time it speaks of the safety of the nation. The court appoints three experts of its own.",
+     "s": [
+      "n-aj-2021-10-27",
+      "w-pegasus-in"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A sealed envelope",
+   "d": "August 2022 to April 2025",
+   "p": [
+    {
+     "t": "The experts report in August 2022. In five of 29 telephones they have found harmful programs, but no proof that it was Pegasus. The government had not helped them, the court notes. The report stays sealed. In April 2025 the judges say that a state may own such a program. The question is against whom it is used. They will not lay open the report.",
+     "s": [
+      "w-pegasus-in",
+      "k-scr-spy25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2021-07-20"
+   ],
+   "h": "India’s PM Modi accused of ‘treason’ over Pegasus spyware scandal",
+   "t": [
+    "The largest democracy in the world cannot be at the mercy of a shady, private company.",
+    "attempt to malign Indian democracy and its well-established institutions"
+   ],
+   "note": {
+    "t": "The first speaker is Raman Jit Singh Chima of the group Access Now, the second Ashwini Vaishnaw.",
+    "s": [
+     "n-aj-2021-07-20"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2021-10-27"
+   ],
+   "h": "India’s top court asks: Did gov’t use Pegasus spyware to snoop?",
+   "t": [
+    "The government cannot always get a “free pass” by using the argument of national security, the order added.",
+    "to dispel wrong narrative"
+   ],
+   "note": {
+    "t": "For the second purpose the government offered experts of its own. The court refused and chose others.",
+    "s": [
+     "n-aj-2021-10-27"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 July 2021",
+    "t": "The list is published.",
+    "s": [
+     "w-pegasus-in"
+    ]
+   },
+   {
+    "d": "27 October 2021",
+    "t": "The Supreme Court orders an inquiry of its own.",
+    "s": [
+     "n-aj-2021-10-27"
+    ]
+   },
+   {
+    "d": "25 August 2022",
+    "t": "The experts find harmful programs in five telephones, but no proof of Pegasus.",
+    "s": [
+     "w-pegasus-in"
+    ]
+   },
+   {
+    "d": "29 April 2025",
+    "t": "The court says that owning such a program is not forbidden.",
+    "s": [
+     "k-scr-spy25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Indian numbers on the list",
+    "v": "More than 1,000",
+    "note": "Some 300 of them belong to people whose names were found",
+    "s": [
+     "n-aj-2021-07-20"
+    ]
+   },
+   {
+    "k": "Telephones looked at by the court’s experts",
+    "v": "29",
+    "note": "Harmful programs in five",
+    "s": [
+     "w-pegasus-in"
+    ]
+   },
+   {
+    "k": "Telephones looked at by the reporters’ experts",
+    "v": "22",
+    "note": "Traces of an attack in at least ten",
+    "s": [
+     "n-aj-2021-07-20"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The state reads its critics’ letters",
+  "right": "A scandal made to order"
+ },
+ "speakers": {
+  "left": "The CPI(M), November 2019, July and August 2021.",
+  "right": "Ashwini Vaishnaw and Amit Shah of the BJP, and Organiser, July 2021."
+ },
+ "agree": [
+  {
+   "t": "Nobody may listen in on a citizen without a lawful order.",
+   "s": [
+    "l-cpim-pegasus21",
+    "r-swj-vaishnaw21"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the government use Pegasus?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2021"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "It has never said no, said the Left. NSO sells only to states. So either the government of India did it, or a foreign one spied on Indians, and then the government would have to be alarmed. It “has not categorically denied that it engaged the services of NSO”. “Who authorized illegal surveillance of Indians?”, asked the party.",
+    "s": [
+     "l-cpim-pegasus21",
+     "l-cpim-ccaug21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashwini Vaishnaw, BJP",
+      "w": "2021"
+     }
+    ],
+    "t": "There is nothing in it, said the Right. “The presence of a phone number in the data does not reveal whether a device was infected”, said Ashwini Vaishnaw. The firm itself had denied it. India has rules for this: “Each case of interception or monitoring is approved by the competent authority.”",
+    "s": [
+     "r-swj-vaishnaw21"
+    ]
+   }
+  },
+  {
+   "q": "Why did the story come out just then?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2019"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "It was not new, said the Left. In November 2019 it had already spoken of forty Indians who had been attacked through their telephones, and had asked the government to “come clean on this issue”. It got no answer then either. When the truth comes out late, that is not a plot.",
+    "s": [
+     "l-cpim-spy19",
+     "l-cpim-pegasus21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2021"
+     },
+     {
+      "n": "Ashwini Vaishnaw, BJP",
+      "w": "2021"
+     }
+    ],
+    "t": "To spoil the session of Parliament, said the Right. “This is a report by the disrupters for the obstructers”, said {amit-shah|Amit Shah}: by organisations abroad that do not want India to rise, for parties at home that want the same. It came the evening before. “This cannot be a coincidence”, said Ashwini Vaishnaw.",
+    "s": [
+     "r-scr-shahpeg21",
+     "r-org-pegasus21"
+    ]
+   }
+  },
+  {
+   "q": "What is at stake?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2021"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "Freedom itself, said the Left. Whoever can read the telephones of judges, journalists and the opposition needs no censor. Such a program can also put false papers into a machine, and people had gone to jail for papers like that. Its use is “tantamount to destroying democracy and its institutions”.",
+    "s": [
+     "l-cpim-pegasus21",
+     "l-cpim-ccaug21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2021"
+     },
+     {
+      "n": "Ashwini Vaishnaw, BJP",
+      "w": "2021"
+     }
+    ],
+    "t": "The good name of India, said the Right. The reports were “an attempt to tarnish the Indian democracy”, said Vaishnaw, and Organiser printed it. That the internet is not safe is a serious matter for the whole world. But one does not solve it by shouting in Parliament. The rules of the country “have withstood the test of time”.",
+    "s": [
+     "r-org-pegasus21",
+     "r-swj-vaishnaw21"
+    ]
+   }
+  },
+  {
+   "q": "Who should have looked into it?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "Judges, said the Left: “an immediate high-powered judicial enquiry monitored by the Supreme Court”. And Parliament should have been allowed to speak. That the government refused both, and then did not help the court’s experts, says enough, in its eyes. The right to be left alone is a basic right.",
+    "s": [
+     "l-cpim-ccaug21",
+     "w-pegasus-in"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashwini Vaishnaw, BJP",
+      "w": "2021"
+     }
+    ],
+    "t": "Those who are there for it, said the Right. A committee under the highest official of the state looks at every order to listen in. In court the government offered experts of its own to clear up a wrong story. It could not lay its tools against terror on the table for all to see.",
+    "s": [
+     "r-swj-vaishnaw21",
+     "n-aj-2021-10-27"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Statement",
+    "when": "19 July 2021",
+    "text": "This is unacceptable levels of authoritarianism employing fascistic methods.",
+    "s": [
+     "l-cpim-pegasus21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "19 July 2021",
+    "text": "This is a report by the disrupters for the obstructers.",
+    "s": [
+     "r-scr-shahpeg21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The experts of the court found no Pegasus. Was the noise for nothing?",
+    "a": "They found harmful programs in five telephones and said that the government had not helped them. The report itself nobody may read.",
+    "s": [
+     "w-pegasus-in"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why not simply say whether India owns the program?",
+    "a": "The government said that one must not tell terrorists what one has. The judges accepted that in part: they did not publish the report.",
+    "s": [
+     "n-aj-2021-10-27",
+     "k-scr-spy25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mamata Banerjee, West Bengal",
+   "t": "She said that her talks with the adviser Prashant Kishor had been listened to in the election of 2021.",
+   "s": [
+    "w-pegasus-in"
+   ]
+  },
+  {
+   "who": "Rahul Gandhi, Congress",
+   "t": "He said that all his telephones were tapped.",
+   "s": [
+    "w-pegasus-in"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who was the customer?",
+   "t": "NSO names nobody. The government of India has neither confirmed nor clearly denied it. The experts of the court could not say.",
+   "s": [
+    "w-pegasus-in",
+    "n-aj-2021-07-20"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah",
+  "rahul-gandhi",
+  "mamata-banerjee",
+  "narendra-modi"
+ ]
+}

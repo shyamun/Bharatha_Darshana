@@ -1,0 +1,374 @@
+{
+ "id": "air-india-2021",
+ "chapter": 12,
+ "n": 9,
+ "when": "23 August 2021 to 27 January 2022",
+ "start": "2021-08-23",
+ "place": "New Delhi and Mumbai",
+ "touches": [
+  "delhi",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Mumbai",
+   "lon": 72.83,
+   "lat": 18.94
+  }
+ ],
+ "title": "The Maharaja goes home",
+ "oneLine": "In 1953 the state took an airline from the Tata family. Sixty-eight years later it pays to be rid of it.",
+ "story": [
+  {
+   "h": "A family’s airline",
+   "d": "1932 to 2007",
+   "p": [
+    {
+     "t": "In 1932 the small airline of J. R. D. Tata carries its first mail from Karachi to Bombay. It becomes Air India. In 1953 the state buys it, and for decades it is the pride of the nation, with a little bowing Maharaja as its sign. In 2007 it is joined with the second airline of the state. From then on it makes nothing but losses.",
+     "s": [
+      "w-airindia",
+      "k-scr-tata21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty crore a day",
+   "d": "2018 to 2021",
+   "p": [
+    {
+     "t": "In 2018 {narendra-modi|Narendra Modi}’s government wants to sell three quarters of it. Nobody makes an offer. By 2021 the airline loses 20 crore rupees every day and owes more than 61,000 crore. Meanwhile the government draws up a longer list. In August 2021 it says that roads, railway stations and power lines worth six lakh crore rupees shall be let to firms for a time.",
+     "s": [
+      "w-airindia",
+      "k-scr-tata21",
+      "n-dh-2021-08-24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Welcome back”",
+   "d": "8 October 2021",
+   "p": [
+    {
+     "t": "On 8 October 2021 the government opens two envelopes. A group around the head of SpiceJet offers 15,100 crore rupees, the Tatas 18,000 crore. Most of it is old debt that they take over; the state gets 2,700 crore in cash. It is left with 46,000 crore of debt. “Welcome back, Air India”, writes Ratan Tata.",
+     "s": [
+      "k-scr-tata21",
+      "r-org-maharaja21",
+      "n-dh-2021-10-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In private hands",
+   "d": "January 2022 to 2026",
+   "p": [
+    {
+     "t": "On 27 January 2022 the airline changes hands. For one year nobody may be sent away. In 2023 it orders 470 new aircraft. It goes on losing money. On 12 June 2025 one of its planes crashes after the start in Ahmedabad, and 260 people die. In August 2021 the opposition had asked what would be left to the state at the end. The next big sales, of banks above all, have been slow to come.",
+     "s": [
+      "w-airindia",
+      "k-scr-tata21",
+      "n-dh-2021-08-24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2021-10-08"
+   ],
+   "h": "Welcome back, says Ratan Tata after group wins Air India bid",
+   "t": [
+    "The Tata Group winning the bid for Air India is a great news"
+   ],
+   "note": {
+    "t": "The speaker is Ratan Tata, then 83 years old.",
+    "s": [
+     "n-dh-2021-10-08"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "15 October 1932",
+    "t": "The Tatas’ airline carries its first mail.",
+    "s": [
+     "w-airindia"
+    ]
+   },
+   {
+    "d": "1953",
+    "t": "The state takes over the airline.",
+    "s": [
+     "w-airindia"
+    ]
+   },
+   {
+    "d": "8 October 2021",
+    "t": "The Tatas win with an offer of 18,000 crore rupees.",
+    "s": [
+     "k-scr-tata21"
+    ]
+   },
+   {
+    "d": "27 January 2022",
+    "t": "Air India is handed over.",
+    "s": [
+     "w-airindia"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Loss a day",
+    "v": "20 crore rupees",
+    "note": "Before the sale, according to the minister",
+    "s": [
+     "k-scr-tata21"
+    ]
+   },
+   {
+    "k": "Cash for the state",
+    "v": "2,700 crore rupees",
+    "note": "Of a price of 18,000 crore; the rest is debt taken over",
+    "s": [
+     "k-scr-tata21"
+    ]
+   },
+   {
+    "k": "Debt that stays with the state",
+    "v": "46,262 crore rupees",
+    "note": "2021",
+    "s": [
+     "k-scr-tata21"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The family silver for a song",
+  "right": "The state should not fly aeroplanes"
+ },
+ "speakers": {
+  "left": "The CPI(M) and the union CITU, October 2021.",
+  "right": "R. Jagannathan, October 2021, and Pratim Ranjan Bose, January 2022, in Swarajya, and Organiser, October 2021."
+ },
+ "agree": [
+  {
+   "t": "Most of Air India’s old debt was left to the state.",
+   "s": [
+    "l-cpim-air21",
+    "r-swj-derair21"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the price fair?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "It was a gift, said the Left. The national airline went “for a song to the Tatas”, wrote the CPI(M) three days later. The buyer pays 2,700 crore in cash. The public, which had paid for “all its core assets” and a new fleet of aircraft, is left with the debt. “This sale is tantamount to giving a free gift”.",
+    "s": [
+     "l-cpim-air21",
+     "k-scr-tata21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Pratim Ranjan Bose, Swarajya",
+      "w": "2022"
+     },
+     {
+      "n": "R. Jagannathan, Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "It was cheaper than going on, said the Right. “The national exchequer is saved from financing Rs 20 crore loss a day”, wrote Pratim Ranjan Bose. Some 110,000 crore had been put into the airline over the years. R. Jagannathan said it openly: “the government effectively paid money to get the airline off its hands”.",
+    "s": [
+     "r-swj-aicommon22",
+     "r-swj-derair21"
+    ]
+   }
+  },
+  {
+   "q": "Should a state own firms at all?",
+   "left": {
+    "by": [
+     {
+      "n": "CITU, trade union",
+      "w": "2021"
+     }
+    ],
+    "t": "Yes, said the Left, because they belong to all. The union CITU condemned “the destructive exercise of the government to transfer the national assets”. What was built with everybody’s money may not be given to a few. If an airline is badly led, one must lead it better and not sell it.",
+    "s": [
+     "l-pd-privat21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. Jagannathan, Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "No, said the Right. “Government has no business being in business”, {narendra-modi|Narendra Modi} had said years before. The job of a ministry “is to make policy not to run companies”, wrote Jagannathan. How shall it be fair to all airlines if one of them is its own? A mistake of the time of Nehru, wrote Bose, had at last been put right.",
+    "s": [
+     "r-swj-derair21",
+     "r-swj-aicommon22"
+    ]
+   }
+  },
+  {
+   "q": "What comes next?",
+   "left": {
+    "by": [
+     {
+      "n": "CITU, trade union",
+      "w": "2021"
+     }
+    ],
+    "t": "Air India is only “the most current example”, said the Left. The banks are next, and the pensions of the workers. The state banks had been made to write off crores of public money, and now they were to go to “the same community of debt defaulter private corporates, virtually free”. {rahul-gandhi|Rahul Gandhi} of the Congress spoke of crown jewels.",
+    "s": [
+     "l-pd-privat21",
+     "n-dh-2021-08-24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. Jagannathan, Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "More of it, the Right hoped. {narendra-modi|Modi} “has come late to the privatisation party, but he has arrived with conviction”, wrote Jagannathan. For almost twenty years no government had dared to sell a large firm of the state. That this one had done it counted for more than the price.",
+    "s": [
+     "r-swj-derair21"
+    ]
+   }
+  },
+  {
+   "q": "What about the workers?",
+   "left": {
+    "by": [
+     {
+      "n": "CITU, trade union",
+      "w": "2021"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "They pay in the end, said the Left. For one year they were safe, and what then? Their savings for old age were to be handed to funds that gamble with them; “huge money of workers was lost” that way before. What the state gives away is gone for the children of the workers too.",
+    "s": [
+     "l-pd-privat21",
+     "k-scr-tata21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2021"
+     }
+    ],
+    "t": "They got a fair time, said the Right. For a year the buyer had to keep everybody, and whoever had to go later would be offered money. The Tatas had the chance of “regaining the image and reputation enjoyed in earlier years”, said Ratan Tata, and a healthy airline is the best thing for those who work there.",
+    "s": [
+     "r-org-maharaja21"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Polit Bureau",
+    "when": "11 October 2021",
+    "text": "This sale is tantamount to giving a free gift to the Tatas by the Modi government.",
+    "s": [
+     "l-cpim-air21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "R. Jagannathan",
+    "role": "In Swarajya",
+    "when": "11 October 2021",
+    "text": "Modi has come late to the privatisation party, but he has arrived with conviction.",
+    "s": [
+     "r-swj-derair21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Who should have gone on paying 20 crore a day?",
+    "a": "The Left speaks of the gift to the buyer. How the airline should have been saved it does not say in these texts.",
+    "s": [
+     "l-cpim-air21",
+     "w-airindia"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If private hands are better, why does Air India still lose money?",
+    "a": "It has lost thousands of crores in every year since the sale. But now the owner bears it and not the state.",
+    "s": [
+     "w-airindia"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress, August 2021",
+   "t": "The government was giving India’s “crown jewels” to its friends in business.",
+   "s": [
+    "n-dh-2021-08-24"
+   ]
+  },
+  {
+   "who": "N. Chandrasekaran, head of Tata Sons",
+   "t": "“It will be our endeavour to build a world-class airline which makes every Indian proud.”",
+   "s": [
+    "k-scr-tata21"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the state win or lose by it?",
+   "t": "That depends on what one counts. The Left counts the aircraft, the routes and the name. The Right counts the losses that the taxpayer no longer has to carry.",
+   "s": [
+    "l-cpim-air21",
+    "r-swj-aicommon22"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi"
+ ]
+}

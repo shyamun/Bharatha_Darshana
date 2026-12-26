@@ -1,0 +1,364 @@
+{
+ "id": "maharashtra-2022",
+ "chapter": 12,
+ "n": 1,
+ "state": "maharashtra",
+ "when": "23 November 2019 to December 2026",
+ "start": "2019-11-23",
+ "place": "Mumbai, Maharashtra",
+ "touches": [
+  "maharashtra",
+  "gujarat",
+  "assam"
+ ],
+ "pins": [
+  {
+   "n": "Mumbai",
+   "lon": 72.83,
+   "lat": 18.94
+  },
+  {
+   "n": "Guwahati",
+   "lon": 91.74,
+   "lat": 26.14
+  }
+ ],
+ "title": "Forty members in a hotel far away",
+ "oneLine": "In the richest state of India a government is sworn in at dawn, another falls while its members sit in a hotel 2,000 kilometres away.",
+ "story": [
+  {
+   "h": "The oath at eight",
+   "d": "23 November 2019",
+   "p": [
+    {
+     "t": "For some 25 years the BJP and the Shiv Sena of the Thackeray family stand together in Maharashtra. In October 2019 they win, and then quarrel about who may be chief minister. {uddhav-thackeray|Uddhav Thackeray} talks with {sharad-pawar|Sharad Pawar} and the Congress. Early on 23 November people wake up to the news that Devendra Fadnavis of the BJP has been sworn in at eight, with Pawar’s nephew Ajit at his side. Three days later both resign: they do not have the numbers.",
+     "s": [
+      "w-mahacrisis19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An odd alliance",
+   "d": "28 November 2019",
+   "p": [
+    {
+     "t": "Thackeray, a photographer and son of the founder of the party, takes the oath in the park where his father used to speak. The party of the hard Hindu line governs with the Congress. It goes well for two and a half years, through the pandemic too. But many in his own ranks grumble.",
+     "s": [
+      "w-mahacrisis19",
+      "w-uddhav",
+      "n-dh-2022-06-29"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Surat, Guwahati, Goa",
+   "d": "20 to 30 June 2022",
+   "p": [
+    {
+     "t": "In the night to 21 June the minister Eknath Shinde vanishes with a group of members. They turn up in a hotel in Surat, then in Guwahati, both under governments of the BJP. In the end there are 39 of the party’s 55. On 29 June the Supreme Court lets a vote of confidence go ahead. Thackeray resigns in a speech on the internet. The next day Shinde is chief minister, and Fadnavis his deputy.",
+     "s": [
+      "w-mahacrisis22",
+      "n-dh-2022-06-29",
+      "n-aj-2022-07-01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is the real one?",
+   "d": "2023 to 2026",
+   "p": [
+    {
+     "t": "In February 2023 the Election Commission gives Shinde the name of the party and its sign, the bow and arrow. In May the Supreme Court says that the governor had been wrong to call the vote. But Thackeray had resigned, so it could not bring him back. In July Ajit Pawar goes over as well. In December 2026 the judges are still hearing whose party it is.",
+     "s": [
+      "w-mahacrisis22",
+      "k-print-sena26",
+      "w-ncpsplit"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2022-06-29"
+   ],
+   "h": "Uddhav resigns as CM, MVA crumbles; BJP-Eknath Shinde group set to stake claim",
+   "t": [
+    "I am not interested in that. I don’t want to play these kinds of games.",
+    "Shiv Sena is one family, and will not let it be pulled apart."
+   ],
+   "note": {
+    "t": "The speaker is Uddhav Thackeray.",
+    "s": [
+     "n-dh-2022-06-29"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2022-07-01"
+   ],
+   "h": "How BJP wrested back control of India’s richest state Maharashtra",
+   "t": [
+    "People who have ideological, emotional bond with Hindutva rebelled in a very healthy manner."
+   ],
+   "note": {
+    "t": "The speaker is Rakesh Sinha of the BJP, who long wrote for the RSS.",
+    "s": [
+     "n-aj-2022-07-01"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "23 November 2019",
+    "t": "Devendra Fadnavis is sworn in at eight in the morning.",
+    "s": [
+     "w-mahacrisis19"
+    ]
+   },
+   {
+    "d": "28 November 2019",
+    "t": "Uddhav Thackeray becomes chief minister.",
+    "s": [
+     "w-mahacrisis19"
+    ]
+   },
+   {
+    "d": "29 June 2022",
+    "t": "He resigns.",
+    "s": [
+     "w-mahacrisis22"
+    ]
+   },
+   {
+    "d": "30 June 2022",
+    "t": "Eknath Shinde takes the oath.",
+    "s": [
+     "w-mahacrisis22"
+    ]
+   },
+   {
+    "d": "11 May 2023",
+    "t": "The Supreme Court finds fault with the governor.",
+    "s": [
+     "w-mahacrisis22"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "The first Fadnavis government of November 2019",
+    "v": "3 days",
+    "note": "23 to 26 November",
+    "s": [
+     "w-mahacrisis19"
+    ]
+   },
+   {
+    "k": "Members who went with Shinde",
+    "v": "39",
+    "note": "And ten from small parties or none",
+    "s": [
+     "n-dh-2022-06-29"
+    ]
+   },
+   {
+    "k": "Seats in 2019",
+    "v": "105, 56, 54 and 44",
+    "note": "BJP, Shiv Sena, Pawar’s party, Congress",
+    "s": [
+     "w-mahacrisis19"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A government bought away",
+  "right": "The sons came home"
+ },
+ "speakers": {
+  "left": "Uday Narkar and the paper People’s Democracy of the CPI(M), July 2022.",
+  "right": "Varun Singh in Organiser and Venu Gopal Narayanan in Swarajya, June and July 2022."
+ },
+ "agree": [
+  {
+   "t": "The BJP gained most from the split of the Shiv Sena.",
+   "s": [
+    "l-pd-oneera22",
+    "r-swa-shinde22"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the government fall?",
+   "left": {
+    "by": [
+     {
+      "n": "Uday Narkar, CPI(M)",
+      "w": "2022"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "Because it was brought down with money and fear, said the Left. The BJP had “obscene corporate funds in its kitty”, wrote Uday Narkar, and the members in the hotel were hostages. The agency for money crimes, the ED, “was deployed to investigate and arraign several Shiv Sena and NCP leaders”. Two ministers sat in jail.",
+    "s": [
+     "l-pd-narkar22",
+     "l-pd-oneera22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Varun Singh, Organiser",
+      "w": "2022"
+     }
+    ],
+    "t": "Because it had betrayed its own faith, said the Right. Shinde said again and again “that the Shiv Sena moved away from Hindutva”, wrote Organiser. How should the party of Bal Thackeray sit at a table with the Congress? In the alliance the “NCP has emerged as the biggest gainer”, and the members of the Shiv Sena complained of “step motherly treatment”.",
+    "s": [
+     "r-org-maha22"
+    ]
+   }
+  },
+  {
+   "q": "What was the part of Delhi in it?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "It pulled the strings, said the Left. The governor behaved “more like an RSS functionary”; for months he had not let the assembly choose its Speaker. Even the Supreme Court had helped: it had “facilitated the defection of the Shiv Sena MLAs by preventing their disqualification”. So a vote of the people was turned round without an election.",
+    "s": [
+     "l-pd-oneera22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Varun Singh, Organiser",
+      "w": "2022"
+     }
+    ],
+    "t": "It looked on, said the Right. “The BJP has maintained a stoic silence over the entire controversy”, wrote Organiser in the middle of it. The quarrel was one inside the Shiv Sena, whose members had been “unable to get an audience with Chief Minister Uddhav Thackeray”. So they had gone to somebody who listened to them.",
+    "s": [
+     "r-org-maha22"
+    ]
+   }
+  },
+  {
+   "q": "What remains of the Shiv Sena?",
+   "left": {
+    "by": [
+     {
+      "n": "Uday Narkar, CPI(M)",
+      "w": "2022"
+     }
+    ],
+    "t": "The Left looked past the party. “Let us call this sordid saga by its proper name”, wrote Narkar: a coup. The fight would not be won in the party houses of Mumbai. The CPI(M) would “go to the people and explain in rallies” what had been done to their vote. “The times are dangerous but challenging.”",
+    "s": [
+     "l-pd-narkar22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Venu Gopal Narayanan, Swarajya",
+      "w": "2022"
+     }
+    ],
+    "t": "Thackeray’s part is “a metropolitan relic”, said the Right, a thing of a few quarters in Mumbai. “Dynastic politics doesn’t pay”, wrote Venu Gopal Narayanan. “Either a party can survive, or its first family, but not both.” He called it the worst blow for {sharad-pawar|Sharad Pawar}, who had put the whole thing together.",
+    "s": [
+     "r-swa-shinde22"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Uday Narkar",
+    "role": "CPI(M), Maharashtra",
+    "when": "3 July 2022",
+    "text": "Let us call this sordid saga by its proper name.",
+    "s": [
+     "l-pd-narkar22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Venu Gopal Narayanan",
+    "role": "Swarajya",
+    "when": "1 July 2022",
+    "text": "Uddhav Thackeray’s Shiv Sena has been reduced to a metropolitan relic.",
+    "s": [
+     "r-swa-shinde22"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Shiv Sena was never a friend of the Left. Why did the Left stand by its government?",
+    "a": "Because it kept the BJP out, says its paper. It saw the fall as an attack on every government of the opposition.",
+    "s": [
+     "l-pd-oneera22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If Shinde had left for his faith, why did he need hotels in states of the BJP?",
+    "a": "The texts used here do not explain the hotels. For Rakesh Sinha of the BJP it was a healthy revolt, out of conviction.",
+    "s": [
+     "r-org-maha22",
+     "n-aj-2022-07-01"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Arati R. Jerath, journalist",
+   "t": "“It seems to be motivated by personal greed rather than any ideological thing.”",
+   "s": [
+    "n-aj-2022-07-01"
+   ]
+  },
+  {
+   "who": "Uddhav Thackeray, 1 July 2022",
+   "t": "If the BJP had given the Shiv Sena its turn in 2019, there would have been no such alliance at all, he said.",
+   "s": [
+    "n-aj-2022-07-01"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Which Shiv Sena is the real one?",
+   "t": "The Election Commission said in 2023 that it is Shinde’s. Thackeray went to the Supreme Court. It had not decided in December 2026.",
+   "s": [
+    "w-mahacrisis22",
+    "k-print-sena26"
+   ]
+  }
+ ],
+ "people": [
+  "uddhav-thackeray",
+  "sharad-pawar"
+ ]
+}

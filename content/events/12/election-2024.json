@@ -1,0 +1,399 @@
+{
+ "id": "election-2024",
+ "chapter": 12,
+ "n": 16,
+ "when": "19 April to 9 June 2024",
+ "start": "2024-04-19",
+ "place": "All over India",
+ "touches": [
+  "uttar-pradesh",
+  "maharashtra",
+  "rajasthan",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Banswara",
+   "lon": 74.44,
+   "lat": 23.55
+  },
+  {
+   "n": "Varanasi",
+   "lon": 83.01,
+   "lat": 25.32
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "Four hundred, and then 240",
+ "oneLine": "Narendra Modi goes into his third election with a huge promise. He wins, and for the first time he needs others.",
+ "story": [
+  {
+   "h": "The promise",
+   "d": "19 April 2024",
+   "p": [
+    {
+     "t": "642 million people vote, in seven rounds, through the heat of six weeks. {narendra-modi|Narendra Modi} has given out a number: more than 400 seats for his alliance. Against him stand more than two dozen parties under the name INDIA, among them the Congress, the CPI(M) and {mamata-banerjee|Mamata Banerjee}. They cannot agree everywhere, but in most places they put up only one candidate.",
+     "s": [
+      "w-ge24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A speech in Rajasthan",
+   "d": "21 April 2024",
+   "p": [
+    {
+     "t": "Two days after the first round Modi speaks at a meeting in Banswara. He says that the Congress will collect the wealth of the country and hand it to “those who have more children”, to “infiltrators”. The opposition and many others take it as a word against Muslims. It complains to the Election Commission. A month later he says: “I never said Hindu or Muslim.”",
+     "s": [
+      "n-aj-2024-05-25",
+      "l-cpim-ec24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "4 June 2024",
+   "p": [
+    {
+     "t": "The polls after the vote have promised him a huge victory. Then the counting starts. The BJP wins 240 seats, 63 fewer than in 2019, and 272 are needed. In Uttar Pradesh it falls from 62 to 33, and loses even Faizabad, the seat with the new temple of Ayodhya. {rahul-gandhi|Rahul Gandhi}’s Congress nearly doubles, to 99.",
+     "s": [
+      "w-ge24",
+      "n-aj-2024-06-04",
+      "w-faizabad"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The oath",
+   "d": "9 June 2024",
+   "p": [
+    {
+     "t": "With its partners the alliance has 293 seats. Two men count now: {chandrababu-naidu|Chandrababu Naidu} from Andhra and {nitish-kumar|Nitish Kumar} from Bihar. On the evening of 9 June Modi takes the oath for the third time running. No government had won three times in a row since the Congress of the sixties. His ministers come from ten parties.",
+     "s": [
+      "w-ge24",
+      "w-modi3",
+      "r-org-ketkar24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2024-05-25"
+   ],
+   "h": "Four anti-Muslim claims dominating India’s election cycle: What’s the truth?",
+   "t": [
+    "Those who have more children. To infiltrators.",
+    "I never said Hindu or Muslim."
+   ],
+   "note": {
+    "t": "Both are words of Narendra Modi, from April and May 2024.",
+    "s": [
+     "n-aj-2024-05-25"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2024-06-04"
+   ],
+   "h": "Modi’s BJP loses majority in India election shock, needs allies for gov’t",
+   "t": [
+    "All our opponents, put together, did not win as many seats as the BJP alone,",
+    "Today, Modi has lost his face."
+   ],
+   "note": {
+    "t": "The first speaker is Modi himself, the second Asim Ali, who writes on politics.",
+    "s": [
+     "n-aj-2024-06-04"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "19 April 2024",
+    "t": "The first of seven rounds.",
+    "s": [
+     "w-ge24"
+    ]
+   },
+   {
+    "d": "4 June 2024",
+    "t": "The votes are counted.",
+    "s": [
+     "w-ge24"
+    ]
+   },
+   {
+    "d": "9 June 2024",
+    "t": "Modi takes his third oath.",
+    "s": [
+     "w-modi3"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the BJP",
+    "v": "240",
+    "note": "303 in 2019; 272 are a majority",
+    "s": [
+     "w-ge24"
+    ]
+   },
+   {
+    "k": "Seats of the two alliances",
+    "v": "293 to 234",
+    "note": "NDA and INDIA",
+    "s": [
+     "w-ge24"
+    ]
+   },
+   {
+    "k": "Voters",
+    "v": "642 million",
+    "note": "About 66 in a hundred, 312 million of them women",
+    "s": [
+     "w-ge24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "India has set a limit",
+  "right": "Three in a row, and a lesson"
+ },
+ "speakers": {
+  "left": "The CPI(M) and its general secretary Sitaram Yechury, April and June 2024.",
+  "right": "Prafulla Ketkar and Ratan Sharda in Organiser, June 2024, and Diksha Yadav in Swarajya, July 2024."
+ },
+ "agree": [
+  {
+   "t": "The BJP had been too sure of itself.",
+   "s": [
+    "l-cpim-verdict24",
+    "r-org-sharda24",
+    "r-swa-up24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who won?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "The Constitution, said the Left. “The results of the 18th Lok Sabha election are a setback for the BJP”, wrote the CPI(M) on the evening of the count, “a stinging blow to the image of invincibility built around Narendra Modi.” Without partners he could no longer govern. For the first time in ten years there was a real opposition.",
+    "s": [
+     "l-cpim-verdict24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prafulla Ketkar, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "Modi, said the Right. “No political leader, party or coalition could secure a mandate for the third consecutive time since 1967”, wrote Prafulla Ketkar. The BJP alone had more seats than the whole other side. Its foes had wanted to bring down the government, and “their attempt at regime change has failed”.",
+    "s": [
+     "r-org-ketkar24",
+     "n-aj-2024-06-04"
+    ]
+   }
+  },
+  {
+   "q": "Why did the BJP lose so many seats?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "Because of bread, said the Left. It was “the problems of day-to-day livelihood, such as unemployment, price rise, farmers’ discontent”. And because many people “rose in defense of India’s Constitution”. The BJP lost its majority in spite of the “brazen misuse of Central agencies, and massive use of money power”.",
+    "s": [
+     "l-cpim-rev24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ratan Sharda, Organiser",
+      "w": "2024"
+     },
+     {
+      "n": "Diksha Yadav, Swarajya",
+      "w": "2024"
+     }
+    ],
+    "t": "Because of comfort, said the Right. “Targets are achieved by hard work on the field, not sharing posters and selfies on social media”, wrote Ratan Sharda. A quarter of the candidates were “seasonal migrants” from other parties. In Uttar Pradesh, wrote Diksha Yadav, the party “failed to counter the anti-reservation and anti-Constitution narratives”.",
+    "s": [
+     "r-org-sharda24",
+     "r-swa-up24"
+    ]
+   }
+  },
+  {
+   "q": "What of the speech in Rajasthan?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2024"
+     },
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "It was hate, said the Left. The law forbids asking for votes in the name of religion, and Modi’s words stand “in total violation” of it, wrote {sitaram-yechury|Sitaram Yechury} to the Election Commission. Later the party spoke of the Commission’s “abject failure to curb the inflammatory communal rhetoric of Narendra Modi”.",
+    "s": [
+     "l-cpim-ec24",
+     "l-cpim-verdict24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "He had been misunderstood, said {narendra-modi|Narendra Modi}. He had spoken of poor families with many children, and they are of every faith: “I never said Hindu or Muslim.” The Congress, he had said, held that Muslims have the first right to the nation’s wealth. That was his point, and not the faith of anybody.",
+    "s": [
+     "n-aj-2024-05-25"
+    ]
+   }
+  },
+  {
+   "q": "What did the Left itself get?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "“A marginal improvement in their tally”, it wrote on the evening of the count. All its parties together won eight seats, the CPI(M) four. In Kerala, where it governed, it got one of twenty. Of a hundred voters in India fewer than two chose it. For a party that once decided who governs, that is very little.",
+    "s": [
+     "l-cpim-verdict24",
+     "l-cpim-rev24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prafulla Ketkar, Organiser",
+      "w": "2024"
+     },
+     {
+      "n": "Ratan Sharda, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "The Right looked at its own house. “BJP needs to go in for course correction”, wrote Sharda, and the RSS was not its servant: “RSS is not a field force of BJP.” In Odisha and in most of the south the BJP had gained ground, and for Ketkar the verdict was “historic but introspective”.",
+    "s": [
+     "r-org-sharda24",
+     "r-org-ketkar24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau",
+    "role": "CPI(M)",
+    "when": "4 June 2024",
+    "text": "The results of the 18th Lok Sabha election are a setback for the BJP.",
+    "s": [
+     "l-cpim-verdict24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ratan Sharda",
+    "role": "Author and columnist, in Organiser",
+    "when": "10 June 2024",
+    "text": "BJP needs to go in for course correction.",
+    "s": [
+     "r-org-sharda24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If the people were so angry, why did the BJP still win far more seats than anyone else?",
+    "a": "It had the money and the agencies on its side, the Left says. It also calls its own result disappointing.",
+    "s": [
+     "l-cpim-rev24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If 400 seats was the aim, is 240 not a defeat?",
+    "a": "Its own writers call it a warning. Modi said that his party still won more than all his opponents together.",
+    "s": [
+     "r-org-sharda24",
+     "n-aj-2024-06-04"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress",
+   "t": "If the BJP wins and changes the Constitution, India “will be on fire”, he said in Delhi.",
+   "s": [
+    "w-ge24"
+   ]
+  },
+  {
+   "who": "Mamata Banerjee, Trinamool",
+   "t": "She fought alone in Bengal, against the BJP and the Left, and won 29 of 42 seats.",
+   "s": [
+    "w-ge24"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Modi mean the Muslims on 21 April?",
+   "t": "He denies it. In the same speech he had said that the Congress gives Muslims the first right to the nation’s wealth.",
+   "s": [
+    "n-aj-2024-05-25"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi",
+  "sitaram-yechury",
+  "mamata-banerjee",
+  "chandrababu-naidu",
+  "nitish-kumar"
+ ]
+}

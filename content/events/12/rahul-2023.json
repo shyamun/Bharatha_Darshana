@@ -1,0 +1,395 @@
+{
+ "id": "rahul-2023",
+ "chapter": 12,
+ "n": 12,
+ "when": "7 September 2022 to 7 August 2023",
+ "start": "2022-09-07",
+ "place": "Kanyakumari, Srinagar, Surat and New Delhi",
+ "touches": [
+  "tamil-nadu",
+  "kerala",
+  "karnataka",
+  "gujarat",
+  "jammu-and-kashmir",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Kanyakumari",
+   "lon": 77.55,
+   "lat": 8.08
+  },
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Surat",
+   "lon": 72.83,
+   "lat": 21.17
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "On foot, and out of the house",
+ "oneLine": "The heir of a famous family walks from the south to the north of India. Two months later a joke about a name costs him his seat in Parliament.",
+ "story": [
+  {
+   "h": "The walk",
+   "d": "7 September 2022 to 30 January 2023",
+   "p": [
+    {
+     "t": "{rahul-gandhi|Rahul Gandhi}, 52, has led the Congress into a heavy defeat in 2019 and given up its presidency. On 7 September 2022 he sets out on foot from Kanyakumari, the southern tip of India. He walks some 23 kilometres a day and sleeps in a container on a lorry. Film people, a former head of the central bank and many others walk a stretch with him. On 30 January 2023 the walk ends in Srinagar.",
+     "s": [
+      "w-bharatjodo",
+      "w-rahulgandhi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One sentence",
+   "d": "April 2019 to March 2023",
+   "p": [
+    {
+     "t": "At an election meeting in Kolar in 2019 he had asked why all thieves are called Modi. A politician of the BJP in Gujarat who is called Modi himself went to court. On 23 March 2023 a judge in Surat gives Gandhi two years in prison, the most that the law allows. He is let out on bail.",
+     "s": [
+      "w-rahulgandhi",
+      "n-aj-2023-08-04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The day after",
+   "d": "24 March 2023",
+   "p": [
+    {
+     "t": "Whoever is sentenced to two years loses his seat. The very next day the office of the lower house declares Gandhi’s place empty. He says that it is about something else: “I have been disqualified because the prime minister … is scared of the next speech that is going to come on Adani.” The BJP says that a court has judged, and nobody else.",
+     "s": [
+      "n-aj-2023-03-25",
+      "w-rahulgandhi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Back again",
+   "d": "4 to 7 August 2023",
+   "p": [
+    {
+     "t": "The courts in Gujarat, up to the High Court, leave the judgment as it is. On 4 August the Supreme Court puts it on ice. The words were not in good taste, say the judges, and a man in public life should be more careful. But nobody had explained why it had to be the longest sentence, and the voters of his seat were being punished too. Three days later he is back. In June 2024 he becomes leader of the opposition.",
+     "s": [
+      "n-aj-2023-08-04",
+      "w-rahulgandhi"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2023-03-25"
+   ],
+   "h": "India’s Gandhi promises to fight on after removal as MP",
+   "t": [
+    "I am not scared of them.",
+    "I have been disqualified because the prime minister … is scared of the next speech that is going to come on Adani."
+   ],
+   "note": {
+    "t": "The speaker is Rahul Gandhi.",
+    "s": [
+     "n-aj-2023-03-25"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2023-08-04"
+   ],
+   "h": "India’s Supreme Court suspends Rahul Gandhi’s defamation conviction",
+   "t": [
+    "ought to have been more careful while making public speeches",
+    "This is the victory of truth…it will cost Modi heavily."
+   ],
+   "note": {
+    "t": "The first words are those of Justice B. R. Gavai, the second those of Adhir Ranjan Chowdhury of the Congress.",
+    "s": [
+     "n-aj-2023-08-04"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "7 September 2022",
+    "t": "The walk begins in Kanyakumari.",
+    "s": [
+     "w-bharatjodo"
+    ]
+   },
+   {
+    "d": "30 January 2023",
+    "t": "It ends in Srinagar.",
+    "s": [
+     "w-bharatjodo"
+    ]
+   },
+   {
+    "d": "24 March 2023",
+    "t": "Rahul Gandhi loses his seat.",
+    "s": [
+     "w-rahulgandhi"
+    ]
+   },
+   {
+    "d": "7 August 2023",
+    "t": "He is a member of Parliament again.",
+    "s": [
+     "w-rahulgandhi"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "The walk",
+    "v": "About 4,000 kilometres",
+    "note": "In some 136 days, through twelve states and two territories",
+    "s": [
+     "w-bharatjodo"
+    ]
+   },
+   {
+    "k": "The sentence",
+    "v": "2 years",
+    "note": "23 March 2023, for insult",
+    "s": [
+     "w-rahulgandhi"
+    ]
+   },
+   {
+    "k": "Without a seat",
+    "v": "136 days",
+    "note": "24 March to 7 August 2023",
+    "s": [
+     "w-rahulgandhi",
+     "n-aj-2023-08-04"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "They silence whoever asks about Adani",
+  "right": "Nobody stands above the law"
+ },
+ "speakers": {
+  "left": "The CPI(M), September 2022, and its Central Committee, April 2023.",
+  "right": "J. P. Nadda of the BJP, March 2023, and Anshul Pandey in Organiser, December 2022."
+ },
+ "agree": [
+  {
+   "t": "What he was sentenced for were words at an election meeting, and nothing else.",
+   "s": [
+    "l-cpim-ccapr23",
+    "r-org-nadda23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the walk worth?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2022"
+     }
+    ],
+    "t": "The Left had its doubts. Why eighteen days in Kerala, where the Left governs, and two in Uttar Pradesh, where the BJP does? It was one of the “strange ways to fight the BJP-RSS”, wrote the CPI(M), and asked whether he was joining India together or seats: “Bharat Jodo or seat jodo”. The Congress told it to do its homework.",
+    "s": [
+     "k-tnm-seatjodo22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Anshul Pandey, Organiser",
+      "w": "2022"
+     }
+    ],
+    "t": "Nothing, said the Right. The “unfruitful, useless, aimless yatra is a waste of public time and money”, wrote Anshul Pandey. It brought together the forces that want to break India up, and on the way he had spoken ill of Savarkar. It was all “to establish their supremacy”, that of one family.",
+    "s": [
+     "r-org-todo22"
+    ]
+   }
+  },
+  {
+   "q": "Was the sentence just?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "It was a weapon, said the Left. “The BJP’s usage of criminal defamation route to target opposition leaders and disqualify them as MPs has intensified.” It did not stand alone, then: this was a method, the party found. And the highest court found no reason for the longest sentence either.",
+    "s": [
+     "l-cpim-ccapr23",
+     "n-aj-2023-08-04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "J. P. Nadda, BJP",
+      "w": "2023"
+     }
+    ],
+    "t": "A court has spoken, said the Right. And it was not about one man: “Rahul Gandhi calls the entire OBC community thieves”, said J. P. Nadda, for many who bear the name are from the backward castes. He could have said that he was sorry. But he “refuses to apologise”, and that shows a “pathetic and casteist mindset”.",
+    "s": [
+     "r-org-nadda23"
+    ]
+   }
+  },
+  {
+   "q": "Why did it go so fast?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "Because he had asked about Adani, said the Left. “The haste with which he was disqualified is a blatant display” of what this government thinks of its opponents. It would not allow a committee of Parliament on Adani, but it threw out the man who asked for one, within a day.",
+    "s": [
+     "l-cpim-ccapr23",
+     "n-aj-2023-03-25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "J. P. Nadda, BJP",
+      "w": "2023"
+     }
+    ],
+    "t": "Because a court had judged, said the Right. A spokesman of the BJP spoke of “due judicial process”. And Gandhi had long lived on slander, said Nadda; even the highest court had once made him say that he was sorry: “Lies, personal slander, and negative politics are integral to Mr Rahul Gandhi.”",
+    "s": [
+     "r-org-nadda23",
+     "n-aj-2023-03-25"
+    ]
+   }
+  },
+  {
+   "q": "What does it say about India?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "That it is becoming a country of one party, said the Left. “Full-fledged authoritarianism is unfolding along with legalizing political corruption”, wrote the CPI(M). “All independent statutory institutions established by the Constitution are under severe attack.” So the party stood by a rival whom it fights in Kerala.",
+    "s": [
+     "l-cpim-ccapr23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "J. P. Nadda, BJP",
+      "w": "2023"
+     }
+    ],
+    "t": "That the voter has the last word, said the Right. “The people of India did not forgive him in 2019…in 2024, the punishment will be more severe”, said Nadda. In the end the highest court gave Gandhi his seat back, against the wish of the BJP. A dictatorship looks different.",
+    "s": [
+     "r-org-nadda23",
+     "n-aj-2023-08-04"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Central Committee",
+    "when": "April 2023",
+    "text": "Full-fledged authoritarianism is unfolding along with legalizing political corruption.",
+    "s": [
+     "l-cpim-ccapr23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "J. P. Nadda",
+    "role": "President of the BJP",
+    "when": "24 March 2023",
+    "text": "For the last many years he has always reduced levels of political discourse.",
+    "s": [
+     "r-org-nadda23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI(M) mocked the walk and then defended the walker. Which is it?",
+    "a": "Both. In Kerala the Congress is its rival. But a member of Parliament may not be thrown out like that, it says, whoever he is.",
+    "s": [
+     "k-tnm-seatjodo22",
+     "l-cpim-ccapr23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Was two years for a sentence at a meeting in proportion?",
+    "a": "The highest court found that no judge had said why. The BJP had called the judgment due process.",
+    "s": [
+     "n-aj-2023-08-04",
+     "n-aj-2023-03-25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Champat Rai, head of the temple trust in Ayodhya",
+   "t": "He praised the walker: “A 50-year-old ‘young’ man is walking in this chilling weather to know India.”",
+   "s": [
+    "w-bharatjodo"
+   ]
+  },
+  {
+   "who": "Jairam Ramesh, Congress",
+   "t": "The states about to vote had to be left out: one cannot reach them on foot in time.",
+   "s": [
+    "w-bharatjodo"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the walk help the Congress?",
+   "t": "It won Karnataka and Telangana in 2023. In the same year it lost three states in the north to the BJP.",
+   "s": [
+    "w-bharatjodo"
+   ]
+  }
+ ],
+ "people": [
+  "rahul-gandhi",
+  "narendra-modi"
+ ]
+}

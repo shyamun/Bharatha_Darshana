@@ -1,0 +1,352 @@
+{
+ "id": "delhi-2020",
+ "chapter": 12,
+ "n": 2,
+ "state": "delhi",
+ "when": "23 to 29 February 2020",
+ "start": "2020-02-23",
+ "place": "North-east Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "North-east Delhi",
+   "lon": 77.28,
+   "lat": 28.7
+  }
+ ],
+ "title": "Three days in north-east Delhi",
+ "oneLine": "While the American President dines in the city, mobs go from house to house a few kilometres away. 53 people die.",
+ "care": "This is about killings between neighbours, and some of the trials are still open. Who is only accused is not guilty.",
+ "story": [
+  {
+   "h": "The threat",
+   "d": "23 February 2020",
+   "p": [
+    {
+     "t": "For ten weeks people have been protesting in Delhi against the {#12-citizenship-2019|new law on citizenship}. In the north-east of the city women block a road. On 23 February the BJP politician Kapil Mishra speaks at a crossing nearby. He gives the police three days to clear it, or he and his men will come themselves. In the evening the first stones fly. Mishra says that he only wanted the road open.",
+     "s": [
+      "w-delhiriots20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fire",
+   "d": "24 and 25 February",
+   "p": [
+    {
+     "t": "On 24 February President Donald Trump lands in India. In north-east Delhi men with sticks, stones and guns are out. They hunt people of the other faith. At least four mosques burn, and shops and houses of both faiths, most of them of Muslims. The police are too few, and many callers wait in vain. {arvind-kejriwal|Arvind Kejriwal}, who governs Delhi, has no say over the police: they are under the home minister {amit-shah|Amit Shah}.",
+     "s": [
+      "w-delhiriots20",
+      "n-aj-2020-02-26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The dead",
+   "d": "March 2020",
+   "p": [
+    {
+     "t": "53 people die. By the count 36 of them are Muslims and 15 Hindus. The policeman Ratan Lal is shot. Ankit Sharma, a young man of the secret service, is found in a drain. In Parliament Shah praises the police: it had ended the violence within 36 hours.",
+     "s": [
+      "w-delhiriots20",
+      "n-aj-2020-03-13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The courts",
+   "d": "2020 to December 2026",
+   "p": [
+    {
+     "t": "The police charge many of the leaders of the protest, among them the student Umar Khalid: they are said to have planned it all. They deny it. In December 2026 he and Sharjeel Imam are still in jail without a judgment, and the Supreme Court will hear them again in January. In July 2026 a court convicts Tahir Hussain, a former councillor of Kejriwal’s party, and four others of the murder of Ankit Sharma; six are acquitted.",
+     "s": [
+      "w-delhiriots20",
+      "r-org-delhi26",
+      "r-org-umar26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2020-02-26"
+   ],
+   "h": "Mosque set on fire during Delhi’s worst violence in decades",
+   "t": [
+    "Some of the people brought in had gunshot wounds,",
+    "severe shortage"
+   ],
+   "note": {
+    "t": "The first speaker is Rajesh Kalra, a doctor. The second words are Arvind Kejriwal’s, about the police.",
+    "s": [
+     "n-aj-2020-02-26"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2020-03-13"
+   ],
+   "h": "‘Show humanity’: India opposition slams gov’t on Delhi violence",
+   "t": [
+    "Nobody likes riots. Riots shouldn’t take place during any government’s rule,",
+    "we strongly demand the resignation of the home minister,"
+   ],
+   "note": {
+    "t": "The first speaker is Amit Shah, the second Adhir Ranjan Chowdhury of the Congress.",
+    "s": [
+     "n-aj-2020-03-13"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "23 February 2020",
+    "t": "Kapil Mishra’s speech; the first clashes in the evening.",
+    "s": [
+     "w-delhiriots20"
+    ]
+   },
+   {
+    "d": "24 and 25 February 2020",
+    "t": "The worst days, during Donald Trump’s visit.",
+    "s": [
+     "w-delhiriots20"
+    ]
+   },
+   {
+    "d": "13 July 2026",
+    "t": "Tahir Hussain and four others are convicted of the murder of Ankit Sharma.",
+    "s": [
+     "r-org-delhi26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead",
+    "v": "53",
+    "note": "Among them 36 Muslims and 15 Hindus",
+    "s": [
+     "w-delhiriots20"
+    ]
+   },
+   {
+    "k": "Arrested or held",
+    "v": "Over 2,600",
+    "note": "By 11 March 2020, says Amit Shah",
+    "s": [
+     "n-aj-2020-03-13"
+    ]
+   },
+   {
+    "k": "Acquitted in the case of Ankit Sharma",
+    "v": "6 of 11",
+    "note": "13 July 2026",
+    "s": [
+     "r-org-delhi26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The police looked on",
+  "right": "It was planned"
+ },
+ "speakers": {
+  "left": "The CPI(M) and its paper People’s Democracy, February to September 2020.",
+  "right": "Amit Shah in Parliament, March 2020, and Mamta Tyagi and Uday Singh Bhadoriya in Organiser, March 2025 and July 2026."
+ },
+ "agree": [
+  {
+   "t": "The violence had been prepared.",
+   "s": [
+    "l-pd-dilsol20",
+    "r-org-delhi25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who was behind it?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2020"
+     },
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2020"
+     }
+    ],
+    "t": "The preachers of hate from the ruling party, said the Left, and the crowds that they had called. “The pattern of destruction bore clear signs of careful planning to target specific communities”, wrote a committee that went from house to house. Most of the dead were Muslims, and it was their mosques that burned.",
+    "s": [
+     "l-pd-dilsol20",
+     "n-aj-2020-02-26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mamta Tyagi, Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Those who were against the citizenship law, said the Right. Mamta Tyagi wrote of “a coordinated effort by radical Muslim organizations, leftist groups, and student activists”. That it began on the day of Trump’s arrival “suggests a deliberate attempt to embarrass the Indian government on the international stage”.",
+    "s": [
+     "r-org-delhi25"
+    ]
+   }
+  },
+  {
+   "q": "What did the police do?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2020"
+     },
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2020"
+     }
+    ],
+    "t": "Nothing, or worse, said the Left. The police was “either a mute spectator or actively supported the rioters”, wrote the committee. Afterwards it often refused to take down complaints. Its part was “highly questionable”, said the CPI(M), and it asked for an inquiry by a judge of the Supreme Court.",
+    "s": [
+     "l-pd-dilsol20",
+     "l-cpim-probe20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2020"
+     }
+    ],
+    "t": "It held the city, said the Right. {amit-shah|Amit Shah} praised the police for ending the violence within 36 hours. More than 2,600 people had been arrested or held. “Nobody likes riots”, he said, and whoever was guilty would be punished, whatever his faith or party. 300 men had come over from Uttar Pradesh.",
+    "s": [
+     "n-aj-2020-03-13"
+    ]
+   }
+  },
+  {
+   "q": "Are the right people in jail?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2020"
+     }
+    ],
+    "t": "No, said the Left. The police turn a peaceful protest against a law into a plot against the state. It even put the name of {sitaram-yechury|Sitaram Yechury} into its papers. “No condemnation is strong enough for this act of crude partisanship and vengeance”, said his party, and asked for the release of those in jail for their views.",
+    "s": [
+     "l-pd-protest20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Uday Singh Bhadoriya, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "The courts will say, said the Right, and one of them has begun. That Ankit Sharma’s body bore “over fifty injuries” was no story, wrote Uday Singh Bhadoriya after the judgment against Tahir Hussain. He added: “A conviction at trial court is not the final word.” Umar Khalid has been refused bail by the highest court.",
+    "s": [
+     "r-org-delhi26",
+     "r-org-umar26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau",
+    "role": "CPI(M)",
+    "when": "28 February 2020",
+    "text": "the role of Delhi police in preempting the violence is highly questionable",
+    "s": [
+     "l-cpim-probe20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "11 March 2020",
+    "text": "Riots shouldn’t take place during any government’s rule",
+    "s": [
+     "n-aj-2020-03-13"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Hindus died too, and a councillor from outside the BJP has been convicted of murder. Do its papers speak of that?",
+    "a": "The report of its committee tells of victims on both sides, but the texts used here speak mostly of the police and of Muslims.",
+    "s": [
+     "l-pd-dilsol20",
+     "l-cpim-probe20"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If it was a conspiracy of the protesters, why were most of the dead Muslims?",
+    "a": "The texts used here do not answer that. Shah gave no count of the dead by faith.",
+    "s": [
+     "n-aj-2020-03-13",
+     "r-org-delhi25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Judge S. Muralidhar, 26 February 2020",
+   "t": "He asked the police why it had not acted against four politicians of the BJP for their speeches. The same night he was moved to another court; routine, said the government.",
+   "s": [
+    "w-delhiriots20"
+   ]
+  },
+  {
+   "who": "Asaduddin Owaisi, AIMIM, March 2020",
+   "t": "“Do you have any humanity left in you?”, he asked the government in Parliament.",
+   "s": [
+    "n-aj-2020-03-13"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the violence planned, and by whom?",
+   "t": "The police say by leaders of the protest. A commission for minorities of Delhi pointed to politicians of the BJP. No court has given a judgment on a plan so far.",
+   "s": [
+    "n-aj-2020-07-17",
+    "r-org-umar26"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah",
+  "arvind-kejriwal",
+  "sitaram-yechury"
+ ]
+}

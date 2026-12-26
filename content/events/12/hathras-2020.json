@@ -1,0 +1,336 @@
+{
+ "id": "hathras-2020",
+ "chapter": 12,
+ "n": 3,
+ "state": "uttar-pradesh",
+ "when": "14 September 2020 to 2 March 2023",
+ "start": "2020-09-14",
+ "place": "Hathras, Uttar Pradesh",
+ "touches": [
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Hathras",
+   "lon": 78.05,
+   "lat": 27.6
+  }
+ ],
+ "title": "The fire at night",
+ "oneLine": "A young Dalit woman dies after an attack in the fields. The police burn her body at night, while her family stands behind a locked door.",
+ "care": "This is about violence against a woman. Her name is not given here, as the law asks.",
+ "story": [
+  {
+   "h": "In the field",
+   "d": "14 September 2020",
+   "p": [
+    {
+     "t": "In a village near Hathras a woman of 19 goes out with her mother to cut fodder. She belongs to the Dalits, those at the bottom of the order of castes. Later her mother finds her with an injured neck, hardly able to move. She names four men of a higher caste from the neighbourhood. Only after days do the police take down a full complaint.",
+     "s": [
+      "w-hathras20",
+      "n-aj-2020-10-02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Half past two",
+   "d": "29 and 30 September",
+   "p": [
+    {
+     "t": "On 29 September she dies in a hospital in Delhi. In the night the police bring the body to the village and burn it in a field. The family says that it begged for a burial at dawn and was locked in. The police say that the family had agreed, and that they feared unrest.",
+     "s": [
+      "w-hathras20",
+      "n-aj-2020-10-02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The country looks",
+   "d": "October 2020",
+   "p": [
+    {
+     "t": "{rahul-gandhi|Rahul Gandhi} and his sister want to go to the family and are held on the road. The chief minister {yogi-adityanath|Yogi Adityanath} suspends five police officers and calls for the federal police. A senior officer says that no trace of rape was found. Doctors answer that the samples had been taken far too late. The journalist Siddique Kappan is arrested on the way to the village, under the law against terror. He sits for more than two years.",
+     "s": [
+      "n-aj-2020-10-02",
+      "n-aj-2020-10-03",
+      "w-hathras20",
+      "w-kappan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judgment",
+   "d": "2 March 2023",
+   "p": [
+    {
+     "t": "The federal police charge all four with rape and murder. The court sees it otherwise. It convicts one, Sandeep, of causing her death without the intent to kill, and gives him life in prison. It finds no proof of rape and lets the three others go. Both sides have gone to the High Court.",
+     "s": [
+      "w-hathras20",
+      "r-org-hathras23"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2020-10-02"
+   ],
+   "h": "India Dalit rape victim family ‘locked up as police burned body’",
+   "t": [
+    "They locked us inside our home and burned her body.",
+    "Everything happened with the permission of the family members."
+   ],
+   "note": {
+    "t": "The first speaker is the woman’s brother, the second the police officer Brahm Singh.",
+    "s": [
+     "n-aj-2020-10-02"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "14 September 2020",
+    "t": "The attack in the field.",
+    "s": [
+     "w-hathras20"
+    ]
+   },
+   {
+    "d": "29 September 2020",
+    "t": "The woman dies in Delhi.",
+    "s": [
+     "w-hathras20"
+    ]
+   },
+   {
+    "d": "30 September 2020",
+    "t": "Her body is burned before dawn.",
+    "s": [
+     "n-aj-2020-10-02"
+    ]
+   },
+   {
+    "d": "2 March 2023",
+    "t": "One man is convicted, three are acquitted.",
+    "s": [
+     "w-hathras20"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Accused",
+    "v": "4",
+    "note": "One sentenced, three let go",
+    "s": [
+     "w-hathras20"
+    ]
+   },
+   {
+    "k": "Until the first full complaint",
+    "v": "6 days",
+    "note": "14 to 20 September 2020",
+    "s": [
+     "w-hathras20"
+    ]
+   },
+   {
+    "k": "Dalit women raped in Uttar Pradesh in 2019",
+    "v": "Over 500",
+    "note": "By the count of the police",
+    "s": [
+     "n-aj-2020-10-02"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Caste protects its own",
+  "right": "A crime, and those who used it"
+ },
+ "speakers": {
+  "left": "The CPI(M), September 2020, and Brinda Karat in People’s Democracy, January 2024.",
+  "right": "Yogi Adityanath and his government in Swarajya, October 2020, and Organiser, March 2023."
+ },
+ "agree": [
+  {
+   "t": "The police of Hathras did not do its duty.",
+   "s": [
+    "l-pd-hathras20",
+    "n-aj-2020-10-03"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did it come to this?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2020"
+     }
+    ],
+    "t": "Because the men could be sure of their caste, said the Left. “This barbaric caste based rape crime is reflective of the utter lawlessness in UP under the BJP Government”, said the CPI(M). The police had refused to write down the complaint for days. “Her death is the result of the callous approach of the Government.”",
+    "s": [
+     "l-pd-hathras20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "yogi-adityanath",
+      "w": "2020"
+     }
+    ],
+    "t": "Because of a crime, said the Right, and it would be punished. {yogi-adityanath|Yogi Adityanath} suspended the chief of police of the district and four others, and called in the federal police. But there were people who used the dead woman, he said: “attempts are being made to stoke sectarian violence in the state”.",
+    "s": [
+     "r-swa-hathras20",
+     "n-aj-2020-10-03"
+    ]
+   }
+  },
+  {
+   "q": "Why was the body burned at night?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2020"
+     }
+    ],
+    "t": "To hide what had happened, said the Left. The police had burned her, “denying the family the right to give their daughter a dignified funeral”. The judges of the High Court wrote that the deed had shocked their conscience. For the Left it showed how little a Dalit family counts, even in death.",
+    "s": [
+     "l-pd-hathras20",
+     "w-hathras20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Government of Uttar Pradesh",
+      "w": "2020"
+     }
+    ],
+    "t": "To keep the peace, said the government before the Supreme Court: “to avoid large scale violence in the morning”. It had word that people wanted to turn the case into a fight between castes and faiths. Swarajya wrote that the Muslim group PFI had looked at Hathras as “a fertile ground for a pan-UP experiment”. The relatives had agreed, said the police; the relatives deny it.",
+    "s": [
+     "n-dh-2020-10-06",
+     "r-swa-hathras20",
+     "n-aj-2020-10-02"
+    ]
+   }
+  },
+  {
+   "q": "Was the judgment just?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2024"
+     }
+    ],
+    "t": "No, said the Left. The dying woman had named the men, and the court did not believe her. The three “are walking around the village like victors”, {brinda-karat|Brinda Karat} heard from the family, and “it is we who are the prisoners”, with guards at the door. The state did not even appeal.",
+    "s": [
+     "l-pd-brinda24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2023"
+     }
+    ],
+    "t": "The court weighed the evidence, said the Right. It had not believed that she was raped, and one man got life in prison. Organiser let both sides speak: the lawyer of the dead woman, and the lawyer of the acquitted, who asked: “Why did our boys need to spend time in jail for no fault of theirs?”",
+    "s": [
+     "r-org-hathras23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "brinda-karat",
+    "who": "Brinda Karat",
+    "role": "CPI(M)",
+    "when": "28 January 2024",
+    "text": "Hathras is a metaphor for injustice, cruelty and the implementation of the Manu code against dalits and women",
+    "s": [
+     "l-pd-brinda24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Swarajya",
+    "role": "Magazine of the Right",
+    "when": "8 October 2020",
+    "text": "Hathras was being looked at by PFI as a fertile ground for a pan-UP experiment.",
+    "s": [
+     "r-swa-hathras20"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The federal police found no proof of a rape that the court would accept. Does that change nothing?",
+    "a": "Not for {brinda-karat|Brinda Karat}. The words of the dying woman should have been enough, she writes.",
+    "s": [
+     "l-pd-brinda24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If there was nothing to hide, why did the family have to stay behind a locked door?",
+    "a": "The police deny that it was locked in. The High Court did not find the night burning right.",
+    "s": [
+     "n-aj-2020-10-02",
+     "w-hathras20"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The brother of the dead woman",
+   "t": "“The last time we saw her face was just after the post-mortem was done.”",
+   "s": [
+    "n-aj-2020-10-02"
+   ]
+  },
+  {
+   "who": "Asha Kowtal, for the rights of Dalit women",
+   "t": "“There is absolute state failure in protecting our right to life.”",
+   "s": [
+    "n-aj-2020-10-02"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the woman raped?",
+   "t": "She said so before she died, and the federal police charged four men with it. The court did not find it proven in 2023. The appeals are open, as far as could be found.",
+   "s": [
+    "w-hathras20",
+    "r-org-hathras23"
+   ]
+  }
+ ],
+ "people": [
+  "yogi-adityanath",
+  "rahul-gandhi",
+  "brinda-karat"
+ ]
+}

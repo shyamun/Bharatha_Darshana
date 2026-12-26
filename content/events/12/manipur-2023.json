@@ -1,0 +1,350 @@
+{
+ "id": "manipur-2023",
+ "chapter": 12,
+ "n": 14,
+ "state": "manipur",
+ "when": "3 May 2023 to 2026",
+ "start": "2023-05-03",
+ "place": "Imphal and Churachandpur, Manipur",
+ "touches": [
+  "manipur"
+ ],
+ "pins": [
+  {
+   "n": "Imphal",
+   "lon": 93.94,
+   "lat": 24.81
+  },
+  {
+   "n": "Churachandpur",
+   "lon": 93.68,
+   "lat": 24.33
+  }
+ ],
+ "title": "The valley and the hills",
+ "oneLine": "Two peoples have lived side by side in a small state. Within three days a border runs through it, and nobody dares to cross.",
+ "care": "This is about killings and violence against women. The conflict is not over, and most of its cases have not been tried.",
+ "story": [
+  {
+   "h": "The march",
+   "d": "3 May 2023",
+   "p": [
+    {
+     "t": "In the valley around Imphal live the Meitei, more than half of the people. In the hills live tribes, among them the Kuki-Zo. Only tribes may buy land in the hills. In April the High Court asks the state to look at the Meitei’s wish to be counted as a tribe too. On 3 May thousands march against it in the hills. That evening the first houses burn, on both sides.",
+     "s": [
+      "w-manipurviol",
+      "k-pio-manipur26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two countries",
+   "d": "May to July 2023",
+   "p": [
+    {
+     "t": "Kuki flee from the valley, Meitei from the hills. Thousands of guns are taken from the police. Soldiers stand between the two, and nobody crosses the line. The internet is shut off for weeks. The chief minister {n-biren-singh|N. Biren Singh} of the BJP was a footballer and then founded a paper in the language of the Meitei. The Kuki do not trust him. {amit-shah|Amit Shah} comes for four days and talks with both.",
+     "s": [
+      "w-manipurviol",
+      "w-biren",
+      "r-org-shahman23",
+      "r-swa-manipur23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "26 seconds",
+   "d": "19 July to 10 August 2023",
+   "p": [
+    {
+     "t": "On 19 July a short film goes round. It was taken on 4 May: a crowd of men drives two naked Kuki women across a field. The families had gone to the police long before. On the next day {narendra-modi|Narendra Modi} speaks of Manipur for the first time; every society must be ashamed, he says. The opposition moves a vote of no confidence so that he will speak in Parliament. It loses.",
+     "s": [
+      "n-aj-2023-07-20",
+      "w-manipurviol"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No end",
+   "d": "2024 to 2026",
+   "p": [
+    {
+     "t": "In February 2025 Biren Singh resigns, and Delhi rules the state for a year. Since February 2026 there is a government of the BJP again. In September 2026 its minister counts 306 dead and 49 missing. The government had counted some 60,000 people driven from their homes.",
+     "s": [
+      "k-pio-manipur26",
+      "w-biren",
+      "w-manipurviol"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2023-07-20"
+   ],
+   "h": "Outrage in India over video of Manipur women paraded naked, raped",
+   "t": [
+    "Any civil society should be ashamed by it.",
+    "In a constitutional democracy, it is unacceptable."
+   ],
+   "note": {
+    "t": "The first speaker is Narendra Modi, the second the chief justice D. Y. Chandrachud.",
+    "s": [
+     "n-aj-2023-07-20"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "3 May 2023",
+    "t": "A march in the hills; in the evening the violence begins.",
+    "s": [
+     "k-pio-manipur26"
+    ]
+   },
+   {
+    "d": "20 July 2023",
+    "t": "Narendra Modi speaks about Manipur for the first time.",
+    "s": [
+     "n-aj-2023-07-20"
+    ]
+   },
+   {
+    "d": "9 February 2025",
+    "t": "N. Biren Singh resigns.",
+    "s": [
+     "w-biren"
+    ]
+   },
+   {
+    "d": "4 February 2026",
+    "t": "A new government of the BJP takes office.",
+    "s": [
+     "k-pio-manipur26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead",
+    "v": "306",
+    "note": "Until 31 August 2026, says the state",
+    "s": [
+     "k-pio-manipur26"
+    ]
+   },
+   {
+    "k": "Driven from home",
+    "v": "Over 60,000",
+    "note": "By the government’s count",
+    "s": [
+     "w-manipurviol"
+    ]
+   },
+   {
+    "k": "Until the Prime Minister spoke",
+    "v": "78 days",
+    "note": "3 May to 20 July 2023",
+    "s": [
+     "n-aj-2023-07-20",
+     "w-manipurviol"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A state on fire, and silence in Delhi",
+  "right": "An old quarrel, and a hard road to peace"
+ },
+ "speakers": {
+  "left": "John Brittas, July 2023, and Mariam Dhawale, August 2023, in People’s Democracy.",
+  "right": "Amit Shah in Parliament, August 2023, Dattatreya Hosabale of the RSS, June 2023, and Jaideep Mazumdar in Swarajya, June 2023."
+ },
+ "agree": [
+  {
+   "t": "Without trust between the two peoples there is no peace.",
+   "s": [
+    "l-pd-brittas23",
+    "r-swa-manipur23",
+    "r-org-rssman23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What set Manipur on fire?",
+   "left": {
+    "by": [
+     {
+      "n": "John Brittas, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "Politics that sets one against the other, said the Left. “No riot can persist for more than 24 hours unless sanctioned by the government or dominant ideology”, wrote John Brittas. The Kuki had been painted as infiltrators. And “instead of being a peacemaker”, wrote Brittas, the chief minister stood in the way of peace.",
+    "s": [
+     "l-pd-brittas23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "A chain of events, said the Right. {amit-shah|Amit Shah} spoke of “a situational racial violence, and it should not be made into a political issue”. For six years there had been no day of curfew or blockade in Manipur. People had come over the border, which the government wanted to stop, and “rumours have created an atmosphere of mistrust”.",
+    "s": [
+     "r-pib-shahman23"
+    ]
+   }
+  },
+  {
+   "q": "Why did the Prime Minister say nothing for so long?",
+   "left": {
+    "by": [
+     {
+      "n": "John Brittas, CPI(M)",
+      "w": "2023"
+     },
+     {
+      "n": "Mariam Dhawale, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "Because it did not fit his picture, said the Left. “Manipur has been on fire for over two months now, while our prime minister remains conspicuously silent”, wrote Brittas. When women of the Left came to the camps, they heard: “We are helpless and powerless. Our lives have been destroyed.” The women asked him to act at last.",
+    "s": [
+     "l-pd-brittas23",
+     "l-pd-dhawale23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "He had not been silent, said the Right, he had acted. {narendra-modi|Narendra Modi} had called him at four in the morning, Shah told Parliament; 36,000 guards had been sent. The film was “a very unfortunate incident”, and nine men had been arrested over it. “Violence is slowly decreasing and it should not be reignited.”",
+    "s": [
+     "r-pib-shahman23"
+    ]
+   }
+  },
+  {
+   "q": "How can the two live together again?",
+   "left": {
+    "by": [
+     {
+      "n": "Mariam Dhawale, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "With another government, justice and bread, said the Left. The women’s team saw more than 55,000 people in 350 camps, and “food and nutrition are a casualty”. “The divisions between the communities who have lived peacefully with each other is now deep.” Their first demand was that {n-biren-singh|Biren Singh} must go at once.",
+    "s": [
+     "l-pd-dhawale23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaideep Mazumdar, Swarajya",
+      "w": "2023"
+     },
+     {
+      "n": "Dattatreya Hosabale, RSS",
+      "w": "2023"
+     }
+    ],
+    "t": "First the guns must go, said the Right. “Till both sides are demilitarised and disarmed, peace will remain elusive”, wrote Jaideep Mazumdar. And he said openly: “The Kukis simply do not trust Biren Singh and his administration.” The RSS asked for talks: “there is no place for violence and hatred in a democratic setup.”",
+    "s": [
+     "r-swa-manipur23",
+     "r-org-rssman23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Mariam Dhawale",
+    "role": "AIDWA, CPI(M)",
+    "when": "20 August 2023",
+    "text": "Manipur is a state in pain.",
+    "s": [
+     "l-pd-dhawale23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Dattatreya Hosabale",
+    "role": "General secretary of the RSS",
+    "when": "18 June 2023",
+    "text": "there is no place for violence and hatred in a democratic setup",
+    "s": [
+     "r-org-rssman23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Violence between these peoples is much older than the BJP. Is it fair to blame only one party?",
+    "a": "The Left does not deny the old wounds. It asks why nobody stopped the fire for more than two months.",
+    "s": [
+     "l-pd-brittas23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If all was done, why did the violence last for years?",
+    "a": "Swarajya wrote after six weeks already that few of the measures worked. In 2025 the chief minister had to go.",
+    "s": [
+     "r-swa-manipur23",
+     "w-biren"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Kimmoui Lhouvum, from the hills",
+   "t": "“Justice no longer exists for us.”",
+   "s": [
+    "n-aj-2023-07-20"
+   ]
+  },
+  {
+   "who": "D. Y. Chandrachud, chief justice, 20 July 2023",
+   "t": "If the government did not act, the court would.",
+   "s": [
+    "n-aj-2023-07-20"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the state take sides?",
+   "t": "The Kuki say that the police sided with the Meitei, and Human Rights Watch asked for an inquiry into it. The state said that it was doing its duty.",
+   "s": [
+    "w-manipurviol",
+    "r-swa-manipur23"
+   ]
+  }
+ ],
+ "people": [
+  "n-biren-singh",
+  "amit-shah",
+  "narendra-modi"
+ ]
+}

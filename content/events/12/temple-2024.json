@@ -1,0 +1,393 @@
+{
+ "id": "temple-2024",
+ "chapter": 12,
+ "n": 14,
+ "when": "22 January 2024 to 4 June 2024",
+ "start": "2024-01-22",
+ "place": "Ayodhya, Uttar Pradesh",
+ "touches": [
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Ayodhya",
+   "lon": 82.2,
+   "lat": 26.8
+  },
+  {
+   "n": "Dhannipur",
+   "lon": 81.95,
+   "lat": 26.77
+  }
+ ],
+ "title": "The day the offices closed",
+ "oneLine": "A Prime Minister opens a temple where a mosque once stood. The offices of the state close for half a day. Some of the invited stay away.",
+ "story": [
+  {
+   "h": "A house for Ram",
+   "d": "2020 to 2023",
+   "p": [
+    {
+     "t": "Since {#12-ayodhya-2019|the judgment of 2019} the temple has been growing in Ayodhya, of stone, 110 metres long. It is paid for by gifts: more than 120 million times somebody has given something. The town around it gets wide roads, a railway station and an airport. Shops have to make room. The trader Nand Kumar Gupta says that 1,600 of them have gone altogether.",
+     "s": [
+      "w-rammandir",
+      "n-aj-2024-02-01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who goes and who does not",
+   "d": "December 2023 and January 2024",
+   "p": [
+    {
+     "t": "The opening is to be on 22 January 2024, a few months before an election. Actors, officers, holy men and rich men are invited. {sitaram-yechury|Sitaram Yechury} of the CPI(M) declines in December. In January the Congress declines too: this is an event of the RSS and the BJP. None of the four highest priests of the Shankara order comes. Some of them find that one may not open a temple that is not finished.",
+     "s": [
+      "k-scr-cong24",
+      "l-cpim-ayinv23",
+      "w-rammandir"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "22 January",
+   "d": "22 January 2024",
+   "p": [
+    {
+     "t": "{narendra-modi|Narendra Modi} has fasted for eleven days. At a quarter past twelve he walks into the temple and performs the rites before the figure of the child Ram. Beside him is {mohan-bhagwat|Mohan Bhagwat} of the RSS. The offices of the central government stay closed until the afternoon. “Our Ram has come”, says Modi outside. It is not a date in the calendar, it is a new era.",
+     "s": [
+      "w-rammandir",
+      "r-swj-temple24",
+      "n-aj-2024-01-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The morning after",
+   "d": "January 2024 to 2026",
+   "p": [
+    {
+     "t": "The next day half a million people press at the gates. Muslims in several towns report insults and blows in those days. In June the country votes, and the BJP loses the seat to which Ayodhya belongs. The temple is finished in November 2025. In June 2026 gifts are missing. Eight people are arrested, some of whom had counted the money, and the general secretary of the trust steps down; whether he did wrong no court has said.",
+     "s": [
+      "w-rammandir",
+      "k-aj-poison24",
+      "k-aj-up24",
+      "k-aj-temple26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2024-01-22"
+   ],
+   "h": "India’s Modi opens Ram temple built on site of demolished mosque in Ayodhya",
+   "t": [
+    "January 22, 2024 is not merely a date in the calendar but heralds the advent of a new era."
+   ],
+   "front": 1
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2024-02-01"
+   ],
+   "h": "India’s Ayodhya wakes up to harsh realities after Modi’s Ram temple event",
+   "t": [
+    "It was a flood of people. You could only see endless heads",
+    "The upcoming economic prosperity in Ayodhya is for the big corporates, not us."
+   ],
+   "note": {
+    "t": "The first speaker runs a guesthouse, Brijesh Pathak. The second is the trader Nand Kumar Gupta.",
+    "s": [
+     "n-aj-2024-02-01"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 August 2020",
+    "t": "The first stone.",
+    "s": [
+     "w-rammandir"
+    ]
+   },
+   {
+    "d": "10 January 2024",
+    "t": "The Congress declines the invitation.",
+    "s": [
+     "k-scr-cong24"
+    ]
+   },
+   {
+    "d": "22 January 2024",
+    "t": "Narendra Modi opens the temple.",
+    "s": [
+     "w-rammandir"
+    ]
+   },
+   {
+    "d": "25 November 2025",
+    "t": "The temple is finished.",
+    "s": [
+     "w-rammandir"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Gifts for the temple",
+    "v": "More than 127 million",
+    "note": "About 50 billion rupees in all",
+    "s": [
+     "w-rammandir"
+    ]
+   },
+   {
+    "k": "Visitors on the first day",
+    "v": "More than 500,000",
+    "note": "23 January 2024",
+    "s": [
+     "w-rammandir",
+     "n-aj-2024-02-01"
+    ]
+   },
+   {
+    "k": "Seats of the BJP in Uttar Pradesh",
+    "v": "62, then 33",
+    "note": "2019 and 2024, of 80",
+    "s": [
+     "w-ge19",
+     "k-aj-up24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The state on its knees before one faith",
+  "right": "Ram has come home"
+ },
+ "speakers": {
+  "left": "The CPI(M), December 2023 and January 2024, and Ashok Dhawale in The Marxist, 2024.",
+  "right": "Narendra Modi at the temple, January 2024, and Ramlal of the RSS in Organiser, March 2024."
+ },
+ "agree": [
+  {
+   "t": "Everybody may believe and pray as they wish.",
+   "s": [
+    "l-pd-ccjan24",
+    "r-swj-temple24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "May a Prime Minister open a temple?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2023"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "Not as Prime Minister, said the Left. “Religion is a personal choice not to be converted into an instrument for political gain”, wrote the CPI(M) when it declined. After the day it spoke of “a State sponsored event directly involving the prime minister”. It had “virtually sounded the death knell of secularism”.",
+    "s": [
+     "l-cpim-ayinv23",
+     "l-pd-ccjan24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "He may, said the Right, because Ram belongs to the country. “Lord Ram is India’s faith, foundation, idea, law, consciousness”, said {narendra-modi|Narendra Modi}. One must widen one’s heart “from Dev to Desh, Ram to Rashtra – from deity to nation”. The state had not taken a mosque. A court had decided.",
+    "s": [
+     "r-pib-temple24"
+    ]
+   }
+  },
+  {
+   "q": "Whose day was it?",
+   "left": {
+    "by": [
+     {
+      "n": "Ashok Dhawale, CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "The day of the BJP and of the rich, said the Left. There was “the prime minister acting as the high priest”, wrote Ashok Dhawale, and among the guests of honour sat men like Gautam Adani. A house of prayer was turned into a sign of the nation, and those who pray elsewhere were left standing outside.",
+    "s": [
+     "l-cpim-tenyears24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ramlal, RSS, in Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "Everybody’s, said the Right. “In Ayodhya, regardless of caste, class, or region, everyone was equal”, wrote Ramlal of the RSS. The day had been built around religious and social themes, and no chief minister but that of Uttar Pradesh had been invited. It “surpassed the boundaries of caste, status, language, state-hood or religious-beliefs”.",
+    "s": [
+     "r-org-ramlal24"
+    ]
+   }
+  },
+  {
+   "q": "Was it a victory over the Muslims?",
+   "left": {
+    "by": [
+     {
+      "n": "Ashok Dhawale, CPI(M)",
+      "w": "2024"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "It was meant to be one, said the Left. Behind it stands “a political project to establish a ‘Hindu Rashtra’ based on hate and exclusion”, wrote Dhawale. The law that protects all other old places of prayer “will now be put in cold storage”, the party feared, and the next mosques were already on the list.",
+    "s": [
+     "l-cpim-tenyears24",
+     "l-pd-ccjan24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "No, said the Right. “This occasion is not just about victory, but also about humility”, said Modi. “Ram is not fire, Ram is energy. Ram is not a dispute, Ram is the solution.” Some had said that the country would burn if the temple was built. It had not. “Ram is not just ours, Ram belongs to everyone.”",
+    "s": [
+     "r-swj-temple24",
+     "r-pib-temple24"
+    ]
+   }
+  },
+  {
+   "q": "Did it help the BJP?",
+   "left": {
+    "by": [
+     {
+      "n": "Ashok Dhawale, CPI(M)",
+      "w": "2024"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "Less than it had hoped, said the Left. In January the party had feared “the blatant misuse of religious sentiments”. But in June the temple “could not stop the big electoral setbacks that the BJP received in Uttar Pradesh”. People had voted about work and prices. And in the first monsoon, Dhawale added, it leaked.",
+    "s": [
+     "l-pd-ccjan24",
+     "l-cpim-tenyears24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "The Right said that one does not build a temple for votes. For centuries people had waited for this day: “Our Ramlalla will no longer live in the tent”, said Modi. He even asked the god to forgive that it had taken so long. “This is Bharat’s time! This is a historic time!”",
+    "s": [
+     "r-swj-temple24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Reply to the invitation",
+    "when": "26 December 2023",
+    "text": "the State in India, under the constitution should have no religious affiliation",
+    "s": [
+     "l-cpim-ayinv23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, in Ayodhya",
+    "when": "22 January 2024",
+    "text": "Ram is not fire, Ram is energy. Ram is not a dispute, Ram is the solution.",
+    "s": [
+     "r-swj-temple24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Does the Left look down on what most Indians believe?",
+    "a": "It says that it respects the faith of everybody as a private choice. Its quarrel is with the state that takes part, not with those who pray.",
+    "s": [
+     "l-pd-ccjan24",
+     "l-cpim-ayinv23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If Ram belongs to all, why did the highest priests and the opposition stay away?",
+    "a": "The priests gave different reasons. The texts used here do not say what the Right thinks of those who stayed away.",
+    "s": [
+     "w-rammandir",
+     "k-scr-cong24"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Apoorvanand, professor in Delhi",
+   "t": "“This temple is a celebration of victory of violence against Muslims and it has been legitimised.”",
+   "s": [
+    "k-aj-poison24"
+   ]
+  },
+  {
+   "who": "Jairam Ramesh, Congress",
+   "t": "“Religion is a personal matter.” The RSS and the BJP “have long made a political project of the temple in Ayodhya”.",
+   "s": [
+    "k-scr-cong24"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who took the missing gifts?",
+   "t": "The state government has had it looked into, but the report was not public in June 2026. Eight people were arrested. “We have been betrayed”, says a worshipper of 65, Brajesh Kumar.",
+   "s": [
+    "k-aj-temple26"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "mohan-bhagwat",
+  "sitaram-yechury"
+ ]
+}

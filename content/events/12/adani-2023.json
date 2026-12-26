@@ -1,0 +1,403 @@
+{
+ "id": "adani-2023",
+ "chapter": 12,
+ "n": 11,
+ "when": "24 January 2023 to September 2026",
+ "start": "2023-01-24",
+ "place": "Ahmedabad and New Delhi",
+ "touches": [
+  "gujarat",
+  "delhi",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Ahmedabad",
+   "lon": 72.58,
+   "lat": 23.03
+  },
+  {
+   "n": "Mumbai",
+   "lon": 72.83,
+   "lat": 18.94
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "The third-richest man",
+ "oneLine": "A small firm in New York writes a report about a big one in Ahmedabad. In a month 150 billion dollars are gone, and Parliament stands still.",
+ "story": [
+  {
+   "h": "A man from Ahmedabad",
+   "d": "1988 to 2022",
+   "p": [
+    {
+     "t": "Gautam Adani, born in 1962, starts out as a trader in Ahmedabad. In 2022 he owns harbours, airports, coal mines and power stations, and is the third-richest man in the world. He has known {narendra-modi|Narendra Modi} since his time in Gujarat. Critics say that the state has helped him to rise. Both men have always denied it.",
+     "s": [
+      "w-adani"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The report",
+   "d": "24 January 2023",
+   "p": [
+    {
+     "t": "On 24 January 2023 the American firm Hindenburg Research publishes a report. The Adani group has pushed up the price of its own shares for decades and falsified its books, it says. Hindenburg earns money when the shares fall, and says so. The group answers on 413 pages: this is an attack on India. But the shares fall and fall. By the end of February 150 billion dollars have gone.",
+     "s": [
+      "w-hindenburg",
+      "w-adani"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Uproar",
+   "d": "February and March 2023",
+   "p": [
+    {
+     "t": "The state insurance LIC and the biggest state bank have money in Adani’s firms. The Congress marches to their doors. In Parliament {rahul-gandhi|Rahul Gandhi} asks what binds Modi and Adani. The opposition wants a committee of both houses. The government refuses, and sittings end in shouting.",
+     "s": [
+      "n-aj-2023-02-06",
+      "l-cpim-ccapr23",
+      "w-rahulgandhi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The answers",
+   "d": "2024 to 2026",
+   "p": [
+    {
+     "t": "In January 2024 the Supreme Court leaves the case to the watchdog of the stock market, SEBI. In September 2025 SEBI finds no breach of the rules. Hindenburg has closed by then. In November 2024 prosecutors in America charge Adani with bribery for contracts for solar power; he denies it. In 2026 the American government wants to drop the case, and a judge does not let it go so easily.",
+     "s": [
+      "n-aj-2024-01-03",
+      "k-aj-sebi25",
+      "w-hindenburg",
+      "w-adani"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2023-02-06"
+   ],
+   "h": "Adani sell-off continues amid protests by India’s opposition",
+   "t": [
+    "another sell-off that drove their market loss to $112bn in less than two weeks",
+    "evaluated on its own merit"
+   ],
+   "note": {
+    "t": "The first line is about seven firms of the group. The second is from the largest bank of the state: so it will look at any new loan for Adani.",
+    "s": [
+     "n-aj-2023-02-06"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2024-01-03"
+   ],
+   "h": "India’s Adani gets top court relief on further probe over Hindenburg report",
+   "t": [
+    "the facts of this case do not warrant",
+    "does not suffer from irregularity"
+   ],
+   "note": {
+    "t": "Both are words of the judges. The first is about moving the inquiry to others, the second about the rules of the watchdog.",
+    "s": [
+     "n-aj-2024-01-03"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 January 2023",
+    "t": "Hindenburg Research publishes its report.",
+    "s": [
+     "w-hindenburg"
+    ]
+   },
+   {
+    "d": "1 February 2023",
+    "t": "Adani calls off a large sale of new shares.",
+    "s": [
+     "w-adani"
+    ]
+   },
+   {
+    "d": "3 January 2024",
+    "t": "The Supreme Court leaves the inquiry to the watchdog SEBI.",
+    "s": [
+     "n-aj-2024-01-03"
+    ]
+   },
+   {
+    "d": "18 September 2025",
+    "t": "SEBI finds no breach.",
+    "s": [
+     "k-aj-sebi25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Value lost by the end of February 2023",
+    "v": "150 billion dollars",
+    "note": "All firms of the group together",
+    "s": [
+     "w-hindenburg"
+    ]
+   },
+   {
+    "k": "Rank of Gautam Adani among the rich of the world",
+    "v": "From 3 to about 30",
+    "note": "Within a month",
+    "s": [
+     "w-hindenburg"
+    ]
+   },
+   {
+    "k": "Pages of the reply",
+    "v": "413",
+    "note": "29 January 2023",
+    "s": [
+     "w-adani"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The Prime Minister’s friend",
+  "right": "An attack on India"
+ },
+ "speakers": {
+  "left": "Nilotpal Basu and Sanjay Roy in People’s Democracy, February 2023.",
+  "right": "Yatharth Sikka, February 2023, and Pathikrit Payne, December 2024, in Organiser."
+ },
+ "agree": [
+  {
+   "t": "Where a crime is alleged in India, Indian courts have to judge it.",
+   "s": [
+    "l-pd-basu23",
+    "r-org-wealth24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the report show?",
+   "left": {
+    "by": [
+     {
+      "n": "Nilotpal Basu, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "The “largest con in corporate history”, quoted Nilotpal Basu of the CPI(M). He wrote of a net of 578 smaller firms and of shell companies in Mauritius, and that eight of the leading people were of one family. The group had acted with “an air of impunity”, because it knew who held a hand over it.",
+    "s": [
+     "l-pd-basu23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Yatharth Sikka, Organiser",
+      "w": "2023"
+     }
+    ],
+    "t": "How one makes a story, said the Right. “The attack by Hindenburg Research on the Adani Group is a very well-planned and coordinated one”, wrote Yatharth Sikka. It had begun years before, with groups in Australia that fought a coal mine. In India a circle of leftist writers had carried it on.",
+    "s": [
+     "r-org-hit23"
+    ]
+   }
+  },
+  {
+   "q": "Did the state help him?",
+   "left": {
+    "by": [
+     {
+      "n": "Nilotpal Basu, CPI(M)",
+      "w": "2023"
+     },
+     {
+      "n": "Sanjay Roy, People’s Democracy",
+      "w": "2023"
+     }
+    ],
+    "t": "Everywhere, said the Left. In Gujarat he had got land “at a throw away price”, wrote Basu, and the turnover of his firms had grown 24 times between 2001 and 2014, when Modi governed there. Sanjay Roy spoke of a “concentration of economic power by direct patronage from the PMO”, the office of the Prime Minister.",
+    "s": [
+     "l-pd-basu23",
+     "l-pd-roy23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Pathikrit Payne, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "He builds what India needs, said the Right, harbours, roads and power. A strong country needs strong firms: “India’s strategic autonomy is derived from growing strength of its economy.” One had to stop “perceiving Indian companies in denigrating manner”, wrote Pathikrit Payne. The highest court and the watchdog had found nothing against him.",
+    "s": [
+     "r-org-wealth24",
+     "n-aj-2024-01-03",
+     "k-aj-sebi25"
+    ]
+   }
+  },
+  {
+   "q": "Is an attack on Adani an attack on India?",
+   "left": {
+    "by": [
+     {
+      "n": "Sanjay Roy, People’s Democracy",
+      "w": "2023"
+     }
+    ],
+    "t": "That is the trick, said the Left. “Corporate interests appear to be synonymous to national interests”, wrote Sanjay Roy, but that is an “optical illusion”. India is not one man’s firm. The bill is paid by “the small retail investors in the stock market who suffer the most”, and by those insured with the state.",
+    "s": [
+     "l-pd-roy23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Pathikrit Payne, Organiser",
+      "w": "2024"
+     },
+     {
+      "n": "Yatharth Sikka, Organiser",
+      "w": "2023"
+     }
+    ],
+    "t": "Yes, said the Right. “The ultimate target of the cabal, and their Indian proxies, is not Adani but PM Modi”, wrote Payne. It is a warning to every Indian who wants to play in the big league. Why did nobody write about the Tatas, asked Sikka. India “must fiercely stand by its industrialists”.",
+    "s": [
+     "r-org-wealth24",
+     "r-org-hit23"
+    ]
+   }
+  },
+  {
+   "q": "Who should have looked into it?",
+   "left": {
+    "by": [
+     {
+      "n": "Sanjay Roy, People’s Democracy",
+      "w": "2023"
+     },
+     {
+      "n": "Nilotpal Basu, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "Parliament, said the Left, together with a court. The rules between state and firms had been “ignored, bypassed and bulldozed by the sheer weight of majority”. If the house may not even ask, that is “a moment of grave danger to democracy”. Basu asked for an inquiry “monitored by the highest judiciary”.",
+    "s": [
+     "l-pd-roy23",
+     "l-pd-basu23",
+     "l-cpim-ccapr23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Pathikrit Payne, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "The courts of India, and nobody else, said the Right. “If Adanis or anyone else is alleged of any wrong doing in India, let the Indian judiciary do the needful.” An American judge has no business here: “The US Courts have no jurisdiction in India.” Whoever cries for foreign judges still thinks like a colony.",
+    "s": [
+     "r-org-wealth24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Sanjay Roy",
+    "role": "In People’s Democracy",
+    "when": "26 February 2023",
+    "text": "This seems to be a moment of grave danger to democracy",
+    "s": [
+     "l-pd-roy23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Pathikrit Payne",
+    "role": "In Organiser",
+    "when": "26 December 2024",
+    "text": "India must fiercely stand by its industrialists, startups, wealth creators and innovators",
+    "s": [
+     "r-org-wealth24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The watchdog and the highest court found nothing. Was the report wrong?",
+    "a": "The Left does not trust the watchdog. It points out that the court itself did not look into the matter but left it to SEBI.",
+    "s": [
+     "l-pd-basu23",
+     "n-aj-2024-01-03"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If all was in order, why not let Parliament look into it?",
+    "a": "The government said that the courts and the watchdog were at work. It never explained in the house how close the two men are.",
+    "s": [
+     "n-aj-2024-01-03",
+     "w-rahulgandhi"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Hindenburg Research",
+   "t": "The group had “engaged in a brazen stock manipulation and accounting fraud scheme over the course of decades”.",
+   "s": [
+    "w-hindenburg"
+   ]
+  },
+  {
+   "who": "Gautam Adani, September 2025",
+   "t": "“Those who spread false narratives owe the nation an apology.”",
+   "s": [
+    "k-aj-sebi25"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What becomes of the case in America?",
+   "t": "The charge of November 2024 says that 250 million dollars had been promised to officials in India. Adani denies it. In May 2026 the government there wanted to drop it. In September 2026 a judge would not allow that yet.",
+   "s": [
+    "w-adani",
+    "k-aj-sebi25"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi"
+ ]
+}

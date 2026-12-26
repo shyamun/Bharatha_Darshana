@@ -1,0 +1,426 @@
+{
+ "id": "citizenship-2019",
+ "chapter": 12,
+ "n": 3,
+ "when": "10 December 2019 to 15 May 2024",
+ "start": "2019-12-10",
+ "place": "New Delhi and all India",
+ "touches": [
+  "delhi",
+  "assam",
+  "uttar-pradesh",
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Shaheen Bagh",
+   "lon": 77.3,
+   "lat": 28.55
+  },
+  {
+   "n": "Guwahati",
+   "lon": 91.74,
+   "lat": 26.14
+  }
+ ],
+ "title": "The grandmothers on the road",
+ "oneLine": "A new law gives refugees a quick way to a passport, if they are not Muslims. In Delhi women sit down on a motorway and stay for a hundred days and one.",
+ "care": "This page speaks of people who were killed at protests.",
+ "story": [
+  {
+   "h": "Six religions",
+   "d": "December 2019",
+   "p": [
+    {
+     "t": "On 10 December 2019 the lower house votes at midnight. Whoever fled from Pakistan, Bangladesh or Afghanistan before 2015 may soon become an Indian: Hindus, Sikhs, Buddhists, Jains, Parsis and Christians. Muslims are not on the list. In their own Islamic countries nobody persecutes them, the government says. The upper house agrees with 125 to 105. It is the first time that a law on citizenship asks for a faith.",
+     "s": [
+      "w-caa",
+      "r-pib-caa19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The second letter word",
+   "d": "November and December 2019",
+   "p": [
+    {
+     "t": "{amit-shah|Amit Shah} has said in November that there will be a register of all citizens in the whole country. {#11-register-2018|In Assam} such a register has just left out almost two million people. Muslims put the two together: who has no papers and is not on the list of six, what happens to him? {narendra-modi|Narendra Modi} says that nobody in India need worry, and that no register has been decided on.",
+     "s": [
+      "w-caa",
+      "n-aj-2019-12-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Batons in the library",
+   "d": "15 December 2019",
+   "p": [
+    {
+     "t": "In Assam people protest for another reason: they want no more settlers at all, whatever their faith. In Delhi the police enter the university Jamia Millia Islamia with batons and tear gas. More than a hundred are hurt. The next days there are marches in many cities, and some turn violent. In Uttar Pradesh above all, people are shot. Reports count 27 dead in the whole country.",
+     "s": [
+      "w-caa",
+      "n-aj-2019-12-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Shaheen Bagh",
+   "d": "15 December 2019 to 24 March 2020",
+   "p": [
+    {
+     "t": "The same evening ten or fifteen women sit down on a road with six lanes in the south of Delhi. Soon there are thousands, day and night, with babies and pots of tea. The oldest are over eighty. Drivers curse, because a hundred thousand vehicles a day must go round. In February a man fires three shots into the air. On 24 March 2020, when the pandemic comes, the police clear the road. It is day 101.",
+     "s": [
+      "w-shaheenbagh",
+      "n-aj-2019-12-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four years later",
+   "d": "2020 to 2024",
+   "p": [
+    {
+     "t": "In October 2020 the Supreme Court says that nobody may block a public road for so long. The law itself lies still, because the rules for it are missing. They come on 11 March 2024, shortly before an election. On 15 May the first fourteen people in Delhi get their papers. More than two hundred complaints against the law are waiting at the Supreme Court.",
+     "s": [
+      "w-shaheenbagh",
+      "w-caa",
+      "k-trib-caa26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2019-12-17"
+   ],
+   "h": "Meet India’s Jamia women who took on Delhi police in viral video",
+   "t": [
+    "The only thing on my mind at that time was to save my friend"
+   ],
+   "note": {
+    "t": "The speaker is Aysha Renna, 22, who studied history. Policemen had pulled a fellow student out of a house and were beating him.",
+    "s": [
+     "n-aj-2019-12-17"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2019-12-31"
+   ],
+   "h": "‘Won’t leave’: Women lead protest in India capital’s Muslim area",
+   "t": [
+    "We are here to fight for our rights, our concerns",
+    "It is better to die here [protesting] than be put in detention camps."
+   ],
+   "note": {
+    "t": "The speaker is Tarannum Begum, 53.",
+    "s": [
+     "n-aj-2019-12-31"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "11 December 2019",
+    "t": "The upper house passes the law.",
+    "s": [
+     "w-caa"
+    ]
+   },
+   {
+    "d": "15 December 2019",
+    "t": "The police storm the campus of Jamia. The sit-in of Shaheen Bagh begins.",
+    "s": [
+     "w-caa",
+     "w-shaheenbagh"
+    ]
+   },
+   {
+    "d": "24 March 2020",
+    "t": "The road is cleared.",
+    "s": [
+     "w-shaheenbagh"
+    ]
+   },
+   {
+    "d": "11 March 2024",
+    "t": "The rules are published, and the law comes to life.",
+    "s": [
+     "w-caa"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Votes in the two houses",
+    "v": "311 to 80 and 125 to 105",
+    "note": "10 and 11 December 2019",
+    "s": [
+     "w-caa"
+    ]
+   },
+   {
+    "k": "Killed at the protests",
+    "v": "27",
+    "note": "According to reports",
+    "s": [
+     "w-caa"
+    ]
+   },
+   {
+    "k": "Days of the sit-in at Shaheen Bagh",
+    "v": "101",
+    "note": "December 2019 to March 2020",
+    "s": [
+     "w-shaheenbagh"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A passport by faith",
+  "right": "A home for those who have none"
+ },
+ "speakers": {
+  "left": "The CPI(M), booklet of December 2019, Pinarayi Vijayan and K. Balakrishnan at protests of December 2019.",
+  "right": "Amit Shah in Parliament, December 2019, Organiser, December 2019, and Rasal Singh in Organiser, March 2024."
+ },
+ "agree": [
+  {
+   "t": "Refugees from Bangladesh needed help.",
+   "s": [
+    "k-karat",
+    "r-org-caa24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "May a law ask for a person’s faith?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2019"
+     },
+     {
+      "n": "K. Balakrishnan, CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "Never, said the Left. “The CAA is an assault on the Constitution of India”, wrote the CPI(M), and on the rule that all are equal before the law. No law on citizenship had ever named a religion. The government was “dividing the citizens in the name of religion”, said K. Balakrishnan in Chennai.",
+    "s": [
+     "l-cpim-tenlies",
+     "l-pd-caa19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2019"
+     },
+     {
+      "p": "amit-shah",
+      "w": "2019"
+     }
+    ],
+    "t": "It asks who has been persecuted, said the Right. “It is not about discriminating but helping those who are discriminated against”, wrote Organiser. A Muslim is not hunted for his faith in an Islamic state. {amit-shah|Amit Shah} spoke of the partition of 1947: “Had this bill come 50 years ago, this situation would not have arisen.”",
+    "s": [
+     "r-org-caaneed",
+     "r-pib-caa19"
+    ]
+   }
+  },
+  {
+   "q": "Must the Muslims of India be afraid?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "Yes, because the law does not stand alone, said the Left. “The CAA and the NRC are closely interconnected.” If the whole country has to show papers, a Hindu without them is a refugee, and “only the Muslims do not qualify”. But not only they: “The poor and the marginalised have everything to fear.”",
+    "s": [
+     "l-cpim-tenlies"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2019"
+     },
+     {
+      "n": "Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "No, said the Right. “Indian citizens of Muslim community do not need to fear anything”, said Shah in Parliament. The law gives something and takes nothing away. It “has nothing to do with Indian citizens, Muslim or otherwise”, wrote Organiser, and it says nothing about sending anybody out of the country.",
+    "s": [
+     "r-pib-caa19",
+     "r-org-caaneed"
+    ]
+   }
+  },
+  {
+   "q": "Were the protests right?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2019"
+     },
+     {
+      "p": "pinarayi-vijayan",
+      "w": "2019"
+     }
+    ],
+    "t": "They were the best that the country had seen for a long time, said the Left. People of every faith stood up for the Constitution. {pinarayi-vijayan|Pinarayi Vijayan} sat down in protest himself and promised that the law would not be carried out in Kerala. That the police had not fired, as the government said, was “ridiculous and absurd”.",
+    "s": [
+     "l-pd-caa19",
+     "l-cpim-tenlies"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rasal Singh, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "The Right saw people who had been led astray. “This amendment is not abrogating anyone’s citizenship, but is giving legal rights to the deprived ones”, wrote Rasal Singh. To oppose it for political reasons was “illogical, inhuman and unconstitutional”. And in Delhi a road for a hundred thousand vehicles a day had been blocked for weeks; the highest court said later that this may not be.",
+    "s": [
+     "r-org-caa24",
+     "w-shaheenbagh"
+    ]
+   }
+  },
+  {
+   "q": "Whom has the law helped?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2019"
+     }
+    ],
+    "t": "It was not made to help, said the Left, but to divide. If help was meant, why only for people from three countries? “What about the refugees from Sri Lanka or Myanmar?”, asked its booklet. In exchange a whole people would be sent to look for old papers. The register in Assam alone had cost 1,220 crore rupees.",
+    "s": [
+     "l-cpim-tenlies",
+     "w-caa"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rasal Singh, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "People who had waited for decades, said the Right. India has a “constitutional and humanitarian responsibility to accept the persecuted religious minorities”, wrote Rasal Singh, because their own states were “completely incapable” of protecting them. In May 2024 the first of them held their papers in their hands, and thousands had applied.",
+    "s": [
+     "r-org-caa24",
+     "w-caa"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Booklet against the law",
+    "when": "31 December 2019",
+    "text": "The poor and the marginalised have everything to fear.",
+    "s": [
+     "l-cpim-tenlies"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "11 December 2019",
+    "text": "Indian citizens of Muslim community do not need to fear anything",
+    "s": [
+     "r-pib-caa19"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 2012 the CPI(M) itself asked for help for refugees from Bangladesh. Why not now?",
+    "a": "{prakash-karat|Prakash Karat} had written to the Prime Minister about poor families who had fled from Bangladesh. In 2019 {sitaram-yechury|Sitaram Yechury} answered that this law was something else, because it chooses by religion: it was “totally against the tenets of our Constitution”.",
+    "s": [
+     "k-karat"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the register was never planned, why did Amit Shah announce it?",
+    "a": "He had said it in the upper house in November 2019. A month later the government said that nothing had been decided. A register for the whole country has not come so far.",
+    "s": [
+     "w-caa"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Tarannum Begum, 53, at Shaheen Bagh",
+   "t": "“Until they take back their policies, this will go on.” She has no papers for a house: “us ladies don’t even get property papers”.",
+   "s": [
+    "n-aj-2019-12-31"
+   ]
+  },
+  {
+   "who": "The people of Assam",
+   "t": "There the law was opposed because it lets anybody in. Many feared for their language and their land, whether the newcomers pray in a temple or in a mosque.",
+   "s": [
+    "w-caa"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Does the law break the Constitution?",
+   "t": "The Supreme Court has never stopped it and has not decided. Hearings were set for May 2026. In September 2026 the case was still listed as pending.",
+   "s": [
+    "w-caa",
+    "k-trib-caa26",
+    "k-sco-caa"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah",
+  "narendra-modi",
+  "pinarayi-vijayan",
+  "prakash-karat",
+  "sitaram-yechury"
+ ]
+}

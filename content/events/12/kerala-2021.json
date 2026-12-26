@@ -1,0 +1,330 @@
+{
+ "id": "kerala-2021",
+ "chapter": 12,
+ "n": 6,
+ "state": "kerala",
+ "when": "6 April to 20 May 2021",
+ "start": "2021-04-06",
+ "place": "Thiruvananthapuram, Kerala",
+ "touches": [
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "Thiruvananthapuram",
+   "lon": 76.95,
+   "lat": 8.52
+  }
+ ],
+ "title": "The pendulum stops",
+ "oneLine": "For forty years the voters of Kerala have sent every government home after one term. In 2021 they keep one.",
+ "story": [
+  {
+   "h": "A rule of the house",
+   "d": "1980 to 2021",
+   "p": [
+    {
+     "t": "Two alliances take turns in Kerala. One is led by the CPI(M), the other by the Congress. Since 1980 none has ever been elected twice in a row. In 2016 the first of the two came in, with {pinarayi-vijayan|Pinarayi Vijayan} from a poor village near Kannur. So in 2021 it would be the turn of the other side.",
+     "s": [
+      "w-kerala21",
+      "n-dh-2021-05-03",
+      "w-pinarayi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five hard years",
+   "d": "2017 to 2020",
+   "p": [
+    {
+     "t": "A cyclone, a virus from bats, two great floods and then Covid fall into these five years. The health minister K. K. Shailaja, once a teacher, is praised far beyond India. Then customs men find 30 kilos of gold in a bag for the consulate of the Emirates. A former clerk of the consulate is arrested, and later the highest official of Vijayan’s own office.",
+     "s": [
+      "l-pd-kerala21",
+      "w-goldsm",
+      "n-dh-2021-05-20",
+      "w-shailaja"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "99 seats",
+   "d": "6 April and 2 May 2021",
+   "p": [
+    {
+     "t": "On 6 April Kerala votes. Vijayan’s alliance wins 99 of 140 seats, eight more than before; the Congress and its friends get 41. The BJP loses the only seat that it had. It had put up E. Sreedharan, the man who built the metro of Delhi, 88 years old. He comes in second.",
+     "s": [
+      "w-kerala21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The teacher stays outside",
+   "d": "20 May 2021",
+   "p": [
+    {
+     "t": "On 20 May Vijayan takes the oath again. He is the first in Kerala to come back after a full term. All his ministers are new faces. Shailaja has won her seat with a record margin, but she is not among them. There is a great outcry. The party calls it a bold decision.",
+     "s": [
+      "w-kerala21",
+      "n-dh-2021-05-03",
+      "w-shailaja"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2021-05-03"
+   ],
+   "h": "Left gets historic second term in Kerala; draws a blank in Bengal",
+   "t": [
+    "Kerala will remain the citadel of secularism in the country,",
+    "The UDF needs to seriously introspect. Instead of fighting the BJP they were fighting us,"
+   ],
+   "note": {
+    "t": "The first speaker is Thomas Isaac of the CPI(M), the second D. Raja of the CPI. The UDF is the alliance of the Congress.",
+    "s": [
+     "n-dh-2021-05-03"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 July 2020",
+    "t": "Customs seize 30 kilos of gold at the airport.",
+    "s": [
+     "w-goldsm"
+    ]
+   },
+   {
+    "d": "6 April 2021",
+    "t": "Kerala votes.",
+    "s": [
+     "w-kerala21"
+    ]
+   },
+   {
+    "d": "2 May 2021",
+    "t": "The votes are counted.",
+    "s": [
+     "w-kerala21"
+    ]
+   },
+   {
+    "d": "20 May 2021",
+    "t": "Pinarayi Vijayan takes the oath again.",
+    "s": [
+     "w-kerala21"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats",
+    "v": "99 to 41",
+    "note": "The BJP and its friends: none",
+    "s": [
+     "w-kerala21"
+    ]
+   },
+   {
+    "k": "Votes",
+    "v": "45, 39 and 12 in a hundred",
+    "note": "The alliances of the CPI(M), of the Congress and of the BJP",
+    "s": [
+     "w-kerala21"
+    ]
+   },
+   {
+    "k": "The gold",
+    "v": "30 kilos",
+    "note": "Worth almost 15 crore rupees",
+    "s": [
+     "w-goldsm"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A government that was there",
+  "right": "A strong man and two weak rivals"
+ },
+ "speakers": {
+  "left": "People’s Democracy, paper of the CPI(M), and N. S. Sajith in it, May 2021.",
+  "right": "Praful Shankar, November 2020, and Venu Gopal Narayanan, May 2021, in Swarajya."
+ },
+ "agree": [
+  {
+   "t": "The BJP did badly in Kerala in 2021.",
+   "s": [
+    "l-pd-sajith21",
+    "r-swa-kerala21"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did Kerala keep its government?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2021"
+     }
+    ],
+    "t": "Because it had been there when people needed it, said the Left. In the floods and in the pandemic “the LDF government passed this test with flying colours”. The groups of women, the Kudumbashree, had taken incomes into the poorest houses. Such a victory is made by many: it “is the result of both individual and collective efforts”.",
+    "s": [
+     "l-pd-kerala21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Venu Gopal Narayanan, Swarajya",
+      "w": "2021"
+     },
+     {
+      "n": "Praful Shankar, Swarajya",
+      "w": "2020"
+     }
+    ],
+    "t": "Because the others were so weak, said the Right: “A rejuvenated Left, a bumbling Congress, and a lost BJP.” Vijayan had built his rise “on the back of a tremendously effective PR-drive”. Praful Shankar had seen it coming: the BJP would split the votes of the discontented and give him a second term.",
+    "s": [
+     "r-swa-kerala21",
+     "r-swa-kerala20"
+    ]
+   }
+  },
+  {
+   "q": "What became of the gold?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2021"
+     }
+    ],
+    "t": "The Left called it a hunt. The agencies of the government in Delhi had been let loose on Vijayan before the election, and the voters had seen through it. The BJP and the Congress alike had led “a concerted and virulent campaign of false allegations”. The people had looked at what the government did, and not at that.",
+    "s": [
+     "l-pd-kerala21",
+     "l-pd-sajith21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Praful Shankar, Swarajya",
+      "w": "2020"
+     }
+    ],
+    "t": "The Right was sure that it would hurt him. A man from his own office was in custody; that had never happened in Kerala. But voters look at the whole. In the pandemic, too, the “rapid increase in numbers has shown the Kerala Model brand to be hollow”, wrote Praful Shankar half a year before the vote.",
+    "s": [
+     "r-swa-kerala20",
+     "w-goldsm"
+    ]
+   }
+  },
+  {
+   "q": "Why does the BJP not get a foot into Kerala?",
+   "left": {
+    "by": [
+     {
+      "n": "N. S. Sajith, People’s Democracy",
+      "w": "2021"
+     }
+    ],
+    "t": "Because people of three faiths live side by side there, said the Left. “Kerala has given a strong rebuff to BJP’s communalism.” The alliance of the Congress had courted the strict Muslim group Jamaat-e-Islami, and that too “was rejected by the people”. The BJP had even passed votes to that alliance in ninety seats, Sajith reckoned.",
+    "s": [
+     "l-pd-sajith21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Venu Gopal Narayanan, Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "“The truth cannot be sugar-coated: the BJP fared poorly”, said the Right. The quarrel about the temple of Sabarimala had brought it nothing; it had to understand “that Sabarimala is not Ayodhya”. The large Hindu caste of the Ezhavas stayed with the CPI(M). And the Congress had become “a formal subset of the Muslim League”.",
+    "s": [
+     "r-swa-kerala21"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Paper of the CPI(M)",
+    "when": "5 May 2021",
+    "text": "The re-election of the LDF government is a timely reminder of the relevance of the Left in the country today.",
+    "s": [
+     "l-pd-kerala21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Venu Gopal Narayanan",
+    "role": "Swarajya",
+    "when": "3 May 2021",
+    "text": "The truth cannot be sugar-coated: the BJP fared poorly.",
+    "s": [
+     "r-swa-kerala21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why was the most popular minister left out?",
+    "a": "All ministers but Vijayan were changed, she too. The party called it a bold decision. It was much criticised.",
+    "s": [
+     "w-kerala21",
+     "w-shailaja"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the Kerala model is hollow, why did the voters choose it again?",
+    "a": "Swarajya points to the weak rivals and to good publicity. It also calls the Left “rejuvenated”.",
+    "s": [
+     "r-swa-kerala21",
+     "r-swa-kerala20"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "D. Raja, CPI, 2 May 2021",
+   "t": "The Congress should ask itself whom it was fighting, the BJP or the Left.",
+   "s": [
+    "n-dh-2021-05-03"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Vijayan know of the gold?",
+   "t": "He has always denied it. His former official was arrested and denies it as well. The page cannot say how the cases stand today.",
+   "s": [
+    "w-goldsm",
+    "n-dh-2021-05-20"
+   ]
+  }
+ ],
+ "people": [
+  "pinarayi-vijayan"
+ ]
+}

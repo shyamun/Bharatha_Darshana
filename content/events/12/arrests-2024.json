@@ -1,0 +1,397 @@
+{
+ "id": "arrests-2024",
+ "chapter": 12,
+ "n": 15,
+ "when": "31 January 2024 to December 2026",
+ "start": "2024-01-31",
+ "place": "Ranchi and New Delhi",
+ "touches": [
+  "jharkhand",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Ranchi",
+   "lon": 85.31,
+   "lat": 23.36
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "Two chief ministers in jail",
+ "oneLine": "A few weeks before the election the police for money crimes comes for Hemant Soren, then for Arvind Kejriwal. Neither has been convicted.",
+ "story": [
+  {
+   "h": "Ranchi",
+   "d": "31 January 2024",
+   "p": [
+    {
+     "t": "The Enforcement Directorate, ED for short, looks into dirty money. It answers to the government in Delhi. On 31 January 2024 it questions {hemant-soren|Hemant Soren}, chief minister of Jharkhand, about a piece of land in Ranchi. He hands the governor his resignation, and then he is arrested. He says that he has nothing to do with the land.",
+     "s": [
+      "w-hemant",
+      "k-scr-soren26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Delhi",
+   "d": "21 March 2024",
+   "p": [
+    {
+     "t": "{arvind-kejriwal|Arvind Kejriwal} has ignored nine summonses. He is to explain how Delhi gave out licences to sell liquor; money is said to have flowed to his party. On the evening of 21 March officers stand at his door. Never before has a chief minister been arrested in office. He does not resign and says that he will govern from the cell.",
+     "s": [
+      "w-arrestak"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An election with gaps",
+   "d": "March to June 2024",
+   "p": [
+    {
+     "t": "The Congress under {mallikarjun-kharge|Mallikarjun Kharge} says that its bank accounts are frozen because of old tax returns, and that this is meant to cripple it before the vote. The BJP answers that the party did not hand in its tax papers as it should have. In May the Supreme Court lets Kejriwal out for the campaign. On 2 June he goes back to jail.",
+     "s": [
+      "n-aj-2024-03-21",
+      "w-arrestak"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the courts say",
+   "d": "June 2024 to December 2026",
+   "p": [
+    {
+     "t": "In June 2024 a judge lets Soren go on bail: there is “reason to believe” that he is not guilty. In November he wins his state again. Kejriwal gets bail in September. In February 2026 a court in Delhi drops the case of the federal police against him and 22 others. It does not show even at first sight that there was a crime, says the judge. The police have appealed, and the High Court is still hearing them.",
+     "s": [
+      "k-dc-soren24",
+      "w-hemant",
+      "w-arrestak",
+      "n-bs-2026-02-27",
+      "k-lawchakra26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2024-03-22"
+   ],
+   "h": "‘Dead democracy’: Will Arvind Kejriwal’s arrest unite India’s opposition?",
+   "t": [
+    "A scared dictator wants to create a dead democracy.",
+    "he is a bad idea"
+   ],
+   "note": {
+    "t": "The first speaker is Rahul Gandhi. The second is Sambit Patra of the BJP, on Kejriwal, who had been called an idea by his party.",
+    "s": [
+     "n-aj-2024-03-22"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2024-03-21"
+   ],
+   "h": "India’s Congress party accuses government of freezing accounts before polls",
+   "t": [
+    "part of the systemic efforts to cripple",
+    "There is no level playing field."
+   ],
+   "note": {
+    "t": "The speakers are Sonia Gandhi and Mallikarjun Kharge, president of the Congress.",
+    "s": [
+     "n-aj-2024-03-21"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "31 January 2024",
+    "t": "Hemant Soren resigns and is arrested.",
+    "s": [
+     "w-hemant"
+    ]
+   },
+   {
+    "d": "21 March 2024",
+    "t": "Arvind Kejriwal is arrested in office.",
+    "s": [
+     "w-arrestak"
+    ]
+   },
+   {
+    "d": "28 June 2024",
+    "t": "Soren gets bail; on 4 July he governs again.",
+    "s": [
+     "w-hemant",
+     "k-dc-soren24"
+    ]
+   },
+   {
+    "d": "27 February 2026",
+    "t": "A court drops the case of the federal police against Kejriwal; the police appeal.",
+    "s": [
+     "n-bs-2026-02-27"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Soren in jail",
+    "v": "About 5 months",
+    "note": "31 January to 28 June 2024",
+    "s": [
+     "w-hemant",
+     "k-dc-soren24"
+    ]
+   },
+   {
+    "k": "Summonses to Kejriwal",
+    "v": "9",
+    "note": "Before the arrest of 21 March 2024",
+    "s": [
+     "w-arrestak"
+    ]
+   },
+   {
+    "k": "Released from the liquor case",
+    "v": "23 accused",
+    "note": "Special court in Delhi, 27 February 2026; under appeal",
+    "s": [
+     "n-bs-2026-02-27"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The agencies as a weapon",
+  "right": "No mercy for the corrupt"
+ },
+ "speakers": {
+  "left": "The CPI(M), March 2024, and its paper People’s Democracy, February and April 2024.",
+  "right": "Narendra Modi of the BJP, March and May 2024, and Anna Hazare in Swarajya, March 2024."
+ },
+ "agree": [
+  {
+   "t": "Whoever takes public money must answer for it in court.",
+   "s": [
+    "l-pd-pmla24",
+    "r-org-law24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why were they arrested just then?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2024"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "Because of the election, said the Left. The arrest showed that the government was afraid of “the growing disenchantment of the people”, said the CPI(M). The BJP wanted “to eliminate the opposition and establish a one-party regime”. For those who come over there is the carrot, “exoneration from all corruption charges”; for the others there is the stick.",
+    "s": [
+     "l-cpim-kejri24",
+     "l-pd-oneparty24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "Because it was time, said the Right. “We started the fight against corruption. They formed the INDI bloc, thinking Modi will start feeling a fear of defeat”, said {narendra-modi|Narendra Modi} in Meerut. But he was afraid of nobody: “those who have been indulged in corruption are behind bars. They don’t get relief even in the Supreme Court.”",
+    "s": [
+     "r-org-meerut24"
+    ]
+   }
+  },
+  {
+   "q": "Do the agencies look at only one side?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "Yes, said the Left. The law on dirty money had been “weaponised by the ED to target scores of opposition leaders”, wrote People’s Democracy. By one count, 95 of a hundred cases of the two big agencies since 2014 were against the opposition. Whoever changes sides is suddenly left in peace.",
+    "s": [
+     "l-pd-pmla24",
+     "l-pd-oneparty24",
+     "n-aj-2024-03-22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "They look where the money is, said the Right. In ten years the ED had seized 2,200 crore rupees, Modi reckoned, and under the Congress a mere 34 lakh. Was he to stop that because the owners are politicians? “It would be better if these people read the Constitution, read the law of the country.”",
+    "s": [
+     "r-org-law24"
+    ]
+   }
+  },
+  {
+   "q": "Is the law on dirty money just?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "It turns the law on its head, said the Left. Elsewhere the state must prove guilt. Here “a judge can give bail only when he or she is satisfied that the accused is innocent”. So a man can sit for years without a trial. The party wants another law in its place, and an ED without the powers of a police force.",
+    "s": [
+     "l-pd-pmla24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "It has to bite, said the Right, or the big fish swim away. The law itself is from the years of the earlier governments. Modi promised “zero tolerance towards corruption”, and the courts keep watch over the agencies. In May 2024 the highest of them even let Kejriwal out for the campaign.",
+    "s": [
+     "r-org-law24",
+     "l-pd-pmla24",
+     "w-arrestak"
+    ]
+   }
+  },
+  {
+   "q": "What of Kejriwal, who had come to fight corruption?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "The Left was no friend of his party, but it stood by him. It “strongly condemns the arrest” of an elected chief minister and called on people to protest. It saw in the arrest, a few weeks before the vote, the panic of a government that is losing the people. In 2026 a court found no case.",
+    "s": [
+     "l-cpim-kejri24",
+     "n-bs-2026-02-27"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Anna Hazare",
+      "w": "2024"
+     }
+    ],
+    "t": "He has only himself to blame, said Anna Hazare, the old man at whose side Kejriwal had once risen: “His arrest is because of his own deeds.” They had stood up together against liquor, and now his pupil was making rules for selling it. Swarajya printed the words of the old campaigner on the day after the arrest.",
+    "s": [
+     "r-swa-anna24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau",
+    "role": "CPI(M)",
+    "when": "22 March 2024",
+    "text": "strongly condemns the arrest",
+    "s": [
+     "l-cpim-kejri24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP",
+    "when": "31 March 2024",
+    "text": "Now those who have been indulged in corruption are behind bars",
+    "s": [
+     "r-org-meerut24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Was it wrong to look into the liquor licences at all?",
+    "a": "The Left does not say that. It speaks against the arrest and the law behind it, and not against a trial.",
+    "s": [
+     "l-cpim-kejri24",
+     "l-pd-pmla24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "A court has dropped the liquor case. Was the arrest a mistake?",
+    "a": "The federal police say that the court was wrong and have appealed. The High Court has yet to decide.",
+    "s": [
+     "n-bs-2026-02-27",
+     "k-lawchakra26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Arvind Kejriwal, 22 March 2024",
+   "t": "“My life is dedicated to the country whether I am inside or outside the prison.”",
+   "s": [
+    "r-org-kingpin24"
+   ]
+  },
+  {
+   "who": "Hemant Soren, 28 June 2024",
+   "t": "“I respect the judiciary. The court delivered its order and I am out on bail. But the judicial process is long.”",
+   "s": [
+    "k-dc-soren24"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was money paid for the liquor licences?",
+   "t": "The agencies say so. Kejriwal and his party deny it. In February 2026 a special court found nothing to try in the case of the federal police. Their appeal is open.",
+   "s": [
+    "w-arrestak",
+    "n-bs-2026-02-27",
+    "k-lawchakra26"
+   ]
+  }
+ ],
+ "people": [
+  "arvind-kejriwal",
+  "hemant-soren",
+  "narendra-modi",
+  "rahul-gandhi",
+  "sonia-gandhi",
+  "mallikarjun-kharge"
+ ]
+}

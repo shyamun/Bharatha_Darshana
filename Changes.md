@@ -1,5 +1,32 @@
 # Changes
 
+## 0.16: Chapter 12 (27 December 2026)
+
+**Chapter 12, Modi’s second term, 2019–2024**
+- The chapter page: the story of the five years, six numbers, the headlines of the time, both sides in short, and a table of who stood where.
+- **2019: A state ends on a Monday.** The end of the special status of Jammu and Kashmir.
+- **2019: 2.77 acres.** The judgment about Ayodhya.
+- **2019: The grandmothers on the road.** The citizenship law and Shaheen Bagh.
+- **2020: Four hours’ notice.** The lockdown and the walk home.
+- **2020: Stones and iron in the dark.** The fight with Chinese soldiers in the Galwan valley.
+- **2020: A year on the motorway.** The three farm laws and the year on the roads around Delhi.
+- **2021: Ninety minutes of oxygen.** The second wave of the virus.
+- **2021: The horse in the telephone.** The spy program Pegasus.
+- **2021: The Maharaja goes home.** The sale of Air India.
+- **2022: Soldier for four years.** Soldiers for four years.
+- **2023: The third-richest man.** Gautam Adani and the report from New York.
+- **2023: On foot, and out of the house.** Rahul Gandhi’s long walk, his sentence and his seat.
+- **2023: A new house with empty benches.** The new Parliament, a third for women, and 146 members sent out.
+- **2024: The day the offices closed.** The temple of Ram in Ayodhya.
+- **2024: Two chief ministers in jail.** Hemant Soren and Arvind Kejriwal.
+- **2024: Four hundred, and then 240.** The election of 2024.
+- **Sixteen stories from the states**, with three or four questions each: Delhi (the violence of February 2020), Uttar Pradesh (Hathras), Kerala (the second victory of Pinarayi Vijayan), West Bengal (the election of 2021), Lakshadweep (Praful Patel’s plans), Nagaland (Oting), Punjab (the Aam Aadmi Party), Karnataka (the headscarf), Maharashtra (the split of the Shiv Sena), Gujarat (Bilkis Bano), Manipur (the violence of 2023), Haryana (the wrestlers), Tamil Nadu (the governor), Bihar (the count of the castes), Uttarakhand (one civil law) and Odisha (the end of Naveen Patnaik’s 24 years).
+- 57 newspaper reports.
+- 7 new people.
+- Facts from May 2019 to June 2024 for all 36 states and union territories, 61 in all, each with a date and a source.
+- Every story was checked twice against its sources before it went live. The first check changed all 32 stories: words given to the wrong speaker, dates, and claims that no source on the page bears out. The second one changed 11 of them once more. Of the 61 facts for the states the check corrected three and gave two more a second source; the doubtful ones were looked up in another place as well.
+- The chapter runs from 30 May 2019 to 9 June 2024, when Narendra Modi was sworn in for the third time. What came after that belongs to Chapter 13.
+
 ## 0.15: Chapter 11 (26 December 2026)
 
 **Chapter 11, Modi’s first term, 2014–2019**

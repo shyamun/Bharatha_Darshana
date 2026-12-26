@@ -1,0 +1,407 @@
+{
+ "id": "agnipath-2022",
+ "chapter": 12,
+ "n": 10,
+ "when": "14 June 2022 to November 2026",
+ "start": "2022-06-14",
+ "place": "Bihar, Uttar Pradesh and Telangana",
+ "touches": [
+  "bihar",
+  "uttar-pradesh",
+  "haryana",
+  "telangana",
+  "punjab"
+ ],
+ "pins": [
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.61
+  },
+  {
+   "n": "Secunderabad",
+   "lon": 78.5,
+   "lat": 17.43
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "Soldier for four years",
+ "oneLine": "For village boys the army has always been work for life. Now most of them are to go home at twenty-five. Trains burn.",
+ "story": [
+  {
+   "h": "A job for life",
+   "d": "until 2022",
+   "p": [
+    {
+     "t": "Most simple soldiers of India come from poor families in the villages. Whoever gets into the army has work for fifteen years and more, and then a pension. In the pandemic nobody has been taken for two years. In December 2021 some 53 million people in India have no work.",
+     "s": [
+      "l-pd-agni22",
+      "n-aj-2022-06-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The path of fire",
+   "d": "14 June 2022",
+   "p": [
+    {
+     "t": "On 14 June 2022 the government makes the new plan known. It is called Agnipath, the path of fire. From now on all simple soldiers are hired for four years, between seventeen and a half and twenty-one years old. Then a quarter may stay. The others get about 1.2 million rupees and go home, without a pension. The army will become younger, says the government.",
+     "s": [
+      "w-agnipath",
+      "n-aj-2022-06-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Burning trains",
+   "d": "15 to 20 June 2022",
+   "p": [
+    {
+     "t": "The next day young men in Bihar sit down on the rails. Then they set fire to carriages. The anger leaps over to Uttar Pradesh, Haryana and Telangana. At the station of Secunderabad the police shoot, and a young man of nineteen is killed. Hundreds are arrested. The government raises the age limit for this one year to 23. It takes nothing back.",
+     "s": [
+      "w-agnipath",
+      "n-aj-2022-06-17",
+      "n-aj-2022-06-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Back home or not?",
+   "d": "2022 to 2026",
+   "p": [
+    {
+     "t": "In September 2022 the first men are taken. In the election of 2024 {rahul-gandhi|Rahul Gandhi}’s Congress promises to do away with the plan. In November 2026 the first four years are nearly over. The cabinet decides that a quarter stay as planned. The others may serve two years more. After that they can become soldiers for good, if they are fit and good enough.",
+     "s": [
+      "w-agnipath",
+      "k-trib-agni26",
+      "w-ge24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2022-06-17"
+   ],
+   "h": "One dead as India protests against new short-term army jobs widen",
+   "t": [
+    "listen to the voice of the unemployed youth of the country"
+   ],
+   "note": {
+    "t": "The speaker is Rahul Gandhi.",
+    "s": [
+     "n-aj-2022-06-17"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2022-06-20"
+   ],
+   "from": "New Delhi",
+   "h": "‘We have been cheated’: India’s youth reject new army jobs scheme",
+   "t": [
+    "We have been cheated.",
+    "How can you destroy an institution like the army by announcing short-term contractual positions?"
+   ],
+   "note": {
+    "t": "The first speaker is a young man of 19 from Bihar, whose name was changed, the second Govind Singh Chauhan from Rajasthan.",
+    "s": [
+     "n-aj-2022-06-20"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "14 June 2022",
+    "t": "The government makes the plan known.",
+    "s": [
+     "w-agnipath"
+    ]
+   },
+   {
+    "d": "17 June 2022",
+    "t": "A young man is killed at the station of Secunderabad.",
+    "s": [
+     "n-aj-2022-06-17"
+    ]
+   },
+   {
+    "d": "21 June 2022",
+    "t": "Ajit Doval, the adviser on security: nothing will be taken back.",
+    "s": [
+     "w-agnipath"
+    ]
+   },
+   {
+    "d": "4 November 2026",
+    "t": "The cabinet lets the others serve two years more.",
+    "s": [
+     "k-trib-agni26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Years of service",
+    "v": "4",
+    "note": "A quarter may stay",
+    "s": [
+     "w-agnipath"
+    ]
+   },
+   {
+    "k": "Money at the end",
+    "v": "About 1.17 million rupees",
+    "note": "No pension",
+    "s": [
+     "w-agnipath"
+    ]
+   },
+   {
+    "k": "Pensions in the defence budget",
+    "v": "Almost 23 of 100",
+    "note": "2022",
+    "s": [
+     "n-aj-2022-06-20"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Soldiers on contract",
+  "right": "A young army for a young country"
+ },
+ "speakers": {
+  "left": "The CPI(M) and B. Arjun in People’s Democracy, June 2022.",
+  "right": "Ajit Doval, adviser of the Prime Minister, and Prafulla Ketkar in Organiser, June 2022."
+ },
+ "agree": [
+  {
+   "t": "The army has the respect of the whole country.",
+   "s": [
+    "l-pd-agni22",
+    "r-org-fire22"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is it good for the army?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2022"
+     },
+     {
+      "n": "B. Arjun, People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "No, said the Left. “Professional armed forces cannot be raised by recruiting ‘soldiers on contract’ for a period of four years.” A man learns his trade in years, not in months. A man of 32 “is by no stretch of imagination unfit to perform military duties”, wrote B. Arjun. A captain would think twice before he let such a man steer his ship.",
+    "s": [
+     "l-cpim-agni22",
+     "l-pd-agni22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ajit Doval, security adviser",
+      "w": "2022"
+     }
+    ],
+    "t": "Yes, said the Right. “It is a contradiction that a country that has the youngest population, has the oldest Army”, said Ajit Doval. Wars of tomorrow are fought with machines, and the young learn them fast. The four-year men would “never constitute the whole Army”, and nobody was touching the old regiments.",
+    "s": [
+     "r-swj-doval22"
+    ]
+   }
+  },
+  {
+   "q": "Is it about pensions?",
+   "left": {
+    "by": [
+     {
+      "n": "B. Arjun, People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "Of course, said the Left. In 2014 {narendra-modi|Modi} had promised soldiers better pensions, and now he does away with them. The service of fifteen years “not only helped the jawan but also contributed immensely to the rural economy”. It is a step in “a broader privatisation agenda”: “Most Indians love social security, the rich don’t.”",
+    "s": [
+     "l-pd-agni22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ajit Doval, security adviser",
+      "w": "2022"
+     },
+     {
+      "n": "Prafulla Ketkar, Organiser",
+      "w": "2022"
+     }
+    ],
+    "t": "It is about strength, said the Right. The plan had been thought over for years: “This is not a knee jerk reaction”, said Doval. A country that pays ever more for yesterday’s soldiers has less for tomorrow’s weapons. And the young men go back with money in hand and with something that they have learnt.",
+    "s": [
+     "r-swj-doval22",
+     "r-org-fire22"
+    ]
+   }
+  },
+  {
+   "q": "Who lit the trains?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2022"
+     },
+     {
+      "n": "B. Arjun, People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "Despair, said the Left. For two years nobody had been hired. Boys who had trained for it grew too old, and then came this. To let the young risk their lives without a safe place in life afterwards is “criminal”, said the party. It did not call for violence, but for the end of the plan.",
+    "s": [
+     "l-cpim-agni22",
+     "l-pd-agni22",
+     "n-aj-2022-06-20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ajit Doval, security adviser",
+      "w": "2022"
+     },
+     {
+      "n": "Prafulla Ketkar, Organiser",
+      "w": "2022"
+     }
+    ],
+    "t": "Some were truly worried, said the Right, and others used them. “They are conflict entrepreneurs”, said Doval of those behind it. The opposition had seen a chance in a “manufactured controversy and instigated the commoners”, wrote Organiser. Such people drive the country towards civil war: “it is playing with fire”.",
+    "s": [
+     "r-swj-doval22",
+     "r-org-fire22"
+    ]
+   }
+  },
+  {
+   "q": "What becomes of those who go home?",
+   "left": {
+    "by": [
+     {
+      "n": "B. Arjun, People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "Three of four stand in the street at twenty-five, said the Left, with a gun in their memory and no work. The government praises the plan in “massive media campaigns”, but a promise of a place as a guard is not a life. Who had thought this up, and “under whose pressure”?",
+    "s": [
+     "l-pd-agni22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prafulla Ketkar, Organiser",
+      "w": "2022"
+     }
+    ],
+    "t": "They are wanted, said the Right. “The skills they acquire at such a young age would be an added advantage”, wrote Prafulla Ketkar. Several states keep places for them in the police. The new rule of 2026 lets those who wish stay two years longer.",
+    "s": [
+     "r-org-fire22",
+     "w-agnipath",
+     "k-trib-agni26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Polit Bureau",
+    "when": "16 June 2022",
+    "text": "Professional armed forces cannot be raised by recruiting ‘soldiers on contract’ for a period of four years.",
+    "s": [
+     "l-cpim-agni22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ajit Doval",
+    "role": "Adviser of the Prime Minister on security",
+    "when": "21 June 2022",
+    "text": "There is no question of any rollback. This is not a knee jerk reaction.",
+    "s": [
+     "r-swj-doval22"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Can a poor country pay pensions to every soldier for forty years?",
+    "a": "The state could save in many other places, says B. Arjun, before it takes the pension from its soldiers.",
+    "s": [
+     "l-pd-agni22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the plan was right from the start, why was it changed in 2026?",
+    "a": "The government speaks of one step in a long reform. The highest general said that the men had done very well.",
+    "s": [
+     "k-trib-agni26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Ghazala Wahab, who writes on the army",
+   "t": "The plan was “not thought through at all”.",
+   "s": [
+    "n-aj-2022-06-17"
+   ]
+  },
+  {
+   "who": "Uday Bhaskar, former navy officer",
+   "t": "The policy “needs to be thoroughly debated in the parliament”.",
+   "s": [
+    "n-aj-2022-06-20"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many will be able to stay in the end?",
+   "t": "A quarter was promised. In November 2026 the others were offered a second chance after two more years. How many will get it nobody can say yet.",
+   "s": [
+    "k-trib-agni26"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi"
+ ]
+}

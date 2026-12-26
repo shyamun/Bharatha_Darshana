@@ -1,0 +1,363 @@
+{
+ "id": "odisha-2024",
+ "chapter": 12,
+ "n": 16,
+ "state": "odisha",
+ "when": "13 May to 12 June 2024",
+ "start": "2024-05-13",
+ "place": "Bhubaneswar and Puri, Odisha",
+ "touches": [
+  "odisha"
+ ],
+ "pins": [
+  {
+   "n": "Bhubaneswar",
+   "lon": 85.82,
+   "lat": 20.3
+  },
+  {
+   "n": "Puri",
+   "lon": 85.83,
+   "lat": 19.81
+  }
+ ],
+ "title": "The keys to the treasure",
+ "oneLine": "For 24 years a quiet man has governed Odisha. He falls over a lost key and a friend from Tamil Nadu.",
+ "story": [
+  {
+   "h": "The son of Biju",
+   "d": "2000 to 2023",
+   "p": [
+    {
+     "t": "{naveen-patnaik|Naveen Patnaik} spent his youth far from Odisha and from politics, and wrote books. When his father Biju died, he came home and founded a party with his father’s name. In March 2000 he became chief minister. He never learned to speak Odia well, and people liked him all the same. He is praised for how he gets everybody away from the coast before a cyclone. In Delhi he votes with {narendra-modi|Narendra Modi} when it counts.",
+     "s": [
+      "w-naveen",
+      "l-cpim-rev24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man behind him",
+   "d": "2023 and 2024",
+   "p": [
+    {
+     "t": "V. K. Pandian, an official from Tamil Nadu, has been his right hand for years. In 2023 he leaves the service and joins the party. Patnaik is 77. Who really governs here, asks the BJP.",
+     "s": [
+      "w-odisha24",
+      "n-dh-2024-05-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The key",
+   "d": "May 2024",
+   "p": [
+    {
+     "t": "In Puri stands the great temple of Jagannath. Nobody has been in its inner treasure room for almost forty years, and the key has been missing since 2018. Modi asks at his meetings whether it has gone to Tamil Nadu. Pandian answers that the Prime Minister should find it if he knows so much. The chamber will be opened in summer, he says.",
+     "s": [
+      "n-dh-2024-05-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "78 to 51",
+   "d": "4 to 12 June 2024",
+   "p": [
+    {
+     "t": "On 4 June the BJP has 78 of 147 seats, and Patnaik’s party 51, though it got a few more votes. He himself loses in one of his two places. On 12 June Mohan Charan Majhi takes the oath, a Santal: the first chief minister of the BJP in Odisha. Modi has come, and Patnaik is there too.",
+     "s": [
+      "w-odisha24",
+      "n-tri-2024-06-12",
+      "n-tri-2024-06-05"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2024-05-21"
+   ],
+   "from": "Puri, Odisha",
+   "h": "Let PM Modi find keys to Ratna Bhandar if he has ‘some knowledge’: V K Pandian",
+   "t": [
+    "The prime minister should find out where the keys have gone if he has so much knowledge..."
+   ],
+   "note": {
+    "t": "The speaker is V. K. Pandian.",
+    "s": [
+     "n-dh-2024-05-21"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2024-06-05"
+   ],
+   "from": "New Delhi, June 4",
+   "h": "In Odisha, BJP ends Patnaik’s 24-year stint",
+   "t": [
+    "This is the first time in 24 years that the saffron party will form a government on its own in the state"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "5 March 2000",
+    "t": "Naveen Patnaik becomes chief minister.",
+    "s": [
+     "w-naveen"
+    ]
+   },
+   {
+    "d": "13 May 2024",
+    "t": "The first of four rounds of voting.",
+    "s": [
+     "w-odisha24"
+    ]
+   },
+   {
+    "d": "4 June 2024",
+    "t": "The votes are counted.",
+    "s": [
+     "w-odisha24"
+    ]
+   },
+   {
+    "d": "12 June 2024",
+    "t": "Mohan Charan Majhi takes the oath.",
+    "s": [
+     "n-tri-2024-06-12"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats",
+    "v": "78 to 51",
+    "note": "BJP and the party of Naveen Patnaik; the Congress 14",
+    "s": [
+     "w-odisha24"
+    ]
+   },
+   {
+    "k": "Votes",
+    "v": "40.1 and 40.2 in a hundred",
+    "note": "The loser had slightly more",
+    "s": [
+     "w-odisha24"
+    ]
+   },
+   {
+    "k": "Naveen Patnaik in office",
+    "v": "24 years",
+    "note": "Only one chief minister in India served longer",
+    "s": [
+     "w-naveen"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "He nursed the BJP until it ate him",
+  "right": "Odisha’s pride comes home"
+ },
+ "speakers": {
+  "left": "People’s Democracy and the Central Committee of the CPI(M), May and June 2024.",
+  "right": "Narendra Modi of the BJP, May and June 2024, and Samanwaya Nanda in Organiser, June 2024."
+ },
+ "agree": [
+  {
+   "t": "After 24 years many people wanted something new.",
+   "s": [
+    "l-pd-odisha24",
+    "r-org-odisha24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did Naveen Patnaik fall?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2024"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "Because he had fed his own rival, said the Left. His party had “supported the Modi government, its policies, and enactments on every single occasion in Parliament”. Whoever makes the BJP respectable for twenty years need not wonder. And at home “over two million youths migrate to other states in search of livelihood” each year.",
+    "s": [
+     "l-cpim-rev24",
+     "l-pd-odisha24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Samanwaya Nanda, Organiser",
+      "w": "2024"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "Because people had seen who really governed, said the Right: Pandian, whom nobody had elected. “June 4 is the expiry date of BJD”, {narendra-modi|Narendra Modi} had called out in May. Even in Ganjam, the old man’s own home, which “has been a BJD stronghold since 2000”, people turned away from him. He was 74 days short of the record for India.",
+    "s": [
+     "r-org-odisha24"
+    ]
+   }
+  },
+  {
+   "q": "Was the talk of the key fair?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "It was theatre, said the Left, and both played in it. Patnaik had let a wall and a wide path be built round the temple and boasted of it; the BJP answered with the key. “Neither party is addressing critical issues affecting people’s livelihoods.” The price that the farmers get for their rice, for one.",
+    "s": [
+     "l-pd-odisha24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "It was about the holiest thing in Odisha, said the Right. “The BJD’s role in the case is suspicious”, said {narendra-modi|Narendra Modi}. A report on the lost key had been locked away for years. “After the BJP forms the government in Odisha, it will make the report public.” In July 2024 the chamber was opened.",
+    "s": [
+     "n-dh-2024-05-21",
+     "n-bs-2024-07-15"
+    ]
+   }
+  },
+  {
+   "q": "What does Odisha teach?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     },
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "That a party of one state cannot make its peace with the BJP, said the Left. Odisha and Andhra “hold a lesson for regional parties”. The BJP won 20 of the 21 seats for Delhi there, while it lost elsewhere. The CPI(M) was glad of its one seat, Bonai, a place of miners and tribes, which it held once more.",
+    "s": [
+     "l-pd-verdict24",
+     "l-cpim-rev24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Samanwaya Nanda, Organiser",
+      "w": "2024"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "That the lotus can bloom in the east too, said the Right. “For the first time, the BJP is going to form the Government on its own in Bhagwan Jagannath’s Land”, wrote Nanda. And a man from the Santals now sat in the chair of the chief minister. “It’s a historic day in Odisha!”, wrote {narendra-modi|Narendra Modi}.",
+    "s": [
+     "r-org-odisha24",
+     "n-tri-2024-06-12"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Paper of the CPI(M)",
+    "when": "26 May 2024",
+    "text": "Neither party is addressing critical issues affecting people’s livelihoods",
+    "s": [
+     "l-pd-odisha24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP",
+    "when": "6 May 2024",
+    "text": "June 4 is the expiry date of BJD.",
+    "s": [
+     "r-org-odisha24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The United Nations praised Patnaik for saving lives in cyclones. Does the Left not see that?",
+    "a": "Its texts used here do not speak of it. They see the young people who must leave the state to find work.",
+    "s": [
+     "l-pd-odisha24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Was it right to make a man’s home state an argument against him?",
+    "a": "Organiser speaks of the power of a man whom nobody had elected. But it was Modi who asked about a key in Tamil Nadu.",
+    "s": [
+     "r-org-odisha24",
+     "n-dh-2024-05-21"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "V. K. Pandian, 9 June 2024",
+   "t": "After the defeat he left politics. Patnaik had said of him that he was not his successor.",
+   "s": [
+    "w-odisha24"
+   ]
+  },
+  {
+   "who": "Naveen Patnaik",
+   "t": "He became leader of the opposition, in the house in which he had sat on the other side for 24 years.",
+   "s": [
+    "w-naveen"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was anything missing from the treasure?",
+   "t": "Officials said in August 2026 that all that had been counted so far matches the list of 1978. The count was not finished then.",
+   "s": [
+    "k-print-ratna26"
+   ]
+  }
+ ],
+ "people": [
+  "naveen-patnaik",
+  "narendra-modi"
+ ]
+}

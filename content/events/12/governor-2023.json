@@ -1,0 +1,356 @@
+{
+ "id": "governor-2023",
+ "chapter": 12,
+ "n": 12,
+ "state": "tamil-nadu",
+ "when": "9 January 2023 to 20 November 2025",
+ "start": "2023-01-09",
+ "place": "Chennai, Tamil Nadu",
+ "touches": [
+  "tamil-nadu",
+  "delhi",
+  "kerala",
+  "punjab"
+ ],
+ "pins": [
+  {
+   "n": "Chennai",
+   "lon": 80.27,
+   "lat": 13.08
+  }
+ ],
+ "title": "The governor leaves the hall",
+ "oneLine": "A governor skips lines of a speech. A chief minister objects. The quarrel ends before the highest court, and then before it once more.",
+ "story": [
+  {
+   "h": "What a governor is",
+   "d": "1950 to 2021",
+   "p": [
+    {
+     "t": "Every state has a governor. The people do not choose him, Delhi sends him. He signs the laws and reads the speech that the state’s government has written. When Delhi and the state are of different parties, there is often trouble. In Tamil Nadu the DMK of {m-k-stalin|M. K. Stalin} has governed since May 2021. In September of that year R. N. Ravi comes, a former policeman and man of the secret service.",
+     "s": [
+      "w-rnravi",
+      "n-tri-2023-01-10",
+      "n-dh-2023-01-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Skipped lines",
+   "d": "9 January 2023",
+   "p": [
+    {
+     "t": "Ravi reads the speech and leaves out some of it: the names of Periyar and Ambedkar, and the words “Dravidian model”. He adds things of his own. Stalin stands up and moves that only the printed text shall go into the record. Ravi gets up and leaves the hall. Nobody can remember such a thing in this house.",
+     "s": [
+      "n-tri-2023-01-09",
+      "n-tri-2023-01-10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The laws in the drawer",
+   "d": "2022 to 2023",
+   "p": [
+    {
+     "t": "Behind it there is a bigger quarrel. Many laws lie unsigned on Ravi’s desk, most of them about who may choose the heads of the universities. In June 2023 he even dismisses a minister who is in custody, V. Senthil Balaji, and takes it back the same night. Stalin goes to the Supreme Court. Kerala and Punjab do too.",
+     "s": [
+      "w-rnravi",
+      "l-cpim-tngov23",
+      "l-pd-gov23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two answers",
+   "d": "8 April and 20 November 2025",
+   "p": [
+    {
+     "t": "On 8 April 2025 two judges say that Ravi was wrong. Ten laws count as signed, and governors get a time limit. The President puts questions to the court. On 20 November five judges answer: there is no fixed limit in the Constitution, but a governor may not sit on a law for ever. In March 2026 Ravi goes to Bengal as governor.",
+     "s": [
+      "n-tri-2025-04-09",
+      "w-rnravi"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dh-2023-01-11"
+   ],
+   "h": "Resolution moved by M K Stalin saved TN Assembly’s dignity: Speaker",
+   "t": [
+    "The governor’s duty is only to read the text and he is not responsible for the contents of the address."
+   ],
+   "note": {
+    "t": "The speaker is M. Appavu, who presides over the assembly.",
+    "s": [
+     "n-dh-2023-01-11"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2025-04-09"
+   ],
+   "from": "New Delhi",
+   "h": "SC raps TN Governor for sitting on 10 Bills, sets timeline to take a call",
+   "t": [
+    "The Governor must be conscious to not create roadblocks or chokehold the state legislature"
+   ],
+   "note": {
+    "t": "Words of the judges.",
+    "s": [
+     "n-tri-2025-04-09"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "9 January 2023",
+    "t": "R. N. Ravi leaves the assembly.",
+    "s": [
+     "n-tri-2023-01-09"
+    ]
+   },
+   {
+    "d": "June 2023",
+    "t": "He dismisses a minister and takes it back.",
+    "s": [
+     "w-rnravi"
+    ]
+   },
+   {
+    "d": "8 April 2025",
+    "t": "The Supreme Court lets ten laws count as signed.",
+    "s": [
+     "n-tri-2025-04-09"
+    ]
+   },
+   {
+    "d": "20 November 2025",
+    "t": "Five judges say that there is no fixed time limit.",
+    "s": [
+     "w-rnravi"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Laws that he held back for good",
+    "v": "10",
+    "note": "The assembly had passed them twice",
+    "s": [
+     "n-tri-2025-04-09"
+    ]
+   },
+   {
+    "k": "Ravi in Chennai",
+    "v": "4 and a half years",
+    "note": "September 2021 to March 2026",
+    "s": [
+     "w-rnravi"
+    ]
+   },
+   {
+    "k": "Time limits of April 2025",
+    "v": "1 to 3 months",
+    "note": "Set aside again in November 2025",
+    "s": [
+     "n-tri-2025-04-09",
+     "w-rnravi"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Delhi’s man against the people’s choice",
+  "right": "A governor is not a loudspeaker"
+ },
+ "speakers": {
+  "left": "The Polit Bureau of the CPI(M), June 2023, and People’s Democracy, November 2023 and April 2025.",
+  "right": "Governor R. N. Ravi in an interview with Swarajya, May 2023, and Aravindan Neelakandan in Swarajya, January 2023."
+ },
+ "agree": [
+  {
+   "t": "A governor is bound by the Constitution.",
+   "s": [
+    "l-pd-gov23",
+    "r-swa-ravi23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the governor allowed to leave lines out?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "No, said the Left. He reads the text of an elected government, and nobody has asked for his own. “The Governor is only a Constitutional figurehead.” Whoever wants to make politics should stand for election. A man who behaves like that “is not fit to hold the Constitutional post of Governor”.",
+    "s": [
+     "l-pd-hist25",
+     "l-cpim-tngov23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Aravindan Neelakandan, Swarajya",
+      "w": "2023"
+     },
+     {
+      "n": "R. N. Ravi",
+      "w": "2023"
+     }
+    ],
+    "t": "Yes, said the Right. He had said beforehand what he would not read, and the answer had been that “the Governor could skip the portions he considered objectionable”. “I am oathbound to tell the people of Tamil Nadu the truth”, said Ravi. The Dravidian model was for him “only a political slogan, a desperate bid to sustain an expired ideology”.",
+    "s": [
+     "r-swa-gvg23",
+     "r-swa-ravi23"
+    ]
+   }
+  },
+  {
+   "q": "May he let laws lie?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2023"
+     }
+    ],
+    "t": "Never, said the Left. “The constitution does not provide for a governor to sit over a bill indefinitely.” Governors in states of the opposition used “a ‘pocket veto’”: they say neither yes nor no. Even the Chief Justice had said that governors “must not be oblivious of the fact that they are not elected representatives of the people”.",
+    "s": [
+     "l-pd-gov23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. N. Ravi",
+      "w": "2023"
+     }
+    ],
+    "t": "He may refuse, said Ravi, and he had signed most laws. “In 2023, I received seven, all seven have been assented to.” But the laws on the universities were against the rules for all India. In Tamil Nadu “our state universities are unfortunately being run as a state department”, and he would not sign that. He held back only what went against the law, he said.",
+    "s": [
+     "r-swa-ravi23"
+    ]
+   }
+  },
+  {
+   "q": "What did the court’s word of 2025 bring?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2025"
+     }
+    ],
+    "t": "A victory for all states, said the Left in April. It was “a truly historic verdict, which protects the federal principle”. “The Governor cannot act at the behest of the centre”, wrote its paper. It hoped that Delhi would now obey. In November the five judges took back the fixed times, but not the duty to act.",
+    "s": [
+     "l-pd-hist25",
+     "w-rnravi"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Government in Delhi",
+      "w": "2025"
+     }
+    ],
+    "t": "The government in Delhi thought that the two judges had gone too far. Judges cannot write time limits into the Constitution, it argued, and had the President ask the larger bench. In November it was largely proved right. Of the Right’s own magazines none was found here that speaks of this judgment.",
+    "s": [
+     "w-rnravi",
+     "n-tri-2025-09-11"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau",
+    "role": "CPI(M)",
+    "when": "30 June 2023",
+    "text": "The President of India should recall him forthwith.",
+    "s": [
+     "l-cpim-tngov23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "R. N. Ravi",
+    "role": "Governor of Tamil Nadu",
+    "when": "4 May 2023",
+    "text": "I am oathbound to tell the people of Tamil Nadu the truth.",
+    "s": [
+     "r-swa-ravi23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Would the Left also like a silent governor where the BJP governs a state?",
+    "a": "Its paper wants the Supreme Court to say how long a governor may take, and that would hold for every state.",
+    "s": [
+     "l-pd-gov23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If a governor dislikes a law, why does he not simply send it back at once?",
+    "a": "That is what the judges asked too. Ravi says that a law held back is as good as dead.",
+    "s": [
+     "n-tri-2025-04-09",
+     "w-rnravi"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Supreme Court, 8 April 2025",
+   "t": "A governor should be “a friend, a philosopher and guide”.",
+   "s": [
+    "n-tri-2025-04-09"
+   ]
+  },
+  {
+   "who": "M. K. Stalin, 8 April 2025",
+   "t": "“It’s a big victory not just for Tamil Nadu but for all Indian states.”",
+   "s": [
+    "n-tri-2025-04-09"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it the first time that a governor skipped lines?",
+   "t": "No. Aravindan Neelakandan recalls a governor of Kerala. New was that the governor walked out.",
+   "s": [
+    "r-swa-gvg23",
+    "n-tri-2023-01-09"
+   ]
+  }
+ ],
+ "people": [
+  "m-k-stalin"
+ ]
+}

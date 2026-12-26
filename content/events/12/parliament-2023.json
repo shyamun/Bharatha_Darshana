@@ -1,0 +1,386 @@
+{
+ "id": "parliament-2023",
+ "chapter": 12,
+ "n": 13,
+ "when": "28 May to 21 December 2023",
+ "start": "2023-05-28",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "A new house with empty benches",
+ "oneLine": "India gets a new Parliament, a promise to its women, and new criminal laws. When the last of them are passed, 146 members have been sent out.",
+ "story": [
+  {
+   "h": "The sceptre",
+   "d": "28 May 2023",
+   "p": [
+    {
+     "t": "The round house of the British has become too small. On 28 May 2023 {narendra-modi|Narendra Modi} opens a new one beside it, with room for 888 members in the lower house. Priests from Tamil Nadu hand him a golden sceptre, and he sets it up near the chair of the Speaker. Most parties of the opposition stay away. The head of the state is President Droupadi Murmu, they say, and she should have opened it.",
+     "s": [
+      "w-newparl",
+      "n-aj-2023-05-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A third for the women",
+   "d": "19 to 21 September 2023",
+   "p": [
+    {
+     "t": "The first law in the new house goes to the women. A third of the seats in the lower house and in the assemblies shall be theirs. There have been attempts since 1996, and all of them failed. Now 454 vote for it and two against, and the upper house is of one mind. But first the people of India must be counted anew and the seats divided anew. So the election of 2024 takes place without it.",
+     "s": [
+      "w-womenbill23",
+      "r-pib-women23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Yellow smoke",
+   "d": "13 to 21 December 2023",
+   "p": [
+    {
+     "t": "On 13 December two young men jump from the visitors’ gallery into the hall and let off yellow smoke. Two others do the same outside. The opposition wants the home minister to explain how that could happen. It protests until the work of the house stops. The Speaker and the chairman send its members out: 78 on one day, 49 on the next, 146 in the end.",
+     "s": [
+      "n-aj-2023-12-19",
+      "k-scr-crim23",
+      "l-pd-destroy23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three laws",
+   "d": "20 and 21 December 2023",
+   "p": [
+    {
+     "t": "In those same days {amit-shah|Amit Shah} brings in three laws that replace the criminal law of the British from 1860. On 20 December the lower house passes them, the next day the upper house, by calling out. In July 2024 they come into force. And the women? In April 2026 the government wants to hurry up their share and to enlarge the house at the same time. It misses the two thirds.",
+     "s": [
+      "k-scr-crim23",
+      "r-pib-crim23",
+      "w-bns",
+      "k-trib-women26",
+      "w-womenbill23"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-aj-2023-05-28"
+   ],
+   "h": "Modi opens India’s new parliament as opposition boycotts",
+   "t": [
+    "This new complex will be evidence of self-reliant India.",
+    "The Prime Minister is treating the Parliament House inauguration as coronation."
+   ],
+   "note": {
+    "t": "The first speaker is Narendra Modi, the second Rahul Gandhi.",
+    "s": [
+     "n-aj-2023-05-28"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2023-12-19"
+   ],
+   "h": "Why were 141 India opposition MPs suspended from parliament?",
+   "t": [
+    "A complete purge is being executed so that draconian Bills are passed without any meaningful debate"
+   ],
+   "note": {
+    "t": "The speaker is Jairam Ramesh of the Congress. Two days later it was 146.",
+    "s": [
+     "n-aj-2023-12-19",
+     "k-scr-crim23"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "28 May 2023",
+    "t": "The new house is opened.",
+    "s": [
+     "w-newparl"
+    ]
+   },
+   {
+    "d": "20 September 2023",
+    "t": "The lower house votes for the share of the women.",
+    "s": [
+     "w-womenbill23"
+    ]
+   },
+   {
+    "d": "13 December 2023",
+    "t": "Two men jump into the hall with smoke.",
+    "s": [
+     "n-aj-2023-12-19"
+    ]
+   },
+   {
+    "d": "21 December 2023",
+    "t": "The three new criminal laws are passed.",
+    "s": [
+     "k-scr-crim23"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Votes for the share of the women",
+    "v": "454 to 2",
+    "note": "Lower house, 20 September 2023",
+    "s": [
+     "w-womenbill23"
+    ]
+   },
+   {
+    "k": "Members sent out",
+    "v": "146",
+    "note": "100 from the lower and 46 from the upper house, December 2023",
+    "s": [
+     "k-scr-crim23"
+    ]
+   },
+   {
+    "k": "Room in the lower house",
+    "v": "888",
+    "note": "It has 543 members",
+    "s": [
+     "w-newparl"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A palace without a parliament",
+  "right": "India sheds the clothes of the Empire"
+ },
+ "speakers": {
+  "left": "People’s Democracy, paper of the CPI(M), May, September and December 2023.",
+  "right": "Amit Shah of the BJP, on Twitter and in Parliament, May, September and December 2023."
+ },
+ "agree": [
+  {
+   "t": "A third of the seats should go to women.",
+   "s": [
+    "l-pd-women23",
+    "r-pib-women23"
+   ]
+  },
+  {
+   "t": "The criminal laws of the British were made for subjects and not for citizens.",
+   "s": [
+    "r-pib-crim23",
+    "w-bns"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What is the sceptre doing in Parliament?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2023"
+     }
+    ],
+    "t": "It belongs in a museum, said the Left. A priest gives it to a newly crowned king. “This is totally out of place in a democratic republic where citizens elect their governments.” That it had once stood for the handing over of power from the British to Nehru was a legend: “There was no official function and it was a private initiative.”",
+    "s": [
+     "l-pd-sengol23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "It has come home, said the Right. Priests from an old monastery in Tamil Nadu had given it to Nehru in 1947 as a sign of freedom, and then it had been “banished to a museum as a ‘walking stick’”, said {amit-shah|Amit Shah}. “Why does the Congress party hate Indian traditions and culture so much?”",
+    "s": [
+     "r-org-sengol23"
+    ]
+   }
+  },
+  {
+   "q": "Was it a gift to the women?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2023"
+     }
+    ],
+    "t": "It was a promise without a date, said the Left. “Women across the country are feeling cheated not elated.” The share could have come at once, in 2024. Instead one had tied it to a count and a new division of seats, and nobody knew when these would be. The BJP and the Prime Minister thought that “they can have their cake and eat it too”.",
+    "s": [
+     "l-pd-women23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "It was the first that got through, said the Right. Four times earlier governments had tried, and it never went through both houses, Shah recalled. Who would choose the seats for women, if not an independent commission? It “goes to every state and gives open hearings and decides the policy in a transparent manner”.",
+    "s": [
+     "r-pib-women23"
+    ]
+   }
+  },
+  {
+   "q": "Were the members rightly sent out?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2023"
+     }
+    ],
+    "t": "They had only done their duty, said the Left. They had “demanded a statement from the union home minister on the incident”, and that is what a Parliament is for. “Removing an MP from parliament through suspension is not only suppressing the voice of the member concerned” but of all who had voted for him. The house becomes “a rubberstamp for the ruling party”.",
+    "s": [
+     "l-pd-destroy23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "The Right spoke of order in the house. The Speaker said that safety was his task and that the members had broken the rules of the house. Modi called the break-in very serious but saw no need to debate it. Shah went on with his work: the new laws, he said, were there “to give justice, not punishment”.",
+    "s": [
+     "n-aj-2023-12-19",
+     "r-pib-crim23"
+    ]
+   }
+  },
+  {
+   "q": "What do the new criminal laws bring?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2023"
+     }
+    ],
+    "t": "The Left spoke first of how they were made. Three such laws went through while the opposition was locked out and without a proper debate. In its eyes that was a step on “the passage from parliamentary democracy to an electoral autocracy”. “The number of sittings of the parliament is getting progressively reduced”, wrote the party’s paper, and the Prime Minister hardly comes.",
+    "s": [
+     "l-pd-destroy23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "Indian law for Indians, said the Right. The old books had been made “to protect the British rule”. Now “a new era in India’s Criminal Justice System will begin, which will be completely Indian”. Sedition is gone, said Shah: “anyone can speak against the government”. But whoever harms the country will be punished hard.",
+    "s": [
+     "r-pib-crim23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Paper of the CPI(M)",
+    "when": "20 December 2023",
+    "text": "the life and essence of parliament has been denuded in the new building",
+    "s": [
+     "l-pd-destroy23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "21 December 2023",
+    "text": "the purpose of three bills is to give justice, not punishment",
+    "s": [
+     "r-pib-crim23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 2026 the opposition itself voted down a law that would have brought the women’s share sooner. Why?",
+    "a": "Because it came in one parcel with a bigger house and a new division of the seats. The states in the south feared to lose weight.",
+    "s": [
+     "k-trib-women26",
+     "w-womenbill23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the share was so urgent, why did it have to wait?",
+    "a": "The government said that the seats must first be drawn anew by a neutral commission. When it wanted to go faster in 2026, it lacked the votes.",
+    "s": [
+     "r-pib-women23",
+     "k-trib-women26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Two members of the AIMIM",
+   "t": "They were the only ones to vote against the share for women: nothing was set aside for Muslims and for the backward castes.",
+   "s": [
+    "w-womenbill23"
+   ]
+  },
+  {
+   "who": "Droupadi Murmu",
+   "t": "She comes from the Santals and is the first President from one of the tribes. The opposition said that she had been passed over at the opening.",
+   "s": [
+    "w-murmu",
+    "w-newparl"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the sceptre a sign of the transfer of power in 1947?",
+   "t": "The government says so. The Congress and the CPI(M) say that no paper shows it. That priests from Tamil Nadu gave it to Nehru is not in doubt.",
+   "s": [
+    "r-org-sengol23",
+    "l-pd-sengol23"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "amit-shah",
+  "rahul-gandhi"
+ ]
+}

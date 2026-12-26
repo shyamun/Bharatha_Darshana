@@ -1,0 +1,423 @@
+{
+ "id": "farm-laws-2020",
+ "chapter": 12,
+ "n": 6,
+ "when": "17 September 2020 to 11 December 2021",
+ "start": "2020-09-17",
+ "place": "New Delhi, Punjab, Haryana and Uttar Pradesh",
+ "touches": [
+  "delhi",
+  "punjab",
+  "haryana",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Singhu",
+   "lon": 77.17,
+   "lat": 28.88
+  },
+  {
+   "n": "Tikri",
+   "lon": 76.96,
+   "lat": 28.69
+  },
+  {
+   "n": "Lakhimpur Kheri",
+   "lon": 80.78,
+   "lat": 27.95
+  }
+ ],
+ "title": "A year on the motorway",
+ "oneLine": "Three laws are to open the market for grain. The farmers of Punjab drive to Delhi with tractors, tents and flour for months. After a year the Prime Minister gives in.",
+ "care": "This page speaks of people who died at protests.",
+ "story": [
+  {
+   "h": "Three laws in a week",
+   "d": "September 2020",
+   "p": [
+    {
+     "t": "For decades farmers have sold their grain on markets that the state looks after. There it buys wheat and rice at a fixed price. In September 2020 three new laws allow anybody to buy from a farmer anywhere. The upper house does not count the votes, although the opposition demands it. A minister from the Akali Dal of Punjab resigns, and her party leaves the government.",
+     "s": [
+      "w-farmprotest",
+      "n-aj-2021-11-19",
+      "l-cpim-farm20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "To Delhi",
+   "d": "November 2020 to January 2021",
+   "p": [
+    {
+     "t": "The farmers fear that the big firms will come and the fixed price will go. At the end of November tens of thousands from Punjab and Haryana set out. The police meet them with tear gas and water. They stop at the edge of the capital, at Singhu, Tikri and Ghazipur, and stay the winter. In January the Supreme Court stops the laws for the time being. Eleven rounds of talks lead to nothing.",
+     "s": [
+      "w-farmprotest"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Red Fort",
+   "d": "26 January 2021",
+   "p": [
+    {
+     "t": "On Republic Day thousands of tractors roll into the city. Some leave the route that had been agreed and break through the barriers. Men climb up at the Red Fort and raise a religious flag. More than three hundred policemen are hurt, and one farmer dies.",
+     "s": [
+      "w-farmprotest",
+      "n-aj-2021-01-26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Lakhimpur",
+   "d": "3 October 2021",
+   "p": [
+    {
+     "t": "In Uttar Pradesh a car from the convoy of a minister drives into a crowd of protesters. Four farmers die, and a young journalist, Raman Kashyap. The crowd then kills three men. The minister’s son, Ashish Mishra, denies any guilt. In December 2022 he is charged with murder. He is out on bail, and in August 2026 the trial is still going on.",
+     "s": [
+      "w-lakhimpur",
+      "w-farmprotest",
+      "k-trib-lakh26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“We have decided to withdraw”",
+   "d": "19 November to 11 December 2021",
+   "p": [
+    {
+     "t": "On the birthday of Guru Nanak {narendra-modi|Narendra Modi} speaks on television. One could not explain the laws to some of the farmers, he says, and takes back all three. On 29 November Parliament strikes them out. On 11 December the tents come down. The farmers count some seven hundred dead from cold, illness and accidents. They have not got a law for fixed prices.",
+     "s": [
+      "r-pib-farm21",
+      "w-farmprotest",
+      "n-aj-2021-11-19"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2021-01-26"
+   ],
+   "h": "Chaos as Indian farmers enter Delhi’s Red Fort, clash with police",
+   "t": [
+    "We will go back to our homes only when these legislations are taken back.",
+    "Police tried their best to stop us but couldn’t."
+   ],
+   "note": {
+    "t": "The first speaker is Gurjant Singh from Tarn Taran in Punjab, the second Virender Bhir Singh, a farmer of 52.",
+    "s": [
+     "n-aj-2021-01-26"
+    ]
+   },
+   "front": 2
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-aj-2021-11-19"
+   ],
+   "h": "India’s Modi says will repeal controversial farm laws",
+   "t": [
+    "Today I have come to tell you, the whole country, that we have decided to withdraw all three agricultural laws.",
+    "agitation will not be withdrawn immediately"
+   ],
+   "note": {
+    "t": "The first speaker is Narendra Modi, the second Rakesh Tikait of the farmers’ union.",
+    "s": [
+     "n-aj-2021-11-19"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "20 September 2020",
+    "t": "The upper house passes the first two laws without a count.",
+    "s": [
+     "w-farmprotest"
+    ]
+   },
+   {
+    "d": "26 November 2020",
+    "t": "The farmers reach the edge of Delhi.",
+    "s": [
+     "w-farmprotest"
+    ]
+   },
+   {
+    "d": "3 October 2021",
+    "t": "Eight people die at Lakhimpur Kheri.",
+    "s": [
+     "w-farmprotest"
+    ]
+   },
+   {
+    "d": "29 November 2021",
+    "t": "Parliament takes back the three laws.",
+    "s": [
+     "w-farmprotest"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Rounds of talks without a result",
+    "v": "11",
+    "note": "October 2020 to January 2021",
+    "s": [
+     "w-farmprotest"
+    ]
+   },
+   {
+    "k": "Dead, by the count of the farmers",
+    "v": "About 700",
+    "note": "In one year; there is no official number",
+    "s": [
+     "n-aj-2021-11-19"
+    ]
+   },
+   {
+    "k": "Farmers’ groups that spoke for the laws",
+    "v": "61 of 73",
+    "note": "Before a panel of the Supreme Court. The unions on the motorway stayed away",
+    "s": [
+     "r-swj-panel22"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The harvest was to go to the big firms",
+  "right": "Freedom that was not wanted"
+ },
+ "speakers": {
+  "left": "The CPI(M), September 2020, its paper People’s Democracy, November 2021, and Ashok Dhawale, January 2022.",
+  "right": "Organiser, September 2020, Narendra Modi and Aravindan Neelakandan in Swarajya, November 2021."
+ },
+ "agree": [
+  {
+   "t": "Farmers must be able to live on what they grow.",
+   "s": [
+    "l-pd-dhawale22",
+    "r-pib-farm21"
+   ]
+  },
+  {
+   "t": "Four farmers were killed at Lakhimpur, and that has to be judged in court.",
+   "s": [
+    "w-farmprotest",
+    "k-trib-lakh26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What would the laws have done?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2020"
+     },
+     {
+      "n": "Ashok Dhawale, AIKS",
+      "w": "2022"
+     }
+    ],
+    "t": "They would have handed the fields to the rich, said the Left. If everybody may buy outside the markets, the state will soon stop buying: “The Minimum Support Price is bound to be abolished.” Ashok Dhawale saw a plan behind it, after factories and banks: “Now it is agriculture and land which is on its hit list.”",
+    "s": [
+     "l-cpim-farm20",
+     "l-pd-dhawale22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "They would have set the farmer free, said the Right. He would have had “the right to sell their produce to anyone at a price they deem fit”, without tax outside the old markets. That would “unshackle the farmers from predatory agents and middlemen”. The state would have gone on buying: “The procurement process will continue like before.”",
+    "s": [
+     "r-org-farm20"
+    ]
+   }
+  },
+  {
+   "q": "Were they made in the right way?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2020"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2021"
+     }
+    ],
+    "t": "No, said the Left. First they came as decrees, “without any consultations”, in the middle of the pandemic. Then the vote in the upper house was refused, and eight members who had asked for it were shut out. “This is unprecedented and tantamount to murder of democracy”, wrote the party the next day.",
+    "s": [
+     "l-cpim-farm20",
+     "l-pd-farmvic21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2021"
+     },
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "The idea had been good and old, said the Right, and it was made “for the welfare of farmers, specially small farmers”. {narendra-modi|Narendra Modi} looked for the fault in the telling: “we could not explain to some farmers despite our efforts”. Those who shouted loudest, wrote Organiser, were the ones who had lived well by the old markets.",
+    "s": [
+     "r-pib-farm21",
+     "r-org-farm20"
+    ]
+   }
+  },
+  {
+   "q": "Who sat on the motorway?",
+   "left": {
+    "by": [
+     {
+      "n": "Ashok Dhawale, AIKS",
+      "w": "2022"
+     }
+    ],
+    "t": "The people of India, said the Left, and not only those who own land. The unions of the workers stood with the farmers, and both planned their marches together. “It was a patriotic struggle waged by millions of farmers not only for themselves”, wrote Dhawale. What had been beaten was “corporate communalism”.",
+    "s": [
+     "l-pd-dhawale22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Aravindan Neelakandan, Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "Honest farmers, and others who used them, said the Right. After the violence at the Red Fort, wrote Aravindan Neelakandan, it came out that people from abroad had pulled strings. Forces that want to break India “were making use of the situation”. The quarrel could have brought back the call for a Sikh state.",
+    "s": [
+     "r-swj-repeal21"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to give in?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2021"
+     }
+    ],
+    "t": "It was a victory, said the Left. No BJP leader could enter a village in Punjab any more, and Uttar Pradesh was about to vote. “Modi chose to back down in order to cut the losses.” From now on he “will have to think twice before rail-roading such measures”. The path is a long struggle of many together.",
+    "s": [
+     "l-pd-farmvic21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Aravindan Neelakandan, Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "It cost much and saved more, said the Right. “In terms of reforms, this is definitely a setback”, wrote Neelakandan. But Modi appeared “to have put national and social unity above anything else” and kept Hindus and Sikhs together. A panel of the highest court had advised to keep the laws and mend them.",
+    "s": [
+     "r-swj-repeal21",
+     "r-swj-panel22"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Ashok Dhawale",
+    "role": "Farmers’ union AIKS, in People’s Democracy",
+    "when": "9 January 2022",
+    "text": "One historic battle has been won. But the war still remains.",
+    "s": [
+     "l-pd-dhawale22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, to the nation",
+    "when": "19 November 2021",
+    "text": "we could not explain to some farmers despite our efforts",
+    "s": [
+     "r-pib-farm21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The old markets have their own middlemen. Is that better?",
+    "a": "The Left wants a law that makes the fixed price binding for every buyer. It says little about the traders who earn on the old markets.",
+    "s": [
+     "l-pd-dhawale22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the laws were good for farmers, why did so many farmers sit there for a year?",
+    "a": "Modi said that they had not been explained well. The panel of the court heard no union from the motorway, because they did not come.",
+    "s": [
+     "r-pib-farm21",
+     "r-swj-panel22"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Gurbachan Singh, 73, on Republic Day",
+   "t": "The rally was a “show of our togetherness and a show of strength”.",
+   "s": [
+    "n-aj-2021-01-26"
+   ]
+  },
+  {
+   "who": "The panel of the Supreme Court",
+   "t": "It advised in March 2021 to keep the laws and leave more to the states. The court did not publish the paper; a member did it himself a year later.",
+   "s": [
+    "r-swj-panel22"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people died in that year on the motorway?",
+   "t": "The unions speak of about 700 to 750. An official count does not exist.",
+   "s": [
+    "w-farmprotest",
+    "n-aj-2021-11-19"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi"
+ ]
+}

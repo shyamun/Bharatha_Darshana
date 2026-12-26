@@ -1,0 +1,361 @@
+{
+ "id": "bihar-2023",
+ "chapter": 12,
+ "n": 11,
+ "state": "bihar",
+ "when": "7 January 2023 to 28 January 2024",
+ "start": "2023-01-07",
+ "place": "Patna, Bihar",
+ "touches": [
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.61
+  }
+ ],
+ "title": "Counting what everyone knows",
+ "oneLine": "Bihar sends teachers from door to door to ask for people’s caste. The answer shakes the politics of India.",
+ "story": [
+  {
+   "h": "A number from 1931",
+   "d": "1931 to 2022",
+   "p": [
+    {
+     "t": "How many people belong to which caste? India last counted that in 1931, under the British. Since then one knows only the numbers of the Dalits and the tribes. But half of all posts and places are given out by caste. In Bihar all parties, the BJP too, ask for a count. Delhi will not do it. So {nitish-kumar|Nitish Kumar} does it himself.",
+     "s": [
+      "w-biharcaste23",
+      "n-tri-2023-10-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Door to door",
+   "d": "January to August 2023",
+   "p": [
+    {
+     "t": "On 7 January 2023 the count begins. Teachers and clerks write down 130 million people, with a number for each caste. In May the High Court stops it, in August it allows it. By then Nitish governs with {lalu-prasad|Lalu Prasad}’s party again: he had left the BJP in August 2022.",
+     "s": [
+      "w-biharcaste23",
+      "w-nitish"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "63 in a hundred",
+   "d": "2 October 2023",
+   "p": [
+    {
+     "t": "On Gandhi’s birthday the numbers come out. The backward castes are 63 in a hundred, and more than half of these count as “extremely backward”, the poorest of them. The upper castes are 15. In the whole of India {rahul-gandhi|Rahul Gandhi} now asks for such a count. In November Bihar gives 65 of a hundred posts to the lower castes instead of 50.",
+     "s": [
+      "w-biharcaste23",
+      "n-tri-2023-10-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Everything turns round",
+   "d": "January 2024 to 2027",
+   "p": [
+    {
+     "t": "On 28 January 2024 Nitish changes sides once more, back to the BJP. In June the High Court throws out the 65, and the Supreme Court will not put them back for the time being. But the idea has won. In April 2025 the government of {narendra-modi|Narendra Modi} decides that the next census will ask for the caste. That is to be in February 2027.",
+     "s": [
+      "w-nitish",
+      "w-biharcaste23",
+      "k-tri-quota24",
+      "k-pmi-census25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2023-10-03"
+   ],
+   "from": "New Delhi, October 2",
+   "h": "Opposition bloc INDIA welcomes Bihar caste survey data, BJP calls report ‘eyewash’",
+   "t": [
+    "The greater the population, the greater the rights, this is our pledge,"
+   ],
+   "note": {
+    "t": "The speaker is Rahul Gandhi.",
+    "s": [
+     "n-tri-2023-10-03"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2023-11-06"
+   ],
+   "from": "Muzaffarpur (Bihar), Nov 5",
+   "h": "Number of Muslims, Yadavs inflated in Bihar caste survey, says Shah",
+   "t": [
+    "The population of Yadavs and Muslims has been inflated. And injustice has been done to OBCs and EBCs,"
+   ],
+   "note": {
+    "t": "The speaker is Amit Shah. OBC and EBC are the backward and the extremely backward castes.",
+    "s": [
+     "n-tri-2023-11-06"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "7 January 2023",
+    "t": "The count begins.",
+    "s": [
+     "w-biharcaste23"
+    ]
+   },
+   {
+    "d": "2 October 2023",
+    "t": "The numbers are published.",
+    "s": [
+     "w-biharcaste23"
+    ]
+   },
+   {
+    "d": "9 November 2023",
+    "t": "Bihar raises the quotas to 65 in a hundred.",
+    "s": [
+     "w-biharcaste23"
+    ]
+   },
+   {
+    "d": "20 June 2024",
+    "t": "The High Court strikes that down.",
+    "s": [
+     "w-biharcaste23"
+    ]
+   },
+   {
+    "d": "30 April 2025",
+    "t": "Delhi decides to ask for the caste in the next census.",
+    "s": [
+     "k-pmi-census25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Backward castes",
+    "v": "63 in a hundred",
+    "note": "36 of them extremely backward",
+    "s": [
+     "w-biharcaste23",
+     "l-pd-pasmanda23"
+    ]
+   },
+   {
+    "k": "Dalits",
+    "v": "Almost 20 in a hundred",
+    "note": "The tribes: not quite 2",
+    "s": [
+     "w-biharcaste23"
+    ]
+   },
+   {
+    "k": "Upper castes",
+    "v": "15 and a half in a hundred",
+    "s": [
+     "w-biharcaste23"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Who is many should have much",
+  "right": "The poor are the biggest group"
+ },
+ "speakers": {
+  "left": "Subhashini Ali in People’s Democracy, October 2023, and the Central Committee of the CPI(M), November 2023.",
+  "right": "Narendra Modi, October 2023, and Amit Shah, November 2023, of the BJP, and Abhishek Kumar in Swarajya, May 2025."
+ },
+ "agree": [
+  {
+   "t": "The most backward castes got too little so far.",
+   "s": [
+    "l-pd-pasmanda23",
+    "n-tri-2023-11-06"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is it right to count the castes?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "Yes, said the Left, and in all India. Such a count is necessary “to ensure that legal entitlements, including reservations” reach those for whom they are meant. A survey in one state “cannot be a substitute for an all-India caste census”. Whoever does not count can go on pretending that caste no longer matters.",
+    "s": [
+     "l-pd-ccnov23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2023"
+     }
+    ],
+    "t": "{narendra-modi|Narendra Modi} was against it at first. “They used to divide society on the basis of caste, even today they are doing the same thing”, he said of the Congress on the day of the numbers. The next day he added: “if there is biggest population in the country, it is of the poor”. A year and a half later his own government decided to count the castes.",
+    "s": [
+     "r-org-caste23",
+     "r-org-poor23",
+     "k-pmi-census25"
+    ]
+   }
+  },
+  {
+   "q": "Are the numbers right?",
+   "left": {
+    "by": [
+     {
+      "n": "Subhashini Ali, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "The Left believed them, for they only showed what one sees in every village. The upper castes “make up less than 15 per cent of the total population”. “There is no way that 27 per cent reservation for 63 per cent of the population can be justified.” And there are backward castes among the Muslims too.",
+    "s": [
+     "l-pd-pasmanda23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2023"
+     }
+    ],
+    "t": "No, said {amit-shah|Amit Shah}: “The population of Yadavs and Muslims has been inflated. And injustice has been done to OBCs and EBCs.” These two groups vote for {lalu-prasad|Lalu Prasad}. “We had no inkling what Nitish Kumar would do under pressure” from him, said Shah. Others on the Right told of houses where nobody had come to ask.",
+    "s": [
+     "n-tri-2023-11-06",
+     "r-swa-shahcaste23"
+    ]
+   }
+  },
+  {
+   "q": "What came of it for the poor?",
+   "left": {
+    "by": [
+     {
+      "n": "Subhashini Ali, CPI(M)",
+      "w": "2023"
+     }
+    ],
+    "t": "A claim, said the Left, that nobody can wipe away any more. Above all it helps those who were counted nowhere: the poor castes among the Muslims, the Pasmanda. Dalits who are not Hindus have been shut out of the quotas since an order of 1950. Now they can show how many they are, wrote Subhashini Ali.",
+    "s": [
+     "l-pd-pasmanda23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Abhishek Kumar, Swarajya",
+      "w": "2025"
+     }
+    ],
+    "t": "Hardly anything, said the Right. “The survey has not provided much impetus to policymaking so far”, wrote Abhishek Kumar after a year and a half. Of the money that had been promised to poor families nobody had heard again. The quarrel about the numbers had mainly served those “who have historically wielded political power”.",
+    "s": [
+     "r-swa-caste25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Subhashini Ali",
+    "role": "CPI(M)",
+    "when": "15 October 2023",
+    "text": "There is no way that 27 per cent reservation for 63 per cent of the population can be justified",
+    "s": [
+     "l-pd-pasmanda23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP",
+    "when": "2 October 2023",
+    "text": "They used to divide society on the basis of caste",
+    "s": [
+     "r-org-caste23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Does counting castes not make them stronger?",
+    "a": "The count is there so that help reaches those who need it most, says the Left. It does not make the castes, it finds them.",
+    "s": [
+     "l-pd-ccnov23",
+     "l-pd-pasmanda23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why was it wrong in 2023 and right in 2025?",
+    "a": "The texts used here do not explain the change. Swarajya wrote that the surveys of single states had brought little.",
+    "s": [
+     "k-pmi-census25",
+     "r-swa-caste25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Nitish Kumar, 2 October 2023",
+   "t": "“Steps will be taken for the development of all communities on the basis of this data.”",
+   "s": [
+    "n-tri-2023-10-03"
+   ]
+  },
+  {
+   "who": "Shafiqur Rahman Barq of the Samajwadi Party",
+   "t": "“What was the need for these figures at this time?”",
+   "s": [
+    "n-tri-2023-10-03"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Is the quota of 65 in a hundred gone?",
+   "t": "The High Court struck it down in June 2024. The Supreme Court refused to lift that for the time being. A final word was not found.",
+   "s": [
+    "w-biharcaste23",
+    "k-tri-quota24"
+   ]
+  }
+ ],
+ "people": [
+  "nitish-kumar",
+  "lalu-prasad",
+  "narendra-modi",
+  "amit-shah",
+  "rahul-gandhi"
+ ]
+}

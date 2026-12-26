@@ -1,0 +1,358 @@
+{
+ "id": "bilkis-2022",
+ "chapter": 12,
+ "n": 10,
+ "state": "gujarat",
+ "when": "15 August 2022 to November 2026",
+ "start": "2022-08-15",
+ "place": "Godhra, Gujarat",
+ "touches": [
+  "gujarat",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Godhra",
+   "lon": 73.61,
+   "lat": 22.78
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "Sweets at the prison gate",
+ "oneLine": "On the day of freedom eleven men walk out of a prison in Gujarat. They had been sentenced for life for rape and murder in the riots of 2002.",
+ "care": "This is about violence against women and children. Bilkis Bano has spoken in public under her own name.",
+ "story": [
+  {
+   "h": "March 2002",
+   "p": [
+    {
+     "t": "In the {#9-gujarat-2002|riots of 2002}, told in Chapter 9, a family of Muslims flees through the fields of Gujarat. A mob finds them. Bilkis Bano is five months pregnant. She is raped by several men, and fourteen of her people are killed, among them her daughter, three years old. The police close the case. She does not give up.",
+     "s": [
+      "w-bilkis",
+      "n-aj-2022-10-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A long way",
+   "d": "2004 to 2019",
+   "p": [
+    {
+     "t": "The Supreme Court gives the case to the federal police and moves the trial to Mumbai. In January 2008 eleven men are sentenced for life. In 2019 the state of Gujarat must pay her five million rupees and give her a job and a home.",
+     "s": [
+      "w-bilkis"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The gate opens",
+   "d": "15 August 2022",
+   "p": [
+    {
+     "t": "On the day of independence {narendra-modi|Narendra Modi} speaks in Delhi about respect for women. On the same day the eleven leave the jail of Godhra. A committee had found that they had sat for 14 years and behaved well. Relatives touch their feet and hand out sweets. In October it comes out that the home ministry in Delhi had agreed, against the advice of the federal police.",
+     "s": [
+      "n-aj-2022-10-18",
+      "n-out-2022-08-18",
+      "w-bilkis"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Back, and out again",
+   "d": "8 January 2024 to November 2026",
+   "p": [
+    {
+     "t": "On 8 January 2024 the Supreme Court says that Gujarat had no right to free them, since the trial had been in Mumbai. The men return to jail within two weeks. In November 2026 it lets two of them out on bail, after seventeen years behind bars, until it has decided on their appeals. The state of Gujarat was against it.",
+     "s": [
+      "n-aj-2024-01-08",
+      "w-bilkis",
+      "k-tt-bilkis26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2022-10-18"
+   ],
+   "h": "India’s Modi government approved release of Bilkis Bano’s rapists",
+   "t": [
+    "How can justice for a woman end like this? I trusted the highest courts in our land,"
+   ],
+   "note": {
+    "t": "The speaker is Bilkis Bano, in August 2022.",
+    "s": [
+     "n-aj-2022-10-18"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2024-01-08"
+   ],
+   "h": "India court overrules early release of 11 men in Bilkis Bano gang rape case",
+   "t": [
+    "To keep them out would not be in consonance of the rule of law."
+   ],
+   "note": {
+    "t": "Words of the judges.",
+    "s": [
+     "n-aj-2024-01-08"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "January 2008",
+    "t": "Eleven men are sentenced for life in Mumbai.",
+    "s": [
+     "w-bilkis"
+    ]
+   },
+   {
+    "d": "15 August 2022",
+    "t": "They are set free in Gujarat.",
+    "s": [
+     "w-bilkis"
+    ]
+   },
+   {
+    "d": "8 January 2024",
+    "t": "The Supreme Court orders them back to jail.",
+    "s": [
+     "n-aj-2024-01-08"
+    ]
+   },
+   {
+    "d": "16 November 2026",
+    "t": "Two of them get bail until their appeals are decided.",
+    "s": [
+     "k-tt-bilkis26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed on 3 March 2002",
+    "v": "14",
+    "note": "Relatives of Bilkis Bano, by most counts",
+    "s": [
+     "w-bilkis"
+    ]
+   },
+   {
+    "k": "Sentenced",
+    "v": "11",
+    "note": "For life, 2008",
+    "s": [
+     "w-bilkis"
+    ]
+   },
+   {
+    "k": "Paid to Bilkis Bano",
+    "v": "5 million rupees",
+    "note": "By order of the Supreme Court, 2019",
+    "s": [
+     "w-bilkis"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Mercy for the wrong ones",
+  "right": "The law as it stood"
+ },
+ "speakers": {
+  "left": "Brinda Karat of the CPI(M), August 2022, and the women’s association AIDWA, August 2022 and November 2026.",
+  "right": "Pralhad Joshi and C. K. Raulji of the BJP, August and October 2022, and Swarajya, August 2022."
+ },
+ "agree": [
+  {
+   "t": "Whoever is found guilty of such a crime must be punished.",
+   "s": [
+    "l-pd-bilkis22",
+    "k-scr-raulji22"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why were the men set free?",
+   "left": {
+    "by": [
+     {
+      "p": "brinda-karat",
+      "w": "2022"
+     }
+    ],
+    "t": "For votes, said the Left. An election was near in Gujarat. “It’s not about law, but about votes, about politics - a particular brand of politics”, wrote {brinda-karat|Brinda Karat}. “Two of the members of the committee which recommended remission are local BJP MLAs.” That the release was legal was “absolute nonsense”: the newer rules of Gujarat shut out rapists and murderers.",
+    "s": [
+     "l-pd-bilkis22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Pralhad Joshi, BJP",
+      "w": "2022"
+     },
+     {
+      "n": "Swarajya",
+      "w": "2022"
+     }
+    ],
+    "t": "By the rules, said the Right. The minister Pralhad Joshi saw nothing wrong: whoever has sat long enough may ask to be let out. Swarajya explained that the old rules of 1992 counted, since “at the time of conviction in 2008, the policy which stood was the 1992 policy”. So the Supreme Court had seen it in May 2022.",
+    "s": [
+     "n-dh-2022-10-18",
+     "r-swa-bilkis22"
+    ]
+   }
+  },
+  {
+   "q": "What did the sweets at the gate mean?",
+   "left": {
+    "by": [
+     {
+      "n": "AIDWA",
+      "w": "2022"
+     }
+    ],
+    "t": "Contempt for the victims, said the Left. The convicts “were greeted with sweets when they came out of jail as if they were heroes”. It “sets a bad precedent that crimes against Muslims can be committed with virtual impunity and no accountability”. A woman who had fought for twenty years had to fear her neighbours again.",
+    "s": [
+     "l-pd-bilkis22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. K. Raulji, BJP",
+      "w": "2022"
+     }
+    ],
+    "t": "C. K. Raulji of the BJP, who had sat on the committee, stood by the men: “They are Brahmins, Men of Good Sanskaar.” That means a good upbringing. He did not know, he said, whether they had done it at all. A day later he said that he had been misunderstood: “Rapists have nothing to do with castes.” Whoever is guilty must be punished.",
+    "s": [
+     "n-out-2022-08-18",
+     "k-scr-raulji22"
+    ]
+   }
+  },
+  {
+   "q": "What did the court’s word of 2024 change?",
+   "left": {
+    "by": [
+     {
+      "n": "AIDWA",
+      "w": "2026"
+     }
+    ],
+    "t": "It gave back the trust in the law, said the Left, whose own Subhashini Ali had gone to court for it. All the greater was the “deep disappointment” in 2026, when two of the men came out on bail “without hearing Bilkis Bano or even seeking her response”. For the women’s association that is “a grave setback to justice”.",
+    "s": [
+     "l-pd-bilkis26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Swarajya",
+      "w": "2022"
+     }
+    ],
+    "t": "The Right had asked for the rules, and the court put them right: not Gujarat, but Maharashtra should have decided. It also said that one convict had got the earlier ruling by hiding facts. In 2026 it was the government of Gujarat, led by the BJP, that spoke against bail for the two men.",
+    "s": [
+     "n-aj-2024-01-08",
+     "r-swa-bilkis24",
+     "k-tt-bilkis26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "brinda-karat",
+    "who": "Brinda Karat",
+    "role": "CPI(M)",
+    "when": "21 August 2022",
+    "text": "It’s not about law, but about votes, about politics",
+    "s": [
+     "l-pd-bilkis22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "C. K. Raulji",
+    "role": "BJP, member of the committee",
+    "when": "August 2022",
+    "text": "They are Brahmins, Men of Good Sanskaar.",
+    "s": [
+     "n-out-2022-08-18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left asks for mercy for old prisoners. Why not here?",
+    "a": "For rape with murder there is no such mercy, it says: even the government’s own amnesty of 2018 left out men like these.",
+    "s": [
+     "l-pd-bilkis22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "On the same day the Prime Minister spoke of respect for women. How does that fit?",
+    "a": "The minister Pralhad Joshi said that the release had followed the law. In 2024 the highest court saw it otherwise.",
+    "s": [
+     "n-dh-2022-10-18",
+     "n-aj-2024-01-08"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Bilkis Bano, August 2022",
+   "t": "“Please undo this harm. Give me back my right to live without fear and in peace.”",
+   "s": [
+    "n-aj-2022-10-18"
+   ]
+  },
+  {
+   "who": "Abdul Razzak Mansuri, her uncle and a witness",
+   "t": "“We will never forget the memories. Our wounds are still fresh.”",
+   "s": [
+    "n-aj-2024-01-08"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Are the two men of 2026 free for good?",
+   "t": "No. They are on bail. Their sentence is only put on ice until the Supreme Court has decided on their appeals.",
+   "s": [
+    "k-tt-bilkis26"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "amit-shah",
+  "brinda-karat"
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "id": "bengal-2021",
+ "chapter": 12,
+ "n": 5,
+ "state": "west-bengal",
+ "when": "27 March to August 2021",
+ "start": "2021-03-27",
+ "place": "Kolkata and Nandigram, West Bengal",
+ "touches": [
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Kolkata",
+   "lon": 88.36,
+   "lat": 22.57
+  },
+  {
+   "n": "Nandigram",
+   "lon": 87.99,
+   "lat": 22.01
+  }
+ ],
+ "title": "The woman in the wheelchair",
+ "oneLine": "Narendra Modi wants Bengal more than any other state. Mamata Banerjee holds it, with one leg in plaster. The party that ruled for 34 years wins nothing at all.",
+ "story": [
+  {
+   "h": "A friend goes over",
+   "d": "December 2020 to March 2021",
+   "p": [
+    {
+     "t": "In 2016 the BJP had three seats in Bengal. In the election to Parliament in 2019 it has won 18 of 42. Now it wants the whole state. {suvendu-adhikari|Suvendu Adhikari}, once a close companion of {mamata-banerjee|Mamata Banerjee}, changes to the BJP. She answers by standing in his own place, Nandigram. In March a car door crushes her leg; an attack, she says. The Election Commission finds none. From then on she campaigns in a wheelchair.",
+     "s": [
+      "w-bengal21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eight rounds",
+   "d": "27 March to 29 April 2021",
+   "p": [
+    {
+     "t": "Bengal votes in eight rounds, in the middle of the {#12-second-wave-2021|second wave} of Covid. {narendra-modi|Narendra Modi} comes again and again and speaks to huge crowds. On 10 April federal guards shoot four men, all Muslims, at a polling station in Sitalkuchi. They say a mob had attacked them. The families say that the men stood in line to vote.",
+     "s": [
+      "w-bengal21",
+      "n-aj-2021-05-02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "213 to 77",
+   "d": "2 May 2021",
+   "p": [
+    {
+     "t": "Banerjee’s Trinamool wins with 48 votes in a hundred. The BJP gets 38, and 77 seats: more than ever, and far from its goal. In Nandigram she loses by 1,956 votes, but in autumn she wins another seat. The CPI(M), which ruled Bengal from 1977 to 2011, and the Congress get no seat at all.",
+     "s": [
+      "w-bengal21",
+      "l-cpim-rev21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "After the count",
+   "d": "May to August 2021",
+   "p": [
+    {
+     "t": "Then houses burn. Many BJP workers flee, some are killed, and people of the Trinamool die as well. Banerjee calls for peace; her party says that the BJP stirred up the unrest after its defeat. In August the High Court in Calcutta gives the worst cases to the federal police. After the BJP wins Bengal in 2026, the new government opens 59 old cases again.",
+     "s": [
+      "w-postpoll21",
+      "w-bengal21"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2021-05-02"
+   ],
+   "h": "India: Modi’s ruling BJP loses crucial West Bengal state election",
+   "t": [
+    "This victory has saved the humanity, the people of India. It’s the victory of India,"
+   ],
+   "note": {
+    "t": "The speaker is Mamata Banerjee.",
+    "s": [
+     "n-aj-2021-05-02"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "10 March 2021",
+    "t": "Mamata Banerjee is hurt in Nandigram.",
+    "s": [
+     "w-bengal21"
+    ]
+   },
+   {
+    "d": "10 April 2021",
+    "t": "Four men are shot at a polling station in Sitalkuchi.",
+    "s": [
+     "w-bengal21"
+    ]
+   },
+   {
+    "d": "2 May 2021",
+    "t": "The votes are counted.",
+    "s": [
+     "w-bengal21"
+    ]
+   },
+   {
+    "d": "19 August 2021",
+    "t": "The High Court hands the worst cases to the federal police.",
+    "s": [
+     "w-postpoll21"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the BJP",
+    "v": "From 3 to 77",
+    "note": "2016 and 2021",
+    "s": [
+     "w-bengal21"
+    ]
+   },
+   {
+    "k": "Votes",
+    "v": "48 and 38 in a hundred",
+    "note": "Trinamool and BJP",
+    "s": [
+     "w-bengal21"
+    ]
+   },
+   {
+    "k": "Votes of the CPI(M)",
+    "v": "Not quite 5 in a hundred",
+    "note": "And no seat",
+    "s": [
+     "l-cpim-rev21"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Bengal stops Modi, and drops us",
+  "right": "From three seats to the only opposition"
+ },
+ "speakers": {
+  "left": "The CPI(M), May and August 2021, and its paper People’s Democracy, June 2021.",
+  "right": "R. Jagannathan, and Tejasvi Surya of the BJP with Suyash Pande, in Swarajya, May 2021."
+ },
+ "agree": [
+  {
+   "t": "Only two parties count in Bengal now.",
+   "s": [
+    "l-pd-renew21",
+    "r-swa-didi21"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the BJP not win?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "Because Bengal did not want hatred, said the Left. “Overall, these results are a severe setback for the BJP”, it said on the day of the count. People had seen that only the Trinamool could stop the BJP, and so those who were against {narendra-modi|Narendra Modi} voted for {mamata-banerjee|Mamata Banerjee}, even many old friends of the Left.",
+    "s": [
+     "n-dh-2021-05-03",
+     "l-pd-renew21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. Jagannathan, Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "Because it had nobody to put up against her, said the Right: “it has no local face or leader”. Its campaign was “basically anti-Mamata Banerjee, which is negative”, while she “did the small things right”. And “Muslims voted tactically, while the urban Hindu vote did not”, wrote R. Jagannathan.",
+    "s": [
+     "r-swa-didi21"
+    ]
+   }
+  },
+  {
+   "q": "What does the end of the Left in the assembly mean?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "2021"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2021"
+     }
+    ],
+    "t": "The Left did not spare itself. “Since 1946 the Communists never faced such a disastrous result”, wrote the Central Committee. It had stood with the Congress and with a new party around a Muslim preacher, and people did not trust that. The party suffered “alienation from a huge section of people”. It would be wrong to blame only the quarrel between the faiths.",
+    "s": [
+     "l-cpim-rev21",
+     "l-pd-renew21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. Jagannathan, Swarajya",
+      "w": "2021"
+     }
+    ],
+    "t": "For the Right it was the real news of the day. The BJP “is now occupying the entire opposition space”, wrote Jagannathan. In five years it had grown from three seats to 77. Whoever had something against {mamata-banerjee|Mamata Banerjee} would from now on have to listen to the BJP, for no other large party was left in the assembly.",
+    "s": [
+     "r-swa-didi21"
+    ]
+   }
+  },
+  {
+   "q": "Who is to blame for the violence after the vote?",
+   "left": {
+    "by": [
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "The Trinamool, said the Left too. Three days after the count it “strongly condemns the violence”. A woman of its own party, Kakoli Khetrapal, and a man of its ally had been killed. It called on the Trinamool to end “such politics of terror and violence” and vowed to stand up to it. Of the BJP’s dead the text says nothing.",
+    "s": [
+     "l-cpim-pbmay21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Tejasvi Surya, BJP, and Suyash Pande",
+      "w": "2021"
+     }
+    ],
+    "t": "{mamata-banerjee|Mamata Banerjee}, said the Right. Tejasvi Surya of the BJP compared her men with Mussolini’s Blackshirts. “The number of attacks, grievous hurts and arsons on BJP cadre and supporters are countless.” Since 2018 more than 130 workers of the BJP had been killed, they wrote. What hurt most: “no other political party has condemned the obscene act of violence”.",
+    "s": [
+     "r-swa-black21"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Central Committee",
+    "role": "CPI(M)",
+    "when": "August 2021",
+    "text": "Since 1946 the Communists never faced such a disastrous result.",
+    "s": [
+     "l-cpim-rev21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "R. Jagannathan",
+    "role": "Swarajya",
+    "when": "2 May 2021",
+    "text": "it has no local face or leader",
+    "s": [
+     "r-swa-didi21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did voters of the Left help the BJP to grow?",
+    "a": "The party admits that its base has melted for years. It counts 52 of its alliance’s old seats that went to the Trinamool.",
+    "s": [
+     "l-pd-renew21",
+     "l-cpim-rev21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP took in people of the Trinamool, whom it calls violent. Did that help it?",
+    "a": "Not enough. It had no leader of its own in Bengal, wrote Jagannathan, and that was one reason for its defeat.",
+    "s": [
+     "r-swa-didi21"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mamata Banerjee, 2 May 2021",
+   "t": "The first task was the fight against Covid, she said.",
+   "s": [
+    "n-aj-2021-05-02"
+   ]
+  },
+  {
+   "who": "Diptendu Bhaskar, who studies politics",
+   "t": "“It is a stupendous performance by Mamata Banerjee because Modi was determined to win Bengal.”",
+   "s": [
+    "n-aj-2021-05-02"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many died after the vote?",
+   "t": "The parties count only their own dead. The BJP spoke of at least six in the first days, the Trinamool of five. Later counts are far higher.",
+   "s": [
+    "w-postpoll21"
+   ]
+  }
+ ],
+ "people": [
+  "mamata-banerjee",
+  "suvendu-adhikari",
+  "narendra-modi"
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "id": "hijab-2022",
+ "chapter": 12,
+ "n": 9,
+ "state": "karnataka",
+ "when": "January to October 2022",
+ "start": "2022-01-01",
+ "place": "Udupi, Karnataka",
+ "touches": [
+  "karnataka"
+ ],
+ "pins": [
+  {
+   "n": "Udupi",
+   "lon": 74.75,
+   "lat": 13.34
+  },
+  {
+   "n": "Bengaluru",
+   "lon": 77.59,
+   "lat": 12.97
+  }
+ ],
+ "title": "A headscarf at the classroom door",
+ "oneLine": "Six girls in a small town may not go into class with their heads covered. Six weeks later all India is arguing.",
+ "story": [
+  {
+   "h": "Six girls",
+   "d": "January 2022",
+   "p": [
+    {
+     "t": "Udupi is a town of temples and good schools on the coast of Karnataka. In the state college for girls six Muslim pupils want to keep their headscarf on in class. The college says that its uniform does not allow it. They will not give in, and neither will the college. The state is governed by the BJP.",
+     "s": [
+      "w-hijab22",
+      "n-aj-2022-02-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Scarves against scarves",
+   "d": "February 2022",
+   "p": [
+    {
+     "t": "In other colleges Hindu boys now come with saffron scarves. Gates are shut before girls in black. In Mandya a crowd of young men shouts “Jai Shri Ram” at a student, Muskan Khan, and she shouts back “Allahu Akbar”. Millions see the film. The government orders that uniforms must be worn, and closes schools and colleges for three days. The home minister {amit-shah|Amit Shah} says that he is for the uniform, but that he will accept what the judges say.",
+     "s": [
+      "w-hijab22",
+      "n-aj-2022-02-09",
+      "k-dh-shahhij22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judges",
+   "d": "15 March and October 2022",
+   "p": [
+    {
+     "t": "On 15 March the High Court in Bengaluru says that the headscarf is not an essential part of the faith of Islam, and that the state may prescribe a uniform. Some girls miss their exams. In October two judges of the Supreme Court cannot agree: one is for the ban, the other says that it is a matter of a girl’s choice. A larger bench is to decide.",
+     "s": [
+      "n-aj-2022-03-15",
+      "w-hijab22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And back",
+   "d": "2023 to 2026",
+   "p": [
+    {
+     "t": "In May 2023 the Congress wins Karnataka and promises to lift the ban. It takes its time. In May 2026 it allows modest signs of faith together with the uniform, the headscarf among them, but no saffron shawls. The larger bench in Delhi had not decided by then.",
+     "s": [
+      "w-hijab22",
+      "r-org-saffron26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2022-02-09"
+   ],
+   "from": "Bengaluru, India",
+   "h": "‘Targeted harassment’: Muslim girls in India denounce hijab ban",
+   "t": [
+    "We can’t just remove it. This is targeted harassment by the authorities,",
+    "Educational institutions are not the place to practice one’s religion."
+   ],
+   "note": {
+    "t": "The first speaker is Al-Rifaa, a student from Kundapur, the second Ganesh Karnik of the BJP.",
+    "s": [
+     "n-aj-2022-02-09"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2022-03-15"
+   ],
+   "h": "India court upholds Karnataka state’s ban on hijab in class",
+   "t": [
+    "We are of the considered opinion that wearing of hijab by Muslim women does not form a part of essential religious practice,"
+   ],
+   "note": {
+    "t": "The speaker is the chief justice, Ritu Raj Awasthi.",
+    "s": [
+     "n-aj-2022-03-15"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "January 2022",
+    "t": "Six girls in Udupi are kept out of class.",
+    "s": [
+     "w-hijab22"
+    ]
+   },
+   {
+    "d": "5 February 2022",
+    "t": "The government’s order on uniforms becomes public.",
+    "s": [
+     "w-hijab22"
+    ]
+   },
+   {
+    "d": "15 March 2022",
+    "t": "The High Court upholds the ban.",
+    "s": [
+     "n-aj-2022-03-15"
+    ]
+   },
+   {
+    "d": "13 May 2026",
+    "t": "A new government allows the headscarf again.",
+    "s": [
+     "w-hijab22"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Pupils in Udupi at the start",
+    "v": "6",
+    "note": "In a state college for girls",
+    "s": [
+     "w-hijab22"
+    ]
+   },
+   {
+    "k": "Muslims in Karnataka",
+    "v": "About 12 in a hundred",
+    "s": [
+     "n-aj-2022-02-09"
+    ]
+   },
+   {
+    "k": "Judges of the Supreme Court",
+    "v": "1 against 1",
+    "note": "October 2022, so the case is open",
+    "s": [
+     "w-hijab22"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Let the girls go to school",
+  "right": "One uniform for all"
+ },
+ "speakers": {
+  "left": "The women’s association AIDWA and People’s Democracy, February and March 2022.",
+  "right": "Ganesh Karnik of the BJP, February 2022, and Debjani Bhattacharyya and Shashank Kumar Dwivedi in Organiser, March 2022 and May 2026."
+ },
+ "agree": [
+  {
+   "t": "The girls should learn and take their exams.",
+   "s": [
+    "l-pd-aidwahij22",
+    "n-aj-2022-02-09"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who started the quarrel?",
+   "left": {
+    "by": [
+     {
+      "n": "AIDWA",
+      "w": "2022"
+     }
+    ],
+    "t": "Those who hunt votes with it, said the Left. “Muslim girl students have been wearing the hijab and attending classes in Karnataka” for years, and it had troubled nobody. Then came “aggressive young boys wearing saffron scarves”. The women’s association asked for “an immediate stop to the hounding of Muslim girl students in Karnataka”.",
+    "s": [
+     "l-pd-aidwahij22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Debjani Bhattacharyya, Organiser",
+      "w": "2022"
+     },
+     {
+      "n": "Ganesh Karnik, BJP",
+      "w": "2022"
+     }
+    ],
+    "t": "Those who put faith above school, said the Right. Behind them stood radical groups like the PFI, wrote Organiser. The girls should think of their lessons and not “assert identity”, said Ganesh Karnik. The “demand for hijab by Islamists” makes others afraid, wrote Debjani Bhattacharyya.",
+    "s": [
+     "n-aj-2022-02-09",
+     "r-org-hijab22"
+    ]
+   }
+  },
+  {
+   "q": "Is it a matter of faith or of a school rule?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "Of neither, said the Left, but of the right to learn. The scarf had never counted in India as a breach of the uniform, wrote its paper, and in Kerala, where girls wear it, more Muslim girls go to school than elsewhere. The judgment was “a blow against the universal right to education without discrimination”.",
+    "s": [
+     "l-pd-unfort22",
+     "l-pd-aidwahij22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Debjani Bhattacharyya, Organiser",
+      "w": "2022"
+     }
+    ],
+    "t": "Of order, said the Right. A uniform is there to make all alike, and the court had made that clear. Debjani Bhattacharyya even saw a danger in exams: “Hidden cameras may be placed within numerous folds of the hijab.” Whoever wants to live by religious rules alone should remember: “Pakistan is already created.”",
+    "s": [
+     "r-org-hijab22",
+     "n-aj-2022-03-15"
+    ]
+   }
+  },
+  {
+   "q": "And if one allows the scarf, must one allow the saffron shawl too?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2022"
+     }
+    ],
+    "t": "The two are not alike, said the Left. The scarf had been worn to school for years, and the shawls came with a mob. The judgment leaves the choice to committees “headed by MLAs who may have their own sectarian agendas and biases”. That could have “a dangerous cascading impact across India”.",
+    "s": [
+     "l-pd-unfort22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shashank Kumar Dwivedi, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "Then yes, said the Right. “If hijab is permitted in the name of religious freedom, on what grounds can saffron scarves be opposed?”, asked Organiser when the Congress lifted the ban in 2026. The new rule lets in the headscarf, the turban and the sacred thread, but no saffron shawl.",
+    "s": [
+     "r-org-saffron26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "AIDWA",
+    "role": "Women’s association close to the CPI(M)",
+    "when": "9 February 2022",
+    "text": "The right to education is a fundamental right and must be protected without any compromises.",
+    "s": [
+     "l-pd-aidwahij22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ganesh Karnik",
+    "role": "BJP, Karnataka",
+    "when": "February 2022",
+    "text": "Educational institutions are not the place to practice one’s religion.",
+    "s": [
+     "n-aj-2022-02-09"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Many women on the Left call the veil a sign of bondage. Why defend it here?",
+    "a": "It defends the girl and not the cloth, says the women’s association: she must be able to go to school “irrespective of the wearing of the hijab”.",
+    "s": [
+     "l-pd-aidwahij22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP wants Muslim girls to learn. Did the ban not drive some of them out of school?",
+    "a": "The girls could have come without the scarf, says the Right; the choice was theirs. Some did miss their exams.",
+    "s": [
+     "n-aj-2022-02-09",
+     "w-hijab22"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Aysha Nourin, 16, a pupil",
+   "t": "“What we want to wear should be our decision.”",
+   "s": [
+    "n-aj-2022-03-15"
+   ]
+  },
+  {
+   "who": "Judge Sudhanshu Dhulia, October 2022",
+   "t": "For him the High Court had gone the wrong way.",
+   "s": [
+    "w-hijab22"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Does Islam demand the headscarf?",
+   "t": "Scholars differ. The High Court said that it is not essential. One judge of the Supreme Court found that this was not the question at all.",
+   "s": [
+    "n-aj-2022-03-15",
+    "w-hijab22"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah"
+ ]
+}

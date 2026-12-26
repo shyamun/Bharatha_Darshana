@@ -1,0 +1,338 @@
+{
+ "id": "nagaland-2021",
+ "chapter": 12,
+ "n": 8,
+ "state": "nagaland",
+ "when": "4 December 2021 to 17 September 2024",
+ "start": "2021-12-04",
+ "place": "Oting, Mon district, Nagaland",
+ "touches": [
+  "nagaland",
+  "assam"
+ ],
+ "pins": [
+  {
+   "n": "Oting",
+   "lon": 95.03,
+   "lat": 26.8
+  }
+ ],
+ "title": "The pick-up truck at dusk",
+ "oneLine": "Eight miners are driving home for the weekend. Soldiers are lying in wait for rebels.",
+ "care": "This is about people shot by mistake. The families still ask for a trial.",
+ "story": [
+  {
+   "h": "Saturday evening",
+   "d": "4 December 2021",
+   "p": [
+    {
+     "t": "In the hills of Mon, close to Myanmar, a pick-up truck comes down the road in the last light. In it sit men of the Konyak tribe from the coal mine, on their way home to Oting for Sunday. Soldiers of a special unit have been told that rebels will come this way. They open fire. Six men die.",
+     "s": [
+      "w-oting",
+      "n-aj-2021-12-06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The night after",
+   "d": "4 and 5 December",
+   "p": [
+    {
+     "t": "The villagers go to look for their sons and find the bodies in the soldiers’ vehicles. There is a fight, seven more villagers and a soldier die. On Sunday an angry crowd storms a camp in the town of Mon, and one more man is shot. Nagaland mourns fourteen dead. At the funeral the chief minister Neiphiu Rio says that the special law for the army must go.",
+     "s": [
+      "w-oting",
+      "n-aj-2021-12-06",
+      "r-swa-shahnag21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In Parliament",
+   "d": "6 December",
+   "p": [
+    {
+     "t": "{amit-shah|Amit Shah} speaks of a mistake: the car had been told to stop and had tried to get away. The government regrets it deeply. Two miners who lived through it say that nobody told them to stop. Even the head of the BJP in Nagaland speaks of an execution.",
+     "s": [
+      "r-swa-shahnag21",
+      "w-oting"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The law",
+   "d": "2022 to 2024",
+   "p": [
+    {
+     "t": "The special law, AFSPA for short, is from 1958. It gives the army wide powers in areas with unrest, and no soldier can be tried without the leave of Delhi. In April 2022 the government takes it back from parts of three states, Nagaland among them. The police of Nagaland charges thirty soldiers. Delhi refuses its leave. So on 17 September 2024 the Supreme Court closes the case.",
+     "s": [
+      "l-pd-afspa21",
+      "r-org-afspa22",
+      "n-aj-2022-06-12",
+      "n-tri-2024-09-17"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2021-12-06"
+   ],
+   "h": "Funerals for 15 civilians killed by Indian army held in Nagaland",
+   "t": [
+    "Today, the whole world is criticising AFSPA and now the Nagaland government wants AFSPA to be withdrawn,"
+   ],
+   "note": {
+    "t": "The speaker is the chief minister Neiphiu Rio. The headline counts one dead more than the government did.",
+    "s": [
+     "n-aj-2021-12-06"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "4 December 2021",
+    "t": "Soldiers shoot at a truck with miners near Oting.",
+    "s": [
+     "w-oting"
+    ]
+   },
+   {
+    "d": "6 December 2021",
+    "t": "Amit Shah speaks in Parliament.",
+    "s": [
+     "r-swa-shahnag21"
+    ]
+   },
+   {
+    "d": "1 April 2022",
+    "t": "The special law is taken back from many districts of the North-East.",
+    "s": [
+     "r-org-afspa22"
+    ]
+   },
+   {
+    "d": "17 September 2024",
+    "t": "The Supreme Court closes the case for want of leave from Delhi.",
+    "s": [
+     "n-tri-2024-09-17"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Villagers killed",
+    "v": "14",
+    "note": "6 in the truck, 8 in the unrest afterwards",
+    "s": [
+     "w-oting",
+     "r-swa-shahnag21"
+    ]
+   },
+   {
+    "k": "Soldiers killed",
+    "v": "1",
+    "note": "In the night of 4 December",
+    "s": [
+     "w-oting"
+    ]
+   },
+   {
+    "k": "Soldiers charged by the police",
+    "v": "30",
+    "note": "June 2022",
+    "s": [
+     "n-aj-2022-06-12"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A law that lets killers go",
+  "right": "A mistake that hurts, and a law that goes step by step"
+ },
+ "speakers": {
+  "left": "The CPI(M) and its paper People’s Democracy, December 2021.",
+  "right": "Amit Shah in Parliament, December 2021, and W. Rorrkychand Singh in Organiser, April 2022."
+ },
+ "agree": [
+  {
+   "t": "The dead were innocent.",
+   "s": [
+    "l-pd-nagal21",
+    "r-swa-shahnag21"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "How could it happen?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2021"
+     },
+     {
+      "n": "Polit Bureau, CPI(M)",
+      "w": "2021"
+     }
+    ],
+    "t": "Because the army is allowed everything there, said the Left. The special law is “a lawless law that enables the security forces to act with impunity”. Whoever need not fear a judge does not look twice before shooting. The explanation of the army “does not explain how such an ambush blunder occurred”.",
+    "s": [
+     "l-pd-afspa21",
+     "l-pd-nagal21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2021"
+     }
+    ],
+    "t": "Through wrong information, said the Right. “Later, it was found to be a case of mistaken identity”, said {amit-shah|Amit Shah}. The soldiers had believed that there were rebels in the truck, of whom there are still some near the border. “The government of India deeply regrets this incident and expresses its sympathies with the families of the deceased.”",
+    "s": [
+     "r-swa-shahnag21"
+    ]
+   }
+  },
+  {
+   "q": "Should the special law go?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2021"
+     }
+    ],
+    "t": "At once and everywhere, said the Left. To take it back district by district “is not enough, it is time to repeal the AFSPA laws in totality”. An army is there against enemies from outside. To use it against one’s own people for sixty years “goes against the basic tenets of the constitution”.",
+    "s": [
+     "l-pd-afspa21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "W. Rorrkychand Singh, Organiser",
+      "w": "2022"
+     }
+    ],
+    "t": "It goes where peace comes, said the Right. “From 2014 to 2021, militancy incidents have been reduced by 74 per cent”, wrote Organiser, and some 7,000 rebels had laid down their arms. So in April 2022 the government could free whole districts of it, as it had freed Meghalaya before. Organiser called it “a historic decision”.",
+    "s": [
+     "r-org-afspa22"
+    ]
+   }
+  },
+  {
+   "q": "Will anybody answer for it?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2021"
+     }
+    ],
+    "t": "Hardly, said the Left at once. To try a soldier one needs the leave of the government. “This is practically impossible as the experience of Jammu & Kashmir shows.” So it came: the police of Nagaland charged thirty men, Delhi refused its leave, and three years later the case was closed.",
+    "s": [
+     "l-pd-afspa21",
+     "n-tri-2024-09-17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2021"
+     }
+    ],
+    "t": "Shah promised that “action will be taken as per the law”, and that the army was looking into it “at the highest level”. The Supreme Court left it to the army to punish its own men. If Delhi should give its leave after all, the case can go on, said the judges.",
+    "s": [
+     "r-swa-shahnag21",
+     "n-tri-2024-09-17"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Polit Bureau",
+    "role": "CPI(M)",
+    "when": "6 December 2021",
+    "text": "strongly condemns the botched operation by the army in Mon district of Nagaland",
+    "s": [
+     "l-pd-nagal21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "6 December 2021",
+    "text": "The government of India deeply regrets this incident",
+    "s": [
+     "r-swa-shahnag21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "How should a state keep order against armed rebels without the army?",
+    "a": "The army is there against enemies from outside, says the Left. Its own people must be able to call it to account.",
+    "s": [
+     "l-pd-afspa21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If it was only a mistake, why may no judge look at it?",
+    "a": "The law asks for the leave of Delhi, and Delhi refused it. The texts used here give no reason.",
+    "s": [
+     "n-tri-2024-09-17"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The words on a poster at the funeral",
+   "t": "“The killing of innocent civilians is terrorism. We are Indians, not terrorists.”",
+   "s": [
+    "n-aj-2021-12-06"
+   ]
+  },
+  {
+   "who": "Judges Vikram Nath and P. B. Varale, 2024",
+   "t": "The army is free to punish its own officers or not to.",
+   "s": [
+    "n-tri-2024-09-17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Had the truck been told to stop?",
+   "t": "The government said so. The survivors deny it.",
+   "s": [
+    "r-swa-shahnag21",
+    "w-oting"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah"
+ ]
+}

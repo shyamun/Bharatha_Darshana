@@ -1,0 +1,367 @@
+{
+ "id": "wrestlers-2023",
+ "chapter": 12,
+ "n": 13,
+ "state": "haryana",
+ "when": "18 January 2023 to October 2026",
+ "start": "2023-01-18",
+ "place": "Haryana, New Delhi and Haridwar",
+ "touches": [
+  "haryana",
+  "delhi",
+  "uttarakhand",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Rohtak",
+   "lon": 76.61,
+   "lat": 28.9
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Haridwar",
+   "lon": 78.16,
+   "lat": 29.95
+  }
+ ],
+ "title": "Medals for the river",
+ "oneLine": "The best wrestlers of India sit on a pavement in Delhi. They accuse the most powerful man of their sport. Three years later a court acquits him.",
+ "care": "A court has acquitted the accused, and the appeal is open. What the women report is told here as their account.",
+ "story": [
+  {
+   "h": "On the pavement",
+   "d": "18 January 2023",
+   "p": [
+    {
+     "t": "Wrestling is the pride of Haryana, and in the last twenty years girls have come to the mats too. In January 2023 its stars sit down at Jantar Mantar in Delhi: Sakshi Malik, who won bronze at the Olympics, Vinesh Phogat and Bajrang Punia. They say that Brij Bhushan Sharan Singh, head of the federation, has molested young women for years. He is a member of Parliament for the BJP. He denies everything.",
+     "s": [
+      "w-wrestlers23",
+      "n-aj-2023-05-28-p2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The day of the new house",
+   "d": "28 May 2023",
+   "p": [
+    {
+     "t": "The government promises an inquiry and keeps the report to itself. In April they are back. Only when the Supreme Court takes it up do the police write down the complaints. On 28 May, while {narendra-modi|Narendra Modi} opens the {#12-parliament-2023|new Parliament}, they march there. Police drag them into buses, and the pictures go round the world.",
+     "s": [
+      "w-wrestlers23",
+      "n-aj-2023-05-28-p2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "At the Ganges",
+   "d": "30 May 2023",
+   "p": [
+    {
+     "t": "Two days later they stand at the river in Haridwar, in tears, their medals in their hands. They want to throw them in. A leader of the farmers, Naresh Tikait, takes the medals from them and asks for five days. The farmers of Haryana have been on their side from the start.",
+     "s": [
+      "n-aj-2023-05-30"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The courts",
+   "d": "2023 to 2026",
+   "p": [
+    {
+     "t": "In June 2023 the police charge Singh. The case of a girl under age is closed, since the court finds no proof. In December one of his men is elected as the new head; Malik gives up wrestling on the same day. The BJP does not put Singh up in 2024, but his son. On 3 August 2026 a court in Delhi acquits him. The statements did not fit together, says his lawyer. Four of the women have appealed.",
+     "s": [
+      "w-wrestlers23",
+      "w-brijbhushan",
+      "n-aj-2026-08-03",
+      "k-dc-brij26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2023-05-28-p2"
+   ],
+   "h": "‘Dictatorship’: Protesting Indian wrestlers charged with rioting",
+   "t": [
+    "On the one hand, parliament is being inaugurated, and on the other hand, democracy is being murdered.",
+    "They broke the law, and that’s why they were detained."
+   ],
+   "note": {
+    "t": "The first speaker is Sakshi Malik, the second Dependra Pathak of the police of Delhi.",
+    "s": [
+     "n-aj-2023-05-28-p2"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2023-05-30"
+   ],
+   "h": "India’s protesting wrestlers postpone tossing medals into Ganges",
+   "t": [
+    "This holy river is the perfect custodian of our medals, not the system that shields the offender."
+   ],
+   "note": {
+    "t": "From the statement of the wrestlers.",
+    "s": [
+     "n-aj-2023-05-30"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 January 2023",
+    "t": "The wrestlers sit down in Delhi for the first time.",
+    "s": [
+     "w-wrestlers23"
+    ]
+   },
+   {
+    "d": "28 May 2023",
+    "t": "Police clear them away on the day of the new Parliament.",
+    "s": [
+     "n-aj-2023-05-28-p2"
+    ]
+   },
+   {
+    "d": "15 June 2023",
+    "t": "The police charge Brij Bhushan Sharan Singh.",
+    "s": [
+     "w-wrestlers23"
+    ]
+   },
+   {
+    "d": "3 August 2026",
+    "t": "A court acquits him; the women appeal.",
+    "s": [
+     "n-aj-2026-08-03",
+     "k-dc-brij26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Women who had filed the case",
+    "v": "6",
+    "note": "Four of them have appealed",
+    "s": [
+     "k-dc-brij26"
+    ]
+   },
+   {
+    "k": "Until the acquittal",
+    "v": "Over 3 years",
+    "note": "From the charges of June 2023",
+    "s": [
+     "w-wrestlers23",
+     "n-aj-2026-08-03"
+    ]
+   },
+   {
+    "k": "Second sit-in",
+    "v": "36 days",
+    "note": "23 April to 28 May 2023",
+    "s": [
+     "w-wrestlers23"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A strong man was shielded",
+  "right": "Tried by the street, acquitted by a court"
+ },
+ "speakers": {
+  "left": "People’s Democracy, April 2023, and Inderjit Singh and Jagmati Sangwan in it, December 2023.",
+  "right": "Brij Bhushan Sharan Singh, and Organiser with Govind Raj Shenoy, May 2023."
+ },
+ "agree": [
+  {
+   "t": "It was for a court to decide.",
+   "s": [
+    "l-pd-misogyny23",
+    "r-org-wrest23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the police wait so long?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2023"
+     }
+    ],
+    "t": "Because of who he was, said the Left. “The reason is clear – Brij Bhushan Sharan Singh is a six-time MP”. By law “the police is duty-bound to register an FIR” when a woman comes with such a complaint. “It seems that if only the court directs them, the police will act.” The Left saw a pattern in how the BJP deals with such charges.",
+    "s": [
+     "l-pd-misogyny23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Govind Raj Shenoy, Organiser",
+      "w": "2023"
+     }
+    ],
+    "t": "Because there was hardly anything to go on, said the Right. The athletes had gone to the cameras and not to the police: “nobody filed a case against Brij Bhushan till SC took suo moto case”, wrote Govind Raj Shenoy in a satire. A committee under the boxer Mary Kom had looked into it and, by one report, found nothing against him.",
+    "s": [
+     "r-org-entitle23",
+     "w-wrestlers23"
+    ]
+   }
+  },
+  {
+   "q": "Whom did the protest serve?",
+   "left": {
+    "by": [
+     {
+      "n": "Inderjit Singh and Jagmati Sangwan",
+      "w": "2023"
+     }
+    ],
+    "t": "The girls in the villages, said the Left. Who will send a daughter to the mat if she is not safe there? “Beti Khilao is not replaced by Beti Rulao”, wrote its people in Haryana: let the girls play, do not make them weep. The farmers’ unions and the councils of the villages had stood with them.",
+    "s": [
+     "l-pd-wfi23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Govind Raj Shenoy, Organiser",
+      "w": "2023"
+     },
+     {
+      "n": "Organiser",
+      "w": "2023"
+     }
+    ],
+    "t": "The opposition, said the Right. It was a “political game”, as Brij Bhushan Sharan Singh had called it. The farmers’ unions of the year before had come back, and politicians of the Congress and the AAP with them. “The wrestlers’ protest has followed the toolkit to the ‘T’”, wrote Shenoy. Vinesh Phogat and Bajrang Punia joined the Congress in 2024, and she went into the assembly of Haryana for it.",
+    "s": [
+     "r-org-wrest23",
+     "r-org-entitle23",
+     "w-vinesh"
+    ]
+   }
+  },
+  {
+   "q": "What does the end say?",
+   "left": {
+    "by": [
+     {
+      "n": "Inderjit Singh and Jagmati Sangwan",
+      "w": "2023"
+     }
+    ],
+    "t": "The texts of the Left used here are from before the judgment. In December 2023 it called the ban on the new federation “too little, too late”. It feared that it was “only a superficial attempt to address the issue”. The women say that they have not lost hope, and four of them have gone to the next court.",
+    "s": [
+     "l-pd-wfi23",
+     "n-aj-2026-08-03",
+     "k-dc-brij26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Brij Bhushan Sharan Singh",
+      "w": "2026"
+     }
+    ],
+    "t": "That he was innocent, said Brij Bhushan Sharan Singh. “I am completely innocent and have full faith in the Supreme Court and Delhi police”, he had said in 2023. After the judgment of August 2026 he said: “I never considered myself a criminal at all.” For the Right a man had been judged by the street for three years.",
+    "s": [
+     "r-org-wrest23",
+     "n-aj-2026-08-03"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Paper of the CPI(M)",
+    "when": "26 April 2023",
+    "text": "It seems that if only the court directs them, the police will act.",
+    "s": [
+     "l-pd-misogyny23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Brij Bhushan Sharan Singh",
+    "role": "Head of the wrestling federation, BJP",
+    "when": "3 August 2026",
+    "text": "I had complete faith that justice would be done",
+    "s": [
+     "n-aj-2026-08-03"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The court has acquitted him. Was the Left too quick to judge?",
+    "a": "Its texts used here do not answer that, for they are older. The women have appealed, and the case is open.",
+    "s": [
+     "k-dc-brij26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why was the report of the committee never made public?",
+    "a": "The texts used here give no reason. The athletes had complained that the committee did not hear them fairly.",
+    "s": [
+     "w-wrestlers23"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Neeraj Chopra, who won gold with the javelin",
+   "t": "“There has to be a better way to deal with this.”",
+   "s": [
+    "n-aj-2023-05-28-p2"
+   ]
+  },
+  {
+   "who": "Vinesh Phogat, August 2026",
+   "t": "“We have not lost hope, and the wrestlers will continue their fight.”",
+   "s": [
+    "n-aj-2026-08-03"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Is the case closed?",
+   "t": "No. He was acquitted in August 2026. The appeal of four women was to be heard further in November 2026; how it stands since then could not be found.",
+   "s": [
+    "k-dc-brij26"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi"
+ ]
+}
