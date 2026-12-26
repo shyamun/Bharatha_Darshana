@@ -1,0 +1,448 @@
+{
+ "id": "panchayat-1989",
+ "chapter": 7,
+ "n": 12,
+ "when": "15 May to 13 October 1989",
+ "start": "1989-05-15",
+ "place": "New Delhi, Rajya Sabha",
+ "touches": [
+  "delhi",
+  "west-bengal",
+  "karnataka",
+  "andhra-pradesh",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Power to the village",
+ "oneLine": "Rajiv Gandhi wants every village in India to elect its own council. The lower house says yes with hardly a vote against. The upper house stops him by three votes.",
+ "story": [
+  {
+   "h": "A council on paper",
+   "p": [
+    {
+     "t": "The constitution of 1950 asks the states to set up village councils. Whether they do so is their own business. In many states the councils have grown weak, and no law forces a government to let them be elected again. West Bengal holds regular elections for them, the first in 1978.",
+     "s": [
+      "p-jpi-1989-09",
+      "p-ls-1989-05-15",
+      "k-soas-ray2000"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Power brokers”",
+   "d": "15 May 1989",
+   "p": [
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} brings the 64th amendment of the constitution into the Lok Sabha himself. Every state shall have councils on three levels, elected every five years. Seats are kept for Dalits and Adivasis, and thirty per cent for women. Between the people and the state, he says, sit the brokers of power. “The only way of breaking their stranglehold is for democracy to fill the vacuum.” Twenty members object before the debate has even begun.",
+     "s": [
+      "p-ls-1989-05-15",
+      "p-jpi-1989-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An empty half",
+   "d": "7 to 10 August 1989",
+   "p": [
+    {
+     "t": "When the vote comes, most seats of the opposition are empty. Its members have given up their mandates over the guns of Bofors. In the Lok Sabha the bill on the villages therefore gets hundreds of votes and almost none against. A second bill for the towns goes the same way.",
+     "s": [
+      "p-ls-1989-08-10",
+      "p-ls-1989-08-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three votes",
+   "d": "13 October 1989",
+   "p": [
+    {
+     "t": "In the Rajya Sabha the opposition is still there. A change of the constitution needs two thirds of those who vote. For the bill on the villages there are 158 votes, and 83 are against. It would have taken 161. There are cries of “shame, shame”. Rajiv Gandhi calls the defeat “antipeople and antidevelopment” and carries it into the election.",
+     "s": [
+      "n-pti-1989-10",
+      "n-csm-1989-10-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three years later",
+   "d": "December 1992",
+   "p": [
+    {
+     "t": "The next Congress government tries again and leaves more to the states. In December 1992 Parliament takes up two new bills, for villages and for towns. In 1993 they become law, with at least one third of the seats for women. In 2026 the Congress counts about 32 lakh elected members in the councils, and about 15 lakh of them are women.",
+     "s": [
+      "p-ls-1992-12-01",
+      "r-manthan-panch22",
+      "k-asia-panch26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-csm-1989-10-17"
+   ],
+   "from": "New Delhi",
+   "h": "Support for Gandhi Rapidly Wanes",
+   "t": [
+    "He pledged to make an election issue of the amendment defeat, calling it “antipeople and antidevelopment.”"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "15 May 1989",
+    "t": "Rajiv Gandhi brings in the bill on village councils.",
+    "s": [
+     "p-ls-1989-05-15"
+    ]
+   },
+   {
+    "d": "7 August 1989",
+    "t": "The bill on town councils follows.",
+    "s": [
+     "p-ls-1989-08-10",
+     "p-pms-1989-08-07"
+    ]
+   },
+   {
+    "d": "10 August 1989",
+    "t": "The Lok Sabha passes both.",
+    "s": [
+     "p-ls-1989-08-10"
+    ]
+   },
+   {
+    "d": "13 October 1989",
+    "t": "Both fail in the Rajya Sabha.",
+    "s": [
+     "n-pti-1989-10"
+    ]
+   },
+   {
+    "d": "December 1992",
+    "t": "Parliament takes up new bills on the same subject.",
+    "s": [
+     "p-ls-1992-12-01"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Votes in the Rajya Sabha",
+    "v": "158 to 83",
+    "note": "On the villages. Two thirds would have been 161",
+    "s": [
+     "n-pti-1989-10"
+    ]
+   },
+   {
+    "k": "Votes on the towns",
+    "v": "157 to 83",
+    "note": "In the Rajya Sabha on the same day",
+    "s": [
+     "n-pti-1989-10"
+    ]
+   },
+   {
+    "k": "Seats for women in the bill",
+    "v": "30 per cent",
+    "note": "In the law of 1992 at least one third",
+    "s": [
+     "p-ls-1989-05-15",
+     "p-ls-1992-12-01"
+    ]
+   },
+   {
+    "k": "Women in the councils",
+    "v": "About 15 lakh",
+    "note": "Of about 32 lakh members, as counted by the Congress in 2026",
+    "s": [
+     "k-asia-panch26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Delhi reaches past the states",
+  "right": "A gift with an election in it"
+ },
+ "speakers": {
+  "left": "Madhu Dandavate, socialist, and Basudeb Acharia and Somnath Chatterjee of the CPI(M), all in the Lok Sabha on 15 May 1989, and the Left government of Kerala from 1996.",
+  "right": "The writer Chandrashekhar Pran in the journal Manthan, which the BJP keeps in its library, 2022, and Narendra Modi, 24 April 2023. From 1989 itself we have found no speech of the BJP that we can open."
+ },
+ "agree": [
+  {
+   "t": "Village councils should be elected regularly. Nobody spoke against that in 1989.",
+   "s": [
+    "p-ls-1989-05-15",
+    "p-jpi-1989-09"
+   ]
+  },
+  {
+   "t": "The bill fell in the Rajya Sabha because it missed two thirds.",
+   "s": [
+    "n-pti-1989-10"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why stop a bill that gives power to villages?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1989"
+     },
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "1989"
+     }
+    ],
+    "t": "Because Delhi took hold of something that belongs to the states, said the Left. The constitution lists local government as a matter for them. “Federalism has to be protected”, said Madhu Dandavate, who wanted village councils himself. Basudeb Acharia pointed to West Bengal, which had held its elections without any amendment. What the other states lacked was not an article but the will. The Centre could simply have told them so.",
+    "s": [
+     "p-ls-1989-05-15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Chandrashekhar Pran",
+      "w": "2022"
+     }
+    ],
+    "t": "Because the states would not have it, writes Chandrashekhar Pran in the journal Manthan. They “opposed it vehemently”, and so the bill failed in the upper house. It went through only in 1992, when the powers of the councils were left to the will of the state parliaments. In his eyes that was the price: the villages got elections and seats, but not a government of their own.",
+    "s": [
+     "r-manthan-panch22"
+    ]
+   }
+  },
+  {
+   "q": "Was it an election trick?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1989"
+     },
+     {
+      "p": "madhu-dandavate",
+      "w": "1989"
+     }
+    ],
+    "t": "The timing spoke for it, said the opposition, in which the Left sat. After more than four years in office the Prime Minister brought his bill a few months before the vote, and critics called it an election gimmick. Somnath Chatterjee held that he had “gone much beyond the scope of the Bill”. Jaipal Reddy of the Janata Party asked aloud whether this was an election manifesto. Rajiv Gandhi answered later that there was nothing gimmicky about his intentions.",
+    "s": [
+     "p-ls-1989-05-15",
+     "n-pti-1989-10",
+     "p-ls-1989-08-08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2023"
+     }
+    ],
+    "t": "Narendra Modi does not speak of 1989, but he draws a line under all the governments of the Congress. For decades they had treated the villages like a stepmother, he said in Rewa in April 2023. Villages were no vote bank, and “that is why they were ignored”. His own government had opened the treasury for them. The Congress answered on the same day that the BJP too had voted against the bill in 1989.",
+    "s": [
+     "k-fpj-panch23"
+    ]
+   }
+  },
+  {
+   "q": "Who invented the living village council?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "1989"
+     }
+    ],
+    "t": "West Bengal, says the Left. There the Left Front has held elections on three levels since 1978, long before Rajiv Gandhi found the subject. “There is the necessity of a political will”, said Acharia, and his party had shown it. The Congress member Atish Chandra Sinha from the same state saw it differently. For him it was pure politics that the Left Front fought the bill.",
+    "s": [
+     "p-ls-1989-05-15",
+     "p-ls-1989-08-09",
+     "k-soas-ray2000"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Chandrashekhar Pran",
+      "w": "2022"
+     }
+    ],
+    "t": "Nobody in Delhi, says Manthan. The village council is much older than the parties. The issue puts thinkers side by side who otherwise have little in common: Gandhi and Jayaprakash Narayan, Lohia, Golwalkar and Deendayal Upadhyaya, and Rajiv Gandhi too. It recalls that the makers of the constitution had at first left the villages out, and that Ambedkar then accepted an amendment. The law of 1992, Pran writes, still has gaps.",
+    "s": [
+     "r-manthan-panch22"
+    ]
+   }
+  },
+  {
+   "q": "What does a council need besides an election?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left government of Kerala",
+      "w": "1996"
+     }
+    ],
+    "t": "Money, says the Left, and points to Kerala. In 1996 a government of the Left came to power there, and at the urging of {e-m-s-namboodiripad|E. M. S. Namboodiripad} it began with the villages. Forty per cent of the state’s plan money went to local councils, and they were to decide on it themselves. About 120,000 people sat in working groups. The economist K. P. Kannan saw the faults as well: too much haste, too little advice, and only one village in ten really led the way.",
+    "s": [
+     "k-soas-kannan00"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2023"
+     }
+    ],
+    "t": "Money and buildings, says Narendra Modi, and counts them. Before 2014 the finance commission had given the councils less than 70,000 crore rupees, he said in Rewa, and since then more than two lakh crore. In the ten years before him about 6,000 council houses had been built, in his eight years more than 30,000. These are his own figures. The Congress answered that in states of the BJP elections and grants for the councils were being delayed.",
+    "s": [
+     "r-pib-rewa23",
+     "k-fpj-panch23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "madhu-dandavate",
+    "who": "Madhu Dandavate",
+    "role": "Socialist, Rajapur, in the Lok Sabha",
+    "when": "15 May 1989",
+    "text": "Amending the Constitution is one thing, and mutilating the Constitution is another.",
+    "s": [
+     "p-ls-1989-05-15"
+    ]
+   },
+   {
+    "who": "Basudeb Acharia",
+    "role": "CPI(M), Bankura, in the Lok Sabha",
+    "when": "15 May 1989",
+    "text": "There is the necessity of a political will for the efficient implementation of the panchayat system.",
+    "s": [
+     "p-ls-1989-05-15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Chandrashekhar Pran",
+    "role": "In the journal Manthan",
+    "when": "2022",
+    "text": "It could be passed in 1992 only when this right was totally left to the will of the State legislatures.",
+    "s": [
+     "r-manthan-panch22"
+    ]
+   },
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, in Rewa",
+    "when": "24 April 2023",
+    "text": "The BJP has ended this injustice meted out to villages and opened our treasury for their development.",
+    "s": [
+     "k-fpj-panch23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left praises its village councils. Did power there really belong to the village?",
+    "a": "To a good part it belonged to the party. The journalist Rajat Ray, who looked back on more than twenty years of Left rule, wrote that local leaders used the councils and the sharing out of land “as an effective weapon to mobilise landless peasants under the party fold”. The start of 1978 had been real, with work and food for the villages. But the next step never came, and the effort was “abandoned halfway”. The answer of the Left is that elsewhere there was not even a start.",
+    "s": [
+     "k-soas-ray2000",
+     "p-ls-1989-05-15"
+    ]
+   },
+   {
+    "q": "In 2003 every ninth seat in the village councils of West Bengal was won without a vote. What was left of the free election?",
+    "a": "Too little. In that year about eleven per cent of the seats had only one candidate, and most of these belonged to the Left. Its opponents said that their people had been kept away by force. Five years later the share had fallen to five per cent. Under the Trinamool Congress, which followed the Left, more than a third of the seats went without a vote in 2018. The Left protests against that, and rightly. But the habit is older than the change of 2011.",
+    "s": [
+     "k-bs-uncontested13",
+     "k-quint-uncont18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP celebrates a day of the village councils each April. In 1989 it helped to bring down the bill. Why?",
+    "a": "The Congress brings this up again and again, in 2023 and in 2026. The record of the upper house exists, but we could not open it, and so we cannot quote the reasons that the party gave on that day. Manthan names the resistance of the states as the cause. In October 1989 the opposition voted no, and the BJP, says the Congress, with it. The day in April marks the law that came later, in 1993.",
+    "s": [
+     "k-fpj-panch23",
+     "k-asia-panch26",
+     "r-manthan-panch22"
+    ]
+   },
+   {
+    "q": "In 2015 Haryana, governed by the BJP, let only people with some schooling stand for the village council. Is that power to the people?",
+    "a": "The Supreme Court allowed the law in December 2015. The government wanted councils that can read their own accounts. But many of those who were shut out had never had a school to go to. The state itself put their share at 43 per cent of the voters, its opponents at 64. Rajiv Gandhi had wanted to bring exactly the weakest in. A law can keep the form of an election and still narrow the door, and here it did.",
+    "s": [
+     "k-tri-haryana15",
+     "w-rajbala"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajiv Gandhi, 15 May 1989",
+   "t": "“This is a charter not merely for our villages to become prosperous, but also for our villages to become just.”",
+   "s": [
+    "p-ls-1989-05-15"
+   ]
+  },
+  {
+   "who": "C. Madhav Reddi, Telugu Desam",
+   "t": "The Centre “has actually no jurisdiction over the Panchayat Raj institutions”. He had nothing against giving power to villages.",
+   "s": [
+    "p-ls-1989-05-15"
+   ]
+  },
+  {
+   "who": "Chimanbhai Mehta, suspended member of the Congress",
+   "t": "Rajiv Gandhi’s support for the bills was “antidemocratic”, he said.",
+   "s": [
+    "n-csm-1989-10-17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Would it have passed with other wording?",
+   "t": "The law of 1992 left more to the states and went through. Whether the upper house would have taken the same words in 1989, a few weeks before an election, nobody can know.",
+   "s": [
+    "r-manthan-panch22",
+    "n-pti-1989-10"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "madhu-dandavate",
+  "somnath-chatterjee",
+  "narendra-modi"
+ ]
+}

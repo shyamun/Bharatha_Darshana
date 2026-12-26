@@ -1,0 +1,488 @@
+{
+ "id": "punjab-accord-1985",
+ "chapter": 7,
+ "n": 6,
+ "when": "24 July 1985 to 1989",
+ "start": "1985-07-24",
+ "place": "New Delhi, Punjab and Haryana",
+ "touches": [
+  "punjab",
+  "haryana",
+  "chandigarh",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Sherpur",
+   "lon": 75.68,
+   "lat": 30.45
+  },
+  {
+   "n": "Amritsar",
+   "lon": 74.88,
+   "lat": 31.62
+  },
+  {
+   "n": "Chandigarh",
+   "lon": 76.78,
+   "lat": 30.73
+  }
+ ],
+ "title": "Peace for 27 days",
+ "oneLine": "The Prime Minister and a gentle old Sikh sign a peace for Punjab. Within a month one of the two is dead, and most of the promises stay on paper.",
+ "care": "This page tells of murder and of terror in Punjab. The numbers of the dead come from reports of the time and differ from one another.",
+ "story": [
+  {
+   "h": "Eleven points",
+   "d": "24 July 1985",
+   "p": [
+    {
+     "t": "Punjab has been in unrest for three years. The army has stormed the Golden Temple, Indira Gandhi has been murdered, and Sikhs have been killed in Delhi. On 24 July 1985 {rajiv-gandhi|Rajiv Gandhi} tells the Lok Sabha that he signed a settlement twenty minutes ago. Beside his name stands that of {harchand-singh-longowal|Harchand Singh Longowal}, the head of the Akali Dal. Chandigarh is to go to Punjab on 26 January 1986. In return Haryana shall get villages where Hindi is spoken. A judge will divide the water of the rivers.",
+     "s": [
+      "p-ls-1985-07-24",
+      "p-satp-accord",
+      "n-csm-1985-08-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two kinds of no",
+   "d": "July and August 1985",
+   "p": [
+    {
+     "t": "In Punjab {parkash-singh-badal|Parkash Singh Badal} and other leaders of the Akalis reject the text. Some call Longowal a traitor. In Haryana the other side is angry. Five opposition parties, among them the Lok Dal and the BJP, close down the state for a day. On 9 August twenty-nine members of its assembly resign.",
+     "s": [
+      "w-accord85",
+      "k-tri-accord10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sherpur",
+   "d": "20 August 1985",
+   "p": [
+    {
+     "t": "Longowal has refused guards. Near a gurdwara in the village of Sherpur two armed Sikhs shoot him at close range. In September Punjab votes all the same, and two out of three go to the polls. The Akali Dal wins clearly with 73 seats. Surjit Singh Barnala becomes chief minister.",
+     "s": [
+      "n-csm-1985-08-23",
+      "k-tri-longowal24",
+      "w-pb85"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nothing is handed over",
+   "d": "1986 to 1987",
+   "p": [
+    {
+     "t": "The day in January passes, and Chandigarh is not transferred. Three commissions cannot settle which villages are to go to Haryana. In July 1986 Delhi puts the matter off without a date. On 30 April 1986 Barnala lets police and commandos into the Golden Temple. Many Sikhs turn away from him. In May 1987 Rajiv Gandhi dismisses his government. The killing goes on, and Punjab will not elect an assembly again until 1992.",
+     "s": [
+      "w-accord85",
+      "w-blackthunder",
+      "w-barnala",
+      "n-csm-1987-10-06",
+      "w-punjabins"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The other siege",
+   "d": "May 1988 and June 1989",
+   "p": [
+    {
+     "t": "In May 1988 armed men are again sitting in the Golden Temple. This time the police of K. P. S. Gill surround it and wait, without storming the sanctuary. After nine days the last men come out with their hands up. It is a success, but no peace. In June 1989 gunmen fire on a morning meeting of the RSS in a park in Moga. About twenty-five people die.",
+     "s": [
+      "w-blackthunder",
+      "n-csm-1988-05-19",
+      "r-org-moga26",
+      "p-ls-1989-07-18"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-csm-1988-05-19"
+   ],
+   "h": "Temple siege over, but no end in sight to Sikh unrest",
+   "t": [
+    "All the terrorists who were in the Golden Temple have surrendered."
+   ],
+   "note": {
+    "t": "The sentence is that of the police chief K. P. S. Gill. The paper counted more than nine hundred dead in Punjab since the beginning of the year.",
+    "s": [
+     "n-csm-1988-05-19"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 July 1985",
+    "t": "Rajiv Gandhi and Longowal sign.",
+    "s": [
+     "p-ls-1985-07-24",
+     "p-satp-accord"
+    ]
+   },
+   {
+    "d": "20 August 1985",
+    "t": "Longowal is shot dead.",
+    "s": [
+     "k-tri-longowal24"
+    ]
+   },
+   {
+    "d": "26 September 1985",
+    "t": "The Akali Dal wins the election.",
+    "s": [
+     "w-pb85"
+    ]
+   },
+   {
+    "d": "26 January 1986",
+    "t": "The date for Chandigarh passes.",
+    "s": [
+     "p-satp-accord",
+     "w-accord85"
+    ]
+   },
+   {
+    "d": "11 May 1987",
+    "t": "Rule from Delhi in Punjab.",
+    "s": [
+     "w-barnala",
+     "p-ls-1987-05-12"
+    ]
+   },
+   {
+    "d": "18 May 1988",
+    "t": "The last armed men leave the Golden Temple.",
+    "s": [
+     "w-blackthunder",
+     "n-csm-1988-05-19"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "From the signature to the murder",
+    "v": "27 days",
+    "note": "24 July to 20 August 1985",
+    "s": [
+     "k-tri-longowal24"
+    ]
+   },
+   {
+    "k": "Seats of the Akali Dal",
+    "v": "73",
+    "note": "The Congress got 32, the BJP 6",
+    "s": [
+     "w-pb85"
+    ]
+   },
+   {
+    "k": "Killed in 1987 up to early October",
+    "v": "More than 800",
+    "note": "More than in all of 1986",
+    "s": [
+     "n-csm-1987-10-06"
+    ]
+   },
+   {
+    "k": "Date in the text for Chandigarh",
+    "v": "26 January 1986",
+    "note": "It is still a union territory and the capital of both states",
+    "s": [
+     "p-satp-accord",
+     "w-accord85"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A good paper that Delhi did not keep",
+  "right": "Peace has no chance against terror"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta of the CPI, 25 July 1985, and Basudeb Acharia and Suresh Kurup of the CPI(M), 1987 and 1989, and Satyapal Dang of the CPI in Amritsar.",
+  "right": "C. Janga Reddy, one of the two members of the BJP in the Lok Sabha, 12 May 1987, and the weekly Organiser of the RSS, 2017 and 2026."
+ },
+ "agree": [
+  {
+   "t": "Longowal was a man of peace, and he died for it.",
+   "s": [
+    "n-csm-1985-08-23",
+    "k-tri-longowal24"
+   ]
+  },
+  {
+   "t": "Most of the promises of July 1985 were not kept.",
+   "s": [
+    "k-tri-longowal24",
+    "w-accord85"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the agreement a good one?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1985"
+     }
+    ],
+    "t": "Yes, said the Left at once. “We welcome very much this agreement”, Indrajit Gupta told the house on the next day. In the same speech he asked why building workers in Punjab were being dismissed: “What kind of double standards are these?” Chandigarh, the rivers, soldiers who had deserted, the victims of November 1984: all of it now stood on paper, with the name of the Prime Minister under it.",
+    "s": [
+     "p-ls-1985-07-25",
+     "p-satp-accord"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The BJP in Haryana",
+      "w": "1985"
+     }
+    ],
+    "t": "Not for Haryana, said the BJP there. Together with four other parties it called a day of closure for 31 July. Their complaint: Punjab got the better part of the water, and what Haryana was to get for Chandigarh was left quite vague. They also objected that the text took up the resolution of Anandpur Sahib, and that deserters from the army were let off lightly. After a rally in Rohtak, 29 members of the assembly gave up their seats.",
+    "s": [
+     "w-accord85"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to dismiss Barnala in 1987?",
+   "left": {
+    "by": [
+     {
+      "n": "Amal Datta, CPI(M)",
+      "w": "1987"
+     },
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "1987"
+     }
+    ],
+    "t": "No, said the CPI(M). “I oppose this and condemn this action”, Amal Datta told the house on the first day. In August Basudeb Acharia added the reason: “Punjab problem is not a law and order problem”. It was a political question and needed a political answer. Datta had a suspicion as well: the government was hoping “that some political gains will be made in Haryana elections”. There the vote was only weeks away.",
+    "s": [
+     "p-ls-1987-05-12b",
+     "p-ls-1987-08-24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. Janga Reddy, BJP",
+      "w": "1987"
+     }
+    ],
+    "t": "Yes, said the BJP, though it complained of the manner. “We support the President’s rule”, C. Janga Reddy called out, and in the same breath he criticised that nobody had asked the parties before. The home minister had counted about 350 attacks and more than 85 dead in April alone. The state government, he said, was no longer obeyed in its own state.",
+    "s": [
+     "p-ls-1987-05-12",
+     "p-ls-1987-05-12b"
+    ]
+   }
+  },
+  {
+   "q": "Why was there no peace afterwards?",
+   "left": {
+    "by": [
+     {
+      "n": "Suresh Kurup, CPI(M)",
+      "w": "1989"
+     }
+    ],
+    "t": "Because Delhi had let the agreement die, says the Left. In July 1989, after the murders of Moga, Suresh Kurup of the CPI(M) brought a motion against the government. The situation, he said, “has worsened further”. Harkishan Singh Surjeet, himself from Punjab, led his party against Khalistan. More than two hundred communists are said to have been killed in that fight.",
+    "s": [
+     "p-ls-1989-07-18",
+     "k-wire-surjeet25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "Because the state did not protect its people, says Organiser. It tells the story of Moga, where men of the RSS were shot at their morning exercises in June 1989. There had been warnings, it writes, and it asks: “why was a public gathering allowed to proceed without additional protection?” On the next day the volunteers met in the same park again. The aim of the gunmen, to split Hindus from Sikhs, was not reached.",
+    "s": [
+     "r-org-moga26"
+    ]
+   }
+  },
+  {
+   "q": "How should a state fight men who murder in the name of a faith?",
+   "left": {
+    "by": [
+     {
+      "n": "Satyapal Dang, CPI",
+      "w": "1993"
+     },
+     {
+      "n": "Suresh Kurup, CPI(M)",
+      "w": "1989"
+     }
+    ],
+    "t": "With courage and within the law, says the Left, and it points to Chheharta near Amritsar. There lived Satyapal Dang of the CPI, who stayed in his town and spoke out against the gunmen in spite of all threats. The same man made it public in 1993 when policemen brought a living man to a hospital as a “dead terrorist”, and the Supreme Court took up the case. Both belong together for this side: against the murderers, and against police who murder.",
+    "s": [
+     "k-tri-dangs"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2017"
+     }
+    ],
+    "t": "With a strong hand, says Organiser, and with K. P. S. Gill at the head. When he died in 2017 the weekly called him the man “who struck the last nail in the coffin of Khalistan movement”. It praises his siege of May 1988: the cameras were allowed to watch, and it “did not cause any bloodshed”. For the sanctuary that is true. In the rest of the temple grounds people did die, about thirty by the count of one paper.",
+    "s": [
+     "r-org-gill17",
+     "n-csm-1988-05-19"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, Basirhat, in the Lok Sabha",
+    "when": "25 July 1985",
+    "text": "We welcome very much this agreement.",
+    "s": [
+     "p-ls-1985-07-25"
+    ]
+   },
+   {
+    "who": "Basudeb Acharia",
+    "role": "CPI(M), Bankura, in the Lok Sabha",
+    "when": "24 August 1987",
+    "text": "[The] Punjab problem is not a law and order problem.",
+    "s": [
+     "p-ls-1987-08-24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "C. Janga Reddy",
+    "role": "BJP, Hanamkonda, in the Lok Sabha",
+    "when": "12 May 1987",
+    "text": "We support the President’s rule.",
+    "s": [
+     "p-ls-1987-05-12"
+    ]
+   },
+   {
+    "who": "Yatharth Sikka",
+    "role": "In Organiser, on the years of terror",
+    "when": "25 June 2026",
+    "text": "Ordinary Hindus and Sikhs continued to share social bonds.",
+    "s": [
+     "r-org-moga26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI welcomed the agreement at once. Why did it not see that the gunmen would not accept it?",
+    "a": "It was not alone in its hope. The weekly Mainstream wrote on 27 July that the light had been sighted “at the end of the tunnel”. But in the same debate C. Madhav Reddi of the Telugu Desam warned that nothing was solved “by merely signing the agreement”. That warning was closer to what came. The Left can say that it never took the paper for the peace itself. It asked for work and for fair courts too. On the danger from the gunmen it said little that day.",
+    "s": [
+     "p-ls-1985-07-25",
+     "k-ms-accord85"
+    ]
+   },
+   {
+    "q": "In 1987 the Left condemned rule from Delhi. Why did it vote for the same thing in 1990?",
+    "a": "Because now the government of V. P. Singh asked for it, and that government lived on its votes. In October 1990 Geeta Mukherjee read out what Indrajit Gupta had to say. The party would vote for the longer term, but it did not like the spirit of it, for rule from Delhi was becoming a habit. Biplab Dasgupta of the CPI(M) wanted the half year used to carry out the agreement of 1985. It was honest, and it was still a turn.",
+    "s": [
+     "p-ls-1990-10-05"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP struck against the agreement in Haryana. Did it help to bring the peace down?",
+    "a": "It was one of several parties, and it was not a large one. It stood there with the Lok Dal, the Janata Party and two smaller parties named Congress. But every quarrel of this kind made it harder to hand over Chandigarh, and with the date the moderate Sikhs lost their proof that talking pays. Later it governed Punjab for years at the side of the Akali Dal, the party that had signed.",
+    "s": [
+     "w-accord85",
+     "k-tri-accord10",
+     "w-badal"
+    ]
+   },
+   {
+    "q": "The BJP was for rule from Delhi in 1987. Did it help Punjab?",
+    "a": "Not for a long time. In 1987 the gunmen killed about nine hundred people, and in each of the next three years about twice as many. Punjab got no elected government again until 1992, and few went to vote then. Only after that did the violence end. The Right gives the honour to K. P. S. Gill and his police. Human Rights Watch says that the police killed and tortured thousands of innocent Sikhs in those years. Organiser’s praise of Gill leaves this out.",
+    "s": [
+     "w-punjabins",
+     "r-org-gill17"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Khushwant Singh, writer and member of the upper house, August 1985",
+   "t": "“Whoever steps into Longowal’s shoes will feel honor bound to support the accord.”",
+   "s": [
+    "n-csm-1985-08-22"
+   ]
+  },
+  {
+   "who": "Balwant Singh Ramoowalia, Akali Dal, 12 May 1987",
+   "t": "“The dismissal of hon. Shri Barnalaji is regretful.”",
+   "s": [
+    "p-ls-1987-05-12b"
+   ]
+  },
+  {
+   "who": "Buta Singh, home minister, on the same day",
+   "t": "“The State Government’s writ ceased running in the State.”",
+   "s": [
+    "p-ls-1987-05-12b"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who let the agreement fail?",
+   "t": "Arjun Singh, then governor, blamed the refusal of Badal. Badal called the paper part of a treacherous plan and said Longowal had been cheated. Others point to Delhi, which let every date pass, and to Haryana.",
+   "s": [
+    "k-tri-accord10",
+    "w-accord85"
+   ]
+  },
+  {
+   "q": "Why was Barnala dismissed in May 1987?",
+   "t": "The government pointed to the rising number of murders. Amal Datta and Balwant Singh Ramoowalia spoke of the election in Haryana, which was only weeks away. Chiranji Lal Sharma, who sat for Karnal in Haryana, answered that it had “nothing to do with it”.",
+   "s": [
+    "p-ls-1987-05-12b"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "harchand-singh-longowal",
+  "parkash-singh-badal",
+  "indrajit-gupta",
+  "harkishan-singh-surjeet",
+  "khushwant-singh"
+ ]
+}

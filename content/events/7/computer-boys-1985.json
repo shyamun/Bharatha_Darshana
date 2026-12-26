@@ -1,0 +1,485 @@
+{
+ "id": "computer-boys-1985",
+ "chapter": 7,
+ "n": 4,
+ "when": "16 March to 28 December 1985",
+ "start": "1985-03-16",
+ "place": "New Delhi and Bombay",
+ "touches": [
+  "delhi",
+  "maharashtra",
+  "karnataka"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.95
+  }
+ ],
+ "title": "The computer boys",
+ "oneLine": "Taxes fall, licences go, computers come. A young Prime Minister wants to take India into the next century, and scolds his own party.",
+ "story": [
+  {
+   "h": "Friends from the airfield and the office",
+   "d": "Winter 1984 to 1985",
+   "p": [
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} brings two men with him who come from private firms: his cousin Arun Nehru and his school friend Arun Singh. Older men of the Congress make fun of the “computer boys”. In the party office a machine sorts voters by caste and religion and helps to choose the candidates. How much it really decided, scholars doubt.",
+     "s": [
+      "n-csm-1985-01-07",
+      "k-sharma-mrclean22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fifty instead of sixty-two",
+   "d": "16 March 1985",
+   "p": [
+    {
+     "t": "The finance minister {v-p-singh|V. P. Singh} lowers the highest rate of the income tax from almost 62 percent to 50. The tax on inheritances is abolished, the one on wealth more than halved. Factories in many branches no longer need a licence. Poorer farmers get an insurance for their harvest. In America people compare it with the policy of Ronald Reagan. A year later the minister reports that more income tax came in than he had planned.",
+     "s": [
+      "p-budget85",
+      "k-1991-budget85",
+      "n-csm-1985-06-06",
+      "p-budget86"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Machines on the desk",
+   "d": "1985 to 1989",
+   "p": [
+    {
+     "t": "Parts for computers may be brought into the country more cheaply. In four years the number of computers in India grows threefold to more than a hundred thousand. Sales rise from 50 million dollars to 300 million. In towns and villages small shops appear in which one can telephone over long distances. In the banks the unions resist the machines, because they fear for the jobs.",
+     "s": [
+      "n-csm-1989-08-17",
+      "w-rajiv"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The fence eats the crop",
+   "d": "28 December 1985",
+   "p": [
+    {
+     "t": "The Congress celebrates its hundredth birthday in Bombay. Rajiv Gandhi uses the hour for a speech against his own people. He speaks of “the brokers of power and influence” who have turned a movement of the masses into a rule of a few lords, and of tax collectors who help the cheats. “The fence has started eating the crop.”",
+     "s": [
+      "p-rajiv-bombay85",
+      "n-spec-1986-01-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Back to the village",
+   "d": "1987 to 1989",
+   "p": [
+    {
+     "t": "Little changes in the party. V. P. Singh, whose officers search the houses of rich taxpayers, loses the finance ministry in January 1987. In 1989, before the election, the Prime Minister speaks less of the next century and more of the village. Yet something remains from his years: software that is sold abroad for a hundred million dollars a year, a new kind of boarding school for gifted children, and an open question: for whom was all this?",
+     "s": [
+      "w-vpsingh",
+      "n-csm-1989-08-17",
+      "w-rajiv"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-spec-1986-01-11"
+   ],
+   "h": "Gandhi’s flabby followers",
+   "t": [
+    "The party is at its flabbiest, stupidest low.",
+    "… in our preoccupation with governance we are drifting away from the people."
+   ],
+   "note": {
+    "t": "The writer sat in the audience in Bombay. The second sentence is from Rajiv Gandhi’s speech.",
+    "s": [
+     "n-spec-1986-01-11"
+    ]
+   }
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-csm-1989-08-17"
+   ],
+   "from": "New Delhi",
+   "h": "The Computer Revolution Comes to India - Sort Of",
+   "t": [
+    "What do you do about the poor man who is illiterate and can’t earn his daily bread?"
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "16 March 1985",
+    "t": "V. P. Singh presents his first budget.",
+    "s": [
+     "p-budget85"
+    ]
+   },
+   {
+    "d": "28 December 1985",
+    "t": "Rajiv Gandhi attacks the brokers of power in his own party.",
+    "s": [
+     "p-rajiv-bombay85"
+    ]
+   },
+   {
+    "d": "28 February 1986",
+    "t": "The second budget: more income tax than planned.",
+    "s": [
+     "p-budget86"
+    ]
+   },
+   {
+    "d": "1986",
+    "t": "A new policy for schools, and boarding schools for gifted children from villages.",
+    "s": [
+     "w-rajiv"
+    ]
+   },
+   {
+    "d": "January 1987",
+    "t": "V. P. Singh has to leave the finance ministry.",
+    "s": [
+     "w-vpsingh"
+    ]
+   },
+   {
+    "d": "August 1989",
+    "t": "India has more than 100,000 computers.",
+    "s": [
+     "n-csm-1989-08-17"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Highest rate of the income tax",
+    "v": "50%",
+    "note": "Before it was 61.875",
+    "s": [
+     "p-budget85"
+    ]
+   },
+   {
+    "k": "Highest rate of the wealth tax",
+    "v": "2%",
+    "note": "Before it was 5",
+    "s": [
+     "p-budget85"
+    ]
+   },
+   {
+    "k": "Computers in India, 1989",
+    "v": "Over 100,000",
+    "note": "Three times as many as a few years before",
+    "s": [
+     "n-csm-1989-08-17"
+    ]
+   },
+   {
+    "k": "Hardware sold in a year",
+    "v": "$300 million",
+    "note": "In 1985 it had been 50 million",
+    "s": [
+     "n-csm-1989-08-17"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A budget for the rich",
+  "right": "Too fast, and too foreign"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta of the CPI, Madhu Dandavate and Datta Samant in the Lok Sabha in 1985, and Samik Lahiri of the CPI(M), 2024.",
+  "right": "The union Bharatiya Mazdoor Sangh, founded by a man of the RSS, in 1984 to 1987, and the industrialist Ashok Chowgule in Swarajya, 2017."
+ },
+ "agree": [
+  {
+   "t": "Machines must not take the work away from people who have nothing else. In the 1980s unions of both camps said so.",
+   "s": [
+    "k-week-samata24",
+    "r-bms-report87"
+   ]
+  },
+  {
+   "t": "Rajiv Gandhi described the illness of his party rightly and did not heal it.",
+   "s": [
+    "r-swa-chowgule17",
+    "n-spec-1986-01-11"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whom did the budget of 1985 serve?",
+   "left": {
+    "by": [
+     {
+      "n": "Indrajit Gupta, CPI",
+      "w": "1985"
+     },
+     {
+      "p": "madhu-dandavate",
+      "w": "1985"
+     }
+    ],
+    "t": "The rich, said the Left. “The entire scheme of the Budget is meant to woo big business and the upper middle classes”, said Indrajit Gupta in the Lok Sabha. He asked why the wealthy farmers went on paying nothing. For Madhu Dandavate it was “pro-affluent”. Datta Samant, the leader of the mill workers, reminded the house that “unemployment is increasing on the whole”. To them a tax cut for the few who pay income tax at all was no help for the many.",
+    "s": [
+     "p-ls-1985-03-23",
+     "p-ls-1985-03-25",
+     "p-ls-1985-05-10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Manhar Mehta, BMS",
+      "w": "1987"
+     }
+    ],
+    "t": "The capitalists, said the workers’ wing of this side, and it sounds almost like the Left. “The Government has adopted the policy of wooing Capitalist and paying lip-service to the poor”, said the president of the Bharatiya Mazdoor Sangh. Others on the Right see it differently today. Friends of the free market call the budget a milestone, the first step on the road to 1991. In the eighties the Right had no common answer on the economy.",
+    "s": [
+     "r-bms-president87",
+     "k-1991-budget85"
+    ]
+   }
+  },
+  {
+   "q": "Computers: progress or danger?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2003"
+     },
+     {
+      "n": "Samik Lahiri, CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "A danger to jobs, said the unions of the Left, and they stopped the machines in banks and insurance offices for years. The paper of the CPI(M) still defended it in 2003: the struggle had shown “the ill effects of reckless use of computers on job potential”. The chief minister of Bengal at that time, Buddhadeb Bhattacharjee, called it foolish. Samik Lahiri says today that the party was never against computers. It had only stood by those who feared for their work.",
+    "s": [
+     "l-pd-newtech03",
+     "k-week-samata24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Bharatiya Mazdoor Sangh",
+      "w": "1984"
+     },
+     {
+      "n": "Manhar Mehta, BMS",
+      "w": "1987"
+     }
+    ],
+    "t": "A danger too, said the union near the RSS, and it was even louder. It kept the whole year 1984 as the “anti computerisation year”. Its bank clerks marched to Parliament. “Thoughtless computerisation in Banking and other service industries has reduced the intake of fresh employees”, says its report. “Our country cannot afford to be lured by high-tech glamour”, warned its president. In the memory of the Right this chapter hardly appears today.",
+    "s": [
+     "r-bms-report87",
+     "r-bms-president87"
+    ]
+   }
+  },
+  {
+   "q": "Should foreign firms and private owners have more room?",
+   "left": {
+    "by": [
+     {
+      "n": "Indrajit Gupta, CPI",
+      "w": "1985"
+     }
+    ],
+    "t": "No, said the Left, not without control. A private producer, said Indrajit Gupta, “will never ask you, how much prices should be raised”. He worried about loans from abroad and about state factories that built railway wagons and got no more orders. The state should lead in industry, as Nehru had wanted. For the communists the budget of 1985 was the beginning of the farewell to that road, and they fought it from the first day.",
+    "s": [
+     "p-ls-1985-03-23",
+     "p-ls-1985-05-10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Bharatiya Mazdoor Sangh",
+      "w": "1987"
+     }
+    ],
+    "t": "No, said this union as well. It protested against moves to hand public firms “over to capitalists”. It saw “a threat of economic domination” from abroad, and complained of “a technologial invasion which unfortunately our Government itself is inviting”. India should make its own things by its own means, swadeshi. Later the BJP opened the country wider than Rajiv Gandhi had, and its own union often stood on the other side of the street.",
+    "s": [
+     "r-bms-report87"
+    ]
+   }
+  },
+  {
+   "q": "Why did the new beginning come to nothing?",
+   "left": {
+    "by": [
+     {
+      "n": "Indrajit Gupta, CPI",
+      "w": "1985"
+     }
+    ],
+    "t": "Because it was made for too few, the Left would say. Indrajit Gupta had asked at the start why the wealthy in the villages were spared. The country of the poor saw the new cars and computers from outside. A paper from Boston wrote in 1989 of a widening gap between rich and poor and of a Prime Minister accused of being far away from the people. In that year Rajiv Gandhi himself changed his tune and spoke of villages again.",
+    "s": [
+     "p-ls-1985-03-23",
+     "n-csm-1989-08-17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashok Chowgule",
+      "w": "2017"
+     }
+    ],
+    "t": "Because Delhi swallowed him, says the Right. Ashok Chowgule prints the speech of Bombay with approval. An outsider had seen what was wrong: brokers who live on their nearness to power. Then the same circle took him in. “It is the DDNEs who have failed India, and not just politicians”, he writes, and means by it the courtiers of Delhi and the elite around the Nehru family. For him that is the tragedy of a man who had begun honestly.",
+    "s": [
+     "r-swa-chowgule17",
+     "p-rajiv-bombay85"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, Basirhat, in the Lok Sabha",
+    "when": "23 March 1985",
+    "text": "The entire scheme of the Budget is meant to woo big business and the upper middle classes.",
+    "s": [
+     "p-ls-1985-03-23"
+    ]
+   },
+   {
+    "p": "datta-samant",
+    "who": "Datta Samant",
+    "role": "Leader of the mill workers, in the Lok Sabha",
+    "when": "25 March 1985",
+    "text": "Unemployment is increasing on the whole.",
+    "s": [
+     "p-ls-1985-03-25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Manhar Mehta",
+    "role": "President of the Bharatiya Mazdoor Sangh",
+    "when": "After May 1986",
+    "text": "Our country cannot afford to be lured by high-tech glamour.",
+    "s": [
+     "r-bms-president87"
+    ]
+   },
+   {
+    "who": "Bharatiya Mazdoor Sangh",
+    "role": "Report of the general secretary",
+    "when": "After May 1986",
+    "text": "Thoughtless computerisation in Banking and other service industries has reduced the intake of fresh employees.",
+    "s": [
+     "r-bms-report87"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Bengal lost years because the Left fought computers. Who pays for that?",
+    "a": "The young people of Calcutta did, say the critics, for the software firms went to Bangalore and Hyderabad. Buddhadeb Bhattacharjee admitted it in 2004: “That was in the 1970s... that was foolish, foolish.” Others in the party do not like to hear the word. They say that they had only asked for talks before machines came in, and that in 1966 even a committee of the government had advised that. Since 2024 a woman made by a computer reads the news of the CPI(M).",
+    "s": [
+     "k-week-samata24",
+     "l-pd-newtech03"
+    ]
+   },
+   {
+    "q": "The revenue rose after the tax cut. Was the finance minister not right?",
+    "a": "On this point he had good numbers. In February 1986 he told the house that the income tax would bring in 36 percent more than planned. The Left could answer that a year proves little and that raids on tax cheats helped. It could also point at the other side of the account: the gap in the budget grew to almost 4,500 crore rupees. But its forecast that the rich would simply keep the money did not come true in that year.",
+    "s": [
+     "p-budget86",
+     "w-vpsingh"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right likes to call itself the party of modern India. Why did its union fight the computer?",
+    "a": "Because it was a union, and its members sat in the banks. The Bharatiya Mazdoor Sangh wanted work for all first and machines second. That was consistent with its idea of an Indian road between the systems. The BJP later went another way and is proud of digital payments and new software cities. It could say openly that Rajiv Gandhi was ahead of its own people in 1984. We have not found such a sentence.",
+    "s": [
+     "r-bms-report87",
+     "r-bms-president87"
+    ]
+   },
+   {
+    "q": "Did the BJP support the lower taxes of 1985?",
+    "a": "We could not find out. In the parts of the debate that can be read, neither of its two members speaks. The words that this page gives for the Right come from a union and from later writers, and the two do not agree with each other. That is honest evidence of a camp without a settled view on the economy in those years. In 1980 the party had still written “Gandhian socialism” on its flag.",
+    "s": [
+     "p-ls-1985-03-23",
+     "p-ls-1985-03-25",
+     "k-sem-manini04"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajiv Gandhi in Bombay, 28 December 1985",
+   "t": "“The power to shape their own lives must lie with the people, not with bureaucrats and experts.”",
+   "s": [
+    "p-rajiv-bombay85"
+   ]
+  },
+  {
+   "who": "Rajni Kothari, political scientist, 1988, on the new managers of politics",
+   "t": "He saw a “shrinkage of politics rather than its expansion”.",
+   "s": [
+    "k-sharma-mrclean22"
+   ]
+  },
+  {
+   "who": "K. P. Unnikrishnan, in the Lok Sabha, 25 March 1985, on the budget",
+   "t": "“So what is good for Tatas and Birlas is good for India.”",
+   "s": [
+    "p-ls-1985-03-25"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the reforms of 1991 begin in 1985?",
+   "t": "Some economists say so and point at the lower taxes and the licences that fell away. Others point at the growing debts of these years, which ended in the crisis of 1991.",
+   "s": [
+    "k-1991-budget85",
+    "p-budget86"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "v-p-singh",
+  "indrajit-gupta",
+  "madhu-dandavate",
+  "datta-samant"
+ ]
+}

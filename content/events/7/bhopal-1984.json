@@ -1,0 +1,491 @@
+{
+ "id": "bhopal-1984",
+ "chapter": 7,
+ "n": 1,
+ "when": "2 and 3 December 1984",
+ "start": "1984-12-02",
+ "place": "Bhopal",
+ "touches": [
+  "madhya-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Bhopal",
+   "lon": 77.41,
+   "lat": 23.28
+  }
+ ],
+ "title": "Forty tons in a tank",
+ "oneLine": "In one night gas from a factory of an American company creeps through the sleeping city of Bhopal. Thousands die, and the quarrel over guilt lasts for forty years.",
+ "care": "This page tells of thousands of deaths by poison gas. It names no victim and shows no picture of the dead.",
+ "story": [
+  {
+   "h": "A factory beside the huts",
+   "d": "1969 to 1984",
+   "p": [
+    {
+     "t": "Since 1969 the Indian daughter of the American company Union Carbide makes a pesticide in Bhopal. The Americans own 50.9 percent of it. From 1979 on the plant makes the poison for it itself, a liquid called MIC. The plant loses money. In 1982 the parent company sends inspectors, and 61 dangers are known. The cooling of the tanks is switched off, and half of the workers at the poison are saved away. A minister of the state says that the factory is not a small stone that one can put somewhere else.",
+     "s": [
+      "w-bhopaldis",
+      "n-csm-1984-12-07",
+      "n-csm-1984-12-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The night",
+   "d": "2 and 3 December 1984",
+   "p": [
+    {
+     "t": "Late in the evening water gets into a tank with 42 tons of MIC. It boils up. Within an hour about thirty tons shoot out as gas. The siren for the city sounds briefly and is switched off again. The wind carries the cloud over the huts on the other side of the road. In the quarter of Jaiprakash Nagar at least 700 of 2,000 people die.",
+     "s": [
+      "w-bhopaldis",
+      "n-csm-1984-12-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A guest for six hours",
+   "d": "7 to 18 December",
+   "p": [
+    {
+     "t": "The head of the company, Warren Anderson, flies in from America. In Madhya Pradesh, where {arjun-singh|Arjun Singh} is chief minister, the police arrest him, and six hours later he is free on bail. A plane of the government takes him to Delhi. He never comes back to a court in India. When engineers use up the rest of the poison, more than a quarter of the 800,000 people of Bhopal leave the city. They have no trust left.",
+     "s": [
+      "w-bhopaldis",
+      "n-csm-1984-12-18",
+      "k-one-bhopal10",
+      "w-anderson"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "470 million dollars",
+   "d": "1985 to 1991",
+   "p": [
+    {
+     "t": "A law of March 1985 lets the government speak for all victims in court. It asks for 3.3 billion dollars. In February 1989 it agrees with the company, before the Supreme Court, on 470 million. The court ends the criminal cases too. In 1991 it lets the sum stand, but the criminal cases may go on.",
+     "s": [
+      "w-bhopaldis",
+      "n-csm-1991-10-07",
+      "l-pd-bhopal10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two years, on bail",
+   "d": "2010 to 2025",
+   "p": [
+    {
+     "t": "On 7 June 2010 a court in Bhopal finds seven Indian managers guilty of death by negligence: two years in prison, and bail at once. Anderson, whom it had declared a fugitive in 1992, dies in Florida in 2014. In 2023 the Supreme Court refuses to ask for more money. In January 2025 trucks take 377 tons of poisonous waste from the old plant.",
+     "s": [
+      "w-bhopaldis",
+      "w-anderson"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-csm-1984-12-18"
+   ],
+   "from": "Bhopal, India",
+   "h": "India tries to reassure survivors of Bhopal leak",
+   "t": [
+    "At least 700 of its 2,000 impoverished dwellers had died in the gas leak."
+   ],
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "2 and 3 December 1984",
+    "t": "The gas escapes.",
+    "s": [
+     "w-bhopaldis"
+    ]
+   },
+   {
+    "d": "7 December 1984",
+    "t": "Warren Anderson is arrested and released.",
+    "s": [
+     "w-bhopaldis"
+    ]
+   },
+   {
+    "d": "March 1985",
+    "t": "A law lets the government speak for all victims in court.",
+    "s": [
+     "w-bhopaldis"
+    ]
+   },
+   {
+    "d": "February 1989",
+    "t": "The company pays 470 million dollars.",
+    "s": [
+     "w-bhopaldis",
+     "p-ls-1989-02-22"
+    ]
+   },
+   {
+    "d": "October 1991",
+    "t": "The Supreme Court confirms the sum and opens the criminal case again.",
+    "s": [
+     "n-csm-1991-10-07",
+     "w-bhopaldis"
+    ]
+   },
+   {
+    "d": "7 June 2010",
+    "t": "Seven Indian managers are found guilty.",
+    "s": [
+     "w-bhopaldis"
+    ]
+   },
+   {
+    "d": "14 March 2023",
+    "t": "The Supreme Court refuses more money.",
+    "s": [
+     "w-bhopaldis"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead",
+    "v": "3,787",
+    "note": "As the state government confirmed. The Sambhavna clinic in Bhopal speaks of about 16,000",
+    "s": [
+     "w-bhopaldis"
+    ]
+   },
+   {
+    "k": "Injured",
+    "v": "558,125",
+    "note": "As the government told the court in 2006",
+    "s": [
+     "w-bhopaldis"
+    ]
+   },
+   {
+    "k": "The settlement of 1989",
+    "v": "$470 million",
+    "note": "The government had asked for 3.3 billion",
+    "s": [
+     "w-bhopaldis",
+     "n-csm-1991-10-07"
+    ]
+   },
+   {
+    "k": "Paid for a death, on average",
+    "v": "62,000 rupees",
+    "note": "For an injury 25,000",
+    "s": [
+     "w-bhopaldis"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Profit above lives",
+  "right": "A guest who was let go"
+ },
+ "speakers": {
+  "left": "Datta Samant and Saifuddin Chowdhary (CPI(M)) in the Lok Sabha, 1987 and 1989. Later: Amit Sengupta, 2009, and Sadhna Karnik Pradhan and N. D. Jayaprakash, 2010, in People’s Democracy.",
+  "right": "The paper Organiser, 2010 and 2024, and the BJP leaders Arun Jaitley and Sushma Swaraj in Parliament in 2010. We have found no words of the BJP from the days of the gas."
+ },
+ "agree": [
+  {
+   "t": "The company in America carries the main guilt, and its head should have stood before a judge in India.",
+   "s": [
+    "l-pd-bhopal10",
+    "r-org-bhopal24"
+   ]
+  },
+  {
+   "t": "The settlement of 1989 rested on far too low a number of victims.",
+   "s": [
+    "l-pd-bhopal10",
+    "r-org-bhopal10",
+    "r-itv-bhopal10"
+   ]
+  },
+  {
+   "t": "Two years of prison, on bail, are no answer to such a night.",
+   "s": [
+    "l-pd-bhopal10",
+    "r-org-bhopal10"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whose fault was it?",
+   "left": {
+    "by": [
+     {
+      "n": "Amit Sengupta",
+      "w": "2009"
+     },
+     {
+      "p": "datta-samant",
+      "w": "1987"
+     }
+    ],
+    "t": "The company’s, says the Left, and that of a system in which a poor city counts less. Amit Sengupta speaks of the “criminal negligence of Union Carbide management”. Money had been saved at every safety device. Datta Samant put it more harshly in the Lok Sabha: “any multi-national can kill our people like guinea-pig and get away with that.” For this side Bhopal is no accident of one night, but a picture of how foreign capital treats the Third World.",
+    "s": [
+     "l-pd-bhopal09",
+     "p-ls-1987-11-23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2010"
+     }
+    ],
+    "t": "The company’s, says the Right too, and that of those in office who covered it. Organiser writes of “a strong lobby working in liaison with Union Carbide” in the state and in Delhi. It had kept quiet that cyanide was found in the blood of victims, because that would have made the damages higher. The paper relies on sources that it does not name. In 1984 the Congress governed in Bhopal and in Delhi, and for this side the guilt at home begins there.",
+    "s": [
+     "r-org-cyanide10",
+     "w-arjun"
+    ]
+   }
+  },
+  {
+   "q": "Why could Warren Anderson leave?",
+   "left": {
+    "by": [
+     {
+      "n": "Sadhna Karnik Pradhan and N. D. Jayaprakash",
+      "w": "2010"
+     }
+    ],
+    "t": "Because the government wanted it, says the Left. The state “easily succumbs to the Indian and foreign corporate houses and the imperialist powers”, write the two authors in People’s Democracy. An order of 1988 to question people in America was never carried out. The wish to have him handed over led to nothing. So in the end only Indian managers stood in the dock. The government, they write, could harvest only such small men “by sowing the crop of Andersons”.",
+    "s": [
+     "l-pd-bhopal10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2010"
+     },
+     {
+      "n": "Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "Because the Prime Minister’s people wanted it, says the Right. When Arjun Singh told the upper house in 2010 that Rajiv Gandhi had not said a word for Anderson, Arun Jaitley asked: “Did the instructions come from another planet?” Organiser goes further and supposes a bargain: the son of a man close to the Gandhi family sat in an American prison and was pardoned in 1985. It cites reports for that, not a document. The ministries say that they have no file about that day.",
+    "s": [
+     "k-one-bhopal10",
+     "r-org-bhopal24"
+    ]
+   }
+  },
+  {
+   "q": "Was the settlement of 1989 right?",
+   "left": {
+    "by": [
+     {
+      "n": "Saifuddin Chowdhary, CPI(M)",
+      "w": "1989"
+     },
+     {
+      "p": "madhu-dandavate",
+      "w": "1989"
+     }
+    ],
+    "t": "No, said the Left in the week after it. Saifuddin Chowdhary called it “a betrayal of the country, its people”. For the socialist Madhu Dandavate it was “a surrender to the multi-national Union Carbide”. The sum was worked out for 3,000 dead and about a hundred thousand injured. Later the courts counted more than five lakh victims, and each got a small share. The Left wanted the judges to settle first who was guilty, and only then to speak of money.",
+    "s": [
+     "p-ls-1989-02-22",
+     "l-pd-bhopal09",
+     "l-pd-bhopal10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sushma Swaraj, BJP",
+      "w": "2010"
+     },
+     {
+      "n": "Organiser",
+      "w": "2010"
+     }
+    ],
+    "t": "No, says the Right as well, though we have found its words only from later years. In 2010 Sushma Swaraj asked Parliament to annul the bargain. India should join a suit in America against Dow, the company that now owns Union Carbide. Then the victims could get thousands of crores. Organiser wanted the government to go to the Supreme Court once more, against its own earlier judgments. The government did so in 2010, and in 2023 the court said no.",
+    "s": [
+     "r-itv-bhopal10",
+     "r-org-bhopal10",
+     "w-bhopaldis"
+    ]
+   }
+  },
+  {
+   "q": "What should India have learned?",
+   "left": {
+    "by": [
+     {
+      "n": "Amit Sengupta",
+      "w": "2009"
+     }
+    ],
+    "t": "That the state must not bow to foreign firms, says the Left. In 2009 it saw the same mistake coming again. The government of that day wanted a law on nuclear plants in which the damages of a disaster were “sought to be capped at $450 million”, less than in Bhopal. The Left fought it. And it reminds us that Bhopal is not over: about 6,000 victims still went to a doctor every day, 25 years after the gas.",
+    "s": [
+     "l-pd-bhopal09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2010"
+     }
+    ],
+    "t": "That nobody may stand above the victims, no company and no family, says the Right. “Punish the guilty and give dignified relief to victims”, was the headline of Organiser in 2010. It holds that the government of the Congress cared more for the name of Rajiv Gandhi than for the sick. And it finds that the courts were at fault as well: officials who had looked into the case admitted that they “failed to do justice to the victims”.",
+    "s": [
+     "r-org-bhopal10"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Saifuddin Chowdhary",
+    "role": "CPI(M), Katwa, in the Lok Sabha",
+    "when": "22 February 1989",
+    "text": "This settlement is a betrayal of the country, its people.",
+    "s": [
+     "p-ls-1989-02-22"
+    ]
+   },
+   {
+    "p": "madhu-dandavate",
+    "who": "Madhu Dandavate",
+    "role": "Socialist, Janata Party, on the settlement",
+    "when": "22 February 1989",
+    "text": "A surrender to the multi-national Union Carbide.",
+    "s": [
+     "p-ls-1989-02-22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "BJP, on the release of Anderson, in the Rajya Sabha",
+    "when": "12 August 2010",
+    "text": "Did the instructions come from another planet?",
+    "s": [
+     "k-one-bhopal10"
+    ]
+   },
+   {
+    "who": "Organiser",
+    "role": "Weekly paper near the RSS, on the ministers of 2010",
+    "when": "27 June 2010",
+    "text": "Naturally, Sonia Gandhi is extremely anxious about the image of her late husband.",
+    "s": [
+     "r-org-bhopal10"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The plant was run by Indians, and seven Indians were convicted. Does the word imperialism not hide that?",
+    "a": "Partly. The report of the Indian government in 1985 blamed both, the company in America and its Indian daughter. The Indian firm may have changed the pipes so that water could get into the tank. Its people had seen warnings for days and done nothing. But the design came from America, and an inspector said that the head office knew what was going on. The Left would answer that those who own half of a firm answer for it.",
+    "s": [
+     "n-csm-1985-03-26",
+     "w-bhopaldis"
+    ]
+   },
+   {
+    "q": "The victims needed money at once. Should the government have gone to court for another ten years?",
+    "a": "That was the strongest argument for the settlement. Members of the Congress used it in the debate of 1989, and many families had seen nothing for four years. The Left asked for both: money from the state right away, and a judgment on the company later. V. Sobhanadreeswara Rao of the Telugu Desam named 300 crore rupees for it. Whether a judgment in India could have been enforced in America, nobody could promise.",
+    "s": [
+     "p-ls-1989-02-22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP governed Madhya Pradesh for most of the years since 2003. What did it do for the victims?",
+    "a": "Less than its speeches of 2010 would suggest. The poisonous waste lay beside the old plant until January 2025, after judges had set a deadline of one month. The wish for more money failed in 2023 before the Supreme Court. In December 2025 groups of survivors published a list of charges against the party and accused it of betrayal. The article that reports it, as far as we could read it, gives no answer of the party.",
+    "s": [
+     "w-bhopaldis",
+     "k-wire-bhopal25"
+    ]
+   },
+   {
+    "q": "What proof is there of a bargain between Rajiv Gandhi and America?",
+    "a": "None that a court has seen. Organiser writes of “growing evidence” but names no paper. Arjun Singh, chief minister in 1984, took the arrest upon himself and said that Rajiv Gandhi had not interfered. He pointed at the home ministry in Delhi. R. D. Pradhan, who became home secretary in January 1985, thought that Singh had been pressed to say so. In 2010 the home minister said that no files on it had been found.",
+    "s": [
+     "r-org-bhopal24",
+     "k-one-bhopal10"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Union Carbide, in its own defence",
+   "t": "The company holds that “employee sabotage—not faulty design or operation—was the cause of the tragedy”.",
+   "s": [
+    "w-bhopaldis"
+   ]
+  },
+  {
+   "who": "The master of the railway station in Bhopal, December 1984",
+   "t": "“If those fleeing can’t get their first choice of tickets, they’ll buy tickets to anywhere.”",
+   "s": [
+    "n-csm-1984-12-18"
+   ]
+  },
+  {
+   "who": "Arjun Singh, chief minister in 1984, in the Rajya Sabha in August 2010",
+   "t": "“I take full responsibility for Anderson’s arrest”.",
+   "s": [
+    "k-one-bhopal10"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people died?",
+   "t": "The state confirmed 3,787 deaths. The Sambhavna clinic, which treats survivors, estimates 8,000 in the first weeks and as many later. Two authors close to the victims speak of more than 25,000.",
+   "s": [
+    "w-bhopaldis",
+    "l-pd-bhopal10"
+   ]
+  },
+  {
+   "q": "How did the water get into the tank?",
+   "t": "The company says that an angry worker let it in on purpose. The Indian report of 1985 speaks of changed pipes, broken devices and mistakes. No court has found a saboteur guilty.",
+   "s": [
+    "w-bhopaldis",
+    "n-csm-1985-03-26"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "arjun-singh",
+  "madhu-dandavate",
+  "datta-samant",
+  "arun-jaitley",
+  "sonia-gandhi"
+ ]
+}

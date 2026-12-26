@@ -1,0 +1,510 @@
+{
+ "id": "bofors-1987",
+ "chapter": 7,
+ "n": 9,
+ "when": "16 April 1987 to 24 July 1989",
+ "start": "1987-04-16",
+ "place": "New Delhi and Stockholm",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Stockholm",
+   "lon": 18.07,
+   "lat": 59.33
+  }
+ ],
+ "title": "Winding-up charges",
+ "oneLine": "A radio station in Sweden says that bribes were paid for 410 guns. The Prime Minister who was called Mr. Clean never gets rid of the question.",
+ "story": [
+  {
+   "h": "The good gun",
+   "d": "24 March 1986",
+   "p": [
+    {
+     "t": "India buys 410 howitzers from the Swedish firm Bofors for 285 million dollars, with licences and shells about a billion more. {rajiv-gandhi|Rajiv Gandhi} has made it a rule that no agents may earn on such business. The gun is good. In the war of Kargil in 1999 it will be the main weapon of the artillery.",
+     "s": [
+      "w-bofors",
+      "n-csm-1987-10-12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A telegram and a radio report",
+   "d": "January to April 1987",
+   "p": [
+    {
+     "t": "{v-p-singh|V. P. Singh} has hunted tax cheats as finance minister. In January he is moved to defence. In April a telegram tells him of a commission on submarines from Germany. He orders an inquiry, it comes to a quarrel, and on 12 April he resigns. Four days later the Swedish radio says that Bofors paid bribes to people in India.",
+     "s": [
+      "w-vpsingh",
+      "n-spec-1988-02-06",
+      "w-bofors"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The President and the letter",
+   "d": "March to July 1987",
+   "p": [
+    {
+     "t": "President {zail-singh|Zail Singh} no longer speaks with the Prime Minister, who has not told him for a long time what the government does. He holds back a law that would let officials open private mail. Many expect that he will dismiss the government. He does not. A reporter of The Spectator later describes how a newspaper in Delhi had urged him on. In July his term ends.",
+     "s": [
+      "w-zail",
+      "n-spec-1988-02-06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Neither I nor my family",
+   "d": "August 1987 to April 1988",
+   "p": [
+    {
+     "t": "On 6 August Rajiv Gandhi says in the Lok Sabha that neither he nor any member of his family has received anything. A committee of both houses is set up. Most of the opposition stays away, because it finds its task too narrow. Bofors admits “winding-up charges” to three firms abroad, but names nobody. The committee finds no proof of bribes.",
+     "s": [
+      "p-ls-1987-08-06",
+      "p-ls-1987-08-04",
+      "n-csm-1987-10-12",
+      "p-jpc-bofors88",
+      "p-ls-1988-11-15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seventy-two chairs",
+   "d": "July 1989 to 2026",
+   "p": [
+    {
+     "t": "In July 1989 the auditor general finds grave faults in the purchase. The opposition calls on the Prime Minister to go. When he stays, more than seventy members give up their seats in the Lok Sabha. The courts need much longer. In February 2004, thirteen years after his death, the High Court in Delhi throws out the charge of bribery against Rajiv Gandhi. In August 2026 the Supreme Court turns down the last appeal in the case.",
+     "s": [
+      "k-print-sinedie26",
+      "p-ls-1989-07-24",
+      "w-bofors"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-csm-1987-10-12"
+   ],
+   "h": "Scandal flings mud at India’s ‘Mr. Clean’",
+   "t": [
+    "We have nothing to hide.",
+    "Let the people now judge."
+   ],
+   "note": {
+    "t": "Both sentences are from K. C. Pant, the defence minister who followed V. P. Singh.",
+    "s": [
+     "n-csm-1987-10-12"
+    ]
+   },
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 March 1986",
+    "t": "India signs the contract for 410 guns.",
+    "s": [
+     "w-bofors"
+    ]
+   },
+   {
+    "d": "12 April 1987",
+    "t": "V. P. Singh leaves the government.",
+    "s": [
+     "n-spec-1988-02-06",
+     "w-vpsingh"
+    ]
+   },
+   {
+    "d": "16 April 1987",
+    "t": "The Swedish radio reports bribes.",
+    "s": [
+     "w-bofors",
+     "k-out-bofors06"
+    ]
+   },
+   {
+    "d": "6 August 1987",
+    "t": "The Lok Sabha sets up a committee. Most of the opposition stays away.",
+    "s": [
+     "p-ls-1987-08-06",
+     "p-jpc-bofors88",
+     "k-out-bofors06"
+    ]
+   },
+   {
+    "d": "26 April 1988",
+    "t": "The committee presents its report.",
+    "s": [
+     "p-jpc-bofors88"
+    ]
+   },
+   {
+    "d": "24 July 1989",
+    "t": "Members of the opposition give up their seats.",
+    "s": [
+     "p-ls-1989-07-24",
+     "k-print-sinedie26"
+    ]
+   },
+   {
+    "d": "5 February 2004",
+    "t": "The High Court in Delhi throws out the charge of bribery against Rajiv Gandhi.",
+    "s": [
+     "w-bofors"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Guns",
+    "v": "410",
+    "note": "For 285 million dollars, with further orders much more",
+    "s": [
+     "w-bofors"
+    ]
+   },
+   {
+    "k": "Payments of Bofors, as estimated later",
+    "v": "64 crore rupees",
+    "note": "The CPI(M) and the investigators name this sum",
+    "s": [
+     "w-bofors",
+     "l-cpim-bofors"
+    ]
+   },
+   {
+    "k": "Members of the Lok Sabha who gave up their seats",
+    "v": "More than 70",
+    "note": "Later reports speak of about a hundred",
+    "s": [
+     "p-ls-1989-07-24",
+     "k-print-sinedie26"
+    ]
+   },
+   {
+    "k": "Politicians convicted",
+    "v": "0",
+    "note": "No court has found anyone in office guilty",
+    "s": [
+     "w-bofors"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A government that covered it up",
+  "right": "The trail to the family"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee, Basudeb Acharia and Madhu Dandavate in the Lok Sabha, 1987 to 1989. Later: the Polit Bureau of the CPI(M) and Basudeb Acharia, 2012.",
+  "right": "Arun Jaitley and Ravi Shankar Prasad of the BJP, 2012, and the paper Organiser, 2012. We have found no speech of the BJP from 1987 that could be read."
+ },
+ "agree": [
+  {
+   "t": "Money was paid. The court that cleared Rajiv Gandhi did not say that nobody had received any.",
+   "s": [
+    "l-cpim-bofors",
+    "r-org-bofors12"
+   ]
+  },
+  {
+   "t": "Somebody in the government let the Italian businessman Ottavio Quattrocchi go before he could be questioned.",
+   "s": [
+    "l-bs-acharia12",
+    "r-org-bofors12"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the scandal?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "1989"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2004"
+     }
+    ],
+    "t": "The untruth, says the Left, even more than the money. “The Prime Minister has misled the House”, cried Basudeb Acharia in July 1989, when the report of the auditor general lay on the table. The house had been told that there was nothing to hide. After the court had cleared Rajiv Gandhi, the party held on to one point: it was not disputed “that kickbacks of Rs. 64 crores were given for the Bofors deal”.",
+    "s": [
+     "p-ls-1989-07-20",
+     "l-cpim-bofors"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2012"
+     },
+     {
+      "n": "Organiser",
+      "w": "2012"
+     }
+    ],
+    "t": "The money and the friend, says the Right. At the centre for this side stands Ottavio Quattrocchi, an Italian businessman whom the police named as the middleman. In 2012 the former police chief of Sweden, Sten Lindström, said that the evidence against him was conclusive. Arun Jaitley concluded that a “political payment” had been made. Organiser admits that the same man found no sign of a bribe to Rajiv Gandhi. He had only, he said, “watched the massive cover-up in India and Sweden and did nothing”.",
+    "s": [
+     "r-org-bofors12",
+     "w-bofors"
+    ]
+   }
+  },
+  {
+   "q": "Why did the opposition not sit on the committee?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1987"
+     },
+     {
+      "p": "madhu-dandavate",
+      "w": "1987"
+     }
+    ],
+    "t": "Because it would have been a fig leaf, said the Left. Dinesh Goswami from Assam named what was missing in its task: how much had been paid, to whom, and whether the rules for buying arms had been kept. He called the plan “eyewash”. The parties of the Left stayed out as well. {somnath-chatterjee|Somnath Chatterjee} mocked the firm that told Parliament so little: “They are more powerful than the Indian Government.” The report of 1988 seemed to prove the critics right. It said that Bofors had never paid a bribe.",
+    "s": [
+     "p-ls-1987-08-04",
+     "p-ls-1987-08-06",
+     "p-ls-1988-11-15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2012"
+     }
+    ],
+    "t": "We have found no words of its own from the BJP of 1987. For the Right the later search shows what such a committee was worth. Year after year, writes Organiser, there was a cover-up: the evidence lay in Sweden, and the chief suspect could leave the country. Ravi Shankar Prasad said in 2012 that the whole government of that time had worked to protect one man. A house in which the accused has the majority cannot judge him.",
+    "s": [
+     "r-org-bofors12",
+     "p-ls-1987-08-04"
+    ]
+   }
+  },
+  {
+   "q": "What did the courts say, and is it settled?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "2012"
+     }
+    ],
+    "t": "The courts closed the files, not the question, says the Left. In April 2012 Basudeb Acharia asked for a new inquiry. The government of Rajiv Gandhi had “sincerely and seriously tried to cover up the Bofors case”, he said, and Quattrocchi was “mysteriously allowed to leave the country”. The party had supported a government of the Congress from 2004 to 2008. It had not raised the matter very loudly in those years, its critics add.",
+    "s": [
+     "l-bs-acharia12",
+     "w-bofors"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-jaitley",
+      "w": "2012"
+     },
+     {
+      "n": "Ravi Shankar Prasad, BJP",
+      "w": "2012"
+     }
+    ],
+    "t": "The courts failed, says the Right, because the government of the day did not want to win. After 2004 the Congress governed again. The state did not appeal when Argentina let Quattrocchi go in 2007, and in 2011 a judge allowed the case to be closed. But the Right must also hear that the last appeal failed in August 2026, under a government of the BJP. So the court’s word stands: there is no proven case against Rajiv Gandhi or any official.",
+    "s": [
+     "w-bofors",
+     "r-org-bofors12"
+    ]
+   }
+  },
+  {
+   "q": "What did it change?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1988"
+     },
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "1989"
+     }
+    ],
+    "t": "It taught the parties against the Congress to act together, says the Left. In July 1989 members of the opposition gave up their seats within a few days, and four months later the voters turned the government out. Dandavate complained that the ministry had tried to keep files from the auditor general. For this side the lesson lies in the arms trade itself: where so much is bought in secret, somebody takes his share, whoever governs. So Parliament has to see every contract.",
+    "s": [
+     "p-ls-1989-07-24",
+     "p-ls-1989-07-21",
+     "k-print-sinedie26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2012"
+     }
+    ],
+    "t": "It broke the name of the family, says the Right. Until 1987 Rajiv Gandhi was Mr. Clean. After it nobody could use that word without a smile. In the election of 1989 the Congress fell from 414 seats to 197. The BJP rose from two seats to more than eighty in the same election. Twenty-five years after the first report the party still asked for answers, and Organiser still wrote of a “conspiracy of silence”. For this side a whole generation learned from Bofors that power and money belong together in the Congress.",
+    "s": [
+     "k-print-sinedie26",
+     "n-csm-1987-10-12",
+     "r-org-bofors12"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Basudeb Acharia",
+    "role": "CPI(M), Bankura, in the Lok Sabha",
+    "when": "20 July 1989",
+    "text": "The Prime Minister has misled the House.",
+    "s": [
+     "p-ls-1989-07-20"
+    ]
+   },
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), Bolpur, on the firm Bofors",
+    "when": "6 August 1987",
+    "text": "They are more powerful than the Indian Government.",
+    "s": [
+     "p-ls-1987-08-06"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "BJP, on the interview of the Swedish police chief",
+    "when": "April 2012",
+    "text": "Lindstrom’s interview confirms a ‘political payment’ was made.",
+    "s": [
+     "r-org-bofors12"
+    ]
+   },
+   {
+    "who": "Organiser",
+    "role": "Weekly paper near the RSS, headline",
+    "when": "28 April 2012",
+    "text": "Highly insidious cover-up; collective conspiracy of silence?",
+    "s": [
+     "r-org-bofors12"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Rajiv Gandhi was cleared in 2004. Did the Left ever say sorry to him?",
+    "a": "Not that we have found. In 1989 its members spoke as if his guilt were proved, and he lost his office over it. The Swedish investigator who had given the papers to the press said later that there was no evidence against him personally. The Left answers that it had accused him above all of misleading Parliament, and it stands by that. But in the election of 1989 hardly a voter heard the difference, and nobody explained it to him.",
+    "s": [
+     "w-bofors",
+     "p-ls-1989-07-20",
+     "r-org-bofors12"
+    ]
+   },
+   {
+    "q": "The gun won battles in 1999. Was the quarrel worth it?",
+    "a": "The quarrel was about the payments and not about the gun. But the affair had a price that the critics seldom name. The firm was struck from the list in 1987, and in the war of 1999 the ban had to be lifted, because India needed it. Whoever demands clean contracts, as the Left does, should also say how an army gets its weapons while the inquiry goes on. We have found no such answer from it.",
+    "s": [
+     "w-bofors",
+     "k-out-bofors06"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Governments of the BJP had many years to solve the case. Why did they not?",
+    "a": "They tried, and they failed. Under Vajpayee the first charges were brought in October 1999, with Rajiv Gandhi’s name on them. In February 2004, still in Vajpayee’s time, the court threw out the main charge. A reporter of the magazine Caravan later asked whether Arun Jaitley had done enough when he belonged to a team of three that looked for evidence abroad. It “failed to bring any evidence” against Rajiv Gandhi, he writes. Since 2014 nothing has been found that a court accepted.",
+    "s": [
+     "w-bofors",
+     "k-caravan-jaitley"
+    ]
+   },
+   {
+    "q": "A newspaper near the Right wanted the President to dismiss the Prime Minister in 1987. Was that proper?",
+    "a": "Hardly. The writer of The Spectator found that the Indian Express was “not just an innocent commentator but an active plotter”. Its owner {ramnath-goenka|Ramnath Goenka}, once a member of Parliament for the Jana Sangh, had a draft of the President’s letter in his guest house. His friends saw it as resistance against a corrupt government. But to send home a Prime Minister with four hundred members by a letter would have been a coup. Zail Singh did not do it.",
+    "s": [
+     "n-spec-1988-02-06",
+     "w-zail"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajiv Gandhi in the Lok Sabha, 6 August 1987",
+   "t": "“… neither I nor any members of my family have received any consideration in these transactions.”",
+   "s": [
+    "p-ls-1987-08-06"
+   ]
+  },
+  {
+   "who": "Sten Lindström, former police chief in Sweden, 2012",
+   "t": "He said that there was no evidence of a bribe to Rajiv Gandhi, but that he had known of the cover-up and had done nothing.",
+   "s": [
+    "r-org-bofors12",
+    "w-bofors"
+   ]
+  },
+  {
+   "who": "The High Court in Delhi, February 2004",
+   "t": "“There was no case of corruption against him or any public servant.”",
+   "s": [
+    "w-bofors"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who got the money?",
+   "t": "Bofors spoke of three firms abroad, and Swedish papers led to accounts in Switzerland. Ottavio Quattrocchi, whom the police named, died in 2013 without a judgment. The three Hinduja brothers were cleared in 2005.",
+   "s": [
+    "w-bofors",
+    "n-csm-1987-10-12"
+   ]
+  },
+  {
+   "q": "Was there a plan to dismiss Rajiv Gandhi?",
+   "t": "The Spectator thinks so and names the Indian Express. The President never said in public that he had wanted it.",
+   "s": [
+    "n-spec-1988-02-06",
+    "w-zail"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "v-p-singh",
+  "zail-singh",
+  "somnath-chatterjee",
+  "madhu-dandavate",
+  "arun-jaitley",
+  "ramnath-goenka"
+ ]
+}

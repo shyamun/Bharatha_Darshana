@@ -1,0 +1,397 @@
+{
+ "id": "bhagalpur-1989",
+ "chapter": 7,
+ "n": 13,
+ "state": "bihar",
+ "when": "24 October 1989 and the weeks after",
+ "start": "1989-10-24",
+ "place": "Bhagalpur district",
+ "touches": [
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Bhagalpur",
+   "lon": 86.98,
+   "lat": 25.25
+  },
+  {
+   "n": "Logain",
+   "lon": 86.85,
+   "lat": 25.13
+  }
+ ],
+ "title": "Fields of cauliflower",
+ "oneLine": "Weeks before the election a procession with bricks for a temple goes through Bhagalpur. About a thousand people die, most of them Muslims, and for more than twenty days nobody finds the grave of Logain.",
+ "care": "This page tells of mass murder, of children as well. It names no victim. The guilt lies with those who killed and with policemen who took part or looked away, not with a faith.",
+ "story": [
+  {
+   "h": "Bricks for Ayodhya",
+   "d": "October 1989",
+   "p": [
+    {
+     "t": "All over India people carry blessed bricks for a temple in Ayodhya through their towns. The Vishva Hindu Parishad has planned it, and in India an election is near. In Bhagalpur in Bihar there are stones and fires already on 22 October. A rumour runs through the town that Hindu students have been murdered. It is false.",
+     "s": [
+      "w-bhagalpur89",
+      "l-cc-bhag25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Tatarpur",
+   "d": "24 October 1989",
+   "p": [
+    {
+     "t": "A large procession wants to pass through Tatarpur, a Muslim quarter. From the yard of a school homemade bombs are thrown. Eleven policemen are slightly hurt, nobody dies. Within hours the killing begins in the town, and soon it spreads to about 250 villages. The army arrives on 26 October. It goes on for two months.",
+     "s": [
+      "w-bhagalpur89"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Logain",
+   "d": "27 October to November",
+   "p": [
+    {
+     "t": "In the village of Logain a mob of thousands surrounds the Muslim families. A policeman leads it. One hundred and sixteen people are killed. The murderers bury them and plant cauliflower and cabbage on top. An old woman, a Dalit, tells the officials after 22 days where they must dig.",
+     "s": [
+      "w-bhagalpur89",
+      "k-cc-logain15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The officer stays",
+   "d": "October 1989",
+   "p": [
+    {
+     "t": "The chief minister of Bihar, Satyendra Narayan Sinha of the Congress, wants to move the police chief of the district, K. S. Dwivedi. {rajiv-gandhi|Rajiv Gandhi} visits the town. Policemen and followers of the Vishva Hindu Parishad crowd around him and demand that the officer stays. He stays. The judges who look into it later do not agree. The chairman praises him, two others blame him. In December 1996 the High Court in Patna strikes their words against him out.",
+     "s": [
+      "w-bhagalpur89",
+      "l-ml-bhag15",
+      "k-bs-dwivedi18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Late judgments",
+   "d": "1990 to 2017",
+   "p": [
+    {
+     "t": "At the end about a thousand people are dead, around nine hundred of them Muslims, and fifty thousand have fled. In 864 cases most of the accused go free. In 2007 fourteen men get life in prison for Logain, a former policeman among them. In 2015 a second commission calls the Congress government of that time, the officials and the police responsible.",
+     "s": [
+      "w-bhagalpur89"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-ht-1990-03-01"
+   ],
+   "from": "Bhagalpur, Bihar",
+   "h": "‘Ramshila’ Processions Leave One Thousand Dead",
+   "t": [
+    "… the most violent communal battle since India’s partition …",
+    "The police looked on as silent spectators."
+   ],
+   "note": {
+    "t": "The paper of Hindu monks in Hawaii also printed that hundreds of Hindu students had been murdered. That was the rumour. It was false.",
+    "s": [
+     "n-ht-1990-03-01",
+     "w-bhagalpur89"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 October 1989",
+    "t": "Bombs in Tatarpur, and the killing begins.",
+    "s": [
+     "w-bhagalpur89"
+    ]
+   },
+   {
+    "d": "26 October 1989",
+    "t": "The army is called in.",
+    "s": [
+     "w-bhagalpur89"
+    ]
+   },
+   {
+    "d": "1995",
+    "t": "The first commission is split over the guilt of the police chief.",
+    "s": [
+     "w-bhagalpur89",
+     "k-bs-dwivedi18"
+    ]
+   },
+   {
+    "d": "2007",
+    "t": "Fourteen men get life in prison for Logain.",
+    "s": [
+     "w-bhagalpur89"
+    ]
+   },
+   {
+    "d": "August 2015",
+    "t": "The report of the second commission is laid before the assembly of Bihar.",
+    "s": [
+     "w-bhagalpur89",
+     "r-bs-modibhag15"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead",
+    "v": "About 1,000",
+    "note": "Around 900 of them Muslims. Local people speak of more than 2,000",
+    "s": [
+     "w-bhagalpur89",
+     "l-ml-bhag15"
+    ]
+   },
+   {
+    "k": "Killed in Logain",
+    "v": "116",
+    "note": "105 bodies were dug out",
+    "s": [
+     "w-bhagalpur89",
+     "k-cc-logain15"
+    ]
+   },
+   {
+    "k": "Driven from home",
+    "v": "About 50,000",
+    "note": "In the town and in 250 villages",
+    "s": [
+     "w-bhagalpur89"
+    ]
+   },
+   {
+    "k": "Cases closed without a trial",
+    "v": "535 of 864",
+    "note": "In most of the others the accused were acquitted",
+    "s": [
+     "w-bhagalpur89"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A planned crime",
+  "right": "The riot that the Congress forgot"
+ },
+ "speakers": {
+  "left": "Suresh Khairnar, a socialist who has worked in Bhagalpur since then, 2025, and the monthly Liberation of the CPI(ML), 2015.",
+  "right": "Sushil Kumar Modi of the BJP, 7 August 2015, and Praveen Patil in Swarajya, 14 August 2015. From October 1989 we have found no words of the BJP on Bhagalpur."
+ },
+ "agree": [
+  {
+   "t": "The state government of that time and its police failed.",
+   "s": [
+    "w-bhagalpur89",
+    "r-bs-modibhag15",
+    "l-ml-bhag15"
+   ]
+  },
+  {
+   "t": "The victims waited far too long for a judgment.",
+   "s": [
+    "r-bs-modibhag15",
+    "l-ml-bhag15"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who set the fire?",
+   "left": {
+    "by": [
+     {
+      "n": "Suresh Khairnar",
+      "w": "2025"
+     },
+     {
+      "n": "Liberation, CPI(ML)",
+      "w": "2015"
+     }
+    ],
+    "t": "It was “a planned event”, says Suresh Khairnar. Rumours were spread on purpose, and the procession pushed its way into Tatarpur although that road was not allowed. He sees the hand of the RSS behind it. Many of those who struck came from the backward castes, he adds, and whoever speaks for these castes must say so. Liberation complains that the first commission named people of the VHP and the RSS and still gave the BJP a clean bill.",
+    "s": [
+     "l-cc-bhag25",
+     "l-ml-bhag15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Praveen Patil",
+      "w": "2015"
+     }
+    ],
+    "t": "Old quarrels, says Praveen Patil in Swarajya. He follows the Muslim scholar Asghar Ali Engineer, who named three kinds: between the faiths, between politicians and between gangs. The dispute over Ayodhya was the spark. Criminals had been let out of jail before the procession. He does not speak of the Vishva Hindu Parishad, which had called for the processions. That is a gap in his account.",
+    "s": [
+     "r-swa-bhagalpur15"
+    ]
+   }
+  },
+  {
+   "q": "Who is responsible for the many dead?",
+   "left": {
+    "by": [
+     {
+      "n": "Liberation, CPI(ML)",
+      "w": "2015"
+     }
+    ],
+    "t": "The state, says Liberation: a policeman led the mob of Logain, and the officers of the district rose instead of being called to account. No commission had dared to say plainly which officials were guilty. After the riot the Congress lost Bihar. But Lalu Prasad, for whom the Muslims then voted, was in no hurry with justice either. One of the main accused enjoyed his protection for years.",
+    "s": [
+     "l-ml-bhag15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sushil Kumar Modi, BJP",
+      "w": "2015"
+     },
+     {
+      "n": "Praveen Patil",
+      "w": "2015"
+     }
+    ],
+    "t": "The Congress, says the Right, for it governed in Patna and in Delhi. Patil quotes the second commission, which “squarely blamed” that government. No planner from the Congress, he writes, has ever been convicted. In 2015 Sushil Kumar Modi of the BJP asked how Nitish Kumar could ally himself with this party of all parties. Under Lalu Prasad some of the accused had been cleared by the police, he said.",
+    "s": [
+     "r-swa-bhagalpur15",
+     "r-bs-modibhag15"
+    ]
+   }
+  },
+  {
+   "q": "Why does India speak so little of it?",
+   "left": {
+    "by": [
+     {
+      "n": "Suresh Khairnar",
+      "w": "2025"
+     },
+     {
+      "n": "Liberation, CPI(ML)",
+      "w": "2015"
+     }
+    ],
+    "t": "Because it suits nobody, says the Left. The Congress governed, the Vishva Hindu Parishad marched, and later rulers needed the votes of those who had killed. Survivors sold their land cheaply and moved away. In the end some were even jailed over loans that they could not pay back. Khairnar goes back every October. The work for peace in the villages, he writes, is still not done.",
+    "s": [
+     "l-ml-bhag15",
+     "l-cc-bhag25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Praveen Patil",
+      "w": "2015"
+     }
+    ],
+    "t": "Because it does not fit the story, says Swarajya. Everybody knows Gujarat in 2002, for there the BJP governed. Hardly anybody knows Bhagalpur, for there it was the Congress. The guardians of morals, writes Patil, “have chosen to keep the Bihari Muslims ignorant of Congress’s role in the deaths of some 900 Muslims”. He calls on Muslim voters to ask their own leaders.",
+    "s": [
+     "r-swa-bhagalpur15"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Suresh Khairnar",
+    "role": "Socialist, once head of the Rashtra Seva Dal",
+    "when": "21 October 2025",
+    "text": "[It was] a planned event.",
+    "s": [
+     "l-cc-bhag25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Praveen Patil",
+    "role": "In the magazine Swarajya",
+    "when": "14 August 2015",
+    "text": "No Congress mastermind has been convicted.",
+    "s": [
+     "r-swa-bhagalpur15"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Lalu Prasad came to power after Bhagalpur, and the Left supported him for years. What did it do for the victims?",
+    "a": "Little that one could see. The communist parties stood by him in Bihar in the nineties, because he stood in the way of the BJP. The trials crept along in those years. The CPI(ML), which was against him, writes that he showed no urgency and gave shelter to one of the main accused. The cases were opened again only under Nitish Kumar in 2006, who then governed together with the BJP. That is bitter for the Left, and it is true.",
+    "s": [
+     "l-ml-bhag15",
+     "w-bhagalpur89"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right accuses the Congress alone. Would there have been a riot without the processions with bricks?",
+    "a": "Hardly on that day. The Vishva Hindu Parishad had sent the processions through the country and wanted to go through Tatarpur. There had been a warning two days before. Its followers also stood in the crowd that demanded that the police chief stay. All this does not lift the guilt from the government in Patna. But the paper of the monks in Hawaii, a friend of the temple, put both into one headline: the processions and the thousand dead.",
+    "s": [
+     "w-bhagalpur89",
+     "n-ht-1990-03-01"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The second commission, 2015",
+   "t": "The Congress government of that time, the officials of the district and the police were responsible.",
+   "s": [
+    "w-bhagalpur89"
+   ]
+  },
+  {
+   "who": "Muslims of Bihar",
+   "t": "At the next elections most of them left the Congress and went to Lalu Prasad.",
+   "s": [
+    "w-bhagalpur89"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people died?",
+   "t": "The official figure is about a thousand. People in the district speak of more than two thousand. Nobody has a complete list.",
+   "s": [
+    "w-bhagalpur89",
+    "l-ml-bhag15"
+   ]
+  },
+  {
+   "q": "What share of the guilt has the police chief of the district?",
+   "t": "Two judges found fault with him in 1995, the chairman of the commission praised him. In 1996 the High Court removed the reproaches. When he became head of Bihar’s police in 2018, the government pointed to his clean record. The party of Lalu Prasad and others protested.",
+   "s": [
+    "k-bs-dwivedi18",
+    "w-bhagalpur89"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi"
+ ]
+}

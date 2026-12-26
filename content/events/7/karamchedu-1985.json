@@ -1,0 +1,348 @@
+{
+ "id": "karamchedu-1985",
+ "chapter": 7,
+ "n": 3,
+ "state": "andhra-pradesh",
+ "when": "16 and 17 July 1985",
+ "start": "1985-07-17",
+ "place": "Karamchedu, Prakasam district",
+ "touches": [
+  "andhra-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Karamchedu",
+   "lon": 80.32,
+   "lat": 15.87
+  },
+  {
+   "n": "Chirala",
+   "lon": 80.35,
+   "lat": 15.82
+  }
+ ],
+ "title": "The water tank",
+ "oneLine": "A boy objects when dirty water runs into the tank his people drink from. The next morning a village hunts its Dalits through the fields.",
+ "care": "This page tells of murder and rape. The guilt lies with the men who came with axes and with those who sent them, not with a whole caste.",
+ "story": [
+  {
+   "h": "The tank",
+   "d": "16 July 1985",
+   "p": [
+    {
+     "t": "Karamchedu is a rich village in the delta of the Krishna. The fields belong mostly to the Kammas. The Madigas, who are Dalits, work on them for wages below the law. Most Kammas are for the new party of {n-t-rama-rao|N. T. Rama Rao}, who governs the state, and most Madigas vote for the Congress. On 16 July a Kamma boy washes his buffalo by the tank from which the Dalits drink. A Madiga boy objects and is beaten. A young woman who has come for water is struck too. She defends herself with her pot.",
+     "s": [
+      "w-karamchedu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The morning",
+   "d": "17 July 1985",
+   "p": [
+    {
+     "t": "In the evening the two sides talk of a compromise, and part of the Madigas agree. So nobody expects an attack. In the morning hundreds of men come with axes, spears and clubs. They chase the Madigas through the lanes and into the fields. Six Dalits die, others say five. Women are raped, houses are looted and burned.",
+     "s": [
+      "w-karamchedu",
+      "p-sc-karam08",
+      "l-balagopal87"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A camp round a church",
+   "d": "1985",
+   "p": [
+    {
+     "t": "The survivors flee eight kilometres to the town of Chirala. Dalits there take them in. Around a church a camp of about five hundred people grows up. Most of them never go back. On 1 September 1985 Katti Padma Rao and Bojja Tarakam found the Dalit Mahasabha there, a league of the Dalits themselves.",
+     "s": [
+      "w-karamchedu",
+      "l-balagopal87"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty-three years",
+   "d": "1987 to 2008",
+   "p": [
+    {
+     "t": "In August 1987 a woman who had seen the crime is murdered. A court in Guntur gives a first judgment in 1994, the High Court acquits everybody in 1998. In December 2008 the Supreme Court decides: one man gets prison for life, thirty others three years.",
+     "s": [
+      "w-karamchedu",
+      "k-tnm-karam20",
+      "p-sc-karam08"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "17 July 1985",
+    "t": "The attack on the Madigas of Karamchedu.",
+    "s": [
+     "w-karamchedu"
+    ]
+   },
+   {
+    "d": "1 September 1985",
+    "t": "The Dalit Mahasabha is founded at Chirala.",
+    "s": [
+     "l-balagopal87"
+    ]
+   },
+   {
+    "d": "1989",
+    "t": "Parliament passes a law against atrocities on Dalits and Adivasis.",
+    "s": [
+     "w-atroc"
+    ]
+   },
+   {
+    "d": "1998",
+    "t": "The High Court acquits all the accused.",
+    "s": [
+     "k-tnm-karam20"
+    ]
+   },
+   {
+    "d": "19 December 2008",
+    "t": "The Supreme Court convicts thirty-one men.",
+    "s": [
+     "p-sc-karam08"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead",
+    "v": "6",
+    "note": "The judgment of 2008 counts five who died of their wounds",
+    "s": [
+     "w-karamchedu",
+     "p-sc-karam08"
+    ]
+   },
+   {
+    "k": "People in the camp at Chirala",
+    "v": "About 500",
+    "note": "Most of them settled there",
+    "s": [
+     "w-karamchedu"
+    ]
+   },
+   {
+    "k": "A day’s wage, men and women",
+    "v": "10 to 12 and 6 to 8 rupees",
+    "note": "For about sixteen hours of work",
+    "s": [
+     "w-karamchedu"
+    ]
+   },
+   {
+    "k": "Convicted in the end",
+    "v": "31",
+    "note": "One for murder, thirty for rioting with deadly weapons",
+    "s": [
+     "p-sc-karam08"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Land and power hit back",
+  "right": "A stain on all Hindus"
+ },
+ "speakers": {
+  "left": "K. Balagopal, a mathematician who fought for civil rights in Andhra Pradesh, 1987, and M. A. Krishna in Countercurrents, 2024.",
+  "right": "Balasaheb Deoras, head of the RSS, 1974, and Mohan Bhagwat, his later successor, 2025. From 1985 we have found no words of the BJP or the RSS on Karamchedu."
+ },
+ "agree": [
+  {
+   "t": "Untouchability is a crime, and what happened at Karamchedu cannot be excused by anything.",
+   "s": [
+    "l-balagopal87",
+    "r-deoras"
+   ]
+  },
+  {
+   "t": "The courts took far too long.",
+   "s": [
+    "k-tnm-karam20",
+    "p-sc-karam08"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did a quarrel over a tank end in murder?",
+   "left": {
+    "by": [
+     {
+      "n": "K. Balagopal",
+      "w": "1987"
+     }
+    ],
+    "t": "Because it was about power and not about water, says the Left. The men who came owned the land, gave out the work and had the new government on their side. {n-t-rama-rao|N. T. Rama Rao} belonged to their caste, and one of the accused was the father of his son-in-law. The Madigas had voted for the Congress. When another Dalit was murdered in 1987, in Neerukonda, Balagopal saw the same thing at work: “a basic conflict” between rich landowners and the people whose labour they live on.",
+    "s": [
+     "l-balagopal87",
+     "w-karamchedu"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "balasaheb-deoras",
+      "w": "1974"
+     }
+    ],
+    "t": "Because Hindus still look down on Hindus, says the RSS. Its head {balasaheb-deoras|Balasaheb Deoras} had called untouchability “a terrible folly” in 1974. It must be thrown out “lock, stock and barrel”. He looked for the cause in habits and heads rather than in the ownership of land. “Every one of us must therefore aim at eradicating social inequality in each and every form”, he said.",
+    "s": [
+     "r-deoras"
+    ]
+   }
+  },
+  {
+   "q": "Who can protect the Dalits?",
+   "left": {
+    "by": [
+     {
+      "n": "M. A. Krishna",
+      "w": "2024"
+     }
+    ],
+    "t": "They themselves, when they stand together: that was the new thing in Chirala. The leaders were Dalits and spoke of caste, not only of class. That was a lesson for the Left too. According to M. A. Krishna the communists had denied for a long time that violence came from caste, and now “had started agreeing to the existence of it”. For the Mahasabha land and a share in power were part of protection.",
+    "s": [
+     "l-cc-karam24",
+     "k-tnm-karam20",
+     "w-karamchedu"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mohan Bhagwat, RSS",
+      "w": "2025"
+     }
+    ],
+    "t": "All Hindus together, says the RSS. Mohan Bhagwat puts it into a short formula: “one temple, one well, one cremation ground” for everybody. His people should go into the homes of all castes and celebrate the festivals together. This is to grow in families and villages and not to come only from laws and police. The RSS sees Hindu society as one body, and so it wants to win over the upper castes and not to fight them.",
+    "s": [
+     "r-bs-bhagwat25",
+     "r-deoras"
+    ]
+   }
+  },
+  {
+   "q": "Did Karamchedu change India?",
+   "left": {
+    "by": [
+     {
+      "n": "Katti Padma Rao",
+      "w": "2020"
+     }
+    ],
+    "t": "Yes, for it gave Dalits in the south a voice of their own. Usha S. Dany, once a member of the People’s War Group, says that the movement “brought a sea of changes”. Four years later Parliament passed a law with hard punishments for atrocities against Dalits and Adivasis. Activists see Karamchedu among its causes. Katti Padma Rao says the struggle goes on until Dalits have land and political power.",
+    "s": [
+     "k-tnm-karam20",
+     "w-atroc"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Mohan Bhagwat, RSS",
+      "w": "2025"
+     }
+    ],
+    "t": "Much has changed, but not enough, says the RSS. In 2025, forty years later, its head still had to ask his own members for one common well. That says how deep the thing sits. The law of 1989 was made harder under BJP governments, first in 2015 and again in 2018, after judges had softened it. So this side can point to more than speeches.",
+    "s": [
+     "r-bs-bhagwat25",
+     "w-atroc"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "K. Balagopal",
+    "role": "Civil-rights activist, after another murder of a Dalit in Neerukonda",
+    "when": "15 August 1987",
+    "text": "[It is] a basic conflict between labour-exploiting rich landholders and the toilers whose labour is exploited.",
+    "s": [
+     "l-balagopal87"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "balasaheb-deoras",
+    "who": "Balasaheb Deoras",
+    "role": "Head of the RSS, in a speech at Pune",
+    "when": "8 May 1974",
+    "text": "Untouchability is a terrible folly and it must, of necessity, be thrown out lock, stock and barrel.",
+    "s": [
+     "r-deoras"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left speaks of land and wages. Did it overlook caste?",
+    "a": "Its critics say so, and M. A. Krishna, himself a man of the Left, agrees. Communists had ruled the politics of the village in the 1960s. For many of them caste was only a part of the conflict between rich and poor. The Dalit Mahasabha was founded partly against this view. It spoke of caste first and took its words from Ambedkar. Balagopal, too, still put work and land in front in 1987.",
+    "s": [
+     "l-cc-karam24",
+     "w-karamchedu"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If all Hindus are one family, why was the RSS not heard after Karamchedu?",
+    "a": "We have looked for its words from 1985 and found none. That does not prove that it was silent, for not every local paper can be read today. At Chirala others took the lead: Dalits and people who fought for civil rights. The speeches of the RSS against untouchability are older than Karamchedu and clear. Its critics ask why they are aimed at hearts and hardly ever at the owners of the land.",
+    "s": [
+     "r-deoras",
+     "w-karamchedu",
+     "l-cc-karam24"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Supreme Court of India, 2008",
+   "t": "It confirmed that thirty men had come armed and as a mob. Only in one case did it hold a killing by a certain hand as proved.",
+   "s": [
+    "p-sc-karam08"
+   ]
+  },
+  {
+   "who": "Naxalites",
+   "t": "The People’s War Group killed one of the chief accused. The Dalit Mahasabha rejected such revenge.",
+   "s": [
+    "w-karamchedu"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people were convicted in 1994?",
+   "t": "The judgment of the Supreme Court speaks of five sentences for life and fifty for rioting. Newspapers and Wikipedia give other numbers. We follow the judgment.",
+   "s": [
+    "p-sc-karam08",
+    "k-tnm-karam20",
+    "w-karamchedu"
+   ]
+  }
+ ],
+ "people": [
+  "n-t-rama-rao",
+  "balasaheb-deoras"
+ ]
+}

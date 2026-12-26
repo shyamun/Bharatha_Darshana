@@ -1,0 +1,484 @@
+{
+ "id": "election-1989",
+ "chapter": 7,
+ "n": 13,
+ "when": "22 November to 2 December 1989",
+ "start": "1989-11-22",
+ "place": "India",
+ "touches": [
+  "uttar-pradesh",
+  "bihar",
+  "haryana",
+  "gujarat",
+  "west-bengal",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Amethi",
+   "lon": 81.81,
+   "lat": 26.15
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "From 414 to 197",
+ "oneLine": "Five years after the greatest victory of the Congress India votes again. Nobody wins, and two parties that despise each other keep the same Prime Minister in office.",
+ "story": [
+  {
+   "h": "Mr. Clean and Mr. Dirty",
+   "d": "October 1989",
+   "p": [
+    {
+     "t": "In 1984 the Congress won 414 seats. {#7-bofors-1987|The guns of Bofors} have eaten up much of its good name. When Parliament meets in October 1989, members greet {rajiv-gandhi|Rajiv Gandhi} with shouts of “Mr. Dirty”. The election is announced on 17 October. For the first time people of eighteen may elect a Lok Sabha. Until 1988 the age was twenty-one.",
+     "s": [
+      "w-ge89",
+      "n-csm-1989-11-24",
+      "n-des-1989-11-22",
+      "w-61st"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One against one",
+   "d": "Autumn 1989",
+   "p": [
+    {
+     "t": "{v-p-singh|V. P. Singh} has brought old rivals together in the Janata Dal and the National Front. In many states his party and the BJP agree not to stand against each other. The two communist parties advise against it. Singh does not want to share a stage with candidates of the BJP. In Ayodhya {#7-ayodhya-1986|the first stone of a temple} is laid two weeks before the vote.",
+     "s": [
+      "l-surjeet-tactics90",
+      "n-csm-1989-12-05",
+      "w-vpsingh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bombs and torn lists",
+   "d": "22 to 26 November 1989",
+   "p": [
+    {
+     "t": "It is a violent election. On the first day about forty people are killed, and by 26 November more than a hundred. In Amethi, where Rajiv Gandhi stands, shots are fired and the ballot is rigged. The Election Commission orders a new vote in his own seat and wants two police chiefs removed. Six out of ten people entitled to vote do so.",
+     "s": [
+      "n-des-1989-11-23",
+      "n-des-1989-11-26",
+      "n-csm-1989-11-28",
+      "w-ge89"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No winner",
+   "d": "27 to 30 November",
+   "p": [
+    {
+     "t": "The Congress gets 197 seats and is still the largest party. The Janata Dal has 143, the BJP 85, the CPI(M) 33 and the CPI 12. In the south the National Front gets only four seats, but in the north the Congress has lost heavily. Rajiv Gandhi does not try to form a government. The BJP and the communist parties both say that they will support a National Front government from outside.",
+     "s": [
+      "w-ge89",
+      "n-spec-1989-12-02",
+      "l-surjeet-tactics90",
+      "p-ls-1989-12-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A trick with a garland",
+   "d": "1 and 2 December 1989",
+   "p": [
+    {
+     "t": "The members of the new alliance meet to choose a leader. V. P. Singh proposes Devi Lal, the old farmer from Haryana. Devi Lal declines and proposes Singh. Chandra Shekhar, the rival of Singh, had expected Devi Lal to accept. He walks out. On 2 December V. P. Singh is sworn in as Prime Minister. His government will last eleven months.",
+     "s": [
+      "w-devilal",
+      "w-vpsingh"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-des-1989-11-26"
+   ],
+   "from": "Associated Press",
+   "h": "New balloting in Gandhi district is ordered due to voting fraud",
+   "t": [
+    "The Election Commission also called for two local police chiefs to be fired."
+   ],
+   "note": {
+    "t": "The paper from America’s west printed the report of an agency. It called this vote the most violent one since India became independent.",
+    "s": [
+     "n-des-1989-11-26"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "28 March 1989",
+    "t": "The voting age falls from twenty-one to eighteen.",
+    "s": [
+     "w-61st"
+    ]
+   },
+   {
+    "d": "17 October 1989",
+    "t": "The election is announced.",
+    "s": [
+     "n-des-1989-11-22"
+    ]
+   },
+   {
+    "d": "22 to 26 November 1989",
+    "t": "India votes, except Assam.",
+    "s": [
+     "w-ge89",
+     "n-des-1989-11-22"
+    ]
+   },
+   {
+    "d": "26 November 1989",
+    "t": "A new vote is ordered in Amethi.",
+    "s": [
+     "n-des-1989-11-26"
+    ]
+   },
+   {
+    "d": "2 December 1989",
+    "t": "V. P. Singh becomes Prime Minister.",
+    "s": [
+     "w-vpsingh"
+    ]
+   },
+   {
+    "d": "21 December 1989",
+    "t": "The new government asks the Lok Sabha for its confidence.",
+    "s": [
+     "p-ls-1989-12-21"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the Congress",
+    "v": "197",
+    "note": "After 414 in 1984. Its share of the vote was still 39.5 per cent",
+    "s": [
+     "w-ge89"
+    ]
+   },
+   {
+    "k": "Seats of the Janata Dal",
+    "v": "143",
+    "note": "With 17.8 per cent of the vote",
+    "s": [
+     "w-ge89"
+    ]
+   },
+   {
+    "k": "Seats of the BJP",
+    "v": "85",
+    "note": "It had two before. 11.4 per cent of the vote",
+    "s": [
+     "w-ge89"
+    ]
+   },
+   {
+    "k": "Killed in the days of voting",
+    "v": "107 by 26 November",
+    "note": "As counted by the Associated Press",
+    "s": [
+     "n-des-1989-11-26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Voted out for greed",
+  "right": "A mandate for change"
+ },
+ "speakers": {
+  "left": "Harkishan Singh Surjeet of the CPI(M), 1989 and 1990, and the historian Romila Thapar, December 1989.",
+  "right": "L. K. Advani, president of the BJP, 19 and 21 December 1989, Prabhat P. Shukla for the Vivekananda International Foundation, 2014, and the weekly Organiser, 2021."
+ },
+ "agree": [
+  {
+   "t": "The voters did not want the Congress to govern alone any longer.",
+   "s": [
+    "l-surjeet-tactics90",
+    "p-ls-1989-12-21"
+   ]
+  },
+  {
+   "t": "Bofors had done great harm to Rajiv Gandhi.",
+   "s": [
+    "l-surjeet-tactics90",
+    "r-vif-rise",
+    "n-spec-1989-12-02"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the Congress lose more than half of its seats?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1990"
+     }
+    ],
+    "t": "For what it had done, says the Left. In an essay of 1990 Harkishan Singh Surjeet named three things: the way it dealt with the unity of the country, its “anti-people economic policy and corruption scandals”. Already before the vote he had seen one wish above all in the country, the removal of Rajiv Gandhi. That the parties against him no longer took votes away from one another did the rest.",
+    "s": [
+     "l-surjeet-tactics90",
+     "l-surjeet-ms89"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prabhat P. Shukla",
+      "w": "2014"
+     },
+     {
+      "n": "Organiser",
+      "w": "2021"
+     }
+    ],
+    "t": "Because it had fallen apart from within, wrote Prabhat P. Shukla for the Vivekananda International Foundation, which is close to the Right. Men like V. P. Singh and Arun Nehru had left it, and the old union of castes and faiths broke with them. The backward castes and the Muslims went mostly to Singh, many of the upper castes to the BJP. Organiser adds the mistakes of the Prime Minister: Sri Lanka, the law after the Shah Bano case, and the murdered Sikhs of 1984.",
+    "s": [
+     "r-vif-rise",
+     "r-org-rajiv21"
+    ]
+   }
+  },
+  {
+   "q": "How could the Left and the BJP carry the same government?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1990"
+     }
+    ],
+    "t": "Only from outside, and only against the Congress, wrote Surjeet. The people had voted out Rajiv Gandhi, and one had “to respect the people’s mandate”. There was “no question of any government being formed with the participation of the BJP”. The party of the temple should keep its demands to itself, on Kashmir and on Ayodhya, and the Left would not press its own programme. On the BJP itself, he wrote, the party had given up no principle.",
+    "s": [
+     "l-surjeet-tactics90"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1989"
+     }
+    ],
+    "t": "Because it was the will of the voters, said L. K. Advani in the first debate. He saw “a categorical mandate against the Congress Party and in favour of a change”. The Congress, the largest party, had “not even” claimed the government. So the President had asked the National Front. The BJP would give it “critical support”, two words that he had chosen on purpose. That meant help, but not a blank cheque.",
+    "s": [
+     "p-ls-1989-12-21"
+    ]
+   }
+  },
+  {
+   "q": "What made the BJP grow from two seats to eighty-five?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1990"
+     },
+     {
+      "n": "Romila Thapar",
+      "w": "1989"
+     }
+    ],
+    "t": "Borrowed votes and stirred-up feelings, says the Left. Surjeet had warned the Janata Dal in 1989: the BJP was limited to the cities, and whoever joined hands with it would in the end help the Congress. A year later he counted the seats the Dal had left to it. Romila Thapar feared worse. In the next years, she said in December 1989, one would see “a new militant religion emerge in this country”.",
+    "s": [
+     "l-surjeet-ms89",
+     "l-surjeet-tactics90",
+     "n-csm-1989-12-19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1989"
+     },
+     {
+      "n": "Shanta Kumar, BJP",
+      "w": "2024"
+     }
+    ],
+    "t": "It said openly what many Hindus felt, answers the Right. In June 1989 the party had declared for the temple in Palampur, and Shanta Kumar recalled in 2024 how that message went through the country. Advani put it in a comparison. If a Christian said that he was proud of his faith, that was a good thing. If he himself said that he was proud to be a Hindu, it was called communalism.",
+    "s": [
+     "n-csm-1989-12-19",
+     "k-tri-palampur24"
+    ]
+   }
+  },
+  {
+   "q": "What came to an end in December 1989?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1990"
+     }
+    ],
+    "t": "The rule of one party over all others, hoped the Left. For Surjeet the new government did much that he had long asked for: it treated the states alike, whoever governed them, and it set up a council in which the Centre and the states sit at one table. When he wrote this, the government had already fallen, after eleven months.",
+    "s": [
+     "l-surjeet-tactics90"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1989"
+     }
+    ],
+    "t": "The time in which the BJP stood at the edge, says the Right. In 1984 it had won two seats. Now a Prime Minister needed its votes every week. Advani asked the Congress to act in the same way: it should not abstain, but “set a new example” and support the government while watching it. The Congress abstained all the same. Eleven months later it was the BJP that withdrew its support.",
+    "s": [
+     "p-ls-1989-12-21",
+     "w-vpsingh"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "harkishan-singh-surjeet",
+    "who": "Harkishan Singh Surjeet",
+    "role": "CPI(M), in Mainstream, before the vote",
+    "when": "1989",
+    "text": "The dominant desire in the country is for the removal of Rajiv Gandhi.",
+    "s": [
+     "l-surjeet-ms89"
+    ]
+   },
+   {
+    "p": "harkishan-singh-surjeet",
+    "who": "Harkishan Singh Surjeet",
+    "role": "CPI(M), in The Marxist, after the vote",
+    "when": "1990",
+    "text": "We also had to respect the people’s mandate and mood against the Congress(I).",
+    "s": [
+     "l-surjeet-tactics90"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "President of the BJP, in the Lok Sabha",
+    "when": "21 December 1989",
+    "text": "It is a categorical mandate against the Congress Party and in favour of a change.",
+    "s": [
+     "p-ls-1989-12-21"
+    ]
+   },
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "To a reporter from America",
+    "when": "December 1989",
+    "text": "A Christian saying he is proud of his religion is a good thing.",
+    "s": [
+     "n-csm-1989-12-19"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left helped to carry a government that also stood on the BJP. Did it not help the BJP to grow?",
+    "a": "It says no, and it has an argument. It had warned the Janata Dal against the pact over seats, and it took no office in the government. But it accepted that the BJP was needed, and with that the BJP became a normal partner in Delhi. The CPI(M) would hardly put it that way. It says that the only other way would have been the Congress, which the voters had just sent home. Many on the Left still argue about it.",
+    "s": [
+     "l-surjeet-tactics90",
+     "l-surjeet-ms89"
+    ]
+   },
+   {
+    "q": "The CPI(M) called the BJP small and confined to the cities. How could it be so wrong?",
+    "a": "Surjeet went by the past: never more than 9.2 per cent of the vote, few supporters in the villages. In the same year it became 11.4 per cent and 85 seats. In his essay of 1990 he put it down to the pact, to the mood against the Congress and to the campaign of hatred. That explains the seats. That an idea was spreading in the villages too, with bricks from every place for Ayodhya, he saw less clearly than Romila Thapar.",
+    "s": [
+     "l-surjeet-ms89",
+     "l-surjeet-tactics90",
+     "w-ge89",
+     "n-csm-1989-12-19"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP carried V. P. Singh into office and brought him down eleven months later. Was that honest support?",
+    "a": "It had never promised to follow him everywhere. Advani spoke of “critical support” from the first day. The break came in the autumn of 1990, over the march to Ayodhya. The next chapter tells of it. One can call that consistent. One can also say that the party used the government as long as it was useful, and the Left says so.",
+    "s": [
+     "p-ls-1989-12-21",
+     "w-vpsingh"
+    ]
+   },
+   {
+    "q": "Would the BJP have got eighty-five seats without the pact with the Janata Dal?",
+    "a": "Probably not so many. Two researchers who went through the figures point out that nobody can say where the votes went when one party stood back for the other. The BJP had 11.4 per cent in all India, but it stood only in part of the country. The Right prefers to speak of its own strength. The pact was a fact all the same, and even friends of the party do not deny it.",
+    "s": [
+     "w-ge89",
+     "k-tp-vote22",
+     "l-surjeet-tactics90"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Karan Thapar, journalist, 2 December 1989",
+   "t": "The voters wanted “change for change’s sake”.",
+   "s": [
+    "n-spec-1989-12-02"
+   ]
+  },
+  {
+   "who": "Pupul Jayakar, adviser of Rajiv Gandhi, November 1989",
+   "t": "“I see violence everywhere.”",
+   "s": [
+    "n-des-1989-11-23"
+   ]
+  },
+  {
+   "who": "A senior leader of the Congress, November 1989",
+   "t": "“We now face a crisis of leadership.”",
+   "s": [
+    "n-csm-1989-11-28"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the choice of the leader on 1 December agreed beforehand?",
+   "t": "Devi Lal was proposed and passed the office on at once. Chandra Shekhar, who had counted on Devi Lal, left the hall and refused a post in the cabinet. Whether the two men had planned it, and who else knew, our sources do not say.",
+   "s": [
+    "w-devilal",
+    "w-vpsingh"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "v-p-singh",
+  "l-k-advani",
+  "harkishan-singh-surjeet"
+ ]
+}

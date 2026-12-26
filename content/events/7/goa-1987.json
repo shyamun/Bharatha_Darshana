@@ -1,0 +1,323 @@
+{
+ "id": "goa-1987",
+ "chapter": 7,
+ "n": 7,
+ "state": "goa",
+ "when": "December 1986 to 30 May 1987",
+ "start": "1986-12-18",
+ "place": "Goa",
+ "touches": [
+  "goa",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Panaji",
+   "lon": 73.83,
+   "lat": 15.49
+  },
+  {
+   "n": "Margao",
+   "lon": 73.96,
+   "lat": 15.27
+  }
+ ],
+ "title": "First the tongue, then the state",
+ "oneLine": "Goa is ruled from Delhi and quarrels over its language. Rajiv Gandhi sets the order: first agree on the language, then you get your state.",
+ "story": [
+  {
+   "h": "Konkani or Marathi",
+   "d": "1961 to 1985",
+   "p": [
+    {
+     "t": "Until 1961 Goa belonged to Portugal. People there speak Konkani. But many Hindus learned to read and pray in Marathi, and there is the wish to join Maharashtra. In 1967 the voters turned that down. Since then the friends of Konkani demand that it becomes the language of the offices. The government in Panaji puts them off.",
+     "s": [
+      "w-konkagit"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Roads dug up",
+   "d": "1986",
+   "p": [
+    {
+     "t": "In 1986 patience is at an end. A movement called “the voice of the Konkani people” blocks the roads. On 18 December a huge crowd gathers in Panaji. In villages young people dig up the asphalt at night. The police shoot. Seven people who fought for Konkani die, one of them the young Floriano Vaz in Margao. The other side demands the same rank for Marathi.",
+     "s": [
+      "w-konkagit",
+      "k-aguiar-konk"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The law",
+   "d": "4 February 1987",
+   "p": [
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} has let the Goans know that they must solve the question of language first, and then he would look at the question of a state. The two sides talk to each other. On 4 February 1987 the assembly makes Konkani, in the Nagari script, the official language. Marathi may be used in the offices as well.",
+     "s": [
+      "k-goan-statehood",
+      "w-konkagit",
+      "p-ls-1987-05-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The twenty-fifth state",
+   "d": "May 1987",
+   "p": [
+    {
+     "t": "On 11 May the Lok Sabha speaks about Goa for hours, and almost everybody welcomes the bill. {madhu-dandavate|Madhu Dandavate} calls it an outdated thing that Delhi still rules territories in a free country. On 30 May 1987 Goa becomes a state. Daman and Diu, far to the north, stay under Delhi.",
+     "s": [
+      "p-ls-1987-05-11",
+      "w-konkagit"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 December 1986",
+    "t": "A mass meeting for Konkani in Panaji.",
+    "s": [
+     "k-aguiar-konk"
+    ]
+   },
+   {
+    "d": "4 February 1987",
+    "t": "Konkani becomes the official language.",
+    "s": [
+     "w-konkagit",
+     "k-goan-statehood"
+    ]
+   },
+   {
+    "d": "11 May 1987",
+    "t": "The Lok Sabha debates the bill on the state.",
+    "s": [
+     "p-ls-1987-05-11"
+    ]
+   },
+   {
+    "d": "30 May 1987",
+    "t": "Goa becomes a state.",
+    "s": [
+     "w-konkagit"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead of the movement",
+    "v": "7",
+    "note": "People who fought for Konkani, 1986",
+    "s": [
+     "w-konkagit"
+    ]
+   },
+   {
+    "k": "From the law on language to the state",
+    "v": "115 days",
+    "note": "4 February to 30 May 1987",
+    "s": [
+     "w-konkagit",
+     "k-goan-statehood"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A right, not a gift",
+  "right": "Delhi listens only to blood"
+ },
+ "speakers": {
+  "left": "Sudhir Roy and Somnath Chatterjee of the CPI(M) and the socialist Madhu Dandavate in the Lok Sabha, 11 May 1987.",
+  "right": "C. Janga Reddy of the BJP in the same debate, 11 May 1987, and Subhash Velingkar, head of the RSS in Goa, 2016."
+ },
+ "agree": [
+  {
+   "t": "Goa should be a state. Speakers from all sides said so on 11 May 1987.",
+   "s": [
+    "p-ls-1987-05-11"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whom should Goa thank for its state?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1987"
+     },
+     {
+      "n": "Sudhir Roy, CPI(M)",
+      "w": "1987"
+     }
+    ],
+    "t": "Itself, said the Left. When the speakers of the Congress praised the Prime Minister one after another, Somnath Chatterjee called out: “Congratulate the people of Goa not the Prime Minister”. Sudhir Roy recalled the bitter struggle of the Goans against the Portuguese. A state, he said, is only worth something if it also has power. He saw the states of India “becoming weaker and weaker day by day”.",
+    "s": [
+     "p-ls-1987-05-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. Janga Reddy, BJP",
+      "w": "1987"
+     }
+    ],
+    "t": "Its own unrest, said C. Janga Reddy of the BJP, and that was the sad part. He was for the state, but he was angry about the way to it. The government fulfils such wishes “only after agitations are launched and blood is shed”. Whoever asks quietly is not heard. He named examples: Delhi should become a state too, and little Yanam should go to Andhra Pradesh.",
+    "s": [
+     "p-ls-1987-05-11"
+    ]
+   }
+  },
+  {
+   "q": "Which language belongs to Goa?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1987"
+     }
+    ],
+    "t": "In the debate the Left hardly spoke of it. Dandavate, who sat for a district just north of Goa, praised the state as “the best model of secularism”, where Hindus, Christians and Muslims live together in peace. On Konkani and Marathi he said nothing in the part that we could read. What troubled him was a name: whether anybody had asked Maharashtra and the lawyers before the High Court of Bombay got a new one.",
+    "s": [
+     "p-ls-1987-05-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. Janga Reddy, BJP",
+      "w": "1987"
+     },
+     {
+      "n": "Subhash Velingkar",
+      "w": "2016"
+     }
+    ],
+    "t": "The languages of the soil, says the Right, Konkani and Marathi, and not English. In 1987 Janga Reddy called the unrest over the language a trick of the Congress. In 2016 Subhash Velingkar, for many years the head of the RSS in Goa, went against his own friends over this subject. He demanded that schools which teach small children in English get no more money from the state.",
+    "s": [
+     "p-ls-1987-05-11",
+     "k-scr-goaeng16"
+    ]
+   }
+  },
+  {
+   "q": "What should come after Goa?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1987"
+     },
+     {
+      "n": "Sudhir Roy, CPI(M)",
+      "w": "1987"
+     }
+    ],
+    "t": "An end to rule from Delhi over parts of the country, said Dandavate: such territories were “some sort of anachronism”. Roy asked for a high court of its own for Goa. Behind it he saw a larger question: “we want the States to be strong with a strong centre.” A small state that has to ask Delhi for everything would only be half a state.",
+    "s": [
+     "p-ls-1987-05-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. Janga Reddy, BJP",
+      "w": "1987"
+     }
+    ],
+    "t": "Delhi, said Janga Reddy. “Delhi should be granted statehood.” His party kept this wish alive for many years. Since 1993 Delhi has had an assembly again, but the police and the land stay with the Centre. When Arvind Kejriwal asked for a full state in 2016, the head of the BJP in Delhi, Manoj Tiwari, said that the capital should not become one.",
+    "s": [
+     "p-ls-1987-05-11",
+     "k-scr-delhi18",
+     "r-bs-tiwari16"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "madhu-dandavate",
+    "who": "Madhu Dandavate",
+    "role": "Socialist, Rajapur, in the Lok Sabha",
+    "when": "11 May 1987",
+    "text": "Centrally administered territories in a free and democratic country are some sort of anachronism.",
+    "s": [
+     "p-ls-1987-05-11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "C. Janga Reddy",
+    "role": "BJP, Hanamkonda, in the Lok Sabha",
+    "when": "11 May 1987",
+    "text": "The Government will accede to such wishes only after agitations are launched and blood is shed.",
+    "s": [
+     "p-ls-1987-05-11"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Seven people had died for Konkani. Why did the Left say so little about them in this debate?",
+    "a": "We can only say that they did, not why. Goa was divided over its language, and all speakers wanted a day of joy. So Dandavate and Roy praised the state and spoke of courts and of Delhi’s power. It was Janga Reddy from the other side who said that blood had been shed. Whoever says, as Chatterjee did, that the people won the state themselves should also have said what it cost them.",
+    "s": [
+     "p-ls-1987-05-11",
+     "w-konkagit"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The RSS in Goa fought against English in the schools. Why did the BJP, which governed there, not follow it?",
+    "a": "Because it needed the votes of the Christians. Before the election of 2012 the party had been against state money for schools that teach in English. Afterwards it went on paying, 127 schools of the church among them, and said that going back was no longer possible. About a quarter of the Goans are Christians. In 2016 Velingkar threatened to work against the party in the next election. So the language was a principle before the election and a matter of numbers after it.",
+    "s": [
+     "k-scr-goaeng16"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Shantaram Naik, Congress, Panaji, 11 May 1987",
+   "t": "He welcomed the bill “not only hundred times but thousand times”.",
+   "s": [
+    "p-ls-1987-05-11"
+   ]
+  },
+  {
+   "who": "P. Kolandaivelu, AIADMK",
+   "t": "Konkani should be entered in the constitution as the sixteenth language.",
+   "s": [
+    "p-ls-1987-05-11"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Which Konkani is meant?",
+   "t": "The law names Konkani in the Nagari script. Many Christians in Goa write it in Roman letters, and their writers call the law a betrayal to this day.",
+   "s": [
+    "k-herald-ola"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "madhu-dandavate",
+  "somnath-chatterjee"
+ ]
+}

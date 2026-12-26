@@ -1,0 +1,359 @@
+{
+ "id": "mgr-1987",
+ "chapter": 7,
+ "n": 11,
+ "state": "tamil-nadu",
+ "when": "24 December 1987 to 21 January 1989",
+ "start": "1987-12-24",
+ "place": "Madras",
+ "touches": [
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  }
+ ],
+ "title": "Two women and an empty chair",
+ "oneLine": "The film star who governed Tamil Nadu for ten years is dead. His widow and his leading lady fight for his party, and the police strike out in the assembly.",
+ "story": [
+  {
+   "h": "The hero is dead",
+   "d": "24 December 1987",
+   "p": [
+    {
+     "t": "{m-g-ramachandran|M. G. Ramachandran}, called MGR, dies on 24 December 1987. On the screen he helped the poor, and in office he gave millions of children a meal at school. He governed for ten years. When Madras buries him, twenty-nine people die and forty-seven policemen are badly hurt.",
+     "s": [
+      "w-mgr",
+      "k-quint-mgr16",
+      "l-pandian-image"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Janaki or Jayalalithaa",
+   "d": "January 1988",
+   "p": [
+    {
+     "t": "V. N. Janaki, his widow, once a film star too, becomes chief minister on 7 January. She is the first woman in this office in Tamil Nadu. Most members of the party in the assembly are with her. The others follow {jayalalithaa|Jayalalithaa}, his partner in twenty-eight films.",
+     "s": [
+      "w-vnjanaki",
+      "k-tnm-heroines16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "28 January",
+   "d": "28 January 1988",
+   "p": [
+    {
+     "t": "Janaki has three weeks to prove her majority. On 28 January chairs, paperweights and sandals fly through the assembly. The Speaker excludes opponents and calls the police in. They strike with sticks inside the house, and members come out with blood on their shirts. One half elects a Speaker of its own and votes against Janaki, the other half votes for her. Two days later Delhi removes the government, after twenty-three days.",
+     "s": [
+      "p-ls-1988-02-23",
+      "w-vnjanaki"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Back to the old rival",
+   "d": "January 1989",
+   "p": [
+    {
+     "t": "The two leaves, the sign of MGR’s party on the ballot paper, are given to neither half. For a year the governor rules. Then {m-karunanidhi|M. Karunanidhi} of the DMK wins 150 seats, after thirteen years out of office. The Congress of {rajiv-gandhi|Rajiv Gandhi} gets 26. Jayalalithaa’s group gets 27 and Janaki’s two. Janaki gives up politics. In February 1989 the two halves unite under Jayalalithaa.",
+     "s": [
+      "w-tn89",
+      "k-tnm-heroines16",
+      "w-jaya"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-csm-1987-12-28"
+   ],
+   "h": "India loses key mediator on Sri Lanka",
+   "t": [
+    "India loses key mediator on Sri Lanka.",
+    "MGR was his best tie to the Tigers."
+   ],
+   "note": {
+    "t": "The second sentence is from a Western diplomat. MGR had sheltered the Tamil Tigers of Sri Lanka and still stood by Rajiv Gandhi, whose soldiers were now fighting them.",
+    "s": [
+     "n-csm-1987-12-28"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 December 1987",
+    "t": "M. G. Ramachandran dies.",
+    "s": [
+     "w-mgr"
+    ]
+   },
+   {
+    "d": "7 January 1988",
+    "t": "V. N. Janaki becomes chief minister.",
+    "s": [
+     "w-vnjanaki"
+    ]
+   },
+   {
+    "d": "28 January 1988",
+    "t": "The police use sticks in the assembly.",
+    "s": [
+     "p-ls-1988-02-23"
+    ]
+   },
+   {
+    "d": "30 January 1988",
+    "t": "President’s rule.",
+    "s": [
+     "p-ls-1988-02-23"
+    ]
+   },
+   {
+    "d": "21 January 1989",
+    "t": "The DMK wins the election.",
+    "s": [
+     "w-tn89"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead at the funeral",
+    "v": "29",
+    "note": "Forty-seven policemen were badly hurt",
+    "s": [
+     "k-quint-mgr16"
+    ]
+   },
+   {
+    "k": "Days of Janaki’s government",
+    "v": "23",
+    "note": "From 7 to 30 January 1988",
+    "s": [
+     "w-vnjanaki"
+    ]
+   },
+   {
+    "k": "Seats of the DMK, January 1989",
+    "v": "150",
+    "note": "The Congress got 26",
+    "s": [
+     "w-tn89"
+    ]
+   },
+   {
+    "k": "Seats of the two halves of MGR’s party",
+    "v": "27 and 2",
+    "note": "Jayalalithaa and Janaki",
+    "s": [
+     "w-tn89"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Let the people vote at once",
+  "right": "Delhi as the kingmaker"
+ },
+ "speakers": {
+  "left": "Suresh Kurup, who sat for Kottayam in Kerala for the CPI(M), in the Lok Sabha, 23 February 1988, and the historian M. S. S. Pandian, 1992.",
+  "right": "Aravindan Neelakandan in Swarajya, 2017, and Narendra Modi, 2023. In the debate of February 1988 we found no speaker of the BJP."
+ },
+ "agree": [
+  {
+   "t": "What happened in the assembly on 28 January 1988 was a disgrace.",
+   "s": [
+    "p-ls-1988-02-23"
+   ]
+  },
+  {
+   "t": "The succession had to be decided by the voters.",
+   "s": [
+    "p-ls-1988-02-23",
+    "k-tnm-heroines16"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right that Delhi removed the government?",
+   "left": {
+    "by": [
+     {
+      "n": "Suresh Kurup, CPI(M)",
+      "w": "1988"
+     }
+    ],
+    "t": "The scandal was real, but the Congress had a hand in it, said the CPI(M). Suresh Kurup condemned the scenes and the Speaker in the Lok Sabha. Then he accused the Congress of having tried to divide the party of MGR for its own ends. He did not want the governor to rule for long. “Need of the hour is early elections”, he said. Tamil Nadu had to wait almost a year for them.",
+    "s": [
+     "p-ls-1988-02-23",
+     "w-tn89"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2023"
+     }
+    ],
+    "t": "It was one of many cases in which the Congress toppled those who were not its own, says the BJP. {narendra-modi|Narendra Modi} told the Rajya Sabha in 2023 that in Tamil Nadu too governments of veterans like MGR and Karunanidhi had been removed by people of the Congress. He counted fifty uses of the emergency power under Indira Gandhi alone. MGR’s own government fell to it in 1980, that of his widow in 1988.",
+    "s": [
+     "r-lokmat-modi356",
+     "w-mgr",
+     "w-vnjanaki"
+    ]
+   }
+  },
+  {
+   "q": "What did MGR leave behind?",
+   "left": {
+    "by": [
+     {
+      "n": "M. S. S. Pandian",
+      "w": "1992"
+     }
+    ],
+    "t": "An image, says the Left, and it called it a trap. Pandian shows how the films worked. The hero comes from below, gets his learning by his own struggle, deals out justice with his fists and marries a bride from the upper castes. So the poor saw a man of their own do what only the powerful may do. Pandian says that the line between cinema and life was blurred in this way, and that the freedom they enjoyed there was a freedom in the mind.",
+    "s": [
+     "l-pandian-image"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Aravindan Neelakandan",
+      "w": "2017"
+     }
+    ],
+    "t": "A Tamil Nadu that belongs to India, says the Right. For Neelakandan it is the “greatest achievement” of MGR that he took the sting out of the Dravidian movement. He had a “humane Indian heart”. The movement had begun with anger against Brahmins and with the wish for a country of its own, and he softened both. He did it by feeling rather than by plan, Neelakandan writes, through his films and through his way of governing.",
+    "s": [
+     "r-swa-mgr17"
+    ]
+   }
+  },
+  {
+   "q": "Did MGR’s rule help the poor?",
+   "left": {
+    "by": [
+     {
+      "n": "M. S. S. Pandian",
+      "w": "1992"
+     }
+    ],
+    "t": "Less than they believed, says the Left. According to Pandian the relief in taxes went mostly to the middle and upper classes, while the burden on those below grew. All the same the poorest held to him most firmly: in a survey of 1986 farm workers without land were his strongest supporters. Among people who could not read, sixty in a hundred stood firmly by him, among those with a college degree twenty.",
+    "s": [
+     "l-tsf-pandian",
+     "l-pandian-image"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Aravindan Neelakandan",
+      "w": "2017"
+     }
+    ],
+    "t": "Yes, and it came from the heart, says Neelakandan. His example is the meal at noon in the schools, which MGR took up again on a large scale. “Most of his best moves came from his heart rather than his brain”, he writes. For this side it matters that the help was not tied to anger against anybody. It counts the meals among the things that bound Tamil Nadu more closely to the rest of India.",
+    "s": [
+     "r-swa-mgr17"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Suresh Kurup",
+    "role": "CPI(M), Kottayam, in the Lok Sabha",
+    "when": "23 February 1988",
+    "text": "Need of the hour is early elections.",
+    "s": [
+     "p-ls-1988-02-23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Aravindan Neelakandan",
+    "role": "Writer, on MGR in Swarajya",
+    "when": "17 January 2017",
+    "text": "His heart was very much a humane Indian heart.",
+    "s": [
+     "r-swa-mgr17"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI(M) accused the Congress. Did it not have a stake in the quarrel itself?",
+    "a": "It did. The papers of the Lok Sabha name members of the CPI and the CPI(M) in the group that held a session of its own on 28 January and voted against Janaki. A year later the CPI(M) won fifteen seats, far more than Janaki’s half of the old ruling party. Its call for early elections was right and useful to it at the same time.",
+    "s": [
+     "p-ls-1988-02-23",
+     "w-tn89"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right honours MGR. He ruled with a cult of the leader and left no successor. Is that worth praise?",
+    "a": "Neelakandan praises the heart and is careful with the rest: most of his best moves came from the heart “rather than his brain”. A person close to MGR said later that he had not wanted the party to outlive him. The result was a funeral with twenty-nine dead and an assembly in which the police struck members. Admirers of MGR have to live with that too.",
+    "s": [
+     "r-swa-mgr17",
+     "k-tnm-heroines16",
+     "k-quint-mgr16",
+     "p-ls-1988-02-23"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "N. V. N. Somu, DMK, 23 February 1988",
+   "t": "President’s rule “is always a Damocles sword hanging on the head of the State Government”.",
+   "s": [
+    "p-ls-1988-02-23"
+   ]
+  },
+  {
+   "who": "P. Kolandaivelu, AIADMK, 23 February 1988",
+   "t": "“I whole-heartedly support the President’s rule.”",
+   "s": [
+    "p-ls-1988-02-23"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What happened to Jayalalithaa in the assembly on 25 March 1989?",
+   "t": "In a brawl over the budget her sari was torn, she said, by a minister of the DMK. She left in tears and swore to come back only as chief minister. Reporters in the gallery told different versions. The DMK blamed her side for the first blow.",
+   "s": [
+    "k-tnm-march89"
+   ]
+  }
+ ],
+ "people": [
+  "m-g-ramachandran",
+  "jayalalithaa",
+  "m-karunanidhi",
+  "rajiv-gandhi",
+  "narendra-modi"
+ ]
+}

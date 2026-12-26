@@ -1,0 +1,485 @@
+{
+ "id": "sri-lanka-1987",
+ "chapter": 7,
+ "n": 10,
+ "when": "29 July 1987 to March 1990",
+ "start": "1987-07-29",
+ "place": "Colombo and Jaffna",
+ "touches": [
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Colombo",
+   "lon": 79.86,
+   "lat": 6.93
+  },
+  {
+   "n": "Jaffna",
+   "lon": 80.01,
+   "lat": 9.67
+  },
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  }
+ ],
+ "title": "Peacekeepers at war",
+ "oneLine": "India sends soldiers to Sri Lanka to protect a peace. Ten weeks later they fight against the Tamils whom they had come to help.",
+ "care": "This page tells of a war in which soldiers and many civilians were killed. It names no victim and blames no people.",
+ "story": [
+  {
+   "h": "The island across the water",
+   "d": "Until June 1987",
+   "p": [
+    {
+     "t": "In Sri Lanka the Tamils of the north fight for a state of their own, because the Sinhalese majority has pushed them aside. Many of the fighters were trained in camps in Tamil Nadu. In the summer of 1987 the army of Sri Lanka besieges the town of Jaffna. On 4 June Indian planes drop food over it. That is also a warning to Colombo.",
+     "s": [
+      "w-ipkf",
+      "k-out-ipkf22",
+      "n-csm-1987-10-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two signatures",
+   "d": "29 July 1987",
+   "p": [
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} flies to Colombo and signs a treaty with President Jayewardene. The Tamils shall have councils of their own in the north and east, their language shall count, and the fighters shall give up their weapons. India gives up its help for them and promises soldiers to keep the peace. The strongest group, the Tigers of Velupillai Prabhakaran, does not sign. At the farewell a Sri Lankan sailor strikes at Rajiv Gandhi with his rifle.",
+     "s": [
+      "w-indolanka",
+      "w-ipkf",
+      "n-csm-1987-10-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seventy-two hours",
+   "d": "October 1987",
+   "p": [
+    {
+     "t": "The secret services had promised that the Tigers would hand over their arms within three days. They do not. On 10 October the Indian army attacks them in Jaffna. Soldiers who jump from helicopters over the university fall into a trap, and 29 die there. On 22 October more than seventy people are killed in the hospital of the town, among them doctors and patients, as Indian soldiers storm it.",
+     "s": [
+      "k-out-ipkf22",
+      "n-csm-1987-10-16",
+      "w-ipkf"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two and a half years",
+   "d": "1988 to 1990",
+   "p": [
+    {
+     "t": "Out of a few thousand men become almost eighty thousand. The Tigers do not give up. Tamils accuse the Indians of killings and disappearances. In the south of the island young Sinhalese take up arms as well, embittered by the treaty and the foreign soldiers. The new President, Premadasa, wants them gone. {v-p-singh|V. P. Singh}, Prime Minister from December 1989, calls them home. The last units leave in March 1990.",
+     "s": [
+      "w-ipkf",
+      "w-indolanka",
+      "k-out-ipkf22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sriperumbudur",
+   "d": "21 May 1991",
+   "p": [
+    {
+     "t": "Of the Indian soldiers 1,165 did not come back alive. On 21 May 1991 a suicide bomber of the Tigers kills Rajiv Gandhi at a meeting near Madras. The war on the island goes on until 2009. The councils that the treaty promised still exist.",
+     "s": [
+      "w-ipkf",
+      "w-indolanka",
+      "w-slwar"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-csm-1987-10-16"
+   ],
+   "h": "Indian Army risks being mired in war it’s ill-equipped to fight",
+   "t": [
+    "Concern is growing in India over the country’s deepening involvement in neighboring Sri Lanka’s domestic conflict."
+   ],
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "4 June 1987",
+    "t": "Indian planes drop food over Jaffna.",
+    "s": [
+     "w-ipkf"
+    ]
+   },
+   {
+    "d": "29 July 1987",
+    "t": "The treaty is signed in Colombo.",
+    "s": [
+     "w-indolanka",
+     "w-ipkf"
+    ]
+   },
+   {
+    "d": "10 October 1987",
+    "t": "The Indian army attacks the Tigers.",
+    "s": [
+     "n-csm-1987-10-16"
+    ]
+   },
+   {
+    "d": "March 1990",
+    "t": "The last Indian soldiers leave the island.",
+    "s": [
+     "w-ipkf"
+    ]
+   },
+   {
+    "d": "21 May 1991",
+    "t": "The Tigers murder Rajiv Gandhi.",
+    "s": [
+     "w-ipkf"
+    ]
+   },
+   {
+    "d": "14 January 2026",
+    "t": "India honours the soldiers of this war officially.",
+    "s": [
+     "k-pion-mehta26",
+     "r-ada-rajnath26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Indian soldiers killed",
+    "v": "1,165",
+    "note": "As George Fernandes said as defence minister in 1999",
+    "s": [
+     "w-ipkf"
+    ]
+   },
+   {
+    "k": "Wounded",
+    "v": "3,009",
+    "s": [
+     "w-ipkf"
+    ]
+   },
+   {
+    "k": "Indian soldiers on the island",
+    "v": "Almost 80,000",
+    "note": "At the highest point",
+    "s": [
+     "w-ipkf"
+    ]
+   },
+   {
+    "k": "From the treaty to the war",
+    "v": "73 days",
+    "note": "29 July to 10 October 1987",
+    "s": [
+     "w-indolanka",
+     "n-csm-1987-10-16"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Right treaty, wrong war",
+  "right": "Brave soldiers, a doubtful order"
+ },
+ "speakers": {
+  "left": "Narayan Choubey of the CPI and Suresh Kurup of the CPI(M) in the Lok Sabha in August 1987, and Datta Samant in November.",
+  "right": "The columnist Girilal Jain, 1987, and Rajnath Singh, defence minister of the BJP, 2026. We have found no speech of the BJP from 1987 that could be read."
+ },
+ "agree": [
+  {
+   "t": "The soldiers did their duty in a war for which nobody had prepared them.",
+   "s": [
+    "r-ada-rajnath26",
+    "n-csm-1987-10-16"
+   ]
+  },
+  {
+   "t": "Sri Lanka’s Tamils had good reasons to ask for rights of their own.",
+   "s": [
+    "p-ls-1987-08-18",
+    "w-indolanka"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the treaty of July 1987 right?",
+   "left": {
+    "by": [
+     {
+      "n": "Narayan Choubey, CPI",
+      "w": "1987"
+     },
+     {
+      "n": "Suresh Kurup, CPI(M)",
+      "w": "1987"
+     }
+    ],
+    "t": "On the whole yes, said the Left. Suresh Kurup praised that the treaty “recognises the existence of the ethnic Tamil groups in Sri Lanka”. Narayan Choubey welcomed it, “but not with euphoria; nor do we denounce this Accord”. Both men looked beyond the island. They hoped that America would now get no base in the harbour of Trincomalee, and that the radio of the Voice of America would fall silent there. The CPI(M) called the treaty “necessary for defeating the aims of the imperialists”.",
+    "s": [
+     "p-ls-1987-08-18",
+     "k-wsws-cpim12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Girilal Jain",
+      "w": "1987"
+     }
+    ],
+    "t": "It was a burden that India took on without need, one heard on the Right. The columnist Girilal Jain, later a friend of the Hindu movement, wrote in October 1987: “India’s biggest foreign policy problem now is not Pakistan but Sri Lanka.” Almost forty years later Rajnath Singh leaves the question open: the decision of the government of that time “is open to debate”, he says, and adds: “I don’t want to get into it.” A clear word of the party from 1987 we have not found.",
+    "s": [
+     "n-csm-1987-10-16",
+     "r-ada-rajnath26"
+    ]
+   }
+  },
+  {
+   "q": "Should the army have fought the Tigers?",
+   "left": {
+    "by": [
+     {
+      "p": "datta-samant",
+      "w": "1987"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1987"
+     }
+    ],
+    "t": "No, said the Left when the shooting began. Indrajit Gupta asked India to stop firing first, on its own, so that one could talk. Datta Samant wanted a cease-fire at once and talks with the Tigers. “I really feel pity on the Government the way in which it is treating this problem”, he said. Would India want soldiers from Pakistan or China in Punjab “to make peace”? A minister answered with a question of his own: what would 48 hours of cease-fire bring?",
+    "s": [
+     "p-ls-1987-11-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rajnath Singh, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "Once they were there, they had to do what they were ordered to do, says the Right. “In Operation Pawan, Indian forces displayed remarkable courage and valor”, says Rajnath Singh. That was the name of the attack on Jaffna. For this side the fault did not lie with the men. It lay with a government that had believed its secret services: the Tigers would give up within three days. Whoever sends soldiers must know what he sends them into.",
+    "s": [
+     "r-ada-rajnath26",
+     "k-out-ipkf22"
+    ]
+   }
+  },
+  {
+   "q": "What does India owe those who were sent?",
+   "left": {
+    "by": [
+     {
+      "p": "datta-samant",
+      "w": "1987"
+     }
+    ],
+    "t": "It owes something to those who were shot at too, one hears from the Left. In November 1987 Datta Samant held up the dead civilians of each day to the government: “yesterday you killed 30 people”. The other members of the opposition spoke of full hospitals. On the soldiers and their families we have found little from this side. It had wanted to bring them home alive, and it could say that it had been right about that. But the men who came back heard it from nobody.",
+    "s": [
+     "p-ls-1987-11-11",
+     "w-ipkf"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rajnath Singh, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "Honour, says the Right, and it came late. For decades the men of this war had no place in the official days of remembrance. In January 2026 the defence minister named them on the day of the veterans. “I believe the sacrifices made by our IPKF soldiers who participated in Operation Pawan should be respected.” A general who had commanded there, Ashok Mehta, called it a “long-delayed correction”. On the dead of Jaffna the minister said nothing that was reported.",
+    "s": [
+     "r-ada-rajnath26",
+     "k-pion-mehta26"
+    ]
+   }
+  },
+  {
+   "q": "What did India learn?",
+   "left": {
+    "by": [
+     {
+      "n": "Narayan Choubey, CPI",
+      "w": "1987"
+     },
+     {
+      "n": "Suresh Kurup, CPI(M)",
+      "w": "1987"
+     }
+    ],
+    "t": "That only a settlement helps and not a victory, says the Left. In August 1987 Suresh Kurup had asked for “only a political solution within the framework of a united Sri Lanka”. Narayan Choubey had seen the weak point: how would it be carried out? The CPI(M) has stayed with this line. In 2012 its congress called for “a political settlement based on the provision of autonomy”, and for help by India through talks and money, not through an army.",
+    "s": [
+     "p-ls-1987-08-18",
+     "k-wsws-cpim12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Girilal Jain",
+      "w": "1987"
+     },
+     {
+      "n": "Rajnath Singh, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "That a great country must know its own interest before it moves, says the Right. Girilal Jain saw in 1987 that a small island could bind the forces that were needed against Pakistan. Bangladesh and Nepal looked on with worry, and Tamil Nadu protested. Rajnath Singh puts the second lesson into one sentence: whatever one thinks of the order, those who obeyed it must not pay for the quarrel. That is less than a judgment on 1987, but it is what this side has said so far.",
+    "s": [
+     "n-csm-1987-10-16",
+     "w-ipkf",
+     "r-ada-rajnath26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Narayan Choubey",
+    "role": "CPI, Midnapore, in the Lok Sabha",
+    "when": "18 August 1987",
+    "text": "[We welcome it] but not with euphoria; nor do we denounce this Accord.",
+    "s": [
+     "p-ls-1987-08-18"
+    ]
+   },
+   {
+    "p": "datta-samant",
+    "who": "Datta Samant",
+    "role": "Leader of the mill workers, in the Lok Sabha",
+    "when": "11 November 1987",
+    "text": "I really feel pity on the Government the way in which it is treating this problem.",
+    "s": [
+     "p-ls-1987-11-11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Girilal Jain",
+    "role": "Columnist and editor",
+    "when": "October 1987",
+    "text": "India’s biggest foreign policy problem now is not Pakistan but Sri Lanka.",
+    "s": [
+     "n-csm-1987-10-16"
+    ]
+   },
+   {
+    "who": "Rajnath Singh",
+    "role": "BJP, defence minister",
+    "when": "14 January 2026",
+    "text": "The decision taken by the then government to send Indian forces to Sri Lanka is open to debate.",
+    "s": [
+     "r-ada-rajnath26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left welcomed the treaty in August and condemned the war in October. Was the one to be had without the other?",
+    "a": "Perhaps not. The treaty obliged India to see to it that the fighters gave up their weapons. Whoever said yes to it had to know what would happen if they refused. C. Madhav Reddi of the Telugu Desam had warned in August of “certain disturbing clauses”, above all on how it should be carried out. The communists heard it. They hoped that the Tigers would bow to the wish of all others. When that failed, they had no second plan either.",
+    "s": [
+     "p-ls-1987-08-18",
+     "p-ls-1987-11-11"
+    ]
+   },
+   {
+    "q": "Indians had trained the Tigers in Tamil Nadu. Did the Left object to that before 1987?",
+    "a": "We have found no loud protest. The camps were in the newspapers, and the government in Madras let them be. The CPI(M) and the CPI spoke of a settlement and not of a separate state. But that armed men were drilled on Indian soil to fight in a neighbouring country should have been a scandal for a party of peace.",
+    "s": [
+     "n-csm-1987-10-16",
+     "k-out-ipkf22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP honours the soldiers and leaves the decision open. Is that an answer?",
+    "a": "It is a way around one. The defence minister does not want to blame the dead man who gave the order, nor to praise him. For the soldiers that may be enough. But one learns from a war only when one asks who was wrong. The party has said a great deal about the mistakes of the Congress in Kashmir and Punjab, and little about Sri Lanka. We have found no resolution of the BJP from 1987 to 1990 that could be read.",
+    "s": [
+     "r-ada-rajnath26",
+     "k-pion-mehta26"
+    ]
+   },
+   {
+    "q": "Did the Right say what should have been done for the Tamils?",
+    "a": "Not much that we could find. Girilal Jain thought about India’s place in the region, not about the people in Jaffna. Rajnath Singh spoke in 2026 of courage and of a debate that he would rather not have. The civilians killed in Jaffna do not occur in the words that were reported. In the Lok Sabha of 1987 it was the DMK, the Left and the regional parties that spoke of them. The Right could close this gap.",
+    "s": [
+     "n-csm-1987-10-16",
+     "r-ada-rajnath26",
+     "p-ls-1987-11-11"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "N. V. N. Somu of the DMK, Madras North, 18 August 1987",
+   "t": "“It is not an accord but an imposed agreement.”",
+   "s": [
+    "p-ls-1987-08-18"
+   ]
+  },
+  {
+   "who": "Velupillai Prabhakaran, head of the Tigers, as Jaipal Reddy quoted him, August 1987",
+   "t": "“Time is not very far off when the monstrous Sinhalese racism will devour this agreement.”",
+   "s": [
+    "p-ls-1987-08-11"
+   ]
+  },
+  {
+   "who": "M. S. Rajan, scholar in Delhi, October 1987",
+   "t": "“It is better to admit a mistake and cut one’s losses before it becomes too late.”",
+   "s": [
+    "n-csm-1987-10-16"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why did India go?",
+   "t": "Some say to protect the Tamils, others to keep other powers out of the island, others because the President of Sri Lanka had asked for it. The treaty contains something of each.",
+   "s": [
+    "k-out-ipkf22",
+    "w-indolanka"
+   ]
+  },
+  {
+   "q": "How many civilians were killed by Indian soldiers?",
+   "t": "Tamil groups speak of thousands. India never published a count of its own.",
+   "s": [
+    "w-ipkf"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "v-p-singh",
+  "indrajit-gupta",
+  "datta-samant",
+  "george-fernandes"
+ ]
+}

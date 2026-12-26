@@ -1,0 +1,497 @@
+{
+ "id": "election-1984",
+ "chapter": 7,
+ "n": 2,
+ "when": "24 to 28 December 1984",
+ "start": "1984-12-24",
+ "place": "India",
+ "touches": [
+  "andhra-pradesh",
+  "telangana",
+  "madhya-pradesh",
+  "gujarat",
+  "west-bengal",
+  "punjab",
+  "assam"
+ ],
+ "pins": [
+  {
+   "n": "Gwalior",
+   "lon": 78.18,
+   "lat": 26.22
+  },
+  {
+   "n": "Mehsana",
+   "lon": 72.37,
+   "lat": 23.6
+  },
+  {
+   "n": "Hanamkonda",
+   "lon": 79.56,
+   "lat": 18.01
+  },
+  {
+   "n": "Jadavpur, Calcutta",
+   "lon": 88.37,
+   "lat": 22.5
+  }
+ ],
+ "title": "Four hundred and four",
+ "oneLine": "Eight weeks after the murder of Indira Gandhi the country votes. Her son wins more seats than any party in India before or since.",
+ "story": [
+  {
+   "h": "A month in office",
+   "d": "31 October to 29 November 1984",
+   "p": [
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} was a pilot until four years ago. Now he is Prime Minister, forty years old, and calls an election for the end of December. Seven national parties and 31 parties of the states stand against him, and most of them against each other as well. Their whole campaign was made against {indira-gandhi|Indira Gandhi}. She is dead, and nobody wants to speak ill of her.",
+     "s": [
+      "w-rajiv",
+      "n-csm-1984-11-29"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Acid bulbs and taxi drivers",
+   "d": "December",
+   "p": [
+    {
+     "t": "An advertising firm from Bombay, Rediffusion, runs the campaign of the Congress. Its notices are larger and more frequent than those of the others. One notice asks whether the country’s border will move to the reader’s doorstep. Another asks why one should feel uneasy in a taxi whose driver comes from another state. In Delhi many drivers are Sikhs, and thousands of Sikhs have been killed only weeks ago.",
+     "s": [
+      "k-lse-ads84",
+      "w-riots84"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "24 to 31 December",
+   "p": [
+    {
+     "t": "On three days almost 64 of 100 voters go to the polls. In Punjab and Assam there is no vote until the next year. The Congress wins 404 of 514 seats with 49 percent of the votes. The largest party against it is the Telugu Desam of the film star {n-t-rama-rao|N. T. Rama Rao}, with 30 seats in one state. On 31 December Rajiv Gandhi takes the oath.",
+     "s": [
+      "w-ge84",
+      "w-rajiv",
+      "r-org-twoseats19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two men in the last row",
+   "d": "January 1985",
+   "p": [
+    {
+     "t": "The BJP has every thirteenth vote and only two seats: A. K. Patel from Mehsana in Gujarat and C. Janga Reddy from Hanamkonda in Andhra Pradesh. {atal-bihari-vajpayee|Vajpayee} loses in Gwalior against {madhavrao-scindia|Madhavrao Scindia}. The CPI(M) keeps 22 seats. In Jadavpur its lawyer {somnath-chatterjee|Somnath Chatterjee} loses to a young woman of the Congress whom hardly anyone knows, {mamata-banerjee|Mamata Banerjee}.",
+     "s": [
+      "w-ge84",
+      "k-ie-400paar24",
+      "w-abvhist",
+      "k-logical-mamata"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "After it",
+   "d": "1985 to 1989",
+   "p": [
+    {
+     "t": "With ten seats from the late elections in Punjab and Assam the Congress has 414 of 541. In the BJP a committee under K. L. Sharma asks what went wrong and advises the party to go its own way again, closer to the RSS. In 1986 {l-k-advani|L. K. Advani} takes over from Vajpayee. Five years later the party has more than eighty seats, and Rajiv Gandhi has lost his majority.",
+     "s": [
+      "w-ge84",
+      "k-sem-manini04",
+      "w-rajiv"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-spec-1985-01-26"
+   ],
+   "h": "Death of the Opposition",
+   "t": [
+    "The Jat leader was sitting alone on the lawn behind his whitewashed colonial bungalow on Tughlak Road, his head in his hands."
+   ],
+   "note": {
+    "t": "The Jat leader is Charan Singh, Prime Minister for some months in 1979. His party, the Lok Dal, had won three seats.",
+    "s": [
+     "n-spec-1985-01-26",
+     "w-ge84"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "31 October 1984",
+    "t": "Rajiv Gandhi becomes Prime Minister.",
+    "s": [
+     "w-rajiv"
+    ]
+   },
+   {
+    "d": "24, 27 and 28 December 1984",
+    "t": "The country votes.",
+    "s": [
+     "w-ge84"
+    ]
+   },
+   {
+    "d": "31 December 1984",
+    "t": "Rajiv Gandhi takes the oath once more.",
+    "s": [
+     "w-rajiv"
+    ]
+   },
+   {
+    "d": "September 1985",
+    "t": "Punjab votes.",
+    "s": [
+     "w-ge84"
+    ]
+   },
+   {
+    "d": "December 1985",
+    "t": "Assam votes.",
+    "s": [
+     "w-ge84"
+    ]
+   },
+   {
+    "d": "1986",
+    "t": "L. K. Advani becomes head of the BJP.",
+    "s": [
+     "k-sem-manini04"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the Congress",
+    "v": "404 of 514",
+    "note": "With Punjab and Assam 414 of 541",
+    "s": [
+     "w-ge84"
+    ]
+   },
+   {
+    "k": "Its share of the votes",
+    "v": "49.1%",
+    "s": [
+     "w-ge84"
+    ]
+   },
+   {
+    "k": "Seats of the BJP",
+    "v": "2",
+    "note": "With 7.74 percent of the votes",
+    "s": [
+     "w-ge84"
+    ]
+   },
+   {
+    "k": "Seats of the CPI(M)",
+    "v": "22",
+    "note": "With 5.87 percent of the votes",
+    "s": [
+     "w-ge84"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Fear was on the ballot",
+  "right": "A vote of mourning"
+ },
+ "speakers": {
+  "left": "Dipankar Bhattacharya of the CPI(ML) Liberation, 2019. We have found no speech of the CPI(M) from the weeks after the vote that could be read.",
+  "right": "L. K. Advani, 2018, and the paper Organiser, 2019. Nanaji Deshmukh of the RSS wrote in November 1984."
+ },
+ "agree": [
+  {
+   "t": "Without the murder of Indira Gandhi the result would have been another one.",
+   "s": [
+    "r-advani-tribute18",
+    "r-org-twoseats19",
+    "n-csm-1984-11-29"
+   ]
+  },
+  {
+   "t": "The election showed how badly a divided opposition fares when one party has half of the votes.",
+   "s": [
+    "n-csm-1984-11-29",
+    "n-spec-1985-01-26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did he win so many seats?",
+   "left": {
+    "by": [
+     {
+      "n": "Dipankar Bhattacharya, CPI(ML)",
+      "w": "2019"
+     }
+    ],
+    "t": "Out of fear, says the Left, and the fear was made. The Congress, writes Dipankar Bhattacharya, “drummed up a veritable mass communal hysteria against Khalistani terrorism”. Its notices in the newspapers spoke of acid bulbs, iron rods and daggers. For this side the election cannot be parted from the killing of Sikhs in the weeks before it. He does not take 1984 for “simply an aberration”. The majority was asked to vote as a majority, and it did.",
+    "s": [
+     "l-dipankar-consist",
+     "k-lse-ads84"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2018"
+     },
+     {
+      "n": "Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "Out of mourning, says the Right. It was, writes Advani, “a ‘Shok Sabha’ poll, where the sympathies were bound to be with the bereaved”. Shok Sabha is a meeting to mourn the dead, and it sounds like Lok Sabha. Against a son at his mother’s ashes no programme could help. Organiser speaks of the wave of sympathy too and remembers an air of “hate and intimidation”. For this side the number 404 says little about what India wanted for the next five years.",
+    "s": [
+     "r-advani-tribute18",
+     "r-org-twoseats19"
+    ]
+   }
+  },
+  {
+   "q": "What part did the RSS play?",
+   "left": {
+    "by": [
+     {
+      "n": "Dipankar Bhattacharya, CPI(ML)",
+      "w": "2019"
+     }
+    ],
+    "t": "It changed sides, says the Left. In that election the RSS “threw its full weight behind the Congress”, writes Bhattacharya. As evidence this side likes to show a paper that {nanaji-deshmukh|Nanaji Deshmukh} wrote in November 1984. There he gave Rajiv Gandhi his blessing. The Left draws a lesson from it: whoever plays with the feelings of the majority finds the RSS at his side, whatever the party is called. Later the RSS needed the Congress no more.",
+    "s": [
+     "l-dipankar-consist",
+     "l-shamsul-cv20"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "nanaji-deshmukh",
+      "w": "1984"
+     }
+    ],
+    "t": "It thought of the country first, one may say for the Right. Deshmukh, who had left party politics, wrote that Indira Gandhi had won a place “as a great martyr”, and asked for support for her son. A later article tells of secret meetings between the RSS and men of Rajiv Gandhi. It names no document. We have found no order of the RSS to vote for the Congress. The committee of the BJP, for its part, found that the party had drifted too far from the RSS.",
+    "s": [
+     "k-asianet-rss84",
+     "l-shamsul-cv20",
+     "k-sem-manini04"
+    ]
+   }
+  },
+  {
+   "q": "What did it do to the parties?",
+   "left": {
+    "by": [
+     {
+      "n": "Dipankar Bhattacharya, CPI(ML)",
+      "w": "2019"
+     }
+    ],
+    "t": "It weakened the Congress in the end, says the Left. Whoever wins with the feelings of one community has to go on feeding them. For Bhattacharya the party “competed and colluded, compromised and meekly caved in at crucial junctures” before the RSS and the BJP. So its greatest victory already held the later defeats. The CPI(M) itself came back with 22 seats, as the third largest party. In Bengal the Left governed on until 2011.",
+    "s": [
+     "l-dipankar-consist",
+     "w-ge84",
+     "w-wb77"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2018"
+     }
+    ],
+    "t": "It woke the BJP up, says the Right. “The BJP’s debut performance in the 1984 Lok Sabha elections was dismal”, writes Advani. “Even Atalji was defeated in Gwalior.” Under Vajpayee the party had held up “Gandhian socialism” as its ideal. A committee asked the members, and the answer was that it needed a face of its own again. Out of the two men in the last row came 303 seats in 2019, and this side tells the tale with pride.",
+    "s": [
+     "r-advani-tribute18",
+     "k-sem-manini04",
+     "r-org-twoseats19"
+    ]
+   }
+  },
+  {
+   "q": "Was it a mandate, and for what?",
+   "left": {
+    "by": [
+     {
+      "n": "Dipankar Bhattacharya, CPI(ML)",
+      "w": "2019"
+     }
+    ],
+    "t": "For unity against an enemy at home, says the Left, and for nothing else. Rajiv Gandhi said it himself in the Lok Sabha on 22 January 1985: “We had one issue in front of us”, the unity and integrity of India. Of a new course for the economy the manifesto of the Congress had said nothing. When the reforms came a few months later, nobody could say that the voters had asked for them. The majority was as large as the question had been narrow.",
+    "s": [
+     "p-pm-rajiv",
+     "w-rajiv",
+     "l-dipankar-consist"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2018"
+     },
+     {
+      "n": "Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "For a family in grief, says the Right, and the family took it for a right to rule. “This election has elected the Congress to be the conscience keepers of the nation”, said Rajiv Gandhi in January 1985. But sympathy, this side says, is no programme. Advani calls the whole vote a gathering of mourners. A gathering of mourners ends. Five years later the Congress had 197 seats, fewer than half, and the BJP was on its way up.",
+    "s": [
+     "p-pm-rajiv",
+     "r-advani-tribute18",
+     "r-org-twoseats19"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Dipankar Bhattacharya",
+    "role": "General secretary of the CPI(ML) Liberation, on the RSS in 1984",
+    "when": "March 2019",
+    "text": "[It] threw its full weight behind the Congress.",
+    "s": [
+     "l-dipankar-consist"
+    ]
+   },
+   {
+    "who": "Dipankar Bhattacharya",
+    "role": "On the Congress and the RSS",
+    "when": "March 2019",
+    "text": "[It] competed and colluded, compromised and meekly caved in at crucial junctures.",
+    "s": [
+     "l-dipankar-consist"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Later head of the BJP",
+    "when": "August 2018",
+    "text": "The BJP’s debut performance in the 1984 Lok Sabha elections was dismal — we won only two seats.",
+    "s": [
+     "r-advani-tribute18"
+    ]
+   },
+   {
+    "p": "nanaji-deshmukh",
+    "who": "Nanaji Deshmukh",
+    "role": "RSS, on Indira Gandhi",
+    "when": "November 1984",
+    "text": "[She] ultimately did secure a permanent place … as a great martyr.",
+    "s": [
+     "k-asianet-rss84"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In Bengal the Left lost many seats too. Was that also hysteria?",
+    "a": "Not only. In Jadavpur, a safe place of the CPI(M), one of its best known speakers lost to a beginner. The CPI(M) had governed Bengal for seven years by then, so voters could judge its work as well. We have found no paper of the party that asks what it had done wrong. In the state election of 1987 it won again. But Mamata Banerjee stayed in politics, and in 2011 it was she who ended the rule of the Left in Calcutta.",
+    "s": [
+     "k-logical-mamata",
+     "w-ge84",
+     "w-wb87",
+     "w-mamata"
+    ]
+   },
+   {
+    "q": "The Left calls the campaign communal. Did it say so loudly at the time?",
+    "a": "We could not find it. The words quoted here come from 2019. That does not mean that the communists kept silent, only that we cannot show what they said. A small group, the paper Mass Line, had written in November 1984 that the Congress had planned the killing. Whoever judges the campaign with words of 2019 should say that it is a judgment in hindsight.",
+    "s": [
+     "l-dipankar-consist",
+     "l-massline84"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the RSS helped the Congress in 1984, what does that say about the Hindu vote of the BJP?",
+    "a": "That it was not yet the vote of the BJP. If the reports are true, even the RSS found a strong and united India rather with Rajiv Gandhi than with Vajpayee, who spoke of Gandhian socialism. The committee of the BJP drew the conclusion: the party must become recognisable again and move closer to the RSS. So the defeat explains the course that Advani took from 1986 on better than any speech. It also shows that these voters had to be won first.",
+    "s": [
+     "k-sem-manini04",
+     "k-asianet-rss84"
+    ]
+   },
+   {
+    "q": "The BJP had 7.7 percent of the votes and two seats. Did it complain about the way of voting?",
+    "a": "We have found no such complaint here. The way of voting hit it hard: a larger share than that of the CPI(M), and a tenth of its seats. The Left has long asked for seats by share of votes, and Suresh Kurup of the CPI(M) said so in January 1985. The rule has remained the same. In 2014 it worked the other way: the BJP won more than half of the seats with 31 percent of the votes.",
+    "s": [
+     "w-ge84",
+     "k-lhi-defect",
+     "w-ge14"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajiv Gandhi, December 1984, as a reporter of The Spectator heard it",
+   "t": "“After this election, there will not be any Opposition.”",
+   "s": [
+    "n-spec-1985-01-26"
+   ]
+  },
+  {
+   "who": "Rajiv Gandhi in the Lok Sabha, 22 January 1985, on the parties that spoke of foul play",
+   "t": "“It is customary after elections to make such charges, because they make a very good excuse.”",
+   "s": [
+    "p-pm-rajiv"
+   ]
+  },
+  {
+   "who": "One of the notices of the Congress in the newspapers, December 1984",
+   "t": "“Will your groceries list, in the future, include acid bulbs, iron rods, daggers?”",
+   "s": [
+    "k-lse-ads84"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the RSS work for the Congress?",
+   "t": "A paper by Nanaji Deshmukh and several later reports say so, and the Left takes it as proved. An order of the RSS has never been found.",
+   "s": [
+    "k-asianet-rss84",
+    "l-dipankar-consist",
+    "l-shamsul-cv20"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "l-k-advani",
+  "atal-bihari-vajpayee",
+  "nanaji-deshmukh",
+  "madhavrao-scindia",
+  "somnath-chatterjee",
+  "mamata-banerjee",
+  "charan-singh",
+  "n-t-rama-rao"
+ ]
+}

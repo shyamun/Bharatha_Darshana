@@ -1,0 +1,460 @@
+{
+ "id": "anti-defection-1985",
+ "chapter": 7,
+ "n": 3,
+ "when": "30 January 1985",
+ "start": "1985-01-30",
+ "place": "New Delhi",
+ "touches": [
+  "haryana",
+  "nagaland",
+  "jammu-and-kashmir",
+  "andhra-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Who changes sides loses his seat",
+ "oneLine": "With four hundred members behind him Rajiv Gandhi passes a law that binds every member of Parliament to his party.",
+ "story": [
+  {
+   "h": "Ram has come, Ram has gone",
+   "d": "1967 to 1984",
+   "p": [
+    {
+     "t": "In 1967 a member of the assembly of Haryana changes his party three times in two weeks. The country laughs, and a saying is born: Ram has come, Ram has gone. But governments fall because of it. After the elections of that year hundreds of members of the state assemblies change sides, many of them in the hope of a post as minister.",
+     "s": [
+      "w-antidef",
+      "w-ayaram",
+      "k-lhi-defect"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two attempts",
+   "d": "1973 and 1978",
+   "p": [
+    {
+     "t": "Two governments, that of the Congress and that of the Janata Party, bring in a law against it. Neither is passed. In 1984 the chosen governments of Kashmir and Andhra Pradesh are brought down with the help of members who had changed sides, and it is the Congress that gains by it.",
+     "s": [
+      "k-prs-limits22",
+      "k-lhi-defect"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One evening",
+   "d": "30 January 1985",
+   "p": [
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} makes it the first law of his government. Who leaves his party, or votes against its order, loses his seat. If a third of a party goes together, it counts as a split and is allowed. The Speaker decides. One clause goes too far for many: a member whom his party throws out would have lost his seat as well. The government takes it out. The Lok Sabha debates for one day and passes the bill without a vote against it. The upper house follows the next day.",
+     "s": [
+      "w-antidef",
+      "p-ls-1985-01-30",
+      "p-pm-rajiv"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judge in the chair",
+   "d": "1992",
+   "p": [
+    {
+     "t": "The law says that no court may look into what the Speaker decides. A case from Nagaland reaches the Supreme Court. In 1992 it upholds the law but strikes out this sentence: the Speaker acts like a judge here, and his decision can be examined.",
+     "s": [
+      "w-antidef",
+      "k-kihoto92"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The third that was too much",
+   "d": "2003 to today",
+   "p": [
+    {
+     "t": "Now members change sides in groups. In 2003, under the government of {atal-bihari-vajpayee|Atal Bihari Vajpayee}, Parliament takes out the rule about the third. Since then only two thirds may join another party together. The number of ministers is limited too, to fifteen of a hundred members. The changing of sides has not stopped.",
+     "s": [
+      "w-antidef",
+      "r-org-defect20",
+      "r-week-naidu24"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1967",
+    "t": "Gaya Lal of Haryana changes his party three times in two weeks.",
+    "s": [
+     "w-antidef",
+     "w-ayaram"
+    ]
+   },
+   {
+    "d": "24 January 1985",
+    "t": "The bill comes into the Lok Sabha.",
+    "s": [
+     "w-antidef"
+    ]
+   },
+   {
+    "d": "30 January 1985",
+    "t": "The Lok Sabha passes it.",
+    "s": [
+     "w-antidef",
+     "p-ls-1985-01-30"
+    ]
+   },
+   {
+    "d": "31 January 1985",
+    "t": "The upper house passes it.",
+    "s": [
+     "w-antidef"
+    ]
+   },
+   {
+    "d": "1992",
+    "t": "The Supreme Court allows appeals against the Speaker.",
+    "s": [
+     "w-antidef"
+    ]
+   },
+   {
+    "d": "December 2003",
+    "t": "Parliament ends the exception for a third of a party.",
+    "s": [
+     "w-antidef"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Time from bringing in to passing",
+    "v": "7 days",
+    "note": "In both houses, 24 to 31 January 1985",
+    "s": [
+     "w-antidef"
+    ]
+   },
+   {
+    "k": "Share of a party that could split off",
+    "v": "One third",
+    "note": "Until 2003. Since then only two thirds may join another party",
+    "s": [
+     "w-antidef"
+    ]
+   },
+   {
+    "k": "Members who changed sides in the year after the elections of 1967",
+    "v": "542",
+    "note": "In the assemblies of the states, as Live History India counts",
+    "s": [
+     "k-lhi-defect"
+    ]
+   },
+   {
+    "k": "Ministers allowed since 2003",
+    "v": "15 of 100",
+    "note": "Measured by the members of the house",
+    "s": [
+     "w-antidef"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A first step, a small one",
+  "right": "A right idea with a hole"
+ },
+ "speakers": {
+  "left": "Amal Datta, Suresh Kurup and Narayan Choubey, communist members of the Lok Sabha, and the socialist Madhu Dandavate, all in January 1985.",
+  "right": "M. Venkaiah Naidu, former president of the BJP, 2024, and the paper Organiser, 2020. We could not find what the two members of the BJP said in the debate of 1985."
+ },
+ "agree": [
+  {
+   "t": "Someone elected for one party should not sell his seat to another.",
+   "s": [
+    "p-ls-1985-01-30",
+    "r-week-naidu24"
+   ]
+  },
+  {
+   "t": "The Speaker is a man of a party, and it was a mistake to let him alone decide.",
+   "s": [
+    "k-lhi-defect",
+    "r-org-defect20"
+   ]
+  },
+  {
+   "t": "The law did not end the changing of sides. It made the groups larger.",
+   "s": [
+    "p-ls-1985-01-30",
+    "r-week-naidu24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the law needed?",
+   "left": {
+    "by": [
+     {
+      "n": "Amal Datta, CPI(M)",
+      "w": "1985"
+     },
+     {
+      "n": "Narayan Choubey, CPI",
+      "w": "1985"
+     }
+    ],
+    "t": "Yes, said the communists. “We support this Bill”, declared Narayan Choubey from Midnapore. For Amal Datta of the CPI(M) it was welcome “as a first step towards cleaning up political life in this country”. But only as a first one. “It possibly does not go and possibly cannot go far enough”, he said. A law can take the seat away from a man who is bought. It does not touch the one who buys, and it does not touch the money.",
+    "s": [
+     "p-ls-1985-01-30"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "2024"
+     }
+    ],
+    "t": "Yes, says the Right. “When Rajiv Gandhi brought the legislation, people welcomed it”, remembers Venkaiah Naidu, who was later president of the BJP and Vice-President of India. After 1967 governments in many states had fallen because members ran from one side to the other. His principle is simple: “If you are elected on the ticket of a particular party, if you want to change your party, you must resign.” Then the voters can decide again.",
+    "s": [
+     "r-week-naidu24"
+    ]
+   }
+  },
+  {
+   "q": "What is wrong with it?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1985"
+     },
+     {
+      "n": "Suresh Kurup, CPI(M)",
+      "w": "1985"
+     }
+    ],
+    "t": "It makes the leaders of the parties too strong, said the Left. Madhu Dandavate warned that it “must not be a handle in the hands of the party caucus expelling party members”. The government gave way on that point. Suresh Kurup of the CPI(M) looked deeper. If parties are not run in a democratic way, he said, “powers will be concentrated in one hand”. He wanted seats by share of votes, so that parties and not single men are chosen.",
+    "s": [
+     "p-ls-1985-01-30",
+     "k-lhi-defect",
+     "p-pm-rajiv"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "2024"
+     },
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "It leaves a gate open, says the Right. “Now, instead of retail defection, we have wholesale defection”, says Naidu: one buys not one member but a whole group. Organiser finds the second fault in the chair. It quotes a former chief minister of Meghalaya, who said that the law gave the Speaker “unbridled powers”. Naidu wants the Speaker to have to decide within three or four months, and does not want him to sit on a case for years.",
+    "s": [
+     "r-week-naidu24",
+     "r-org-defect20"
+    ]
+   }
+  },
+  {
+   "q": "What becomes of the conscience of a member?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1985"
+     },
+     {
+      "n": "Suresh Kurup, CPI(M)",
+      "w": "1985"
+     }
+    ],
+    "t": "It is safe only where parties are run from below, said the Left. That was the point of Suresh Kurup: a rule that binds the member to his party is as good or as bad as the party itself. Madhu Dandavate thought above all of those who quarrel with their leaders. A leadership must not be able to throw out a critic and take his seat as well. He called the bill “only the beginning of the exercise” and expected more changes to follow.",
+    "s": [
+     "p-ls-1985-01-30",
+     "k-lhi-defect"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "2024"
+     }
+    ],
+    "t": "It should be free in most questions, says the Right today. Naidu holds that a member who joins a party is “bound by its rules”. But the order to vote in one way, the whip, “should be to the extent possible confined to bills that have a bearing on the stability of the government”. On everything else a member could then vote as he thinks right. In law nothing of this has changed so far, though the BJP has governed in Delhi since 2014.",
+    "s": [
+     "r-week-naidu24"
+    ]
+   }
+  },
+  {
+   "q": "Whom did it help?",
+   "left": {
+    "by": [
+     {
+      "n": "Amal Datta, CPI(M)",
+      "w": "1985"
+     }
+    ],
+    "t": "At first the party that had made it, one may say with the critics of 1985. The Congress had 404 members and nothing to fear from its opponents, but perhaps something from its own ranks. Rajiv Gandhi denied it in the debate: “the defections are invariably to the Congress Party, and not from the Congress Party.” K. P. Unnikrishnan, who sat in the opposition, named the places: Sikkim, Pondicherry, Kashmir and Andhra Pradesh. Communists had protested in Parliament against the last two only months before.",
+    "s": [
+     "p-ls-1985-01-30",
+     "p-pm-rajiv",
+     "k-lhi-defect",
+     "p-ls-1984-08-21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "In the small states nobody, says the Right. Organiser tells of a Speaker in Nagaland who threw ten members of the Congress out of the house, and of another who shut out fifteen of sixty. “The political defection is a menace”, it writes, and the law has not ended it. In June 2020 in Manipur the Speaker shut out members of the Congress before a vote, and the candidate of the BJP won. The paper gives the numbers and does not hide who gained.",
+    "s": [
+     "r-org-defect20"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Amal Datta",
+    "role": "CPI(M), Diamond Harbour, in the Lok Sabha",
+    "when": "30 January 1985",
+    "text": "This Bill is welcome as a first step towards cleaning up political life in this country.",
+    "s": [
+     "p-ls-1985-01-30"
+    ]
+   },
+   {
+    "p": "madhu-dandavate",
+    "who": "Madhu Dandavate",
+    "role": "Socialist, Janata Party, in the Lok Sabha",
+    "when": "30 January 1985",
+    "text": "The Bill must not be a handle in the hands of the party caucus expelling party members.",
+    "s": [
+     "p-ls-1985-01-30"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "M. Venkaiah Naidu",
+    "role": "Former president of the BJP and Vice-President of India",
+    "when": "28 September 2024",
+    "text": "Now, instead of retail defection, we have wholesale defection.",
+    "s": [
+     "r-week-naidu24"
+    ]
+   },
+   {
+    "who": "M. Venkaiah Naidu",
+    "role": "On the order to vote",
+    "when": "28 September 2024",
+    "text": "The whip should be to the extent possible confined to bills that have a bearing on the stability of the government.",
+    "s": [
+     "r-week-naidu24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Narayan Choubey wanted seats to be lost. In 1964 his own party had been left by 32 members of its council. Would the law have forbidden the birth of the CPI(M)?",
+    "a": "It would have allowed it, and that is the odd point. In 1964 the communists parted over a question of principle, and the group was large. The law of 1985 let a third go and punished the single one. So it protected those who are many and not those who are right. S. M. Bhattam, the member for Visakhapatnam, said it in the debate: the makers of the bill “protect the splitters”. The Left voted for it all the same.",
+    "s": [
+     "p-ls-1985-01-30",
+     "w-cpim"
+    ]
+   },
+   {
+    "q": "Suresh Kurup warned of power in one hand. Why did the CPI(M) vote for the bill all the same?",
+    "a": "Hardly anybody dared to vote no. In that January the Congress had more than four hundred members. Rajiv Gandhi raised the price of a no even higher: “anybody who does not want this Bill has to have his own integrity examined”. The opposition had won the change on expulsion and put its doubts on record. Not a single vote was cast against the bill in either house.",
+    "s": [
+     "p-pm-rajiv",
+     "p-ls-1985-01-30",
+     "w-antidef"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP is accused of having brought down governments with members who changed sides, in Karnataka, Madhya Pradesh and Maharashtra. How does that fit?",
+    "a": "Badly, as far as the principle goes. In these states members gave up their seats, or went as a group, and the BJP came to power. Naidu speaks of the Shiv Sena in Maharashtra, where “the majority of the legislators broke away and claimed they are the original Shiv Sena”. He calls for a stricter law and names no guilty party. In these three states the law of Rajiv Gandhi was in force, with the stricter rule of Vajpayee added to it, and it did not save the governments.",
+    "s": [
+     "r-week-naidu24",
+     "k-lhi-defect"
+    ]
+   },
+   {
+    "q": "Vajpayee’s government closed the gate for a third. Why did it leave the gate for two thirds open?",
+    "a": "The law of 2003 brought two gains: a third could no longer split off, and governments could no longer reward everybody with a post as minister. No small group could go over any more for the sake of an office. But a large group, and in a small assembly that is quickly found, still passes through the wider gate. In 2002 a commission on the Constitution had advised that whoever changes sides should resign and stand again. The government did not take this over in full.",
+    "s": [
+     "w-antidef",
+     "p-ls-defect03"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajiv Gandhi in the Lok Sabha, 30 January 1985",
+   "t": "“This Bill is the first step towards cleaning our public life.”",
+   "s": [
+    "p-pm-rajiv"
+   ]
+  },
+  {
+   "who": "G. G. Swell, member for Shillong, 30 January 1985",
+   "t": "The bill “has not come a day too soon”.",
+   "s": [
+    "p-ls-1985-01-30"
+   ]
+  },
+  {
+   "who": "S. Jaipal Reddy, Janata Party, 30 January 1985",
+   "t": "“In the ultimate analysis, the Speaker is at the command of the ruling clique of the party.”",
+   "s": [
+    "k-lhi-defect"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Does the law protect the voters or the leaders?",
+   "t": "It keeps a member with the party for which he was chosen. It also forces him to vote as his leader says, even in questions on which no government depends. In 1992 the Supreme Court let the law stand all the same.",
+   "s": [
+    "k-kihoto92",
+    "k-prs-limits22"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "madhu-dandavate",
+  "atal-bihari-vajpayee",
+  "arun-jaitley"
+ ]
+}

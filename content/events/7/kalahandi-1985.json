@@ -1,0 +1,330 @@
+{
+ "id": "kalahandi-1985",
+ "chapter": 7,
+ "n": 2,
+ "state": "odisha",
+ "when": "March to July 1985",
+ "start": "1985-03-15",
+ "place": "Kalahandi district",
+ "touches": [
+  "odisha"
+ ],
+ "pins": [
+  {
+   "n": "Amlapali",
+   "lon": 82.55,
+   "lat": 20.65
+  },
+  {
+   "n": "Bhawanipatna",
+   "lon": 83.17,
+   "lat": 19.91
+  }
+ ],
+ "title": "Forty rupees and a sari",
+ "oneLine": "A starving woman sells her sister-in-law. A prime minister comes to her hut and says a sentence that India quotes to this day.",
+ "care": "This page tells of hunger and of the sale of a girl.",
+ "story": [
+  {
+   "h": "The sale",
+   "d": "1984 to March 1985",
+   "p": [
+    {
+     "t": "The rain has failed in the west of Orissa. In the village of Amlapali in Kalahandi Phanas Punji has nothing left to give her family. Her husband has gone away. She gives her husband’s sister, fourteen years old, to a man for forty rupees and a new sari. In March 1985 the newspapers hear of it. All India is horrified.",
+     "s": [
+      "k-dte-phanas22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A guest in the hut",
+   "d": "27 July 1985",
+   "p": [
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} and {sonia-gandhi|Sonia Gandhi} drive to Amlapali. He asks her why she did not sell her baby daughter. “Who would have bought a baby?” she answers. After the journey he says that not even fifteen paise of a rupee sent from Delhi reach the people.",
+     "s": [
+      "k-dte-phanas22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A letter to the judges",
+   "d": "1985 to 1989",
+   "p": [
+    {
+     "t": "In the same year the socialist Kishen Pattnayak writes a letter to the Supreme Court. People in Kalahandi must sell their work and their rice for next to nothing, and some even their children. The judges treat the letter like a suit. In January 1989 they decide: citizens’ groups get seats in the committees that watch over relief. The district judge had found hardly any death from hunger. The court does not rely on that.",
+     "s": [
+      "p-sc-pattnayak89"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The same three acres",
+   "d": "1985 to 2022",
+   "p": [
+    {
+     "t": "Phanas Punji gets work later as a cook for the children of a nursery, for 3,500 rupees a month. When a reporter visits her in 2022, she is seventy and in debt. “I am where I was when he met me”, she says. Cheap rice from the state keeps hunger away. Every year eighty thousand people and more leave the district to look for work.",
+     "s": [
+      "k-dte-phanas22"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "March 1985",
+    "t": "The newspapers report on the sale.",
+    "s": [
+     "k-dte-phanas22"
+    ]
+   },
+   {
+    "d": "27 July 1985",
+    "t": "Rajiv Gandhi visits Amlapali.",
+    "s": [
+     "k-dte-phanas22"
+    ]
+   },
+   {
+    "d": "16 January 1987",
+    "t": "The Supreme Court asks the district judge for a report.",
+    "s": [
+     "p-sc-pattnayak89"
+    ]
+   },
+   {
+    "d": "9 January 1989",
+    "t": "The Supreme Court decides on Kalahandi.",
+    "s": [
+     "p-sc-pattnayak89"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Price of the girl",
+    "v": "40 rupees",
+    "note": "And a new sari",
+    "s": [
+     "k-dte-phanas22"
+    ]
+   },
+   {
+    "k": "What arrives of one rupee",
+    "v": "Less than 15 paise",
+    "note": "As Rajiv Gandhi said after his journey",
+    "s": [
+     "k-dte-phanas22"
+    ]
+   },
+   {
+    "k": "Water tanks and canals lost, 1946 to 1970",
+    "v": "4 of 5",
+    "note": "Of the old works that watered the fields of Kalahandi",
+    "s": [
+     "k-dte-phanas22"
+    ]
+   },
+   {
+    "k": "Phanas Punji’s wage as a cook, 2022",
+    "v": "3,500 rupees a month",
+    "note": "For one person that is close to the poverty line",
+    "s": [
+     "k-dte-phanas22"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Hunger beside full barns",
+  "right": "Four visits and an empty pot"
+ },
+ "speakers": {
+  "left": "Kishen Pattnayak, a socialist from Orissa, in his letter to the Supreme Court, 1985, and Archana Prasad in People’s Democracy, 2001.",
+  "right": "Jaideep Mazumdar in the magazine Swarajya, 2024. From 1985 we have found no words of the BJP on Kalahandi."
+ },
+ "agree": [
+  {
+   "t": "The state failed the people of Kalahandi over decades.",
+   "s": [
+    "k-dte-phanas22",
+    "k-currie",
+    "r-swa-kalahandi24",
+    "l-pd-hunger01"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why do people starve in a district that sells rice?",
+   "left": {
+    "by": [
+     {
+      "n": "Kishen Pattnayak",
+      "w": "1985"
+     },
+     {
+      "n": "Archana Prasad",
+      "w": "2001"
+     }
+    ],
+    "t": "Because they have no money, says the Left, and not because there is no food. Kalahandi grows more rice than it eats, wrote Archana Prasad. Whoever owns no land has to sell in need and buy dear. Pattnayak named it before the judges: rice at prices of need, labour at wages of hunger. The poor could not even pay for the cheap rice of the state. The cure was land and paid work.",
+    "s": [
+     "l-pd-hunger01",
+     "p-sc-pattnayak89"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaideep Mazumdar",
+      "w": "2024"
+     }
+    ],
+    "t": "Because nobody who came there meant it seriously, says Swarajya. The magazine lists the visits: Indira Gandhi, Rajiv Gandhi with his wife, later Sonia Gandhi alone, then Rahul Gandhi, who wanted to be the “soldier in Delhi” of the Adivasis. A villager told the reporter: they “come, give lofty speeches”, and have their picture taken. In a model village he found people with one meal a day.",
+    "s": [
+     "r-swa-kalahandi24"
+    ]
+   }
+  },
+  {
+   "q": "What do the fifteen paise prove?",
+   "left": {
+    "by": [
+     {
+      "n": "Archana Prasad",
+      "w": "2001"
+     }
+    ],
+    "t": "That help from above seeps away, and the Left has never denied it. But it does not want to draw the conclusion that the state should give less. In 2001 people in the same region died after they had eaten the kernels of mangoes. The chief minister of that time blamed the ignorance of the poor. Prasad answered that they had eaten them because nothing else was left. Less of the state, she held, had made it worse.",
+    "s": [
+     "l-pd-hunger01"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2019"
+     }
+    ],
+    "t": "That the Congress stole from the poor, says the BJP. {narendra-modi|Narendra Modi} likes to quote the sentence as a confession: a prime minister of the Congress knew where the money went and did not stop it. In January 2019 he told a meeting of Indians from abroad that eighty-five paise had simply disappeared, and that his own government had stopped this with technology. For the Right this is the lesson of Kalahandi.",
+    "s": [
+     "r-bs-modi15p19"
+    ]
+   }
+  },
+  {
+   "q": "Who helped Kalahandi in the end?",
+   "left": {
+    "by": [
+     {
+      "n": "Kishen Pattnayak",
+      "w": "1985"
+     }
+    ],
+    "t": "Not the visits, but people who did not give up, says the Left. Pattnayak’s letter brought the highest court to look into a forgotten district. Groups from the villages got a voice in the committees for relief. The old water tanks, which had once kept four fields out of five wet, had decayed after independence. For this side every new tank is worth more than a speech.",
+    "s": [
+     "p-sc-pattnayak89",
+     "k-dte-phanas22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaideep Mazumdar",
+      "w": "2024"
+     }
+    ],
+    "t": "Nobody quite yet, writes Swarajya in 2024. It looks above all at the party that governed Odisha for twenty-four years, the Biju Janata Dal. In the hamlet where Rahul Gandhi once sat, elephants had trampled the huts, and of a promised hall there was only the sign. A few weeks after the report Odisha voted the BJP into office. It now has to show what it can do.",
+    "s": [
+     "r-swa-kalahandi24",
+     "w-cmodisha"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Archana Prasad",
+    "role": "Historian, in People’s Democracy",
+    "when": "4 November 2001",
+    "text": "Why does a rice-surplus district like Kalahandi have one of the highest mortality rates?",
+    "s": [
+     "l-pd-hunger01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "A villager in Kalahandi",
+    "role": "To the reporter of Swarajya",
+    "when": "May 2024",
+    "text": "[They] come, give lofty speeches about doing a lot for us, get themselves photographed.",
+    "s": [
+     "r-swa-kalahandi24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The district judge found hardly any death from hunger. Did the Left exaggerate?",
+    "a": "Nobody can count such deaths exactly, for hunger mostly kills through fever and weakness. The Supreme Court did not take over the judge’s finding and held that one or two deaths could not be excluded. That is far from the great numbers that went around. But a commission found in 1990 that the state government had shown “complete apathy”. The core of the complaint held: people sold land, work and children in order to eat.",
+    "s": [
+     "p-sc-pattnayak89",
+     "k-currie"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP held the seat of Kalahandi in Delhi for many years. What did it do there?",
+    "a": "Swarajya itself names the years: its candidate won in 1998, 1999 and 2004, and another in 2019. From 2000 to 2009 the party also sat in the government of the state. In exactly this time, in 2001, People’s Democracy wrote of people in the region who died after eating mango kernels. The magazine writes much about the Gandhis and little about this. Whoever counts visits must also count years in office.",
+    "s": [
+     "r-swa-kalahandi24",
+     "l-pd-hunger01",
+     "w-naveen"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jagannath Patnaik, Congress, who sat for Kalahandi, 12 August 1987",
+   "t": "“Kalahandi has become a national event now.” The people “need self-respect, they need dignity”.",
+   "s": [
+    "p-ls-1987-08-12"
+   ]
+  },
+  {
+   "who": "Phanas Punji, 2022",
+   "t": "“I am where I was when he met me.”",
+   "s": [
+    "k-dte-phanas22"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much of a rupee did arrive?",
+   "t": "Rajiv Gandhi gave no source for his fifteen paise. One later study came to about sixteen paise. In 2007 a high official of the planning commission spoke of about half.",
+   "s": [
+    "k-dte-phanas22",
+    "w-15paise"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "sonia-gandhi",
+  "narendra-modi"
+ ]
+}

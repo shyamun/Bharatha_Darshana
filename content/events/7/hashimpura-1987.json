@@ -1,0 +1,355 @@
+{
+ "id": "hashimpura-1987",
+ "chapter": 7,
+ "n": 9,
+ "state": "uttar-pradesh",
+ "when": "April to July 1987",
+ "start": "1987-05-22",
+ "place": "Meerut and Ghaziabad",
+ "touches": [
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Meerut",
+   "lon": 77.71,
+   "lat": 28.98
+  },
+  {
+   "n": "Muradnagar",
+   "lon": 77.5,
+   "lat": 28.78
+  }
+ ],
+ "title": "A truck by the canal",
+ "oneLine": "Hindus and Muslims fight in Meerut. Then the state’s own armed police fetch dozens of young Muslims out of their lane. Hardly any of them come back.",
+ "care": "This page tells of a massacre by men in the uniform of the state. The guilt lies with those who shot and with those who covered it up. Hindus and Muslims both had dead to mourn in Meerut in that year.",
+ "story": [
+  {
+   "h": "A town under strain",
+   "d": "March to May 1987",
+   "p": [
+    {
+     "t": "Since the locks at Ayodhya were opened, processions and speeches follow one another in the north. In Meerut the fighting starts in the middle of April. In May bombs go off, and the Hindu Ajay Sharma is murdered. Shops and houses burn. The Congress governs in Lucknow, and in Delhi under {rajiv-gandhi|Rajiv Gandhi}. The army and the PAC, the armed police of the state, move in.",
+     "s": [
+      "w-meerut87",
+      "l-wire-meerut17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Hashimpura",
+   "d": "22 May 1987",
+   "p": [
+    {
+     "t": "On 22 May men of the PAC search the lane called Hashimpura. They let old men and children go. They load forty to forty-five others onto a truck of the unit and drive to a canal near Muradnagar. There they shoot them one after another and throw them into the water, and later the rest by a second canal. A few play dead and survive.",
+     "s": [
+      "w-hashimpura"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Maliana",
+   "d": "23 May 1987",
+   "p": [
+    {
+     "t": "On the next day a mob and men of the PAC attack the village of Maliana. The numbers of the dead go from 63 to 72. In all more than 350 people die in and around Meerut from April to July.",
+     "s": [
+      "k-scroll-maliana23",
+      "k-hitavada-maliana23",
+      "w-meerut87"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty-one years",
+   "d": "1987 to 2024",
+   "p": [
+    {
+     "t": "Vibhuti Narain Rai, head of police in the neighbouring district, looks for the truck and its officers. A case is written down, and then it takes nine years until the charges reach a court. In 2015 a court in Delhi acquits sixteen men, because no survivor can recognise a face. On 31 October 2018 the High Court of Delhi convicts all sixteen and sends them to prison for life. Since December 2024 several of them are free on bail until the Supreme Court has decided.",
+     "s": [
+      "w-hashimpura",
+      "k-bs-hashim24"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "14 April 1987",
+    "t": "Two Muslims are shot by a policeman at a fair in Meerut.",
+    "s": [
+     "w-meerut87"
+    ]
+   },
+   {
+    "d": "22 May 1987",
+    "t": "The PAC shoots the men from Hashimpura.",
+    "s": [
+     "w-hashimpura"
+    ]
+   },
+   {
+    "d": "23 May 1987",
+    "t": "The attack on Maliana.",
+    "s": [
+     "k-scroll-maliana23"
+    ]
+   },
+   {
+    "d": "31 October 2018",
+    "t": "The High Court of Delhi convicts sixteen men.",
+    "s": [
+     "w-hashimpura",
+     "k-bs-hashim24"
+    ]
+   },
+   {
+    "d": "31 March 2023",
+    "t": "A court in Meerut acquits the accused of Maliana.",
+    "s": [
+     "k-hitavada-maliana23"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Murdered men of Hashimpura",
+    "v": "42",
+    "note": "As in the judgment of 2018. A newspaper of 2024 writes 38",
+    "s": [
+     "w-hashimpura",
+     "k-bs-hashim24"
+    ]
+   },
+   {
+    "k": "Dead in and around Meerut",
+    "v": "More than 350",
+    "note": "From April to July 1987",
+    "s": [
+     "w-meerut87"
+    ]
+   },
+   {
+    "k": "Years until a conviction",
+    "v": "31",
+    "note": "From May 1987 to October 2018",
+    "s": [
+     "w-hashimpura"
+    ]
+   },
+   {
+    "k": "Dead of Maliana",
+    "v": "63 to 72",
+    "note": "Different counts",
+    "s": [
+     "k-hitavada-maliana23",
+     "k-scroll-maliana23"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A police that chose sides",
+  "right": "Do not blame the police alone"
+ },
+ "speakers": {
+  "left": "Nilanjan Mukhopadhyay in The Wire, 2017, and the CPI(M), 2015.",
+  "right": "C. Janga Reddy of the BJP in the Lok Sabha, 21 August 1987, and Lal Krishna Advani, 1987."
+ },
+ "agree": [
+  {
+   "t": "The men of Hashimpura were murdered after they had been taken into custody. The High Court has established that.",
+   "s": [
+    "w-hashimpura"
+   ]
+  },
+  {
+   "t": "The families waited far too long for a judgment.",
+   "s": [
+    "l-cpim-hashim15",
+    "k-bs-hashim24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "How could the police of the state do this?",
+   "left": {
+    "by": [
+     {
+      "n": "Nilanjan Mukhopadhyay",
+      "w": "2017"
+     }
+    ],
+    "t": "Because the state had taken sides, says the Left. Mukhopadhyay writes that the state played a large part when Muslims became targets in Meerut. In the Lok Sabha a member quoted the commission for minorities, which had found “anti-minority feelings” in the PAC. The government in Lucknow and the one in Delhi belonged to the Congress, and neither of them brought the truck and its crew before a judge quickly.",
+    "s": [
+     "l-wire-meerut17",
+     "p-ls-1987-08-21",
+     "w-hashimpura"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. Janga Reddy, BJP",
+      "w": "1987"
+     }
+    ],
+    "t": "The police stood between two fires, said the Right at the time. “What crime did the P.A.C. do?” asked Janga Reddy in the Lok Sabha in August 1987. He spoke of bullets and stones that had come from mosques, and he held that the number of dead in Maliana had been greatly exaggerated. Members of the Congress defended the PAC too.",
+    "s": [
+     "p-ls-1987-08-21"
+    ]
+   }
+  },
+  {
+   "q": "What had set Meerut on fire?",
+   "left": {
+    "by": [
+     {
+      "n": "Nilanjan Mukhopadhyay",
+      "w": "2017"
+     }
+    ],
+    "t": "The quarrel about Ayodhya, says the Left. The locks were opened in February 1986. For Mukhopadhyay Meerut was the first great riot that came out of this. The Congress had given in to those who mix religion and power when it let the locks be opened, and flags and slogans of both sides followed. He sees in Meerut the announcement of what came later at the mosque.",
+    "s": [
+     "l-wire-meerut17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1987"
+     }
+    ],
+    "t": "Leaders who put faith before the country, said the BJP. In March 1987 Syed Shahabuddin had gathered great crowds in Delhi for the mosque and called for a march to Ayodhya. {l-k-advani|L. K. Advani} called him an enemy of the nation. “Whom must this nation identify with; Ram or with Babur?” he asked. Janga Reddy also saw “external forces” that wanted the two sides to fight.",
+    "s": [
+     "l-wire-meerut17",
+     "p-ls-1987-08-21"
+    ]
+   }
+  },
+  {
+   "q": "Has justice been done?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2015"
+     }
+    ],
+    "t": "Only very late and only in part, says the Left. After the acquittal of 2015 the CPI(M) demanded an appeal. The verdict showed the “callous manner” in which the state had handled the case. Nobody above the crew was ever convicted. And in Maliana, where a court acquitted all the accused in 2023, the families say that the part of the PAC was never even written into the first report.",
+    "s": [
+     "l-cpim-hashim15",
+     "k-scroll-maliana23",
+     "w-hashimpura"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The BJP government of Uttar Pradesh",
+      "w": "2023"
+     }
+    ],
+    "t": "The way through the courts is open, says this side. The BJP has governed Uttar Pradesh since 2017. When the accused of Maliana were acquitted, its government took the case to the High Court in Allahabad itself. In the case of Hashimpura the Supreme Court still has the last word. Their lawyer calls their conviction wrong, because the first court had acquitted them with good reasons.",
+    "s": [
+     "k-hitavada-maliana23",
+     "k-bs-hashim24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Statement after the acquittal of the sixteen policemen",
+    "when": "23 March 2015",
+    "text": "The acquittal due to insufficient evidence highlights the callous manner.",
+    "s": [
+     "l-cpim-hashim15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "C. Janga Reddy",
+    "role": "BJP, Hanamkonda, in the Lok Sabha",
+    "when": "21 August 1987",
+    "text": "What crime did the P.A.C. do?",
+    "s": [
+     "p-ls-1987-08-21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Muslim leaders called for a march to Ayodhya in 1987. Did the Left overlook that they too added fuel?",
+    "a": "Mukhopadhyay does not overlook it. He writes that the rally in Delhi in March, the call to stay away from Republic Day and the planned march raised the tension. He adds that the parties outside the Congress hardly supported Shahabuddin. But he draws a line: a rally, even an unwise one, is not a murder. The men on the truck had been taken from their lane and were in the hands of the police.",
+    "s": [
+     "l-wire-meerut17",
+     "w-hashimpura"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP asked in 1987 what the PAC had done wrong. Has it given an answer since?",
+    "a": "The High Court gave it in 2018: sixteen men of the PAC murdered people who were in their hands. We have found no words of the BJP that take back the speech of 1987. Its government in Uttar Pradesh did appeal for the victims of Maliana. The case of Hashimpura was brought to the High Court in 2015 by a government of the Samajwadi Party. We have not found an apology.",
+    "s": [
+     "w-hashimpura",
+     "k-hitavada-maliana23",
+     "p-ls-1987-08-21",
+     "w-upcms"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Ebrahim Sulaiman Sait, Muslim League, 21 August 1987",
+   "t": "“The PAC has become a criminal communal force in India today.”",
+   "s": [
+    "p-ls-1987-08-21"
+   ]
+  },
+  {
+   "who": "Harish Rawat, Congress, 21 August 1987",
+   "t": "Without the PAC “Meerut would have been the scene of mass killings”. He wanted to know where the rifles of the rioters came from.",
+   "s": [
+    "p-ls-1987-08-21"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who gave the order at Hashimpura?",
+   "t": "That was never established. The leader of the unit had died before the trial began. Survivors and lawyers demand that the question goes higher up.",
+   "s": [
+    "w-hashimpura"
+   ]
+  },
+  {
+   "q": "How many people died in Maliana?",
+   "t": "The counts differ. In 1987 a member of the Congress said in the Lok Sabha that 97 people on a list of the dead were alive. Newspapers later wrote of 63 and of 72 dead.",
+   "s": [
+    "p-ls-1987-08-21",
+    "k-hitavada-maliana23",
+    "k-scroll-maliana23"
+   ]
+  }
+ ],
+ "people": [
+  "l-k-advani",
+  "rajiv-gandhi"
+ ]
+}

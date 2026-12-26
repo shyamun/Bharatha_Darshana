@@ -1,0 +1,375 @@
+{
+ "id": "deorala-1987",
+ "chapter": 7,
+ "n": 10,
+ "state": "rajasthan",
+ "when": "4 September to 15 December 1987",
+ "start": "1987-09-04",
+ "place": "Deorala, Sikar district",
+ "touches": [
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "Deorala",
+   "lon": 75.72,
+   "lat": 27.42
+  },
+  {
+   "n": "Jaipur",
+   "lon": 75.79,
+   "lat": 26.91
+  }
+ ],
+ "title": "The widow of Deorala",
+ "oneLine": "An eighteen-year-old dies on the pyre of her husband. Some build her a shrine. Others see a murder before the eyes of a village.",
+ "care": "This page tells of the death of a young woman and of a custom that was used to justify it. No faith needs it, and the law forbids it.",
+ "story": [
+  {
+   "h": "4 September",
+   "d": "September 1987",
+   "p": [
+    {
+     "t": "Roop Kanwar has been married for eight months when her husband falls ill and dies. On the next day she dies with him on the pyre in the village of Deorala, before a crowd. Sati, the burning of a widow, was forbidden by the British in 1829. The family says that she wanted it. Others say that she tried to get away and was pushed back.",
+     "s": [
+      "w-roop",
+      "k-print-deorala24",
+      "n-ht-1987-12-01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A feast against the court",
+   "d": "16 September 1987",
+   "p": [
+    {
+     "t": "Women’s groups go to the High Court in Jaipur. It forbids the feast on the thirteenth day. All the same two to three hundred thousand people come to Deorala. Members of the state’s assembly are among them. The police do not stop them.",
+     "s": [
+      "k-zinbun-sati",
+      "k-print-deorala24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Swords and banners",
+   "d": "October and November 1987",
+   "p": [
+    {
+     "t": "In Jaipur men march with swords for the honour of their custom. A leader of the Janata Party speaks at the rally, and {madhu-dandavate|Madhu Dandavate} of the same party demands in Parliament that he be thrown out. Women march against it, in Jaipur and in Delhi. Their opponents call them western and elitist. The Hindi paper Jansatta defends the deed as her own choice, and members of Parliament attack it for that.",
+     "s": [
+      "k-zinbun-sati",
+      "k-policingsati",
+      "p-ls-1987-11-12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The law",
+   "d": "1987 to 2024",
+   "p": [
+    {
+     "t": "In December Parliament passes a law. Whoever helps with a sati can be punished with death, and whoever praises it goes to prison for up to seven years. The trials for Roop Kanwar’s death end without a conviction. In October 2024 a court in Jaipur acquits the last eight men who were accused of celebrating it.",
+     "s": [
+      "w-satiact",
+      "k-print-deorala24",
+      "w-roop"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-ht-1987-12-01"
+   ],
+   "h": "Uproar Over Rajput ‘Sati’",
+   "t": [
+    "a barbaric incident which blackened India’s image in the world.",
+    "I will not let you go alone, I am also coming."
+   ],
+   "note": {
+    "t": "The first words are quoted from the Indian press. The second are what a witness says Roop Kanwar had said. Other witnesses told it differently.",
+    "s": [
+     "n-ht-1987-12-01",
+     "k-print-deorala24"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "4 September 1987",
+    "t": "Roop Kanwar dies in Deorala.",
+    "s": [
+     "w-roop"
+    ]
+   },
+   {
+    "d": "15 and 16 September 1987",
+    "t": "The High Court forbids the feast, and it is held.",
+    "s": [
+     "k-zinbun-sati"
+    ]
+   },
+   {
+    "d": "4 November 1987",
+    "t": "Thirty-six women’s organisations march in Delhi.",
+    "s": [
+     "k-zinbun-sati"
+    ]
+   },
+   {
+    "d": "15 December 1987",
+    "t": "The Lok Sabha debates the law against sati.",
+    "s": [
+     "p-ls-1987-12-15"
+    ]
+   },
+   {
+    "d": "October 2024",
+    "t": "The last eight accused are acquitted.",
+    "s": [
+     "k-print-deorala24",
+     "w-roop"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Age of Roop Kanwar",
+    "v": "18",
+    "note": "She had been married for eight months",
+    "s": [
+     "w-roop"
+    ]
+   },
+   {
+    "k": "Visitors at the forbidden feast",
+    "v": "2 to 3 lakh",
+    "note": "Two hundred to three hundred thousand",
+    "s": [
+     "k-print-deorala24",
+     "k-zinbun-sati"
+    ]
+   },
+   {
+    "k": "Women’s groups in the march in Delhi",
+    "v": "36",
+    "note": "On 4 November 1987",
+    "s": [
+     "k-zinbun-sati"
+    ]
+   },
+   {
+    "k": "Prison for praising sati",
+    "v": "Up to 7 years",
+    "note": "Under the law of 1987",
+    "s": [
+     "k-print-deorala24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "There is no free choice on a pyre",
+  "right": "Not our religion, and a hasty law"
+ },
+ "speakers": {
+  "left": "Saifuddin Chowdhury and Bibha Ghosh Goswami of the CPI(M) and Geeta Mukherjee of the CPI in the Lok Sabha, November and December 1987.",
+  "right": "C. Janga Reddy of the BJP in the Lok Sabha, 16 November 1987, and the VHP, as a study reports it."
+ },
+ "agree": [
+  {
+   "t": "Sati is a crime and must not come back.",
+   "s": [
+    "p-ls-1987-11-16",
+    "p-ls-1987-12-15",
+    "k-zinbun-sati"
+   ]
+  },
+  {
+   "t": "The government of Rajasthan acted too late.",
+   "s": [
+    "p-ls-1987-11-12",
+    "k-zinbun-sati"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did Roop Kanwar want to die?",
+   "left": {
+    "by": [
+     {
+      "n": "Saifuddin Chowdhury, CPI(M)",
+      "w": "1987"
+     }
+    ],
+    "t": "The question itself is wrong, said the Left. “Voluntary concept is a myth”, Saifuddin Chowdhury told the Lok Sabha. He quoted Ram Mohan Roy, who had described in 1818 how widows were held down. He and others saw a girl of eighteen, alone among the relatives of her husband and before a crowd. Journalists from Bombay later wrote down what villagers told them: she had tried to flee and was pushed back.",
+    "s": [
+     "p-ls-1987-11-12",
+     "k-print-deorala24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vishva Hindu Parishad",
+      "w": "1987"
+     }
+    ],
+    "t": "That can never be known, said the VHP, and so every sati is wrong. A study from Kyoto reports that it saw no way to tell the forced kind from the willing. The Arya Samaj, too, was against it. So the best-known defender of the custom, the Shankaracharya of Puri, did not speak for all Hindus. According to the study, though, most of the holy men kept silent.",
+    "s": [
+     "k-zinbun-sati",
+     "p-ls-1987-11-12"
+    ]
+   }
+  },
+  {
+   "q": "Is sati part of the tradition of the Hindus?",
+   "left": {
+    "by": [
+     {
+      "n": "Rakesh Shukla",
+      "w": "2004"
+     }
+    ],
+    "t": "It is part of a power of men over women which religion helps to hide, says the Left. The lawyer Rakesh Shukla shows how deep it sits. A judge who acquitted politicians in 2004 explained that a sati is a virtuous woman “completely devoted towards her husband”. For Shukla that is not law but the old picture of the obedient wife, and exactly this picture lets people cheer at a pyre.",
+    "s": [
+     "l-shukla04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. Janga Reddy, BJP",
+      "w": "1987"
+     }
+    ],
+    "t": "No, said the BJP in the Lok Sabha. “I and my party are also against it”, declared Janga Reddy. {l-k-advani|L. K. Advani}, the head of the party, spoke against members in Rajasthan who defended the custom. In the same debate Brajamohan Mohanty of the Congress said that the practice was neither of Indian origin nor a religious custom of the Hindus.",
+    "s": [
+     "p-ls-1987-11-16",
+     "k-zinbun-sati"
+    ]
+   }
+  },
+  {
+   "q": "Was the new law a good one?",
+   "left": {
+    "by": [
+     {
+      "n": "Geeta Mukherjee, CPI",
+      "w": "1987"
+     },
+     {
+      "n": "Bibha Ghosh Goswami, CPI(M)",
+      "w": "1987"
+     }
+    ],
+    "t": "It was needed, but it had a bad fault, said the Left. The widow who survives can herself be punished. “The woman is the victim. Therefore, she should not be punished”, said Geeta Mukherjee. For Bibha Ghosh Goswami the bill “punishes the poor woman who is the victim of social circumstances”. The minister Margaret Alva did not want to give way. The clause stayed: up to one year of prison for the attempt.",
+    "s": [
+     "p-ls-1987-12-15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. Janga Reddy, BJP",
+      "w": "1987"
+     }
+    ],
+    "t": "The aim was right and the way was wrong, said the BJP. Its member had voted against an earlier decree on the matter, “because your method of its promulgation is wrong”. The decree had come from the Congress government of Rajasthan, which had not stopped the feast. When the great bill came to the Lok Sabha in December, we found no speech of the BJP in the part of the record that we could read.",
+    "s": [
+     "p-ls-1987-11-16",
+     "k-zinbun-sati"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Geeta Mukherjee",
+    "role": "CPI, Panskura, in the Lok Sabha",
+    "when": "15 December 1987",
+    "text": "The woman is the victim. Therefore, she should not be punished.",
+    "s": [
+     "p-ls-1987-12-15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "C. Janga Reddy",
+    "role": "BJP, Hanamkonda, in the Lok Sabha",
+    "when": "16 November 1987",
+    "text": "I and my party are also against it.",
+    "s": [
+     "p-ls-1987-11-16"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The women who protested came from the cities. Did they reach the villages of Rajasthan?",
+    "a": "Hardly at first. A study describes how they were called western and elitist, and how strong men in the village turned the anger against them. The chief minister gave them two minutes. Their success was in the courts and in Delhi, not in Deorala. There pilgrims still come to the place, and the villagers want a larger temple. The women’s groups say that this shows how necessary the protest was.",
+    "s": [
+     "k-policingsati",
+     "k-print-deorala24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP was against sati. Why did some of its own people defend it?",
+    "a": "{vijaya-raje-scindia|Vijaya Raje Scindia}, one of its most honoured leaders, is quoted with the sentence that a widow who burns herself out of devotion commits no offence. In Rajasthan members of the party joined the defenders, and Advani contradicted them. Politicians of several parties were later accused of having praised sati. The court acquitted them on 31 January 2004, and the BJP government of the state was criticised for not appealing.",
+    "s": [
+     "w-vrscindia",
+     "k-zinbun-sati",
+     "l-shukla04",
+     "w-roop"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Madhu Dandavate, Janata Party, 12 November 1987",
+   "t": "He demanded that his own party expel its chairman in Rajasthan, Kalyan Singh Kalvi, who had praised sati.",
+   "s": [
+    "p-ls-1987-11-12"
+   ]
+  },
+  {
+   "who": "Arif Mohammad Khan, 16 November 1987",
+   "t": "“Society prepares the crime, the criminal commits it.”",
+   "s": [
+    "p-ls-1987-11-16"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What happened at the pyre?",
+   "t": "A court acquitted the relatives in 1996, because no witness who had seen it was brought. Her brother says to this day that nobody pushed her. The journalists of 1987 wrote down the opposite.",
+   "s": [
+    "k-print-deorala24",
+    "k-scroll-roop24"
+   ]
+  }
+ ],
+ "people": [
+  "l-k-advani",
+  "vijaya-raje-scindia",
+  "madhu-dandavate",
+  "arif-mohammad-khan"
+ ]
+}

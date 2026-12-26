@@ -1,0 +1,334 @@
+{
+ "id": "bommai-1989",
+ "chapter": 7,
+ "n": 12,
+ "state": "karnataka",
+ "when": "19 to 26 April 1989",
+ "start": "1989-04-21",
+ "place": "Bangalore",
+ "touches": [
+  "karnataka"
+ ],
+ "pins": [
+  {
+   "n": "Bangalore",
+   "lon": 77.59,
+   "lat": 12.98
+  }
+ ],
+ "title": "Nineteen letters",
+ "oneLine": "A chief minister offers to prove his majority in the assembly. The governor does not wait, and Delhi sends him home. Five years later the judges draw a line for all of India.",
+ "story": [
+  {
+   "h": "A quarrel in the family",
+   "d": "August 1988 to April 1989",
+   "p": [
+    {
+     "t": "In August 1988 {s-r-bommai|S. R. Bommai} becomes chief minister of Karnataka for the Janata Party, which has a majority in the assembly. In September his party joins with the Lok Dal in the new Janata Dal. He takes thirteen more ministers into the government. There is quarrelling in the party.",
+     "s": [
+      "w-bommai",
+      "w-srbommai"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nineteen signatures",
+   "d": "17 to 19 April 1989",
+   "p": [
+    {
+     "t": "K. R. Molakery changes sides and brings the governor nineteen letters. In them members of the assembly withdraw their support from the government. Governor P. Venkatasubbaiah writes to Delhi on 19 April that Bommai has lost his majority. On the next day seven of the nineteen declare that they were misled and stand by Bommai.",
+     "s": [
+      "w-bommai"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No vote",
+   "d": "20 and 21 April 1989",
+   "p": [
+    {
+     "t": "Bommai asks for the simplest way: the assembly should meet and count. He sends a telex to the president. The governor writes a second time: Bommai has lost the confidence of the house, and no other party can form a government. {rajiv-gandhi|Rajiv Gandhi}’s cabinet lets the president sign. The government is removed and the assembly dissolved. In the Lok Sabha the opposition demands a debate at once and is voted down.",
+     "s": [
+      "w-bommai",
+      "p-ls-1989-04-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The line of the judges",
+   "d": "1989 to 1994",
+   "p": [
+    {
+     "t": "The High Court in Bangalore turns Bommai’s suit down. In March 1994 nine judges of the Supreme Court decide. Whether a government has a majority is decided on the floor of the house and nowhere else. Courts may check the removal of a government and can bring it back. For Bommai it comes five years too late.",
+     "s": [
+      "w-bommai"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "13 August 1988",
+    "t": "S. R. Bommai becomes chief minister.",
+    "s": [
+     "w-srbommai"
+    ]
+   },
+   {
+    "d": "19 April 1989",
+    "t": "The governor reports to Delhi.",
+    "s": [
+     "w-bommai"
+    ]
+   },
+   {
+    "d": "21 April 1989",
+    "t": "The home minister announces President’s rule in the Lok Sabha.",
+    "s": [
+     "p-ls-1989-04-21"
+    ]
+   },
+   {
+    "d": "26 April 1989",
+    "t": "The Lok Sabha debates it, and Bommai goes to court.",
+    "s": [
+     "p-ls-1989-04-26",
+     "w-bommai"
+    ]
+   },
+   {
+    "d": "11 March 1994",
+    "t": "The judgment of the Supreme Court.",
+    "s": [
+     "w-bommai"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Letters against Bommai",
+    "v": "19",
+    "note": "Seven of the signers took it back a day later",
+    "s": [
+     "w-bommai"
+    ]
+   },
+   {
+    "k": "Ministers added",
+    "v": "13",
+    "note": "After the founding of the Janata Dal",
+    "s": [
+     "w-bommai"
+    ]
+   },
+   {
+    "k": "Judges who decided the case",
+    "v": "9",
+    "note": "In March 1994",
+    "s": [
+     "w-bommai"
+    ]
+   },
+   {
+    "k": "Vote on debating Karnataka at once",
+    "v": "31 to 74",
+    "note": "The Lok Sabha refused on 24 April 1989",
+    "s": [
+     "p-ls-1989-04-24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A partisan governor",
+  "right": "They felled themselves"
+ },
+ "speakers": {
+  "left": "Basudeb Acharia of the CPI(M) and Indrajit Gupta of the CPI in the Lok Sabha, April 1989.",
+  "right": "B. B. Sivappa, leader of the BJP in Karnataka, as the home minister quoted him in April 1989, and Narendra Modi, 2023."
+ },
+ "agree": [
+  {
+   "t": "A majority should be counted in the assembly.",
+   "s": [
+    "w-bommai",
+    "p-ls-1989-04-26",
+    "r-lokmat-modi356"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the government fall?",
+   "left": {
+    "by": [
+     {
+      "n": "Indrajit Gupta, CPI",
+      "w": "1989"
+     }
+    ],
+    "t": "Because an election was near, said the Left. The governor “acted in a partisan manner”, Basudeb Acharia of the CPI(M) told the Lok Sabha on 24 April. According to Indrajit Gupta an opponent of the Congress had been brought down for political reasons before the people could vote. Seven signers had taken back their letters. Whoever still speaks of a lost majority, in this view, did not want to count.",
+    "s": [
+     "p-ls-1989-04-24",
+     "p-ls-1989-04-26",
+     "w-bommai"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "B. B. Sivappa, BJP",
+      "w": "1989"
+     }
+    ],
+    "t": "Because the Janata Dal was tearing itself apart, said the BJP in Karnataka at the time. The home minister quoted its leader Sivappa: the party “itself is to be blamed for its downfall”. Ramakrishna Hegde, Bommai’s predecessor, had himself spoken of the dissension in his old party. One member of the BJP had also signed against Bommai. His party disowned him.",
+    "s": [
+     "p-ls-1989-04-26"
+    ]
+   }
+  },
+  {
+   "q": "May Delhi remove a government in a state?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "1989"
+     }
+    ],
+    "t": "Almost never, says the Left. It knows the weapon from its own body: in 1959 the first communist government in Kerala fell to it. So in April 1989 its members wanted the Lok Sabha to debate the conduct of the governor before anything else. The majority refused. The judges later followed this line a long way. The emergency power is the last means, when the constitution itself no longer works, and not a means against a weak majority.",
+    "s": [
+     "p-ls-1989-04-24",
+     "w-bommai",
+     "r-lokmat-modi356"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2023"
+     }
+    ],
+    "t": "The Congress made a habit of it, says the BJP. {narendra-modi|Narendra Modi} reminded the Rajya Sabha in 2023 that one prime minister had used the power fifty times, and he named {indira-gandhi|Indira Gandhi}. He also spoke of the communists in Kerala. In December 1992 Delhi removed three governments of the BJP after the mosque in Ayodhya had been destroyed. The judges upheld that in the Bommai case.",
+    "s": [
+     "r-lokmat-modi356",
+     "w-bommai"
+    ]
+   }
+  },
+  {
+   "q": "What did the judgment of 1994 change?",
+   "left": {
+    "by": [
+     {
+      "n": "Prakash Karat, CPI(M)",
+      "w": "2016"
+     }
+    ],
+    "t": "Something, but not enough, says the CPI(M). In 2016 the Supreme Court brought back a government in Arunachal Pradesh and spoke against Delhi in the case of Uttarakhand. This time the BJP governed in Delhi. Prakash Karat of the CPI(M) saw the “authoritarian approach” of Modi’s government in it. His party wants more than rules for the emergency power. It demands that the article be “scrapped from the Constitution”.",
+    "s": [
+     "l-ani-karat16",
+     "k-pti-arunachal16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "K. N. Bhat",
+      "w": "2021"
+     }
+    ],
+    "t": "Very much, wrote the lawyer K. N. Bhat, who once stood for the government of India at the Supreme Court. Because of the verdict there was “no misuse of the ‘President’s Rule’ by the Centre”. For the BJP the judgment had two sides. It protects governments in the states. But the same judges also upheld the removal of its three governments after the destruction of the mosque in Ayodhya.",
+    "s": [
+     "k-dh-bhat21",
+     "w-bommai"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Basudeb Acharia",
+    "role": "CPI(M), Bankura, in the Lok Sabha",
+    "when": "24 April 1989",
+    "text": "We wanted to discuss the conduct of the Karnataka Governor, how he acted in a partisan manner.",
+    "s": [
+     "p-ls-1989-04-24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "B. B. Sivappa",
+    "role": "Leader of the BJP in Karnataka, quoted by the home minister",
+    "when": "April 1989",
+    "text": "The Janata Dal itself is to be blamed for its downfall.",
+    "s": [
+     "p-ls-1989-04-26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The communists called the governor partisan. Do they respect the power of the states when they sit in Delhi’s majority?",
+    "a": "In December 1992 Delhi removed three governments of the BJP after the mosque in Ayodhya had been torn down. The Left wanted strong action against those who had let it happen, and the judges later upheld the step. So it, too, has seen a case in which the centre may act. It answers that a broken promise to the highest court is something else than nineteen letters. The question where the line runs stays difficult.",
+    "s": [
+     "w-bommai"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP in Karnataka blamed the Janata Dal. Did it then have nothing against the way it was done?",
+    "a": "In the debate in the Lok Sabha the home minister could use its words for himself: he quoted Sivappa to defend the governor. One member of the BJP in the assembly had signed against Bommai, and the party disowned him. Later the BJP learned what the power can do, when its own three governments fell in 1992. Bommai’s son Basavaraj went over to the party and governed Karnataka for it from 2021.",
+    "s": [
+     "p-ls-1989-04-26",
+     "w-bommai",
+     "w-srbommai"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Madhu Dandavate, Janata Dal, 26 April 1989",
+   "t": "The governor “acted like a bonded labour to the Centre”.",
+   "s": [
+    "p-ls-1989-04-26"
+   ]
+  },
+  {
+   "who": "S. Buta Singh, home minister, 26 April 1989",
+   "t": "“The Opposition killed its own Government”, he said, with the words of a newspaper.",
+   "s": [
+    "p-ls-1989-04-26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Bommai have a majority on 21 April 1989?",
+   "t": "Nobody knows. Nineteen had signed against him and seven of them had come back. The vote that would have shown it was never held.",
+   "s": [
+    "w-bommai"
+   ]
+  }
+ ],
+ "people": [
+  "s-r-bommai",
+  "rajiv-gandhi",
+  "indira-gandhi",
+  "narendra-modi",
+  "madhu-dandavate",
+  "indrajit-gupta"
+ ]
+}

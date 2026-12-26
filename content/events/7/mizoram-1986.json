@@ -1,0 +1,337 @@
+{
+ "id": "mizoram-1986",
+ "chapter": 7,
+ "n": 6,
+ "state": "mizoram",
+ "when": "30 June 1986 to 20 February 1987",
+ "start": "1986-06-30",
+ "place": "New Delhi and Aizawl",
+ "touches": [
+  "mizoram"
+ ],
+ "pins": [
+  {
+   "n": "Aizawl",
+   "lon": 92.72,
+   "lat": 23.73
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The rebel becomes chief minister",
+ "oneLine": "For twenty years Laldenga has fought for a country of his own. In the summer of 1986 he signs, his men hand in their weapons, and he moves into the office of the man he fought.",
+ "story": [
+  {
+   "h": "Twenty years",
+   "d": "1966 to 1985",
+   "p": [
+    {
+     "t": "In 1966 the Mizo National Front declared the hills of the Mizos independent. {#4-mizo-hills-1966|Delhi answered with the army and with aeroplanes.} Whole villages were moved into camps beside the roads, with roll calls and a number for every person. Since 1976 {laldenga|Laldenga}, the head of the Front, talks with Delhi again and again without a result. In 1982 he has to leave the country and lives in London.",
+     "s": [
+      "w-laldenga",
+      "k-lhi-mizo"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The last evening of an official",
+   "d": "30 June 1986",
+   "p": [
+    {
+     "t": "On 31 October 1984 Laldenga wants to meet Indira Gandhi. On that morning she is murdered. Her son takes the thread up again. On 30 June 1986 the paper is ready, but the home secretary R. D. Pradhan has just reached the end of his service. {rajiv-gandhi|Rajiv Gandhi} lengthens it until midnight, so that he can sign.",
+     "s": [
+      "k-lhi-mizo",
+      "w-laldenga"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The price",
+   "d": "July and August 1986",
+   "p": [
+    {
+     "t": "The Front gives up its weapons and the wish for a country of its own. The Mizos get a state, and their customs, their land and their church stay under their own law. The Congress man who governs in Aizawl resigns. On 21 August Laldenga himself becomes chief minister.",
+     "s": [
+      "w-mizacc",
+      "w-laldenga",
+      "p-ls-1986-08-05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A state and an election",
+   "d": "1987 to 1988",
+   "p": [
+    {
+     "t": "On 16 February 1987 the Mizos vote, and the Front wins 25 of 40 seats. Four days later Mizoram is the twenty-third state of India. Laldenga’s government lasts a year and a half. Then his party splits, and Delhi takes over in September 1988. But nobody goes back into the jungle. In 1990 he dies of cancer.",
+     "s": [
+      "w-laldenga",
+      "w-mizacc"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "30 June 1986",
+    "t": "The agreement is signed.",
+    "s": [
+     "w-mizacc"
+    ]
+   },
+   {
+    "d": "5 August 1986",
+    "t": "The Lok Sabha debates the bills for the new state.",
+    "s": [
+     "p-ls-1986-08-05"
+    ]
+   },
+   {
+    "d": "21 August 1986",
+    "t": "Laldenga becomes chief minister.",
+    "s": [
+     "w-laldenga"
+    ]
+   },
+   {
+    "d": "16 February 1987",
+    "t": "The first election to the new assembly.",
+    "s": [
+     "w-laldenga"
+    ]
+   },
+   {
+    "d": "20 February 1987",
+    "t": "Mizoram becomes a state.",
+    "s": [
+     "w-mizacc"
+    ]
+   },
+   {
+    "d": "7 September 1988",
+    "t": "Laldenga’s government ends.",
+    "s": [
+     "w-laldenga"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "From the rising to the peace",
+    "v": "20 years",
+    "note": "1966 to 1986",
+    "s": [
+     "w-laldenga"
+    ]
+   },
+   {
+    "k": "Seats of the Mizo National Front, 1987",
+    "v": "25 of 40",
+    "note": "The Congress got 12",
+    "s": [
+     "w-laldenga"
+    ]
+   },
+   {
+    "k": "Number of the new state",
+    "v": "23rd",
+    "note": "Of the Indian Union",
+    "s": [
+     "w-mizacc"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Right in the aim, wrong in the manner",
+  "right": "A peace that the Congress broke off"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta of the CPI and Saifuddin Chowdhary of the CPI(M) in the Lok Sabha, 5 August 1986.",
+  "right": "Members of Parliament of the BJP from the north-east with minister Kiren Rijiju, 2 August 2021. From 1986 we have found no words of the BJP."
+ },
+ "agree": [
+  {
+   "t": "The peace of 1986 has lasted.",
+   "s": [
+    "w-laldenga",
+    "k-lhi-mizo",
+    "r-org-mizo21"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should one make peace with a man who had taken up arms against India?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1986"
+     }
+    ],
+    "t": "Yes, said Indrajit Gupta, if he gives up the wish to leave India. The house “should unanimously give its support”. But he asked questions as well. Who checks that all weapons have been handed in? “There is always a dissident group which does not agree with the majority”, he warned, and the help for rebels in neighbouring states had to stop.",
+    "s": [
+     "p-ls-1986-08-05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Members of the BJP from the north-east",
+      "w": "2021"
+     }
+    ],
+    "t": "Yes, and earlier, says the BJP today. In a paper for Narendra Modi its members from the north-east wrote in 2021 that Nehru and Indira Gandhi had not been sensitive to the hopes of the Nagas and Mizos. They take the side of Laldenga. The Congress had made peace with him and pushed him out of office less than two years later.",
+    "s": [
+     "r-org-mizo21"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to change the chief minister for it?",
+   "left": {
+    "by": [
+     {
+      "n": "Saifuddin Chowdhary, CPI(M)",
+      "w": "1986"
+     }
+    ],
+    "t": "Hardly, said Saifuddin Chowdhary. Lal Thanhawla had been elected, and now he had to go so that Laldenga could take his chair. He was “being discarded like a shop soiled shirt”. He was for the new state all the same. Chowdhary also wanted to know when the customs of the Mizos would be written down, so that everybody could see by which law he was judged.",
+    "s": [
+     "p-ls-1986-08-05"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Members of the BJP from the north-east",
+      "w": "2021"
+     }
+    ],
+    "t": "The BJP does not criticise that Laldenga came in, but how he went. Rajiv Gandhi, says its paper of 2021, dismissed him in 1988. In truth his own party had broken in two before Delhi took over. For the BJP it fits a picture: the Congress used the parties of the north-east as long as they were useful. The paper speaks of “many dirty tricks”.",
+    "s": [
+     "r-org-mizo21",
+     "w-laldenga"
+    ]
+   }
+  },
+  {
+   "q": "What does Mizoram teach the rest of the north-east?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1986"
+     },
+     {
+      "n": "Saifuddin Chowdhary, CPI(M)",
+      "w": "1986"
+     }
+    ],
+    "t": "That talking helps where soldiers do not, says the Left. Gupta had welcomed the agreement with Longowal a year earlier, and now he welcomed this one. A state can give a small people rights of its own without falling apart. But special rights must not become a cover for everything, said Chowdhary: the government had to guarantee that no harm would grow behind them.",
+    "s": [
+     "p-ls-1986-08-05",
+     "p-ls-1985-07-25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kiren Rijiju, BJP",
+      "w": "2021"
+     }
+    ],
+    "t": "That the Congress sows quarrels and others have to end them, says the BJP. In July 2021 the border between Assam and Mizoram had become a bitter quarrel between two states. Rijiju, a minister from Arunachal, said that the Congress was trying to “destabilise the northeast”. The paper of the members does not question the accord of 1986 itself.",
+    "s": [
+     "r-org-mizo21"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Saifuddin Chowdhary",
+    "role": "CPI(M), Katwa, in the Lok Sabha",
+    "when": "5 August 1986",
+    "text": "[He] is being discarded like a shop soiled shirt.",
+    "s": [
+     "p-ls-1986-08-05"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Members of the BJP from the north-east",
+    "role": "In a paper for the Prime Minister",
+    "when": "2 August 2021",
+    "text": "[Nehru and Indira Gandhi] were not sensitive [to the hopes of Nagas and Mizos].",
+    "s": [
+     "r-org-mizo21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left demanded respect for elected governments. Why did it vote for a peace that sent one home?",
+    "a": "Because the peace weighed more. Chowdhary spoke of the shirt that is thrown away, and a member from Assam called the change improper under the constitution. But nobody on the Left wanted to let the agreement fail over it. One can understand that after twenty years of war. It remains a small stain: the voters of Mizoram were asked only half a year later. They then confirmed Laldenga with a clear majority.",
+    "s": [
+     "p-ls-1986-08-05",
+     "w-laldenga"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP praises Laldenga today. What did it say when he signed?",
+    "a": "We have not found it. In the debate of August 1986, as far as we could read it, no member of the BJP speaks. It then had two seats in the Lok Sabha, and the end of the debate was not open to us. The words of 2021 come from a time in which the party governs with friends in the whole north-east and needs an answer to the Congress, which celebrates the accord as its own work. That does not make them wrong. But they are not a witness from 1986.",
+    "s": [
+     "p-ls-1986-08-05",
+     "r-org-mizo21"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Dinesh Goswami, party of the new government of Assam, 5 August 1986",
+   "t": "He was for the peace, but “a constitutional impropriety has been committed by the Prime Minister”.",
+   "s": [
+    "p-ls-1986-08-05"
+   ]
+  },
+  {
+   "who": "G. G. Swell, Shillong",
+   "t": "He supported the bills.",
+   "s": [
+    "p-ls-1986-08-05"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why did Laldenga fall in 1988?",
+   "t": "His party split over his way of governing. After that Delhi took over the state. Whether Delhi had a hand in the split is told differently: the BJP says that Rajiv Gandhi dismissed him, others point to the quarrel in the Front.",
+   "s": [
+    "w-laldenga",
+    "r-org-mizo21"
+   ]
+  }
+ ],
+ "people": [
+  "laldenga",
+  "rajiv-gandhi",
+  "indrajit-gupta"
+ ]
+}
