@@ -38,6 +38,7 @@ const PAPERS = {
   toi: { link: /^https:\/\/\S+$/, about: /^The Times of India \d+ \w+ 19\d\d$/ },
   ff: { link: /^https:\/\/archive\.indianliberals\.in\/freedom-first\//, about: /^Freedom First (\d+ )?\w+ 19\d\d page \d+$/ },
   chp: { link: /^https:\/\/paperspast\.natlib\.govt\.nz\/newspapers\//, about: /^The Press \d+ \w+ 19\d\d page \d+$/ },
+  csm: { link: /^https:\/\/www\.csmonitor\.com\//, about: /^The Christian Science Monitor \d+ \w+ 19\d\d$/ },
   spec: { link: /^https:\/\/archive\.spectator\.co\.uk\//, about: /^The Spectator \d+ \w+ 19\d\d page \d+$/ },
   feer: { link: /^https:\/\/frontierweekly\.com\/archive\//, about: /^Far Eastern Economic Review \d+ \w+ 19\d\d$/ },
 };

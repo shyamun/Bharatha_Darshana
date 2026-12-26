@@ -1,0 +1,541 @@
+{
+ "id": "indira-returns-1978",
+ "chapter": 6,
+ "n": 3,
+ "when": "13 August 1977 to 26 December 1978",
+ "start": "1977-08-13",
+ "place": "Bihar, Delhi and Karnataka",
+ "touches": [
+  "bihar",
+  "delhi",
+  "karnataka"
+ ],
+ "pins": [
+  {
+   "n": "Belchi",
+   "lon": 85.56,
+   "lat": 25.42
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Chikmagalur",
+   "lon": 75.77,
+   "lat": 13.32
+  }
+ ],
+ "title": "The woman on the elephant",
+ "oneLine": "In August 1977 a woman without an office rides through a flood. Sixteen months later Parliament sends her to jail, and she stands on a table.",
+ "story": [
+  {
+   "h": "The last mile",
+   "d": "13 August 1977",
+   "p": [
+    {
+     "t": "{indira-gandhi|Indira Gandhi} has lost everything, even her own seat. Then she hears of {#6-janata-1977|Belchi}, where Dalits were burnt. The rain has washed the road away. She goes by car, then by jeep, then behind a tractor. The tractor sticks in the mud. At dusk she comes to the village on the back of an elephant. The picture goes round the country.",
+     "s": [
+      "w-belchi",
+      "k-lhi-indira2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eighty minutes",
+   "d": "3 and 4 October 1977",
+   "p": [
+    {
+     "t": "Home minister {charan-singh|Charan Singh} wants to see her in jail. On a Monday evening police come to her house. She lets them wait and asks for handcuffs. On the way out of the city she sits down on a wall at a railway crossing and asks for the paper of the court. The next morning a judge hears the case for eighty minutes and lets her go, for want of proof.",
+     "s": [
+      "n-tm-1977-10-17",
+      "k-lhi-indira2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The daughter’s town",
+   "d": "5 to 8 November 1978",
+   "p": [
+    {
+     "t": "In January 1978 a judge, J. C. Shah, questions her for three days, and she will not answer. Then a member from the coffee hills of Karnataka gives up his seat for her. Chikmagalur means the town of the younger daughter. Veerendra Patil, once chief minister, stands against her and says no bad word about her person. She wins with about 55 percent.",
+     "s": [
+      "w-shahcomm",
+      "n-tm-1978-11-20",
+      "w-vpatil"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On the table",
+   "d": "19 December 1978",
+   "p": [
+    {
+     "t": "A committee finds that in 1975 she harassed four officials who were collecting facts about {sanjay-gandhi|her son’s} car factory for Parliament. For two weeks the house debates what to do. {morarji-desai|Morarji Desai} asks for expulsion, and for jail until the session ends. 279 vote for it and 138 against. She climbs on a table, greets her people and waits for the police.",
+     "s": [
+      "p-ls-1978-12-18",
+      "n-tm-1979-01-01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A week in Tihar",
+   "d": "19 to 26 December 1978",
+   "p": [
+    {
+     "t": "She goes to the prison in which her opponents sat in 1975. In the streets her followers burn buses, and at least fifteen people die. Two young men of her party take an airliner with toy weapons and ask for her freedom. After a week the session is over, and she walks out. She has no seat again. But everybody is speaking about her.",
+     "s": [
+      "n-tm-1979-01-01",
+      "k-lhi-indira2"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1977-10-17"
+   ],
+   "h": "Empress in Distress",
+   "t": [
+    "Mrs. Gandhi perched herself on a fence and vowed, “I’m sitting here until they show me the court order.”"
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1978-11-20"
+   ],
+   "h": "Indira Is Back",
+   "t": [
+    "Mrs. Gandhi had jailed her most prominent political opponents without a qualm during the 21-month state of emergency",
+    "Still, Indira is a long way from taking power away from Janata, which holds 330 seats in the 542-member lower house."
+   ],
+   "note": {
+    "t": "Fourteen months later she was Prime Minister again.",
+    "s": [
+     "w-ge80"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1979-01-01"
+   ],
+   "h": "Gandhi in the Slammer",
+   "t": [
+    "It was pure soap opera, and India’s most accomplished tearjerker was relishing her leading role."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "13 August 1977",
+    "t": "Indira Gandhi reaches Belchi.",
+    "s": [
+     "w-belchi"
+    ]
+   },
+   {
+    "d": "3 October 1977",
+    "t": "She is arrested, and freed the next day.",
+    "s": [
+     "n-tm-1977-10-17"
+    ]
+   },
+   {
+    "d": "January 1978",
+    "t": "She refuses to answer the Shah Commission.",
+    "s": [
+     "w-shahcomm"
+    ]
+   },
+   {
+    "d": "8 November 1978",
+    "t": "She has won Chikmagalur.",
+    "s": [
+     "n-tm-1978-11-20"
+    ]
+   },
+   {
+    "d": "19 December 1978",
+    "t": "The Lok Sabha expels her and sends her to jail.",
+    "s": [
+     "n-tm-1979-01-01",
+     "p-ls-1978-12-18"
+    ]
+   },
+   {
+    "d": "8 May 1979",
+    "t": "A law sets up special courts for the crimes of the Emergency.",
+    "s": [
+     "w-shahcomm"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "For expulsion and jail",
+    "v": "279",
+    "note": "Against it 138",
+    "s": [
+     "n-tm-1979-01-01"
+    ]
+   },
+   {
+    "k": "Her vote in Chikmagalur",
+    "v": "55 of 100",
+    "note": "Of about 4.5 lakh votes cast",
+    "s": [
+     "n-tm-1978-11-20"
+    ]
+   },
+   {
+    "k": "Dead in the protests",
+    "v": "15",
+    "note": "At least, in one week of December 1978",
+    "s": [
+     "n-tm-1979-01-01"
+    ]
+   },
+   {
+    "k": "Trials for the Emergency that ended in a sentence",
+    "v": "None",
+    "note": "The special courts were stopped in 1980",
+    "s": [
+     "w-shahcomm"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "She smelt of the old order",
+  "right": "A pardon that nobody asked for"
+ },
+ "speakers": {
+  "left": "Jyotirmoy Bosu of the CPI(M), who had begun the case on the car, December 1978, M. N. Govindan Nair’s CPI, and Madhu Limaye, whose complaint it was.",
+  "right": "Subramanian Swamy and Ram Jethmalani of the Janata Party in the same debate, December 1978. Swamy had been a man of the Jana Sangh."
+ },
+ "agree": [
+  {
+   "t": "Nobody stands above Parliament, not even a former Prime Minister. That officials were harassed for doing their work was wrong.",
+   "s": [
+    "p-ls-1978-12-18",
+    "p-ls-1978-12-12"
+   ]
+  },
+  {
+   "t": "The arrest of October 1977 was badly prepared and did the government more harm than her.",
+   "s": [
+    "n-tm-1977-10-17",
+    "k-lhi-indira2"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did she want in Belchi?",
+   "left": {
+    "by": [
+     {
+      "n": "M. Kalyanasundaram of the CPI",
+      "w": "1977"
+     },
+     {
+      "p": "ram-vilas-paswan",
+      "w": "1977"
+     }
+    ],
+    "t": "Votes, says the Left, but the dead were real. Members of the CPI and young socialists had spoken about Belchi in Parliament weeks before her, without an elephant and without a photographer. They asked who owned the land there. She asked nothing of the kind. Yet the labourers came to her with lamps, because the men of the new government had not come. That is a reproach to the Janata Party and its friends, and the Left takes a part of it on itself.",
+    "s": [
+     "p-ls-1977-07-13a",
+     "w-belchi",
+     "k-lhi-indira2"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ram Jethmalani",
+      "w": "1978"
+     },
+     {
+      "p": "subramanian-swamy",
+      "w": "1978"
+     }
+    ],
+    "t": "A stage, says the Right. The same hand that had sent the vans for the men in 1976 now stroked the heads of widows. For men like Subramanian Swamy, who had been hunted in the Emergency, it was hard to look at. The home minister had made it easy for her by speaking of a quarrel of gangs. But the Right also says: she knew how to go to people when others sat in offices and fought about posts. That can be learned from an opponent.",
+    "s": [
+     "p-ls-1977-07-13b",
+     "w-belchi",
+     "p-ls-1978-12-18"
+    ]
+   }
+  },
+  {
+   "q": "Should she have been arrested?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-limaye",
+      "w": "1977"
+     },
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1978"
+     }
+    ],
+    "t": "Yes, but with proof in hand, says the Left. The CPI(M) had sat in her prisons, and Jyotirmoy Bosu had followed the car of her son for years. For him she was “the person who is now standing as an accused person before us”. He wanted trials about the Emergency itself, with the judge’s report as proof. Instead the police came in 1977 with a story about jeeps and an oil contract. A weak case is a gift to the accused.",
+    "s": [
+     "p-ls-1978-12-07",
+     "n-tm-1977-10-17",
+     "w-shahcomm"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "subramanian-swamy",
+      "w": "1978"
+     },
+     {
+      "n": "Ram Jethmalani",
+      "w": "1978"
+     }
+    ],
+    "t": "Of course, says the Right, and much sooner. “She should be sent to jail right away”, Swamy called out in December 1978. “We have said that.” Those who had been locked up without any judge saw no reason to wait. Others warned. Jethmalani, a lawyer, asked the house to do nothing before the accused had been heard. The law had to be better than she had been. In the end the hot heads and the slow lawyers together let her slip.",
+    "s": [
+     "p-ls-1978-12-18",
+     "p-ls-1978-12-07"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to throw her out of Parliament?",
+   "left": {
+    "by": [
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1978"
+     },
+     {
+      "n": "The CPI",
+      "w": "1978"
+     }
+    ],
+    "t": "It was too much, the Left thought, and unwise. The CPI(M) wanted to suspend her until the end of the session, the CPI only to reprimand her. The voters of Chikmagalur had just elected her, and what voters give, a majority should not take. The crime was real: officials who had only collected facts were searched and accused. But the punishment looked like revenge. It also gave the later rulers of India an example that they have used against others.",
+    "s": [
+     "p-ls-1978-12-18",
+     "p-ls-1978-12-12"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "subramanian-swamy",
+      "w": "1978"
+     },
+     {
+      "n": "Ram Jethmalani",
+      "w": "1978"
+     }
+    ],
+    "t": "It was right, says the Right, for otherwise the house would be a joke. Whoever uses the police against people who work for Parliament attacks Parliament itself. “We have decided that this must be finished today”, Jethmalani called when her friends asked for one more delay. The Prime Minister, no friend of loud words, put the motion himself. She had asked for no mercy and shown none. For this side the vote was the one moment in these years in which the house stood up for itself.",
+    "s": [
+     "p-ls-1978-12-18",
+     "n-tm-1979-01-01"
+    ]
+   }
+  },
+  {
+   "q": "Why could she come back?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(M)",
+      "w": "1981"
+     },
+     {
+      "n": "M. Kalyanasundaram of the CPI",
+      "w": "1977"
+     }
+    ],
+    "t": "Because the Janata Party left the poor alone, says the Left. In the countryside the landlords felt that their time had come again, and Belchi was not the last such place. In Delhi the ministers fought. She had a simple story, and she told it barefoot. The CPI(M) later wrote that hope in the Janata had passed over to the governments of the Left in Bengal and Kerala. In the rest of India it passed to her.",
+    "s": [
+     "l-cpim-81",
+     "p-ls-1977-07-13a",
+     "w-belchi"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "subramanian-swamy",
+      "w": "1978"
+     }
+    ],
+    "t": "Because she was never made to answer, says the Right. The special courts came in May 1979, two years late. A few weeks later the government fell, and in 1980 the courts were closed. No minister and no police officer was sentenced for the Emergency. The Right has not forgotten this. When it speaks of the family that stands above the law, it means these sixteen months. And it admits that its own ministers were too busy with each other.",
+    "s": [
+     "w-shahcomm",
+     "p-ls-1978-12-18",
+     "n-tm-1979-01-01"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "jyotirmoy-bosu",
+    "who": "Jyotirmoy Bosu",
+    "role": "CPI(M), Diamond Harbour",
+    "when": "7 December 1978",
+    "text": "The person who is now standing as an accused person before us to-day.",
+    "s": [
+     "p-ls-1978-12-07"
+    ]
+   },
+   {
+    "p": "madhu-limaye",
+    "who": "Madhu Limaye",
+    "role": "Socialist, Janata Party, in his complaint",
+    "when": "Read out on 7 December 1978",
+    "text": "Gross contempt of Parliament and must be punished as a breach of privilege of the House.",
+    "s": [
+     "p-ls-1978-12-07"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "subramanian-swamy",
+    "who": "Subramanian Swamy",
+    "role": "Janata Party, Bombay",
+    "when": "18 December 1978",
+    "text": "She should be sent to jail right away. We have said that.",
+    "s": [
+     "p-ls-1978-12-18"
+    ]
+   },
+   {
+    "who": "Ram Jethmalani",
+    "role": "Janata Party, Bombay",
+    "when": "18 December 1978",
+    "text": "We have decided that this must be finished today.",
+    "s": [
+     "p-ls-1978-12-18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI had been her partner in the Emergency. Was a reprimand not very kind?",
+    "a": "It was. In 1978 the CPI turned away from her and called its own support a mistake. But it still feared the men of the RSS in the government more than her. So it asked for the mildest punishment of all. The CPI(M) asked for more, but it too voted neither for jail nor for expulsion. Both wanted to be rid of her politics, not to make a martyr.",
+    "s": [
+     "p-ls-1978-12-18",
+     "k-cpi-stumble16"
+    ]
+   },
+   {
+    "q": "If Belchi was a crime of landowners, why did she reach the village before the Left?",
+    "a": "It is a fair reproach. The CPI had been strong in Bihar for thirty years, and it had members among the farm labourers of Patna district. Its speakers were right in Parliament and slow on the road. A picture beats a speech. In the elections of 1980 the Congress won thirty of the 54 seats of Bihar, and the communists four.",
+    "s": [
+     "p-ls-1977-07-13a",
+     "w-ge80"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Swamy called for jail “right away”. Was that not the spirit of the Emergency?",
+    "a": "In the words, yes. In the deeds, no. She had a hearing, a debate of two weeks and a week in a cell with a door that everybody knew would open. Her prisoners had waited nineteen months without a judge. But the Right should have seen what others saw. A Parliament that acts as judge in its own case convinces only those who are convinced already.",
+    "s": [
+     "p-ls-1978-12-18",
+     "n-tm-1979-01-01",
+     "p-shah3"
+    ]
+   },
+   {
+    "q": "The Janata Party had two years. Why was nobody sentenced?",
+    "a": "Because it could not decide who should do it. Charan Singh wanted quick arrests, Morarji Desai ordinary courts, and Jethmalani special ones. Shah worked fast and gave three reports. Then the files wandered from desk to desk. When the special courts were ready, the government was not. For the victims of the camps this is the worst chapter of the years of freedom.",
+    "s": [
+     "w-shahcomm",
+     "k-lhi-dual",
+     "p-ls-1978-12-18"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "C. M. Stephen of the Congress, December 1978",
+   "t": "“The proposal to expel is unconstitutional, invalid and against the High Court ruling.”",
+   "s": [
+    "p-ls-1978-12-18"
+   ]
+  },
+  {
+   "who": "Yashwantrao Chavan, leader of the other Congress, 18 December 1978",
+   "t": "Expulsion would make Parliament “look vindictive and small”.",
+   "s": [
+    "p-ls-1978-12-18"
+   ]
+  },
+  {
+   "who": "A. Bala Pajanor of Pondicherry, 18 December 1978",
+   "t": "“I feel that the discussion itself is the punishment.”",
+   "s": [
+    "p-ls-1978-12-18"
+   ]
+  },
+  {
+   "who": "Morarji Desai, as TIME told it, January 1979",
+   "t": "He “had no desire to help Gandhi wrap herself in martyr’s robes”.",
+   "s": [
+    "n-tm-1979-01-01"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "May a house expel a member whom voters have elected?",
+   "t": "In 1978 it did, and lawyers quarrelled about it. In 2007 the Supreme Court said that Parliament has this power, and that judges may look at how it is used. One judge of the five disagreed.",
+   "s": [
+    "p-ls-1978-12-18",
+    "k-ipl-rajaram"
+   ]
+  },
+  {
+   "q": "Did Belchi bring her back?",
+   "t": "Many writers say so. Others point to prices, to the quarrel of the ministers and to the elections in the south, which she had never lost.",
+   "s": [
+    "k-lhi-indira2",
+    "w-ge1977",
+    "w-belchi"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "charan-singh",
+  "morarji-desai",
+  "george-fernandes",
+  "sanjay-gandhi",
+  "jyotirmoy-bosu",
+  "madhu-limaye",
+  "subramanian-swamy",
+  "yashwantrao-chavan"
+ ]
+}

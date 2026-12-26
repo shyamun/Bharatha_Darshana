@@ -1,0 +1,545 @@
+{
+ "id": "election-1980",
+ "chapter": 6,
+ "n": 8,
+ "when": "3 January to 16 December 1980",
+ "start": "1980-01-03",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "bihar",
+  "rajasthan",
+  "madhya-pradesh",
+  "gujarat",
+  "maharashtra",
+  "punjab",
+  "odisha",
+  "tamil-nadu",
+  "haryana",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Medak",
+   "lon": 78.26,
+   "lat": 18.05
+  },
+  {
+   "n": "Amethi",
+   "lon": 81.81,
+   "lat": 26.15
+  }
+ ],
+ "title": "A government that works",
+ "oneLine": "Thirty-four months after the voters threw her out they call her back. Then she loses the one person on whom she leans.",
+ "story": [
+  {
+   "h": "The price of an onion",
+   "d": "Autumn 1979",
+   "p": [
+    {
+     "t": "In the shops everything has become dearer. Trains stand still because coal is missing, and lamps go out. On the radio ministers of {#6-janata-falls-1979|three governments in one summer} blame each other. {indira-gandhi|Indira Gandhi} travels day and night. In her speeches she holds up onions. She does not speak about the Emergency. She promises a government that works.",
+     "s": [
+      "n-tm-1980-01-21",
+      "n-tm-1980-11-24",
+      "p-ls-1980-01-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "351 seats",
+   "d": "3 to 7 January 1980",
+   "p": [
+    {
+     "t": "Nobody has foreseen it. With 43 of 100 votes her party wins two thirds of the seats. The Janata Party falls from 295 seats to 31. {charan-singh|Charan Singh} gets 41. Only in Bengal do the communists stand like a wall, with 38 of 42 seats. {sanjay-gandhi|Sanjay Gandhi}, sentenced to prison in a lower court, now sits in Parliament. A higher court soon frees him.",
+     "s": [
+      "w-ge80",
+      "n-tm-1980-01-21",
+      "w-sanjay",
+      "w-kissa"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine states again",
+   "d": "17 February 1980",
+   "p": [
+    {
+     "t": "She does {#6-janata-1977|what the Janata did in 1977}. On one Sunday the governments of nine states are sent home, from Punjab to Tamil Nadu. Haryana is spared, for its chief minister {bhajan-lal|Bhajan Lal} has come over to her with most of his men. In May the nine states vote. She wins eight of them. Only in Tamil Nadu does {m-g-ramachandran|M. G. Ramachandran} come back.",
+     "s": [
+      "n-csm-1980-02-19",
+      "p-ls-1980-03-11",
+      "n-csm-1980-07-28",
+      "w-bhajanlal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A red aeroplane",
+   "d": "23 June 1980",
+   "p": [
+    {
+     "t": "Sanjay loves flying. On a Monday morning he takes up a small sports plane over Delhi and turns loops, much too low. It falls behind the houses of the embassies. He is 33, and his teacher dies with him. In his party hundreds of members owe him their seats. His brother {rajiv-gandhi|Rajiv}, a pilot who dislikes politics, lights the fire.",
+     "s": [
+      "n-tm-1980-07-07",
+      "n-csm-1980-06-24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new old law",
+   "d": "September to December 1980",
+   "p": [
+    {
+     "t": "Prices still climb, and there is unrest in Assam and in Moradabad. In September comes the National Security Act: a year in jail without a trial. In Parliament {ram-jethmalani|Ram Jethmalani} of the BJP and {somnath-chatterjee|Somnath Chatterjee} of the CPI(M) vote on the same side. It passes. It is in force today.",
+     "s": [
+      "p-ls-1980-12-16",
+      "p-ls-1980-12-15",
+      "w-nsa",
+      "n-tm-1980-11-24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tm-1980-01-21"
+   ],
+   "h": "For Indira: Victory and Vindication",
+   "t": [
+    "The Janata experiment had never worked, because Janata was not a party.",
+    "It was a collage of special interests united on only one issue: Indira must go."
+   ],
+   "front": 2
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-csm-1980-02-19"
+   ],
+   "h": "Mrs. Gandhi sacks nine state governments",
+   "t": [
+    "She consolidated her power Sunday, sacking the governments in nine of the 12 states run by the opposition"
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-csm-1980-06-24"
+   ],
+   "from": "By Carol Honsa, New Delhi",
+   "h": "Mrs. Gandhi loses her powerful heir apparent",
+   "t": [
+    "The death of Sanjay Gandhi in a plane crash Monday plunges the Indian political scene into chaos"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "3 and 6 January 1980",
+    "t": "India votes.",
+    "s": [
+     "w-ge80"
+    ]
+   },
+   {
+    "d": "14 January 1980",
+    "t": "Indira Gandhi is Prime Minister again.",
+    "s": [
+     "k-lhi-indira2"
+    ]
+   },
+   {
+    "d": "17 February 1980",
+    "t": "Nine state governments are dismissed.",
+    "s": [
+     "p-ls-1980-03-11"
+    ]
+   },
+   {
+    "d": "May 1980",
+    "t": "Eight of the nine states elect her party.",
+    "s": [
+     "n-csm-1980-07-28",
+     "w-presrule"
+    ]
+   },
+   {
+    "d": "23 June 1980",
+    "t": "Sanjay Gandhi dies.",
+    "s": [
+     "n-tm-1980-07-07"
+    ]
+   },
+   {
+    "d": "16 December 1980",
+    "t": "The Lok Sabha passes the National Security Bill.",
+    "s": [
+     "p-ls-1980-12-16"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Congress (I)",
+    "v": "353",
+    "note": "Seats, with 43 of 100 votes",
+    "s": [
+     "w-ge80"
+    ]
+   },
+   {
+    "k": "Janata Party",
+    "v": "31",
+    "note": "It had won 295 in 1977",
+    "s": [
+     "n-tm-1980-01-21"
+    ]
+   },
+   {
+    "k": "Left Front in West Bengal",
+    "v": "38 of 42",
+    "note": "Seats for the Lok Sabha",
+    "s": [
+     "w-ge80"
+    ]
+   },
+   {
+    "k": "Turnout",
+    "v": "57 of 100",
+    "note": "Five and a half less than in 1977",
+    "s": [
+     "w-ge80"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Forty-three percent of the truth",
+  "right": "Voters forgive, but do not forget"
+ },
+ "speakers": {
+  "left": "Samar Mukherjee and Somnath Chatterjee of the CPI(M) in the Lok Sabha, January and December 1980, and Nikhil Chakravartty, editor of the left weekly Mainstream, February 1980.",
+  "right": "Ram Jethmalani of the BJP in the Lok Sabha, December 1980. Later: Sudhanshu Trivedi of the BJP, 2024, and Prabhat Jha of the BJP, 2024."
+ },
+ "agree": [
+  {
+   "t": "The voters punished a government that quarrelled more than it governed.",
+   "s": [
+    "p-ls-1980-01-28",
+    "n-tm-1980-01-21"
+   ]
+  },
+  {
+   "t": "Jail without trial came back too quickly. Communists and men of the BJP voted against it together.",
+   "s": [
+    "p-ls-1980-12-16",
+    "p-ls-1980-12-15"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did they call her back?",
+   "left": {
+    "by": [
+     {
+      "p": "samar-mukherjee",
+      "w": "1980"
+     }
+    ],
+    "t": "Because the others had failed, not because they were cured of 1976, says the Left. “Not the slightest self-criticism at all” did Samar Mukherjee hear from her party. And 57 of 100 voters had chosen somebody else. The Janata had left prices to the traders and the villages to the lords. In Bengal, where the poor had got something, she won four seats of 42. For the CPI(M) that was the proof: people do not long for a strong hand if they have land under their feet.",
+    "s": [
+     "p-ls-1980-01-28",
+     "w-ge80"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prabhat Jha",
+      "w": "2024"
+     }
+    ],
+    "t": "Because of a chair on which three men wanted to sit, says the Right. The wreck of the Janata Party had disgusted people. Prabhat Jha writes that the others “did not listen to Atal and Advani and remained silent”. For many voters Indira Gandhi was at least one single person who knew her mind. Men of the RSS, too, are said to have voted for her here and there. The Jana Sangh’s people shared the punishment for a quarrel that others had begun.",
+    "s": [
+     "r-org-jha24",
+     "n-tm-1980-01-21"
+    ]
+   }
+  },
+  {
+   "q": "May she do what the Janata had done?",
+   "left": {
+    "by": [
+     {
+      "n": "Nikhil Chakravartty",
+      "w": "1980"
+     },
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1980"
+     }
+    ],
+    "t": "Neither might, wrote Nikhil Chakravartty, and this made both sides angry. “By and large, democracy means their own party rule for these politicians”, he said, “whether it is the Congress or its opponents.” The house was hardly told. When the papers on the nine states were laid down, Jyotirmoy Bosu announced a walk-out, for the Speaker allowed no debate. From then on the Left asked for a clear limit to this power. The Supreme Court set one in 1994.",
+    "s": [
+     "l-mainstream80",
+     "p-ls-1980-03-11",
+     "w-bommai"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sudhanshu Trivedi",
+      "w": "2024"
+     }
+    ],
+    "t": "No, says the BJP, though its own people had sat in the government of 1977. Sudhanshu Trivedi counts February 1980 among the sins of the Congress against the Constitution. The Akali Dal in Punjab spoke of a step that was “unconstitutional, undemocratic, and totally dictatorial”. The Janata had acted after a vote about freedom, this side says, she acted for revenge. Her home minister smiled and said that the example of 1977 had been “correct”.",
+    "s": [
+     "r-trivedi24",
+     "n-csm-1980-02-19",
+     "l-mainstream80"
+    ]
+   }
+  },
+  {
+   "q": "What did Sanjay Gandhi’s death change?",
+   "left": {
+    "by": [
+     {
+      "n": "Nikhil Chakravartty",
+      "w": "1980"
+     },
+     {
+      "p": "samar-mukherjee",
+      "w": "1980"
+     }
+    ],
+    "t": "It took the driver out of a machine that ran on, says the Left. He had filled the lists with young men who owed everything to him. Editors like Chakravartty saw a party without a programme: “No direction is provided by the political leadership”. That one son should be followed by the other seemed natural to people who had come up in this way. For the Left the family was never the cause. It was the shape in which the rich of India liked to be ruled.",
+    "s": [
+     "l-mainstream80",
+     "n-tm-1980-07-07",
+     "n-csm-1980-06-24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prabhat Jha",
+      "w": "2024"
+     },
+     {
+      "n": "Sudhanshu Trivedi",
+      "w": "2024"
+     }
+    ],
+    "t": "It showed what the Congress had become, says the Right. A foreign reporter heard in those days that the party was now “a personal vehicle for the Gandhis”. The mother turned to the elder son, who did not want it. His brother’s widow {maneka-gandhi|Maneka} was put out of the house in 1982, and in time she came to the BJP. A nation of 680 million waited for the choice of one mother. That, for this side, is the real scandal of 1980.",
+    "s": [
+     "n-csm-1980-06-24",
+     "n-tm-1980-07-07",
+     "w-maneka"
+    ]
+   }
+  },
+  {
+   "q": "Was the National Security Act needed?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1980"
+     },
+     {
+      "n": "Hannan Mollah",
+      "w": "1980"
+     }
+    ],
+    "t": "No, said the Left with one voice. Somnath Chatterjee wanted it “thrown out lock, stock and barrel”. Hannan Mollah called it “an anti-working class measure”, for a paragraph about essential supplies could hit every strike. They had cause to be afraid. A. K. Roy, the member of the miners of Dhanbad, had just been arrested under it. The Left Front in Bengal said that it would never use it, and kept its word.",
+    "s": [
+     "p-ls-1980-12-16",
+     "l-cpim-81"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "ram-jethmalani",
+      "w": "1980"
+     },
+     {
+      "n": "R. K. Mhalgi",
+      "w": "1980"
+     }
+    ],
+    "t": "Not like this, said the BJP. Jethmalani attacked “a completely subjective satisfaction of an executive authority”. An officer thinks that somebody is dangerous, and that is enough. R. K. Mhalgi reminded the house of a promise: the law would not be used against opponents. But speakers of the Congress pointed to Madhya Pradesh, where men of the Jana Sangh had made a “Mini MISA” of their own. Later BJP governments used the act a great deal, above all in Uttar Pradesh.",
+    "s": [
+     "p-ls-1980-12-16",
+     "p-ls-1980-12-15",
+     "k-scroll-nsa21"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), on the National Security Bill",
+    "when": "16 December 1980",
+    "text": "Thrown out lock, stock and barrel.",
+    "s": [
+     "p-ls-1980-12-16"
+    ]
+   },
+   {
+    "who": "Nikhil Chakravartty",
+    "role": "Editor of Mainstream",
+    "when": "23 February 1980",
+    "text": "By and large, democracy means their own party rule for these politicians—whether it is the Congress or its opponents.",
+    "s": [
+     "l-mainstream80"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "ram-jethmalani",
+    "who": "Ram Jethmalani",
+    "role": "BJP, Bombay, on the National Security Bill",
+    "when": "16 December 1980",
+    "text": "… a completely subjective satisfaction of an executive authority.",
+    "s": [
+     "p-ls-1980-12-16"
+    ]
+   },
+   {
+    "who": "Prabhat Jha",
+    "role": "BJP, on the end of the Janata Party",
+    "when": "6 April 2024",
+    "text": "They did not listen to Atal and Advani and remained silent.",
+    "s": [
+     "r-org-jha24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI(M) had voted against Desai in July 1979. Did it help her back into power?",
+    "a": "Its votes were not decisive, but it was part of the noise. The party says that it could not hold up a government that had begun to jail strikers. Its critics say that it looked at Delhi with the eyes of Calcutta. In Bengal a weak centre was good for it. A strong Indira Gandhi was the price, and others paid it. In 1980 the CPI(M) had more seats than ever, and less influence.",
+    "s": [
+     "p-ls-1980-01-28",
+     "p-ls-1979-07-11",
+     "w-ge80"
+    ]
+   },
+   {
+    "q": "The Left complains of 43 percent. With how many votes did it rule Bengal?",
+    "a": "In 1977 with about 46 percent of the votes for nearly four fifths of the seats. The way in which India counts gives much to the first and little to the second. The Left has often asked for another way, in which each party gets seats by its share of votes. It never made this a condition when it had the chance. Those who win by a rule seldom change it.",
+    "s": [
+     "w-ge80",
+     "w-wb77"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did men of the RSS really vote for Indira Gandhi in 1980?",
+    "a": "Many reporters wrote so, and nobody has proved it. The RSS itself told its people only to do their duty. Some of them were angry with the Janata Party, which had made their name a term of abuse. And she had begun to speak a language that pleased Hindus. The Right does not like the question. If the voters of the Hindu side could change over to her, they could change again. In 1984 they did it in crowds.",
+    "s": [
+     "n-tm-1980-01-21",
+     "k-lhi-dual",
+     "w-bjp"
+    ]
+   },
+   {
+    "q": "BJP governments use the National Security Act. Did Jethmalani speak for the party?",
+    "a": "In December 1980 he did. All its members voted against the bill. In opposition every party loves freedom, in office it loves order. Under the BJP the act has been used in Uttar Pradesh even against people accused of killing cows. The High Court has set most of them free. Jethmalani himself was put out of the party in 2013, for other reasons.",
+    "s": [
+     "p-ls-1980-12-16",
+     "k-scroll-nsa21",
+     "w-jethmalani"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Akali Dal, February 1980",
+   "t": "The dismissal was “unconstitutional, undemocratic, and totally dictatorial”.",
+   "s": [
+    "n-csm-1980-02-19"
+   ]
+  },
+  {
+   "who": "Zail Singh, home minister, February 1980",
+   "t": "The step of the Janata government in 1977 had been “correct”, he said now.",
+   "s": [
+    "l-mainstream80"
+   ]
+  },
+  {
+   "who": "Ravindra Varma of the Janata Party, 15 December 1980",
+   "t": "“What they want is to substitute suspicion for evidence.”",
+   "s": [
+    "p-ls-1980-12-15"
+   ]
+  },
+  {
+   "who": "Jagjivan Ram, 28 January 1980",
+   "t": "Poverty was growing beside production, he warned the new house. More steel alone would not help.",
+   "s": [
+    "p-ls-1980-01-28"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why did the aeroplane fall?",
+   "t": "He had no licence for this type and flew far below the allowed height. Some have asked whether somebody had touched the machine. No proof was ever shown.",
+   "s": [
+    "n-tm-1980-07-07",
+    "n-csm-1980-06-24"
+   ]
+  },
+  {
+   "q": "Did prices decide the election?",
+   "t": "They rose by about a fifth in the year before. But she won most where the other parties fought each other, so the way of counting did its part.",
+   "s": [
+    "n-tm-1980-01-21",
+    "w-ge80"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "sanjay-gandhi",
+  "rajiv-gandhi",
+  "maneka-gandhi",
+  "charan-singh",
+  "m-g-ramachandran",
+  "bhajan-lal",
+  "samar-mukherjee",
+  "somnath-chatterjee",
+  "ram-jethmalani",
+  "jyotirmoy-bosu",
+  "jagjivan-ram"
+ ]
+}

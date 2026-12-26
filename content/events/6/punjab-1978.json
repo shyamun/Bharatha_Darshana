@@ -1,0 +1,373 @@
+{
+ "id": "punjab-1978",
+ "chapter": 6,
+ "n": 1,
+ "state": "punjab",
+ "when": "13 April 1978 to 9 September 1981",
+ "start": "1978-04-13",
+ "place": "Amritsar",
+ "touches": [
+  "punjab",
+  "haryana",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Amritsar",
+   "lon": 74.87,
+   "lat": 31.63
+  },
+  {
+   "n": "Karnal",
+   "lon": 76.98,
+   "lat": 29.69
+  },
+  {
+   "n": "Ludhiana",
+   "lon": 75.86,
+   "lat": 30.9
+  }
+ ],
+ "title": "A feast day in Amritsar",
+ "oneLine": "On the birthday of the Khalsa two groups of believers meet with swords and guns. Sixteen people die, and an unknown preacher becomes known.",
+ "story": [
+  {
+   "h": "A guru too many",
+   "d": "Spring 1978",
+   "p": [
+    {
+     "t": "The Nirankaris honour a living guru. For strict Sikhs that is an insult, because their last guru is a book. In April 1978 the Nirankaris want to hold a great meeting in Amritsar, on the holiest day of the year. The government of {parkash-singh-badal|Parkash Singh Badal} has allowed it. His Akali Dal governs together with the Janata Party.",
+     "s": [
+      "w-nirclash",
+      "w-pb77"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirteen and three",
+   "d": "13 April 1978",
+   "p": [
+    {
+     "t": "Some hundred Sikhs set out from the Golden Temple to stop the meeting. A young preacher, {jarnail-singh-bhindranwale|Jarnail Singh Bhindranwale}, has sent them on their way. Swords against rifles: thirteen Sikhs and three Nirankaris lie dead. From the Akal Takht comes the order to have nothing to do with the sect any more.",
+     "s": [
+      "w-nirclash",
+      "k-tri-nirankari",
+      "w-bhindran"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A judgment in another state",
+   "d": "January to April 1980",
+   "p": [
+    {
+     "t": "The trial is moved to Haryana. In January 1980 the judge acquits all 62 accused: they had defended themselves. Many Sikhs feel cheated. The Akali Dal, which calls itself their shield, has let it happen while it governed. In April the leader of the Nirankaris is shot dead in Delhi.",
+     "s": [
+      "w-nirclash",
+      "k-tri-nirankari"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rights, on paper",
+   "d": "October 1978",
+   "p": [
+    {
+     "t": "At the same time the Akali Dal decides in Ludhiana what it wants from Delhi: only army, foreign affairs, money, post and railways should remain with the Centre. Longowal says that nobody wants to leave India. {indira-gandhi|Indira Gandhi} later calls it a paper of separation.",
+     "s": [
+      "w-anandpur"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The editor",
+   "d": "9 September 1981",
+   "p": [
+    {
+     "t": "Lala Jagat Narain, a Hindu and once a member of Parliament, prints newspapers for the whole of Punjab. He writes hard words against Bhindranwale and had been a witness in Karnal. Two men shoot him. The police look for the preacher, and shots fall as he gives himself up. Less than four weeks later he is free, and home minister {zail-singh|Zail Singh} says that there is no evidence.",
+     "s": [
+      "w-jagatnarain",
+      "w-bhindran"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "13 April 1978",
+    "t": "Sixteen people die in Amritsar.",
+    "s": [
+     "w-nirclash"
+    ]
+   },
+   {
+    "d": "October 1978",
+    "t": "The Akali Dal confirms its programme in Ludhiana.",
+    "s": [
+     "w-anandpur"
+    ]
+   },
+   {
+    "d": "4 January 1980",
+    "t": "The court in Karnal acquits all.",
+    "s": [
+     "w-nirclash"
+    ]
+   },
+   {
+    "d": "24 April 1980",
+    "t": "The leader of the Nirankaris is murdered.",
+    "s": [
+     "w-nirclash"
+    ]
+   },
+   {
+    "d": "9 September 1981",
+    "t": "Lala Jagat Narain is murdered.",
+    "s": [
+     "w-jagatnarain"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead on 13 April 1978",
+    "v": "16",
+    "note": "Thirteen Sikhs and three Nirankaris",
+    "s": [
+     "w-nirclash"
+    ]
+   },
+   {
+    "k": "Accused and acquitted",
+    "v": "62",
+    "s": [
+     "w-nirclash"
+    ]
+   },
+   {
+    "k": "Akali Dal and Janata Party",
+    "v": "58 and 25 seats",
+    "note": "Of 117, in June 1977",
+    "s": [
+     "w-pb77"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Votes with holy words",
+  "right": "A divided house"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta of the CPI and the Marxist A. K. Roy in the Lok Sabha, November 1983.",
+  "right": "Suraj Bhan of the BJP in the Lok Sabha, November 1983. Later: Binay Kumar Singh and Iqbal Singh Lalpura in Organiser."
+ },
+ "agree": [
+  {
+   "t": "The Congress helped Bhindranwale at the beginning in order to split the Akali Dal.",
+   "s": [
+    "k-gupta-epw85",
+    "r-org-lalpura25",
+    "p-ls-1983-11-17"
+   ]
+  },
+  {
+   "t": "The Akali government failed on 13 April 1978. It had let both sides come together.",
+   "s": [
+    "w-nirclash",
+    "k-gupta-epw85"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who opened the door to violence?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1983"
+     },
+     {
+      "p": "a-k-roy",
+      "w": "1983"
+     }
+    ],
+    "t": "Those who fetch votes with holy words, says the Left. Indrajit Gupta spoke of a “Frankenstein monster which you have reared”, and he meant the ministers of the Congress. But the Akali Dal had done the same for thirty years. A. K. Roy asked in Parliament “whether the Akali Party is a communal party or a secular party”. In a land of rich farmers and poor labourers, he thought, faith had become a curtain. Behind it hid quarrels over water, prices and work.",
+    "s": [
+     "p-ls-1983-11-17",
+     "k-gupta-epw85"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Suraj Bhan",
+      "w": "1983"
+     },
+     {
+      "n": "Iqbal Singh Lalpura",
+      "w": "2025"
+     }
+    ],
+    "t": "The Congress, says the Right, and only it. “By the late 1970s, Punjab became the ground for a dangerous political experiment”, writes Lalpura, a Sikh and former police officer of the BJP. A preacher was to frighten the Akali Dal. Suraj Bhan asked the ministers why the state had not been put under Delhi after the murder of Jagat Narain. In 1977 his party had governed side by side with the Akali Dal, and it knew the peaceful farmers there.",
+    "s": [
+     "r-org-lalpura25",
+     "p-ls-1983-11-17",
+     "w-pb77"
+    ]
+   }
+  },
+  {
+   "q": "Is the wish for more rights a step out of India?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1983"
+     }
+    ],
+    "t": "No, says the Left. That Delhi should keep army, money and foreign affairs and leave the rest was also said in Calcutta. The CPI(M) had asked for it itself in 1977. Indrajit Gupta called for “a proper settlement” instead of new police laws. Only one thing must not be: a state for one faith. The programme of the Akali Dal had both in it, on different pages. One could have agreed on the first half, he thought, and so taken the wind out of the second.",
+    "s": [
+     "p-ls-1983-11-17",
+     "w-anandpur"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Binay Kumar Singh",
+      "w": "2023"
+     }
+    ],
+    "t": "It can become one, says the Right. In 1977 the Jana Sangh sat at one table with the Akali Dal and did not make much of the paper. Today Organiser sees in it the first stone. In August 1978 the Dal Khalsa was founded, which openly wanted a land of its own. “The Baisakhi incident gave birth” to it, writes Binay Kumar Singh. This side is for strong states, but not for one that calls itself a nation. In 1947 one had seen where that leads.",
+    "s": [
+     "r-org-binay23",
+     "w-anandpur"
+    ]
+   }
+  },
+  {
+   "q": "What about the Hindus of Punjab?",
+   "left": {
+    "by": [
+     {
+      "p": "a-k-roy",
+      "w": "1983"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1983"
+     }
+    ],
+    "t": "They were afraid, and others made business with their fear, says the Left. “It is nothing but very stark communalism”, said Roy of both sides. Papers in Jalandhar wrote against Sikhs, others against Hindus. Indrajit Gupta warned: without unity between Hindus and Sikhs “that will be the end of the State of Punjab”. The communists held marches for peace in the villages, with red flags among turbans. It was dangerous, and few newspapers wrote about it.",
+    "s": [
+     "p-ls-1983-11-17",
+     "k-gupta-epw85",
+     "l-cc-surjeet21"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Suraj Bhan",
+      "w": "1983"
+     }
+    ],
+    "t": "They were left alone, says the Right. Suraj Bhan told the house that Bhindranwale had threatened five thousand Hindus with death, and that nobody arrested him. Jagat Narain had written against the hatred and paid with his life; three years later his son was murdered as well. For the BJP, whose voters in Punjab were traders of the towns, this was no theory. That their own papers had also poured oil on the fire is seldom said there.",
+    "s": [
+     "p-ls-1983-11-17",
+     "w-jagatnarain"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, Basirhat",
+    "when": "17 November 1983",
+    "text": "These bills are no substitute for a proper settlement of Punjab.",
+    "s": [
+     "p-ls-1983-11-17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Suraj Bhan",
+    "role": "BJP, Ambala, in Hindi",
+    "when": "17 November 1983",
+    "text": "You created the Dal Khalsa.",
+    "s": [
+     "p-ls-1983-11-17"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The communists called the Akali Dal communal. Why did they stand beside it in 1977?",
+    "a": "Against the Congress nearly everybody stood beside everybody. The CPI(M) won eight seats that year, more than ever since. It hoped for the small farmers among the Akalis, and it kept quiet about the rest. When the shots fell in 1978, it asked for peace and for an inquiry, but it did not leave the side of the government. It had put the greater enemy in Delhi before the smaller one at home.",
+    "s": [
+     "w-pb77",
+     "k-gupta-epw85"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Jana Sangh’s people sat in Badal’s government in April 1978. What did they do?",
+    "a": "Little that one remembers. The Nirankaris had friends among the Hindu traders of the towns, from whom the party lived, and that may have played a part in the permission. After the dead of Amritsar each partner feared for its own voters. So nobody named the guilt, and the Sikhs on the street believed that the two had come to terms over their heads. Bhindranwale only had to say it aloud.",
+    "s": [
+     "w-nirclash",
+     "w-pb77"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Harchand Singh Longowal on the paper of Anandpur",
+   "t": "The Sikhs have “no designs to get away from India”.",
+   "s": [
+    "w-anandpur"
+   ]
+  },
+  {
+   "who": "Dipankar Gupta, scholar, on the Congress, 1985",
+   "t": "“It ethnicised secular issues in order to marginalise its opponents.”",
+   "s": [
+    "k-gupta-epw85"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who shot first on 13 April?",
+   "t": "The court believed the Nirankaris. Sikh groups say that they were shot down when they were only protesting. Jagat Narain testified that many had died by bullets of the police.",
+   "s": [
+    "w-nirclash"
+   ]
+  }
+ ],
+ "people": [
+  "parkash-singh-badal",
+  "jarnail-singh-bhindranwale",
+  "harchand-singh-longowal",
+  "indira-gandhi",
+  "zail-singh",
+  "indrajit-gupta",
+  "a-k-roy"
+ ]
+}

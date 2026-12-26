@@ -1,0 +1,368 @@
+{
+ "id": "farooq-1984",
+ "chapter": 6,
+ "n": 13,
+ "state": "jammu-and-kashmir",
+ "when": "2 July 1984",
+ "start": "1984-07-02",
+ "place": "Srinagar",
+ "touches": [
+  "jammu-and-kashmir",
+  "ladakh"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Jammu",
+   "lon": 74.86,
+   "lat": 32.73
+  }
+ ],
+ "title": "A letter before breakfast",
+ "oneLine": "In the night thirteen members drive to the governor of Kashmir. In the morning Farooq Abdullah is no longer chief minister.",
+ "story": [
+  {
+   "h": "The doctor from London",
+   "d": "September 1982",
+   "p": [
+    {
+     "t": "When {sheikh-abdullah|Sheikh Abdullah} dies, a whole valley walks behind his coffin. He has made his son {farooq-abdullah|Farooq} his heir, a doctor who had lived in England for years. He is young and popular and seldom careful. His brother-in-law G. M. Shah had waited for the office much longer.",
+     "s": [
+      "w-farooq",
+      "w-gmshah",
+      "k-kl-coup18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No, madam",
+   "d": "1983",
+   "p": [
+    {
+     "t": "{indira-gandhi|Indira Gandhi} wants to go into the election of 1983 side by side with him. He refuses. It becomes a bitter fight, in Jammu Hindus against Muslims, in speeches she had better not have made. He wins 46 of 75 seats. Then he does something that no Abdullah has ever done: he invites the leaders of all parties against her to Srinagar, communists and socialists among them.",
+     "s": [
+      "n-csm-1983-06-10",
+      "w-farooq",
+      "w-jk83"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new governor",
+   "d": "April 1984",
+   "p": [
+    {
+     "t": "The old governor, B. K. Nehru, a cousin of hers, says that a majority must be counted in the house, and refuses to do more. He is moved to Gujarat. In his place comes {jagmohan|Jagmohan}, who had cleared the old city of Delhi in the Emergency.",
+     "s": [
+      "k-kl-coup18",
+      "w-jagmohan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The night of Eid",
+   "d": "2 July 1984",
+   "p": [
+    {
+     "t": "It is the second day of the feast after the fast. After midnight thirteen of Farooq’s members, led by the brother-in-law, drive to the governor’s house in a row of cars. With the Congress they have a majority. Jagmohan gives Farooq a letter: he has lost the trust of the house. Farooq asks for a vote, or for the governor to rule himself. In the evening Shah takes the oath. All thirteen become ministers.",
+     "s": [
+      "k-kl-coup18",
+      "r-org-anantnag26",
+      "k-quint-farooq23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The curfew government",
+   "d": "1984 to 1990",
+   "p": [
+    {
+     "t": "Shah’s government begins with a curfew, and more curfews follow. In 1986 it is dismissed in turn. Farooq makes peace with {rajiv-gandhi|Rajiv Gandhi}, and in 1987 they win an election that few believe in. After that young men go over the mountains and come back with rifles.",
+     "s": [
+      "k-kl-coup18",
+      "w-gmshah",
+      "w-farooq"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-csm-1983-06-10"
+   ],
+   "h": "Strategic Kashmir is divided by conflicting loyalties",
+   "t": [
+    "But the glue that has long held the coveted prize of Kashmir together is beginning to weaken."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "8 September 1982",
+    "t": "Sheikh Abdullah dies. Farooq follows him.",
+    "s": [
+     "w-farooq"
+    ]
+   },
+   {
+    "d": "5 June 1983",
+    "t": "The National Conference wins the election.",
+    "s": [
+     "n-csm-1983-06-10"
+    ]
+   },
+   {
+    "d": "2 July 1984",
+    "t": "Farooq Abdullah is dismissed.",
+    "s": [
+     "k-kl-coup18",
+     "w-gmshah"
+    ]
+   },
+   {
+    "d": "30 July 1984",
+    "t": "Parliament debates it.",
+    "s": [
+     "p-ls-1984-07-30"
+    ]
+   },
+   {
+    "d": "March 1986",
+    "t": "G. M. Shah is dismissed as well.",
+    "s": [
+     "w-gmshah",
+     "k-kl-coup18"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Members who changed sides",
+    "v": "13",
+    "note": "All of them became ministers",
+    "s": [
+     "k-kl-coup18"
+    ]
+   },
+   {
+    "k": "Seats of his party in 1983",
+    "v": "46 of 75",
+    "note": "The Congress won 26",
+    "s": [
+     "w-jk83"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A door slammed shut",
+  "right": "A quarrel in one house"
+ },
+ "speakers": {
+  "left": "Chitta Basu of the Forward Bloc, a small party of the Left, in the Lok Sabha on 30 July 1984.",
+  "right": "Organiser looks back: Anil Gupta, a former general, in 2024, and an article on Anantnag, 2026."
+ },
+ "agree": [
+  {
+   "t": "Out of this quarrel grew the rigged election of 1987, and out of that the war. Few in India would still defend it.",
+   "s": [
+    "k-kl-coup18",
+    "k-quint-farooq23",
+    "r-org-anilgupta24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it lawful?",
+   "left": {
+    "by": [
+     {
+      "n": "Chitta Basu",
+      "w": "1984"
+     }
+    ],
+    "t": "No, said Chitta Basu, it was “in flagrant violation of all the norms of” parliament. “The Governor has no right to usurp the rights of the legislature.” Jagmohan had been “planted there only to play to the tune of New Delhi”. If thirteen men change sides overnight and all become ministers in the evening, one need not ask what they were promised. He demanded that this “defectors’ government” be dismissed at once. The CPI, the CPI(M) and the socialists agreed with him.",
+    "s": [
+     "p-ls-1984-07-30"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "By the letter it was, says the Right. Shah and his people had left, and the Congress had declared that it “has decided to support Gulam Mohammad Shah”. So Farooq had no majority, and the governor drew the conclusion from it. The High Court later held that these were no deserters, but that the party had split. In 1984 the friends of the BJP were not so sure. In the case of Andhra, seven weeks later, its speaker in Parliament said the opposite: only the house can count.",
+    "s": [
+     "r-org-anantnag26",
+     "p-ls-1984-08-21",
+     "k-kl-coup18"
+    ]
+   }
+  },
+  {
+   "q": "Why did she want to be rid of him?",
+   "left": {
+    "by": [
+     {
+      "n": "Chitta Basu",
+      "w": "1984"
+     }
+    ],
+    "t": "Because he had stood by the opposition, says the Left. He had made himself “a co-partner in the struggle for the restoration of democracy”. In the autumn of 1983 communists, socialists and Rama Rao sat together in his city. The talk of friends of Pakistan came only afterwards. To the Left it was a gift that a son of the Sheikh should seek his friends in Delhi and Calcutta, and no longer only in the mosque. She punished him for it. The blow, said Basu, would “spell disaster to the national unity”.",
+    "s": [
+     "p-ls-1984-07-30",
+     "k-kl-coup18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Anil Gupta",
+      "w": "2024"
+     }
+    ],
+    "t": "Because he had offended her, says the Right, and because he let everything slide. Anil Gupta writes that he “fell foul with Indira Gandhi due to a display of obscenity” at one of her meetings in Srinagar. In October 1983 the Indian cricketers were booed there, and pictures of Pakistan’s captain were held up. Farooq let it happen, says this side. It sees no saint in him. For it he and his brother-in-law, the Sheikh and the Congress are all of one kind: families who took turns with the valley.",
+    "s": [
+     "r-org-anilgupta24",
+     "k-kl-coup18",
+     "k-print-cricket83"
+    ]
+   }
+  },
+  {
+   "q": "What would have been different without it?",
+   "left": {
+    "by": [
+     {
+      "n": "Chitta Basu",
+      "w": "1984"
+     }
+    ],
+    "t": "Perhaps everything, says the Left. In 1983 Kashmiris had voted and thought that it counted. A year later they learned that a letter from Delhi weighs more. With the election of 1987 even the rest of their faith went. The men who took up rifles in 1989 had been helpers at the polls two years before. The Left draws a lesson from it that it has repeated ever since: keep one’s word about the rights of the state. In 2019 it stood nearly alone with this.",
+    "s": [
+     "p-ls-1984-07-30",
+     "k-quint-farooq23",
+     "k-kl-coup18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2026"
+     },
+     {
+      "n": "Anil Gupta",
+      "w": "2024"
+     }
+    ],
+    "t": "Not so much, says the Right. The poison had been in the valley for a long time, brought by preachers and by the neighbour. Under Shah, in 1986, temples and houses of Hindus were attacked around Anantnag. Organiser calls it the “dress rehearsal” for the expulsion of 1990. Whoever governed, Farooq or Shah, looked away. So this side does not mourn one government. It says that the special rights had been the mistake, and that it has corrected it.",
+    "s": [
+     "r-org-anantnag26",
+     "r-org-anilgupta24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Chitta Basu",
+    "role": "Forward Bloc, Barasat",
+    "when": "30 July 1984",
+    "text": "The Governor has no right to usurp the rights of the legislature.",
+    "s": [
+     "p-ls-1984-07-30"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Anil Gupta",
+    "role": "Former general, in Organiser",
+    "when": "27 September 2024",
+    "text": "He fell foul with Indira Gandhi due to a display of obscenity.",
+    "s": [
+     "r-org-anilgupta24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left praised Farooq as a man of the nation. Was he also a good chief minister?",
+    "a": "Hardly. Even friends call him careless, and he had not seen the blow coming. In 1984 the Left had to do with his rights, not with his files. But it could have said it. It also kept quiet about the preachers who had helped him in 1983: the head of the great mosque had called on people to vote for him. Whoever praises somebody as a bulwark should look at who is standing on it.",
+    "s": [
+     "k-kl-coup18",
+     "n-csm-1983-06-10"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Jagmohan later became a minister of the BJP. Does the party stand by what he did in 1984?",
+    "a": "It avoids the question. He is honoured there for 1990, when he was governor again and Hindus fled from the valley. For 1984 he had served Indira Gandhi. In his book he says that he only counted heads. He did not call the house together to do it. Vajpayee’s party was against such letters then. It has not said when it changed its mind.",
+    "s": [
+     "k-kl-coup18",
+     "w-jagmohan",
+     "r-org-anantnag26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "P. V. Narasimha Rao, home minister, 30 July 1984, as he was asked for proof",
+   "t": "“Where is confirmation?”",
+   "s": [
+    "p-ls-1984-07-30"
+   ]
+  },
+  {
+   "who": "Farooq Abdullah in his book, 1985",
+   "t": "The installation at midnight “had the approval of Indira Gandhi”.",
+   "s": [
+    "k-kl-coup18"
+   ]
+  },
+  {
+   "who": "Mohammad Sayeed Malik, reporter in Srinagar",
+   "t": "Some spoke of a “day of deliverance”, the others of a “black day”.",
+   "s": [
+    "k-kl-coup18"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Farooq want to be rid of the assembly himself?",
+   "t": "The governor writes that he had asked for it. Farooq says that he had asked only for a vote.",
+   "s": [
+    "k-kl-coup18"
+   ]
+  }
+ ],
+ "people": [
+  "farooq-abdullah",
+  "sheikh-abdullah",
+  "indira-gandhi",
+  "jagmohan",
+  "rajiv-gandhi"
+ ]
+}

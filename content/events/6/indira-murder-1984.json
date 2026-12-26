@@ -1,0 +1,511 @@
+{
+ "id": "indira-murder-1984",
+ "chapter": 6,
+ "n": 12,
+ "when": "30 October to 3 November 1984",
+ "start": "1984-10-31",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "odisha",
+  "west-bengal",
+  "punjab"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.2,
+   "lat": 28.6
+  },
+  {
+   "n": "Bhubaneswar",
+   "lon": 85.82,
+   "lat": 20.29
+  }
+ ],
+ "title": "The wicket gate",
+ "oneLine": "A Wednesday morning, a garden path, two guards. The woman who has shaped India for eighteen years greets them with folded hands.",
+ "care": "This page tells of a murder. What followed it in the streets has a page of its own.",
+ "story": [
+  {
+   "h": "A speech in Bhubaneswar",
+   "d": "30 October 1984",
+   "p": [
+    {
+     "t": "{indira-gandhi|Indira Gandhi} speaks on a field in Odisha. “I am here today, I may not be here tomorrow”, she says. Nobody finds that strange. She has often spoken of death since {#6-blue-star-1984|the army went into the Golden Temple}. In the evening she flies home.",
+     "s": [
+      "k-odishabytes"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“How can we claim to be secular?”",
+   "d": "June to October 1984",
+   "p": [
+    {
+     "t": "After June the head of the secret service had proposed to take all Sikhs out of her guard. She had written that one sentence under the paper and sent it back. Beant Singh had already been moved away. She had asked for him again. She had known him for ten years.",
+     "s": [
+      "n-csm-1984-11-06",
+      "w-indiramurder"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty steps",
+   "d": "31 October, nine in the morning",
+   "p": [
+    {
+     "t": "The actor Peter Ustinov waits on the lawn next door with a camera. She wears no vest against bullets. At the gate in the hedge Beant Singh and young Satwant Singh stand on guard. She greets them. They shoot, and then they let themselves be taken. Minutes later other guards shoot them both; Satwant survives.",
+     "s": [
+      "n-tm-1984-11-12",
+      "n-csm-1984-11-06",
+      "w-indiramurder"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A country waits",
+   "d": "31 October, all day",
+   "p": [
+    {
+     "t": "Her daughter-in-law {sonia-gandhi|Sonia} runs out of the house calling for her. In the hospital the doctors work for hours, though they know. Her son {rajiv-gandhi|Rajiv} is on a tour in Bengal. The state radio and television say nothing. In the evening he takes the oath as Prime Minister. Only then do the people hear it from Delhi.",
+     "s": [
+      "n-tm-1984-11-12",
+      "w-indiramurder",
+      "l-epw-nov84"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The fire by the river",
+   "d": "3 November 1984",
+   "p": [
+    {
+     "t": "On the bank of the Yamuna he lights the wood. Guests have come from more than sixty countries. A few miles away people hide in cellars because they wear a turban. Satwant Singh and a helper, Kehar Singh, are hanged in 1989. In December 1984 Rajiv Gandhi wins more seats than anybody before or after him.",
+     "s": [
+      "w-indiramurder",
+      "l-epw-nov84",
+      "w-rajiv"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-csm-1984-11-06"
+   ],
+   "h": "How security faltered in Gandhi slaying",
+   "t": [
+    "The assassination of Indira Gandhi, carried out with clockwork precision, has exposed an extraordinary intelligence failure.",
+    "How can we claim to be secular?"
+   ],
+   "note": {
+    "t": "The second sentence is what she had written when she was asked to send away her Sikh guards.",
+    "s": [
+     "n-csm-1984-11-06"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1984-11-12"
+   ],
+   "h": "Indira Gandhi: Death in the Garden",
+   "t": [
+    "At 9:08 last Wednesday morning, Indira Gandhi folded her hands in front of her face.",
+    "It was to be her last word."
+   ],
+   "front": 2
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-csm-1984-11-01"
+   ],
+   "h": "The life of Indira Gandhi",
+   "t": [
+    "A chapter of Indian history came to a close Wednesday with the assassination of Indira Gandhi.",
+    "She had ruled the world’s largest democracy for 16 of the last 19 years."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "30 October 1984",
+    "t": "She speaks in Bhubaneswar.",
+    "s": [
+     "k-odishabytes"
+    ]
+   },
+   {
+    "d": "31 October 1984, about 9:10",
+    "t": "Two of her guards shoot her.",
+    "s": [
+     "n-csm-1984-11-06",
+     "n-tm-1984-11-12"
+    ]
+   },
+   {
+    "d": "31 October 1984, evening",
+    "t": "Rajiv Gandhi becomes Prime Minister.",
+    "s": [
+     "w-indiramurder",
+     "l-epw-nov84"
+    ]
+   },
+   {
+    "d": "3 November 1984",
+    "t": "She is cremated by the river.",
+    "s": [
+     "w-indiramurder"
+    ]
+   },
+   {
+    "d": "6 January 1989",
+    "t": "Satwant Singh and Kehar Singh are hanged.",
+    "s": [
+     "w-indiramurder"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Years as Prime Minister",
+    "v": "16",
+    "note": "Between 1966 and 1984",
+    "s": [
+     "n-csm-1984-11-01"
+    ]
+   },
+   {
+    "k": "Age of the younger guard",
+    "v": "22",
+    "note": "He had been in her guard for five months",
+    "s": [
+     "w-indiramurder"
+    ]
+   },
+   {
+    "k": "Hours until the state television said it",
+    "v": "More than 10",
+    "s": [
+     "w-indiramurder"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A great woman and a broken house",
+  "right": "Brave, and a danger to the state"
+ },
+ "speakers": {
+  "left": "Saradish Roy of the CPI(M) and Geeta Mukherjee of the CPI in the Lok Sabha, January 1985, and the Economic and Political Weekly, a paper of the Left, November 1984. Later: Mohit Sen, 1994.",
+  "right": "C. Janga Reddy, one of the two members of the BJP in the Lok Sabha of January 1985. Later: Organiser, 2007, 2010 and 2021."
+ },
+ "agree": [
+  {
+   "t": "She had courage. In January 1985 speakers of all parties said so.",
+   "s": [
+    "p-ls-1985-01-17"
+   ]
+  },
+  {
+   "t": "She had used Bhindranwale and paid for it. Later writers on both sides agree on that.",
+   "s": [
+    "l-epw-nov84",
+    "r-org-gupte10"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did she give to India?",
+   "left": {
+    "by": [
+     {
+      "n": "Saradish Roy",
+      "w": "1985"
+     },
+     {
+      "n": "Mohit Sen",
+      "w": "1994"
+     }
+    ],
+    "t": "A back that did not bend, says part of the Left. Her policy among the nations “enabled India to resist the imperialist pressures and our Party had supported this policy”, said Saradish Roy of the CPI(M). At home the same party had fought her for fifteen years. Mohit Sen, her most faithful friend among communists, went much further. It was she “who set this ancient land and our people” in motion, he wrote: banks for all, bread from their own fields, the bomb test, and Bangladesh.",
+    "s": [
+     "p-ls-1985-01-17",
+     "l-mohitsen94"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "C. Janga Reddy",
+      "w": "1985"
+     },
+     {
+      "n": "Organiser",
+      "w": "2021"
+     }
+    ],
+    "t": "Pride before the world, said the Right at her grave. “She was a bold lady”, said Janga Reddy of the BJP, and had “glorified India and its history”. For 1971 this side has always praised her. Today the tone has changed. She left “nothing behind of any redeeming value”, one could read in Organiser in 2021. What she gave with one hand, the bomb and the victory, she took with the other, because she put her own office above the law.",
+    "s": [
+     "p-ls-1985-01-17",
+     "r-org-indira21"
+    ]
+   }
+  },
+  {
+   "q": "Why did she have to die?",
+   "left": {
+    "by": [
+     {
+      "n": "Saradish Roy",
+      "w": "1985"
+     },
+     {
+      "n": "Geeta Mukherjee",
+      "w": "1985"
+     }
+    ],
+    "t": "Because others wanted India weak, said the communists. “The foreign hand behind her assassination is clearly visible”, declared Saradish Roy. Geeta Mukherjee asked in the same hour: “Who were the conspirators behind this dastardly assassination?” The court found two men and a helper, and no foreign power. Other voices on the Left looked nearer home. The Economic and Political Weekly wrote that she had encouraged the preacher herself and let a peace with the Akali Dal slip away in 1983.",
+    "s": [
+     "p-ls-1985-01-17",
+     "l-epw-nov84",
+     "w-indiramurder"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2010"
+     },
+     {
+      "n": "Organiser",
+      "w": "2007"
+     }
+    ],
+    "t": "Because of Punjab, says the Right, and Punjab was her work. Organiser wrote in 2010 that she had not learnt that “wrong means do not justify right ends”. To divide the Akali Dal she had made a preacher great. To win back what was lost she sent tanks. A column of 2007 is harder still: she played “the communal card” there, “carelessly and ruthlessly”. That she kept her Sikh guards is honoured on this side, too. It was noble, and it cost her life.",
+    "s": [
+     "r-org-gupte10",
+     "r-org-dynasty07",
+     "n-csm-1984-11-06"
+    ]
+   }
+  },
+  {
+   "q": "May a son follow his mother on the same day?",
+   "left": {
+    "by": [
+     {
+      "n": "Economic and Political Weekly",
+      "w": "1984"
+     }
+    ],
+    "t": "No, wrote the Left’s weekly while the pyre was still glowing. “The succession: a private matter” stood above its note. The oath in such haste was the move of a “small band of politicians and key bureaucrats loyal to the Nehru household”. The cabinet had elders. The party was asked two days later. For communists it is a principle that nobody inherits a place. But it was not a crowd of nobles that had left this party so empty, said the paper, it was she herself.",
+    "s": [
+     "l-epw-nov84",
+     "k-out-comrades22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Rasal Singh",
+      "w": "2021"
+     },
+     {
+      "n": "Organiser",
+      "w": "2007"
+     }
+    ],
+    "t": "No, says the Right, and it has made this its great theme. “Party run by the family, for the family, and by the family”, writes Rasal Singh. In 1984 it began for all to see: a pilot who had been in politics for three years became the master of 700 million. The voters agreed to it, and by a huge number. Therefore this side says that India had to grow up first. Its own parties have sons and daughters in office as well, but not at the top of the BJP.",
+    "s": [
+     "r-org-rasal21",
+     "r-org-dynasty07",
+     "n-csm-1984-11-02"
+    ]
+   }
+  },
+  {
+   "q": "Did she leave the house of the state stronger or weaker?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1985"
+     },
+     {
+      "n": "Economic and Political Weekly",
+      "w": "1984"
+     }
+    ],
+    "t": "Weaker, say the socialists and most Marxists. “If she felt that the Constitution came in the way, she did not hesitate to modify the Constitution”, said Madhu Dandavate in his words of farewell. Judges, governors, her own party: all of them had learned to look at her face. “She dismantled the party”, wrote the weekly, “with a clear purposiveness”. Mohit Sen contradicts them all. To him the CPI(M) had “preferred anarchy to Indiraji”.",
+    "s": [
+     "p-ls-1985-01-17",
+     "l-epw-nov84",
+     "l-mohitsen94"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2021"
+     },
+     {
+      "n": "Organiser",
+      "w": "2010"
+     }
+    ],
+    "t": "Weaker, says the Right as well. The Emergency “proved that Indira was authoritarian in character”, writes Organiser. Its men had sat in jail for it. In its book page of 2010 the same paper is milder. She had given up her power in 1977 of her own will, and with foreign lands she had known how to deal. “A contemporary political assessment of Indira Gandhi cannot but be harsh”, it quotes from her biographer. History may judge otherwise.",
+    "s": [
+     "r-org-indira21",
+     "r-org-gupte10"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Geeta Mukherjee",
+    "role": "CPI, Panskura",
+    "when": "17 January 1985",
+    "text": "The most attractive quality in her was determination and courage.",
+    "s": [
+     "p-ls-1985-01-17"
+    ]
+   },
+   {
+    "p": "madhu-dandavate",
+    "who": "Madhu Dandavate",
+    "role": "Socialist of the Janata Party, Rajapur",
+    "when": "17 January 1985",
+    "text": "We shared with her the love of the country.",
+    "s": [
+     "p-ls-1985-01-17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "C. Janga Reddy",
+    "role": "BJP, Hanamkonda",
+    "when": "17 January 1985",
+    "text": "We would find that she was a bold lady.",
+    "s": [
+     "p-ls-1985-01-17"
+    ]
+   },
+   {
+    "who": "Organiser",
+    "role": "Weekly close to the RSS",
+    "when": "16 June 2021",
+    "text": "Indira was authoritarian in character.",
+    "s": [
+     "r-org-indira21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI stood by her in the Emergency, the CPI(M) against her. Who on the Left was right about her?",
+    "a": "Each says: we. In 1978 the CPI called its support a mistake. Mohit Sen did not, and went his own way. The CPI(M) had seen a dictator in 1975 and a shield against America in 1984, and it was the same woman. The Left could never decide whether she was a half ally or a clever enemy. Perhaps that was just her art.",
+    "s": [
+     "l-mohitsen94",
+     "p-ls-1985-01-17"
+    ]
+   },
+   {
+    "q": "The communists saw a foreign hand. No court has found it. Why did they say it so surely?",
+    "a": "Because it fitted into their picture. 1984 was the time of missiles, of Afghanistan and of weapons for Pakistan. Whoever weakened India helped Washington, so it must have been Washington. The commission of inquiry even turned its suspicion on a man from her own office. That the hand might have been two men from villages in Punjab, full of anger about a temple, was too simple for a party that explains everything.",
+    "s": [
+     "p-ls-1985-01-17",
+     "w-indiramurder"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right cheered her victory in 1971 and mourned her in January 1985. Today the Right finds nothing good in her. What has changed?",
+    "a": "The opponent. In the first years after her death the party was small and could be generous. Since 2014 the BJP governs, and the Congress of her family stands against it. So the Emergency is remembered every June with a day of its own, and the war of 1971 as the work of the soldiers. Older men of the RSS speak of her with more respect than the young ones on the net.",
+    "s": [
+     "r-org-indira21",
+     "p-ls-1985-01-17",
+     "k-samvidhan24"
+    ]
+   },
+   {
+    "q": "The Right condemns families in politics. How many sons and daughters sit in its own rows?",
+    "a": "Many, in the states above all, and it has allied itself with whole family parties, from Punjab to Maharashtra. Maneka Gandhi, the other daughter-in-law, was a minister of the BJP, and her son sat in Parliament for it. The answer is that a child may stand for a seat but may not own the party. The voters hear this and find that the line is thin.",
+    "s": [
+     "r-org-rasal21",
+     "w-maneka",
+     "w-badal"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Beant Singh, one of the two guards, after the shots",
+   "t": "“I’ve done what I had to do. You do what you want to do.”",
+   "s": [
+    "n-tm-1984-11-12"
+   ]
+  },
+  {
+   "who": "Saifuddin Soz of the National Conference, 17 January 1985",
+   "t": "“If she inherited a great India, she left it as a greater India.”",
+   "s": [
+    "p-ls-1985-01-17"
+   ]
+  },
+  {
+   "who": "Indira Gandhi to a visitor, as TIME remembered it",
+   "t": "“I am frequently attacked. But I’m not afraid.”",
+   "s": [
+    "n-tm-1984-11-12b"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why were the guards shot after they had been taken?",
+   "t": "It was reported that Beant Singh had reached for a gun. Not everybody believed it.",
+   "s": [
+    "n-csm-1984-11-06",
+    "n-tm-1984-11-12",
+    "w-indiramurder"
+   ]
+  },
+  {
+   "q": "When did she die?",
+   "t": "The hospital announced it in the early afternoon. A reporter heard that she had no pulse at 9:12 already.",
+   "s": [
+    "n-csm-1984-11-06",
+    "w-indiramurder"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "rajiv-gandhi",
+  "sonia-gandhi",
+  "madhu-dandavate",
+  "jarnail-singh-bhindranwale"
+ ]
+}

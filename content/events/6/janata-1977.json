@@ -1,0 +1,532 @@
+{
+ "id": "janata-1977",
+ "chapter": 6,
+ "n": 1,
+ "when": "24 March to July 1977",
+ "start": "1977-03-24",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "bihar",
+  "rajasthan",
+  "madhya-pradesh",
+  "haryana",
+  "himachal-pradesh",
+  "punjab",
+  "odisha",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.61
+  },
+  {
+   "n": "Lucknow",
+   "lon": 80.95,
+   "lat": 26.85
+  }
+ ],
+ "title": "The prisoners take over",
+ "oneLine": "In March 1977 people who sat in jail a few weeks ago become ministers of India. Two old men decide who shall lead them.",
+ "story": [
+  {
+   "h": "Two old men choose",
+   "d": "22 to 24 March 1977",
+   "p": [
+    {
+     "t": "The Janata Party has won, and three men want to lead it: {morarji-desai|Morarji Desai}, {jagjivan-ram|Jagjivan Ram} and {charan-singh|Charan Singh}. The new members do not vote. Each writes a note, and {jayaprakash-narayan|Jayaprakash Narayan} and {j-b-kripalani|J. B. Kripalani}, almost ninety, read them. They name Morarji Desai, who is 81. Jagjivan Ram speaks of a murder of democracy and stays away from the oath. He joins a few days later.",
+     "s": [
+      "k-open-morarji22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An odd cabinet",
+   "d": "March and April 1977",
+   "p": [
+    {
+     "t": "{atal-bihari-vajpayee|Atal Bihari Vajpayee} of the old Jana Sangh gets foreign affairs, {l-k-advani|L. K. Advani} radio and press. {george-fernandes|George Fernandes}, a socialist who won his seat from a prison cell, is minister of industry before long. The case against him is dropped. Railwaymen who lost their work after the strike of 1974 get it back. The newspapers may write what they like.",
+     "s": [
+      "w-morarjimin",
+      "w-janata",
+      "w-baroda-dyn",
+      "p-ls-1979-03-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine letters",
+   "d": "18 to 30 April 1977",
+   "p": [
+    {
+     "t": "In nine states the Congress still governs, though it has just lost nearly every seat there. On 18 April Charan Singh writes to the nine chief ministers. He asks them to send their assemblies home, for this alone would be “consistent with constitutional precedents and democratic practices”. Six states go to the Supreme Court and lose. The acting President, B. D. Jatti, hesitates for a day. Then he signs.",
+     "s": [
+      "p-sc-rajasthan77",
+      "w-jatti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ten states vote",
+   "d": "June 1977",
+   "p": [
+    {
+     "t": "In Bihar, Uttar Pradesh, Madhya Pradesh, Rajasthan, Haryana, Himachal Pradesh and Odisha the Janata Party wins clearly. In Punjab it governs with the Akali Dal. In West Bengal it wants seventy of every hundred places on the common list. The communists refuse, stand alone {#6-operation-barga-1978|and win}. In Tamil Nadu a film star, {m-g-ramachandran|M. G. Ramachandran}, takes office.",
+     "s": [
+      "w-e77",
+      "w-wb77",
+      "w-mgr"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Smoke over Belchi",
+   "d": "27 May to July 1977",
+   "p": [
+    {
+     "t": "On 27 May armed men tie up eleven labourers in the village of Belchi in Bihar, shoot them and burn them. Eight are Dalits. In July the home minister tells Parliament of a clash between two gangs. A young member from Hajipur, {ram-vilas-paswan|Ram Vilas Paswan}, answers that this was a war of caste. {#6-indira-returns-1978|Another politician} hears of Belchi, too.",
+     "s": [
+      "w-belchi",
+      "p-ls-1977-07-13a",
+      "p-ls-1977-07-13b"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-spec-1977-06-18"
+   ],
+   "h": "India under Desai",
+   "t": [
+    "Nevertheless, the present Cabinet is as stable and united as any Cabinet in a democracy can hope to be."
+   ],
+   "note": {
+    "t": "A year later the ministers of health and of home affairs left it in anger.",
+    "s": [
+     "n-tm-1978-07-17"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 March 1977",
+    "t": "Morarji Desai takes the oath.",
+    "s": [
+     "k-open-morarji22",
+     "w-morarjimin"
+    ]
+   },
+   {
+    "d": "18 April 1977",
+    "t": "Charan Singh asks nine chief ministers to dissolve their assemblies.",
+    "s": [
+     "p-sc-rajasthan77"
+    ]
+   },
+   {
+    "d": "30 April 1977",
+    "t": "The nine states come under President’s rule.",
+    "s": [
+     "w-presrule",
+     "w-jatti"
+    ]
+   },
+   {
+    "d": "27 May 1977",
+    "t": "Eleven men are killed at Belchi.",
+    "s": [
+     "w-belchi"
+    ]
+   },
+   {
+    "d": "June 1977",
+    "t": "Elections in ten states.",
+    "s": [
+     "w-e77"
+    ]
+   },
+   {
+    "d": "25 July 1977",
+    "t": "Neelam Sanjiva Reddy becomes President.",
+    "s": [
+     "w-morarjimin"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "State governments sent home",
+    "v": "9",
+    "note": "All of the Congress, on one day",
+    "s": [
+     "w-jatti",
+     "w-presrule"
+    ]
+   },
+   {
+    "k": "Uttar Pradesh, June 1977",
+    "v": "352 of 425",
+    "note": "Seats for the Janata Party",
+    "s": [
+     "w-e77"
+    ]
+   },
+   {
+    "k": "Members from the old Jana Sangh",
+    "v": "93",
+    "note": "Of the 295 of the Janata alliance, the largest part",
+    "s": [
+     "w-bjp",
+     "w-morarjimin"
+    ]
+   },
+   {
+    "k": "Killed at Belchi",
+    "v": "11",
+    "note": "Eight of them Dalits",
+    "s": [
+     "w-belchi"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A new roof over old houses",
+  "right": "India can breathe again"
+ },
+ "speakers": {
+  "left": "M. Kalyanasundaram of the CPI in the Lok Sabha, July 1977, and the socialist writer Tariq Ali, 1977. Later: the CPI(M), 1981.",
+  "right": "L. K. Advani, minister of information, in the Lok Sabha in 1979, and Kanwar Lal Gupta of Delhi. Later: Arun Jaitley, 2018."
+ },
+ "agree": [
+  {
+   "t": "The freedom of 1977 was real. Papers wrote, prisoners went home, and people lost their fear.",
+   "s": [
+    "p-ls-1979-03-23",
+    "r-jaitley3",
+    "l-ali-nlr77"
+   ]
+  },
+  {
+   "t": "The killing at Belchi was no clash of gangs. It was a crime against the poorest.",
+   "s": [
+    "p-ls-1977-07-13a",
+    "p-ls-1977-07-13b",
+    "w-belchi"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whose government was this?",
+   "left": {
+    "by": [
+     {
+      "n": "Tariq Ali",
+      "w": "1977"
+     },
+     {
+      "n": "The CPI(M)",
+      "w": "1981"
+     }
+    ],
+    "t": "Not one of the poor, says the Left, though the poor had made it. Tariq Ali saw a “cartel dominated by right-wing parties”. Rich farmers stood behind Charan Singh, traders behind the Jana Sangh, old Congressmen behind Desai. The CPI(M) was milder. It stayed outside, gave its votes and later wrote that the Janata had been “the main bulwark against one-party dictatorship”. But it warned from the first day that a party without a common idea would soon look for enemies inside.",
+    "s": [
+     "l-ali-nlr77",
+     "l-cpim-81",
+     "w-janata"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1979"
+     },
+     {
+      "p": "arun-jaitley",
+      "w": "2018"
+     }
+    ],
+    "t": "The government of those who had resisted, says the Right. For the first time men from the RSS sat in a cabinet of India, and the sky did not fall. Advani calls it the first task of the new government “to restore the credibility of the media”. Arun Jaitley, who had been in jail as a student, remembers “an air of freedom in the entire country”. For this side 1977 proved that India could be governed without the Congress and without the family of Nehru.",
+    "s": [
+     "p-ls-1979-03-23",
+     "r-jaitley3",
+     "w-bjp"
+    ]
+   }
+  },
+  {
+   "q": "Was enough done with the new freedom?",
+   "left": {
+    "by": [
+     {
+      "n": "M. Kalyanasundaram of the CPI",
+      "w": "1977"
+     }
+    ],
+    "t": "Too little, says the Left. Four months after the change M. Kalyanasundaram of the CPI told Parliament that “the police has not changed. They are the same as they were during the British regime.” There were commissions for the wrongs of the Emergency, but he asked: “Has any single arrest been made?” His own party had stood by Indira Gandhi, and he was reminded of it. Still, the question was fair. Officers who had filled the vans in 1976 kept their chairs in 1977.",
+    "s": [
+     "p-ls-1977-07-13a",
+     "p-shah3"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1979"
+     },
+     {
+      "n": "Om Prakash Tyagi",
+      "w": "1977"
+     }
+    ],
+    "t": "Much, says the Right, and more than others gave back later. The censor went. The two houses could be reported again. Advani set up a committee on radio and television and wanted to make All India Radio “an autonomous corporation”. The bill came, but the government fell before it was law. Om Prakash Tyagi, once of the Jana Sangh, asked for a new commission on the police. It was set up, and its reports still lie on the table of every government.",
+    "s": [
+     "p-ls-1979-03-23",
+     "p-ls-1977-07-13a",
+     "p-sc-prakash06"
+    ]
+   }
+  },
+  {
+   "q": "What did Belchi show?",
+   "left": {
+    "by": [
+     {
+      "n": "M. Kalyanasundaram of the CPI",
+      "w": "1977"
+     },
+     {
+      "p": "ram-vilas-paswan",
+      "w": "1977"
+     }
+    ],
+    "t": "That a new government does not make a new village. “Harijans were burnt alive”, said Kalyanasundaram, and the home minister spoke of “a clash between two armed gangs”. The young socialist Ram Vilas Paswan told the house that it was caste against caste, and that the police came only in the evening. The Left drew the conclusion that it always draws: as long as a few own the land, the others can be killed on it. The men of property voted for the Janata, too.",
+    "s": [
+     "p-ls-1977-07-13a",
+     "w-belchi"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kanwar Lal Gupta",
+      "w": "1979"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "1979"
+     }
+    ],
+    "t": "That hatred of caste is older than any government, says the Right. The guilty were found and tried, and in 1983 the Supreme Court upheld two death sentences, a rare thing in such cases. Speakers of the Jana Sangh denied that things had become worse. More was written about them, because papers were free to write again. But this side admits that the words of the home minister hurt the new government. A friend of the farmers had spoken before he had read the report.",
+    "s": [
+     "w-belchi",
+     "k-print-belchi23",
+     "p-ls-1977-07-13b"
+    ]
+   }
+  },
+  {
+   "q": "Could it last?",
+   "left": {
+    "by": [
+     {
+      "n": "Tariq Ali",
+      "w": "1977"
+     },
+     {
+      "p": "samar-mukherjee",
+      "w": "1979"
+     }
+    ],
+    "t": "No, said Tariq Ali at once, for its parts were united only against somebody. The CPI(M) hoped a little longer. In July 1979 Samar Mukherjee asked in Parliament how his party could still support ministers who took to the ways of the ruler before. On prices, on wages and on land the new men did what the old ones had done. The people who had hoped for more turned away, one after the other.",
+    "s": [
+     "l-ali-nlr77",
+     "p-ls-1979-07-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kanwar Lal Gupta",
+      "w": "1979"
+     }
+    ],
+    "t": "It should have lasted, says the Right, and it could have. In the last debate Kanwar Lal Gupta, a man of the Jana Sangh from Delhi, called out: “The alternative to Janata today is chaos and nothing else.” His friends had given up their own party, their flag and many claims. What broke the government was the quarrel of three old men for one chair. This side learned from it to trust a party with one idea more than a house with many doors.",
+    "s": [
+     "p-ls-1979-07-11",
+     "w-bjp",
+     "n-tm-1978-07-17"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "M. Kalyanasundaram",
+    "role": "CPI, Tiruchirapalli",
+    "when": "13 July 1977",
+    "text": "Has any single arrest been made or any case booked or registered?",
+    "s": [
+     "p-ls-1977-07-13a"
+    ]
+   },
+   {
+    "p": "ram-vilas-paswan",
+    "who": "Ram Vilas Paswan",
+    "role": "Socialist, elected for the Janata alliance",
+    "when": "11 August 1982",
+    "text": "All our Ministers belong to the upper castes.",
+    "s": [
+     "p-ls-1982-08-11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "Minister of information",
+    "when": "23 March 1979",
+    "text": "The new Government’s first task was to restore the credibility of the media.",
+    "s": [
+     "p-ls-1979-03-23"
+    ]
+   },
+   {
+    "p": "arun-jaitley",
+    "who": "Arun Jaitley",
+    "role": "BJP, a student leader in 1977",
+    "when": "26 June 2018",
+    "text": "There was an air of freedom in the entire country.",
+    "s": [
+     "r-jaitley3"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI(M) opposes it when Delhi dismisses states. Why was it quiet in April 1977?",
+    "a": "Because it won by it. The Congress governments that fell were hated, and one of them ruled Bengal, where the CPI(M) had been hunted for years. The election in June brought the party to power for 34 years. In February 1980 Indira Gandhi used the same letter of the law against nine other governments. Then the Left called it an attack on the states. The rule that it asks for today would have forbidden both.",
+    "s": [
+     "p-sc-rajasthan77",
+     "w-e77",
+     "w-leftfront",
+     "n-csm-1980-02-19"
+    ]
+   },
+   {
+    "q": "The CPI had supported the Emergency. What right had it to ask for arrests in 1977?",
+    "a": "Little, and it knew it. M. Kalyanasundaram’s party had stood beside Indira Gandhi until the last day and had shrunk to seven seats. In 1978 its own congress called that support a mistake. But his question about Belchi was no less right for it. A party that has erred may still say that people have been burnt alive.",
+    "s": [
+     "w-ge1977",
+     "k-cpi-stumble16",
+     "p-ls-1977-07-13a"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Janata dismissed nine elected governments. Was that not the method of Indira Gandhi?",
+    "a": "The Right answers that the voters had spoken a month before, and that it went back to the voters at once. The Supreme Court let it pass. But the court also said that it could hardly judge such things, and that was an open door. Indira Gandhi walked through it in 1980. A judge of our time calls the reason of 1977 “puerile”. In 1992 four governments of the BJP itself fell by the same article.",
+    "s": [
+     "p-sc-rajasthan77",
+     "k-dh-356",
+     "n-csm-1980-02-19"
+    ]
+   },
+   {
+    "q": "Men of the RSS came into the cabinet. Had the voters been told?",
+    "a": "They knew that the Jana Sangh was part of the Janata Party. Its men stood on the lists, and nobody hid their past. What had not been told was that the partners had never agreed about it. Charan Singh had asked in 1976 that nobody should belong to both, and got no answer. So the quarrel that broke the party in 1979 sat at the table from the first evening.",
+    "s": [
+     "k-lhi-dual",
+     "w-bjp"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "B. C. Kamble of the Republican Party, the party of Ambedkar, 13 July 1977",
+   "t": "He called the killing at Belchi a return to a “barberic age” and asked how Harijans should be protected by the men who hate them.",
+   "s": [
+    "p-ls-1977-07-13b"
+   ]
+  },
+  {
+   "who": "Rano M. Shaiza, member for Nagaland, 13 July 1977",
+   "t": "“A new party and a new government have come to power.” She asked for a new police for the hills, too.",
+   "s": [
+    "p-ls-1977-07-13b"
+   ]
+  },
+  {
+   "who": "F. H. Mohsin of the Congress, 13 July 1977",
+   "t": "“The first power that you used was to dissolve these assemblies and bring President’s rule.”",
+   "s": [
+    "p-ls-1977-07-13b"
+   ]
+  },
+  {
+   "who": "The Supreme Court, 6 May 1977",
+   "t": "The judges would step in only if such a power were grossly misused.",
+   "s": [
+    "p-sc-rajasthan77"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the vote for the Prime Minister fair?",
+   "t": "The members had been promised a vote and wrote notes instead. Jagjivan Ram believed to the end that he would have won. A letter that Charan Singh signed in hospital decided it. One writer says that he had not understood it.",
+   "s": [
+    "k-open-morarji22"
+   ]
+  },
+  {
+   "q": "May Delhi dissolve an assembly because the ruling party has lost an election for Parliament?",
+   "t": "The court of 1977 did not stop it. In 1994, in the case of Bommai, nine judges set much stricter limits.",
+   "s": [
+    "p-sc-rajasthan77",
+    "w-bommai"
+   ]
+  }
+ ],
+ "people": [
+  "morarji-desai",
+  "jagjivan-ram",
+  "charan-singh",
+  "jayaprakash-narayan",
+  "j-b-kripalani",
+  "atal-bihari-vajpayee",
+  "l-k-advani",
+  "george-fernandes",
+  "ram-vilas-paswan",
+  "arun-jaitley",
+  "samar-mukherjee"
+ ]
+}

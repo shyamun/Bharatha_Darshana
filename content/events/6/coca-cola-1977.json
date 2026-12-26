@@ -1,0 +1,501 @@
+{
+ "id": "coca-cola-1977",
+ "chapter": 6,
+ "n": 2,
+ "when": "8 August 1977 to 1978",
+ "start": "1977-08-08",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "karnataka",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Mysore",
+   "lon": 76.64,
+   "lat": 12.3
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.94
+  }
+ ],
+ "title": "Sixty percent and a secret",
+ "oneLine": "A minister asks an American company for sixty percent of its shares and for the recipe of a brown drink. It would rather go.",
+ "story": [
+  {
+   "h": "A strange question in Parliament",
+   "d": "8 August 1977",
+   "p": [
+    {
+     "t": "{jyotirmoy-bosu|Jyotirmoy Bosu} of the CPI(M) asks about a lemonade. {george-fernandes|George Fernandes}, the new minister of industry, has the figures ready. Coca-Cola came with 6.6 lakh rupees. It has sent home 6.87 crore in foreign money. Under a law of 1973 it must now become an Indian company, with no more than forty percent in foreign hands. And it must bring its knowledge to India.",
+     "s": [
+      "p-ls-1977-08-08",
+      "n-tm-1977-08-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The vault in Atlanta",
+   "d": "Autumn 1977",
+   "p": [
+    {
+     "t": "The company would give up the shares. It will not give up the recipe. Only ten people in the world are said to know it, and there is a part in it called 7X that nobody has ever copied. Then the government stops the paper that is needed to bring in the syrup. The factories stand still. About 6,000 people work for the Indian bottlers.",
+     "s": [
+      "n-tm-1977-08-22",
+      "p-ls-1977-08-08",
+      "k-tri-double7"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "IBM goes as well",
+   "d": "November 1977",
+   "p": [
+    {
+     "t": "The makers of the great computers are asked the same. IBM came in 1951, at the invitation of Nehru. It owns everything by itself, all over the world, and does not want a partner. In November it says that it will leave. It sells its 125 old machines cheaply. 57 foreign firms close their works in India rather than share them.",
+     "s": [
+      "n-tm-1977-11-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A drink called 77",
+   "d": "1977 and 1978",
+   "p": [
+    {
+     "t": "In Mysore state chemists have mixed a cola of their own. A state bakery bottles it. A member of Parliament, {h-v-kamath|H. V. Kamath}, wins a prize for the name: Double Seven, after the year in which freedom came back. At the great fair in Delhi people queue for it. In December Fernandes reserves 504 goods for small workshops.",
+     "s": [
+      "w-double7",
+      "k-tri-double7",
+      "p-ls-1977-12-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Notes that are worth nothing",
+   "d": "16 January 1978",
+   "p": [
+    {
+     "t": "On a January evening the radio says that notes of 1,000, 5,000 and 10,000 rupees are no longer money. The finance minister, {h-m-patel|H. M. Patel}, wants to hit black money. The governor of the Reserve Bank is against it. Few people have ever seen such a note. Double Seven dies quietly when Indira Gandhi returns in 1980. In 1993 Coca-Cola comes back.",
+     "s": [
+      "w-notes78",
+      "w-double7",
+      "k-quint-gf19"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tm-1977-08-22"
+   ],
+   "h": "India May Swallow Coke",
+   "t": [
+    "Climaxing a four-year campaign against multinational companies in general and Coca-Cola in particular, the government in effect demanded that Coke turn over its secret drink formulas",
+    "Said he: “The manufacture of beverages should be Indianized.”"
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1977-11-28"
+   ],
+   "h": "IBM Withdraws from India",
+   "t": [
+    "A total of 57 foreign firms have decided to close down their Indian plants rather than meet demands"
+   ],
+   "note": {
+    "t": "The demand was that at least sixty percent of such a firm should belong to Indians.",
+    "s": [
+     "p-ls-1977-08-08"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1973",
+    "t": "A law on foreign money says that foreign firms may hold at most forty percent.",
+    "s": [
+     "n-tm-1977-11-28",
+     "p-ls-1977-08-08"
+    ]
+   },
+   {
+    "d": "8 August 1977",
+    "t": "George Fernandes speaks on Coca-Cola in Parliament.",
+    "s": [
+     "p-ls-1977-08-08"
+    ]
+   },
+   {
+    "d": "November 1977",
+    "t": "IBM says that it will leave India.",
+    "s": [
+     "n-tm-1977-11-28"
+    ]
+   },
+   {
+    "d": "23 December 1977",
+    "t": "The new industrial policy: 504 goods for small workshops.",
+    "s": [
+     "p-ls-1977-12-23"
+    ]
+   },
+   {
+    "d": "16 January 1978",
+    "t": "The high bank notes lose their value.",
+    "s": [
+     "w-notes78"
+    ]
+   },
+   {
+    "d": "October 1993",
+    "t": "Coca-Cola returns.",
+    "s": [
+     "k-quint-gf19"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Sent abroad by Coca-Cola",
+    "v": "6.87 crore rupees",
+    "note": "After an investment of 6.6 lakh, as the minister said",
+    "s": [
+     "p-ls-1977-08-08"
+    ]
+   },
+   {
+    "k": "Goods kept for small workshops",
+    "v": "504",
+    "note": "It had been 180",
+    "s": [
+     "p-ls-1977-12-23"
+    ]
+   },
+   {
+    "k": "Foreign firms that closed",
+    "v": "57",
+    "note": "Rather than take Indian partners",
+    "s": [
+     "n-tm-1977-11-28"
+    ]
+   },
+   {
+    "k": "Of the old notes that came back",
+    "v": "75 to 93 of 100",
+    "note": "The sources differ",
+    "s": [
+     "w-notes78"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A lemonade against a nation",
+  "right": "Our own hands, our own goods"
+ },
+ "speakers": {
+  "left": "George Fernandes, the socialist minister, 1977, Jyotirmoy Bosu, and Krishna Chandra Halder of the CPI(M), 1979. Also C. K. Chandrappan of the CPI, 1978.",
+  "right": "H. M. Patel, finance minister, 1978. Later writers of the swadeshi movement: Sujay Iyer, 2020, Satish Kumar and S. Lingamurthy, both 2025, after Dattopant Thengadi."
+ },
+ "agree": [
+  {
+   "t": "A foreign company has to keep the laws of the land. Nobody in Parliament said that Coca-Cola should be free of them.",
+   "s": [
+    "p-ls-1977-08-08",
+    "p-ls-1977-07-08"
+   ]
+  },
+  {
+   "t": "Small workshops give more work for each rupee than great mills. Socialists and followers of Thengadi both said so.",
+   "s": [
+    "p-ls-1977-07-08",
+    "r-org-thirdway20"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to let Coca-Cola go?",
+   "left": {
+    "by": [
+     {
+      "p": "george-fernandes",
+      "w": "1977"
+     },
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1977"
+     }
+    ],
+    "t": "Yes, says the Left, and it was a socialist who did it. George Fernandes had figures: a company that brought 6.6 lakh and took out crores, for a drink that no hungry child needs. He would be “selective”, he said. “There shall be no collaboration for brassiers and biscuits.” Jyotirmoy Bosu wanted to know more. Why had the Indian recipe from Mysore, ready since 1975, lain in a drawer? Had somebody in Delhi been paid to forget it?",
+    "s": [
+     "p-ls-1977-08-08",
+     "p-ls-1977-07-08",
+     "n-tm-1977-08-22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Satish Kumar",
+      "w": "2025"
+     },
+     {
+      "p": "dattopant-thengadi",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, says the side of swadeshi on the Right as well. Satish Kumar of the Swadeshi Jagran Manch calls {dattopant-thengadi|Dattopant Thengadi} a man “firmly rooted in the ideology of Swadeshi”. A nation that drinks what others mix will one day think what others say. On this the socialist from Mangalore and the man of the RSS agreed, and that is rare. The friends of the free market on the Right were silent in 1977. They spoke later, when the queue at the shop had become too long.",
+    "s": [
+     "r-org-thengadi25",
+     "r-org-opswadeshi25"
+    ]
+   }
+  },
+  {
+   "q": "Who should make shoes and soap?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-limaye",
+      "w": "1977"
+     },
+     {
+      "p": "george-fernandes",
+      "w": "1977"
+     }
+    ],
+    "t": "Small people, said the socialists. Madhu Limaye told Parliament in Hindi that only small and cottage industries can end unemployment. He wanted great firms kept out of what a village can make. Fernandes promised one office in every district “to deal with all requirements of small and village industries”. The communists liked the aim but not the means. A workshop without credit, they said, becomes the servant of the big buyer, and its workers have no union.",
+    "s": [
+     "p-ls-1977-07-08",
+     "p-ls-1977-12-23",
+     "p-ls-1979-04-18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sujay Iyer",
+      "w": "2020"
+     }
+    ],
+    "t": "Families and small owners, says the Right that follows Thengadi. He looked for a third way between the state that owns all and the few who own all. “Communism has collapsed, and capitalism is on the decline”, one of his sentences goes. His answer was millions of small firms. So the list of 504 goods pleased him more than any five-year plan. Others on the Right count what it cost: shirts, toys and tools that stayed small for ever, while China built factories.",
+    "s": [
+     "r-org-thirdway20",
+     "p-ls-1977-12-23"
+    ]
+   }
+  },
+  {
+   "q": "Did the great companies feel it?",
+   "left": {
+    "by": [
+     {
+      "n": "Krishna Chandra Halder",
+      "w": "1979"
+     }
+    ],
+    "t": "Hardly, said the CPI(M) after two years. “The Coca Cola was nationalised but many others have entered India to earn fabulous profits”, Krishna Chandra Halder told the house in 1979. “The multi-nationals are having the best of their times, particularly the West Germans.” The houses of Tata and Birla had grown as well. A brown drink had been thrown out with much noise, and through the back door came the makers of machines and medicines. That is what the Left calls a show.",
+    "s": [
+     "p-ls-1979-04-18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "S. Lingamurthy",
+      "w": "2025"
+     }
+    ],
+    "t": "They felt it, and they learned to wait, says the Right. Today foreign firms sell soap, phones and drinks in every village. Their goods, writes S. Lingamurthy, drain “national wealth” and strengthen “foreign economies”. Swadeshi is for him “a practical necessity”. But he turns to the buyer, not to the policeman. Under a government of the BJP foreign money may come nearly everywhere, and the country is asked to make better things itself. That is another road than that of 1977.",
+    "s": [
+     "r-org-opswadeshi25",
+     "r-org-thirdway20"
+    ]
+   }
+  },
+  {
+   "q": "What did the dead bank notes do?",
+   "left": {
+    "by": [
+     {
+      "n": "C. K. Chandrappan",
+      "w": "1978"
+     }
+    ],
+    "t": "Too little, said the CPI. As the paper was laid on the table in February 1978, C. K. Chandrappan asked why the note of a hundred rupees was left out. The notes of a thousand were rare. Whoever had a chest full of black money had long bought land and gold with it. The Left was for hard steps against the rich. It thought that this one looked harder than it was. Of the notes most came back to the banks.",
+    "s": [
+     "p-ls-1978-02-20",
+     "w-notes78"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1978"
+     }
+    ],
+    "t": "They showed courage, says the Right. H. M. Patel, the finance minister, came from the party of free enterprise and had no love for controls. Still he signed, against the advice of the governor I. G. Patel, because hidden money buys elections. In 2016 a Prime Minister of the BJP took this step again, with notes that everybody used. Then the queues were long, and the quarrel is still open. In both cases nearly all of the paper found its way home.",
+    "s": [
+     "w-notes78",
+     "k-bs-demo16",
+     "p-ls-1978-02-20"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "george-fernandes",
+    "who": "George Fernandes",
+    "role": "Minister of industry",
+    "when": "8 July 1977",
+    "text": "There shall be no collaboration for brassiers and biscuits.",
+    "s": [
+     "p-ls-1977-07-08"
+    ]
+   },
+   {
+    "who": "Krishna Chandra Halder",
+    "role": "CPI(M), Durgapur",
+    "when": "18 April 1979",
+    "text": "The multi-nationals are having the best of their times.",
+    "s": [
+     "p-ls-1979-04-18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "dattopant-thengadi",
+    "who": "Dattopant Thengadi",
+    "role": "Founder of the union BMS, as Organiser quotes him",
+    "when": "2020",
+    "text": "Communism has collapsed, and capitalism is on the decline, but its demise is being delayed.",
+    "s": [
+     "r-org-thirdway20"
+    ]
+   },
+   {
+    "who": "S. Lingamurthy",
+    "role": "Writer in Organiser",
+    "when": "13 July 2025",
+    "text": "Swadeshi is no longer an ideological aspiration—it is a practical necessity.",
+    "s": [
+     "r-org-opswadeshi25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "India sent IBM away and later became a land of software. Did the Left misjudge the future?",
+    "a": "Some socialists did think that computers take work away, and unions fought them for years. But the going of IBM also opened a door. A state company and new Indian firms had to look after the old machines and learned how. Whether India would have been faster with IBM, nobody can prove. What is certain is that Fernandes thought of partners and not of software.",
+    "s": [
+     "n-tm-1977-11-28",
+     "k-quint-gf19"
+    ]
+   },
+   {
+    "q": "The state made a cola of its own and lost money. Why should a state sell lemonade?",
+    "a": "It should not, many on the Left say today. Double Seven came from a public bakery that baked good bread. The people drank it out of curiosity and went over to Thums Up. The idea was to save the jobs of the bottlers, about 6,000. For that a loan would have been enough. A government that wants to steer steel and power need not stir sugar into water.",
+    "s": [
+     "w-double7",
+     "p-ls-1977-08-08"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP praises swadeshi. Why does Coca-Cola sell in every village now?",
+    "a": "Because the Right has two souls. The swadeshi movement wants Indian goods, and the ministers want foreign money. In 1993 the BJP was in opposition when Coca-Cola came back. In office after 1998 it did not send it away again, though George Fernandes sat in its cabinet as minister of defence. Organiser writes proudly that Narendra Modi has opened “all the major sectors” to foreign investors.",
+    "s": [
+     "k-quint-gf19",
+     "r-org-thirdway20"
+    ]
+   },
+   {
+    "q": "H. M. Patel cancelled notes against the advice of the bank. Was that wise?",
+    "a": "The governor thought that such a step brings little and frightens honest people. The ministers wanted a sign. In 1978 the damage was small, because only the rich had such notes. In 2016 it was nearly all the money in the country. Friends of the government speak of tax payers who came out of the dark. Critics speak of a lost year for small trade. Both can point to numbers.",
+    "s": [
+     "w-notes78",
+     "k-bs-demo16"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Coca-Cola, August 1977",
+   "t": "It would accept Indian owners, but wanted to keep control of the quality and the secret of the syrup.",
+   "s": [
+    "n-tm-1977-08-22"
+   ]
+  },
+  {
+   "who": "K. P. Unnikrishnan of the Congress, 8 July 1977",
+   "t": "On the goods of cottage workers: “Markets have no use for their products.”",
+   "s": [
+    "p-ls-1977-07-08"
+   ]
+  },
+  {
+   "who": "R. Venkataraman of the Congress, 23 December 1977",
+   "t": "The policy of 1956 had been adopted by the whole house, he said. A minister could not simply read out another one.",
+   "s": [
+    "p-ls-1977-12-23"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was Coca-Cola thrown out, or did it leave?",
+   "t": "The minister had given it until April 1978. It left before that, when it no longer got the paper for its syrup. Both words are in use.",
+   "s": [
+    "p-ls-1977-08-08",
+    "n-tm-1977-08-22",
+    "k-tri-double7"
+   ]
+  },
+  {
+   "q": "What share did India ask for?",
+   "t": "The law allowed forty percent in foreign hands. Many articles today write by mistake that sixty percent could stay foreign.",
+   "s": [
+    "p-ls-1977-08-08",
+    "n-tm-1977-08-22",
+    "k-quint-gf19"
+   ]
+  }
+ ],
+ "people": [
+  "george-fernandes",
+  "jyotirmoy-bosu",
+  "h-m-patel",
+  "h-v-kamath",
+  "madhu-limaye",
+  "dattopant-thengadi",
+  "morarji-desai"
+ ]
+}

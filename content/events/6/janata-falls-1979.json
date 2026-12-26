@@ -1,0 +1,518 @@
+{
+ "id": "janata-falls-1979",
+ "chapter": 6,
+ "n": 7,
+ "when": "11 July to 22 August 1979",
+ "start": "1979-07-11",
+ "place": "Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  }
+ ],
+ "title": "Twenty-three days, and no Parliament",
+ "oneLine": "On a Wednesday in July somebody proposes a vote that nobody takes seriously. Four days later the Prime Minister is gone.",
+ "story": [
+  {
+   "h": "The handkerchief",
+   "d": "Summer 1978",
+   "p": [
+    {
+     "t": "{morarji-desai|Morarji Desai} comes home from America. His health minister {raj-narain|Raj Narain} holds out a handkerchief with perfume. Desai snaps that he spreads a bad smell about the party elsewhere. Raj Narain and {charan-singh|Charan Singh} have to leave. Charan Singh had said that the people take the ministers for “a bunch of impotents”. In January 1979 he is back, as minister of finance.",
+     "s": [
+      "n-tm-1978-07-17",
+      "w-charan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Whose man are you?",
+   "d": "1977 to 1979",
+   "p": [
+    {
+     "t": "Under the quarrel of the old men lies another one. The men of the Jana Sangh also belong to the RSS. May a member of the Janata Party do that? {madhu-limaye|Madhu Limaye}, a socialist, says no: the RSS must open its doors to all, or its people must choose. They will not choose. For them the RSS is a mother and no party.",
+     "s": [
+      "l-limaye79",
+      "k-lhi-dual",
+      "r-org-jha24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A routine motion",
+   "d": "11 to 15 July 1979",
+   "p": [
+    {
+     "t": "{yashwantrao-chavan|Yashwantrao Chavan}, leader of the opposition, says that only God can save the country, and asks for a vote. Nobody takes it seriously. Then members of the Janata Party stand up and walk over to Raj Narain, first ten, then more every hour. {george-fernandes|George Fernandes} defends the government in a great speech and leaves it. On 15 July Desai resigns before the count.",
+     "s": [
+      "n-tm-1979-07-30",
+      "p-ls-1979-07-11",
+      "p-ls-1979-07-12",
+      "w-georgef"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two lists",
+   "d": "16 to 28 July 1979",
+   "p": [
+    {
+     "t": "Desai and Charan Singh each bring the President a list. On each stand 279 names. Some stand on both. The President believes Charan Singh and asks him to prove it in Parliament. Behind him stands {indira-gandhi|Indira Gandhi}, whom he had arrested in 1977. On 28 July the farmer’s son from Meerut takes the oath.",
+     "s": [
+      "n-tm-1979-08-06",
+      "k-print-charan19",
+      "w-charan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fifteen minutes",
+   "d": "20 to 22 August 1979",
+   "p": [
+    {
+     "t": "She wants the special courts closed. He refuses. The evening before the vote she drops him. On 20 August he resigns, a quarter of an hour before the house meets. {jagjivan-ram|Jagjivan Ram} hopes to become the first Dalit Prime Minister. The President does not call him and orders elections. In October {jayaprakash-narayan|Jayaprakash Narayan} dies.",
+     "s": [
+      "k-print-charan19",
+      "n-tm-1979-09-03",
+      "w-jp"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-tm-1978-07-17"
+   ],
+   "h": "Janata’s Bad Smell",
+   "t": [
+    "As the leader stepped out into the 102° summer sizzle of New Delhi, Narain held out a scented handkerchief.",
+    "Brushing the offer aside, Desai snapped: “You put perfume here, but you spread a bad smell about the party elsewhere.”"
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1979-07-30"
+   ],
+   "h": "Desai’s Defeat",
+   "t": [
+    "A situation has been reached where only God can save the country.",
+    "At the time no one took the motion very seriously."
+   ],
+   "front": 1
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tm-1979-08-06"
+   ],
+   "h": "Lust for Office?",
+   "t": [
+    "It was an Indian version of political poker.",
+    "Each claimed to have 279 supporters in the Lok Sabha (lower house), nine more than necessary to form a majority government."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 July 1978",
+    "t": "Charan Singh and Raj Narain leave the cabinet.",
+    "s": [
+     "w-charan",
+     "n-tm-1978-07-17"
+    ]
+   },
+   {
+    "d": "11 July 1979",
+    "t": "The vote of no confidence is proposed.",
+    "s": [
+     "p-ls-1979-07-11"
+    ]
+   },
+   {
+    "d": "15 July 1979",
+    "t": "Morarji Desai resigns.",
+    "s": [
+     "w-morarjimin",
+     "k-lhi-dual"
+    ]
+   },
+   {
+    "d": "28 July 1979",
+    "t": "Charan Singh becomes Prime Minister.",
+    "s": [
+     "k-print-charan19",
+     "w-charan"
+    ]
+   },
+   {
+    "d": "20 August 1979",
+    "t": "He resigns before Parliament has met once.",
+    "s": [
+     "k-print-charan19",
+     "n-tm-1979-09-03"
+    ]
+   },
+   {
+    "d": "8 October 1979",
+    "t": "Jayaprakash Narayan dies.",
+    "s": [
+     "w-jp"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Days as Prime Minister with full powers",
+    "v": "23",
+    "note": "28 July to 20 August 1979",
+    "s": [
+     "w-charan"
+    ]
+   },
+   {
+    "k": "Days in Parliament as Prime Minister",
+    "v": "0",
+    "note": "He is the only one",
+    "s": [
+     "k-print-charan19"
+    ]
+   },
+   {
+    "k": "Names on each of the two lists",
+    "v": "279",
+    "note": "270 were enough",
+    "s": [
+     "n-tm-1979-08-06"
+    ]
+   },
+   {
+    "k": "Life of the Janata government",
+    "v": "28 months",
+    "note": "From March 1977 to July 1979",
+    "s": [
+     "w-morarjimin"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Two loyalties cannot serve one house",
+  "right": "Broken for the sake of a chair"
+ },
+ "speakers": {
+  "left": "Madhu Limaye, the socialist who pressed the question of the RSS, 1979, and Samar Mukherjee of the CPI(M) in the debate of July 1979.",
+  "right": "Yadvendra Dutt and Kanwar Lal Gupta of the old Jana Sangh in the debate of July 1979. Later: Prabhat Jha of the BJP, 2024."
+ },
+ "agree": [
+  {
+   "t": "Ambition did more harm than ideas. Both blame old men who all wanted the same office.",
+   "s": [
+    "p-ls-1979-07-11",
+    "r-org-jha24",
+    "n-tm-1979-08-06"
+   ]
+  },
+  {
+   "t": "That a Prime Minister governed by the grace of his opponent was a bad end for a good beginning.",
+   "s": [
+    "n-tm-1979-08-06",
+    "n-tm-1979-09-03",
+    "k-print-charan19"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the RSS the reason, or the excuse?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-limaye",
+      "w": "1979"
+     }
+    ],
+    "t": "The reason, says Madhu Limaye. He had sat in jail with them and had hoped. “From their behaviour I concluded that they had no intention of changing.” The RSS would have to open itself to Muslims and Christians and “accept the ideal of a secular democratic state”. In states ruled by the Janata Party there were riots, and teachers of the RSS came into schools. One cannot build a party with people who take their orders from another house, he thought. So it had to be said, even if it hurt.",
+    "s": [
+     "l-limaye79",
+     "k-lhi-dual"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Yadvendra Dutt",
+      "w": "1979"
+     },
+     {
+      "n": "Prabhat Jha",
+      "w": "2024"
+     }
+    ],
+    "t": "An excuse, says the Right. For two years nobody had minded. “I am proud to be an RSS man”, Yadvendra Dutt told the house in July 1979. Everybody had known that in 1977 when the Jana Sangh brought a third of the seats. Then Charan Singh needed a reason to go, and the socialists gave him one. Vajpayee and Advani answered that the RSS was their mother organisation. A son does not leave his mother because a neighbour asks him to.",
+    "s": [
+     "p-ls-1979-07-12",
+     "r-org-jha24",
+     "w-bjp"
+    ]
+   }
+  },
+  {
+   "q": "Who broke the house?",
+   "left": {
+    "by": [
+     {
+      "p": "samar-mukherjee",
+      "w": "1979"
+     },
+     {
+      "n": "Kalyan Jain",
+      "w": "1979"
+     }
+    ],
+    "t": "The Prime Minister and those who held him, says the Left. Desai had listened to nobody. Kalyan Jain, a socialist, said that the gap between rich and poor had not become smaller. Samar Mukherjee asked how one could still support a government that turned to the ways of 1975. C. M. Stephen of the Congress mocked that Desai was “the prisoner of RSS and Jana Sangh”. In the end the CPI(M) was ready to vote against him, together with the party that it hated most.",
+    "s": [
+     "p-ls-1979-07-11",
+     "n-tm-1979-07-30"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kanwar Lal Gupta",
+      "w": "1979"
+     }
+    ],
+    "t": "Charan Singh and the socialists did, says the Right. The Jana Sangh had asked for little and had stayed to the last hour. Its people voted for a Prime Minister who was not one of them. Kanwar Lal Gupta begged Chavan to take his motion back: “The alternative to Janata today is chaos and nothing else.” Two weeks later there was a Prime Minister whom nobody had elected, on the shoulders of Indira Gandhi. For this side that was treason to the voters of 1977.",
+    "s": [
+     "p-ls-1979-07-11",
+     "n-tm-1979-08-06",
+     "k-print-charan19"
+    ]
+   }
+  },
+  {
+   "q": "What did Charan Singh stand for?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-limaye",
+      "w": "1979"
+     }
+    ],
+    "t": "For the farmer who owns his field, says the Left, and that is half a truth and half a danger. The socialists went with him because he spoke for the backward castes and against the RSS. He was the first Prime Minister who had smelt of a village. But the labourer without land did not find himself in his speeches. The communists remembered Belchi and his “clash between two gangs”. Limaye took the risk. Later he wrote that it had led to nothing.",
+    "s": [
+     "l-limaye79",
+     "w-charan",
+     "p-ls-1977-07-13a"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prabhat Jha",
+      "w": "2024"
+     }
+    ],
+    "t": "For himself, said the men of the Jana Sangh in 1979. They were bitter. They had carried him in 1977 and had seen him come to terms with the woman whom he had wanted in jail. Today the Right speaks in another tone. In 2024 the government of Narendra Modi gave him the highest honour of the country, the Bharat Ratna. Farmers in the west of Uttar Pradesh had asked for it for years, and an election was near.",
+    "s": [
+     "r-org-jha24",
+     "w-charan",
+     "n-tm-1979-08-06"
+    ]
+   }
+  },
+  {
+   "q": "Can many parties govern India together?",
+   "left": {
+    "by": [
+     {
+      "p": "samar-mukherjee",
+      "w": "1980"
+     }
+    ],
+    "t": "Yes, if they agree on something, says the Left. The Janata had only an enemy in common. “We supported the Janata Government on condition of defence of democracy”, said Samar Mukherjee afterwards. In Bengal and in Kerala the Left governed with a written programme and several partners, and it held for years. From 1989 on Delhi learned it, too. The mistake of 1979 was to melt four parties into one that had never spoken with each other.",
+    "s": [
+     "p-ls-1980-01-28",
+     "w-leftfront",
+     "n-tm-1979-07-30"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kanwar Lal Gupta",
+      "w": "1979"
+     },
+     {
+      "n": "Prabhat Jha",
+      "w": "2024"
+     }
+    ],
+    "t": "Not if each partner may blackmail the others, says the Right. It took two lessons from this summer. The first was to have a party of its own again, with its own flag and nobody who asks about its mother. That party was born nine months later as {#6-bjp-1980|the BJP}. The second was to keep friends outside the house and to treat them well. Vajpayee governed from 1998 with more than twenty parties and lasted six years.",
+    "s": [
+     "r-org-jha24",
+     "w-bjp",
+     "p-ls-1979-07-11"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "madhu-limaye",
+    "who": "Madhu Limaye",
+    "role": "General secretary of the Janata Party until the split",
+    "when": "1979",
+    "text": "I have no faith in the utterances of these people.",
+    "s": [
+     "l-limaye79"
+    ]
+   },
+   {
+    "p": "samar-mukherjee",
+    "who": "Samar Mukherjee",
+    "role": "CPI(M), Howrah",
+    "when": "28 January 1980",
+    "text": "We supported the Janata Government on condition of defence of democracy.",
+    "s": [
+     "p-ls-1980-01-28"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Yadvendra Dutt",
+    "role": "Janata Party, Jaunpur, once leader of the Jana Sangh in Uttar Pradesh",
+    "when": "12 July 1979",
+    "text": "I am proud to be an RSS man.",
+    "s": [
+     "p-ls-1979-07-12"
+    ]
+   },
+   {
+    "who": "Kanwar Lal Gupta",
+    "role": "Janata Party, Delhi",
+    "when": "11 July 1979",
+    "text": "The alternative to Janata today is chaos and nothing else.",
+    "s": [
+     "p-ls-1979-07-11"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Limaye knew the RSS from jail. Why did he sit with it in one party for two years?",
+    "a": "Because in January 1977 there was no time for questions. He says that he was in prison when others made the agreement, and that he had no part in any secret promise. He thought that power and daily work would change them. Many on the Left had warned him. When he spoke at last, he helped, against his will, to bring Indira Gandhi back. He never denied that this was the price.",
+    "s": [
+     "l-limaye79",
+     "k-lhi-dual"
+    ]
+   },
+   {
+    "q": "The socialists brought down Desai and made Charan Singh Prime Minister with Indira Gandhi’s votes. Was that better?",
+    "a": "No, and hardly anyone defends it. They hoped to be free of the RSS and landed in the hands of the woman whom they had fought. She kept them for 23 days. The voters of January 1980 gave Charan Singh’s party 41 seats and the Janata Party 31. The Left outside, in Bengal, won by keeping out of it.",
+    "s": [
+     "n-tm-1979-08-06",
+     "k-print-charan19",
+     "w-ge80"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The question about the RSS was simple. Why was it never answered?",
+    "a": "Because an honest answer would have cost one side its home. Vajpayee went between the camps for two years and won time. The RSS did not open its doors, and its men in the party did not want to leave it. They called the question an insult. So the matter stayed open until the Janata Party closed it in April 1980. For the Right it was a matter of honour. For others it was the proof that the last word was not spoken in the party.",
+    "s": [
+     "k-lhi-dual",
+     "r-org-jha24",
+     "w-bjp"
+    ]
+   },
+   {
+    "q": "The Jana Sangh calls Charan Singh a traitor of 1979 and gave him the Bharat Ratna in 2024. Which is true?",
+    "a": "Both, for parties honour the dead whom the living need. In 1979 the Right saw in him a man who broke a government for 23 days of glory. In 2024 it saw the farmers’ leader whose name moves millions of voters in the north. His books on the small farm deserve the honour, his summer of 1979 does not. The citation did not speak of it.",
+    "s": [
+     "w-charan",
+     "r-org-jha24"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Yashwantrao Chavan, leader of the opposition, 11 July 1979",
+   "t": "The leaders of the Janata, he said, were busy with “unsettling the administration in the States”.",
+   "s": [
+    "p-ls-1979-07-11"
+   ]
+  },
+  {
+   "who": "P. A. Sangma of Meghalaya, 12 July 1979",
+   "t": "“Can we afford to have such a person as the Prime Minister of this nation?”",
+   "s": [
+    "p-ls-1979-07-12"
+   ]
+  },
+  {
+   "who": "Charan Singh to a journalist, on the special courts",
+   "t": "“I preferred to resign rather than withdraw the notification.”",
+   "s": [
+    "k-print-charan19"
+   ]
+  },
+  {
+   "who": "TIME, New York, 3 September 1979",
+   "t": "“As a political tactician, Mrs. Gandhi outwitted, outfought and outcornered the opposition.”",
+   "s": [
+    "n-tm-1979-09-03"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Should the President have called Jagjivan Ram?",
+   "t": "He believed that he had enough votes. The President followed the advice of a Prime Minister who had never faced the house. Lawyers have argued about it since.",
+   "s": [
+    "n-tm-1979-09-03",
+    "k-print-charan19"
+   ]
+  },
+  {
+   "q": "Was there a secret promise about the RSS in 1976?",
+   "t": "Limaye speaks of letters and says that he knew nothing. The men of the Jana Sangh say that nobody ever asked them to leave the RSS.",
+   "s": [
+    "l-limaye79",
+    "k-lhi-dual"
+   ]
+  }
+ ],
+ "people": [
+  "morarji-desai",
+  "charan-singh",
+  "raj-narain",
+  "madhu-limaye",
+  "jagjivan-ram",
+  "indira-gandhi",
+  "yashwantrao-chavan",
+  "george-fernandes",
+  "samar-mukherjee",
+  "jayaprakash-narayan"
+ ]
+}

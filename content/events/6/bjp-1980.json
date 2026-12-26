@@ -1,0 +1,472 @@
+{
+ "id": "bjp-1980",
+ "chapter": 6,
+ "n": 9,
+ "when": "4 April to 30 December 1980",
+ "start": "1980-04-04",
+ "place": "Delhi and Bombay",
+ "touches": [
+  "delhi",
+  "maharashtra",
+  "madhya-pradesh",
+  "rajasthan",
+  "gujarat"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.24,
+   "lat": 28.64
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 19.05
+  }
+ ],
+ "title": "A lotus on a cricket ground",
+ "oneLine": "The Janata Party tells one part of its members: leave the RSS or leave us. On a cricket ground in Delhi 3,500 of them choose the second.",
+ "story": [
+  {
+   "h": "A house divided",
+   "d": "January to April 1980",
+   "p": [
+    {
+     "t": "The Janata Party has 31 seats left. Its leaders look for someone to blame and come back to the old question. May a member belong to the RSS as well? On 4 April the leadership says no. {atal-bihari-vajpayee|Atal Bihari Vajpayee} and {l-k-advani|L. K. Advani} answer that the RSS is their mother organisation. Those who say so are put out.",
+     "s": [
+      "w-bjp",
+      "r-org-jha24",
+      "k-lhi-dual"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Easter weekend in Delhi",
+   "d": "5 and 6 April 1980",
+   "p": [
+    {
+     "t": "On the ground of Ferozshah Kotla, where otherwise bats and balls fly, more than 3,500 people meet. They found the Bharatiya Janata Party. They do not call it Jana Sangh again. The word Janata shall remain, and with it the memory of 1977. Vajpayee becomes president. The sign is a lotus. {ram-jethmalani|Ram Jethmalani} comes too, and Sikandar Bakht, a Muslim from Delhi.",
+     "s": [
+      "k-quint-virk18",
+      "w-bjp",
+      "w-jethmalani",
+      "w-bakht"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A strange pair of words",
+   "d": "1980",
+   "p": [
+    {
+     "t": "What does the new party believe in? It names five things, among them secularism and “Gandhian socialism”. In the old Jana Sangh neither word was loved. Many rub their eyes. {vijaya-raje-scindia|Vijaya Raje Scindia}, once queen of Gwalior, has serious doubts. Why should one copy the other parties?",
+     "s": [
+      "k-scroll-faisal",
+      "r-dasgupta-sem",
+      "k-quint-virk18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The lotus will bloom",
+   "d": "30 December 1980",
+   "p": [
+    {
+     "t": "In Bombay a town of tents stands by the sea. More than 50,000 members have come, many more than there are beds. M. C. Chagla, an old judge and a Muslim, says that he sees a small India before him, and the next Prime Minister beside him. In the evening Vajpayee ends his speech: the darkness will go, the sun will rise, the lotus will bloom.",
+     "s": [
+      "k-pti-lotus18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two seats",
+   "d": "December 1984",
+   "p": [
+    {
+     "t": "For the moment nothing blooms. The party tries alliances with {charan-singh|Charan Singh} and others and wins little. In December 1984, after the murder of {indira-gandhi|Indira Gandhi}, two of its men come into Parliament. Vajpayee is not one of them. In 1986 Advani takes over, and Gandhian socialism is put away. In 2024 the party wins 240 seats and governs with others.",
+     "s": [
+      "k-orf-misra18",
+      "k-quint-virk18",
+      "r-dasgupta-sem",
+      "w-bjp",
+      "w-vajpayee"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "4 April 1980",
+    "t": "The Janata Party forbids its members to belong to the RSS.",
+    "s": [
+     "w-bjp"
+    ]
+   },
+   {
+    "d": "6 April 1980",
+    "t": "The BJP is founded in Delhi.",
+    "s": [
+     "w-bjp",
+     "k-quint-virk18"
+    ]
+   },
+   {
+    "d": "30 December 1980",
+    "t": "Vajpayee speaks in Bombay.",
+    "s": [
+     "k-pti-lotus18"
+    ]
+   },
+   {
+    "d": "December 1984",
+    "t": "The party wins two seats.",
+    "s": [
+     "k-orf-misra18",
+     "k-quint-virk18"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Members at the first meeting",
+    "v": "More than 3,500",
+    "note": "On a cricket ground in Delhi",
+    "s": [
+     "k-quint-virk18"
+    ]
+   },
+   {
+    "k": "Seats in the first election",
+    "v": "2",
+    "note": "Of 224 for which it stood, with 7.7 of 100 votes",
+    "s": [
+     "k-quint-virk18"
+    ]
+   },
+   {
+    "k": "Seats in 2014 and 2024",
+    "v": "282 and 240",
+    "s": [
+     "w-bjp"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "An old firm with a new sign",
+  "right": "A home of one’s own"
+ },
+ "speakers": {
+  "left": "Madhu Limaye, the socialist, 1979, and Prakash Karat of the CPI(M), 1992.",
+  "right": "Atal Bihari Vajpayee, 1980. Later: Swapan Dasgupta, 2001, and Prabhat Jha of the BJP, 2024."
+ },
+ "agree": [
+  {
+   "t": "The party grew out of the quarrel about the RSS. Without that quarrel there would have been no BJP.",
+   "s": [
+    "r-org-jha24",
+    "l-limaye79",
+    "l-karat-marxist92"
+   ]
+  },
+  {
+   "t": "“Gandhian socialism” did not last long. By 1986 it was gone.",
+   "s": [
+    "l-karat-marxist92",
+    "r-dasgupta-sem",
+    "k-orf-misra18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "New party or old one?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-limaye",
+      "w": "1979"
+     },
+     {
+      "p": "prakash-karat",
+      "w": "1992"
+     }
+    ],
+    "t": "The old one, says the Left. Madhu Limaye had written before the split: “I have no faith in the utterances of these people.” The leaders, the offices and the helpers came from the Jana Sangh and, behind it, from the RSS. Prakash Karat grants that for a short time it spoke in another voice. But that voice did not suit the men on the ground. When it no longer paid, the RSS called and the party came. The sign over the shop had changed, he means, not the owner.",
+    "s": [
+     "l-limaye79",
+     "l-karat-marxist92"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Swapan Dasgupta",
+      "w": "2001"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1980"
+     }
+    ],
+    "t": "A new one, says the Right, at least by its will. It wanted to be “a more cohesive and disciplined version of the Janata Party”, writes Swapan Dasgupta, not the Jana Sangh under another name. Vajpayee kept the word Janata and wanted the word secular in the rules. He brought in lawyers, Muslims and old Congressmen. That the party had friends outside, in the RSS, was never hidden. Others had friends in Moscow, or in one family.",
+    "s": [
+     "r-dasgupta-sem",
+     "k-quint-virk18",
+     "k-pti-lotus18"
+    ]
+   }
+  },
+  {
+   "q": "Did it believe in Gandhian socialism?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "1992"
+     }
+    ],
+    "t": "No, says the Left. A party which, in Karat’s words, stands for “the reactionary sections of the big bourgeoisie and landlords” cannot be socialist. In December 1980 the word was in fashion, and the party needed voters who would not have chosen the Jana Sangh. Karat calls it a “plank” that did not fit the men of the RSS. One can see it from how quickly it broke. Nobody left the party when it was thrown away.",
+    "s": [
+     "l-karat-marxist92",
+     "k-orf-misra18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1980"
+     },
+     {
+      "n": "Swapan Dasgupta",
+      "w": "2001"
+     }
+    ],
+    "t": "Vajpayee did, says the Right, and many others did not. He came from a poor teacher’s house and distrusted both the rich and the state. Gandhi’s trust in the village seemed to him the third way. Dasgupta calls it “a mysterious doctrine” and leaves no doubt that he is glad to be rid of it. The party had already had a teaching of its own, the integral humanism of {deendayal-upadhyaya|Deendayal Upadhyaya}. Why it needed a second one nobody could explain.",
+    "s": [
+     "r-dasgupta-sem",
+     "k-scroll-faisal",
+     "w-vajpayee"
+    ]
+   }
+  },
+  {
+   "q": "Who leads whom, the party or the RSS?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "1992"
+     },
+     {
+      "p": "madhu-limaye",
+      "w": "1979"
+     }
+    ],
+    "t": "The RSS leads, says the Left. “The transition was effected on the direction of the RSS with Advani as pilot”, writes Karat of the years after 1986. Limaye had seen it earlier. He had asked in vain that the RSS should open itself and accept “a secular democratic state”. As long as those who decide are elected by nobody, he thought, no promise of a minister counts. That was the reason why the socialists would not share a party with them.",
+    "s": [
+     "l-karat-marxist92",
+     "l-limaye79"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prabhat Jha",
+      "w": "2024"
+     },
+     {
+      "n": "Swapan Dasgupta",
+      "w": "2001"
+     }
+    ],
+    "t": "It is a family, says the Right, and in families there is love and quarrel. “There is an umbilical cord that links the BJP to the RSS”, writes Dasgupta. How long the cord should be was always the question. Vajpayee wanted it long, and the RSS was not always pleased with him. After 1982 it slowed down his search for partners. But he and Advani called it their mother, and Prabhat Jha is proud that they gave up power for that sentence.",
+    "s": [
+     "r-dasgupta-sem",
+     "r-org-jha24"
+    ]
+   }
+  },
+  {
+   "q": "Why did it fail at first?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "1992"
+     }
+    ],
+    "t": "Because Indira Gandhi took its voters away, says the Left. From 1982 on she spoke of the unity of the nation in danger, and in Punjab and Jammu Hindus listened to her. The BJP “found itself at a dead-end”, writes Karat. From this it drew the lesson not to be milder but to be louder. It looked for a subject that could not be taken from it, and found it in Ayodhya. For the Left the two seats of 1984 stand at the beginning of all that came later.",
+    "s": [
+     "l-karat-marxist92",
+     "k-orf-misra18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Prabhat Jha",
+      "w": "2024"
+     },
+     {
+      "n": "Organiser",
+      "w": "2016"
+     }
+    ],
+    "t": "Because of a murder, says the Right. After 31 October 1984 the country voted for the dead mother. Nobody could have stood against that. And the party had to learn that it does not win by imitating others. Its people went back to the villages and to their own songs. In 1989 it had 85 seats, and Organiser writes of it as the second party in Parliament. The path from 2 to 282 is told on this side like a legend: with patience, and without a family.",
+    "s": [
+     "r-org-jha24",
+     "r-org-mass16",
+     "k-quint-virk18"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "CPI(M), in The Marxist",
+    "when": "1992",
+    "text": "The BJP came into being in 1980 after the collapse of the Janata experiment.",
+    "s": [
+     "l-karat-marxist92"
+    ]
+   },
+   {
+    "p": "madhu-limaye",
+    "who": "Madhu Limaye",
+    "role": "Socialist, on the leaders of the RSS",
+    "when": "1979",
+    "text": "From their behaviour I concluded that they had no intention of changing.",
+    "s": [
+     "l-limaye79"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "First president of the BJP, in Hindi",
+    "when": "30 December 1980",
+    "text": "The darkness will go, the sun will come out and the lotus will bloom.",
+    "s": [
+     "k-pti-lotus18"
+    ]
+   },
+   {
+    "who": "Swapan Dasgupta",
+    "role": "Journalist, later a member of Parliament close to the BJP",
+    "when": "January 2001",
+    "text": "There is an umbilical cord that links the BJP to the RSS.",
+    "s": [
+     "r-dasgupta-sem"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left threw them out over the RSS. Did it make the BJP possible?",
+    "a": "In a way. Inside the Janata Party the men of the Jana Sangh were one group among many and had to take care. Outside they could build what they wanted. Some socialists have regretted that. Limaye did not. He thought that a party which carries such a group in its belly will one day belong to it. The history of the socialists since then gives an answer of its own: they broke into ten pieces, the BJP into none.",
+    "s": [
+     "l-limaye79",
+     "l-karat-marxist92",
+     "w-janata"
+    ]
+   },
+   {
+    "q": "Socialists sat in BJP governments after 1998. George Fernandes did. What was the fuss of 1979 about?",
+    "a": "Fernandes said that times had changed and that the Congress was the greater evil. In 1979 he had left Desai’s government because of the RSS, and in 1998 he became minister of defence under Vajpayee. Limaye was dead by then. Others on the Left never forgave Fernandes. The question of 1979 has not been answered. It has been put away because power was near.",
+    "s": [
+     "w-georgef",
+     "k-lhi-dual"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP began with secularism and Gandhian socialism in its papers. Where are they?",
+    "a": "In the archive. The pledge in the party’s rules still names socialism and secularism, because the law asks this of every party. In speeches they turned into “positive secularism” and then into a word for what others do wrong. The Right says that the party found its own language. One may also say that it kept the lotus and changed the water. Vajpayee himself stood by the words of Bombay to the end.",
+    "s": [
+     "k-scroll-faisal",
+     "k-quint-virk18",
+     "l-karat-marxist92"
+    ]
+   },
+   {
+    "q": "Chagla and Sikandar Bakht stood on the stage in 1980. How many Muslims stand there now?",
+    "a": "Sikandar Bakht rose to minister and governor. But since 2022 the BJP has had no Muslim member in either house of Parliament, for the first time. In 1980 Muslims were shown to prove what the party was not. Today it says that it treats all alike and gives nobody a seat because of faith. Its critics answer that two hundred million people can count.",
+    "s": [
+     "k-pti-lotus18",
+     "w-bakht",
+     "k-nomuslim22"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "M. C. Chagla, former judge and minister, Bombay, December 1980, as Ram Naik remembers",
+   "t": "A “mini-India” sat before him, he said, and beside him “the next prime minister of India”.",
+   "s": [
+    "k-pti-lotus18"
+   ]
+  },
+  {
+   "who": "Nilanjan Mukhopadhyay, writer on the RSS, 2020",
+   "t": "The founders were “a group of genial political leaders”. For nearly ten years the party stood at the edge.",
+   "s": [
+    "k-quint-nilanjan20"
+   ]
+  },
+  {
+   "who": "Charan Singh, already in 1976",
+   "t": "The new party should not admit people who also belong to the RSS.",
+   "s": [
+    "k-lhi-dual"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "On which day was the BJP born?",
+   "t": "The meeting lasted two days, and some books say 5 April. The party celebrates the 6th. The great session in Bombay was in the last days of December.",
+   "s": [
+    "w-bjp",
+    "k-scroll-faisal",
+    "k-pti-lotus18"
+   ]
+  },
+  {
+   "q": "How much did the RSS help in 1980?",
+   "t": "Some say that it gave all it had. Others say that parts of it looked with favour on Indira Gandhi at that time. Its own papers are not open.",
+   "s": [
+    "k-quint-virk18",
+    "k-orf-misra18"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "l-k-advani",
+  "ram-jethmalani",
+  "vijaya-raje-scindia",
+  "deendayal-upadhyaya",
+  "madhu-limaye",
+  "prakash-karat",
+  "charan-singh",
+  "indira-gandhi",
+  "george-fernandes"
+ ]
+}

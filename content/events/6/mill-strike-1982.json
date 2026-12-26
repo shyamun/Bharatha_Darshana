@@ -1,0 +1,382 @@
+{
+ "id": "mill-strike-1982",
+ "chapter": 6,
+ "n": 11,
+ "state": "maharashtra",
+ "when": "18 January 1982 to summer 1983",
+ "start": "1982-01-18",
+ "place": "Bombay",
+ "touches": [
+  "maharashtra",
+  "goa"
+ ],
+ "pins": [
+  {
+   "n": "Bombay, Girangaon",
+   "lon": 72.83,
+   "lat": 19.0
+  }
+ ],
+ "title": "The sirens of Girangaon fall silent",
+ "oneLine": "A quarter of a million workers put down their tools behind a doctor who had never stood at a loom. Nobody calls the strike off. To this day it has not ended.",
+ "story": [
+  {
+   "h": "The village of mills",
+   "d": "1981",
+   "p": [
+    {
+     "t": "In the middle of Bombay there are sixty mills, and around them the tenements in which one bed serves three men in shifts. The workers have a union by law. It is close to the Congress and signs whatever the owners offer. In autumn 1981 the workers fill a maidan and listen to {bal-thackeray|Bal Thackeray}. When he calls the thing off after a talk with the chief minister, the place is empty in five minutes.",
+     "s": [
+      "k-out-unions",
+      "w-millstrike"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The doctor",
+   "d": "October 1981 to January 1982",
+   "p": [
+    {
+     "t": "They walk to {datta-samant|Datta Samant}. He is a doctor whose patients were labourers from the factories. As a leader of unions he has got wages for car workers that no one had thought possible, with strikes that did not stop at the gate. He belongs to nobody. He warns them that it will be long. They say that he should lead them.",
+     "s": [
+      "w-dattasamant",
+      "k-out-unions",
+      "w-millstrike"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eighteenth of January",
+   "d": "18 January to autumn 1982",
+   "p": [
+    {
+     "t": "At midnight the machines stop. The sirens, by which all Bombay sets its clocks, do not sound. The workers want more pay and the end of the law that forces a union on them. {indira-gandhi|Indira Gandhi} gives not an inch. Whoever lets this man win, it is said in her government, will have him in every factory.",
+     "s": [
+      "w-millstrike",
+      "n-csm-1982-06-18",
+      "p-ls-1982-04-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Hunger",
+   "d": "Autumn 1982 to 1983",
+   "p": [
+    {
+     "t": "After half a year the savings are gone, and many go home to their villages. In August even the policemen of Bombay strike, and soldiers drive through the streets. Some workers go back to the gate, and others stand in their way. Slowly a fifth of the looms begin to run. No paper is signed, and nobody says that it is over.",
+     "s": [
+      "w-millstrike",
+      "k-out-unions",
+      "n-csm-1982-08-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Glass towers",
+   "d": "1983 to today",
+   "p": [
+    {
+     "t": "Most mills never open again. The owners have long had their cloth woven outside, on small power looms without a union. Tens of thousands lose their work for ever. On the land, more precious than all the cotton, stand shopping halls and offices today. Samant is elected to Parliament in 1984. In 1997 four men shoot him in front of his house.",
+     "s": [
+      "w-millstrike",
+      "w-dattasamant",
+      "k-wire-mills22"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-csm-1982-06-18"
+   ],
+   "h": "Wildcat Bombay strike tests union and management",
+   "t": [
+    "So far three persons have been killed and about 1,000 injured in clashes between textile strike supporters and opponents.",
+    "Many Bombayites fear greater violence as the strike drags on."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 January 1982",
+    "t": "The strike begins.",
+    "s": [
+     "w-millstrike"
+    ]
+   },
+   {
+    "d": "20 April 1982",
+    "t": "Parliament debates it.",
+    "s": [
+     "p-ls-1982-04-20"
+    ]
+   },
+   {
+    "d": "August 1982",
+    "t": "The police of Bombay strike as well.",
+    "s": [
+     "n-csm-1982-08-20"
+    ]
+   },
+   {
+    "d": "1983",
+    "t": "The strike dies down without an agreement.",
+    "s": [
+     "w-millstrike"
+    ]
+   },
+   {
+    "d": "16 January 1997",
+    "t": "Datta Samant is murdered.",
+    "s": [
+     "w-dattasamant"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "On strike",
+    "v": "Nearly 250,000",
+    "note": "In about 60 mills",
+    "s": [
+     "w-millstrike",
+     "n-csm-1982-06-18"
+    ]
+   },
+   {
+    "k": "Killed in the first five months",
+    "v": "3",
+    "note": "About 1,000 were injured",
+    "s": [
+     "n-csm-1982-06-18"
+    ]
+   },
+   {
+    "k": "Mills that never opened again",
+    "v": "More than 50",
+    "s": [
+     "w-millstrike"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Betrayed and never beaten",
+  "right": "Let them vote"
+ },
+ "speakers": {
+  "left": "Satyasadhan Chakraborty of the CPI(M) and the socialist George Fernandes in the Lok Sabha, July 1982. Later: Harsh Thakor, 2023.",
+  "right": "Atal Bihari Vajpayee of the BJP in the Lok Sabha, 20 April 1982, and Subramanian Swamy of the Janata Party, 9 July 1982."
+ },
+ "agree": [
+  {
+   "t": "The union that the law forced on the workers did not speak for them. Left and Right said so in the same debates.",
+   "s": [
+    "p-ls-1982-04-20",
+    "p-ls-1982-07-09"
+   ]
+  },
+  {
+   "t": "The workers paid for everything, and the city became rich from the land.",
+   "s": [
+    "w-millstrike",
+    "k-wire-mills22"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the strike really about?",
+   "left": {
+    "by": [
+     {
+      "p": "george-fernandes",
+      "w": "1982"
+     },
+     {
+      "p": "satyasadhan-chakraborty",
+      "w": "1982"
+     }
+    ],
+    "t": "About dignity, said the Left. “The most important thing is that the RMMS has to go”, declared George Fernandes, and he meant the official union. Without its stamp no worker could so much as complain. That was “an insult to the worker and no selfrespecting worker would accept it”. The minister asked them to keep politics out of it. Chakraborty answered that “every issue is a political issue”. Who may speak for a quarter of a million people is not a question of wages.",
+    "s": [
+     "p-ls-1982-07-09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1982"
+     },
+     {
+      "p": "subramanian-swamy",
+      "w": "1982"
+     }
+    ],
+    "t": "About a vote, said the Right. “Why don’t you agree to hold a secret ballot?” Vajpayee asked the minister in April. Each worker should be able to say which union he wants, and that would be that. Swamy, who was elected in Bombay, confirmed that the official union was “very unpopular”. This side was not for Samant. It feared his methods. But a law that ties men to a union they do not want was against its idea of freedom, no matter who had made it.",
+    "s": [
+     "p-ls-1982-04-20",
+     "p-ls-1982-07-09"
+    ]
+   }
+  },
+  {
+   "q": "Why was it lost?",
+   "left": {
+    "by": [
+     {
+      "n": "Harsh Thakor",
+      "w": "2023"
+     },
+     {
+      "p": "satyasadhan-chakraborty",
+      "w": "1982"
+     }
+    ],
+    "t": "Because the state wanted it to be lost, says the Left. The owners had full stores and waited. But Thakor also names faults of their own: “Democratic functioning was absent” in Samant’s union. There was no plan for the day after, no link to the railwaymen, no money. The old communist unions stood at the edge. They had led these mills once and thought the doctor an adventurer. He thought them to be sleepers. Both were a little right, and the workers paid for that.",
+    "s": [
+     "l-thakor23",
+     "w-millstrike",
+     "k-out-unions"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1982"
+     }
+    ],
+    "t": "Because nobody wanted a way out, says the Right. The government had made of it a question of honour, and so had Samant. A ballot would have shown after three months who has the workers behind him. Instead one waited until they were starving. Later liberals add another reason: the mills were old, the machines from their grandfathers’ time. A strike of more than a year only finished what bad owners and bad laws had begun. In the towns outside, the same cloth was woven for half.",
+    "s": [
+     "p-ls-1982-04-20",
+     "w-millstrike"
+    ]
+   }
+  },
+  {
+   "q": "What became of the workers’ sons?",
+   "left": {
+    "by": [
+     {
+      "n": "Harsh Thakor",
+      "w": "2023"
+     }
+    ],
+    "t": "They sold vegetables, drove rickshaws and guarded the doors of the halls in which their fathers had worked, says the Left. Many went to the Shiv Sena, which explained to them that strangers were to blame. Out of a class came a crowd. In the elections after 1982 the red flags disappeared from the middle of Bombay, where they had hung since the 1920s. For the Left this is the true defeat, greater than the lost wages.",
+    "s": [
+     "l-thakor23",
+     "w-millstrike",
+     "k-out-unions"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1982"
+     }
+    ],
+    "t": "They came to parties that were nearer to them, says the Right. The Shiv Sena gave them ambulances, jobs and pride, and from 1989 on the BJP stood at its side. That a worker has only his class and no language, no god and no festival was never true, it says. That its own governments, too, gave the land of the mills to the builders and forgot the promised homes for years, is remembered in the tenements to this day.",
+    "s": [
+     "w-millstrike",
+     "k-wire-mills22",
+     "w-shivsena"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "george-fernandes",
+    "who": "George Fernandes",
+    "role": "Socialist, Muzaffarpur",
+    "when": "9 July 1982",
+    "text": "It is an insult to the worker and no selfrespecting worker would accept it.",
+    "s": [
+     "p-ls-1982-07-09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "BJP, New Delhi",
+    "when": "20 April 1982",
+    "text": "Why don’t you agree to hold a secret ballot?",
+    "s": [
+     "p-ls-1982-04-20"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The communists had built the unions of these mills. Why did the workers run to a doctor from the Congress?",
+    "a": "Because the communists had grown tired. They had split in 1964, and since then each union fought against the other for the same members. They knew every paragraph and asked for what one could get. Samant asked for what was needed and broke the paragraphs. A leader of the communist union remembers with respect how the maidan emptied. By the time that they marched with him, it was his strike and no longer theirs.",
+    "s": [
+     "k-out-unions",
+     "l-thakor23",
+     "w-millstrike"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Vajpayee demanded a vote. Has the BJP given the workers one since it has been in power?",
+    "a": "Its laws on labour of 2020 say that a union needs half of the workers, counted from its rolls, to bargain alone. They speak of counting, but not of the secret ballot that he had asked for. At the same time they make a strike more difficult: it must be announced two weeks before, in every branch and not only where water and light depend on it. So the question of April 1982 is still waiting.",
+    "s": [
+     "p-ls-1982-04-20",
+     "w-ircode"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Bhagwat Jha Azad, minister of labour, 9 July 1982",
+   "t": "“Let them choose their representatives and I will talk to them.”",
+   "s": [
+    "p-ls-1982-07-09"
+   ]
+  },
+  {
+   "who": "Vitthal Ghag of the communist trade union, on the end of Thackeray’s meeting",
+   "t": "“The crowded Maidan was empty within five minutes.”",
+   "s": [
+    "k-out-unions"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the strike kill the mills, or were they dying already?",
+   "t": "Owners say the strike did it. Economists point to old machines, cheap looms outside the city and the price of land.",
+   "s": [
+    "w-millstrike",
+    "k-wire-mills22"
+   ]
+  }
+ ],
+ "people": [
+  "datta-samant",
+  "bal-thackeray",
+  "indira-gandhi",
+  "george-fernandes",
+  "atal-bihari-vajpayee",
+  "subramanian-swamy",
+  "satyasadhan-chakraborty"
+ ]
+}

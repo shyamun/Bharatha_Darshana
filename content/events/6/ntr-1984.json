@@ -1,0 +1,379 @@
+{
+ "id": "ntr-1984",
+ "chapter": 6,
+ "n": 14,
+ "state": "andhra-pradesh",
+ "when": "16 August to 20 September 1984",
+ "start": "1984-08-16",
+ "place": "Hyderabad and Delhi",
+ "touches": [
+  "andhra-pradesh",
+  "telangana",
+  "karnataka",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Hyderabad",
+   "lon": 78.47,
+   "lat": 17.39
+  },
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Bangalore",
+   "lon": 77.59,
+   "lat": 12.97
+  }
+ ],
+ "title": "The god of the films is dismissed",
+ "oneLine": "A film star who had played gods wins a whole state. While his heart is healing, a governor sets him aside. Thirty-one days later he is back.",
+ "story": [
+  {
+   "h": "A van with a loudspeaker",
+   "d": "March 1982 to January 1983",
+   "p": [
+    {
+     "t": "{n-t-rama-rao|N. T. Rama Rao} has played Krishna and Rama in hundreds of films. In March 1982 he founds a party for the honour of the Telugus. Delhi has changed the chief minister of Andhra four times in five years, like a servant. He drives through the villages in a rebuilt van, sleeps on it and promises rice for two rupees. Nine months later he governs. For the first time the Congress has lost here.",
+     "s": [
+      "w-ntr",
+      "w-ntrcm",
+      "n-csm-1983-01-07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Open heart",
+   "d": "July to August 1984",
+   "p": [
+    {
+     "t": "In America surgeons operate on his heart. His minister of finance, Bhaskara Rao, uses the time. He goes to the governor, Ram Lal, and says that most members now follow him. In the middle of August Rama Rao comes home to put things right.",
+     "s": [
+      "w-ntrcm",
+      "w-bhaskararao"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two days",
+   "d": "16 August 1984",
+   "p": [
+    {
+     "t": "The governor does not wait for a vote in the assembly. He dismisses Rama Rao and swears in the other man. Rama Rao comes to the governor’s house with his members and is arrested at the gate. He counts 168 of 294 behind him. In the streets people die by the bullets of the police.",
+     "s": [
+      "w-ntrcm",
+      "p-ls-1984-08-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hotel in Mysore",
+   "d": "August and September 1984",
+   "p": [
+    {
+     "t": "He is ill, but he takes his protest to Delhi. His members he keeps in a hotel in Mysore, far away, so that nobody can buy them. Thirty-five who stood on the other man’s list tell the press that their names had been put there falsely. In Parliament the whole opposition attacks. {indira-gandhi|Indira Gandhi} says that the governor never asked her.",
+     "s": [
+      "p-ls-1984-08-21",
+      "w-ntr",
+      "w-ntrcm",
+      "k-bs-phadnis19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty-one days",
+   "d": "16 to 20 September 1984",
+   "p": [
+    {
+     "t": "Bhaskara Rao does not find a majority. The governor has to go. The new one calls Rama Rao back on 16 September, and four days later he wins the vote. In the assembly nobody has to hide any more. Ten years later the highest court decides that only the assembly may count majorities, and no governor in his drawing room.",
+     "s": [
+      "w-ntrcm",
+      "w-bhaskararao",
+      "w-bommai"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-csm-1983-01-07"
+   ],
+   "h": "Gandhi “dynasty” in doubt after two election losses",
+   "t": [
+    "Indian Prime Minister Indira Gandhi’s party suffered a setback in important state elections.",
+    "It could be a major defeat for the charismatic, matriarchal figure of Indira Gandhi, and her heir-apparent son, Rajiv."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "29 March 1982",
+    "t": "N. T. Rama Rao founds the Telugu Desam Party.",
+    "s": [
+     "w-ntr"
+    ]
+   },
+   {
+    "d": "9 January 1983",
+    "t": "He becomes chief minister.",
+    "s": [
+     "w-ntrcm"
+    ]
+   },
+   {
+    "d": "16 August 1984",
+    "t": "The governor dismisses him.",
+    "s": [
+     "w-ntrcm"
+    ]
+   },
+   {
+    "d": "21 August 1984",
+    "t": "Parliament debates it.",
+    "s": [
+     "p-ls-1984-08-21"
+    ]
+   },
+   {
+    "d": "16 September 1984",
+    "t": "He is chief minister again.",
+    "s": [
+     "w-ntrcm"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Behind him",
+    "v": "168 of 294",
+    "note": "As he counted on the day of his dismissal",
+    "s": [
+     "w-ntrcm"
+    ]
+   },
+   {
+    "k": "Days out of office",
+    "v": "31",
+    "s": [
+     "w-ntrcm"
+    ]
+   },
+   {
+    "k": "Months from the first speech to victory",
+    "v": "9",
+    "s": [
+     "w-ntr",
+     "n-csm-1983-01-07"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "All against Delhi",
+  "right": "All against the family"
+ },
+ "speakers": {
+  "left": "Madhu Dandavate, socialist of the Janata Party, who opened the debate in the Lok Sabha on 21 August 1984.",
+  "right": "Ram Jethmalani of the BJP in the same debate, 21 August 1984. Later: Nishikant Dubey of the BJP, 2026."
+ },
+ "agree": [
+  {
+   "t": "A majority must be counted in the assembly. On this Left and Right spoke with one voice.",
+   "s": [
+    "p-ls-1984-08-21"
+   ]
+  },
+  {
+   "t": "The governor had acted for a party and not for the constitution.",
+   "s": [
+    "p-ls-1984-08-21",
+    "r-dubey-ntr26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who had given the order?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1984"
+     }
+    ],
+    "t": "The Prime Minister, said Dandavate, even if nobody would find a paper about it. Within a few months Sikkim, Kashmir and Andhra had lost governments that did not please her. Three governors do not have the same idea by chance. “The Governor’s action in Andhra Pradesh is a declaration of war against the people”, he called. The whole opposition was in the streets of Hyderabad. At the end he turned to her directly: “Madam Prime Minister you too quit.”",
+    "s": [
+     "p-ls-1984-08-21",
+     "w-sikkim84"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "ram-jethmalani",
+      "w": "1984"
+     },
+     {
+      "n": "Nishikant Dubey",
+      "w": "2026"
+     }
+    ],
+    "t": "The family, says the Right today, without hesitation. For Nishikant Dubey the return of Rama Rao was “a slap” for it. In 1984 Jethmalani was more careful. He was ready “to acquit the Congress Party” of the deed itself, he said, since it could not be proved. But it had taken the fruit. A lawyer’s sentence, and a sharp one. The BJP marched in Hyderabad side by side with the communists. That has not happened often since.",
+    "s": [
+     "p-ls-1984-08-21",
+     "r-dubey-ntr26"
+    ]
+   }
+  },
+  {
+   "q": "What is a governor for?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1984"
+     }
+    ],
+    "t": "For very little, says the Left. “The majority should be tested on the floor of the Legislature”, demanded Dandavate, and nowhere else. The communists had suffered from governors themselves, in Kerala in 1959, in Bengal in 1967. The CPI(M) would like best to have the office abolished. As long as Delhi alone chooses who sits in the big house on the hill, he remains Delhi’s man. Since 1983 a commission under a judge has been thinking about the rights of the states. The Left had asked for it.",
+    "s": [
+     "p-ls-1984-08-21",
+     "w-sarkaria"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "ram-jethmalani",
+      "w": "1984"
+     }
+    ],
+    "t": "For the looks, said Jethmalani: “The Constitution required an ornamental Governor.” A parliament “does not speak through signatures and private letters”. Whoever wants to know what it thinks must let it vote. He asked for “better Governors who can bring some glory to the office”. The BJP was a small party then and feared the governors of others. Since 2014 it has sent them out itself, and now others complain about them with his words.",
+    "s": [
+     "p-ls-1984-08-21"
+    ]
+   }
+  },
+  {
+   "q": "What did Rama Rao change?",
+   "left": {
+    "by": [
+     {
+      "p": "madhu-dandavate",
+      "w": "1984"
+     }
+    ],
+    "t": "He showed that the states are not servants, says the Left. Rice for two rupees was a policy to its taste; daughters got a share of the inheritance. In 1983 he had invited everybody who was against the Congress, communists and BJP at the same table. Out of these meetings came the government of 1989. That a film star with saffron cloth and stars in his horoscope was the hero of it made some old communists shake their heads. They voted for him anyway.",
+    "s": [
+     "w-ntr",
+     "w-ntrcm"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Nishikant Dubey",
+      "w": "2026"
+     }
+    ],
+    "t": "He showed that the family can be beaten, says the Right, and with pride in one’s own tongue and gods. “Treating India’s Constitution as trash has been the history of the Nehru-Gandhi family”, says Dubey. In December 1984, when the whole country voted for Rajiv, Andhra gave Rama Rao thirty seats. His party became the largest of the opposition in Delhi. Later it carried a government of the BJP, broke with it, and is its partner once more today.",
+    "s": [
+     "r-dubey-ntr26",
+     "w-ntr",
+     "w-tdp"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "madhu-dandavate",
+    "who": "Madhu Dandavate",
+    "role": "Socialist of the Janata Party, Rajapur",
+    "when": "21 August 1984",
+    "text": "The majority should be tested on the floor of the Legislature.",
+    "s": [
+     "p-ls-1984-08-21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "ram-jethmalani",
+    "who": "Ram Jethmalani",
+    "role": "BJP, Bombay",
+    "when": "21 August 1984",
+    "text": "The Legislature does not speak through signatures and private letters.",
+    "s": [
+     "p-ls-1984-08-21"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 1977 the Janata government threw out nine state governments, with the applause of the Left. What was different in 1984?",
+    "a": "Then, said the Left, the people had just voted against these governments. In 1984 nobody had been asked. The difference is there, but it is smaller than one would like. In 1977 the states had been elected as lawfully as Rama Rao. The Congress did not forget it: in 1980 it threw out nine as well, and pointed at the example. Whoever saws at a branch should look where the others sit.",
+    "s": [
+     "p-ls-1984-08-21",
+     "p-sc-rajasthan77",
+     "w-ge80"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Jethmalani’s sentences are quoted against governors sent out by the BJP. What does the party say to that?",
+    "a": "That the times are different, or nothing. In 2018 in Karnataka and in 2019 in Maharashtra governors swore in men of the BJP in haste, once before most people had had breakfast, and the highest court had to order a vote both times. It based itself on the judgment that grew out of cases like that of Rama Rao. In opposition one loves the floor of the house. In government the drawing room is more comfortable.",
+    "s": [
+     "w-bommai",
+     "p-ls-1984-08-21",
+     "k-bs-phadnis19"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, 21 August 1984",
+   "t": "“At no stage did the Governor of Andhra Pradesh consult me in his decision.”",
+   "s": [
+    "p-ls-1984-08-21"
+   ]
+  },
+  {
+   "who": "K. K. Tewary of the Congress, the same day",
+   "t": "It was a quarrel inside the Telugu Desam Party. The governor had satisfied himself who had the majority.",
+   "s": [
+    "p-ls-1984-08-21"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many members did Bhaskara Rao have?",
+   "t": "He named 92 of the party and, with the Congress and others, 158 in all. Thirty-five of these said that they had never signed.",
+   "s": [
+    "k-bs-phadnis19"
+   ]
+  }
+ ],
+ "people": [
+  "n-t-rama-rao",
+  "indira-gandhi",
+  "madhu-dandavate",
+  "ram-jethmalani"
+ ]
+}

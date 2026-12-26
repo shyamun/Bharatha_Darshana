@@ -1,0 +1,354 @@
+{
+ "id": "marichjhapi-1979",
+ "chapter": 6,
+ "n": 4,
+ "state": "west-bengal",
+ "when": "24 January to 18 May 1979",
+ "start": "1979-01-24",
+ "place": "Marichjhapi in the Sundarbans",
+ "touches": [
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Marichjhapi",
+   "lon": 88.93,
+   "lat": 22.08
+  }
+ ],
+ "title": "An island for the homeless",
+ "oneLine": "Refugees from the camps of central India return to Bengal and build a village on an empty island. The government closes a ring of boats around it.",
+ "care": "This page tells of hunger and of shots at refugees. How many died has never been cleared up.",
+ "story": [
+  {
+   "h": "Promised",
+   "d": "Until 1977",
+   "p": [
+    {
+     "t": "The last refugees from East Pakistan had been poor and mostly Dalit. Bengal had no place for them. They were sent to Dandakaranya, a stony forest far away in central India. {jyoti-basu|Jyoti Basu}, then in opposition, demanded land for them in the Sundarbans. Men of his alliance went to the camps and told them to come home one day.",
+     "s": [
+      "w-marich",
+      "r-swa-marich17",
+      "k-print-mandal19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "They come",
+   "d": "Spring 1978",
+   "p": [
+    {
+     "t": "Now he governs. More than a hundred thousand people sell what they have and get on trains to Bengal. The government is frightened. It has no land and no money, and it sends them back. Some thousands get through and cross over by boat to Marichjhapi, an island of mud and mangroves. They build huts, a school, a bakery and a dyke.",
+     "s": [
+      "p-ls-1979-02-23",
+      "w-marich",
+      "r-org-marich26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The ring",
+   "d": "24 January 1979",
+   "p": [
+    {
+     "t": "The island is a reserve for the tiger, says the government, and the settlement is against the law. Thirty police boats circle it. No rice comes over, no medicine, no drinking water. The people eat grass and drink from bad wells. After two weeks a judge in Calcutta orders that food and doctors be let through.",
+     "s": [
+      "w-marich"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The last day of January",
+   "d": "31 January 1979",
+   "p": [
+    {
+     "t": "Some want to break through for water. There is fighting at a police post, and the police shoot. Two dead, says the government. Twenty-six, says a member of Parliament from Bengal. In Delhi Samar Guha, a socialist, cries that people there are being slaughtered. {jyotirmoy-bosu|Jyotirmoy Bosu} of the CPI(M) calls all of it lies.",
+     "s": [
+      "p-ls-1979-02-23",
+      "w-marich"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The huts burn",
+   "d": "14 to 18 May 1979",
+   "p": [
+    {
+     "t": "In May the police clear the island. The huts burn. The people are put on trains, back to the stony forest. The minister of information, Buddhadeb Bhattacharjee, announces that the island is free. There is no inquiry. For decades hardly anybody writes about it, until a novel by Amitav Ghosh and then the politics of today bring the name back.",
+     "s": [
+      "w-marich",
+      "k-print-mandal19"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "Spring 1978",
+    "t": "Refugees leave the camps for Bengal.",
+    "s": [
+     "p-ls-1979-02-23",
+     "w-marich"
+    ]
+   },
+   {
+    "d": "24 January 1979",
+    "t": "Police boats close the ring.",
+    "s": [
+     "w-marich"
+    ]
+   },
+   {
+    "d": "31 January 1979",
+    "t": "The police shoot.",
+    "s": [
+     "w-marich",
+     "p-ls-1979-02-23"
+    ]
+   },
+   {
+    "d": "18 May 1979",
+    "t": "The island is empty.",
+    "s": [
+     "w-marich"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "On the island",
+    "v": "8,000 to 30,000",
+    "note": "The first number is the minister’s, the second that of his critics",
+    "s": [
+     "p-ls-1979-02-23"
+    ]
+   },
+   {
+    "k": "Dead by shots",
+    "v": "2, or 26",
+    "note": "The government against members of Parliament",
+    "s": [
+     "p-ls-1979-02-23"
+    ]
+   },
+   {
+    "k": "Dead in all",
+    "v": "Unknown",
+    "note": "Claims go from a few dozen to 10,000",
+    "s": [
+     "w-marich",
+     "r-org-marich26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The law of the forest",
+  "right": "A crime against the poorest"
+ },
+ "speakers": {
+  "left": "Jyotirmoy Bosu of the CPI(M) in the Lok Sabha, 23 February 1979.",
+  "right": "Ritika Yadav in Organiser, 2026, and Jaideep Mazumdar in Swarajya, 2017."
+ },
+ "agree": [
+  {
+   "t": "The refugees had been promised a home in Bengal by men of the Left itself.",
+   "s": [
+    "r-swa-marich17",
+    "k-print-mandal19"
+   ]
+  },
+  {
+   "t": "There was never an open inquiry.",
+   "s": [
+    "w-marich",
+    "r-org-marich26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why were they driven away?",
+   "left": {
+    "by": [
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1979"
+     }
+    ],
+    "t": "Because they had been misled, said the CPI(M). Jyotirmoy Bosu told Parliament that a hundred and twenty thousand people had been lured to Bengal by some who were “creating human miseries for political gains”. The state was full. It had just lived through floods, and five million earlier refugees were still waiting for a roof. If one island was given away, the next hundred thousand would come. Behind it all he saw strangers: the Sundarbans had become “a playground of foreign intelligence agencies”.",
+    "s": [
+     "p-ls-1979-02-23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ritika Yadav",
+      "w": "2026"
+     },
+     {
+      "n": "Jaideep Mazumdar",
+      "w": "2017"
+     }
+    ],
+    "t": "Because they needed nobody, says the Right. They had asked for no money, only for an island that no one wanted. “The Communists do not want citizens; they want dependents”, writes Organiser. Before the election the party had fetched them, afterwards they were a burden, for they did not come under its flag. Swarajya recalls that Basu had written letters for years to have just these islands opened. This side does not call it a mistake. It calls it betrayal.",
+    "s": [
+     "r-org-marich26",
+     "r-swa-marich17"
+    ]
+   }
+  },
+  {
+   "q": "What happened on the island?",
+   "left": {
+    "by": [
+     {
+      "p": "jyotirmoy-bosu",
+      "w": "1979"
+     }
+    ],
+    "t": "Order was restored, said the party. “The malicious propaganda of economic blockade is nothing but falsehood”, said Bosu. The police had been attacked with spears, and dozens of them were hurt. One man had died. Camps with food stood ready on the shore. Inside the Left Front not everybody believed that, and some said so aloud. But the CPI(M) stayed with its word. To this day it has not opened its files and has said no sentence of regret.",
+    "s": [
+     "p-ls-1979-02-23",
+     "w-marich"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ritika Yadav",
+      "w": "2026"
+     }
+    ],
+    "t": "A massacre, says the Right. The boats circled the island “like sharks”. People died of thirst and of dirty water, and the dead were thrown to the river, survivors say. Organiser quotes an estimate of 10,000. Researchers think that far too high and say why it could grow so large: the government had forbidden every count. A state that has nothing to hide, says this side, lets the reporters over. Here they had to turn back at the shore.",
+    "s": [
+     "r-org-marich26",
+     "w-marich"
+    ]
+   }
+  },
+  {
+   "q": "Who remembers them, and why?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2007"
+     }
+    ],
+    "t": "Hardly anyone on the Left, and that speaks against it. The party’s long report on thirty years in office counts every acre and does not say one word about the island. Some Dalit writers, themselves close to the Left, broke the silence. They ask whether shots would have been fired at refugees with old family names and relatives in Calcutta. The party would say that caste is not its language. That is just what they reproach it with.",
+    "s": [
+     "l-cpim-wb30",
+     "k-mallick99",
+     "k-print-mandal19"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ritika Yadav",
+      "w": "2026"
+     }
+    ],
+    "t": "The Right does, since it has been strong in Bengal. For Organiser it is a “genocide of Hindu refugees” about which the friends of secularism were silent. In 1979 it had been quieter. The home minister in Delhi, H. M. Patel, came from the Janata Party, and the Jana Sangh sat in his government. He read out what Calcutta had sent him and said that the island was not suitable. “The Central Government does not run West Bengal.”",
+    "s": [
+     "r-org-marich26",
+     "p-ls-1979-02-23"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "jyotirmoy-bosu",
+    "who": "Jyotirmoy Bosu",
+    "role": "CPI(M), Diamond Harbour",
+    "when": "23 February 1979",
+    "text": "The malicious propaganda of economic blockade is nothing but falsehood.",
+    "s": [
+     "p-ls-1979-02-23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ritika Yadav",
+    "role": "Organiser",
+    "when": "9 May 2026",
+    "text": "The Communists do not want citizens; they want dependents.",
+    "s": [
+     "r-org-marich26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Basu had demanded these islands for the refugees for years. What had changed?",
+    "a": "The chair on which he sat. In opposition one can promise what others would have to pay. In 1978 he had empty coffers and feared that half of Dandakaranya would follow. All that explains why he said no. It does not explain why drinking water was withheld from children, nor why there was never an inquiry. A party that asks for one after every shot by others owes this answer still.",
+    "s": [
+     "r-swa-marich17",
+     "w-marich",
+     "p-ls-1979-02-23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Organiser speaks of 10,000 dead. Where does the number come from?",
+    "a": "From “some estimates”, it writes, without a name. The survivors who were questioned later speak of ten or more shot, and of dozens dead from hunger and bad water. A number that nobody can prove makes it easy for the other side to deny everything. The truth is bad enough: people asked for a place to live in their own country, and their government starved them out.",
+    "s": [
+     "r-org-marich26",
+     "w-marich"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Samar Guha, socialist of the Janata Party, 23 February 1979",
+   "t": "“It is a question of protesting against brutalities. Drinking water is not allowed.”",
+   "s": [
+    "p-ls-1979-02-23"
+   ]
+  },
+  {
+   "who": "H. M. Patel, home minister, 23 February 1979",
+   "t": "“I am in no position to say whether the information is correct or not.”",
+   "s": [
+    "p-ls-1979-02-23"
+   ]
+  },
+  {
+   "who": "Ross Mallick, scholar, 1999",
+   "t": "He heard from officials that the dead “were said to number in the thousands of families”. He could not prove it.",
+   "s": [
+    "k-mallick99"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it because of the tiger?",
+   "t": "The government named the forest reserve. Refugees and later researchers say that the island had been cleared for coconut palms years before.",
+   "s": [
+    "w-marich",
+    "k-mallick99"
+   ]
+  }
+ ],
+ "people": [
+  "jyoti-basu",
+  "jyotirmoy-bosu",
+  "h-m-patel"
+ ]
+}

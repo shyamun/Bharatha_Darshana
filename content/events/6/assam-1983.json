@@ -1,0 +1,402 @@
+{
+ "id": "assam-1983",
+ "chapter": 6,
+ "n": 12,
+ "state": "assam",
+ "when": "14 to 21 February 1983",
+ "start": "1983-02-14",
+ "place": "Nellie and the whole of Assam",
+ "touches": [
+  "assam"
+ ],
+ "pins": [
+  {
+   "n": "Nellie",
+   "lon": 92.32,
+   "lat": 26.11
+  },
+  {
+   "n": "Guwahati",
+   "lon": 91.74,
+   "lat": 26.14
+  },
+  {
+   "n": "Mangaldoi",
+   "lon": 92.03,
+   "lat": 26.44
+  }
+ ],
+ "title": "An election that no one came to",
+ "oneLine": "For three years Assam has demanded: first the lists, then the vote. Delhi holds the vote with the old lists. In one morning about two thousand people are killed.",
+ "care": "This page tells of mass murder, of children as well. It names no victim. The guilt lies with those who killed and with those who saw it coming.",
+ "story": [
+  {
+   "h": "Names in Mangaldoi",
+   "d": "1979",
+   "p": [
+    {
+     "t": "A seat in Parliament has to be filled again. Somebody looks at the lists of voters and finds tens of thousands of names of people who may have come from Bangladesh. Students call for a strike, and all Assam stands still. They want strangers to be found, struck off the lists and sent away. They mean Muslims from the delta, and often Bengalis altogether.",
+     "s": [
+      "w-assammov",
+      "k-scroll-assam18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Oil that does not flow",
+   "d": "December 1979 to 1982",
+   "p": [
+    {
+     "t": "The students sit down before the pipes, and the oil of Assam does not reach the refineries of Bihar. Hundreds of thousands let themselves be arrested. There are dead on both sides. Many rounds of talks with {indira-gandhi|Indira Gandhi} fail over one number: from which year on is a man a stranger?",
+     "s": [
+      "w-assammov"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Vote, whatever it costs",
+   "d": "January to February 1983",
+   "p": [
+    {
+     "t": "The constitution allows no further delay, says the government, and orders elections with the lists of 1979. The students call on people to stay at home. Bridges burn. A police chief warns that in twenty-three places no election is possible. Thousands of policemen are brought from all over India. In some villages not one vote is cast.",
+     "s": [
+      "w-assammov",
+      "w-nellie",
+      "w-assam83"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nellie",
+   "d": "18 February 1983",
+   "p": [
+    {
+     "t": "In Nellie, east of Guwahati, live poor Muslim farmers whose families came from Bengal long ago. Some of them had voted. In the morning men from the villages around surround them with spears and guns. It lasts until the afternoon. Mainly women, children and old people are dead, for they could not run.",
+     "s": [
+      "w-nellie",
+      "n-csm-1983-02-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A report under the table",
+   "d": "1984 to 2025",
+   "p": [
+    {
+     "t": "The government has the state assembly it wanted, with a third of the voters. In 1985 {rajiv-gandhi|Rajiv Gandhi} makes peace with the students, and all the trials for murder are dropped. An official had written a report. Three copies lay in cupboards for forty-one years. In November 2025 it is made public. Nobody has ever been punished for Nellie.",
+     "s": [
+      "w-nellie",
+      "k-dh-tewary25",
+      "w-assam83"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-csm-1983-02-22"
+   ],
+   "from": "New Delhi",
+   "h": "India continues Assam election despite massacre",
+   "t": [
+    "The government of India pushed ahead with more balloting in the beleaguered state of Assam Monday.",
+    "Army troops moved into the region Saturday to protect Sunday balloting."
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "8 June 1979",
+    "t": "The students call the first general strike.",
+    "s": [
+     "w-assammov"
+    ]
+   },
+   {
+    "d": "14 to 21 February 1983",
+    "t": "Assam votes, or does not.",
+    "s": [
+     "w-assam83",
+     "n-csm-1983-02-22"
+    ]
+   },
+   {
+    "d": "18 February 1983",
+    "t": "The massacre of Nellie.",
+    "s": [
+     "w-nellie"
+    ]
+   },
+   {
+    "d": "15 August 1985",
+    "t": "The peace of Assam ends the movement.",
+    "s": [
+     "w-assammov"
+    ]
+   },
+   {
+    "d": "25 November 2025",
+    "t": "The report of 1984 is laid before the assembly.",
+    "s": [
+     "k-dh-tewary25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed in Nellie",
+    "v": "2,000 to 3,000",
+    "s": [
+     "w-nellie"
+    ]
+   },
+   {
+    "k": "Killed in the whole state",
+    "v": "2,307",
+    "note": "By crowds 2,072, by the police 235, January to April 1983, as the report of 1984 says",
+    "s": [
+     "k-dh-tewary25"
+    ]
+   },
+   {
+    "k": "Went to vote",
+    "v": "33 of 100",
+    "s": [
+     "w-assam83"
+    ]
+   },
+   {
+    "k": "Punished for Nellie",
+    "v": "0",
+    "note": "688 cases had been opened",
+    "s": [
+     "w-nellie"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Set against each other",
+  "right": "Delhi forced the vote"
+ },
+ "speakers": {
+  "left": "Satyasadhan Chakraborty of the CPI(M) in the Lok Sabha, 14 March 1983. Also the CPI(ML) in an appeal of December 1979.",
+  "right": "Atal Bihari Vajpayee of the BJP, February and March 1983. Later: Shrutikar Abhijit in Organiser, 2026."
+ },
+ "agree": [
+  {
+   "t": "With these lists and in this mood the vote should not have been held. In 1983 both sides blamed the government of Indira Gandhi for it.",
+   "s": [
+    "p-ls-1983-03-14",
+    "r-org-jatiya26"
+   ]
+  },
+  {
+   "t": "The murderers should have been tried. That they were let off was a price which others had to pay.",
+   "s": [
+    "w-nellie",
+    "k-dh-tewary25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who bears the guilt for Nellie?",
+   "left": {
+    "by": [
+     {
+      "p": "satyasadhan-chakraborty",
+      "w": "1983"
+     }
+    ],
+    "t": "Delhi, and those who had stirred up the villages, says the Left. Chakraborty spoke of “a case of mass extermination, genocide”. “I charge you, Mr. Sethi, and the Government of Mrs. Indira Gandhi”, he told the home minister. But the CPI(M) had taken part in the election, against the boycott, and its own people were hunted for it. It held the movement of the students to be a poison that turned poor against poor. The report that came out in 2025 puts the first blame on just these student leaders.",
+    "s": [
+     "p-ls-1983-03-14",
+     "w-assam83",
+     "k-dh-tewary25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1983"
+     },
+     {
+      "n": "Shrutikar Abhijit",
+      "w": "2026"
+     }
+    ],
+    "t": "Delhi alone, says the Right. Vajpayee had warned that this election would bring “a river of blood” to Assam. The BJP did not take part in it. Organiser writes that the Congress “acted as the detonator”. But in the same days Vajpayee had said in Assam that strangers had come and that the government did nothing. In 1996 this speech was held against him in Parliament. He condemned the massacre. How words work in such an hour he knew better than most.",
+    "s": [
+     "w-assammov",
+     "r-org-jatiya26",
+     "w-nellie"
+    ]
+   }
+  },
+  {
+   "q": "Was the movement right?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(ML)",
+      "w": "1979"
+     },
+     {
+      "p": "satyasadhan-chakraborty",
+      "w": "1983"
+     }
+    ],
+    "t": "In its worry yes, in its aim no, says the Left. The CPI(ML) declared that it stood by the struggle “for preserving the identity of the Assamese nation, its language and culture”. But to drive people out would “break the peoples’ unity”. Land and oil had been taken from Assam by Delhi, tea by the gentlemen of Calcutta and London, and not by a farmer with two buffaloes on a sandbank. The CPI(M) went further: for it the whole was a movement of the upper classes against Bengalis.",
+    "s": [
+     "l-mishra-79",
+     "p-ls-1983-03-14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shrutikar Abhijit",
+      "w": "2026"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1983"
+     }
+    ],
+    "t": "Yes, says the Right. A people has the right to know who votes in its country. Organiser quotes the call of those years: “No Deletion, No Election”. The RSS had an influence on it early. It taught the students to distinguish, two authors close to it write: from now on it was no longer against all outsiders, but against foreigners. And among foreigners it called the Hindu a refugee and only the Muslim an intruder. In 2019 that became law for all India.",
+    "s": [
+     "r-org-jatiya26",
+     "k-scroll-assam18",
+     "w-assammov"
+    ]
+   }
+  },
+  {
+   "q": "What came of it?",
+   "left": {
+    "by": [
+     {
+      "p": "satyasadhan-chakraborty",
+      "w": "1983"
+     }
+    ],
+    "t": "Fear for forty years, says the Left. The peace of 1985 named a date, March 1971. Since then every poor man who speaks Bengali must be able to prove where his grandfather lived. The great count of 2019 left out 1.9 million people, Hindus and Muslims. In the camps for strangers families were torn apart. The Left voted for the peace of 1985 and stands by its date. It does not accept that faith should decide who belongs.",
+    "s": [
+     "w-assammov",
+     "w-nrcassam"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shrutikar Abhijit",
+      "w": "2026"
+     }
+    ],
+    "t": "Too little, says the Right. The students of 1983 became ministers in 1985 and sent hardly anybody away. Organiser speaks of “a betrayal”. Only since 2016, when the BJP came to power in Assam, has one gone about it in earnest, it says. That the count of 2019 struck out so many Hindus was a shock for the party, and it did not accept the list. So the question of Mangaldoi, who is a stranger, is still open in Assam.",
+    "s": [
+     "r-org-jatiya26",
+     "w-assammov",
+     "w-nrcassam"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "satyasadhan-chakraborty",
+    "who": "Satyasadhan Chakraborty",
+    "role": "CPI(M), Calcutta South",
+    "when": "14 March 1983",
+    "text": "I charge you, Mr. Sethi, and the Government of Mrs. Indira Gandhi.",
+    "s": [
+     "p-ls-1983-03-14"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Shrutikar Abhijit",
+    "role": "Organiser, on the election of 1983",
+    "when": "29 May 2026",
+    "text": "The Congress government, by forcing elections at precisely this moment, acted as the detonator.",
+    "s": [
+     "r-org-jatiya26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The communists put up candidates in this election. Did they not help to hold it, then?",
+    "a": "They did. They thought that one may not give way to a boycott by force, and that the parliament of a state must exist. In that they stood with the Congress and against nearly all others. It cost them dearly: from eleven seats the CPI(M) fell to two, and among Assamese it was long seen as the party of the Bengalis. After Nellie it accused the government of what it had itself taken part in.",
+    "s": [
+     "w-assam83",
+     "p-ls-1983-03-14"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Vajpayee spoke in Assam of strangers, and days later strangers were killed. Is there no link?",
+    "a": "No court has examined it. He did not call for violence and was horrified by it. But his words fell on fields where people were already sharpening spears. The BJP answers that one must be able to name a problem. That is true. Those who did the killing that morning did not ask for papers. Many of the dead had been born in Assam, and so had their parents.",
+    "s": [
+     "w-nellie",
+     "w-assammov"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajesh Pilot of the Congress, 14 March 1983",
+   "t": "“I would categorically state that the elections were free and fair.”",
+   "s": [
+    "p-ls-1983-03-14"
+   ]
+  },
+  {
+   "who": "Indira Gandhi, as the paper from Boston reported in February 1983",
+   "t": "“I can hardly find words to describe the tragedy.”",
+   "s": [
+    "n-csm-1983-02-22"
+   ]
+  },
+  {
+   "who": "The report of the official T. D. Tewary, May 1984",
+   "t": "To give the violence the colour of religion was “entirely unwarranted”. The student leaders were “primarily responsible”.",
+   "s": [
+    "k-dh-tewary25"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was it about religion?",
+   "t": "The dead of Nellie were Muslims, most of the killers came from hill peoples and castes of the plain. The report says that it was about land and origin. In other places Bengali Hindus and Assamese were killed.",
+   "s": [
+    "k-dh-tewary25",
+    "w-nellie"
+   ]
+  }
+ ],
+ "people": [
+  "indira-gandhi",
+  "satyasadhan-chakraborty",
+  "atal-bihari-vajpayee",
+  "rajiv-gandhi"
+ ]
+}

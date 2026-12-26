@@ -1,0 +1,535 @@
+{
+ "id": "blue-star-1984",
+ "chapter": 6,
+ "n": 11,
+ "when": "3 to 10 June 1984",
+ "start": "1984-06-03",
+ "place": "Amritsar",
+ "touches": [
+  "punjab",
+  "chandigarh",
+  "delhi",
+  "haryana"
+ ],
+ "pins": [
+  {
+   "n": "Amritsar",
+   "lon": 74.88,
+   "lat": 31.62
+  }
+ ],
+ "title": "Tanks before the holiest house",
+ "oneLine": "A preacher and his armed men sit in the Golden Temple. The Prime Minister sends the army, on days when the temple is full of pilgrims.",
+ "care": "This page tells of a battle in a holy place. Many who died had only come to pray. How many, nobody knows for certain.",
+ "story": [
+  {
+   "h": "The preacher",
+   "d": "1977 to 1983",
+   "p": [
+    {
+     "t": "{jarnail-singh-bhindranwale|Jarnail Singh Bhindranwale} leads a school of Sikh faith. He preaches against drink and against those who cut their hair, and soon against Delhi. Men with guns follow him. Some in the Congress find him useful against the Akali Dal, its rival. {#6-punjab-1978|After 1980 people die} almost every week: an editor, policemen, Hindus taken out of a bus. He denies having to do with it.",
+     "s": [
+      "w-bhindran",
+      "w-punjabins",
+      "k-gupta-epw85"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two struggles in one house",
+   "d": "August 1982 to May 1984",
+   "p": [
+    {
+     "t": "{harchand-singh-longowal|Harchand Singh Longowal} of the Akali Dal leads a peaceful movement: for river water, for Chandigarh, for more rights of the states. About two hundred thousand let themselves be arrested. His office is in the grounds of the temple. Bhindranwale has moved there too, and at last into the Akal Takht, the seat of worldly power. A former general builds walls of sandbags. Talks with Delhi fail again and again.",
+     "s": [
+      "w-bhindran",
+      "w-bluestar",
+      "w-dharamyudh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No trains, no telephone",
+   "d": "3 June 1984",
+   "p": [
+    {
+     "t": "It is a holy day, and thousands have come to pray. {indira-gandhi|Indira Gandhi} has made up her mind. Punjab is cut off. No train, no paper, no telephone. The reporters are taken out of the state. One stays. The army stands around the temple, commanded by a general who is a Sikh himself.",
+     "s": [
+      "w-bluestar",
+      "p-pm-1984-07-25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The night of the fifth",
+   "d": "5 to 7 June",
+   "p": [
+    {
+     "t": "The generals had counted on hours. The men behind the walls shoot from cellars and holes in the marble. Before dawn tanks roll in and fire at the Akal Takht. When it is quiet, its dome is broken, and Bhindranwale is dead. The library with its old handwritten books burns. Among the dead are pilgrims, women and children.",
+     "s": [
+      "w-bluestar",
+      "n-csm-1984-06-08",
+      "k-print-bluestar18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What people heard",
+   "d": "June to October 1984",
+   "p": [
+    {
+     "t": "The news flies through the villages, larger with every mile. In some barracks Sikh soldiers leave with their weapons. The writer {khushwant-singh|Khushwant Singh}, who had always spoken against Bhindranwale, sends his medal back. The government prints a White Paper. In the house of the Prime Minister some advise her to send away her Sikh guards. {#6-indira-murder-1984|She says no}.",
+     "s": [
+      "w-bluestar",
+      "n-csm-1984-06-11",
+      "k-scroll-khushwant15"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-csm-1984-06-08"
+   ],
+   "h": "India reels as siege of Sikhs’ holiest shrine comes to an end",
+   "t": [
+    "It was one of the worst 24-hour periods in the history of modern India.",
+    "The Army had expected to finish the operation in 48 hours. It took five days."
+   ],
+   "front": 2
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-csm-1984-06-11"
+   ],
+   "from": "New Delhi",
+   "h": "Army assault on Sikhs sends shock waves across India",
+   "t": [
+    "Several days after the Indian Army invaded the Sikh religion’s holiest shrine to root out militants, Amritsar is a ghostly city."
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-csm-1984-06-20"
+   ],
+   "h": "Visit to Sikhdom’s damaged symbol",
+   "t": [
+    "Two weeks after the guns fell silent, Amritsar’s Golden Temple is basked in an eerie calm."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "4 August 1982",
+    "t": "The Akali Dal begins its great movement.",
+    "s": [
+     "w-bhindran"
+    ]
+   },
+   {
+    "d": "3 June 1984",
+    "t": "The army closes Punjab to the world.",
+    "s": [
+     "w-bluestar"
+    ]
+   },
+   {
+    "d": "5 June 1984",
+    "t": "The attack begins at night.",
+    "s": [
+     "w-bluestar"
+    ]
+   },
+   {
+    "d": "6 June 1984",
+    "t": "Tanks fire. Bhindranwale is dead.",
+    "s": [
+     "w-bluestar",
+     "w-bhindran"
+    ]
+   },
+   {
+    "d": "25 July 1984",
+    "t": "Parliament debates the White Paper.",
+    "s": [
+     "p-pm-1984-07-25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Soldiers killed",
+    "v": "83",
+    "note": "As the White Paper says. Others say many more",
+    "s": [
+     "w-bluestar"
+    ]
+   },
+   {
+    "k": "Others killed",
+    "v": "554",
+    "note": "As the government counts them. Other counts reach 5,000",
+    "s": [
+     "w-bluestar"
+    ]
+   },
+   {
+    "k": "Days",
+    "v": "5",
+    "note": "The army had planned two",
+    "s": [
+     "n-csm-1984-06-08"
+    ]
+   },
+   {
+    "k": "Dead in Punjab before the attack",
+    "v": "More than 375",
+    "note": "In three years",
+    "s": [
+     "n-csm-1984-05-01"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A fire that Delhi had lit",
+  "right": "Too late, and then too much"
+ },
+ "speakers": {
+  "left": "Satyasadhan Chakraborty of the CPI(M) in the Lok Sabha, April 1984, and Vinod Mishra of the CPI(ML), June 1984. Later: Mohit Sen, who had left the CPI, 1994.",
+  "right": "Subramanian Swamy of the Janata Party and Atal Bihari Vajpayee of the BJP, April and June 1984. Later: Jaibans Singh in Organiser, 2026."
+ },
+ "agree": [
+  {
+   "t": "The Congress had played with Bhindranwale and lost control. Nearly everybody outside that party says so.",
+   "s": [
+    "l-mishra-84",
+    "p-ls-1983-11-17",
+    "k-gupta-epw85"
+   ]
+  },
+  {
+   "t": "It should never have come to a battle in the temple. There had been years to prevent it.",
+   "s": [
+    "r-dc-vajpayee18",
+    "p-ls-1984-04-18",
+    "k-print-bluestar18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the army have to go in?",
+   "left": {
+    "by": [
+     {
+      "n": "Mohit Sen",
+      "w": "1994"
+     },
+     {
+      "n": "Vinod Mishra",
+      "w": "1984"
+     }
+    ],
+    "t": "The Left has never agreed on this. For Mohit Sen the temple had become “an infamous headquarters of an anti-national conspiracy”, and a state that looks away gives itself up. In the CPI(M) there were several voices. Vinod Mishra wrote while the smoke was still rising: “Condemn the heinous attack on the Golden Temple.” India, he said, “cannot be kept united by guns and cannons”. What they shared was the question why there had been no agreement with Longowal before.",
+    "s": [
+     "l-mohitsen94",
+     "l-mishra-84",
+     "k-gupta-epw85"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "subramanian-swamy",
+      "w": "1984"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1984"
+     }
+    ],
+    "t": "The Right too was divided. In May Vajpayee and Advani had marched and demanded that the army be sent. Swamy had warned in April that it would be “entirely unwise and foolish”. When it was over, Vajpayee was seen in tears, a reporter remembers. By then it could not be avoided, he said, but it would have “catastrophic consequences”. Today Organiser speaks of “a misadventure that should not have happened”, and lays it at the door of Indira Gandhi alone.",
+    "s": [
+     "w-vajpayee",
+     "p-ls-1984-04-18",
+     "r-dc-vajpayee18",
+     "r-org-bluestar26"
+    ]
+   }
+  },
+  {
+   "q": "Who made the preacher great?",
+   "left": {
+    "by": [
+     {
+      "n": "Vinod Mishra",
+      "w": "1984"
+     },
+     {
+      "p": "satyasadhan-chakraborty",
+      "w": "1984"
+     }
+    ],
+    "t": "Indira Gandhi, says the Left. “It was she who, in her bid to counter the Akali Dal, first made a Frankenstein out of Bhindranwale”, writes Mishra, and in the end “a martyr”. Chakraborty asked the government in April: “Is there a Government in Punjab?” But he also turned to the Akali leaders. It is not enough to condemn violence, he told them. Who mixes faith and politics for decades must not wonder when a preacher comes who does it better.",
+    "s": [
+     "l-mishra-84",
+     "p-ls-1984-04-04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Suraj Bhan",
+      "w": "1983"
+     },
+     {
+      "n": "Jaibans Singh",
+      "w": "2026"
+     }
+    ],
+    "t": "The Congress, says the Right. “You created the Dal Khalsa”, Suraj Bhan of the BJP called to the ministers in 1983, and he meant a group that wanted a Sikh state. Zail Singh, home minister and later President, had let the preacher out of jail in 1981. Then comes a second name, which the Left speaks more softly: Pakistan. Weapons and money came over the border, says this side. The Congress left the door open, and the neighbour walked in.",
+    "s": [
+     "p-ls-1983-11-17",
+     "w-bhindran",
+     "r-org-bluestar26",
+     "n-csm-1984-06-20"
+    ]
+   }
+  },
+  {
+   "q": "What did the Akali Dal want?",
+   "left": {
+    "by": [
+     {
+      "p": "satyasadhan-chakraborty",
+      "w": "1984"
+     },
+     {
+      "p": "madhu-dandavate",
+      "w": "1984"
+     }
+    ],
+    "t": "Much that was right, says the Left. Water, a capital and more power for the states were no treason. In Bengal the Left Front asked for the same. It was wrong only to wrap it in religion. Madhu Dandavate, a socialist, saw the tragedy: “The Akali Dal has become to-day the prisoner of Bhindranwale.” If Delhi had given Longowal in 1983 what it gave him in 1985, he could have gone home as a victor. The preacher would have remained a preacher.",
+    "s": [
+     "p-ls-1984-04-04",
+     "k-gupta-epw85"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Suraj Bhan",
+      "w": "1983"
+     },
+     {
+      "n": "Jaibans Singh",
+      "w": "2026"
+     }
+    ],
+    "t": "The Right hears two voices in it. The Akali Dal had been a partner in 1967 and 1977 and became one again in the 1990s. With such people one can do business. But the resolution of Anandpur, on which the movement stood, left Delhi little more than army, money and foreign affairs. For the BJP that was a step out of India. And Hindus in the towns of Punjab felt that nobody spoke for them any more. Many left for Haryana and Delhi.",
+    "s": [
+     "p-ls-1983-11-17",
+     "r-org-bluestar26",
+     "w-punjabins",
+     "w-badal"
+    ]
+   }
+  },
+  {
+   "q": "What remained?",
+   "left": {
+    "by": [
+     {
+      "n": "Mohit Sen",
+      "w": "1994"
+     },
+     {
+      "n": "Vinod Mishra",
+      "w": "1984"
+     }
+    ],
+    "t": "Ten years of war in the villages, says the Left. The young men who had laughed at Bhindranwale now hung up his picture. The communists stood between police and gunmen. More than two hundred of their people were murdered because they went on walking from village to village. “Only the unity and solidarity in common struggles” can hold the country together, wrote Mishra. The Left counts these dead as its share in the peace that came in 1993.",
+    "s": [
+     "l-mishra-84",
+     "l-cc-surjeet21",
+     "k-gupta-epw85",
+     "w-punjabins"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1984"
+     },
+     {
+      "n": "Jaibans Singh",
+      "w": "2026"
+     }
+    ],
+    "t": "A broken trust, says the Right, between a people of soldiers and their army. Thousands of Sikh recruits left the barracks, and officers had to fire on their own men. Vajpayee’s catastrophe came within five months. For the RSS a Sikh is part of the same family as a Hindu, so it was a wound in its own body. Therefore, says this side, one must never again use men of violence as pieces in a party game.",
+    "s": [
+     "w-bluestar",
+     "r-dc-vajpayee18",
+     "r-org-bluestar26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "satyasadhan-chakraborty",
+    "who": "Satyasadhan Chakraborty",
+    "role": "CPI(M), Calcutta South",
+    "when": "4 April 1984",
+    "text": "Mr. Bhindranwale is giving a wrong interpretation to Sikh religion.",
+    "s": [
+     "p-ls-1984-04-04"
+    ]
+   },
+   {
+    "who": "Vinod Mishra",
+    "role": "General secretary of the CPI(ML) Liberation",
+    "when": "11 June 1984",
+    "text": "India cannot be kept united by guns and cannons.",
+    "s": [
+     "l-mishra-84"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "President of the BJP, as a reporter noted it",
+    "when": "June 1984",
+    "text": "The decision to send the Army inside the Golden Temple will have catastrophic consequences.",
+    "s": [
+     "r-dc-vajpayee18"
+    ]
+   },
+   {
+    "p": "subramanian-swamy",
+    "who": "Subramanian Swamy",
+    "role": "Janata Party, Bombay",
+    "when": "18 April 1984",
+    "text": "It would be entirely unwise and foolish if the Government enters the Golden Temple.",
+    "s": [
+     "p-ls-1984-04-18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Part of the Left called the attack necessary. Where was its distrust of the army then?",
+    "a": "It was put aside, and not without shame. Fear for the unity of the country was great, and many on the Left saw a foreign hand. Dipankar Gupta, a scholar, wrote in 1985 that there were “several discordant voices” even in the CPI(M). In other places the same people had asked for talks. The Left answers that a gunman in a house of prayer is no movement. The pilgrims between the walls do not come into this answer.",
+    "s": [
+     "k-gupta-epw85",
+     "l-mohitsen94"
+    ]
+   },
+   {
+    "q": "In 1977 the communists won their seats in Punjab beside the Akali Dal. Did they not see religion then?",
+    "a": "They saw it and took the seats: eight for the CPI(M), next to 58 for the Akali Dal. The enemy was the Congress of the Emergency. Surjeet, himself from a Sikh village, hoped to draw the Akali farmers to the Left. It did not work. When the party was in danger, it went back to the gurdwara, where the communists could not follow. Since the years of terror the communists have hardly won a seat in Punjab.",
+    "s": [
+     "w-pb77",
+     "k-tri-pb77",
+     "l-surjeet97",
+     "w-surjeet"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP marched for the army in May and mourned in June. Which was it?",
+    "a": "Both, says the party. It wanted the gunmen out, and not a battle on a holy day with tanks. In his memoirs, says Organiser, Advani regrets the damage to the holy house. It adds that a small party with a few seats could force nobody. That is true. But on the streets of Delhi it had called for the army, and it cannot give all the consequences to others.",
+    "s": [
+     "w-vajpayee",
+     "r-org-bluestar26",
+     "r-dc-vajpayee18"
+    ]
+   },
+   {
+    "q": "Hindus in Punjab were told in the 1950s to call Hindi their mother tongue. Did that not help to bring all this about?",
+    "a": "It did harm, and the RSS saw it early. Golwalkar advised Hindus to name Punjabi, and Tara Singh thanked him for it. The Jana Sangh in Punjab and the Arya Samaj did the opposite. Since then many Sikhs believed that their neighbours denied their language in order to weaken them. On the Right this is seldom told. Without it one does not understand why a preacher found so many ears.",
+    "s": [
+     "r-org-punjabi",
+     "w-suba"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Indira Gandhi, 25 July 1984",
+   "t": "“When we felt that there was no other way, we had to ask the army to go in.”",
+   "s": [
+    "p-pm-1984-07-25"
+   ]
+  },
+  {
+   "who": "Khushwant Singh, writer and member of Parliament",
+   "t": "“To kill a rat you don’t have to bring down your house.”",
+   "s": [
+    "k-scroll-khushwant15"
+   ]
+  },
+  {
+   "who": "Shekhar Gupta, who reported from Punjab",
+   "t": "“It was a miscalculation by both antagonists.”",
+   "s": [
+    "k-print-bluestar18"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people died?",
+   "t": "The government says 83 soldiers and 554 others. A reporter who had stayed in the city wrote of 1,200 dead. Other counts go to 5,000. Nobody has a list of names.",
+   "s": [
+    "w-bluestar",
+    "k-scroll-khushwant15"
+   ]
+  },
+  {
+   "q": "What did Bhindranwale want?",
+   "t": "He said that he neither asked for a state of Khalistan nor refused it. His followers proclaimed it after his death.",
+   "s": [
+    "w-bhindran"
+   ]
+  },
+  {
+   "q": "Who burned the library?",
+   "t": "The army says that it caught fire in the fighting. The keepers of the temple say that books were carried away and that it burned afterwards.",
+   "s": [
+    "w-bluestar"
+   ]
+  }
+ ],
+ "people": [
+  "jarnail-singh-bhindranwale",
+  "harchand-singh-longowal",
+  "indira-gandhi",
+  "khushwant-singh",
+  "atal-bihari-vajpayee",
+  "subramanian-swamy",
+  "satyasadhan-chakraborty",
+  "madhu-dandavate",
+  "l-k-advani",
+  "harkishan-singh-surjeet"
+ ]
+}

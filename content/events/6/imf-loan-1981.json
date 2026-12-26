@@ -1,0 +1,479 @@
+{
+ "id": "imf-loan-1981",
+ "chapter": 6,
+ "n": 10,
+ "when": "9 November 1981 to June 1984",
+ "start": "1981-11-09",
+ "place": "Delhi and Washington",
+ "touches": [
+  "delhi",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.62
+  },
+  {
+   "n": "Washington",
+   "lon": -77.04,
+   "lat": 38.9
+  }
+ ],
+ "title": "The largest loan in the world",
+ "oneLine": "Oil has become three times as dear. India asks the bank of the world for five billion, and Parliament learns of it from the newspaper.",
+ "story": [
+  {
+   "h": "A bill for oil",
+   "d": "1979 to 1981",
+   "p": [
+    {
+     "t": "The revolution in Iran and the war after it drive up the price of oil. In two years the bill of India grows from 1,677 to 5,588 crore rupees. The country sells too little abroad to pay for it. In Washington there is a house for such cases, the International Monetary Fund. It lends money, and it asks questions.",
+     "s": [
+      "p-ls-1981-12-02",
+      "l-liberation-imf91"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In the newspaper",
+   "d": "September to November 1981",
+   "p": [
+    {
+     "t": "Finance minister {r-venkataraman|R. Venkataraman} asks for five billion of its units, more than anybody has ever got. A director of the Fund gives the secret paper to the press. In it India promises how much its state may spend and borrow in the next years. The members of Parliament read it at breakfast.",
+     "s": [
+      "n-csm-1981-09-10",
+      "p-ls-1981-11-23",
+      "k-imf-hist15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Shouting in the house",
+   "d": "23 November 1981",
+   "p": [
+    {
+     "t": "“It is a total contempt of Parliament”, calls {george-fernandes|George Fernandes}. {ram-jethmalani|Ram Jethmalani} of the BJP and {somnath-chatterjee|Somnath Chatterjee} of the CPI(M) are on their feet together. The minister says that there is no agreement, only a letter. Where is it, then? In the library, says the chair. Somebody has just been there and found nothing. The opposition walks out.",
+     "s": [
+      "p-ls-1981-11-23",
+      "p-ls-1981-11-23b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Beggar or borrower",
+   "d": "2 December 1981",
+   "p": [
+    {
+     "t": "After nine days the letter is on the table, and the house debates until the evening. Has India sold itself? The minister defends his step. If he had waited until the chest was empty, he says, he would be no borrower but a beggar. The letter gives numbers: the credit of the state may grow to 30,981 crore by the end of March, and not one more.",
+     "s": [
+      "p-ls-1981-12-02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No, thank you",
+   "d": "1984",
+   "p": [
+    {
+     "t": "New wells in the sea off Bombay begin to give oil. The next finance minister, {pranab-mukherjee|Pranab Mukherjee}, writes to Washington that India does not need the last 1.1 billion. It is, he says, perhaps the first time that a country has not taken the whole loan. Later everything is paid back. In 1991 India has to go there again.",
+     "s": [
+      "k-bs-pranab08",
+      "l-liberation-imf91",
+      "k-imf-hist15"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-csm-1981-09-10"
+   ],
+   "from": "Washington",
+   "h": "$5.6 billion IMF loan going to India, with extra leeway",
+   "t": [
+    "India is in line to receive an innovative $5.68 billion loan from the International Monetary Fund, the largest in the fund’s history, the New York Times reported."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1979 to 1981",
+    "t": "The price of oil rises from about 13 to 35 dollars a barrel.",
+    "s": [
+     "l-liberation-imf91"
+    ]
+   },
+   {
+    "d": "9 November 1981",
+    "t": "The Fund grants the loan.",
+    "s": [
+     "k-imf-hist15"
+    ]
+   },
+   {
+    "d": "23 November 1981",
+    "t": "The opposition leaves the house in protest.",
+    "s": [
+     "p-ls-1981-11-23"
+    ]
+   },
+   {
+    "d": "2 December 1981",
+    "t": "The Lok Sabha debates the loan.",
+    "s": [
+     "p-ls-1981-12-02"
+    ]
+   },
+   {
+    "d": "1984",
+    "t": "India gives up the last part.",
+    "s": [
+     "k-bs-pranab08"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "The loan",
+    "v": "5 billion",
+    "note": "In units of the Fund, about 5.7 billion dollars",
+    "s": [
+     "p-ls-1981-12-02",
+     "n-csm-1981-09-10"
+    ]
+   },
+   {
+    "k": "Bill for oil",
+    "v": "1,677, then 5,588 crore rupees",
+    "note": "In 1978–79 and in 1980–81",
+    "s": [
+     "p-ls-1981-12-02"
+    ]
+   },
+   {
+    "k": "Not taken",
+    "v": "1.1 billion",
+    "note": "The last part, in 1984",
+    "s": [
+     "k-bs-pranab08"
+    ]
+   },
+   {
+    "k": "Reserves in November 1981",
+    "v": "3,578 crore rupees",
+    "note": "As the minister told Parliament",
+    "s": [
+     "p-ls-1981-12-02"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Sold in Washington",
+  "right": "Borrow, but tell the house"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta and Geeta Mukherjee of the CPI, Somnath Chatterjee, Samar Mukherjee and Sunil Maitra of the CPI(M) in the Lok Sabha, November and December 1981. Later: the CPI(ML) Liberation, about 1991.",
+  "right": "Ram Jethmalani of the BJP and Subramanian Swamy of the Janata Party in the Lok Sabha, November and December 1981. Later: the economist Arvind Panagariya, 2004."
+ },
+ "agree": [
+  {
+   "t": "Parliament should have been told before the letter was sent. Left and Right walked out together.",
+   "s": [
+    "p-ls-1981-11-23",
+    "p-ls-1981-11-23b"
+   ]
+  },
+  {
+   "t": "The bill for oil was real. The quarrel was about the lender and the conditions.",
+   "s": [
+    "p-ls-1981-12-02",
+    "l-liberation-imf91"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did India sell its freedom?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1981"
+     },
+     {
+      "n": "Geeta Mukherjee",
+      "w": "1981"
+     }
+    ],
+    "t": "Yes, said the Left. The loan was “detrimental to India’s economic sovereignty”, said Indrajit Gupta of the CPI. Geeta Mukherjee saw “India’s door wide open to the rapacity of multi-nationals”. A minister who promises Washington how much his state may spend no longer governs alone. The Left Front in Bengal feared that its own plans would be cut next. Sunil Maitra spoke of “a debt trap”, in which the next loan pays for the last one.",
+    "s": [
+     "p-ls-1981-12-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "subramanian-swamy",
+      "w": "1981"
+     },
+     {
+      "n": "Arvind Panagariya",
+      "w": "2004"
+     }
+    ],
+    "t": "Not its freedom, says the Right, but its good name. Subramanian Swamy, himself an economist, called out: “He has bankrupted us.” For him the fault lay in twenty years of state plans, which left a country without goods to sell. The Fund only read out the bill. Arvind Panagariya later wrote that growth in the 1980s was higher than before, “but fragile”, because it was paid with borrowed money. Freedom, this side says, is to have something in the shop.",
+    "s": [
+     "p-ls-1981-11-23b",
+     "r-panagariya04",
+     "p-ls-1981-12-02"
+    ]
+   }
+  },
+  {
+   "q": "Was Parliament deceived?",
+   "left": {
+    "by": [
+     {
+      "p": "samar-mukherjee",
+      "w": "1981"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "1981"
+     }
+    ],
+    "t": "It was, said the Left. Samar Mukherjee spoke of “a total subversion of Parliamentary democracy”. For Somnath Chatterjee it was “an affront”. A foreigner had handed the paper to a journalist, since he did not want India to “be kept in darkness”. Its own minister had said nothing. The communists would have fought the loan in any case. But that they had to learn of it from a newspaper in Madras hurt them more than any number.",
+    "s": [
+     "p-ls-1981-11-23",
+     "p-ls-1981-12-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "ram-jethmalani",
+      "w": "1981"
+     },
+     {
+      "p": "subramanian-swamy",
+      "w": "1981"
+     }
+    ],
+    "t": "It was, said the BJP as well. “You cannot confront us with a fait accompli”, Jethmalani called. Whoever borrows in the name of the people needs the word of the people. Swamy moved a motion of censure, because the government had promised strangers that the house would not disturb the plan. Here Left and Right were of one mind, and not for the last time. Since then the great letters to the Fund have been laid before the house, though often late.",
+    "s": [
+     "p-ls-1981-11-23",
+     "p-ls-1981-11-23b"
+    ]
+   }
+  },
+  {
+   "q": "What was behind it?",
+   "left": {
+    "by": [
+     {
+      "n": "Chitta Basu",
+      "w": "1981"
+     },
+     {
+      "n": "Sunil Maitra",
+      "w": "1981"
+     }
+    ],
+    "t": "A change of course, said the Left. Indira Gandhi still spoke of socialism, but the letter spoke of imports, prices and private firms. Chitta Basu called it a “virtual surrender”. Food and fertiliser would become dearer, and the poor would pay for the oil of the rich. Not all of that came true. Yet the Left was right that something had begun. In the next years the state let go of cement, sugar and cars, one after the other, without a great speech.",
+    "s": [
+     "p-ls-1981-12-02",
+     "l-liberation-imf91",
+     "r-panagariya04"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Arvind Panagariya",
+      "w": "2004"
+     }
+    ],
+    "t": "Reason, says the Right, if only half awake. Panagariya sees the reforms of the 1980s as the “precursor to those in the 1990s”. They were “limited in scope and without a clear road map”. The economy grew by more than five percent a year, after decades of three and a half. If the government had gone on boldly, says this side, 1991 would have been spared. It was not the Fund that harmed India, but the fear of saying aloud what one was doing.",
+    "s": [
+     "r-panagariya04"
+    ]
+   }
+  },
+  {
+   "q": "Who was right in the end?",
+   "left": {
+    "by": [
+     {
+      "n": "The CPI(ML) Liberation",
+      "w": "1991"
+     }
+    ],
+    "t": "We were, says the Left, only later than we thought. In 1984 Pranab Mukherjee could still laugh. A leader of the CPI(M) had warned him: “You are on very slippery ground.” Nothing had happened. But the foreign debt grew from about 20 billion dollars in 1980 to about 70 in 1990. Then India stood before the same door with its gold in its hand. The assurances of 1981, writes the CPI(ML), had been false. Whoever has learned to borrow goes back.",
+    "s": [
+     "l-liberation-imf91",
+     "k-bs-pranab08"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Arvind Panagariya",
+      "w": "2004"
+     }
+    ],
+    "t": "The loan was not the mistake, says the Right. It was used to drill for oil and paid back in full. India had even sent a part of it home. The mistake was the time after that. From 1985 on the state lived beyond its means, bought weapons and gave presents. For Panagariya the crash of 1991 came from this spending and not from freer trade. A good doctor is not to blame if the patient goes on drinking.",
+    "s": [
+     "r-panagariya04",
+     "k-bs-pranab08"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, Basirhat",
+    "when": "2 December 1981",
+    "text": "Detrimental to India’s economic sovereignty.",
+    "s": [
+     "p-ls-1981-12-02"
+    ]
+   },
+   {
+    "who": "Geeta Mukherjee",
+    "role": "CPI, Panskura",
+    "when": "2 December 1981",
+    "text": "Throws India’s door wide open to the rapacity of multi-nationals.",
+    "s": [
+     "p-ls-1981-12-02"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "ram-jethmalani",
+    "who": "Ram Jethmalani",
+    "role": "BJP, Bombay",
+    "when": "23 November 1981",
+    "text": "You cannot confront us with a fait accompli.",
+    "s": [
+     "p-ls-1981-11-23"
+    ]
+   },
+   {
+    "p": "subramanian-swamy",
+    "who": "Subramanian Swamy",
+    "role": "Janata Party, Bombay",
+    "when": "23 November 1981",
+    "text": "Shame, shame. He has bankrupted us.",
+    "s": [
+     "p-ls-1981-11-23b"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left predicted that India would lose its freedom. In 1984 it gave the last part back. Was that not a false alarm?",
+    "a": "For 1981 it was. Subsidies on food stayed, and the plan went on. The Left says that its own noise helped, for no government likes to be called a slave. It also says that oil from the sea, not wisdom, saved the budget. But whoever shouts at every fire must be able to say afterwards which one did not burn. Pranab Mukherjee enjoyed telling the story for the rest of his life.",
+    "s": [
+     "k-bs-pranab08",
+     "l-liberation-imf91"
+    ]
+   },
+   {
+    "q": "The Left Front in Bengal later looked for foreign money itself. What had changed?",
+    "a": "The world. From 1994 on Jyoti Basu travelled to London and New York and asked firms to come. He said that a state without power over money has to live with the rules that Delhi makes. His critics on the Left called it the surrender that Chitta Basu had spoken of. The party answered that a loan to a government and a factory in Haldia are two different things. Both arguments are still heard.",
+    "s": [
+     "w-basu",
+     "p-ls-1981-12-02"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Subramanian Swamy shouted about bankruptcy. What would he have done?",
+    "a": "He had written a plan of his own for years, with less state, more exports and no begging. But in 1981 nobody could change that in a few months, and the oil had to be paid. He told the minister across the floor that without people like him India would not get a loan at all. That was meant as a joke. A better answer to the bill he did not give that day.",
+    "s": [
+     "p-ls-1981-12-02",
+     "p-ls-1981-11-23b"
+    ]
+   },
+   {
+    "q": "The free-market Right likes the Fund’s advice. Why did the BJP vote against it?",
+    "a": "Because in 1981 it still spoke of Gandhian socialism and of swadeshi, and because it was in opposition. In 1991 the party was divided again. Its men of the bazaar feared foreign firms, its men of the towns liked freedom to trade. It let the reforms of the Congress pass and complained about them. In office after 1998 it went further on that road than anyone before.",
+    "s": [
+     "r-panagariya04",
+     "p-ls-1981-11-23",
+     "k-orf-misra18"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "R. Venkataraman, finance minister, 2 December 1981",
+   "t": "“I am a borrower; with a reserve of Rs. 700 crores if I go to borrow, I am not a borrower; I am a beggar.”",
+   "s": [
+    "p-ls-1981-12-02"
+   ]
+  },
+  {
+   "who": "Biju Patnaik, 2 December 1981",
+   "t": "“If you had explained before, we would not have heard all this.”",
+   "s": [
+    "p-ls-1981-12-02"
+   ]
+  },
+  {
+   "who": "Jagannath Rao of the Congress, 2 December 1981",
+   "t": "“Let us not get scared about IMF.” Most conditions, he said, were in the government’s own plan.",
+   "s": [
+    "p-ls-1981-12-02"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who gave the secret paper to the press?",
+   "t": "A member of the house said that it was a director of the Fund itself. His name was never confirmed.",
+   "s": [
+    "p-ls-1981-11-23"
+   ]
+  },
+  {
+   "q": "Would India have managed without it?",
+   "t": "The minister said that the reserves would have been gone in a few months. Critics pointed to 3,578 crore in the chest and to money from Indians in the Gulf.",
+   "s": [
+    "p-ls-1981-12-02",
+    "l-liberation-imf91"
+   ]
+  }
+ ],
+ "people": [
+  "r-venkataraman",
+  "george-fernandes",
+  "ram-jethmalani",
+  "somnath-chatterjee",
+  "subramanian-swamy",
+  "pranab-mukherjee",
+  "indrajit-gupta",
+  "samar-mukherjee",
+  "indira-gandhi",
+  "jyoti-basu"
+ ]
+}

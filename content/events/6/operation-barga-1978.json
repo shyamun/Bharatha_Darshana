@@ -1,0 +1,349 @@
+{
+ "id": "operation-barga-1978",
+ "chapter": 6,
+ "n": 2,
+ "state": "west-bengal",
+ "when": "18 May 1978 to 1982",
+ "start": "1978-05-18",
+ "place": "Halusai in Hooghly district",
+ "touches": [
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Halusai",
+   "lon": 88.32,
+   "lat": 22.97
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  }
+ ],
+ "title": "The clerk comes to the field",
+ "oneLine": "In Bengal the one who ploughs does not appear in the books. Now officials set up a tent in the village and write his name down in front of everyone.",
+ "story": [
+  {
+   "h": "No name, no right",
+   "d": "Until 1977",
+   "p": [
+    {
+     "t": "Half of the harvest belongs to the owner of the field, and often more. The man who ploughs it is called a bargadar. The law has long protected him from being chased away, but only if his name stands in the register. If he asks for that, he loses the land. So he does not ask.",
+     "s": [
+      "w-opbarga",
+      "w-benoy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A front that stays",
+   "d": "June 1977",
+   "p": [
+    {
+     "t": "An {#6-janata-1977|alliance of communists and others} has won 231 of 294 seats. {jyoti-basu|Jyoti Basu} becomes chief minister. He says that he will not govern from offices alone. His minister of land, Benoy Choudhury, has spent years in British jails and lives like a poor man. He wants to do something quickly that no court can stop.",
+     "s": [
+      "w-wb77",
+      "w-benoy",
+      "w-basu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three days in Halusai",
+   "d": "18 to 20 May 1978",
+   "p": [
+    {
+     "t": "In a village of Hooghly the officials do what they never did before. They do not sit with the landlord. They pitch a camp among the huts and ask the bargadars themselves, in the evening, when the work is done. The names are read out aloud. Whoever objects must speak in front of all. The one who has to prove something is now the owner.",
+     "s": [
+      "w-opbarga"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eight thousand evenings",
+   "d": "June 1978 to 1982",
+   "p": [
+    {
+     "t": "The camps move from village to village. In June 1978 the villages also choose councils, for the first time by parties. By 1982 more than a million bargadars are written down. Three quarters of the harvest belong to them if they pay for seed and plough. Old owners complain that party men decide who counts as a bargadar.",
+     "s": [
+      "w-opbarga",
+      "l-cpim-wb30",
+      "r-swa-land11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty-four years",
+   "d": "1977 to 2011",
+   "p": [
+    {
+     "t": "The villages thank the Front with seven victories, one after another. Economists still argue how much the harvests owe to it. Then, in 2006, the same Front wants to take fields for a car factory in Singur. Among those who lose their land are bargadars whom nobody had ever written down.",
+     "s": [
+      "w-opbarga",
+      "l-cpim-wb30"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "21 June 1977",
+    "t": "Jyoti Basu takes office.",
+    "s": [
+     "w-basu",
+     "w-wb77"
+    ]
+   },
+   {
+    "d": "18 May 1978",
+    "t": "The first camp opens in Halusai.",
+    "s": [
+     "w-opbarga"
+    ]
+   },
+   {
+    "d": "June 1978",
+    "t": "The great drive begins. The villages elect councils.",
+    "s": [
+     "w-opbarga",
+     "l-cpim-wb30"
+    ]
+   },
+   {
+    "d": "1979",
+    "t": "A new law shifts the burden of proof to the owner.",
+    "s": [
+     "w-opbarga"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Bargadars in the books before",
+    "v": "About 400,000",
+    "s": [
+     "w-opbarga"
+    ]
+   },
+   {
+    "k": "By the end of 1982",
+    "v": "About 1.2 million",
+    "note": "Of two to three and a half million",
+    "s": [
+     "w-opbarga"
+    ]
+   },
+   {
+    "k": "Share of the harvest",
+    "v": "75 of 100",
+    "note": "If the bargadar pays for seed and plough",
+    "s": [
+     "w-opbarga"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The plough gets a name",
+  "right": "A lock without a key"
+ },
+ "speakers": {
+  "left": "The CPI(M) looks back in 2007, after thirty years in office.",
+  "right": "Swarajya: Siddhartha Chatterjee, 2011, and Abhishek Kumar, 2026."
+ },
+ "agree": [
+  {
+   "t": "The camps worked fast and went around the clerks and landlords. Even Swarajya calls the first effect encouraging.",
+   "s": [
+    "w-opbarga",
+    "r-swa-land11"
+   ]
+  },
+  {
+   "t": "It ended half done. Later many fields were too small to feed a family.",
+   "s": [
+    "w-opbarga",
+    "r-swa-barga26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Whom did it help?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2007"
+     }
+    ],
+    "t": "Four million people, says the CPI(M): bargadars with a right that nobody could take, and poor families with a piece of land of their own. It calls this “unprecedented in India”. For the first time a man could contradict the owner of his field and not be homeless the next morning. That does not appear in any table. In the councils of the villages people now sat who had once stood outside with their shoes in their hands. The rest of India, says this side, promised land reform. Bengal did it.",
+    "s": [
+     "l-cpim-wb30",
+     "w-benoy",
+     "w-opbarga"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Siddhartha Chatterjee",
+      "w": "2011"
+     }
+    ],
+    "t": "Fewer than one believes, says the Right, and above all the party. Swarajya calls the reform “the Left’s big lie”. Later studies found that only about three of ten bargadars had ever been registered. Whoever stood well with the party came into the list, and whoever did not could wait. It is granted that the names gave security and honour. But the poor man, says this side, had only changed his master: from the owner of the field to the secretary in the party office.",
+    "s": [
+     "r-swa-land11",
+     "w-opbarga",
+     "k-sem-ray01"
+    ]
+   }
+  },
+  {
+   "q": "Did the fields bear more?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2007"
+     }
+    ],
+    "t": "Yes, says the Left. Bengal, once a land of hunger, became the first in rice in the eighties. Two economists at great universities calculated that about a third of the growth was due to the reform. A man who knows that he will reap next year digs a well and spreads dung. The councils brought him credit and seed. So the Left answers those who say that justice makes poor. In the village the small field, tilled by one who has a right to it, was better than the large one.",
+    "s": [
+     "l-cpim-wb30",
+     "w-opbarga"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Siddhartha Chatterjee",
+      "w": "2011"
+     },
+     {
+      "n": "Abhishek Kumar",
+      "w": "2026"
+     }
+    ],
+    "t": "The wells did it, says the Right, and the new rice. The same years brought pumps and better seed also to places without a barga. Another study found no gain at all on the registered fields. “By mid-nineties, operation barga fizzled out”, writes Swarajya. What remained were tiny plots, no machines and no factory for the sons. A right that ties a man to half an acre is no way out of poverty, says this side. It only makes the poverty safe.",
+    "s": [
+     "r-swa-land11",
+     "r-swa-barga26",
+     "w-opbarga"
+    ]
+   }
+  },
+  {
+   "q": "What came of it in the end?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2007"
+     }
+    ],
+    "t": "Peace in the villages, says the Left, for a whole generation. While in Bihar the armies of landlords shot at labourers, in Bengal people voted. That the Front stumbled in 2006, of all things, over fields, many on the Left call a tragedy. A party that had given the land forgot to ask before it took some of it. The CPI(M) itself says that industry was needed for the children of the bargadars. Few had explained that to them in time.",
+    "s": [
+     "l-cpim-wb30",
+     "w-opbarga"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Abhishek Kumar",
+      "w": "2026"
+     }
+    ],
+    "t": "A knot, says the Right. “A barga entry is a lock without a key”, writes Abhishek Kumar. The names of the dead still stand in the books, and nobody can sell or join the fields. Bengal must now find a way to end these rights, “48 years after building one to make them permanent”. Since May 2026 the BJP has governed there for the first time and has inherited the question. It does not want to drive anyone from a field, but it wants to have the land in motion.",
+    "s": [
+     "r-swa-barga26",
+     "w-opbarga",
+     "k-itv-wb26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "On thirty years of the Left Front",
+    "when": "17 June 2007",
+    "text": "The security of tenancy rights provided to the sharecroppers was also unprecedented in India.",
+    "s": [
+     "l-cpim-wb30"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Abhishek Kumar",
+    "role": "Swarajya",
+    "when": "4 September 2026",
+    "text": "A barga entry is a lock without a key.",
+    "s": [
+     "r-swa-barga26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If the bargadars were safe, how could 170 of them turn up in Singur without any paper?",
+    "a": "Because the drive had stopped. After 1982 the party had other cares, and to register new names was no longer worth a night in a tent. A survey of 2003 found that one in seven registered bargadars had been driven off after all. The CPI(M) knew the numbers. In 2006 it needed land for a factory, and those without a paper stood there with empty hands. For many that was the end of an old love.",
+    "s": [
+     "w-opbarga"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right calls the reform a lie. Which land reform has it carried out itself?",
+    "a": "In few places a great one. In Madhya Pradesh and Rajasthan the Jana Sangh had many big owners in its own rows and spoke of the holy right to property. {bhairon-singh-shekhawat|Bhairon Singh Shekhawat} in Rajasthan is the exception: he fought for the end of the great estates, though he was a Rajput himself. Swarajya would answer that jobs help more than half-acres. The bargadar of 1978 had no job to choose from.",
+    "s": [
+     "r-swa-land11",
+     "w-shekhawat",
+     "k-main-shekhawat10"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajat Ray, journalist in Calcutta, 2001",
+   "t": "The party’s priorities were set by “the exigency of their political compulsions”.",
+   "s": [
+    "k-sem-ray01"
+   ]
+  },
+  {
+   "who": "A study of the farm research council, quoted by Swarajya",
+   "t": "The drive “enhanced social status of the bargadars and security of tenancy”.",
+   "s": [
+    "r-swa-land11"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many bargadars were there?",
+   "t": "Guesses go from two to three and a half million. So nobody knows how many were left out.",
+   "s": [
+    "w-opbarga"
+   ]
+  }
+ ],
+ "people": [
+  "jyoti-basu",
+  "bhairon-singh-shekhawat"
+ ]
+}
