@@ -25,7 +25,8 @@
 - 67 newspaper reports.
 - 15 new people.
 - Facts from May 2004 to May 2014 for all 36 states and union territories, 85 in all, each with a date and a source.
-- Every story and every fact was written from sources that are named on the page. A second reading against the sources is under way.
+- Every story and every fact for the states was checked twice against its sources before it went live. The first reading changed all 31 stories: words given to the wrong speaker, claims that no source on the page bears out, numbers and dates, and what became of court cases. The second reading changed 14 of them once more. Of the 85 facts for the states the first check corrected 8 and the second 16.
+- The last chapter of the plan is divided in two at the wish of the owner. There will be thirteen chapters: 11 for the first term of Narendra Modi (2014 to 2019), 12 for the second (2019 to 2024) and 13 for the third (from 2024).
 - The chapter runs from the government sworn in on 22 May 2004 to 26 May 2014, when Narendra Modi was sworn in. What his government did belongs to Chapter 11.
 
 ## 0.13: Chapter 9 (26 December 2026)

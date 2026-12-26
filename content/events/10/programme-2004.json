@@ -183,7 +183,7 @@
  },
  "speakers": {
   "left": "The four Left parties, 27 May 2004, the CPI(M), May 2005, Prakash Karat of the CPI(M), June 2005 and January 2006, and D. Raja of the CPI, January 2006.",
-  "right": "Arun Jaitley, June 2004 and December 2005, resolutions of the BJP, June 2004 and 2007, and Organiser, July 2005 and January 2019."
+  "right": "Arun Jaitley, June 2004 and December 2005, Sushma Swaraj, June 2004, resolutions of the BJP, June 2004 and the end of 2006, and Organiser, July 2005 and January 2019."
  },
  "agree": [
   {
@@ -269,7 +269,7 @@
       "w": "2005"
      }
     ],
-    "t": "She did, said the Right. In June 2004 the BJP called him “a selected prime minister bereft of real authority” and warned of Sonia Gandhi as a power outside the Constitution. Her council it named a super cabinet. At the end of 2005 Arun Jaitley read out what a paper in London had written: the Prime Minister was “in office but not in control”. Years later a writer in Organiser went through the council’s files: they showed that he had carried out her wishes.",
+    "t": "She did, said the Right. In June 2004 the BJP called him “a selected prime minister bereft of real authority” and warned of Sonia Gandhi as a power outside the Constitution. She was the “super Prime Minister”, it said. At the end of 2005 Arun Jaitley read out what a paper in London had written: the Prime Minister was “in office but not in control”. Years later a writer in Organiser went through the council’s files: they showed that he had carried out her wishes.",
     "s": [
      "n-bs-2004-06-24",
      "r-bjp-polres04",
@@ -303,9 +303,13 @@
      {
       "n": "Vijay Kumar Malhotra, BJP",
       "w": "2004"
+     },
+     {
+      "p": "sushma-swaraj",
+      "w": "2004"
      }
     ],
-    "t": "No, said the Right. “There is only one issue, the tainted ministers must go”, Vijay Kumar Malhotra told the house. Arun Jaitley praised the Prime Minister as an honourable man and asked him to act like one. When the BJP was in office, it had heard the same demand from the other side. Now it held the Congress to its own words: “They had put us in the dock on the issue and by the same yardstick, they should drop these tainted ministers.”",
+    "t": "No, said the Right. “There is only one issue, the tainted ministers must go”, Vijay Kumar Malhotra told the house. Arun Jaitley praised the Prime Minister as an honourable man and asked him to act like one. When the BJP was in office, it had heard the same demand from the other side. Now Sushma Swaraj held the Congress to its own words: “They had put us in the dock on the issue and by the same yardstick, they should drop these tainted ministers.”",
     "s": [
      "n-arab-2004-06-10",
      "n-tri-2004-06-08"
@@ -333,10 +337,10 @@
     "by": [
      {
       "n": "Resolution of the BJP",
-      "w": "2007"
+      "w": "2006"
      }
     ],
-    "t": "No, said the Right, it was a present to a group of voters. “POTA was repealed by suggesting it was anti-Muslim”, says a resolution of the BJP. “This has adversely affected the fight against terrorism.” In June 2004 it already spoke of a government that is soft on terror. When bombs went off in the cities in the following years, it came back to this again and again, and in 2009 it promised a better POTA.",
+    "t": "No, said the Right, it was a present to a group of voters. “POTA was repealed by suggesting it was anti-Muslim”, says a resolution of the BJP. “This has adversely affected the fight against terrorism.” In June 2004 it already accused the government of soft-pedalling on terrorism. When bombs went off in the cities in the following years, it came back to this again and again, and in 2009 it promised a better POTA.",
     "s": [
      "r-bjp-votebank07",
      "n-bs-2004-06-24",
@@ -413,7 +417,7 @@
    ]
   },
   {
-   "who": "Aijaz Ahmad, who thinks for the Left, 2006",
+   "who": "A report of Al Jazeera, January 2006",
    "t": "At best the Left parties were “like a court of higher appeal” for bad decisions of the government.",
    "s": [
     "n-aj-2006-01-05"

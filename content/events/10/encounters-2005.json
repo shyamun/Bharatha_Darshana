@@ -28,7 +28,7 @@
    "d": "November 2005",
    "p": [
     {
-     "t": "Near midnight policemen stop a bus from Hyderabad. They take out Sohrabuddin Sheikh, a man wanted for extortion, his wife Kausar Bi and a companion. On 26 November Sheikh is shot at the edge of Ahmedabad. He had been a terrorist, the police announce, and had wanted to kill {narendra-modi|Narendra Modi}. His wife is never seen again.",
+     "t": "At half past one in the night policemen stop a bus from Hyderabad. They take out Sohrabuddin Sheikh, a man wanted for extortion, his wife Kausar Bi and a companion. On 26 November Sheikh is shot at the edge of Ahmedabad. He had been a terrorist, the police announce, and had wanted to kill {narendra-modi|Narendra Modi}. A few days later his wife is killed too, and her body is burned, the inquiry finds.",
      "s": [
       "k-hrw-sohrab07",
       "w-sohrab"
@@ -41,7 +41,7 @@
    "d": "2005 to 2007",
    "p": [
     {
-     "t": "Sheikh’s brother writes to the highest judge of India. A year later the companion is shot by the police as well. In March 2007 the government of Gujarat admits before the Supreme Court that the gunfight was staged. An officer of the state’s own police, Rajnish Rai, arrests three of his fellow officers, among them D. G. Vanzara.",
+     "t": "Sheikh’s brother writes to the highest judge of India. A year later the companion is shot by the police as well. In 2007 the government of Gujarat admits before the Supreme Court that the gunfight was staged. An officer of the state’s own police, Rajnish Rai, arrests three of his fellow officers, among them D. G. Vanzara.",
      "s": [
       "w-sohrab",
       "k-hrw-sohrab07"
@@ -54,7 +54,7 @@
    "d": "December 2007",
    "p": [
     {
-     "t": "At a meeting before the state election Modi speaks of the dead man, and the crowd shouts that he got what he deserved. {sonia-gandhi|Sonia Gandhi} has called those who govern Gujarat merchants of death. The election commission asks both to explain themselves. Modi wins the election.",
+     "t": "At a meeting before the state election Modi says, as reporters write it down, that the dead man got what he deserved. The crowd shouts: kill him. {sonia-gandhi|Sonia Gandhi} has called those who govern Gujarat merchants of death. The election commission asks Modi to explain himself. Modi wins the election.",
      "s": [
       "k-hrw-sohrab07",
       "n-oi-2007-12-07",
@@ -72,7 +72,8 @@
      "s": [
       "w-sohrab",
       "n-oi-2010-07-25",
-      "n-tri-2010-07-26"
+      "n-tri-2010-07-26",
+      "w-shah"
      ]
     }
    ]
@@ -215,7 +216,7 @@
  },
  "agree": [
   {
-   "t": "Sohrabuddin Sheikh was a criminal, and he was not killed in a gunfight.",
+   "t": "Sohrabuddin Sheikh did not die in a gunfight. The state of Gujarat admitted it itself.",
    "s": [
     "k-hrw-sohrab07",
     "r-org-modi07"
@@ -261,7 +262,7 @@
       "w": "2010"
      }
     ],
-    "t": "Neither the one nor the other, said the Right. Modi told Organiser: “I have never justified fake encounters.” {amit-shah|Amit Shah} asked: “There have been 1700 encounters in the country, but why are the encounters in Gujarat being inquired into.” Under other governments policemen shot suspects too, in Uttar Pradesh and in Andhra. Only here did Delhi send the CBI, and everybody could see why.",
+    "t": "Neither the one nor the other, said the Right. Modi said in a television interview, which Organiser printed: “I have never justified fake encounters.” {amit-shah|Amit Shah} asked: “There have been 1700 encounters in the country, but why are the encounters in Gujarat being inquired into.” Under other governments policemen shot suspects too. Only here did Delhi send the CBI, and for the BJP the reason was plain: it could not win against Modi at the polls.",
     "s": [
      "r-org-modi07",
      "n-oi-2010-07-25",
@@ -308,7 +309,7 @@
       "w": "2007"
      }
     ],
-    "t": "We have found no statement of the Left on the ruling of 2026. In 2007 it had warned that the government of the state “cannot be entrusted with the case”. When 92 witnesses fall away, its people saw their fear come true. Three are dead, the staging was admitted, and nobody did it. The Supreme Court too calls that a serious concern.",
+    "t": "We have found no statement of the Left on the ruling of 2026. In 2007 it had warned that the government of the state “cannot be entrusted with the case”. Since then 92 witnesses have fallen away. Three people are dead, the staging was admitted, and nobody did it. The Supreme Court too calls the lost witnesses a serious concern.",
     "s": [
      "l-cpim-sohrab07",
      "k-ll-sohrab26"
@@ -358,10 +359,11 @@
  "hard": {
   "left": [
    {
-    "q": "In West Bengal too the police shot suspects in the 1970s and later. Did the Left ask for the CBI there?",
-    "a": "For the killings of the 1970s it did ask for trials, since its own people were among the dead. About shootings in its own time in office, as in Nandigram in 2007, it first spoke up for its police. There the High Court called in the CBI.",
+    "q": "In March 2007 the police shot fourteen villagers in Nandigram, under a government of the Left. Did the Left ask for the CBI there?",
+    "a": "No. It regretted the dead and spoke up for its police, which had been attacked, it said. The High Court called in the CBI all the same. The page about Nandigram tells of it.",
     "s": [
-     "w-nandigram-v"
+     "l-cpim-nandigram07",
+     "p-hc-nandigram07"
     ]
    }
   ],
@@ -396,7 +398,7 @@
  "disputed": [
   {
    "q": "Why did the witnesses fall silent?",
-   "t": "Some said that investigators had put words into their mouths. The family believes that they were afraid. A judge who had the case died in December 2014; the Supreme Court held in 2018 that he died of natural causes.",
+   "t": "The rulings do not say. The High Court found that so many lost witnesses alone do not make a trial unfair. A judge who had the case died in December 2014; the Supreme Court held in 2018 that he died of natural causes.",
    "s": [
     "w-sohrab",
     "k-ll-sohrab26"

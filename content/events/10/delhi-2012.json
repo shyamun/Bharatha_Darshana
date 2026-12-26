@@ -24,7 +24,7 @@
    "d": "16 December 2012",
    "p": [
     {
-     "t": "A student of physiotherapy, 23, and a friend come out of a cinema and get into a private bus. Six men attack them there. She dies thirteen days later in a hospital in Singapore. Two days after the crime all of Parliament is horrified, and the home minister promises a quick trial.",
+     "t": "A student of physiotherapy, 22, and a friend come out of a cinema and get into a private bus. Six men attack them there. She dies thirteen days later in a hospital in Singapore. Two days after the crime all of Parliament is horrified, and the home minister promises a quick trial.",
      "s": [
       "w-delhi12",
       "p-ls-2012-12-18",
@@ -48,10 +48,10 @@
   },
   {
    "h": "Twenty-nine days",
-   "d": "22 December 2012 to 23 January 2013",
+   "d": "23 December 2012 to 23 January 2013",
    "p": [
     {
-     "t": "The government asks three jurists, led by the old judge J. S. Verma, what must change. 80,000 letters reach them. In 29 days the report is done. It asks for a great deal: police that take down every complaint, trials for soldiers in ordinary courts, no more exception for husbands. It is against the death penalty.",
+     "t": "The government asks three jurists, led by the old judge J. S. Verma, what must change. 80,000 proposals reach them. In 29 days the report is done. It asks for a great deal: police that take down every complaint, trials for soldiers in ordinary courts, no more exception for husbands. It is against the death penalty.",
      "s": [
       "w-delhi12",
       "k-prs-verma"
@@ -131,10 +131,10 @@
     ]
    },
    {
-    "d": "22 December 2012",
+    "d": "23 December 2012",
     "t": "The government sets up the Verma committee.",
     "s": [
-     "w-delhi12"
+     "k-prs-verma"
     ]
    },
    {
@@ -175,7 +175,7 @@
   ],
   "numbers": [
    {
-    "k": "Letters to the committee",
+    "k": "Proposals to the committee",
     "v": "About 80,000",
     "s": [
      "w-delhi12"
@@ -314,7 +314,7 @@
       "w": "2012"
      }
     ],
-    "t": "It was high time, said the Right, and it pressed for speed. The BJP had wanted the session at once and voted for the law in March. For the points about soldiers and husbands, as far as we have found, it did not fight. In 2018 its own government went further and brought in the death penalty for crimes against small children.",
+    "t": "It was high time, said the Right, and it pressed for speed. The BJP had wanted Parliament to meet at once. For the points about soldiers and husbands, as far as we have found, it did not fight. In 2018 its own government went further and brought in the death penalty for crimes against small children.",
     "s": [
      "r-dna-sushma12",
      "w-cla13",
@@ -327,17 +327,15 @@
    "left": {
     "by": [
      {
-      "n": "CPI(M)",
-      "w": "2013"
+      "n": "AIDWA, women close to the CPI(M)",
+      "w": "2022"
      }
     ],
-    "t": "Yes, said the Left. In February 2013 the CPI(M) reproached the government for having picked what suited it from the report, and the committee had said that a wedding is no consent for life. But in its own note to the committee in January the party had not mentioned the point at all. The new penal code of 2023 keeps the exception.",
+    "t": "Yes, says the Left today. The women’s organisation AIDWA, which stands close to the CPI(M), took the question to the Supreme Court in 2022. The exception for husbands, it wrote, lets them do “with impunity” what is a crime for every other man. In 2013 the party had been silent about this: neither its note to the committee nor its criticism of the order mentions it.",
     "s": [
-     "k-prs-verma",
+     "l-nc-aidwa22",
      "l-cpim-verma13",
-     "l-cpim-ordinance13",
-     "k-bs-marital24",
-     "k-lb-marital26"
+     "l-cpim-ordinance13"
     ]
    },
    "right": {
@@ -384,8 +382,8 @@
  "hard": {
   "left": [
    {
-    "q": "The Left speaks of power. In West Bengal its own government had doubted victims too. Does its measure hold for itself?",
-    "a": "In several cases there, women’s groups accused the police of the Left Front of looking away, in Nandigram for instance. {#10-nandigram-2007|The page about Nandigram} tells of it. In its papers on Delhi the party does not speak of that.",
+    "q": "The Left speaks of power. In West Bengal its own police stood accused too. Does its measure hold for itself?",
+    "a": "In Nandigram women reported rapes in 2007 too, and opponents accused followers of the CPI(M). {#10-nandigram-2007|The page about Nandigram} tells of it. In its papers on Delhi the party does not speak of that.",
     "s": [
      "l-cpim-verma13",
      "w-nandigram-v"
@@ -422,10 +420,9 @@
  "disputed": [
   {
    "q": "Has it become safer?",
-   "t": "The police count more cases than before 2012. That can mean more crimes or more women who dare to go to the police. Most trials still end with an acquittal, and in the villages little has been studied.",
+   "t": "In 2012 the police counted 244,270 crimes against women, in 2024 441,534. That can mean more crimes or more women who dare to go to the police. Of the trials only about one in four ends with a conviction.",
    "s": [
-    "w-cla13",
-    "w-delhi12"
+    "k-fpj-ncrb26"
    ]
   }
  ],

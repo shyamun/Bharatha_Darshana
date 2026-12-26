@@ -31,7 +31,7 @@
    "d": "Spring 2009",
    "p": [
     {
-     "t": "717 million people may vote, on five days between April and May. The BJP puts up {l-k-advani|L. K. Advani}, 81 years old. He calls {manmohan-singh|Manmohan Singh} the weakest Prime Minister of all time. Singh, who is usually silent, hits back. He at least, he says, did not sit weeping in a corner while a mob pulled down a mosque.",
+     "t": "717 million people may vote, in five rounds between April and May. The BJP puts up {l-k-advani|L. K. Advani}, 81 years old. He calls {manmohan-singh|Manmohan Singh} the weakest Prime Minister of all time. Singh, who is usually silent, hits back. He at least, he says, did not sit weeping in a corner while a mob pulled down a mosque.",
      "s": [
       "w-ge2009",
       "k-bs-weakest09",
@@ -61,7 +61,9 @@
     {
      "t": "In a small town in the north Varun Gandhi, a grandson of {indira-gandhi|Indira Gandhi}, stands for the BJP. Speeches in which he abuses Muslims are shown on television. He says that they have been tampered with. The election commission advises his party to drop him. It keeps him, and he wins. In 2013 a court acquits him in both cases.",
      "s": [
-      "w-varun"
+      "w-varun",
+      "n-bs-2009-03-24",
+      "n-oi-2009-03-17"
      ]
     }
    ]
@@ -71,7 +73,7 @@
    "d": "16 May 2009",
    "p": [
     {
-     "t": "On the day of the count it is soon clear. The Congress has 206 seats, more than any party since 1991. The BJP falls to 116. The CPI(M) keeps 16 of its 43. {prakash-karat|Prakash Karat} speaks of a major setback. On 22 May Singh takes the oath again. No Prime Minister since {jawaharlal-nehru|Nehru} has come back after a full term of five years.",
+     "t": "On the day of the count it is soon clear. The Congress has 206 seats, 61 more than five years before. The BJP falls to 116. The CPI(M) keeps 16 of its 43. {prakash-karat|Prakash Karat} speaks of a major setback. On 22 May Singh takes the oath again. No Prime Minister since {jawaharlal-nehru|Nehru} has come back after a full term of five years.",
      "s": [
       "w-ge2009",
       "n-aj-2009-05-17"
@@ -86,7 +88,7 @@
    "s": [
     "n-arab-2009-03-25"
    ],
-   "h": "Manmohan Singh and Advani trade blows",
+   "h": "Manmohan dismisses Advani as ‘communal opportunist’",
    "t": [
     "“He was the home minister who presided over the massacre of innocents in Gujarat.”",
     "“I have never seen a weaker prime minister.”"
@@ -335,7 +337,7 @@
       "w": "2009"
      }
     ],
-    "t": "On the contrary, said the voices in Organiser: “The present day crisis to blame Hindutva for the defeat is baseless.” The party had lost because it was ashamed of its own cause. The manifesto had promised to look for every way to a temple in Ayodhya. Others saw it differently: speeches like the one in Pilibhit had frightened people away, a newspaper read in a report of the party. The leadership said that no such report existed.",
+    "t": "On the contrary, said the voices in Organiser: “The present day crisis to blame Hindutva for the defeat is baseless.” The party had lost because it was ashamed of its own cause. The manifesto had promised to look for every way to a temple in Ayodhya. Newspapers told of a report inside the party that saw it differently: the speech of Pilibhit had pushed the real campaign aside. The leadership said that no such report existed.",
     "s": [
      "r-org-lost09",
      "r-bjp-mani09",
@@ -383,7 +385,7 @@
   "right": [
    {
     "q": "The BJP kept Varun Gandhi although the election commission advised against it. Why?",
-    "a": "It said that a commission may not choose candidates and that he was to be heard first. He won by a wide margin, and later the courts acquitted him. Two of his party’s own leaders said that speeches like his had scared voters away elsewhere, a newspaper reported; the leadership denied it.",
+    "a": "It said that a commission may not choose candidates and that he was to be heard first. He won by a wide margin, and later the courts acquitted him. Newspapers wrote of a report inside the party which counted his speech among the reasons for the defeat. Rajnath Singh and Arun Jaitley said that there was no such report.",
     "s": [
      "w-varun",
      "k-bs-varun09"
@@ -403,10 +405,10 @@
  "disputed": [
   {
    "q": "Did the farm loans decide the election?",
-   "t": "The Congress thought so, and many reporters. Others point to the growing economy, the cities and the south. Nobody has been able to measure it.",
+   "t": "Many said so at the time. A survey found that only about one poor voter in four in the villages had gained by it. Among those the Congress was well ahead, but nobody has shown that the loans were the cause.",
    "s": [
     "k-bs-waiver08",
-    "n-tri-2009-05-17"
+    "k-casi-thachil10"
    ]
   }
  ],

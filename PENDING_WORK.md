@@ -56,7 +56,8 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 | | Years | Working title |
 |---|---|---|
 | 11 | 2014–2019 | Modi's first term |
-| 12 | 2019–2026 | Modi's second and third terms |
+| 12 | 2019–2024 | Modi's second term |
+| 13 | 2024–2026 | Modi's third term |
 
 Chapter 11 begins with the government of Narendra Modi, sworn in on 26 May 2014. The election of 2014 is told in Chapter 10.
 
@@ -64,7 +65,15 @@ From about 1984 on, most people in the story are alive and some cases are still 
 
 ### Chapter 10
 
-All planned stories are written.
+All planned stories are written. Every story and every fact for the states was checked twice against its sources.
+
+Also open:
+
+- Three of the 31 stories quote only one newspaper report of the time: Bihar 2005, Mayawati 2007 and Kashmir 2010.
+- Words of the Left were not found on the parks of Mayawati, on the verdicts in the cases of Bellary and Sohrabuddin Sheikh, on the judgment of 2013 about the murder in Kandhamal, and on the law about the Lokpal of 2013. Words of the Right were not found on the judgments of 2010 and 2019 about Khairlanji. The pages say so.
+- Cases that are still before the courts and will need a new look: the appeal in the case of the radio waves, the trains of Mumbai and Malegaon 2008, Tahawwur Rana, the officers of Nandigram, the acquittals in the case of Sohrabuddin Sheikh, the convicts of the murder of T. P. Chandrasekharan, G. Janardhana Reddy, the cases of Y. S. Jagan Mohan Reddy, Satyam, the husbands’ exception, the hearing on Ram Setu.
+- More stories from the states and the Centre, if the owner wants them: the tsunami (2004), Kalinganagar (2006), the strike of the Gujjars (2007), Satyam (2009), the train of Jnaneswari and the war in the Red Corridor (2010), the Commonwealth Games (2010), Maruti in Manesar (2012), Kudankulam (2011 to 2013), Dabholkar (2013), the cyclone Phailin (2013).
+- Pictures for people who have none.
 
 ### Chapter 9
 

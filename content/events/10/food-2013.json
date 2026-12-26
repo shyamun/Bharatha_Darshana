@@ -42,7 +42,7 @@
    "d": "Chhattisgarh, since 2007",
    "p": [
     {
-     "t": "Some states are already ahead. In Chhattisgarh {raman-singh|Raman Singh} of the BJP governs. Nine of ten families there may buy 35 kilos of rice a month, for one or two rupees a kilo. In December 2012 he had that made law.",
+     "t": "Some states are already ahead. In Chhattisgarh {raman-singh|Raman Singh} of the BJP governs. Nine of ten people there belong to families that may buy 35 kilos of rice a month, for one or two rupees a kilo. In December 2012 he had that made law.",
      "s": [
       "k-bs-chhattisgarh13",
       "w-ramansingh"
@@ -266,7 +266,7 @@
       "w": "2013"
      }
     ],
-    "t": "Because the election was near, said the Left. For nearly four years the government had not managed to bring “a proper legislation” before the house. Then it acted by an order, as if Parliament were in the way. That “shows contempt for parliament and is anti-democratic”. The communists had asked for cheap grain for all since the common programme of 2004.",
+    "t": "Because the election was near, said the Left. For nearly four years the government had not managed to bring “a proper legislation” before the house. Then it acted by an order, as if Parliament were in the way. That “shows contempt for parliament and is anti-democratic”.",
     "s": [
      "l-cpim-food13",
      "w-cmp04"
@@ -294,7 +294,7 @@
       "w": "2014"
      }
     ],
-    "t": "Yes, said the Left. Whoever forgoes far greater sums in taxes from companies and the rich should not talk about the price of rice. The grain lies in the stores of the state anyhow, and some of it rots. That experts of the finance ministry warned of the cost showed only for whom they did their sums.",
+    "t": "Yes, said the Left. Its manifesto of 2014 counted what the government had let go in taxes between 2009 and 2013, most of it for companies and the rich as the party saw it: 21 lakh crore rupees. Beside that a sack of rice costs little. The common programme of 2004 had promised to make the shops for cheap grain stronger.",
     "s": [
      "l-cpim-mani14",
      "w-nfsa"
@@ -324,7 +324,7 @@
       "w": "2024"
      }
     ],
-    "t": "The free grain is what the poor had fought for, said the Left, but the lists are old and it is not enough. In its manifesto of 2024 the CPI(M) again asked for a ration for all: ten kilos a head, “5kgs free of cost and 5kgs at subsidised rates”. With it should go work and fair prices for the farmers. A government that must feed 80 crore people for nothing, it argued, should not boast of growth.",
+    "t": "The free grain is what the poor had fought for, said the Left, but the lists are old and it is not enough. In its manifesto of 2024 the CPI(M) again asked for a ration for all: ten kilos a head, “5kgs free of cost and 5kgs at subsidised rates”. With it should go work and fair prices for the farmers. That India grew faster than any other country was for the party a “massive propaganda blitz”.",
     "s": [
      "l-cpim-mani24"
     ]
@@ -336,7 +336,7 @@
       "w": "2023"
      }
     ],
-    "t": "A right on paper that only its own government filled with life, says the Right. The cabinet called the free grain “a historic decision”. It is one of the biggest social schemes in the world, for more than 80 crore people, at 11.8 lakh crore rupees over five years. With one card a worker from Bihar can fetch his share in Mumbai too.",
+    "t": "Something much greater than the law of 2013, says the Right. The cabinet called the free grain “a historic decision”. It is one of the biggest social schemes in the world, for more than 80 crore people, at 11.8 lakh crore rupees over five years. With one card a worker from Bihar can fetch his share in Mumbai too.",
     "s": [
      "p-pmo-ration23"
     ]
@@ -382,8 +382,8 @@
   ],
   "right": [
    {
-    "q": "In 2013 the BJP called it a bill for votes. Is free grain with the Prime Minister’s picture on the bag anything else?",
-    "a": "Its opponents say so. The government answers that nobody has to vote for the grain, and that it goes to all who are on the lists, whoever they vote for. The time limit it chose, five years from January 2024, runs until just before the next election.",
+    "q": "In 2013 the BJP called it a bill for votes. Is free grain for five years anything else?",
+    "a": "Its opponents say so. The government calls it help for the poor and the weak, and it goes to everybody on the lists. The time limit it chose, five years from January 2024, runs until just before the next election.",
     "s": [
      "p-pmo-ration23",
      "w-nfsa"
@@ -403,9 +403,10 @@
  "disputed": [
   {
    "q": "Has hunger grown less?",
-   "t": "The grain arrives better than before, most studies say. But many children are still too short or too thin for their age. Rice and wheat alone do not change that, and about the exact figures scholars and the government quarrel.",
+   "t": "Three economists compared states and years and found that with the new law fewer small children were too short for their age, seven in a hundred fewer. But in 2026 every third child was still underweight. Rice and wheat alone do not change that.",
    "s": [
-    "w-nfsa"
+    "k-vox-nfsa25",
+    "k-wire-children26"
    ]
   }
  ],

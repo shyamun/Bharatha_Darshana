@@ -30,8 +30,8 @@
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
 - **292 people**, each with one life story and then how each side sees that person.
-- **4,450 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
-- The other two chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
+- **4,500 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- The other three chapters are listed on the home page and are not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 
@@ -99,7 +99,7 @@ The first one fails when a story takes a side, or when one side gets noticeably 
 index.html, sw.js, offline-files.js, manifest.webmanifest
 assets/css/app.css        one stylesheet for all layouts and colours
 assets/js/                boot (first paint), settings, place (keeps the reader's place), cite (sources), views/
-content/index.json        the twelve chapters
+content/index.json        the thirteen chapters
 content/chapters/*.json   a page for each chapter
 content/events/*/*.json   one file for each event, in a folder for its chapter
 content/states.json       the states, and content/states/*.json with a page for each
