@@ -1,0 +1,387 @@
+{
+ "id": "vande-mataram-2025",
+ "chapter": 13,
+ "n": 10,
+ "when": "1 October 2025 to December 2026",
+ "start": "2025-10-01",
+ "place": "New Delhi and Nagpur",
+ "touches": [
+  "delhi",
+  "maharashtra",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Nagpur",
+   "lon": 79.09,
+   "lat": 21.15
+  }
+ ],
+ "title": "A coin and a song",
+ "oneLine": "The RSS turns a hundred, and the state strikes a coin for it. Then an old song is to be sung in full, all six verses.",
+ "story": [
+  {
+   "h": "A hundred years",
+   "d": "1 and 2 October 2025",
+   "p": [
+    {
+     "t": "In 1925 a doctor in Nagpur founded the Rashtriya Swayamsevak Sangh. It drills, it helps after floods, and it wants India to be a nation of the Hindus. {narendra-modi|Narendra Modi} grew up in it. For its hundredth year his government brings out a stamp and a coin of a hundred rupees. On the coin stands Mother India, perhaps for the first time on Indian money, he says. The next day {mohan-bhagwat|Mohan Bhagwat}, the leader of the RSS, speaks in Nagpur of a Hindu nation that respects all differences.",
+     "s": [
+      "r-pib-rss100",
+      "r-org-bhagwat100",
+      "w-rss"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two verses or six",
+   "d": "1875 to 1950",
+   "p": [
+    {
+     "t": "“Vande Mataram” means: I bow to you, mother. Bankim Chandra Chatterjee wrote the poem in Bengal 150 years ago and later put it into a novel. In the fight against the British people went to prison with it on their lips. The first two verses sing of the land, later ones of goddesses. Muslims took offence at that. In 1937 the Congress decided to sing only the first two. In 1950 it became the national song beside the anthem.",
+     "s": [
+      "w-vandemat",
+      "n-tri-2025-12-09",
+      "l-cpim-vande26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A debate about a song",
+   "d": "8 to 11 December 2025",
+   "p": [
+    {
+     "t": "In December 2025 Parliament debates it for days. Modi says that {jawaharlal-nehru|Jawaharlal Nehru} gave way to the Muslim League and cut the song to pieces. {mallikarjun-kharge|Mallikarjun Kharge} answers that the Congress has always begun its meetings with it, and that others have only just learnt to sing it. He asks why nobody speaks of work and prices. In Bengal, where the song comes from, there will be an election in spring.",
+     "s": [
+      "n-tri-2025-12-09",
+      "n-tri-2025-12-10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three minutes and ten seconds",
+   "d": "January to December 2026",
+   "p": [
+    {
+     "t": "In January 2026 the Home Ministry orders: at occasions of the state all six verses are played, and before the anthem. All stand. In summer Parliament passes a law. Whoever disturbs the song or prevents it can go to prison for up to three years, as with the anthem. Whoever is silent may be silent. The singer T. M. Krishna and others go to the Supreme Court. At the end of November 2026 it leaves the order in force for now.",
+     "s": [
+      "r-org-vande26",
+      "k-fed-vande26",
+      "k-pio-vande26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2025-12-09"
+   ],
+   "from": "New Delhi",
+   "h": "Nehru compromised on Vande Mataram to appease Muslim League: Modi in Parliament",
+   "t": [
+    "the Congress compromised on Vande Mataram, truncated it, shattered it to pieces"
+   ],
+   "note": {
+    "t": "Narendra Modi spoke in the lower house on 8 December 2025.",
+    "s": [
+     "n-tri-2025-12-09"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2025-12-10"
+   ],
+   "from": "New Delhi",
+   "h": "Vande Mataram debate a bid to distract public from real issues, alleges Opposition",
+   "t": [
+    "Those who never had this habit have started singing it, and I thank them for that.",
+    "By targeting Nehru over the issue, you have also insulted all these leaders, including Tagore."
+   ],
+   "note": {
+    "t": "Mallikarjun Kharge spoke in the upper house the next day.",
+    "s": [
+     "n-tri-2025-12-10"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1 October 2025",
+    "t": "Stamp and coin for the RSS.",
+    "s": [
+     "r-pib-rss100"
+    ]
+   },
+   {
+    "d": "8 December 2025",
+    "t": "Parliament begins to debate the song.",
+    "s": [
+     "n-tri-2025-12-09"
+    ]
+   },
+   {
+    "d": "28 January 2026",
+    "t": "The Home Ministry orders all six verses.",
+    "s": [
+     "k-pio-vande26"
+    ]
+   },
+   {
+    "d": "30 July 2026",
+    "t": "The lower house passes the law.",
+    "s": [
+     "k-fed-vande26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Age of the RSS",
+    "v": "100 years",
+    "note": "Founded in 1925",
+    "s": [
+     "r-pib-rss100"
+    ]
+   },
+   {
+    "k": "Length of the song in full",
+    "v": "3 minutes 10 seconds",
+    "note": "Six verses",
+    "s": [
+     "r-org-vande26",
+     "k-fed-vande26"
+    ]
+   },
+   {
+    "k": "Highest punishment",
+    "v": "3 years",
+    "note": "For disturbing or preventing the song",
+    "s": [
+     "k-fed-vande26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Love of the country is not an order",
+  "right": "What was cut off is whole again"
+ },
+ "speakers": {
+  "left": "The CPI(M) in statements of October 2025 and August 2026, and its paper.",
+  "right": "Narendra Modi in October and December 2025, Mohan Bhagwat, and Organiser."
+ },
+ "agree": [
+  {
+   "t": "The first two verses of the song belong to all.",
+   "s": [
+    "l-cpim-vande26",
+    "n-tri-2025-12-09"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the RSS earn a coin from the state?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "No, said the Left. It is “a grave injury and insult to the Constitution of India which the RSS has never accepted”. The Mother India on the coin is the image of a Hindu goddess, and the stamp “falsifies history”. The RSS, wrote the party, was “not just distant from the freedom struggle but actually strengthened the British strategy of divide and rule”.",
+    "s": [
+     "l-cpim-stamp25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "It has earned more than that, said the Right. Its founder and “many workers of the Sangh participated in the independence struggle”, said {narendra-modi|Narendra Modi}. In 1963, after the war with China, its volunteers marched in the parade of the republic. What drives it “has been one and the same: ‘Rashtra Pratham’, Nation First!”",
+    "s": [
+     "r-pib-rss100"
+    ]
+   }
+  },
+  {
+   "q": "What does the RSS want with India?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2025"
+     }
+    ],
+    "t": "One faith above all others, said the Left. Its old motto was to “unite Hindus and militarise them” instead of fighting the British. In November 1949 its paper regretted that the new Constitution did not follow the old laws of Manu, in which the castes stand above and below each other. The centenary was one of “division and hate”.",
+    "s": [
+     "l-pd-rss100"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "mohan-bhagwat",
+      "w": "2025"
+     }
+    ],
+    "t": "That it holds together, said the Right. “This Hindu Rashtriyata always keeps us together while accepting and respecting all diversities”, said {mohan-bhagwat|Mohan Bhagwat} in Nagpur. All are “parts of a larger society”, whatever sets them apart. He warned against taking the law into one’s own hands: “violent outbursts do not have the power to bring about the desirable change”.",
+    "s": [
+     "r-org-bhagwat100"
+    ]
+   }
+  },
+  {
+   "q": "Who cut up the song?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "Nobody, said the Left. The first two verses are the poem of 1875. The other four came later, to suit a novel. Rabindranath Tagore himself had found them unfit for a country of many faiths. “There are no reservations about the recitation of the first two stanzas”, wrote the CPI(M). So it was not fear that had decided it, but respect for others.",
+    "s": [
+     "l-cpim-vande26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "The Congress, said the Right. “Why was injustice done to the national song?”, asked {narendra-modi|Narendra Modi} in Parliament. He read from a letter in which Nehru feared that its background could “provoke the Muslims”. Mahatma Gandhi had called it “sweeter than the songs of other nations”. The same Congress, he said, later agreed to the division of India.",
+    "s": [
+     "n-tri-2025-12-09"
+    ]
+   }
+  },
+  {
+   "q": "Should it be sung in full by order?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Left. The long version is made “the single point marker for patriotism”, so that one can point at those who do not sing along. That “clearly betrays the Hindutva forces’ communal and divisive objectives”. Against the two verses that people sang in the fight for freedom the party has nothing.",
+    "s": [
+     "l-cpim-vande26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, said the Right, because until now nobody knew what was proper. “There was no formal protocol governing its performance”, wrote Organiser. Now it is settled: the song first, then the anthem, and “the audience must stand at attention”. Only when it is heard in a newsreel or a documentary nobody has to stand. The poem is heard at last as it was written.",
+    "s": [
+     "r-org-vande26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Statement of the Polit Bureau",
+    "when": "1 October 2025",
+    "text": "In doing so, he has lowered the dignity of the constitutional position he holds.",
+    "s": [
+     "l-cpim-stamp25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP",
+    "when": "8 December 2025",
+    "text": "Why was injustice done to the national song? Which powers got the better of Gandhi’s views on the song?",
+    "s": [
+     "n-tri-2025-12-09"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Is it wrong to ask people to stand for the song of their freedom?",
+    "a": "Not for the two verses, the Left says. It objects to the four others, which came later, as it says, and to making them a test of patriotism.",
+    "s": [
+     "l-cpim-vande26",
+     "k-fed-vande26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Must a Muslim or a Christian sing to a goddess?",
+    "a": "The law does not punish silence. The Supreme Court said in September 2026 that nobody may be punished for refusing on grounds of conscience.",
+    "s": [
+     "k-fed-vande26",
+     "k-pio-vande26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Kanimozhi, DMK, July 2026",
+   "t": "Parliament should not have raised the song to the rank of the anthem by a simple law.",
+   "s": [
+    "k-fed-vande26"
+   ]
+  },
+  {
+   "who": "T. M. Krishna, singer, 2026",
+   "t": "To make everybody sing all six verses was a “humiliation” for a large part of the people, his lawyer told the court.",
+   "s": [
+    "k-pio-vande26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the RSS take part in the fight for freedom?",
+   "t": "Modi says so and names its founder. The Left denies it. He was sent to prison in 1921, four years before there was an RSS. The RSS as a body kept away from the great movement of 1942.",
+   "s": [
+    "r-pib-rss100",
+    "l-cpim-stamp25",
+    "w-rss"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "mohan-bhagwat",
+  "mallikarjun-kharge",
+  "jawaharlal-nehru"
+ ]
+}

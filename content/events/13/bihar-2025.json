@@ -1,0 +1,344 @@
+{
+ "id": "bihar-2025",
+ "chapter": 13,
+ "n": 12,
+ "state": "bihar",
+ "when": "September 2025 to December 2026",
+ "start": "2025-09-26",
+ "place": "Patna, Bihar",
+ "touches": [
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.61
+  }
+ ],
+ "title": "The tenth oath",
+ "oneLine": "Nitish Kumar has sworn the oath of chief minister nine times. In 2025 the women of Bihar help him to the tenth. It is his last.",
+ "story": [
+  {
+   "h": "Ten thousand rupees",
+   "d": "September 2025",
+   "p": [
+    {
+     "t": "{nitish-kumar|Nitish Kumar} has led Bihar for almost twenty years, now with the BJP, now against it. In September 2025, a few weeks before the vote, {narendra-modi|Narendra Modi} starts something new: every household is to have a woman with a small business. 75 lakh women get 10,000 rupees each, later far more of them. Before that the lists of voters were checked. Over six million names were struck off; that is told on a page of its own.",
+     "s": [
+      "n-dh-2025-11-14",
+      "n-tri-2025-11-15",
+      "w-sirbihar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The queues of women",
+   "d": "6 to 14 November 2025",
+   "p": [
+    {
+     "t": "On 6 and 11 November more people vote than ever before in Bihar. Of the women almost 72 in a hundred come, of the men fewer than 63. The opposition promises a job for every one of 2.5 crore families. On 14 November the governing alliance has 202 of 243 seats, the other one 35. The BJP is now the biggest party in the house, with 89 seats, the party of Nitish Kumar has 85.",
+     "s": [
+      "w-sirbihar",
+      "n-dh-2025-11-14",
+      "n-tri-2025-11-15",
+      "k-pib-biharvote"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Oath and farewell",
+   "d": "20 November 2025 to 14 April 2026",
+   "p": [
+    {
+     "t": "On 20 November {nitish-kumar|Nitish Kumar} is sworn in for the tenth time. Five months later he goes. He moves to the upper house in Delhi, and on 14 April 2026 Samrat Choudhary takes his place. For the first time the BJP governs Bihar itself. Of the Hindi-speaking states it was the last where the BJP had never had the chief minister.",
+     "s": [
+      "w-sirbihar",
+      "n-out-2026-12-24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The year after",
+   "d": "2026",
+   "p": [
+    {
+     "t": "It is a restless year. Young people take to the streets, some 700 are arrested and let go again. More than fifty lakh people are hit by the floods. Prashant Kishor, who once ran campaigns for others, wins a first seat for his own party. The party of Nitish Kumar has a new head. His son Nishant is minister of health.",
+     "s": [
+      "n-out-2026-12-24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dh-2025-11-14"
+   ],
+   "h": "Women voters key to Nitish Kumar’s resounding victory",
+   "t": [
+    "Women-centric schemes on the eve of polls give an unfair advantage to the ruling party or coalition."
+   ],
+   "note": {
+    "t": "The speaker is the writer Rasheed Kidwai.",
+    "s": [
+     "n-dh-2025-11-14"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2025-11-15"
+   ],
+   "from": "Patna",
+   "h": "Bihar verdict: How NDA registered a record victory",
+   "t": [
+    "Despite 20 years in power, Nitish faces no anti-incumbency.",
+    "The strategy worked miracles."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "September 2025",
+    "t": "75 lakh women get 10,000 rupees each.",
+    "s": [
+     "n-dh-2025-11-14"
+    ]
+   },
+   {
+    "d": "14 November 2025",
+    "t": "The governing alliance wins 202 of 243 seats.",
+    "s": [
+     "w-sirbihar"
+    ]
+   },
+   {
+    "d": "20 November 2025",
+    "t": "Nitish Kumar takes the oath for the tenth time.",
+    "s": [
+     "w-sirbihar"
+    ]
+   },
+   {
+    "d": "14 April 2026",
+    "t": "Samrat Choudhary of the BJP becomes chief minister.",
+    "s": [
+     "w-sirbihar"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Turnout",
+    "v": "67.25 per cent",
+    "note": "Two days together",
+    "s": [
+     "w-sirbihar"
+    ]
+   },
+   {
+    "k": "Women and men",
+    "v": "71.6 and 62.8 per cent",
+    "note": "Of those on the lists",
+    "s": [
+     "k-pib-biharvote"
+    ]
+   },
+   {
+    "k": "Money for the women",
+    "v": "14,000 crore rupees",
+    "note": "As the paper of the CPI(M) counts it",
+    "s": [
+     "l-pd-biharres25"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Paid from the state’s purse",
+  "right": "The other M"
+ },
+ "speakers": {
+  "left": "The CPI(M), and its paper People’s Democracy, November 2025.",
+  "right": "Narendra Modi of the BJP, and Organiser, November 2025."
+ },
+ "agree": [
+  {
+   "t": "The women made the difference.",
+   "s": [
+    "l-pd-biharres25",
+    "r-org-mdefies25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the alliance win so high?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2025"
+     }
+    ],
+    "t": "It had the state in its hands, said the Left. “The ruling coalition utilised the entire state machinery.” Just before the vote it was “crediting Rs. 10,000 each to over one crore women”. That is no welfare, wrote its paper, but a new way to bind voters: whoever gets a gift from the state gives a vote back.",
+    "s": [
+     "l-cpim-bihar25",
+     "l-pd-biharres25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "The women trusted Nitish and Modi, said the Right. The money “was not seen as a symbolic election promise”, because so much had come before it: bicycles for girls, half the seats in the village councils, no liquor. “This election was not merely a victory for the NDA; it was the rising voice of Bihar’s women.”",
+    "s": [
+     "r-org-mdefies25"
+    ]
+   }
+  },
+  {
+   "q": "What did people vote about?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Not about what matters, said the Left. The “polarising communal and casteist rhetoric” of the leaders, spread by “a compliant corporate media, drowned out the people’s issues”. Work, wages and land hardly came up. And the opposition had to blame itself too: “opposition parties must make a more united effort”.",
+    "s": [
+     "l-cpim-bihar25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "About order and progress, said the Right. Nobody wants the years back when gangs ruled: “Katta Sarkar will never return to Bihar”, a government of the pistol. The old sum of Muslims and Yadavs no longer adds up. “The era of appeasement has been replaced by a focus on universal satisfaction”, wrote Organiser.",
+    "s": [
+     "r-org-guarantee25"
+    ]
+   }
+  },
+  {
+   "q": "Did everyone get to vote?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2025"
+     }
+    ],
+    "t": "No, said the Left. The check of the lists “was not an exercise to rectify errors of the electoral rolls”. It “saw a major increase in the proportion of women voters deleted”. Bihar was the first state where it was tried. The idea that every citizen has one vote had been turned round: now you had to prove it.",
+    "s": [
+     "l-pd-biharres25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     },
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "More than ever, said the Right. A record number had voted: “It is a triumph for democracy itself”, wrote Organiser. {narendra-modi|Narendra Modi} already looked down the river: “Ganga flows through Bihar and reaches Bengal. Bihar has also paved the way for the BJP’s victory in Bengal.” Half a year later it came about.",
+    "s": [
+     "r-org-guarantee25",
+     "r-org-modibihar25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Polit Bureau",
+    "when": "14 November 2025",
+    "text": "The Bihar elections show that to defeat the BJP, opposition parties must make a more united effort.",
+    "s": [
+     "l-cpim-bihar25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Organiser",
+    "role": "Weekly close to the RSS",
+    "when": "16 November 2025",
+    "text": "Women do not vote as custodians of caste identity. They vote as seekers of stability, safety, and opportunity.",
+    "s": [
+     "r-org-mdefies25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The other side promised every family a job. Was that more honest?",
+    "a": "The CPI(M) stood on that side and does not speak of it here. It wants to look into the reasons for the defeat.",
+    "s": [
+     "l-cpim-bihar25",
+     "n-tri-2025-11-15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why did the money come just before the vote?",
+    "a": "The BJP points to twenty years of work for women. A writer in Delhi calls such schemes an unfair advantage all the same.",
+    "s": [
+     "n-dh-2025-11-14"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Prashant Kishor, whose party won its first seat in 2026",
+   "t": "The party of Nitish Kumar has become a “subsidiary” of the BJP.",
+   "s": [
+    "n-out-2026-12-24"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many women were given money before the vote?",
+   "t": "75 lakh in September 2025, say the newspapers. The paper of the CPI(M) speaks of over a crore; Modi and Nitish Kumar spoke of 1.4 crore in the end.",
+   "s": [
+    "n-dh-2025-11-14",
+    "l-pd-biharres25",
+    "n-tri-2025-11-15"
+   ]
+  }
+ ],
+ "people": [
+  "nitish-kumar",
+  "narendra-modi"
+ ]
+}

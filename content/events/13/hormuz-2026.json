@@ -1,0 +1,414 @@
+{
+ "id": "hormuz-2026",
+ "chapter": 13,
+ "n": 14,
+ "when": "28 February to December 2026",
+ "start": "2026-02-28",
+ "place": "New Delhi, Morbi and the Gulf",
+ "touches": [
+  "delhi",
+  "gujarat",
+  "kerala",
+  "goa"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Morbi",
+   "lon": 70.84,
+   "lat": 22.82
+  },
+  {
+   "n": "Kochi",
+   "lon": 76.27,
+   "lat": 9.93
+  }
+ ],
+ "title": "The empty cylinder",
+ "oneLine": "America and Israel attack Iran. A strait far away is closed, and in India the kitchens go cold.",
+ "story": [
+  {
+   "h": "A visit and a war",
+   "d": "February 2026",
+   "p": [
+    {
+     "t": "At the end of February 2026 {narendra-modi|Narendra Modi} is in Israel for two days. On 28 February America and Israel begin to bomb Iran and kill its highest leader, Ali Khamenei. India voices concern and asks all to stop. It does not condemn the killing. Nearly ten million Indians live and work in the Gulf. {sonia-gandhi|Sonia Gandhi} writes that this silence is a surrender of duty.",
+     "s": [
+      "w-indiran26",
+      "w-iranwar26",
+      "r-pib-westasia26",
+      "l-cpim-iran26",
+      "r-org-iran26",
+      "n-out-2026-02-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A ship that had been a guest",
+   "d": "Early March 2026",
+   "p": [
+    {
+     "t": "An Iranian warship, the Dena, has just been a guest at an exercise of the Indian navy. On 4 March an American submarine sinks it off Sri Lanka, on the way home; at least 84 sailors die. Since the first days of the war Iran has blocked the Strait of Hormuz. India burns gas from bottles in 333 million homes. It buys sixty per cent of it abroad, and nine tenths of that comes through this strait.",
+     "s": [
+      "w-indiran26",
+      "w-iranwar26",
+      "n-aj-2026-03-14",
+      "r-pib-westasia26",
+      "l-cpim-iran26",
+      "n-aj-2026-03-13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Queues",
+   "d": "March and April 2026",
+   "p": [
+    {
+     "t": "People stand in line for days. On the black market a bottle costs several times its price. Whoever can buys an electric plate, and these run short too. In Morbi in Gujarat more than four hundred makers of tiles let their kilns go out for three weeks. Labourers go home because they cannot cook. On 14 March Iran lets two Indian ships with gas pass. The Prime Minister speaks to Parliament and compares it to the time of the virus.",
+     "s": [
+      "n-out-2026-03-13",
+      "w-indiran26",
+      "n-aj-2026-03-14",
+      "r-pib-westasia26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No end",
+   "d": "April to December 2026",
+   "p": [
+    {
+     "t": "In April Pakistan brings the two sides to one table, of all countries, many in India say. In June an American strike on a tanker kills at least three Indian sailors. In the same month America and Iran sign a paper that is to end the war, and in July they fire at each other again. In May Modi asks his people to save petrol and to buy less gold. India finds other sellers in 41 countries. At Christmas 2026 there is no truce.",
+     "s": [
+      "w-indiran26",
+      "w-iranwar26",
+      "r-pib-westasia26",
+      "n-aj-2026-12-25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-out-2026-03-13"
+   ],
+   "h": "Nationwide LPG Cylinder Shortage Sparks Long Queues, Black Marketing: Govt. Says Not To Panic",
+   "t": [
+    "We are buying electric stoves and even their supply is in shortage",
+    "deliveries are delayed up to 25 days"
+   ],
+   "note": {
+    "t": "The first sentence is from B. S. Vohra of a residents’ association in East Delhi, the second from a notice in Goa.",
+    "s": [
+     "n-out-2026-03-13"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2026-03-14"
+   ],
+   "h": "Two Indian ships cross Strait of Hormuz as Iran says it allowed passage",
+   "t": [
+    "They crossed the Strait of Hormuz early morning safely and are en route to India"
+   ],
+   "note": {
+    "t": "So said Rajesh Kumar Sinha of the ministry of ports.",
+    "s": [
+     "n-aj-2026-03-14"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "28 February 2026",
+    "t": "America and Israel attack Iran.",
+    "s": [
+     "w-iranwar26"
+    ]
+   },
+   {
+    "d": "Early March 2026",
+    "t": "Iran closes the Strait of Hormuz.",
+    "s": [
+     "w-iranwar26"
+    ]
+   },
+   {
+    "d": "14 March 2026",
+    "t": "Two ships with gas for India may pass.",
+    "s": [
+     "n-aj-2026-03-14"
+    ]
+   },
+   {
+    "d": "23 March 2026",
+    "t": "Modi speaks to Parliament.",
+    "s": [
+     "r-pib-westasia26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Homes that cook with bottled gas",
+    "v": "333 million",
+    "s": [
+     "n-aj-2026-03-14"
+    ]
+   },
+   {
+    "k": "Bottled gas bought abroad",
+    "v": "60 per cent",
+    "note": "Most of it through the strait",
+    "s": [
+     "r-pib-westasia26",
+     "w-indiran26"
+    ]
+   },
+   {
+    "k": "Indians in the countries of the Gulf",
+    "v": "Nearly 10 million",
+    "s": [
+     "r-pib-westasia26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Silence out of complicity",
+  "right": "Calm in a burning house"
+ },
+ "speakers": {
+  "left": "The CPI(M), Prakash Karat, and a rally in Delhi, March 2026.",
+  "right": "Narendra Modi in Parliament, and Siddhartha Dave in Organiser, March 2026."
+ },
+ "agree": [
+  {
+   "t": "The war must end, and the Indians in the Gulf must be brought to safety.",
+   "s": [
+    "l-pd-akrosh26",
+    "r-pib-westasia26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should India have condemned the attack?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     },
+     {
+      "p": "prakash-karat",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, said the Left, loudly and at once. “The Union government’s silence and inaction undermine India’s independent foreign policy”, wrote the CPI(M) on 6 March. {prakash-karat|Prakash Karat} called it “a silence born out of complicity”. India had always stood for peace and for the rights of nations. Now it had nothing to say when the leader of a friendly country was killed.",
+    "s": [
+     "l-cpim-iran26",
+     "l-pd-karat26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Siddhartha Dave, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Right. “Foreign policy is not an exercise in moral exhibitionism”, wrote Siddhartha Dave in answer to Sonia Gandhi. “Strategic restraint is not abdication.” India had spoken with everybody, with Israel, with the Arabs and with Iran. Whoever has ten million people in the region has to weigh what follows from a sentence, “not headlines”.",
+    "s": [
+     "r-org-iran26",
+     "r-pib-westasia26"
+    ]
+   }
+  },
+  {
+   "q": "Is India still its own master?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2026"
+     },
+     {
+      "n": "Rally of the CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Left. “There is no semblance of an independent foreign policy or strategic autonomy left”, wrote {prakash-karat|Prakash Karat}. “Under the BJP, India has become a subordinate ally of the US”, said the great rally in Delhi on 24 March. A guest of the Indian navy had been sunk on its way home, and India had not even protested.",
+    "s": [
+     "l-pd-karat26",
+     "l-pd-akrosh26",
+     "l-cpim-iran26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Siddhartha Dave, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "More than ever, said the Right. The Congress longs for the days when India belonged to no side, and that is “nostalgia rather than realism”. Today it works with all sides at once: that is “not abandonment of principle; it is multi-alignment grounded in capability”. Others respect a country for what it can do, “not rhetorical flourish”.",
+    "s": [
+     "r-org-iran26"
+    ]
+   }
+  },
+  {
+   "q": "Did the government look after the kitchens?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     },
+     {
+      "n": "Rally of the CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "Too little, said the Left. On 6 March it warned that Iran’s closing of the strait “will cause severe uncertainty to India’s energy security”. On 24 March a great rally in Delhi demanded that the government “curb price rise, reduce the price of gas”. The kitchens of India were not to pay for a war that others had begun.",
+    "s": [
+     "l-cpim-iran26",
+     "l-pd-akrosh26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, said the Right. {narendra-modi|Narendra Modi} told Parliament that homes came first and industry second, and that more gas was being made at home. “Today, India imports energy from 41 countries.” There were stores of oil, and enough fertiliser for the farmers. The states should go after those who hoard. The country had got through the virus together, too.",
+    "s": [
+     "r-pib-westasia26",
+     "n-out-2026-03-13"
+    ]
+   }
+  },
+  {
+   "q": "What will bring peace?",
+   "left": {
+    "by": [
+     {
+      "n": "Rally of the CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "Pressure on those who began it, said the Left. “The war should end immediately.” India should “condemn the US-Israel attack on Iran and Palestine” and stand with the countries of the South. It should also protect the Indians in the Gulf. To be silent only encourages the strong to do it again, as in Gaza and in Venezuela.",
+    "s": [
+     "l-pd-akrosh26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2026"
+     }
+    ],
+    "t": "Talking to all, said the Right. “I repeat again-dialogue and diplomacy are the only solutions to this problem”, said {narendra-modi|Narendra Modi}. India was against attacks on civilians, on energy and on shipping, whoever carries them out. “Through diplomacy, India is continuously working to ensure safe passage for Indian ships”, and some of them had come through.",
+    "s": [
+     "r-pib-westasia26",
+     "n-aj-2026-03-14"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "prakash-karat",
+    "who": "Prakash Karat",
+    "role": "CPI(M)",
+    "when": "22 March 2026",
+    "text": "It is a silence born out of complicity.",
+    "s": [
+     "l-pd-karat26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Siddhartha Dave",
+    "role": "Writer, in Organiser",
+    "when": "4 March 2026",
+    "text": "In a region on fire, India chose stability over theatre and statesmanship over sentiment.",
+    "s": [
+     "r-org-iran26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Would a loud word have filled the cylinders?",
+    "a": "The Left does not say that. It says that silence costs India its independence, and that the uncertainty about gas and oil has come all the same.",
+    "s": [
+     "l-cpim-iran26",
+     "n-aj-2026-03-14"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If India speaks with all, why did Pakistan bring them together?",
+    "a": "Critics call that a setback for Modi’s way. The government says that it was in touch with all sides the whole time.",
+    "s": [
+     "w-indiran26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress, March 2026",
+   "t": "He called the foreign policy of the Prime Minister a “joke”.",
+   "s": [
+    "w-indiran26"
+   ]
+  },
+  {
+   "who": "The tile makers of Morbi",
+   "t": "More than four hundred factories stood still for three weeks for lack of gas.",
+   "s": [
+    "w-indiran26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much did the war cost India?",
+   "t": "Nobody has a complete account yet. The sources of this page give prices and queues, and no sum.",
+   "s": [
+    "w-indiran26"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "sonia-gandhi",
+  "rahul-gandhi",
+  "prakash-karat"
+ ]
+}

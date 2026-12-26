@@ -1,0 +1,427 @@
+{
+ "id": "coalition-2024",
+ "chapter": 13,
+ "n": 1,
+ "when": "9 June to 20 August 2024",
+ "start": "2024-06-09",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "bihar",
+  "andhra-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.59
+  },
+  {
+   "n": "Amaravati",
+   "lon": 80.52,
+   "lat": 16.57
+  }
+ ],
+ "title": "A government that has to count again",
+ "oneLine": "For ten years the BJP had a majority alone. Now it has 240 seats, and two parties from Bihar and Andhra Pradesh keep it in office.",
+ "story": [
+  {
+   "h": "Thirty-two too few",
+   "d": "June 2024",
+   "p": [
+    {
+     "t": "For a majority one needs 272 seats in the lower house. The BJP has 240. {chandrababu-naidu|Chandrababu Naidu} of Andhra Pradesh brings 16, {nitish-kumar|Nitish Kumar} of Bihar 12, smaller partners the rest. {narendra-modi|Narendra Modi} is Prime Minister for the third time, and {amit-shah|Amit Shah} is home minister again. The Congress has 99. That is enough for something that had been missing for ten years: a recognised leader of the opposition. It is {rahul-gandhi|Rahul Gandhi}.",
+     "s": [
+      "w-ls18",
+      "n-dawn-2024-06-27",
+      "l-cpim-more24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A quarrel about the chair",
+   "d": "26 June 2024",
+   "p": [
+    {
+     "t": "Who will lead the house? As a rule the parties agree on a speaker. This time the opposition asks for the post of deputy, does not get it, and puts up a candidate of its own. Om Birla of the BJP wins by a call of voices, and nobody asks for a count. Afterwards Modi and Rahul Gandhi shake hands. The chair of the deputy stays empty.",
+     "s": [
+      "w-ls18",
+      "n-dawn-2024-06-27",
+      "l-cpim-more24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two speeches",
+   "d": "1 and 2 July 2024",
+   "p": [
+    {
+     "t": "On Monday Rahul Gandhi speaks for the first time as leader of the opposition. He speaks of Manipur, of the farmers, of exams for sale, and he attacks the BJP’s claim to stand for the Hindus. Modi and Amit Shah interrupt him. The next day he answers for a long time, while members shout that Manipur should have justice. He likens the Congress to a parasite that lives on its partners.",
+     "s": [
+      "n-dh-2024-07-01",
+      "n-tri-2024-07-03",
+      "r-pib-reply24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Money and posts",
+   "d": "23 July to 20 August 2024",
+   "p": [
+    {
+     "t": "The budget brings more than five billion dollars for Bihar and Andhra Pradesh: against the floods of Bihar, for roads, for Andhra’s new capital. In August 45 high posts in the ministries are advertised for people from outside, without seats set aside for Dalits, Adivasis and backward castes. The opposition protests, and so does {ram-vilas-paswan|Ram Vilas Paswan}’s son Chirag, a minister in Modi’s own government. After three days the advertisement is withdrawn.",
+     "s": [
+      "n-aj-2024-07-23",
+      "n-tri-2024-07-24",
+      "k-scr-lateral24",
+      "r-org-lateral24"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2024-07-01"
+   ],
+   "h": "In debut speech as LoP, Rahul Gandhi tears into Modi govt",
+   "t": [
+    "The BJP claims to be Hindus but spreads fear 24/7, a Hindu can never spread fear or hatred.",
+    "We are not your enemies, we are here to help you."
+   ],
+   "note": {
+    "t": "Both sentences are from Rahul Gandhi’s speech.",
+    "s": [
+     "n-dh-2024-07-01"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2024-07-03"
+   ],
+   "from": "New Delhi",
+   "h": "PM Narendra Modi hurls ‘balak buddhi’ barb at Rahul Gandhi, terms Congress parasite",
+   "t": [
+    "Balak buddhi has been crying… this drama is being played to gain sympathy"
+   ],
+   "note": {
+    "t": "So the Prime Minister spoke of the leader of the opposition. The words mean: with the mind of a child.",
+    "s": [
+     "n-tri-2024-07-03"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2024-07-23"
+   ],
+   "h": "India’s Modi sets aside billions for jobs, allies in post-election budget",
+   "t": [
+    "In this budget, we particularly focus on employment, skilling, small businesses, and the middle class"
+   ],
+   "note": {
+    "t": "The speaker is the finance minister, Nirmala Sitharaman.",
+    "s": [
+     "n-aj-2024-07-23"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "9 June 2024",
+    "t": "Modi and his ministers are sworn in.",
+    "s": [
+     "w-modi3"
+    ]
+   },
+   {
+    "d": "26 June 2024",
+    "t": "Om Birla is elected speaker again.",
+    "s": [
+     "w-ls18"
+    ]
+   },
+   {
+    "d": "23 July 2024",
+    "t": "The budget, with billions for Bihar and Andhra Pradesh.",
+    "s": [
+     "n-aj-2024-07-23"
+    ]
+   },
+   {
+    "d": "20 August 2024",
+    "t": "The 45 posts are withdrawn.",
+    "s": [
+     "k-scr-lateral24",
+     "r-org-lateral24"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the BJP",
+    "v": "240",
+    "note": "272 are a majority",
+    "s": [
+     "w-ls18"
+    ]
+   },
+   {
+    "k": "Seats of Naidu and Nitish Kumar",
+    "v": "16 and 12",
+    "s": [
+     "w-ls18"
+    ]
+   },
+   {
+    "k": "For Bihar in the budget",
+    "v": "600 billion rupees",
+    "note": "Promised for floods, power, roads and monuments",
+    "s": [
+     "n-tri-2024-07-24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The voters clipped its wings",
+  "right": "The people chose the same man again"
+ },
+ "speakers": {
+  "left": "The CPI(M) in June and July 2024, and Sitaram Yechury in August 2024.",
+  "right": "Narendra Modi in the Lok Sabha, July 2024, Organiser, and voices for the government."
+ },
+ "agree": [
+  {
+   "t": "The BJP lost its majority in 2024 and is still by far the strongest party.",
+   "s": [
+    "l-cpim-more24",
+    "w-ls18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What had the voters said?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "That they had had enough of one-party rule, said the Left. The BJP has lost its majority and is “confined to 240 seats”. But nobody should be deceived by it: “What must be recognised is that BJP is the dominant force in the coalition”, wrote the CPI(M). What had been won was room: “some political space has opened up” for resistance.",
+    "s": [
+     "l-cpim-more24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     },
+     {
+      "n": "Naveen Kumar, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "That they want to go on like this, said the Right. “The people have given us a mandate for stability and continuity”, {narendra-modi|Narendra Modi} told the house. Three times in a row, that had happened only once before, sixty years ago. And the Congress? “This time they are stuck with 99.” The seats lost, wrote Naveen Kumar in Organiser, were “a defeat of strategy”.",
+    "s": [
+     "r-pib-reply24",
+     "r-org-misread24"
+    ]
+   }
+  },
+  {
+   "q": "Has the way of governing changed?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "No, said the Left. Amit Shah is home minister again, and the opposition did not even get the post of deputy speaker. “The architecture of an authoritarian-repressive regime is very much in place”, wrote the party three weeks after the oath. The two big partners had neither the wish nor the strength to set a course of their own, and the policy for the big firms “will continue with full vigour”.",
+    "s": [
+     "l-cpim-more24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     }
+    ],
+    "t": "It never needed to, said the Right. {narendra-modi|Narendra Modi} turned the reproach round. It was the Congress that lived on others: “a parasite is one that lives in a body while eating the same body”. And it should be the last to talk of the Constitution, for “this is the 50th year of the Emergency”. The new house had been given its task for five years.",
+    "s": [
+     "r-pib-reply24"
+    ]
+   }
+  },
+  {
+   "q": "Was the budget a price paid to partners?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2024"
+     }
+    ],
+    "t": "Of course it was, said the Left: “The survival of this ND alliance government depends on the support of allies”. While two states got money, the help for food and for fertiliser was cut. “Overall, this budget is aimed at further enriching the rich and impoverishing the poor.” For the villages without work there was far too little, and firms were to be paid for every new post.",
+    "s": [
+     "l-cpim-bud24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kiren Rijiju, BJP",
+      "w": "2024"
+     },
+     {
+      "p": "nirmala-sitharaman",
+      "w": "2024"
+     }
+    ],
+    "t": "It was money for those who need it, said the Right. {nirmala-sitharaman|Nirmala Sitharaman} spoke of the floods: “Bihar has frequently suffered from floods, many of these originating outside the country.” The minister Kiren Rijiju called it a “dream budget”. It would help the east, “which is a bit economically backward, emerge as an economic hub”. Jobs, training and small firms stood in the middle of it.",
+    "s": [
+     "n-tri-2024-07-24",
+     "n-bs-2024-07-23",
+     "n-aj-2024-07-23"
+    ]
+   }
+  },
+  {
+   "q": "Why were the 45 posts withdrawn?",
+   "left": {
+    "by": [
+     {
+      "p": "sitaram-yechury",
+      "w": "2024"
+     }
+    ],
+    "t": "Because they were a plan and it had been noticed, said the Left. {sitaram-yechury|Sitaram Yechury} saw in it a “clear attempt to infiltrate RSS personnel”. With the usual examination, he reckoned, “at least 23 of 45” would have gone to people from the Dalit, Adivasi and backward castes. It was one of the last quarrels of his life; he died in September.",
+    "s": [
+     "r-org-lateral24",
+     "w-yechury"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashwini Vaishnaw, BJP",
+      "w": "2024"
+     },
+     {
+      "n": "Mohandas Pai",
+      "w": "2024"
+     }
+    ],
+    "t": "Because the government listens, said the Right. It “shows Modi’s commitment to social justice”, said the minister Ashwini Vaishnaw, that such posts too should now follow the rules on reserved seats. The manager Mohandas Pai mocked the Left: “Big joke from a party which infiltrated govt across many states for decades. They think everybody else is like them.”",
+    "s": [
+     "k-scr-lateral24",
+     "r-org-lateral24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Party paper on the new government",
+    "when": "28 June 2024",
+    "text": "the architecture of an authoritarian-repressive regime is very much in place.",
+    "s": [
+     "l-cpim-more24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP",
+    "when": "2 July 2024",
+    "text": "The people have given us a mandate for stability and continuity.",
+    "s": [
+     "r-pib-reply24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If nothing had changed, why did the government take back the posts?",
+    "a": "Because some of its own partners were against them, the Left says. The pressure worked. That shows how much depends on it.",
+    "s": [
+     "k-scr-lateral24",
+     "l-cpim-more24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the mandate was so clear, why did the BJP lose 63 seats?",
+    "a": "Organiser itself wrote of a defeat of strategy: one had run after the stories of the opposition instead of speaking of one’s own work.",
+    "s": [
+     "r-org-misread24",
+     "w-ge24"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Chirag Paswan, minister from Bihar and partner of the BJP, August 2024",
+   "t": "He thanked Modi for taking the posts back: “This government has set a precedent”.",
+   "s": [
+    "k-scr-lateral24"
+   ]
+  },
+  {
+   "who": "Sudip Bandopadhyay, Trinamool Congress, July 2024",
+   "t": "It was “a Budget to bribe allies”.",
+   "s": [
+    "n-tri-2024-07-24"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How strong are the partners really?",
+   "t": "Their parties got money for their states. The most important ministries stayed with the BJP. Whether they held the government back or only made it more expensive is still argued about.",
+   "s": [
+    "n-tri-2024-07-24",
+    "l-cpim-more24"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi",
+  "nitish-kumar",
+  "chandrababu-naidu",
+  "nirmala-sitharaman",
+  "sitaram-yechury",
+  "amit-shah"
+ ]
+}

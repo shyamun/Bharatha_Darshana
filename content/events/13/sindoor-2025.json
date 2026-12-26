@@ -1,0 +1,395 @@
+{
+ "id": "sindoor-2025",
+ "chapter": 13,
+ "n": 6,
+ "when": "7 to 10 May 2025",
+ "start": "2025-05-07",
+ "place": "New Delhi, and both sides of the border",
+ "touches": [
+  "delhi",
+  "jammu-and-kashmir",
+  "punjab",
+  "gujarat",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Poonch",
+   "lon": 74.09,
+   "lat": 33.77
+  },
+  {
+   "n": "Bahawalpur",
+   "lon": 71.68,
+   "lat": 29.4
+  }
+ ],
+ "title": "Four days in May",
+ "oneLine": "Two weeks after 26 people are shot in a meadow in Kashmir, India fires at Pakistan. Two countries with atom bombs stop in time. Who stopped them?",
+ "care": "This page tells of a war and of civilians who died in it.",
+ "story": [
+  {
+   "h": "Twenty-five minutes",
+   "d": "7 May 2025",
+   "p": [
+    {
+     "t": "On 22 April armed men had murdered 26 people near Pahalgam. India says that they came from Pakistan, and Pakistan denies it. India no longer keeps the treaty about the water of the Indus. In the night to 7 May its missiles and aircraft hit nine places in Pakistan and in the part of Kashmir that Pakistan holds. It lasts 25 minutes. The action is called Sindoor, after the red powder that married Hindu women wear in their hair.",
+     "s": [
+      "w-indpak25",
+      "r-pib-sindoor",
+      "n-aj-2025-05-07",
+      "k-na-sindoor25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two accounts",
+   "d": "7 to 9 May 2025",
+   "p": [
+    {
+     "t": "India says that it hit only camps, and that more than a hundred terrorists are dead. Pakistan speaks of civilians, of children, of a mosque in Bahawalpur. It shoots back; the shells fall above all on Poonch. Pakistan claims six Indian aircraft. India is silent about that at first. Three weeks later its highest soldier, General Anil Chauhan, admits losses but says that six is wrong.",
+     "s": [
+      "w-indpak25",
+      "n-aj-2025-05-07",
+      "r-pib-sindoor"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A message from America",
+   "d": "10 May 2025",
+   "p": [
+    {
+     "t": "On 10 May the air bases of both countries are under fire. In the afternoon the officers in charge of operations talk on the telephone. At five o’clock, Indian time, the guns are to be silent. The world hears of it first from Donald Trump: he says that America has brought it about. {narendra-modi|Narendra Modi} tells him on the telephone in June that it was not so. India and Pakistan had settled it themselves, from army to army.",
+     "s": [
+      "w-indpak25",
+      "n-aj-2025-06-18",
+      "r-pib-sindoor"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Paused",
+   "d": "From 12 May 2025 to today",
+   "p": [
+    {
+     "t": "On 12 May Modi speaks to the country. After every attack from now on India will answer in its own way, he says, and threats with the atom bomb will not stop it. Water and blood cannot flow together. All parties had stood behind the soldiers. They quarrel afterwards, about the aircraft and about Trump. The treaty about the water is still suspended. A court of arbitration in The Hague says in September 2026 that India may not do that alone; India does not accept it. The airlines of one country may not fly over the other.",
+     "s": [
+      "r-pib-sindoor",
+      "w-indpak25",
+      "l-cpim-cc625",
+      "n-aj-2026-09-01"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-aj-2025-05-07"
+   ],
+   "h": "‘Act of war’: Pakistan pledges retaliation to Indian deadly attacks",
+   "t": [
+    "Therefore, it was necessary to take preemptive and precautionary strikes",
+    "The deliberate targeting of civilians, including innocent women and children"
+   ],
+   "note": {
+    "t": "The first words are from India’s foreign secretary, Vikram Misri, the second from Pakistan’s security committee.",
+    "s": [
+     "n-aj-2025-05-07"
+    ]
+   },
+   "front": 2
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2025-06-18"
+   ],
+   "h": "India’s Modi tells Trump there was no US mediation in Pakistan truce",
+   "t": [
+    "Talks for ceasing military action happened directly between India and Pakistan through existing military channels"
+   ],
+   "note": {
+    "t": "Vikram Misri reported what Modi had said to Trump.",
+    "s": [
+     "n-aj-2025-06-18"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "22 April 2025",
+    "t": "Murder of 26 people near Pahalgam.",
+    "s": [
+     "w-indpak25"
+    ]
+   },
+   {
+    "d": "7 May 2025",
+    "t": "India fires at nine places.",
+    "s": [
+     "w-indpak25"
+    ]
+   },
+   {
+    "d": "10 May 2025",
+    "t": "The guns fall silent at five in the afternoon.",
+    "s": [
+     "w-indpak25"
+    ]
+   },
+   {
+    "d": "12 May 2025",
+    "t": "Modi speaks to the country.",
+    "s": [
+     "r-pib-sindoor"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed in India, by India’s count",
+    "v": "21 civilians and 8 in uniform",
+    "s": [
+     "w-indpak25"
+    ]
+   },
+   {
+    "k": "Killed in Pakistan, by Pakistan’s count",
+    "v": "40 civilians and 13 soldiers",
+    "s": [
+     "w-indpak25"
+    ]
+   },
+   {
+    "k": "Terrorists killed, by India’s count",
+    "v": "More than 100",
+    "note": "Pakistan does not confirm it",
+    "s": [
+     "r-pib-sindoor",
+     "w-indpak25"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "With the soldiers, against the drums",
+  "right": "A new line has been drawn"
+ },
+ "speakers": {
+  "left": "The CPI(M) in statements and letters, May and June 2025.",
+  "right": "Narendra Modi in his speech of 12 May 2025, and the government."
+ },
+ "agree": [
+  {
+   "t": "The strikes were aimed at camps of terrorists, and Pakistan must hand over the guilty.",
+   "s": [
+    "l-cpim-sindoor",
+    "r-pib-sindoor"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to strike?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "The Left did not speak against it. On the day itself the CPI(M) noted that the army had destroyed camps at nine places, and that all parties had supported the measures of the government. The pressure on Pakistan had to go on until the guilty were handed over. But above all the unity of the country was to be guarded. When it ended after four days, the party spoke of “a sense of relief to all sections of our nation”.",
+    "s": [
+     "l-cpim-sindoor",
+     "l-pd-session25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "It was a duty, said the Right. The name was no accident: it is “a reflection of the feelings of millions of people of the country”, said {narendra-modi|Narendra Modi}, because the murderers had made widows. “More than 100 dreaded terrorists have been killed in these attacks”. From now on the rule was: “If there is a terrorist attack on India, a fitting reply will be given.”",
+    "s": [
+     "r-pib-sindoor"
+    ]
+   }
+  },
+  {
+   "q": "Who ended it?",
+   "left": {
+    "by": [
+     {
+      "p": "m-a-baby",
+      "w": "2025"
+     }
+    ],
+    "t": "That is what the Left wanted to know. The end was announced by Trump, “prior to any official statement from our country’s representatives”, wrote the general secretary, M. A. Baby, to the Prime Minister. India settles its quarrels alone, “without allowing any third party intervention”. So Parliament had to meet at once and be told the truth.",
+    "s": [
+     "l-pd-session25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "India itself, said the Right, when it had reached what it wanted. “Pakistan’s army contacted our DGMO on the afternoon of 10th May”, said {narendra-modi|Narendra Modi}. And to Trump he said in June, by the account of his foreign secretary, that India “has not accepted mediation in the past and will never do”.",
+    "s": [
+     "r-pib-sindoor",
+     "n-aj-2025-06-18"
+    ]
+   }
+  },
+  {
+   "q": "What was it used for afterwards?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "For elections, said the Left. The Prime Minister and the BJP “have sought to utilise this military operation for partisan political purposes”. Parts of the big media spread “jingoistic, communal venom”. The whole opposition asked for a sitting of Parliament, and the government refused to call one.",
+    "s": [
+     "l-cpim-cc625",
+     "l-pd-session25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "For telling the world where India stands, said the Right. “India will not tolerate any nuclear blackmail”, said {narendra-modi|Narendra Modi}. It would no longer make a difference between the terrorists and those who shelter them. And weapons made in India had proved themselves. This was no longer the age of war, “but this is also not the era of terrorism”.",
+    "s": [
+     "r-pib-sindoor"
+    ]
+   }
+  },
+  {
+   "q": "Should one talk with Pakistan?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Between the two and not through others, said the Left. All were united against the murder of Pahalgam, and “this solidarity must be harnessed to isolate terrorists and their supporters”. That needs open information and a sitting of Parliament. India and Pakistan “settle our disputes bilaterally”, and so it has to stay. The end of the shooting was good, but “several pressing concerns remain unaddressed”.",
+    "s": [
+     "l-pd-session25",
+     "l-cpim-cc625"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "Not as long as murderers cross the border, said the Right. “Terror and talks cannot go together”, said {narendra-modi|Narendra Modi}, and neither can terror and trade. “Water and blood cannot flow together.” The guns were silent, but only for the time being: “we have just suspended our retaliatory action against Pakistan’s terror and military camps”.",
+    "s": [
+     "r-pib-sindoor"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "m-a-baby",
+    "who": "M. A. Baby",
+    "role": "General secretary of the CPI(M), to the Prime Minister",
+    "when": "12 May 2025",
+    "text": "this announcement has brought a sense of relief to all sections of our nation",
+    "s": [
+     "l-pd-session25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, BJP",
+    "when": "12 May 2025",
+    "text": "This is certainly not the era of war but this is also not the era of terrorism.",
+    "s": [
+     "r-pib-sindoor"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If the Left was for the strikes, what does it complain of?",
+    "a": "It was for striking at terrorists. It complains that Parliament was not asked and that the action was turned into an election theme.",
+    "s": [
+     "l-cpim-sindoor",
+     "l-cpim-cc625"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why did the country learn of the lost aircraft only three weeks later?",
+    "a": "The general said it on 31 May. He called the Pakistani number of six wrong and did not give one of his own.",
+    "s": [
+     "w-indpak25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "People of Poonch",
+   "t": "Most of the civilians who died on the Indian side died here, under the shells from across the line.",
+   "s": [
+    "w-indpak25"
+   ]
+  },
+  {
+   "who": "Hina Rabbani Khar, once Pakistan’s foreign minister, 7 May 2025",
+   "t": "India’s attack was “unprovoked and unsubstantiated”, and India was “playing with fire”.",
+   "s": [
+    "n-aj-2025-05-07"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many aircraft were lost?",
+   "t": "Pakistan claims six. India has admitted losses without a number. Observers in other countries count at least four Indian fighters.",
+   "s": [
+    "w-indpak25"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "m-a-baby"
+ ]
+}

@@ -1,5 +1,32 @@
 # Changes
 
+## 0.17: Chapter 13, the last chapter (27 December 2026)
+
+**Chapter 13, Modi’s third term, 2024–2026**
+- The chapter page: the story of two and a half years, six numbers, the headlines of the time, both sides in short, and a table of who stood where.
+- **2024: A government that has to count again.** The government with partners, the budget and the 45 posts.
+- **2024: One day for all the votes.** One day for all elections.
+- **2024: Six times one name.** Amit Shah’s sentence about Ambedkar.
+- **2025: Land given to God.** The law on the foundations of the Muslims.
+- **2025: What caste are you?** The count of the castes.
+- **2025: Four days in May.** The four days of war with Pakistan.
+- **2025: The list of those who may vote.** The check of the lists of voters.
+- **2025: The thirty-first day.** The bill about ministers in jail.
+- **2025: Fifty per cent.** The duties of America and the trade agreement.
+- **2025: A coin and a song.** A hundred years of the RSS and the song Vande Mataram.
+- **2025: Twenty-nine laws become four.** The four labour codes.
+- **2025: Work in the village.** The end of the old law on work in the villages.
+- **2026: Sixteen days.** The rules against contempt for lower castes at colleges.
+- **2026: The empty cylinder.** The war against Iran and the gas for the kitchens.
+- **2026: The cockroaches.** The sold exam and the Cockroach Janta Party.
+- **2026: Eight hundred and fifty chairs.** The larger Parliament and the seats for women.
+- **Sixteen stories from the states**, with three or four questions each: West Bengal twice (the doctor of Kolkata, the election of 2026), Jammu and Kashmir twice (the election of 2024, Pahalgam), Andhra Pradesh (the laddu of Tirupati), Maharashtra (the money for women), Uttar Pradesh (Sambhal), Delhi (the end of the Aam Aadmi Party’s government), Manipur (the years after 2025), Chhattisgarh (the last Maoists), Ladakh (Sonam Wangchuk), Bihar (the election of 2025), Rajasthan (the Aravallis), Assam (the clearing of land and the election of 2026), Kerala (the end of the last Communist government) and Tamil Nadu (Vijay).
+- 60 newspaper reports.
+- 5 new people.
+- Facts from June 2024 to December 2026 for all 36 states and union territories, 53 in all, each with a date and a source.
+- Every story was checked twice against its sources before it went live. The first check changed nearly all 32 stories, most of them in small things: a figure, a day, a word that said more than the source, and here and there a sentence given to the wrong speaker. The second one changed 15 of them once more, such as the turnout of the men in Bihar. The 53 facts for the states were checked twice as well; the second check changed ten.
+- The chapter runs from 9 June 2024, when Narendra Modi was sworn in for the third time, to the last days of December 2026. With it all thirteen chapters are written.
+
 ## 0.16: Chapter 12 (27 December 2026)
 
 **Chapter 12, Modi’s second term, 2019–2024**

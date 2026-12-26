@@ -1,0 +1,336 @@
+{
+ "id": "assam-2026",
+ "chapter": 13,
+ "n": 10,
+ "state": "assam",
+ "when": "June 2025 to December 2026",
+ "start": "2025-06-16",
+ "place": "Guwahati, Assam",
+ "touches": [
+  "assam"
+ ],
+ "pins": [
+  {
+   "n": "Guwahati",
+   "lon": 91.74,
+   "lat": 26.14
+  },
+  {
+   "n": "Goalpara",
+   "lon": 90.62,
+   "lat": 26.17
+  }
+ ],
+ "title": "Every inch of land",
+ "oneLine": "In Assam the diggers come early in the morning. Whoever lives on land of the state has to go. Most who go are Muslims. In spring the state votes.",
+ "story": [
+  {
+   "h": "The river takes the land",
+   "d": "Before 2025",
+   "p": [
+    {
+     "t": "The Brahmaputra and its side rivers eat away their banks every year. Whoever loses a field moves on and settles where there is room: on sandbanks, in marshes, at the edge of the forest. Many of these people are Muslims whose families once came from Bengal. In 2019 a great list was to show who is a citizen, and 19 lakh people were not on it. In 2021 {himanta-biswa-sarma|Himanta Biswa Sarma} of the BJP becomes chief minister.",
+     "s": [
+      "n-aj-2026-12-16-p2",
+      "l-pd-das25",
+      "w-himanta",
+      "k-scr-erosion25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Diggers",
+   "d": "June and July 2025",
+   "p": [
+    {
+     "t": "In June 2025 some four thousand people lose their homes at a marsh in Goalpara. In July over two thousand families have to go in Dhubri; land nearby is meant for a power station. Most had lived there for decades. The government says that it wants its land and its forests back. 160 square kilometres have been freed since 2021, says Sarma. And the newcomers, he says, are changing who has the majority in whole districts.",
+     "s": [
+      "l-pd-das25",
+      "r-org-himanta25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The vote",
+   "d": "9 April to 4 May 2026",
+   "p": [
+    {
+     "t": "On 9 April 2026 more than 85 in a hundred go to the polls. On 4 May the BJP and its partners have 102 of 126 seats, the BJP for the first time a majority of its own with 82. The Congress falls to 19, fewer than ever, and almost all of them are won by Muslims. {himanta-biswa-sarma|Sarma} stays in office.",
+     "s": [
+      "w-assam26",
+      "r-org-bordoloi26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“More to come”",
+   "d": "September to December 2026",
+   "p": [
+    {
+     "t": "After the vote it goes on. In four months some eight thousand people more lose their homes. In September the High Court finds that the tearing down of 73 houses in Goalpara looks illegal. On 13 November the diggers are in Lakhimpur, and more than 700 people stand in the open. “More to come”, writes Sarma. Since 2021 about 50,000 people have been moved in this way, by the government’s own count.",
+     "s": [
+      "n-aj-2026-12-16-p2"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2026-12-16-p2"
+   ],
+   "h": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+   "t": [
+    "More to come. We will not stop till every inch of our land is reclaimed."
+   ],
+   "note": {
+    "t": "The writer of these lines is Himanta Biswa Sarma.",
+    "s": [
+     "n-aj-2026-12-16-p2"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "July 2025",
+    "t": "More than two thousand families have to leave in Dhubri.",
+    "s": [
+     "l-pd-das25"
+    ]
+   },
+   {
+    "d": "4 May 2026",
+    "t": "The BJP and its partners win 102 seats.",
+    "s": [
+     "w-assam26"
+    ]
+   },
+   {
+    "d": "September 2026",
+    "t": "The High Court doubts that the clearing in Goalpara was legal.",
+    "s": [
+     "n-aj-2026-12-16-p2"
+    ]
+   },
+   {
+    "d": "13 November 2026",
+    "t": "More than 130 houses are torn down in Lakhimpur.",
+    "s": [
+     "n-aj-2026-12-16-p2"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats",
+    "v": "102 of 126",
+    "note": "The BJP alone 82",
+    "s": [
+     "w-assam26"
+    ]
+   },
+   {
+    "k": "Moved since 2021",
+    "v": "About 50,000 people",
+    "note": "Figure of the government",
+    "s": [
+     "n-aj-2026-12-16-p2"
+    ]
+   },
+   {
+    "k": "Muslims in Assam",
+    "v": "34 in a hundred",
+    "note": "Of 31 million",
+    "s": [
+     "n-aj-2026-12-16-p2"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Land for the companies",
+  "right": "Our land, our forests"
+ },
+ "speakers": {
+  "left": "Satanjib Das and Isfaqur Rahman in People’s Democracy, paper of the CPI(M), July 2025 and May 2026.",
+  "right": "Himanta Biswa Sarma of the BJP, July 2025, and Dibya Kamal Bordoloi in Organiser, May 2026."
+ },
+ "agree": [
+  {
+   "t": "Tens of thousands had to leave the land on which they lived.",
+   "s": [
+    "l-pd-das25",
+    "r-org-himanta25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why do the houses have to go?",
+   "left": {
+    "by": [
+     {
+      "n": "Satanjib Das",
+      "w": "2025"
+     }
+    ],
+    "t": "Because companies want the ground, said the Left. The aim “is to extricate land for the big private corporates”, wrote Satanjib Das. These were “massive and ruthless eviction drives”, and “most of the people who suffered eviction, had been living in these areas for decades”. Nobody had given them another place to live.",
+    "s": [
+     "l-pd-das25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "himanta-biswa-sarma",
+      "w": "2025"
+     }
+    ],
+    "t": "Because the land belongs to all, said the Right. “We are committed to free every inch of land from encroachers”, said {himanta-biswa-sarma|Himanta Biswa Sarma}. “In the last 4 years, we have freed up over 160 Sq.Km of land in Assam.” That is three quarters of the city of Guwahati.",
+    "s": [
+     "r-org-himanta25"
+    ]
+   }
+  },
+  {
+   "q": "Whom does it hit?",
+   "left": {
+    "by": [
+     {
+      "n": "Satanjib Das",
+      "w": "2025"
+     },
+     {
+      "n": "Isfaqur Rahman",
+      "w": "2026"
+     }
+    ],
+    "t": "The poorest, said the Left, and mostly people of the religious minorities. Then the government tells everybody else that they are the danger. In this way nobody asks about work: “more than two lakh MSMEs closed their shutters in the state during the last five years.” These are the small workshops from which most people in Assam live.",
+    "s": [
+     "l-pd-das25",
+     "l-pd-rahman26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "himanta-biswa-sarma",
+      "w": "2025"
+     }
+    ],
+    "t": "People who settled there with a plan, said the Right. “If we see the voter list of Lakhimpur district it has changed drastically in the last 15-20 years”, said {himanta-biswa-sarma|Sarma}. Some had come from 400 kilometres away. “Once they are a sizable voter in an assembly constituency, the local leadership resist eviction.”",
+    "s": [
+     "r-org-himanta25"
+    ]
+   }
+  },
+  {
+   "q": "What does the vote of 2026 say?",
+   "left": {
+    "by": [
+     {
+      "n": "Isfaqur Rahman",
+      "w": "2026"
+     }
+    ],
+    "t": "Less than it seems, said the Left. “Nearly 52 percent of the voters voted against the BJP-led alliance”, wrote Isfaqur Rahman, though it has “more than four-fifths of the Assembly seats”. The others had not stood together. He did not hide his own side’s result: “Not a single Left representative could be elected to the Assembly.”",
+    "s": [
+     "l-pd-rahman26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Dibya Kamal Bordoloi, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "That Assam wants just this, said the Right. For the first time the BJP has a majority of its own. The voters “endorsed the development initiatives of the BJP Government”, wrote Dibya Kamal Bordoloi. “The Congress party never cared for the problems of the State’s indigenous people.” And: “Of those 19 winners, 18 are Muslim candidates.”",
+    "s": [
+     "r-org-bordoloi26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Satanjib Das",
+    "role": "Writer in People’s Democracy",
+    "when": "20 July 2025",
+    "text": "most of the people who suffered eviction, had been living in these areas for decades",
+    "s": [
+     "l-pd-das25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "himanta-biswa-sarma",
+    "who": "Himanta Biswa Sarma",
+    "role": "Chief minister, BJP",
+    "when": "July 2025",
+    "text": "We are committed to free every inch of land from encroachers.",
+    "s": [
+     "r-org-himanta25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "May people simply settle in a forest that belongs to all?",
+    "a": "The writer does not say that. He asks for a place for those who are moved, and points to those who get the land afterwards.",
+    "s": [
+     "l-pd-das25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "A judge finds that houses were torn down unlawfully. And now?",
+    "a": "The matter is before the High Court of Assam. The chief minister has written that the clearing will go on.",
+    "s": [
+     "n-aj-2026-12-16-p2"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The High Court in Guwahati, September 2026",
+   "t": "The tearing down of 73 houses in Goalpara appeared “illegal and unauthorised”.",
+   "s": [
+    "n-aj-2026-12-16-p2"
+   ]
+  },
+  {
+   "who": "Pranab Doley, who speaks for the tribes, December 2026",
+   "t": "The government goes against the Muslims of Bengali speech “to take land for corporations”.",
+   "s": [
+    "n-aj-2026-12-16-p2"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people had to go?",
+   "t": "The government speaks of about 50,000 since 2021. Another account counts 40,000 in the year 2025 alone.",
+   "s": [
+    "n-aj-2026-12-16-p2",
+    "w-himanta"
+   ]
+  }
+ ],
+ "people": [
+  "himanta-biswa-sarma"
+ ]
+}

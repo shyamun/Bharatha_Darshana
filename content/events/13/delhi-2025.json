@@ -1,0 +1,332 @@
+{
+ "id": "delhi-2025",
+ "chapter": 13,
+ "n": 6,
+ "state": "delhi",
+ "when": "5 February 2025 to December 2026",
+ "start": "2025-02-05",
+ "place": "Delhi",
+ "touches": [
+  "delhi",
+  "punjab"
+ ],
+ "pins": [
+  {
+   "n": "Delhi",
+   "lon": 77.21,
+   "lat": 28.64
+  }
+ ],
+ "title": "Four thousand and eighty-nine votes",
+ "oneLine": "Arvind Kejriwal once came with a broom to sweep out the old parties. After ten years Delhi sweeps him out. A year later a court clears him.",
+ "story": [
+  {
+   "h": "The broom",
+   "d": "2015 to 2025",
+   "p": [
+    {
+     "t": "For ten years the party with the broom governs Delhi: free water, free power up to a limit, better schools. {arvind-kejriwal|Arvind Kejriwal} quarrels all this time with the lieutenant governor, whom the Centre sends. In 2024 he sits in jail for months. He is said to have taken money for a new law on the sale of liquor. He denies it. When he comes out on bail he hands over his office to Atishi of his party: the voters shall be his judges.",
+     "s": [
+      "k-swa-excise26",
+      "l-pd-delhi25",
+      "w-kejriwal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Everybody promises money",
+   "d": "5 February 2025",
+   "p": [
+    {
+     "t": "The BJP says that it will keep what is free, and offers more: 2,500 rupees a month for women. Kejriwal had promised 2,100. The Congress, his partner in Parliament, stands against him in all 70 seats. On 5 February 2025 six in ten voters go to the polls.",
+     "s": [
+      "w-delhi25",
+      "l-pd-delhi25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "After twenty-seven years",
+   "d": "8 to 20 February 2025",
+   "p": [
+    {
+     "t": "On 8 February the BJP wins 48 seats, the party of the broom 22, the Congress none. Between the two lie only two in a hundred votes. Kejriwal loses his own seat by 4,089 votes. {narendra-modi|Narendra Modi} says that Delhi is rid of a disaster. It is the first time since the 1990s that the BJP governs the city. On 20 February Rekha Gupta becomes chief minister.",
+     "s": [
+      "n-tri-2025-02-09",
+      "w-delhi25",
+      "l-pd-delhi25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Cleared",
+   "d": "27 February 2026 to today",
+   "p": [
+    {
+     "t": "On 27 February 2026 a judge ends the case about the liquor before it comes to a trial: {arvind-kejriwal|Kejriwal} and 22 others are free of the charge. “I am not corrupt”, he says in tears. The investigators go to the High Court, which has not decided yet; it hears his side from January 2027. A second case, about money, is still open. And on 26 August 2026 the 2,500 rupees for women from poorer families start at last; 1,500 of them stay locked in the bank until 2029.",
+     "s": [
+      "k-swa-excise26",
+      "k-ll-excise26",
+      "k-ys-lakshmi26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2025-02-09"
+   ],
+   "from": "New Delhi",
+   "h": "Delhi verdict: Saffron rise, Kejri fall",
+   "t": [
+    "the lotus has bloomed across all segments",
+    "Jana shakti is paramount! Development wins, good governance triumphs."
+   ],
+   "note": {
+    "t": "Both are words of Narendra Modi. Jana shakti means the power of the people.",
+    "s": [
+     "n-tri-2025-02-09"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "8 February 2025",
+    "t": "The BJP wins Delhi.",
+    "s": [
+     "n-tri-2025-02-09"
+    ]
+   },
+   {
+    "d": "20 February 2025",
+    "t": "Rekha Gupta is sworn in.",
+    "s": [
+     "w-delhi25"
+    ]
+   },
+   {
+    "d": "27 February 2026",
+    "t": "A court clears Kejriwal in the case about the liquor policy.",
+    "s": [
+     "k-swa-excise26"
+    ]
+   },
+   {
+    "d": "26 August 2026",
+    "t": "The promised money for women starts.",
+    "s": [
+     "k-ys-lakshmi26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats",
+    "v": "48 for the BJP, 22 for the AAP",
+    "note": "Of 70",
+    "s": [
+     "n-tri-2025-02-09"
+    ]
+   },
+   {
+    "k": "Votes",
+    "v": "45.56 and 43.57 per cent",
+    "note": "BJP and AAP",
+    "s": [
+     "n-tri-2025-02-09"
+    ]
+   },
+   {
+    "k": "Women who applied for the money",
+    "v": "More than 9 lakh",
+    "note": "By 25 August 2026",
+    "s": [
+     "k-ys-lakshmi26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A party without a direction",
+  "right": "A vote for something, not only against"
+ },
+ "speakers": {
+  "left": "People’s Democracy, paper of the CPI(M), February 2025.",
+  "right": "Narendra Modi of the BJP, and K. G. Suresh in Organiser, February 2025."
+ },
+ "agree": [
+  {
+   "t": "The votes were close, the seats were not.",
+   "s": [
+    "l-pd-delhi25",
+    "n-tri-2025-02-09"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did Kejriwal lose?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2025"
+     }
+    ],
+    "t": "Because his party never said what it stands for, said the Left. It “has become a casualty of its non-ideological approach, which was made into its signature style”. And because the friends fought each other: “in 13 seats where the AAP lost, the Congress polled more votes than the margin of defeat”.",
+    "s": [
+     "l-pd-delhi25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "K. G. Suresh, Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Because people had seen through him, said the Right. “For Kejriwal, Delhi was more of a launching pad for his national ambitions”, wrote K. G. Suresh. “Hardly any positive news came from the capital.” But it was not only anger: “Yes, it was a vote against AAP but it was also a vote for BJP.”",
+    "s": [
+     "r-org-suresh25"
+    ]
+   }
+  },
+  {
+   "q": "Was it a fair fight?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2025"
+     }
+    ],
+    "t": "No, said the Left. For years Delhi had undermined the elected government: “There was a veritable capture of the state government by the centre by resorting to unconstitutional means.” Governor and officials “connived in framing charges against the ministers”. Whoever governs with his hands tied can hardly show what he can do.",
+    "s": [
+     "l-pd-delhi25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "The voters have judged, said the Right. They had believed in a man against corruption and got the opposite. “These AAPda people resorted to conspiracies every day to hide their scams”, said {narendra-modi|Narendra Modi}. “Every link of corruption will be probed and whoever has looted will have to return.” The auditors’ reports would be laid open at once.",
+    "s": [
+     "r-org-modidelhi25"
+    ]
+   }
+  },
+  {
+   "q": "Is the party of the broom finished?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2025"
+     }
+    ],
+    "t": "Not at all, said the Left. “The fact remains that nearly 44 per cent of the electorate voted for AAP”, most of them poor, many of them women. “The difference between the two was only 2 per cent but it translated into 40 seats more for the BJP.” The Congress “should not have fought all 70 seats”.",
+    "s": [
+     "l-pd-delhi25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "K. G. Suresh, Organiser",
+      "w": "2025"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "Its spell is broken, said the Right. “One can fool some people for some time but one cannot fool all the people all the time”, wrote Suresh. “Delhi has given us love wholeheartedly”, said {narendra-modi|Narendra Modi}. “This is not an ordinary victory.” For the first time in a generation Delhi and the Centre would pull together.",
+    "s": [
+     "r-org-suresh25",
+     "r-org-modidelhi25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Paper of the CPI(M)",
+    "when": "February 2025",
+    "text": "There was a veritable capture of the state government by the centre by resorting to unconstitutional means.",
+    "s": [
+     "l-pd-delhi25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime minister, BJP",
+    "when": "8 February 2025",
+    "text": "Every link of corruption will be probed and whoever has looted will have to return.",
+    "s": [
+     "r-org-modidelhi25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did the free water and power not make the party’s direction clear?",
+    "a": "The Left grants that the poor stayed with it. But it says that the party did not stand up steadily for the Muslims and answered the BJP with symbols of the Hindus.",
+    "s": [
+     "l-pd-delhi25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The voters heard of corruption, and then a court cleared Kejriwal. What now?",
+    "a": "The investigators of the Centre call the ruling wrong and have gone to the High Court. The case about money goes on. The people had decided a year before the judge did, and that vote stands.",
+    "s": [
+     "k-ll-excise26",
+     "k-swa-excise26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Arvind Kejriwal, February 2025 and February 2026",
+   "t": "He accepted the verdict of the people “with humility”. A year later he called the case the largest political conspiracy in independent India.",
+   "s": [
+    "n-tri-2025-02-09",
+    "k-swa-excise26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Is the case over?",
+   "t": "No. The court ended the charge of the CBI, but the High Court is hearing the investigators’ objection, and the case of the Enforcement Directorate is open. This is told as of 21 December 2026.",
+   "s": [
+    "k-ll-excise26",
+    "k-swa-excise26"
+   ]
+  }
+ ],
+ "people": [
+  "arvind-kejriwal",
+  "narendra-modi"
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "id": "waqf-2025",
+ "chapter": 13,
+ "n": 4,
+ "when": "8 August 2024 to November 2026",
+ "start": "2025-04-02",
+ "place": "New Delhi and Murshidabad",
+ "touches": [
+  "delhi",
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Murshidabad",
+   "lon": 88.27,
+   "lat": 24.18
+  }
+ ],
+ "title": "Land given to God",
+ "oneLine": "Mosques, graveyards, shops and fields that Muslims once gave away for ever get a new law. The night in Parliament is long, and in Bengal people die.",
+ "story": [
+  {
+   "h": "For ever",
+   "d": "Until 2024",
+   "p": [
+    {
+     "t": "A Muslim can give a house or a field away for a good purpose for all time. Such a gift is called a waqf, and nobody may sell it again. Over centuries more than 870,000 pieces have come together: mosques, graveyards, schools, shops. For many there is no paper, only custom. Boards in the states look after them. Tens of thousands of pieces are occupied by others, and thousands are fought over in court.",
+     "s": [
+      "w-waqf25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A long night",
+   "d": "August 2024 to April 2025",
+   "p": [
+    {
+     "t": "In August 2024 the minister Kiren Rijiju brings in a new law. A committee of Parliament works on it for months; the opposition says that only the changes of the governing side were taken over. On 2 April 2025 the lower house debates until after midnight. {amit-shah|Amit Shah} speaks for it, {rahul-gandhi|Rahul Gandhi} calls it a weapon against Muslims. It passes with 288 to 232, because the partners of the BJP vote for it. The night after, the upper house follows with 128 to 95.",
+     "s": [
+      "w-waqf25",
+      "n-aj-2025-04-03",
+      "l-pd-waqf25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Murshidabad",
+   "d": "8 to 13 April 2025",
+   "p": [
+    {
+     "t": "From now on a waqf needs papers. Officials of the state check whose land it is, and people of other faiths sit on the boards. In many towns Muslims march against it. In Murshidabad in Bengal the marches turn into violence. Three people die, more than 150 are arrested, and a court sends border troops. {mamata-banerjee|Mamata Banerjee} says that the law will not be applied in her state: so why the riot?",
+     "s": [
+      "n-aj-2025-04-13",
+      "w-waqf25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judges",
+   "d": "September 2025 to today",
+   "p": [
+    {
+     "t": "On 15 September 2025 the Supreme Court leaves the law in force but stops parts of it. Nobody has to prove for now that he has lived as a Muslim for five years, and no official may decide alone on disputed land. On the boards people of other faiths have to stay a small number. All pieces are to be entered on a website; when the time runs out in December 2025, it is about a quarter. The main hearing is fixed for 21 January 2027.",
+     "s": [
+      "n-tri-2025-09-15",
+      "k-north-waqf26",
+      "k-bab-umeed26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2025-04-03"
+   ],
+   "h": "Indian parliament’s lower house passes controversial Muslim endowments bill",
+   "t": [
+    "We are not scaring the Muslims, you are scaring the Muslims.",
+    "a weapon aimed at marginalising Muslims and usurping their personal laws and property rights"
+   ],
+   "note": {
+    "t": "The first speaker is Amit Shah, the second Rahul Gandhi.",
+    "s": [
+     "n-aj-2025-04-03"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2025-04-13"
+   ],
+   "h": "India deploys troops after deadly protests over Muslim endowment bill",
+   "t": [
+    "This law will not be applicable in our state. So why the riot?"
+   ],
+   "note": {
+    "t": "The speaker is Mamata Banerjee, then chief minister of West Bengal.",
+    "s": [
+     "n-aj-2025-04-13"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-tri-2025-09-15"
+   ],
+   "h": "Supreme Court refuses to stay Waqf Act, stalls certain contentious provisions",
+   "t": [
+    "An Executive Officer cannot be permitted to adjudicate on the rights of citizens"
+   ],
+   "note": {
+    "t": "The words are from the order of the court.",
+    "s": [
+     "n-tri-2025-09-15"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "3 April 2025",
+    "t": "The lower house passes the law, 288 to 232.",
+    "s": [
+     "w-waqf25"
+    ]
+   },
+   {
+    "d": "5 April 2025",
+    "t": "The President signs it.",
+    "s": [
+     "w-waqf25"
+    ]
+   },
+   {
+    "d": "15 September 2025",
+    "t": "The Supreme Court stops parts of it.",
+    "s": [
+     "n-tri-2025-09-15"
+    ]
+   },
+   {
+    "d": "21 January 2027",
+    "t": "Day fixed for the main hearing.",
+    "s": [
+     "k-north-waqf26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Pieces of waqf in India",
+    "v": "About 872,000",
+    "note": "Counted by the official register",
+    "s": [
+     "w-waqf25",
+     "k-bab-umeed26"
+    ]
+   },
+   {
+    "k": "Votes in the lower house",
+    "v": "288 to 232",
+    "note": "3 April 2025",
+    "s": [
+     "w-waqf25"
+    ]
+   },
+   {
+    "k": "Entered on the website in time",
+    "v": "About 27 per cent",
+    "note": "By December 2025, by the reckoning of a law teacher",
+    "s": [
+     "k-bab-umeed26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A grip on what is not theirs",
+  "right": "Order in a jungle of land"
+ },
+ "speakers": {
+  "left": "The CPI(M) at its congress in April 2025, and Hannan Mollah in People’s Democracy.",
+  "right": "The ministers Amit Shah and Kiren Rijiju of the BJP, April 2025."
+ },
+ "agree": [
+  {
+   "t": "Much waqf land is badly managed.",
+   "s": [
+    "l-pd-waqf25",
+    "r-org-waqfrijiju"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is the law against the Muslims?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, said the Left. It is “an assault on the Constitution and the rights of minorities”, declared the CPI(M) at its congress. It always says that the old law had been used by Muslims for grabbing land, and so it stirs up others against them. What it is about is “eradicating the rights of Muslims”, step by step.",
+    "s": [
+     "l-cpim-waqf25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kiren Rijiju, BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "It is for the poor among them, said the Right. “India has the most land as Waqf property in the world”, said Kiren Rijiju, “but it is not being used for the poor Muslims.” So there were two aims: to help them, and “to stop the looting and misuse of the property”. A large part of the Muslims was “wholeheartedly welcoming this Act”.",
+    "s": [
+     "r-org-waqfrijiju"
+    ]
+   }
+  },
+  {
+   "q": "May people of other faiths sit on the boards?",
+   "left": {
+    "by": [
+     {
+      "n": "Hannan Mollah, CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "One should try it the other way round, said the Left. “Would the government ever consider appointing a Muslim member to manage Hindu temple affairs?”, asked Hannan Mollah. Every faith looks after its own foundations. Only here is it to be different, and that is an insult to a community that is already under pressure.",
+    "s": [
+     "l-pd-waqf25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     }
+    ],
+    "t": "Why not, said the Right, for it is about accounts and not about prayer. {amit-shah|Amit Shah} told the house: “They won’t run any religious activity.” They would only watch whether a gift is used as the giver wanted it. That the law meddles with religion is a “misconception”, “being spread to instil fear among minorities for their vote bank”.",
+    "s": [
+     "r-org-waqfshah"
+    ]
+   }
+  },
+  {
+   "q": "Is the land in danger?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     },
+     {
+      "n": "Hannan Mollah, CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, said the Left. Most of it would become “vulnerable to government takeover”. The board may no longer find out itself what belongs to it, and what has only custom behind it is suddenly open to question. “Corporate interests and land-hungry individuals began eyeing these properties”, wrote Mollah, long before this law.",
+    "s": [
+     "l-cpim-waqf25",
+     "l-pd-waqf25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     }
+    ],
+    "t": "Other people’s land was in danger before, said the Right. In 2013, shortly before an election, the Congress had made the old law “extreme for appeasement”. It “handed over 123 VVIP properties in Lutyens Delhi to Waqf”, said Shah. “Had Waqf not been amended in 2013”, he said, the new law “would not have been needed”.",
+    "s": [
+     "r-org-waqfshah"
+    ]
+   }
+  },
+  {
+   "q": "Was it made in the right way?",
+   "left": {
+    "by": [
+     {
+      "n": "Hannan Mollah, CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "No, said the Left. In the committee the changes “were passed solely by members of the ruling party”. What the others proposed was not even written down, and in the end they were expelled from the committee. Nobody needed a new law: “What is needed is the strict and effective implementation of the existing Act.”",
+    "s": [
+     "l-pd-waqf25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     },
+     {
+      "n": "Kiren Rijiju, BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "Parliament made it, said the Right, and that is enough. When a member said that the minority would not accept it, {amit-shah|Amit Shah} asked: “Is this a threat? This is a law passed by Parliament, and everyone must accept it”. And Rijiju said that it only did what commissions under the Congress had already advised.",
+    "s": [
+     "r-org-waqfshah",
+     "r-org-waqfrijiju"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Hannan Mollah",
+    "role": "CPI(M), leader of the peasants’ union",
+    "when": "April 2025",
+    "text": "What is needed is the strict and effective implementation of the existing Act.",
+    "s": [
+     "l-pd-waqf25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "2 April 2025",
+    "text": "This is a law of the Government of Bharat, and it applies to everyone.",
+    "s": [
+     "r-org-waqfshah"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Were the boards not badly run before?",
+    "a": "They were, the Left admits. It blames states that never made the rules for it, and not the law or the community.",
+    "s": [
+     "l-pd-waqf25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If it helps Muslims, why did so many march against it?",
+    "a": "Because they were frightened with untruths, Shah and Rijiju say, by parties that wanted their votes. The marches went on all the same.",
+    "s": [
+     "r-org-waqfshah",
+     "w-waqf25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "All India Muslim Personal Law Board, April 2025",
+   "t": "The law was “discriminatory, communally motivated, and a blatant infringement on the constitutional rights of Muslim citizens”.",
+   "s": [
+    "n-aj-2025-04-03"
+   ]
+  },
+  {
+   "who": "Catholic bishops of India, 31 March 2025",
+   "t": "Their conference supported the bill.",
+   "s": [
+    "w-waqf25"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much waqf land will be left?",
+   "t": "That depends on the judges and on how many pieces are entered. Some 73 per cent were missing when the time was up. In West Bengal it was more than 99 per cent.",
+   "s": [
+    "k-bab-umeed26"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah",
+  "rahul-gandhi",
+  "mamata-banerjee"
+ ]
+}

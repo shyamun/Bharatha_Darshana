@@ -1,0 +1,424 @@
+{
+ "id": "tariffs-2025",
+ "chapter": 13,
+ "n": 9,
+ "when": "30 July 2025 to December 2026",
+ "start": "2025-07-30",
+ "place": "New Delhi, Tiruppur and Washington",
+ "touches": [
+  "delhi",
+  "tamil-nadu",
+  "andhra-pradesh",
+  "gujarat",
+  "punjab"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Tiruppur",
+   "lon": 77.34,
+   "lat": 11.11
+  }
+ ],
+ "title": "Fifty per cent",
+ "oneLine": "The American President punishes India for buying Russian oil. Shirts and shrimps lie in the harbour. A year and a half later there is a treaty that nobody has read.",
+ "story": [
+  {
+   "h": "Two times twenty-five",
+   "d": "30 July to 27 August 2025",
+   "p": [
+    {
+     "t": "America is India’s largest partner in trade. It buys shirts, medicines, jewellery, telephones. At the end of July 2025 Donald Trump puts a duty of 25 per cent on Indian goods, and a week later another 25, because India buys oil from Russia. {narendra-modi|Narendra Modi} says on the Day of Independence that he will stand like a wall before the farmers. On 27 August the fifty per cent come into force.",
+     "s": [
+      "n-aj-2025-08-27",
+      "n-dh-2026-12-15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In Tiruppur",
+   "d": "Autumn 2025",
+   "p": [
+    {
+     "t": "In Tiruppur in Tamil Nadu nearly a third of all the clothes are made that India sells abroad. A factory owner reckons that 150,000 people there could lose their work. In Andhra Pradesh a seller of shrimps sends his people home, because no more orders come. Medicines are spared for the time being. India goes on buying Russian oil and looks for other buyers.",
+     "s": [
+      "n-aj-2025-08-29",
+      "n-aj-2025-08-27",
+      "w-2026ind"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A telephone call",
+   "d": "February to July 2026",
+   "p": [
+    {
+     "t": "On 2 February 2026 Trump writes that he has agreed with Modi: 18 per cent instead of fifty, and India will buy no more oil from Russia. Modi thanks him for the 18 per cent and says nothing of the oil. In the same month America’s highest court finds that the President had no right to such duties at all. They fall away. In July a new one of ten per cent comes, for another reason. {rahul-gandhi|Rahul Gandhi} says that Modi has sold the country.",
+     "s": [
+      "n-aj-2026-02-03",
+      "k-bu-trade26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "As good as finished",
+   "d": "December 2026",
+   "p": [
+    {
+     "t": "On 14 December 2026 both governments announce that an agreement is as good as finished. The duty is to be 17 per cent. India wants to buy American goods for 500 billion dollars in five years, and opens its market a little for apples, cotton and nuts, within fixed amounts. Milk and grain stay shut out, says the government. It takes effect only when the final text is signed. Nobody outside has read it.",
+     "s": [
+      "n-dh-2026-12-15",
+      "k-bu-trade26",
+      "r-org-usdeal26",
+      "l-pd-aiks26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2025-08-29"
+   ],
+   "from": "New Delhi",
+   "h": "‘In a nightmare’: India braces for big layoffs as Trump’s tariffs bite",
+   "t": [
+    "We are already laying off because we can’t keep paying salaries with no orders in line for us"
+   ],
+   "note": {
+    "t": "So said K. Anand Kumar, who sells shrimps abroad.",
+    "s": [
+     "n-aj-2025-08-29"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2026-02-03"
+   ],
+   "h": "Modi, Trump announce India-US ‘trade deal’: What we know and what we don’t",
+   "t": [
+    "Made in India products will now have a reduced tariff of 18%",
+    "He has sold the country."
+   ],
+   "note": {
+    "t": "The first sentence is Modi’s, the second Rahul Gandhi’s.",
+    "s": [
+     "n-aj-2026-02-03"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-dh-2026-12-15"
+   ],
+   "h": "India, US announce ‘substantial conclusion’ of interim trade deal; paves way for lower 17% tariff",
+   "t": [
+    "Entry into force of the agreement will take effect only upon signing of the final text."
+   ],
+   "note": {
+    "t": "From the statement of the Indian ministry.",
+    "s": [
+     "n-dh-2026-12-15"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 August 2025",
+    "t": "Fifty per cent on Indian goods.",
+    "s": [
+     "n-aj-2025-08-27"
+    ]
+   },
+   {
+    "d": "2 February 2026",
+    "t": "Trump speaks of 18 per cent.",
+    "s": [
+     "n-aj-2026-02-03"
+    ]
+   },
+   {
+    "d": "20 February 2026",
+    "t": "America’s highest court takes his duties apart.",
+    "s": [
+     "k-bu-trade26"
+    ]
+   },
+   {
+    "d": "14 December 2026",
+    "t": "An agreement is announced. Its text is not published.",
+    "s": [
+     "k-bu-trade26",
+     "n-dh-2026-12-15"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Highest duty on Indian goods",
+    "v": "50 per cent",
+    "note": "From 27 August 2025 to February 2026",
+    "s": [
+     "n-aj-2025-08-27",
+     "k-bu-trade26"
+    ]
+   },
+   {
+    "k": "Duty foreseen in the agreement",
+    "v": "17 per cent",
+    "note": "December 2026",
+    "s": [
+     "n-dh-2026-12-15"
+    ]
+   },
+   {
+    "k": "India sold to America",
+    "v": "87 billion dollars",
+    "note": "In 2024",
+    "s": [
+     "n-aj-2026-02-03"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "He gave in to a bully",
+  "right": "Firm with friends, too"
+ },
+ "speakers": {
+  "left": "The CPI(M) in February 2026, and its peasants’ union in December 2026.",
+  "right": "The minister Piyush Goyal and others of the BJP in Organiser, February and December 2026."
+ },
+ "agree": [
+  {
+   "t": "Milk, grain and the small farmers must not be given up for a treaty.",
+   "s": [
+    "l-cpim-ustrade26",
+    "r-org-usdeal26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to give in on the oil?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Left. Where a country buys its oil is its own affair. “This trade deal is a blow to our sovereignty, as the US is dictating our policies”, wrote the CPI(M) six days after Trump’s message. It called the whole thing “a shameful surrender by the BJP-led government”, and it asked for all the details to be laid before Parliament.",
+    "s": [
+     "l-cpim-ustrade26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2026"
+     },
+     {
+      "n": "Piyush Goyal, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "Nobody gave in, said the Right. {narendra-modi|Narendra Modi} never confirmed what Trump had written about the oil. In December he said that the agreement “truly marks a new chapter in the history of India-US relations”. The minister Piyush Goyal praised his “pragmatic” way: friends respect “each other’s sensitivities”, and then it comes to an understanding.",
+    "s": [
+     "n-aj-2026-02-03",
+     "n-dh-2026-12-15",
+     "r-org-goyal26"
+    ]
+   }
+  },
+  {
+   "q": "What becomes of the farmers?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     },
+     {
+      "n": "All India Kisan Sabha",
+      "w": "2026"
+     }
+    ],
+    "t": "They pay for it, said the Left. It “will severely damage the livelihoods of lakhs of apple growers, cotton and soy farmers across the country”, wrote the CPI(M). In December its peasants’ union added: “Actually, the USA is exporting its crisis to India.” American apples would push into the market for less than those from Himachal fetch today.",
+    "s": [
+     "l-cpim-ustrade26",
+     "l-pd-aiks26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Piyush Goyal, BJP",
+      "w": "2026"
+     },
+     {
+      "n": "Shivraj Singh Chouhan, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "They are protected, said the Right. “Farmers’ Interests Are Non-Negotiable”, wrote Piyush Goyal. American apples may come in only up to a fixed amount. Food from genetically altered plants is shut out. For that “our farm products will enjoy ZERO-DUTY ACCESS to the US market”. The minister for farming, Shivraj Singh Chouhan, said the interests of the farmers “have been fully safeguarded”.",
+    "s": [
+     "r-org-usdeal26"
+    ]
+   }
+  },
+  {
+   "q": "Who won?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     },
+     {
+      "n": "All India Kisan Sabha",
+      "w": "2026"
+     }
+    ],
+    "t": "America, said the Left. It keeps a duty that was not there before, and India opens its doors. Even the clothes will go in free “only if US raw material is used”, and then “the Indian cotton farmers will again be major losers”. No government may sign what is “harmful to the interests of Indian workers”.",
+    "s": [
+     "l-pd-aiks26",
+     "l-cpim-ustrade26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Piyush Goyal, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "Both, said the Right, for they do not get in each other’s way: “We are not competitors; we complement each other.” The large market of America is open to India’s factories again, and at a much lower duty than in the autumn of 2025. Goyal called it a “win-win”, and back in February he had said: “This is truly a deal every Indian can be proud of.”",
+    "s": [
+     "r-org-goyal26",
+     "n-aj-2026-02-03"
+    ]
+   }
+  },
+  {
+   "q": "Does the country know what was agreed?",
+   "left": {
+    "by": [
+     {
+      "n": "All India Kisan Sabha",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Left. “There are many areas which lack transparency.” The peasants’ union wants the whole draft to be published, Parliament to debate it and the states to be asked, for farming is their affair. Until then nothing may be signed. The minister, it said, “is clearly misleading apple farmers”.",
+    "s": [
+     "l-pd-aiks26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Piyush Goyal, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "It knows what counts, said the Right. The government has published what is protected and what is opened, and how slowly: “On other items, there has been a calibrated and phased opening”, with fixed amounts and years of transition. What farmers live by “have been safeguarded”, said Goyal as early as February.",
+    "s": [
+     "r-org-goyal26",
+     "r-org-usdeal26",
+     "k-bu-trade26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "All India Kisan Sabha",
+    "role": "Peasants’ union close to the CPI(M)",
+    "when": "15 December 2026",
+    "text": "The Parliament should discuss the text and States also have to be consulted.",
+    "s": [
+     "l-pd-aiks26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Piyush Goyal",
+    "role": "Minister of commerce, BJP",
+    "when": "8 February 2026",
+    "text": "Products that are critical for our farmers have been safeguarded.",
+    "s": [
+     "r-org-goyal26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Would it have been better to live with fifty per cent?",
+    "a": "The Left does not say how long the shirt makers of Tiruppur could have held out. It wanted other markets and no gift in return.",
+    "s": [
+     "l-cpim-ustrade26",
+     "n-aj-2025-08-29"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Did India stop buying Russian oil?",
+    "a": "Trump says that it promised to. The Indian government did not confirm it in public, and it has never named a day.",
+    "s": [
+     "n-aj-2026-02-03",
+     "k-bu-trade26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jayati Ghosh, economist, February 2026",
+   "t": "“It’s no deal, but just a declaration by both leaders when nothing has been signed.”",
+   "s": [
+    "n-aj-2026-02-03"
+   ]
+  },
+  {
+   "who": "K. Anand Kumar, seller of shrimps, August 2025",
+   "t": "“It is like being in a nightmare”.",
+   "s": [
+    "n-aj-2025-08-29"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What exactly was agreed in December 2026?",
+   "t": "The common statement speaks of a “substantial conclusion” and names no duty. The Indian government speaks of 17 per cent, and its ministry of commerce writes that the agreement was signed on 15 December. The list of duties has not been published.",
+   "s": [
+    "k-bu-trade26",
+    "n-dh-2026-12-15"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi"
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "id": "delimitation-2026",
+ "chapter": 13,
+ "n": 16,
+ "when": "16 April to 12 December 2026",
+ "start": "2026-04-16",
+ "place": "New Delhi and Chennai",
+ "touches": [
+  "delhi",
+  "tamil-nadu",
+  "kerala",
+  "uttar-pradesh",
+  "bihar",
+  "odisha"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Chennai",
+   "lon": 80.27,
+   "lat": 13.08
+  }
+ ],
+ "title": "Eight hundred and fifty chairs",
+ "oneLine": "The house of the people is to grow by half, and a third of it is to belong to women. In April it fails. In December it passes, and the opposition breaks over it.",
+ "story": [
+  {
+   "h": "Frozen since 1976",
+   "d": "1976 to 2023",
+   "p": [
+    {
+     "t": "How many members a state sends to Delhi depends on how many people it has. In 1976 the numbers were frozen, so that states with smaller families would not be punished. So Tamil Nadu still has the weight that it had in 1971, though the north has grown much faster since. In 2023 Parliament set aside a third of all seats for women, but only after a new census and new borders.",
+     "s": [
+      "k-pib-delim26",
+      "r-org-patnaik26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A defeat",
+   "d": "16 to 18 April 2026",
+   "p": [
+    {
+     "t": "In April 2026 {narendra-modi|Narendra Modi} wants to do it at once: more seats, new borders, the women in 2029. In the south people fear that the north will swallow the new seats. {m-k-stalin|M. K. Stalin} of Tamil Nadu burns the bill. On 17 April 298 members vote for it and 230 against. It is a majority, but not two thirds. {rahul-gandhi|Rahul Gandhi} calls out that the opposition has stopped it. {amit-shah|Amit Shah} threatens it with the anger of the women.",
+     "s": [
+      "n-tri-2026-04-17",
+      "n-dh-2026-11-28",
+      "r-pib-delimapr"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Half as much again",
+   "d": "30 November to 3 December 2026",
+   "p": [
+    {
+     "t": "In November the government comes back with another plan. Every state gets half as many seats again, whatever its size, and so each keeps its weight until 2051. Stalin has lost his state in the meantime, and his alliance with the Congress is broken. Now he says yes, and so does the party of {sharad-pawar|Sharad Pawar}. On 1 December the lower house passes the change with 363 to 166, two days later the upper house with 177 to 65.",
+     "s": [
+      "k-pib-delim26",
+      "n-dh-2026-11-28",
+      "n-out-2026-12-01",
+      "n-out-2026-12-02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fourteen states",
+   "d": "7 to 12 December 2026",
+   "p": [
+    {
+     "t": "Half of the states have to agree, and by 10 December fourteen have done so. On 12 December President Droupadi Murmu signs. The lower house can now have up to 850 members instead of 543. A third of the seats are for women, for fifteen years at first. A commission under a judge will draw the borders, and no court can change them. They count from the first election after its work is done.",
+     "s": [
+      "k-pib-delim26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2026-04-17"
+   ],
+   "from": "New Delhi",
+   "h": "‘INDIA has stopped it’, says Rahul Gandhi after women’s reservation bill defeated in Lok Sabha",
+   "t": [
+    "They (BJP) used an unconstitutional trick in the name of women to break the Constitution.",
+    "This is a win for our democracy, our federalism, and the Constitution."
+   ],
+   "note": {
+    "t": "The first speaker is Rahul Gandhi, the second Jairam Ramesh of the Congress.",
+    "s": [
+     "n-tri-2026-04-17"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2026-11-28"
+   ],
+   "h": "From ‘burning’ delimitation bill to backing its revised version, M K Stalin’s shift marks I.N.D.I.A bloc’s slide",
+   "t": [
+    "The Congress and the DMK are no longer allies.",
+    "From ‘burning’ delimitation bill to backing its revised version"
+   ]
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-out-2026-12-02"
+   ],
+   "h": "What Went Wrong For INDIA Bloc? Cross-Voting And Dissent In Delimitation Showdown",
+   "t": [
+    "The government’s tally rose from 298 votes in April to 363 on December 1."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "17 April 2026",
+    "t": "The first plan fails, 298 to 230.",
+    "s": [
+     "n-tri-2026-04-17"
+    ]
+   },
+   {
+    "d": "1 December 2026",
+    "t": "The second plan passes the lower house, 363 to 166.",
+    "s": [
+     "k-pib-delim26"
+    ]
+   },
+   {
+    "d": "3 December 2026",
+    "t": "The upper house agrees.",
+    "s": [
+     "k-pib-delim26"
+    ]
+   },
+   {
+    "d": "12 December 2026",
+    "t": "The President signs.",
+    "s": [
+     "k-pib-delim26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats in the lower house",
+    "v": "543 now, up to 850",
+    "note": "815 for the states, 35 for the territories",
+    "s": [
+     "k-pib-delim26"
+    ]
+   },
+   {
+    "k": "Share of the women",
+    "v": "One third",
+    "note": "For fifteen years at first",
+    "s": [
+     "k-pib-delim26"
+    ]
+   },
+   {
+    "k": "People for each member",
+    "v": "About 25.8 lakh",
+    "note": "With 850 seats about 16.5 lakh",
+    "s": [
+     "k-pib-delim26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "After the votes they take the seats",
+  "right": "The women get what was promised"
+ },
+ "speakers": {
+  "left": "The CPI(M), and its member of Parliament Su. Venkatesan, December 2026.",
+  "right": "Amit Shah of the BJP in April and December 2026, and Amar Patnaik in Organiser."
+ },
+ "agree": [
+  {
+   "t": "No state should lose weight in Parliament because it has smaller families.",
+   "s": [
+    "l-pd-suve26",
+    "r-pib-delimdec"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is the south treated fairly?",
+   "left": {
+    "by": [
+     {
+      "n": "Su. Venkatesan, CPI(M)",
+      "w": "2026"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Left. The shares stay the same, but the gap in numbers grows: “This does not create equality; it increases inequality”, said Su. Venkatesan of Madurai in the house. “This Bill is against the principle of federalism.” With the new numbers “you can pass it in this House even if not one MP from South India supports it”. Then “India as we know it, will be destroyed”.",
+    "s": [
+     "l-pd-suve26",
+     "l-cpim-delim26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, said the Right. “There will be no reduction in the number of seats for the southern states and the smaller states”, promised {amit-shah|Amit Shah}. The five states of the south have 23.76 per cent of the seats today and would have slightly more afterwards. They “have as much right over this House as the northern states”. That stays so until 2051.",
+    "s": [
+     "r-pib-delimdec",
+     "r-pib-delimapr"
+    ]
+   }
+  },
+  {
+   "q": "Is it really about women?",
+   "left": {
+    "by": [
+     {
+      "n": "Su. Venkatesan, CPI(M)",
+      "w": "2026"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "They are the wrapping, said the Left. “Calling this women’s reservation does not hide your intent against women”, Su. Venkatesan told the government. “Your aim is not to strengthen democracy.” “Your aim is to lay a short cut to dictatorship.” And the time to debate it had been cut by more than half.",
+    "s": [
+     "l-pd-suve26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     },
+     {
+      "n": "Amar Patnaik, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, said the Right. For thirty years the plan had been refused again and again. The opposition “is solely and exclusively directed against women’s reservation, and nothing else”, said {amit-shah|Amit Shah}. In a larger house nobody has to give up his chair for a woman. The parties can put up “approximately 273 women candidates”, wrote Amar Patnaik.",
+    "s": [
+     "r-pib-delimdec",
+     "r-org-patnaik26"
+    ]
+   }
+  },
+  {
+   "q": "Who will draw the borders?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "Those who govern, said the Left. “A Delimitation Commission which merely works at the behest of the Executive cannot be accepted.” The head of the Election Commission, whom it does not trust, may sit on it. First votes had been stolen with the new lists, now the seats: “Vote Chori” is followed by “Seat Chori”. And nobody can go to court about it.",
+    "s": [
+     "l-cpim-delim26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     },
+     {
+      "n": "Amar Patnaik, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "A judge, said the Right, as always before. {amit-shah|Amit Shah} asked: “Who made the appointments in 1962 and 1972? It was the then Prime Minister.” The commission “functions as an independent statutory body”, as Patnaik put it, and it is to hear the public. The member for each state sits at the table, though without a vote.",
+    "s": [
+     "r-pib-delimdec",
+     "r-org-patnaik26",
+     "k-pib-delim26"
+    ]
+   }
+  },
+  {
+   "q": "Does the country need so many members?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "Not like this, said the Left. A house of 850 in which “opposition members, including the LoP were not allowed to speak” is no gain for anyone. “Parliamentary committees are made redundant.” The more members there are, the less each of them counts, and “the Executive will be strengthened at the cost of the Legislature”.",
+    "s": [
+     "l-cpim-delim26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, said the Right. “In 1971, the population was approximately 40 crore, whereas today it stands at 140 crore.” One member now stands for more than two and a half million people and cannot know them. More seats mean more for Dalits and Adivasis as well: whoever opposes it is “opposing the increase in seats” for them.",
+    "s": [
+     "r-pib-delimdec",
+     "r-pib-delimapr",
+     "k-pib-delim26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Su. Venkatesan",
+    "role": "Member of Parliament, CPI(M)",
+    "when": "December 2026",
+    "text": "Your aim is not to strengthen democracy.",
+    "s": [
+     "l-pd-suve26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "3 December 2026",
+    "text": "We are increasing the seats by 50 per cent",
+    "s": [
+     "r-pib-delimdec"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "If every state keeps its share, who loses?",
+    "a": "On paper nobody. The Left points to the difference in numbers and to the borders inside the states, where a line can decide who wins.",
+    "s": [
+     "l-pd-suve26",
+     "l-cpim-delim26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why was it said in 2023 that a new census had to come first?",
+    "a": "That was the law of 2023. The new one drops the condition. The government says that otherwise the women would have waited too long.",
+    "s": [
+     "k-pib-delim26",
+     "r-pib-delimdec"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The DMK of Tamil Nadu, December 2026",
+   "t": "It voted yes after it was sure that the share of its state would not shrink. In April it had burnt the first bill.",
+   "s": [
+    "n-out-2026-12-01",
+    "n-dh-2026-11-28"
+   ]
+  },
+  {
+   "who": "Vidya Krishnan, writer, in Al Jazeera, 2 December 2026",
+   "t": "“Perhaps this is how the end of Indian democracy looks.”",
+   "s": [
+    "k-aj-krishnan26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "When will it apply?",
+   "t": "The commission has to be named and to draw several hundred new constituencies. Whether that can be done before the election of 2029 is open.",
+   "s": [
+    "k-pib-delim26"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah",
+  "rahul-gandhi",
+  "m-k-stalin",
+  "sharad-pawar",
+  "narendra-modi"
+ ]
+}

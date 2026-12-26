@@ -1,0 +1,354 @@
+{
+ "id": "kashmir-2024",
+ "chapter": 13,
+ "n": 2,
+ "state": "jammu-and-kashmir",
+ "when": "18 September 2024 to December 2026",
+ "start": "2024-09-18",
+ "place": "Srinagar and Jammu",
+ "touches": [
+  "jammu-and-kashmir",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Srinagar",
+   "lon": 74.8,
+   "lat": 34.08
+  },
+  {
+   "n": "Jammu",
+   "lon": 74.86,
+   "lat": 32.73
+  }
+ ],
+ "title": "A house without a key",
+ "oneLine": "For the first time in ten years Kashmir elects an assembly. The winner takes office and finds that the keys are with a man from Delhi.",
+ "story": [
+  {
+   "h": "Ten years",
+   "d": "2014 to 2024",
+   "p": [
+    {
+     "t": "The last assembly was elected in 2014. In 2019 Delhi took away the special rights of Jammu and Kashmir and made the state a territory that it governs itself. Its new borders for the voting districts gave Jammu 43 seats and the Kashmir valley 47. In December 2023 the Supreme Court let all this stand, but ordered an election by the end of September 2024, and that the state be given back as soon as possible.",
+     "s": [
+      "w-jammuandk24",
+      "k-tp-omar26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three days of voting",
+   "d": "18 September to 8 October 2024",
+   "p": [
+    {
+     "t": "People vote on three days, and more than sixty in a hundred come. On 8 October 2024 the votes are counted. The National Conference of {omar-abdullah|Omar Abdullah} wins 42 of 90 seats, its partners seven more: six for the Congress, one for the CPI(M). The BJP wins 29, all of them in Jammu, more than ever before. The party of {mehbooba-mufti|Mehbooba Mufti}, which once governed, is left with three.",
+     "s": [
+      "w-jammuandk24",
+      "n-aj-2024-10-08",
+      "r-org-shahjk24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The oath",
+   "d": "16 October 2024",
+   "p": [
+    {
+     "t": "On 16 October Omar Abdullah becomes chief minister. The Congress supports him, but takes no seat in his cabinet. His father {farooq-abdullah|Farooq Abdullah} hopes for a land where the police do not rule. But police and officials do not answer to the new government. The lieutenant governor, sent from Delhi, has the last word.",
+     "s": [
+      "w-jammuandk24",
+      "n-aj-2024-10-08",
+      "l-pd-twoel24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“As soon as possible”",
+   "d": "September to December 2026",
+   "p": [
+    {
+     "t": "Two years later Jammu and Kashmir is still a territory. On 28 September 2026 the assembly asks for its state back; the BJP walks out. “Which dictionary says as soon as possible means two years?”, asks Omar Abdullah. In December he says that he no longer talks about it, because nobody explains to him when the right time will be.",
+     "s": [
+      "k-tp-omar26",
+      "k-kv-omar26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2024-10-08"
+   ],
+   "h": "Party opposed to India’s stripping of Kashmir’s autonomy wins election",
+   "t": [
+    "People have supported us more than our expectations. Now our efforts will be to prove that we are worth these votes"
+   ],
+   "note": {
+    "t": "The speaker is Omar Abdullah.",
+    "s": [
+     "n-aj-2024-10-08"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "18 September 2024",
+    "t": "The first of three days of voting.",
+    "s": [
+     "w-jammuandk24"
+    ]
+   },
+   {
+    "d": "8 October 2024",
+    "t": "The National Conference wins.",
+    "s": [
+     "n-aj-2024-10-08"
+    ]
+   },
+   {
+    "d": "16 October 2024",
+    "t": "Omar Abdullah is sworn in.",
+    "s": [
+     "w-jammuandk24"
+    ]
+   },
+   {
+    "d": "28 September 2026",
+    "t": "The assembly asks for the state back.",
+    "s": [
+     "k-tp-omar26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "National Conference",
+    "v": "42 of 90 seats",
+    "note": "With partners 49",
+    "s": [
+     "w-jammuandk24"
+    ]
+   },
+   {
+    "k": "BJP",
+    "v": "29 seats",
+    "note": "All in Jammu, with the most votes of all parties",
+    "s": [
+     "w-jammuandk24",
+     "n-aj-2024-10-08"
+    ]
+   },
+   {
+    "k": "Jammu and the valley",
+    "v": "43 and 47 seats",
+    "note": "Borders of 2022",
+    "s": [
+     "w-jammuandk24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A verdict against Delhi",
+  "right": "The ballot has won"
+ },
+ "speakers": {
+  "left": "People’s Democracy, paper of the CPI(M), and Samar in it, October and November 2024.",
+  "right": "Amit Shah of the BJP, and Manoj Kumar Singh in Organiser, October 2024."
+ },
+ "agree": [
+  {
+   "t": "The valley and Jammu voted in opposite ways.",
+   "s": [
+    "l-pd-twoel24",
+    "r-org-jktest24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the voters say?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "No to Delhi, said the Left. The result was “a strong verdict” against what the government of Modi had done in 2019. “The fact that the BJP could poll only 2.2 per cent of the votes cast in the Valley” showed it. The people had also “foiled the BJP’s campaign to field proxies” who were to split the vote.",
+    "s": [
+     "l-pd-twoel24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2024"
+     },
+     {
+      "n": "Manoj Kumar Singh, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "They trust the BJP more than ever, said the Right. “The people of Jammu & Kashmir have blessed the BJP with the highest percentage of votes in this assembly election”, said {amit-shah|Amit Shah}. In Jammu it won 29 of 43 seats. It had more votes than the National Conference, though fewer seats.",
+    "s": [
+     "r-org-shahjk24",
+     "r-org-jktest24"
+    ]
+   }
+  },
+  {
+   "q": "Were the new borders fair?",
+   "left": {
+    "by": [
+     {
+      "n": "M. Y. Tarigami, CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Left. “In most democracies, seats follow people”, wrote M. Y. Tarigami, the only member of the CPI(M) in the house. “In Jammu and Kashmir, land was counted and counted selectively.” Jammu got six new seats, the valley one. “Nobody elected by the people of Jammu and Kashmir had a vote on their own map.”",
+    "s": [
+     "l-pd-tarigami26",
+     "k-kv-omar26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     },
+     {
+      "p": "amit-shah",
+      "w": "2024"
+     }
+    ],
+    "t": "The vote itself was the answer, said the Right. “This election was the first to be held after the complete implementation of India’s constitution”, said {narendra-modi|Narendra Modi}. It was “a victory for the Constitution and our democracy”. He had been warned that Kashmir would burn without its special rights: “However, it didn’t burn, it blossomed.”",
+    "s": [
+     "r-swa-modi24"
+    ]
+   }
+  },
+  {
+   "q": "When does the state come back?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "It is overdue, said the Left. Until then the new government “will have to work under severe constraints”, because the lieutenant governor has “overriding powers”. It will be like in Delhi, where the two fought for years. “Only the restoration of a full-fledged state” opens the way. The vote was only a first step to it.",
+    "s": [
+     "l-pd-twoel24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2024"
+     },
+     {
+      "n": "BJP members of the assembly",
+      "w": "2026"
+     }
+    ],
+    "t": "It will come, said the Right, and we will bring it. “Jammu and Kashmir will again become a state, and the BJP will fulfill this promise”, said {narendra-modi|Narendra Modi} in Srinagar before the vote. Two years later his party still said that it wanted the state. It walked out because the resolution spoke of the time before August 2019.",
+    "s": [
+     "r-org-modijk24",
+     "n-out-2026-09-28"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "M. Y. Tarigami",
+    "role": "Member of the assembly for Kulgam, CPI(M)",
+    "when": "December 2026",
+    "text": "In most democracies, seats follow people.",
+    "s": [
+     "l-pd-tarigami26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime minister, BJP",
+    "when": "Srinagar, 19 September 2024",
+    "text": "Now, the youth no longer hold stones in their hands; they have laptops and books.",
+    "s": [
+     "r-org-modijk24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left says that hardliners were helped to stand. Is it wrong when they turn to the ballot?",
+    "a": "Its writer sees no change of heart: the Jamaat had always spoken against voting and only came because it was useful against the CPI(M).",
+    "s": [
+     "l-pd-kulgam24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The promise was made in 2024. Why is it not kept?",
+    "a": "The government names no date. The chief minister asks which dictionary counts two years as soon as possible.",
+    "s": [
+     "k-tp-omar26",
+     "k-kv-omar26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Iqbal Ahmad Bhat, social activist, October 2024",
+   "t": "“The people have given their judgement against what New Delhi did.”",
+   "s": [
+    "n-aj-2024-10-08"
+   ]
+  },
+  {
+   "who": "The Supreme Court, December 2023",
+   "t": "The end of the special rights stands, but the state is to be given back “at the earliest”.",
+   "s": [
+    "k-tp-omar26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who has the last word in Jammu and Kashmir?",
+   "t": "The elected government says that it has no power over important offices and that its files lie with Delhi. As of December 2026 no date for the return of the state is known.",
+   "s": [
+    "k-tp-omar26",
+    "k-kv-omar26"
+   ]
+  }
+ ],
+ "people": [
+  "omar-abdullah",
+  "farooq-abdullah",
+  "mehbooba-mufti",
+  "amit-shah",
+  "narendra-modi"
+ ]
+}

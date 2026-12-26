@@ -1,0 +1,362 @@
+{
+ "id": "one-election-2024",
+ "chapter": 13,
+ "n": 2,
+ "when": "18 September 2024 to December 2026",
+ "start": "2024-09-18",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "One day for all the votes",
+ "oneLine": "Somewhere in India there is always an election. The government wants all of them on one day, and needs two thirds of Parliament for it.",
+ "story": [
+  {
+   "h": "As it used to be",
+   "d": "1951 to 1969",
+   "p": [
+    {
+     "t": "In the first years people voted for Delhi and for their own state at the same time. That was so in 1952, 1957, 1962 and 1967. Then governments in the states fell early, and in 1968 and 1969 the calendar came apart. Since then hardly a year passes without a vote. Before each one the state may not announce any new gifts or works, and soldiers and teachers are needed for the booths.",
+     "s": [
+      "w-onoe",
+      "k-pib-onoe24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eighteen thousand pages",
+   "d": "2023 to September 2024",
+   "p": [
+    {
+     "t": "{narendra-modi|Narendra Modi} has long wanted the old way back. In September 2023 his government asks a former President, Ram Nath Kovind, to work out how it could be done. In March 2024 Kovind hands over a report of 18,000 pages. First the country should vote for Delhi and the states together, and within a hundred days after that for towns and villages. On 18 September 2024 the cabinet agrees.",
+     "s": [
+      "w-onoe",
+      "k-pib-onoe24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not two thirds",
+   "d": "17 to 20 December 2024",
+   "p": [
+    {
+     "t": "On 17 December the law minister, Arjun Ram Meghwal, brings the bill to the lower house. Even whether he may do so is put to the vote: 269 are for it, 198 against. To change the Constitution he would need two thirds. {amit-shah|Amit Shah} says that the Prime Minister himself wants the bill to be examined at length. So it goes to a committee of 39 members, led by P. P. Chaudhary of the BJP.",
+     "s": [
+      "w-onoe",
+      "r-org-onoe17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And it is examined",
+   "d": "2025 and 2026",
+   "p": [
+    {
+     "t": "The committee sits 25 times and hears former chief justices of India, among others. In August 2026 one reads that the BJP and its partners are thinking of a shorter way: the states that they govern could dissolve their assemblies early and vote together with the whole country in 2029. At Christmas 2026 the committee once more asks for time. There is no law yet.",
+     "s": [
+      "w-onoe",
+      "n-dh-2026-12-25"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-dh-2024-12-20"
+   ],
+   "h": "Will oppose simultaneous elections ‘tooth and nail’: Congress",
+   "t": [
+    "we will oppose ‘one nation, one election’ tooth and nail -- lock stock and barrel."
+   ],
+   "note": {
+    "t": "Jairam Ramesh of the Congress said it when the bill went to the committee. He also asked how the government would find two thirds, when it had not even brought 272 members together.",
+    "s": [
+     "n-dh-2024-12-20"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-dh-2026-12-25"
+   ],
+   "h": "One Nation One Election, higher education Bills may miss Budget session as JPCs seek extension",
+   "t": [
+    "The ruling NDA argues that simultaneous polls would help in saving money"
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "14 March 2024",
+    "t": "Ram Nath Kovind hands over his report.",
+    "s": [
+     "w-onoe"
+    ]
+   },
+   {
+    "d": "18 September 2024",
+    "t": "The cabinet agrees.",
+    "s": [
+     "w-onoe"
+    ]
+   },
+   {
+    "d": "17 December 2024",
+    "t": "The bill is brought in with 269 votes to 198.",
+    "s": [
+     "w-onoe"
+    ]
+   },
+   {
+    "d": "December 2026",
+    "t": "The committee asks for more time.",
+    "s": [
+     "n-dh-2026-12-25"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "For and against bringing it in",
+    "v": "269 to 198",
+    "note": "Two thirds of all would be 362",
+    "s": [
+     "w-onoe"
+    ]
+   },
+   {
+    "k": "Pages of the report",
+    "v": "18,000",
+    "note": "March 2024",
+    "s": [
+     "w-onoe"
+    ]
+   },
+   {
+    "k": "Letters from the public",
+    "v": "More than 21,500",
+    "note": "About 80 per cent were for it, says the government",
+    "s": [
+     "k-pib-onoe24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "One will for a land of many",
+  "right": "Less campaigning, more work"
+ },
+ "speakers": {
+  "left": "People’s Democracy, paper of the CPI(M), and five parties of the Left together, December 2024.",
+  "right": "Ashwani Kumar Chrungoo in Organiser, the paper of the government, and Amit Shah, December 2024."
+ },
+ "agree": [
+  {
+   "t": "Until 1967 the country voted for Delhi and for most states at the same time.",
+   "s": [
+    "l-pd-onoe24",
+    "k-pib-onoe24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What would be won by it?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "Not even money, said the Left. If a government falls after three years, the new one would be elected only for the two that are left. A member “elected in a mid-term election will not have a five-year term”. There could be more elections than before. “Such an absurd situation will only multiply the expenditure on polls many-fold.”",
+    "s": [
+     "l-pd-onoe24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Government of India",
+      "w": "2024"
+     }
+    ],
+    "t": "Time and money, said the Right. Again and again the rules for elections stop the work of the offices. It “disrupts routine administrative activities”, says the paper of the government. One single vote “could significantly cut down the financial costs” and set soldiers and officials free. Parties would think about governing again and not only about the next campaign.",
+    "s": [
+     "k-pib-onoe24"
+    ]
+   }
+  },
+  {
+   "q": "What would become of the states?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "They would lose, said the Left. The people of a state elect their assembly for five years, and now Delhi’s calendar would cut it short. “This is the first assault on the right of a state legislature to have a full five-year term.” India is made of many languages and peoples, and the plan is “deeply hostile to federalism, diversity and pluralism”.",
+    "s": [
+     "l-pd-onoe24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashwani Kumar Chrungoo, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "Nothing would be taken from them, said the Right. Whether votes are held together or apart has “no special meaning for any kind of a party, whether national or regional”, wrote Ashwani Kumar Chrungoo. In the years when all voted on one day the parties of the states grew all the same. The voters can tell the two apart: “Their maturity in this regard can’t be questioned.”",
+    "s": [
+     "r-org-onoe29"
+    ]
+   }
+  },
+  {
+   "q": "Why does the government want it?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     },
+     {
+      "n": "Five parties of the Left",
+      "w": "2024"
+     }
+    ],
+    "t": "To have everything in one hand, said the Left. The bills are “part of the push for a hyper-centralised State”. The central government could manage the calendar of the states as it suits it. Five parties of the Left called it together “a recipe for centralisation and truncating the will of the people”.",
+    "s": [
+     "l-pd-onoe24",
+     "l-pd-shah24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashwani Kumar Chrungoo, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "Because it is reasonable, said the Right. Who is against it is ruled by “a lurking fear”, wrote Chrungoo, one that is “unexplainable”. The parties of Mamata Banerjee, Hemant Soren and Arvind Kejriwal have grown in spite of a strong leader in Delhi; that shows how well voters choose. The arguments against it are “too little and brittle”.",
+    "s": [
+     "r-org-onoe29"
+    ]
+   }
+  },
+  {
+   "q": "Is it being pushed through?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2024"
+     }
+    ],
+    "t": "It was brought in without the votes for it, said the Left. For a change of the Constitution two thirds are needed. “Without such a majority, these bills have been introduced”, noted the paper. And it saw a trap for the states: a rule by which a vote can be put off is “a dangerous provision which can be used to subvert the basic right of a state”.",
+    "s": [
+     "l-pd-onoe24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2024"
+     }
+    ],
+    "t": "On the contrary, said the Right. {amit-shah|Amit Shah} told the house what had been said in the cabinet: “PM Modi had said that it should be sent to the JPC for detailed discussion.” Members of many parties sit in this committee, and it has been given more time. Two years later it is still at work. Nobody can speak of haste.",
+    "s": [
+     "r-org-onoe17",
+     "n-dh-2026-12-25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Weekly paper of the CPI(M)",
+    "when": "December 2024",
+    "text": "It is deeply hostile to federalism, diversity and pluralism.",
+    "s": [
+     "l-pd-onoe24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ashwani Kumar Chrungoo",
+    "role": "Writer, in Organiser",
+    "when": "29 December 2024",
+    "text": "The voters in the country have a better sense of choice and they have proved it time and again in the past.",
+    "s": [
+     "r-org-onoe29"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did it harm the states before 1967?",
+    "a": "Not visibly. But then the terms ran together by themselves, and no assembly was cut short for the sake of a calendar.",
+    "s": [
+     "l-pd-onoe24",
+     "w-onoe"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If it is so useful, why has nothing come of it after two years?",
+    "a": "Two thirds of both houses are needed, and the government does not have them. It has to win over others, and that takes time.",
+    "s": [
+     "w-onoe",
+     "n-dh-2026-12-25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Jairam Ramesh, Congress, December 2024",
+   "t": "The plan “goes against the basic structure of the Constitution”. Priyanka Gandhi Vadra sits on the committee for her party.",
+   "s": [
+    "n-dh-2024-12-20"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Would it be cheaper?",
+   "t": "The government says so. Its opponents reckon with extra elections whenever a government falls early. Nobody can know, because the new way has never been tried.",
+   "s": [
+    "k-pib-onoe24",
+    "l-pd-onoe24"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "amit-shah"
+ ]
+}

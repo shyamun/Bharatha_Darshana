@@ -4,7 +4,7 @@
 
 **Read it here: <https://shyamun.github.io/Bharatha_Darshana/>**
 
-> **Draft.** Chapters 1 to 12 (1942–2024) are written and checked against the sources listed on each page. The site was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
+> **Draft.** Chapters 1 to 13 (1942–2026) are written and checked against the sources listed on each page. The site was written with the help of an AI assistant, and no historian has reviewed it yet. If you find a mistake, please use **Report a problem** on the page.
 
 ![The home page on a laptop: the story of each chapter with its numbers and the headlines of those years](docs/pictures/laptop.webp)
 
@@ -28,12 +28,13 @@
 - **Chapter 10, The UPA decade (2004–2014)**: seventeen events at the Centre and fourteen stories from the states.
 - **Chapter 11, Modi’s first term (2014–2019)**: sixteen events at the Centre and sixteen stories from the states.
 - **Chapter 12, Modi’s second term (2019–2024)**: sixteen events at the Centre and sixteen stories from the states.
-- **555 newspaper reports of the time**, word for word and with a link to each report. They come from 540 issues, among them The Bombay Chronicle, The Economic Weekly, The Modern Review, TIME, The Press of New Zealand, The Christian Science Monitor and The Tribune.
+- **Chapter 13, Modi’s third term (2024–2026)**: sixteen events at the Centre and sixteen stories from the states.
+- **615 newspaper reports of the time**, word for word and with a link to each report. They come from 600 issues, among them The Bombay Chronicle, The Economic Weekly, The Modern Review, TIME, The Press of New Zealand, The Christian Science Monitor and The Tribune.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **303 people**, each with one life story and then how each side sees that person.
-- **5,350 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
-- The last chapter is listed on the home page and is not written yet. See [PENDING_WORK.md](PENDING_WORK.md).
+- **308 people**, each with one life story and then how each side sees that person.
+- **5,750 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- All thirteen chapters are written. What is still open stands in [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
 

@@ -1,0 +1,388 @@
+{
+ "id": "sir-2025",
+ "chapter": 13,
+ "n": 7,
+ "when": "24 June 2025 to December 2026",
+ "start": "2025-06-24",
+ "place": "New Delhi and Patna",
+ "touches": [
+  "delhi",
+  "bihar",
+  "west-bengal",
+  "uttar-pradesh",
+  "tamil-nadu",
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.59
+  }
+ ],
+ "title": "The list of those who may vote",
+ "oneLine": "The Election Commission goes through every name in the country. Thirteen crore are struck off. Were they dead and gone, or were they robbed of their vote?",
+ "story": [
+  {
+   "h": "A month for Bihar",
+   "d": "June to September 2025",
+   "p": [
+    {
+     "t": "A few months before the election in Bihar the Election Commission wants a new list of voters. The last one made from the ground up is from 2003. Whoever is not on that one has to show papers, and there is only a month for it. Many who work far away know nothing about it. In September about 47 lakh fewer names are on the list. In August {rahul-gandhi|Rahul Gandhi} says that votes have been stolen elsewhere too, and shows lists.",
+     "s": [
+      "w-sir",
+      "k-sco-sir26",
+      "l-cpim-sir25",
+      "w-2025ind"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The whole country",
+   "d": "October 2025 to May 2026",
+   "p": [
+    {
+     "t": "In autumn nine states and three territories follow, with some 51 crore voters. In Uttar Pradesh alone two crore names go. Most belong to the dead, to people who have moved, or stand there twice, says the Commission. In West Bengal the lists are the great quarrel before the election. In Parliament {amit-shah|Amit Shah} says that no foreigner shall vote in India. The opposition says that the poor are struck off, and Muslims most of all.",
+     "s": [
+      "w-sir",
+      "n-out-2026-10-07",
+      "r-pib-sir25",
+      "l-cpim-sir26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judgment",
+   "d": "27 May 2026",
+   "p": [
+    {
+     "t": "After 29 days of hearings two judges, Chief Justice Surya Kant and Joymalya Bagchi, decide: the Commission may do it. It serves free and fair elections. It may look at whether somebody is a citizen, but only for the list; whether he really is one, others decide. By then the third round has begun, with sixteen more states.",
+     "s": [
+      "k-sco-sir26",
+      "w-sir",
+      "k-tnm-sir26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Arrested three times",
+   "d": "October to December 2026",
+   "p": [
+    {
+     "t": "In October 2026 the count is 13.39 crore names. The opposition marches in Delhi and wants the head of the Commission, Gyanesh Kumar, to resign. Rahul Gandhi is taken away by the police three times in two days and let go again. The Commission and the government reject the charges: whoever is entitled can have himself entered. Now 48 questions of the opposition to the Commission lie before the Supreme Court.",
+     "s": [
+      "n-out-2026-10-07",
+      "n-aj-2026-10-07",
+      "n-dh-2026-11-17"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2026-10-07"
+   ],
+   "h": "Indian opposition leader Rahul Gandhi detained over election chief protest",
+   "t": [
+    "Gyanesh Kumar is not the legitimate commissioner",
+    "The people who have done this [vote theft] are traitors … Gyanesh Kumar will have to resign"
+   ],
+   "note": {
+    "t": "Both sentences are Rahul Gandhi’s. The Commission rejects the charges.",
+    "s": [
+     "n-aj-2026-10-07"
+    ]
+   },
+   "front": 1
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-out-2026-10-07"
+   ],
+   "h": "‘13.39 Crore Voters Deleted Through SIR’: EC Says Those Eligible Can Get Name Added",
+   "t": [
+    "the number belongs to voters who were categorised under the ASDD - Absent, Shifted Permanently, Dead and Duplicate."
+   ],
+   "note": {
+    "t": "So the paper reported the answer of the Commission.",
+    "s": [
+     "n-out-2026-10-07"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "24 June 2025",
+    "t": "The Commission orders the new list for Bihar.",
+    "s": [
+     "w-sirbihar"
+    ]
+   },
+   {
+    "d": "27 October 2025",
+    "t": "Twelve more states and territories follow.",
+    "s": [
+     "w-sir"
+    ]
+   },
+   {
+    "d": "27 May 2026",
+    "t": "The Supreme Court allows it.",
+    "s": [
+     "k-sco-sir26"
+    ]
+   },
+   {
+    "d": "7 October 2026",
+    "t": "The Commission speaks of 13.39 crore names struck off.",
+    "s": [
+     "n-out-2026-10-07"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Names looked at",
+    "v": "95.40 crore",
+    "note": "In three rounds, up to October 2026",
+    "s": [
+     "n-out-2026-10-07"
+    ]
+   },
+   {
+    "k": "Names struck off",
+    "v": "13.39 crore",
+    "note": "About one in seven",
+    "s": [
+     "n-out-2026-10-07"
+    ]
+   },
+   {
+    "k": "Fewer names in Bihar",
+    "v": "About 47 lakh",
+    "note": "2025",
+    "s": [
+     "w-sir"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A sieve for the poor",
+  "right": "One citizen, one vote"
+ },
+ "speakers": {
+  "left": "The CPI(M) in statements of June 2025 and May 2026.",
+  "right": "Amit Shah of the BJP in Parliament, 10 December 2025."
+ },
+ "agree": [
+  {
+   "t": "The dead and those entered twice do not belong on the list of voters.",
+   "s": [
+    "l-cpim-sir25",
+    "r-pib-sir25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it needed?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Not like this, said the Left. To strike off those who may not vote is the work of the officers of each booth. But here everybody has to prove that he may vote, and that “cannot be imposed upon any ordinary voter”. To begin just before an election “will vitiate the atmosphere”. It is a hidden register of citizens: “This entire exercise is similar to the proposed NRC.”",
+    "s": [
+     "l-cpim-sir25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     }
+    ],
+    "t": "It was overdue, said the Right. “The first Special Intensive Revision took place in 1952”, {amit-shah|Amit Shah} reminded the house, and there had been several since, in the eighties and nineties among others. Nobody had called it theft then. It meant taking out the dead and those who are entered twice: “a voter should not be able to vote in more than one place”.",
+    "s": [
+     "r-pib-sir25"
+    ]
+   }
+  },
+  {
+   "q": "Who was struck off?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     },
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "The weak, said the Left: “the poor, migrants, minorities, Dalits, Adivasis, landless citizens”. Whoever works in another state for some months is away when the officer knocks. That had been said from the beginning. In West Bengal 27 lakh people were left without a vote although the court had promised them a way to a judge.",
+    "s": [
+     "l-cpim-sir26",
+     "l-cpim-sir25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     }
+    ],
+    "t": "Those who do not belong there, said the Right. “We will not allow even a single illegal infiltrator to vote in the country”, said {amit-shah|Amit Shah}. The government has three words for it: “Detect, Delete, and Deport”. The opposition wanted to make such people respectable and hand them the vote, because they vote for it.",
+    "s": [
+     "r-pib-sir25"
+    ]
+   }
+  },
+  {
+   "q": "Is the Election Commission still neutral?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Left, and now the highest court has covered for it. The court had “compromised its expected role as the guardian of democratic rights”, wrote the party on the day after the judgment. The right to vote now hangs on “arbitrary bureaucratic suspicion”. It called the judgment “a travesty of justice”.",
+    "s": [
+     "l-cpim-sir26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, said the Right. It “is an institution that conducts elections with impartiality”. The opposition only believes it when it wins: “when you win, the Election Commission is great; when you lose, accusations are made against the Commission”. Even the first two elections with voting machines, said Shah, had been won by today’s opposition.",
+    "s": [
+     "r-pib-sir25"
+    ]
+   }
+  },
+  {
+   "q": "Who steals votes?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "Whoever makes such lists, said the Left. More than a crore voters had been called doubtful, and many of them “without adequate notice”. From now on one votes only with “acceptable documents”. The party wanted to bring together all who thought so “in this nationwide struggle”.",
+    "s": [
+     "l-cpim-sir26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     }
+    ],
+    "t": "Others have done so, said the Right. “In our country, there are certain families that have been committing vote theft for generations”, said {amit-shah|Amit Shah} and meant the one that leads the Congress. In the old days whole ballot boxes had been carried off. The machines and a clean list put an end to that.",
+    "s": [
+     "r-pib-sir25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "The CPI(M)",
+    "role": "Statement of the Polit Bureau",
+    "when": "27 June 2025",
+    "text": "This will result in deletion of the names of many genuine voters who may have migrated temporarily",
+    "s": [
+     "l-cpim-sir25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "10 December 2025",
+    "text": "foreigners should not be given the right to vote to elect this country’s Parliament or state legislatures.",
+    "s": [
+     "r-pib-sir25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did so many people really lose their vote?",
+    "a": "Nobody knows how many of the 13 crore were alive and entitled. The opposition has cases and no complete count. That is why it asks the court for one.",
+    "s": [
+     "n-out-2026-10-07",
+     "n-dh-2026-11-17"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "How many foreigners were found?",
+    "a": "The figures that the Commission named in October 2026 speak of dead, moved, absent and double names. A number of foreigners is not among them.",
+    "s": [
+     "n-out-2026-10-07"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mamata Banerjee and M. K. Stalin, 2025",
+   "t": "The parties of both fought the new lists when they still governed their states. Both lost their elections in 2026.",
+   "s": [
+    "w-sir",
+    "w-2026el"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did it decide elections?",
+   "t": "The opposition says that the BJP was helped by them. The Commission and the government deny it. No court has found it so far.",
+   "s": [
+    "n-aj-2026-10-07",
+    "n-dh-2026-11-17"
+   ]
+  }
+ ],
+ "people": [
+  "rahul-gandhi",
+  "amit-shah",
+  "mamata-banerjee",
+  "m-k-stalin"
+ ]
+}

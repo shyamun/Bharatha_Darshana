@@ -1,0 +1,392 @@
+{
+ "id": "labour-codes-2025",
+ "chapter": 13,
+ "n": 11,
+ "when": "21 November 2025 to December 2026",
+ "start": "2025-11-21",
+ "place": "New Delhi, Noida and Manesar",
+ "touches": [
+  "delhi",
+  "uttar-pradesh",
+  "haryana",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  },
+  {
+   "n": "Noida",
+   "lon": 77.39,
+   "lat": 28.54
+  },
+  {
+   "n": "Manesar",
+   "lon": 76.94,
+   "lat": 28.36
+  }
+ ],
+ "title": "Twenty-nine laws become four",
+ "oneLine": "Overnight new rules apply to everybody who works for wages. In spring factory workers near Delhi leave their machines.",
+ "story": [
+  {
+   "h": "Five years in a drawer",
+   "d": "2019 to November 2025",
+   "p": [
+    {
+     "t": "India had 29 laws on wages, strikes, accidents and pensions, some of them from the time of the British. In 2019 and 2020 Parliament turned them into four books. Then they lay there, because the unions and many states were against them. On 21 November 2025 {narendra-modi|Narendra Modi} announces: from today they are in force.",
+     "s": [
+      "n-aj-2025-11-21",
+      "k-bt-codes26",
+      "r-pib-codes25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What is new",
+   "d": "November 2025",
+   "p": [
+    {
+     "t": "Everybody is to get a letter of appointment, a lowest wage and his money on time. For the first time the law knows those who carry meals and drive passengers for an app. Women may work at night if they agree to it. On the other hand a firm with up to 299 people may now close or dismiss without asking the state; until now it was up to 99. And a strike has to be announced long before.",
+     "s": [
+      "r-pib-codes25",
+      "n-aj-2025-11-21",
+      "l-pd-codes25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Tear gas in Noida",
+   "d": "April 2026",
+   "p": [
+    {
+     "t": "In April 2026 thousands leave the factories in Manesar and Noida near Delhi. Prices have risen, and the lowest wages there lie between 11,000 and 14,000 rupees a month. On the fourth day in Noida cars burn, stones fly, and the police fire tear gas. Hundreds are arrested. Haryana raises its lowest wage by 35 per cent, and Uttar Pradesh pays more as well.",
+     "s": [
+      "n-aj-2026-04-13",
+      "l-pd-noida26",
+      "n-tri-2026-04-14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A year later",
+   "d": "November and December 2026",
+   "p": [
+    {
+     "t": "After a year many states have still not made all the rules that belong to the four books; one paper names seven that have. The lowest wage for the whole country has not been fixed, and the help for those who work for apps is still being prepared. On 1 December 2026 the union CITU, which is close to the CPI(M), fills the Ramlila ground in Delhi; it speaks of a hundred thousand people. The minister promises to go through the books with the unions, clause by clause.",
+     "s": [
+      "k-bt-codes26",
+      "n-dh-2026-12-01",
+      "l-pd-occupy26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2025-11-21"
+   ],
+   "h": "India implements sweeping labour reforms despite union opposition",
+   "t": [
+    "The labour codes have been implemented despite strong opposition from the trade unions."
+   ],
+   "note": {
+    "t": "So said Amarjeet Kaur of the union AITUC. Narendra Modi called it “a strong foundation for universal social security”.",
+    "s": [
+     "n-aj-2025-11-21"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2026-04-13"
+   ],
+   "from": "Noida",
+   "h": "Tear gas fired at India workers demanding higher wages as living costs rise",
+   "t": [
+    "Duty hours should be fixed, overtime hours should be paid"
+   ],
+   "note": {
+    "t": "Vinay Mahoti, 30, came from Bihar and works for a maker of hosiery.",
+    "s": [
+     "n-aj-2026-04-13"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-dh-2026-12-01"
+   ],
+   "h": "Thousands of workers converge at Delhi’s Ramlila Maidan to demand repeal of labour codes, minimum wage",
+   "t": [
+    "The four labour codes have taken away workers’ rights to organise, go on strike, work for eight hours"
+   ],
+   "note": {
+    "t": "So a man said who had come to the protest.",
+    "s": [
+     "n-dh-2026-12-01"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "21 November 2025",
+    "t": "The four books come into force.",
+    "s": [
+     "n-aj-2025-11-21"
+    ]
+   },
+   {
+    "d": "13 April 2026",
+    "t": "Tear gas against workers in Noida.",
+    "s": [
+     "n-aj-2026-04-13"
+    ]
+   },
+   {
+    "d": "1 December 2026",
+    "t": "The union CITU gathers in Delhi.",
+    "s": [
+     "n-dh-2026-12-01"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Old laws and new books",
+    "v": "29 and 4",
+    "s": [
+     "r-pib-codes25"
+    ]
+   },
+   {
+    "k": "Dismissing without asking the state",
+    "v": "Up to 299 people",
+    "note": "Before: up to 99",
+    "s": [
+     "n-aj-2025-11-21"
+    ]
+   },
+   {
+    "k": "States and territories named with all the rules",
+    "v": "7",
+    "note": "After a year",
+    "s": [
+     "k-bt-codes26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Hire and fire by law",
+  "right": "A card, a wage, a pension for all"
+ },
+ "speakers": {
+  "left": "The union CITU, close to the CPI(M), and its leaders in People’s Democracy, 2025 and 2026.",
+  "right": "The labour ministry under the BJP, Narendra Modi, and Organiser, 2025 and 2026."
+ },
+ "agree": [
+  {
+   "t": "Everybody who works should get a lowest wage and get it on time.",
+   "s": [
+    "l-pd-codes25",
+    "r-pib-codes25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What do the new rules bring the workers?",
+   "left": {
+    "by": [
+     {
+      "n": "CITU",
+      "w": "2025"
+     }
+    ],
+    "t": "Less, said the Left. A lowest wage on which one can live is not in it, and the tenfold fine for wages paid late is gone. “The Social Security Code does not guarantee universal coverage in any sense.” Contracts for a fixed time make one insecure for ever: they legalise “permanent temporariness in perennial and core jobs”.",
+    "s": [
+     "l-pd-codes25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Labour ministry",
+      "w": "2025"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "More, said the Right. “Minimum wage is guaranteed for all workers”, and everybody gets a letter that says what he is owed. Whoever is employed for one year has a right to the bonus at the end, and no longer only after five. Those who work for apps are “defined for the first time”. {narendra-modi|Narendra Modi} spoke of “universal social security”.",
+    "s": [
+     "r-pib-codes25",
+     "n-aj-2025-11-21"
+    ]
+   }
+  },
+  {
+   "q": "Is it easier to throw people out?",
+   "left": {
+    "by": [
+     {
+      "n": "CITU",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, and that is the point of it, said the Left. Until now a factory with a hundred people had to ask before it closed. Now it is three hundred. The new book “cripples the right to strike by imposing various conditions”. The inspectors are to be helpers of the firms. Nothing shows “that diluting labour rights creates employment”.",
+    "s": [
+     "l-pd-codes25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Labour ministry",
+      "w": "2025"
+     }
+    ],
+    "t": "It is easier to hire them, said the Right. The old laws came from “colonial-era structures”, and small firms are to be freed from a burden. Now there is one registration and one report instead of many. Whoever is over forty gets a free check by a doctor once a year. Women may do all kinds of work, also at night, if they agree.",
+    "s": [
+     "r-pib-codes25",
+     "n-aj-2025-11-21"
+    ]
+   }
+  },
+  {
+   "q": "Why did the workers of Noida go into the street?",
+   "left": {
+    "by": [
+     {
+      "n": "Jai Bhagwan, CITU",
+      "w": "2026"
+     }
+    ],
+    "t": "Out of need, said the Left. In Haryana the lowest wage stood at 11,274 rupees a month, and a committee of the state, the firms and the unions had named 23,196. When the people went on strike, the police came with sticks. “Police arrested 55 workers, including 20 women”, and in Noida over 400. Only the strike brought the higher wage.",
+    "s": [
+     "l-pd-noida26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "On the days of April the sources of this page hold no words of the BJP. About the great protest of December Organiser wrote that communists were using the workers: “The Communists must stop exploiting workers hardships to push their anti-government agenda.” They mixed other demands into it, against the lists of voters for example.",
+    "s": [
+     "r-org-citu26"
+    ]
+   }
+  },
+  {
+   "q": "Did the great protest of December achieve anything?",
+   "left": {
+    "by": [
+     {
+      "n": "Sudip Dutta, CITU",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, said the Left. It was “the largest-ever mobilisation by a single trade union in the national capital”, wrote Sudip Dutta. The minister had to sit down with the union and agreed to go through the four books clause by clause. The great conference of state, firms and unions, which had not met for years, is to be called again.",
+    "s": [
+     "l-pd-occupy26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "It was politics, said the Right. “The question is not whether Communist unions have the right to protest”, wrote Organiser. But they had announced a march on Parliament, and the police allowed one day in one place. The laws had “replaced 29 existing central labour laws with four simplified laws”, and that was good for those who work. It called the day a political campaign dressed up as a workers’ protest.",
+    "s": [
+     "r-org-citu26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CITU",
+    "role": "Trade union close to the CPI(M)",
+    "when": "November 2025",
+    "text": "Fixed-term employment legalises permanent temporariness in perennial and core jobs.",
+    "s": [
+     "l-pd-codes25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Labour ministry",
+    "role": "Government of the BJP and its partners",
+    "when": "21 November 2025",
+    "text": "Minimum wage is guaranteed for all workers.",
+    "s": [
+     "r-pib-codes25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Were the old laws good for the workers?",
+    "a": "They did not reach most people: more than nine in ten work outside the regular firms. The union wants the old rights for all and not for none.",
+    "s": [
+     "l-pd-codes25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If all get a lowest wage now, how high is it?",
+    "a": "After a year no lowest wage for the whole country has been fixed. A council has been set up for it; the states have their own.",
+    "s": [
+     "k-bt-codes26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Bank of analysts India Ratings, November 2025",
+   "t": "“In the short term, they may hurt small, unorganised firms, but in the long run” workers could gain.",
+   "s": [
+    "n-aj-2025-11-21"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Will there be more work because of it?",
+   "t": "The government expects it. The union says that no country shows it. A year is too short to know.",
+   "s": [
+    "r-pib-codes25",
+    "l-pd-codes25",
+    "k-bt-codes26"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi"
+ ]
+}

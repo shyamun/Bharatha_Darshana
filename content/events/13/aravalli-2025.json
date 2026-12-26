@@ -1,0 +1,365 @@
+{
+ "id": "aravalli-2025",
+ "chapter": 13,
+ "n": 13,
+ "state": "rajasthan",
+ "when": "20 November 2025 to 8 December 2026",
+ "start": "2025-11-20",
+ "place": "Alwar, Rajasthan",
+ "touches": [
+  "rajasthan",
+  "haryana",
+  "delhi",
+  "gujarat"
+ ],
+ "pins": [
+  {
+   "n": "Alwar",
+   "lon": 76.6,
+   "lat": 27.55
+  },
+  {
+   "n": "Udaipur",
+   "lon": 73.71,
+   "lat": 24.58
+  }
+ ],
+ "title": "When is a hill a hill?",
+ "oneLine": "The oldest mountains of India are worn down and low. A court says that only what rises a hundred metres counts. Then the country starts to measure.",
+ "story": [
+  {
+   "h": "The wall against the desert",
+   "d": "Before 2025",
+   "p": [
+    {
+     "t": "The Aravallis run for about 700 kilometres from Gujarat through Rajasthan and Haryana to Delhi. They are older than the Himalayas, and time has ground them down. They hold back the sand of the desert, and rain seeps through them into the wells. For decades people have dug there, with and without a licence. What belongs to the hills, each state decided for itself.",
+     "s": [
+      "n-tri-2025-12-25",
+      "r-org-aravalli25",
+      "l-pd-aravalli26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hundred metres",
+   "d": "20 November 2025",
+   "p": [
+    {
+     "t": "On 20 November 2025 the Supreme Court takes over a rule from a committee of the government. A hill of the Aravallis has to rise at least 100 metres above the land around it. Two such hills no more than 500 metres apart make a range. In Rajasthan 1,048 of 12,081 measured hills pass the test, fewer than one in eleven. The government says that all the same only 0.19 per cent of the region can be mined.",
+     "s": [
+      "n-tri-2025-12-25",
+      "k-dte-aravalli25",
+      "r-org-aravalli25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Save the hills",
+   "d": "December 2025",
+   "p": [
+    {
+     "t": "In December people protest across the north, in Jaipur they march. Villages in Haryana hold a meeting. The minister Bhupender Yadav says that the hills will stay green. {sonia-gandhi|Sonia Gandhi} and others of the Congress write against the rule. On 28 December the judges take up the matter again by themselves. A day later they put their own judgment on hold and halt the mining. New experts are to look at it.",
+     "s": [
+      "n-tri-2025-12-22",
+      "k-dte-aravalli25",
+      "r-org-aravalli25",
+      "l-pd-aravalli26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The new count",
+   "d": "25 May to 8 December 2026",
+   "p": [
+    {
+     "t": "The new experts begin in May 2026. On 30 November their report is with the court. They went over six states and counted 14,992 hills and ridges. Under the old rule only 844 would have been hills. The rule should go, they write, and the whole landscape should be guarded by an office of its own. On 8 December the judges start to go through it. They want no quarrel of parties and firms. The next hearing is on 12 January 2027.",
+     "s": [
+      "k-dyn-aravalli26",
+      "k-ver-aravalli26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2025-12-22"
+   ],
+   "h": "Save Aravallis trend: For protesters, the answer is clear, once damaged, the hills cannot be restored",
+   "t": [
+    "We are fully committed to ensuring that these mountain ranges remain green."
+   ],
+   "note": {
+    "t": "The speaker is the environment minister Bhupender Yadav.",
+    "s": [
+     "n-tri-2025-12-22"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-tri-2025-12-25"
+   ],
+   "h": "Decoding the Aravalli Hills controversy; what’s at stake?",
+   "t": [
+    "The government has itself repeatedly acknowledged its inability to effectively regulate the existing mining mafia."
+   ],
+   "note": {
+    "t": "The speaker is Manu Singh, who works for the environment in Delhi.",
+    "s": [
+     "n-tri-2025-12-25"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "20 November 2025",
+    "t": "The court takes over the rule of 100 metres.",
+    "s": [
+     "n-tri-2025-12-25"
+    ]
+   },
+   {
+    "d": "29 December 2025",
+    "t": "It puts its judgment on hold.",
+    "s": [
+     "k-dte-aravalli25"
+    ]
+   },
+   {
+    "d": "30 November 2026",
+    "t": "New experts advise against the rule.",
+    "s": [
+     "k-dyn-aravalli26"
+    ]
+   },
+   {
+    "d": "8 December 2026",
+    "t": "The court begins to examine their report.",
+    "s": [
+     "k-ver-aravalli26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Hills over 100 metres in Rajasthan",
+    "v": "1,048 of 12,081",
+    "note": "Count of the first committee, doubted by the court",
+    "s": [
+     "n-tri-2025-12-25",
+     "k-dte-aravalli25"
+    ]
+   },
+   {
+    "k": "Hills and ridges in the new count",
+    "v": "14,992",
+    "note": "844 of them over 100 metres",
+    "s": [
+     "k-dyn-aravalli26"
+    ]
+   },
+   {
+    "k": "Open to mining, says the government",
+    "v": "0.19 per cent of the region",
+    "note": "About 278 square kilometres",
+    "s": [
+     "r-org-aravalli25"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Ninety hills in a hundred for sale",
+  "right": "A clear rule instead of loopholes"
+ },
+ "speakers": {
+  "left": "People’s Democracy, paper of the CPI(M), January 2026.",
+  "right": "Shashank Kumar Dwivedi in Organiser, and Raj Shekar in Swarajya, December 2025."
+ },
+ "agree": [
+  {
+   "t": "Without the Aravallis the desert would move east.",
+   "s": [
+    "l-pd-aravalli26",
+    "r-org-aravalli25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the rule of 100 metres do?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2026"
+     }
+    ],
+    "t": "It would have taken the hills away from the hills, said the Left. If “hills less than 100 metres” no longer count, nine tenths of the range lie open to those who dig. In truth it is “the lifeline of north-western India”. The rule came from an office in Delhi and served the big firms, not the villages at its foot.",
+    "s": [
+     "l-pd-aravalli26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shashank Kumar Dwivedi, Organiser",
+      "w": "2025"
+     },
+     {
+      "n": "Raj Shekar, Swarajya",
+      "w": "2025"
+     }
+    ],
+    "t": "It drew a line at last, said the Right. “The 100-metre rule does not mean protecting only the topmost 100 metres of a hill”, wrote Shashank Kumar Dwivedi; the slopes and the ground between count too. “Over 90 percent of the Aravalli landscape remains protected.” The minister spoke of “alarmist misinterpretations”.",
+    "s": [
+     "r-org-aravalli25"
+    ]
+   }
+  },
+  {
+   "q": "Who destroyed the hills so far?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2026"
+     }
+    ],
+    "t": "Those who make money from them, said the Left, and the offices that look away. In the villages of Haryana “high explosive devices are drilled deep into the heart of hills”. “Local communities resisted this monopolisation of mining, but their protests were ignored.” In Haryana alone more than 3.6 lakh hectares have already turned to waste.",
+    "s": [
+     "l-pd-aravalli26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Raj Shekar, Swarajya",
+      "w": "2025"
+     }
+    ],
+    "t": "The lack of a clear law, said the Right. “Three decades of good intentions and vague definitions destroyed India’s oldest mountain range”, wrote Raj Shekar. “Vague definitions don’t protect ecosystems — they protect discretion.” Rajasthan had worked with the 100 metres for seventeen years, without “ecological catastrophe”.",
+    "s": [
+     "r-swa-aravalli25"
+    ]
+   }
+  },
+  {
+   "q": "What should happen now?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2026"
+     }
+    ],
+    "t": "People have to stay awake, said the Left: “no room for complacency”. That the court had put its judgment on hold was their success, not the end. Against sand, dust and the bad air of Delhi there is no better wall than these hills, “a natural barrier against desertification”. In Mahendergarh villagers called for a full stop to the mining.",
+    "s": [
+     "l-pd-aravalli26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shashank Kumar Dwivedi, Organiser",
+      "w": "2025"
+     },
+     {
+      "n": "Raj Shekar, Swarajya",
+      "w": "2025"
+     }
+    ],
+    "t": "Keep the rule and enforce it, said the Right. The court itself had said that there would be no new licences until there was a plan for the whole range. In Delhi there is no mining at all. Whoever only shouts keeps up “a legal fiction that makes us feel virtuous while the hills disappear”.",
+    "s": [
+     "r-org-aravalli25",
+     "r-swa-aravalli25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "People’s Democracy",
+    "role": "Paper of the CPI(M)",
+    "when": "4 January 2026",
+    "text": "the Aravallis act as a natural barrier against desertification moving eastwards into Delhi",
+    "s": [
+     "l-pd-aravalli26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Raj Shekar",
+    "role": "Writer in Swarajya",
+    "when": "24 December 2025",
+    "text": "vague definitions don’t protect ecosystems — they protect discretion.",
+    "s": [
+     "r-swa-aravalli25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The government says that only 0.19 per cent can be mined. Where do the ninety per cent come from?",
+    "a": "From the count of hills that fall below the line. The paper gives no source for its figure; the first counts of the hills point the same way.",
+    "s": [
+     "l-pd-aravalli26",
+     "n-tri-2025-12-25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the rule was so good, why did the court’s own experts reject it?",
+    "a": "The articles were written a year before that report. The experts found that 94 in 100 landforms would have dropped out.",
+    "s": [
+     "k-dyn-aravalli26",
+     "r-org-aravalli25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Manoranjan Ghosh, geographer in Pune, December 2025, on the 0.19 per cent",
+   "t": "“This figure is scientifically imprecise and false.”",
+   "s": [
+    "n-tri-2025-12-25"
+   ]
+  },
+  {
+   "who": "Sonia Gandhi and Jairam Ramesh of the Congress, December 2025",
+   "t": "They said that the rule took protection away from almost nine tenths of the hills.",
+   "s": [
+    "r-org-aravalli25"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much of the range would have been opened?",
+   "t": "The government said 0.19 per cent of the region, its critics nine tenths of the hills. One counts the area where mining is allowed, the other the hills that lose their name. The court has not decided yet.",
+   "s": [
+    "n-tri-2025-12-22",
+    "n-tri-2025-12-25",
+    "k-ver-aravalli26"
+   ]
+  }
+ ],
+ "people": [
+  "sonia-gandhi"
+ ]
+}

@@ -40,7 +40,9 @@ Chapter 11 (2014–2019) is written: sixteen events at the Centre and sixteen st
 
 Chapter 12 (2019–2024) is written: sixteen events at the Centre and sixteen stories from the states (Delhi, Uttar Pradesh, Kerala, West Bengal, Lakshadweep, Nagaland, Punjab, Karnataka, Maharashtra, Gujarat, Manipur, Haryana, Tamil Nadu, Bihar, Uttarakhand, Odisha). Version 0.16. It ends on 9 June 2024, when Narendra Modi was sworn in for the third time.
 
-Every one of these 323 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the twelve chapters.
+Chapter 13 (2024–2026) is written: sixteen events at the Centre and sixteen stories from the states (West Bengal twice, Jammu and Kashmir twice, Andhra Pradesh, Maharashtra, Uttar Pradesh, Delhi, Manipur, Chhattisgarh, Ladakh, Bihar, Rajasthan, Assam, Kerala, Tamil Nadu). Version 0.17. It is the last chapter and ends in the last days of December 2026.
+
+Every one of these 355 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the thirteen chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -57,13 +59,26 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 ### Chapters
 
-| | Years | Working title |
-|---|---|---|
-| 13 | 2024–2026 | Modi's third term |
-
-Chapter 13 begins with the third government of Narendra Modi, sworn in on 9 June 2024. The election of 2024 is told in Chapter 12.
+All thirteen chapters are written.
 
 From about 1984 on, most people in the story are alive and some cases are still in court. Follow rule 8 of the [editorial policy](docs/EDITORIAL_POLICY.md).
+
+### Chapter 13
+
+All planned stories are written. Every story was checked twice against its sources, and so was every fact for the states. This chapter ends in the present, so it ages fastest: read it again from time to time and look for what has happened since.
+
+Still going on at the end of December 2026, with the day up to which the page tells it on the page itself:
+
+- **In court:** the law on waqf (main hearing fixed for 21 January 2027), the Aravallis (12 January 2027), Arvind Kejriwal and the liquor case (High Court, from 4 January 2027) and the case about money, the 36 accused of Tirupati, the mosque of Sambhal, the new CBI team in the Kolkata case, the order on Vande Mataram, the rules of the UGC, the lists of voters and the 48 questions of the opposition, the crush of Karur, the 13 accused of the exam of 2026, the lamp of Thiruparankundram, the death of Zubeen Garg, the ten death sentences of the Jhiram valley, the five former ministers of West Bengal.
+- **In Parliament and government:** the committee on one day for all elections, the bill about ministers in jail (spring of 2027), the commission that will draw the new constituencies, the count of the people from 9 to 28 February 2027, the lowest wage for the whole country, the trade agreement with America (not signed), the statehood of Jammu and Kashmir, the form of government of Ladakh, the new name of West Bengal.
+- **In the country:** the violence in Manipur, the war in the Gulf and the gas, the Indus treaty, the report on the Air India plane of June 2025, the name and symbol of the Trinamool Congress.
+
+Also open:
+
+- The page of Chapter 12 about the new Parliament (parliament-2023) ends in April 2026. Since then the change of the Constitution has passed (1 and 3 December 2026, signed on 12 December). Its last paragraph needs a sentence on that.
+- Words that were looked for and not found are named on the pages.
+- More stories from the states and the Centre, if the owner wants them: the Kumbh Mela of 2025, Air India 171 and Wayanad (now facts of their states), the elections in Haryana and Jharkhand of 2024, Siddaramaiah and D. K. Shivakumar in Karnataka, the Siang dam, Great Nicobar, the coming elections of 2027.
+- Pictures for people who have none.
 
 ### Chapter 12
 
@@ -181,7 +196,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 230 of the 303 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 235 of the 308 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time

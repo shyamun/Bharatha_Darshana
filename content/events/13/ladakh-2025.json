@@ -1,0 +1,341 @@
+{
+ "id": "ladakh-2025",
+ "chapter": 13,
+ "n": 11,
+ "state": "ladakh",
+ "when": "10 September 2025 to 6 December 2026",
+ "start": "2025-09-10",
+ "place": "Leh",
+ "touches": [
+  "ladakh",
+  "delhi",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "Leh",
+   "lon": 77.58,
+   "lat": 34.16
+  },
+  {
+   "n": "Jodhpur",
+   "lon": 73.02,
+   "lat": 26.24
+  }
+ ],
+ "title": "The teacher in the desert jail",
+ "oneLine": "In the cold desert of Ladakh a teacher goes without food, because his land has no vote over itself. On the fifteenth day shots are fired.",
+ "story": [
+  {
+   "h": "A land without a parliament",
+   "d": "2019 to 2025",
+   "p": [
+    {
+     "t": "In 2019 Ladakh was cut off from Kashmir and put under officials from Delhi. In Leh people celebrated. But then they saw that they no longer had an assembly. More than nine in ten belong to tribes. They want their own state, and protection for land and work, as some peoples of the northeast have it. {sonam-wangchuk|Sonam Wangchuk} speaks for them, an engineer who builds schools and stores water for the summer in towers of ice.",
+     "s": [
+      "n-aj-2025-09-25",
+      "w-wangchuk",
+      "l-pd-ladakh26",
+      "k-fpj-leh19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The fifteenth day",
+   "d": "10 to 24 September 2025",
+   "p": [
+    {
+     "t": "On 10 September 2025 he and others stop eating. On 24 September two old people from the group are in hospital. The young run through Leh, and the office of the BJP burns. The police shoot. Four people die, dozens are hurt, also more than thirty policemen. Wangchuk breaks off his fast. “An outburst of youth”, he calls it, and says that this is not his way.",
+     "s": [
+      "n-aj-2025-09-25",
+      "w-wangchuk",
+      "r-pib-leh25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Jodhpur",
+   "d": "26 September 2025 to 14 March 2026",
+   "p": [
+    {
+     "t": "Two days later the police take him away. Under the law on national security nobody has to be brought before a judge for months. He is locked up in Jodhpur, in the hot desert, more than a thousand kilometres from home. The government says that he stirred up the crowd. He denies it. His wife goes to the Supreme Court. On 14 March 2026, after 170 days, the government lets him go.",
+     "s": [
+      "w-wangchuk",
+      "r-org-nsa26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sixty of ninety-seven",
+   "d": "May to December 2026",
+   "p": [
+    {
+     "t": "In May 2026 {sonam-wangchuk|Wangchuk} sits at the table in Delhi. Both sides are said to agree in outline: Ladakh gets an elected house and a head of its own, but is not yet a state. Nothing is signed. In summer he fasts again, this time in Delhi, for students; that is told on a page of its own. On 4 December Ladakh elects its councils. The Congress and people whom it supports win 60 of 97 seats, the BJP 20. In Leh, where it had governed since 2015, it has one seat left.",
+     "s": [
+      "k-wire-ladakh26",
+      "w-wangchuk",
+      "n-dh-2026-12-06"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2025-09-25"
+   ],
+   "from": "Leh",
+   "h": "‘Bloodiest day’: How Gen-Z protest wave hit India’s Ladakh, killing four",
+   "t": [
+    "This is the bloodiest day in the history of Ladakh.",
+    "This is the recipe of social unrest in society: keep youth unemployed and then snatch their democratic rights."
+   ],
+   "note": {
+    "t": "The first speaker is Jigmat Paljor, one of the leaders of the protest, the second Sonam Wangchuk.",
+    "s": [
+     "n-aj-2025-09-25"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "10 September 2025",
+    "t": "Sonam Wangchuk begins his fast.",
+    "s": [
+     "r-pib-leh25"
+    ]
+   },
+   {
+    "d": "24 September 2025",
+    "t": "Four people are shot dead in Leh.",
+    "s": [
+     "n-aj-2025-09-25"
+    ]
+   },
+   {
+    "d": "14 March 2026",
+    "t": "Wangchuk is set free.",
+    "s": [
+     "r-org-nsa26"
+    ]
+   },
+   {
+    "d": "4 December 2026",
+    "t": "The Congress wins the vote for the councils.",
+    "s": [
+     "n-dh-2026-12-06"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead in Leh",
+    "v": "4",
+    "note": "24 September 2025",
+    "s": [
+     "n-aj-2025-09-25"
+    ]
+   },
+   {
+    "k": "Days in jail",
+    "v": "About 170",
+    "note": "Without a trial",
+    "s": [
+     "w-wangchuk"
+    ]
+   },
+   {
+    "k": "Councils in December 2026",
+    "v": "60 of 97 seats",
+    "note": "Congress and people whom it supported",
+    "s": [
+     "n-dh-2026-12-06"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Promises, then handcuffs",
+  "right": "A border is no place for experiments"
+ },
+ "speakers": {
+  "left": "The CPI(M), October 2025, and its member of the Kashmir assembly M. Y. Tarigami, December 2026.",
+  "right": "The home ministry of the BJP’s government, September 2025, and Sushmita Singh in Organiser, November 2025."
+ },
+ "agree": [
+  {
+   "t": "Ladakh needs protection for its land and its people.",
+   "s": [
+    "l-pd-wangchuk25",
+    "r-pib-leh25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who is to blame for the dead of Leh?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "The government, said the Left. It had promised protection and answered with force instead. When people took to the streets, it had them shot at. It was “a grave attack on the fundamental rights and democratic freedoms of the people of Ladakh”. The party asked for “the unconditional withdrawal of all cases foisted on the people”.",
+    "s": [
+     "l-pd-wangchuk25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Home ministry, BJP government",
+      "w": "2025"
+     }
+    ],
+    "t": "The man who had stirred them up, said the Right. “It is clear that the mob was incited by Shri Sonam Wangchuk through his provocative statements”, wrote the ministry the same evening. He had talked of an Arab Spring. “In self-defence, police had to resort to firing.” Then “he broke his fast and left for his village in an ambulance”.",
+    "s": [
+     "r-pib-leh25"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to lock him up?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "No, said the Left. Whoever speaks for his land with an empty stomach is no danger to the country. “The CPI(M) demands the immediate release of Sonam Wangchuk.” Such steps “will only deepen the alienation of the people of Jammu & Kashmir, including Ladakh”. After half a year the government itself let him go, without a trial.",
+    "s": [
+     "l-pd-wangchuk25",
+     "l-pd-ladakh26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Home ministry, BJP government",
+      "w": "2026"
+     }
+    ],
+    "t": "It was needed at the time, said the Right. Strikes and protests had shut down daily life again and again. When it was quiet, he was let go after about half of the time allowed, for the sake of “an environment of peace, stability and mutual trust in Ladakh”. Talks were to go on.",
+    "s": [
+     "r-org-nsa26"
+    ]
+   }
+  },
+  {
+   "q": "Should Ladakh be a state?",
+   "left": {
+    "by": [
+     {
+      "n": "M. Y. Tarigami, CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "It should decide for itself, said the Left. “Decisions are taken by officials who answer only to New Delhi”, wrote M. Y. Tarigami. With the vote of December the people had spoken: “The verdict is decisive.” But he warned the winners as well: “The mandate is not a blank cheque.” Now the promises had to be kept.",
+    "s": [
+     "l-pd-ladakh26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sushmita Singh, Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Not in a hurry, said the Right. “Ladakh is not an ordinary district clamouring for empowerment”, wrote Sushmita Singh: It lies on the border. It can pay for less than a tenth of its own costs. Leh is mostly Buddhist and Kargil mostly Muslim. “Empowerment must not translate into fragmentation.”",
+    "s": [
+     "r-org-sushmita25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "M. Y. Tarigami",
+    "role": "CPI(M)",
+    "when": "13 December 2026",
+    "text": "Ladakh has had no legislature since August 2019.",
+    "s": [
+     "l-pd-ladakh26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Sushmita Singh",
+    "role": "Writer in Organiser",
+    "when": "2 November 2025",
+    "text": "Ladakh’s true security lies in integration, not disintegration.",
+    "s": [
+     "r-org-sushmita25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "An office was burnt and police were hurt. Does the party speak of that?",
+    "a": "In its call for his release it speaks of the shots and the arrests, not of the fire.",
+    "s": [
+     "l-pd-wangchuk25",
+     "n-aj-2025-09-25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If he was so dangerous, why was he never tried?",
+    "a": "The law allows people to be held without a trial. The government ended it itself and invited him to talks.",
+    "s": [
+     "r-org-nsa26",
+     "k-wire-ladakh26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Siddiq Wahid, scholar from Ladakh, September 2025",
+   "t": "“It is scary to see Ladakh sort of pushed to this edge.”",
+   "s": [
+    "n-aj-2025-09-25"
+   ]
+  },
+  {
+   "who": "Rahul Gandhi of the Congress, December 2026",
+   "t": "“Ladakh has spoken.”",
+   "s": [
+    "n-out-2026-12-06"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Is there an agreement?",
+   "t": "The groups from Ladakh say that there is one in outline since 22 May 2026. The ministry had published nothing on it by then, and in December 2026 the question was still open.",
+   "s": [
+    "k-wire-ladakh26",
+    "n-dh-2026-12-06"
+   ]
+  }
+ ],
+ "people": [
+  "sonam-wangchuk",
+  "rahul-gandhi"
+ ]
+}

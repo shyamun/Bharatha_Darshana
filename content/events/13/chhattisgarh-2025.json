@@ -1,0 +1,369 @@
+{
+ "id": "chhattisgarh-2025",
+ "chapter": 13,
+ "n": 9,
+ "state": "chhattisgarh",
+ "when": "21 May 2025 to 15 December 2026",
+ "start": "2025-05-21",
+ "place": "Bastar, Chhattisgarh",
+ "touches": [
+  "chhattisgarh",
+  "telangana",
+  "andhra-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Bastar",
+   "lon": 81.35,
+   "lat": 19.2
+  },
+  {
+   "n": "Raipur",
+   "lon": 81.63,
+   "lat": 21.25
+  }
+ ],
+ "title": "The end of a long war",
+ "oneLine": "For almost sixty years rebels fought in the forests of India for a revolution. The government sets a day by which it is to be over. It is over, almost on the day.",
+ "story": [
+  {
+   "h": "The hills of iron",
+   "d": "2000 to 2024",
+   "p": [
+    {
+     "t": "The south of Chhattisgarh is called Bastar: wooded hills as large as a small country, with three million people, most of them Adivasis. Under the hills lies iron, almost a fifth of all that India has. Here the Maoists dug themselves in, people who wanted to overthrow the state with weapons. Across the country more than 11,000 people died in this war between 2000 and 2024.",
+     "s": [
+      "n-aj-2025-05-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A date",
+   "d": "2024 to 21 May 2025",
+   "p": [
+    {
+     "t": "{amit-shah|Amit Shah} promises that by 31 March 2026 no rebel will be left. Ten thousand soldiers close in on the hills. The Maoists offer to lay the weapons down for a while and to talk. The government says no: first the weapons, then the word. On 21 May 2025 soldiers kill at least 27 people in the forest. Among them is Basavaraju, the head of the party.",
+     "s": [
+      "n-aj-2025-05-22",
+      "l-cpim-maoist25",
+      "r-pib-naxal26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Eliminated”",
+   "d": "November 2025 to March 2026",
+   "p": [
+    {
+     "t": "On 18 November 2025 the best known fighter dies too, Madvi Hidma, himself an Adivasi from Bastar. Almost fifteen hundred others give up. On 30 March 2026, a day before the date, Amit Shah speaks in Parliament: Bastar is almost completely free. A group for civil rights counts, from the newspapers, 607 dead in Bastar since January 2024. 516 of them were said to be rebels, 55 were civilians.",
+     "s": [
+      "n-out-2026-01-15",
+      "r-org-naxal26",
+      "k-leaf-kagar26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In front of the assembly",
+   "d": "15 December 2026",
+   "p": [
+    {
+     "t": "Now roads and camps go up where nobody could go. Some mines get bigger too. Some of the villagers fear for their land. On 15 December 2026 thousands of Adivasis march to the new assembly in Raipur. They want 32 of every hundred posts, jobs, and laws that protect their land. Some climb the roof and stand on the speaker’s desk. The chief minister, an Adivasi of the BJP, calls for talks; more than 21 of their leaders are arrested.",
+     "s": [
+      "k-star-maoist26",
+      "n-aj-2026-12-16",
+      "l-pd-chh26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2025-05-22"
+   ],
+   "h": "‘Warzone’: Why Indian forces have launched a deadly assault on Maoists",
+   "t": [
+    "Whether it’s the Maoists or the DRG, the one who kills is tribal and the one who dies is also tribal"
+   ],
+   "note": {
+    "t": "The speaker is Arvind Netam, a leader of the Adivasis. The DRG is a police force from the region itself.",
+    "s": [
+     "n-aj-2025-05-22"
+    ]
+   }
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-aj-2026-12-16"
+   ],
+   "h": "Tribal protesters demanding land and jobs storm India state parliament",
+   "t": [
+    "we have been asking for our constitutional rights for the past 25 years"
+   ],
+   "note": {
+    "t": "Again it is Arvind Netam. He condemned the damage.",
+    "s": [
+     "n-aj-2026-12-16"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "21 May 2025",
+    "t": "The head of the Maoists is killed.",
+    "s": [
+     "n-aj-2025-05-22"
+    ]
+   },
+   {
+    "d": "18 November 2025",
+    "t": "Madvi Hidma is killed.",
+    "s": [
+     "n-out-2026-01-15"
+    ]
+   },
+   {
+    "d": "30 March 2026",
+    "t": "Amit Shah says that Bastar is almost free of them.",
+    "s": [
+     "r-org-naxal26"
+    ]
+   },
+   {
+    "d": "15 December 2026",
+    "t": "Adivasis push their way into the assembly in Raipur.",
+    "s": [
+     "n-aj-2026-12-16"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead in Bastar",
+    "v": "607",
+    "note": "January 2024 to March 2026, counted by a group for civil rights",
+    "s": [
+     "k-leaf-kagar26"
+    ]
+   },
+   {
+    "k": "Gave up",
+    "v": "1,496",
+    "note": "In the same time",
+    "s": [
+     "k-leaf-kagar26"
+    ]
+   },
+   {
+    "k": "Fighters in the best years",
+    "v": "Up to 20,000",
+    "note": "In all of India",
+    "s": [
+     "k-star-maoist26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Dead men cannot talk",
+  "right": "Whoever picks up arms"
+ },
+ "speakers": {
+  "left": "The CPI(M) and four other parties, May and June 2025, and the CPI(M) in Chhattisgarh, December 2026.",
+  "right": "Amit Shah of the BJP, home minister, in his speech to Parliament in March 2026."
+ },
+ "agree": [
+  {
+   "t": "The way of the Maoists was wrong.",
+   "s": [
+    "l-cpim-maoist25",
+    "r-pib-naxal26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should the government have talked with them?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     },
+     {
+      "n": "Five Left parties",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, said the Left, though it had never liked the Maoists, who had killed many of its own people too. “In spite of our opposition to Maoists’ politics, we urge the government to immediately accept their request for talks.” It chose “an inhuman policy of killings and annihilation”. Even the dead were not given back to their families.",
+    "s": [
+     "l-cpim-maoist25",
+     "l-cpim-leftpm25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Right. “Dialogue is held only with those who surrender their weapons”, said {amit-shah|Amit Shah}. Governments before had talked for decades and got nowhere. “We did not hold talks with the Maoists; we eliminated them and pushed development forward.” Whoever came out of the forest got help for a new life.",
+    "s": [
+     "r-pib-naxal26"
+    ]
+   }
+  },
+  {
+   "q": "Where did the rebellion come from?",
+   "left": {
+    "by": [
+     {
+      "n": "Five Left parties",
+      "w": "2025"
+     }
+    ],
+    "t": "From injustice, said the Left. “The Adivasi rights enshrined in the Fifth Schedule of the Constitution are being systematically violated.” The state had come to the villages with soldiers, not with teachers. Whoever only shoots leaves the cause standing. It needs a judge who looks into every one of these deaths.",
+    "s": [
+     "l-cpim-leftpm25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     }
+    ],
+    "t": "From a false teaching, said the Right. “Root cause of Naxalism is not lack of development but Left-wing ideology”, said {amit-shah|Amit Shah}. And then: “Naxalism did not spread because of poverty; rather, poverty spread because of Naxalism.” The rebels had burnt schools, banks and places for the sick in the villages.",
+    "s": [
+     "r-pib-naxal26"
+    ]
+   }
+  },
+  {
+   "q": "Who gets Bastar now?",
+   "left": {
+    "by": [
+     {
+      "n": "Five Left parties",
+      "w": "2025"
+     },
+     {
+      "n": "CPI(M), Chhattisgarh",
+      "w": "2026"
+     }
+    ],
+    "t": "The companies, said the Left. “The forests and minerals of Chhattisgarh are being subjected to indiscriminate corporate exploitation.” That is why the soldiers came. When the Adivasis went to the assembly, their leaders were locked up. “The anger among tribal communities has not emerged suddenly”, said the party there.",
+    "s": [
+     "l-cpim-leftpm25",
+     "l-pd-chh26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     }
+    ],
+    "t": "Its own people, said the Right. “Now that the shadow of Red Terror has been removed, Bastar is developing.” Roads, schools, banks and doctors are coming, and grain for every house. “The biggest reason for the defeat of Naxalism is that the state has now reached every village”, said {amit-shah|Amit Shah}.",
+    "s": [
+     "r-pib-naxal26",
+     "r-org-naxal26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Polit Bureau",
+    "when": "22 May 2025",
+    "text": "they are following an inhuman policy of killings and annihilation",
+    "s": [
+     "l-cpim-maoist25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "Home minister, BJP",
+    "when": "30 March 2026",
+    "text": "whoever picks up arms will have to face the consequences",
+    "s": [
+     "r-pib-naxal26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The killing has stopped. Was the hard way not the shorter one?",
+    "a": "The Left points to the dead whom nobody counted as rebels, and to deaths that no judge has looked into.",
+    "s": [
+     "l-cpim-leftpm25",
+     "k-leaf-kagar26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If all is well in Bastar, why did thousands storm the assembly?",
+    "a": "The chief minister asks for talks instead of violence and has set up a committee on the demands.",
+    "s": [
+     "n-aj-2026-12-16"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Junas Tirkey of a group for civil rights, May 2025",
+   "t": "“Innocent tribals are being killed in fake encounters.”",
+   "s": [
+    "n-aj-2025-05-22"
+   ]
+  },
+  {
+   "who": "Shalini Gera, lawyer who has worked with Adivasis in Bastar, April 2026",
+   "t": "“This is the only development that they have in mind.” She meant the mines.",
+   "s": [
+    "k-star-maoist26"
+   ]
+  },
+  {
+   "who": "Vijay Sharma, deputy chief minister, April 2026",
+   "t": "“There is nothing here that is about minerals.”",
+   "s": [
+    "k-star-maoist26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many of the dead were rebels?",
+   "t": "The state speaks of fights with armed men. Groups for civil rights have named cases in which villagers died, and miss the inquiries that the Supreme Court demands.",
+   "s": [
+    "n-aj-2025-05-22",
+    "k-leaf-kagar26"
+   ]
+  }
+ ],
+ "people": [
+  "amit-shah"
+ ]
+}

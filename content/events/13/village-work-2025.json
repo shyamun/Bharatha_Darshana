@@ -1,0 +1,379 @@
+{
+ "id": "village-work-2025",
+ "chapter": 13,
+ "n": 12,
+ "when": "15 December 2025 to December 2026",
+ "start": "2025-12-15",
+ "place": "New Delhi and the villages",
+ "touches": [
+  "delhi",
+  "telangana",
+  "andhra-pradesh",
+  "tamil-nadu",
+  "punjab",
+  "jharkhand"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "Work in the village",
+ "oneLine": "For twenty years every family in the country could ask the state for a hundred days of work. Now it is 125 days, and much else is different.",
+ "story": [
+  {
+   "h": "A hundred days",
+   "d": "2005 to 2025",
+   "p": [
+    {
+     "t": "In 2005, under {manmohan-singh|Manmohan Singh}, Parliament promised every family in the villages a hundred days of work a year: ponds, paths, trees. Whoever asked had to get it, and Delhi paid the wages. Later the law was given the name of Mahatma Gandhi. In the first year of the virus it fed millions who had walked home from the cities. In 2015 {narendra-modi|Narendra Modi} called it a monument to the failures of the Congress, but he kept it.",
+     "s": [
+      "w-nrega",
+      "w-vbgramg",
+      "n-out-2025-12-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Midnight",
+   "d": "15 to 21 December 2025",
+   "p": [
+    {
+     "t": "In the last week before Christmas 2025 the minister Shivraj Singh Chouhan brings in a law that takes its place. Its name is long, and in short it reads G RAM G. Gandhi’s name is gone from it. The opposition asks for a committee and does not get it. On 18 December the lower house passes the law by calling out, amid a tumult; the upper house follows after midnight. Three days later the President signs.",
+     "s": [
+      "w-vbgramg",
+      "n-out-2025-12-18",
+      "n-tri-2025-12-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What is different",
+   "d": "2026",
+   "p": [
+    {
+     "t": "There are now 125 days instead of a hundred. But the states pay forty per cent of it, the mountain states ten. Each state gets a fixed sum; whatever it needs beyond that it has to pay itself. During sowing and harvest the work may rest for up to sixty days, so that the farmers find hands. From July 2026 the new rules apply.",
+     "s": [
+      "w-vbgramg",
+      "k-wire-gramg26",
+      "w-2026ind"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first months",
+   "d": "July to December 2026",
+   "p": [
+    {
+     "t": "In December 2026 a group that stands up for the workers counts. From July to November there was about as much work as a year before, hardly less. In Telangana it was far more, in Haryana far less. Of 38 million families that asked, 27 million got something. Two thirds of the wage payments are still open. The numbers come from the ministry’s own computer.",
+     "s": [
+      "k-wire-gramg26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2025-12-16"
+   ],
+   "from": "New Delhi",
+   "h": "VB-G RAM G to replace MGNREGA, Opposition says why remove ‘Mahatma’",
+   "t": [
+    "Workers still get 125 guaranteed days in the remaining 300 days. So farmers and labourers both benefit"
+   ],
+   "note": {
+    "t": "So people in the government explained the sixty days without work.",
+    "s": [
+     "n-tri-2025-12-16"
+    ]
+   }
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-out-2025-12-18"
+   ],
+   "h": "Parliament: VB-G RAM G Bill, To Replace MGNREGA, Passed by Lok Sabha",
+   "t": [
+    "Lok Sabha has passed the Guarantee for Rozgar and Ajeevika Mission (Gramin) Bill",
+    "Today Parliament is witnessing murder of democracy."
+   ],
+   "note": {
+    "t": "The second sentence is from K. C. Venugopal of the Congress. He wanted a committee to look at the bill.",
+    "s": [
+     "n-out-2025-12-18"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "16 December 2025",
+    "t": "The bill is brought in.",
+    "s": [
+     "w-vbgramg"
+    ]
+   },
+   {
+    "d": "18 and 19 December 2025",
+    "t": "Both houses pass it.",
+    "s": [
+     "w-vbgramg"
+    ]
+   },
+   {
+    "d": "21 December 2025",
+    "t": "The President signs.",
+    "s": [
+     "w-vbgramg"
+    ]
+   },
+   {
+    "d": "1 July 2026",
+    "t": "The new rules apply.",
+    "s": [
+     "w-2026ind"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Days of work a year",
+    "v": "125 instead of 100",
+    "note": "For a family in a village",
+    "s": [
+     "w-vbgramg"
+    ]
+   },
+   {
+    "k": "Paid by most states",
+    "v": "40 per cent",
+    "note": "Before, Delhi paid all the wages of the unskilled",
+    "s": [
+     "k-wire-gramg26"
+    ]
+   },
+   {
+    "k": "Families that asked and got nothing",
+    "v": "11 million of 38 million",
+    "note": "By 16 December 2026",
+    "s": [
+     "k-wire-gramg26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A right becomes a gift",
+  "right": "More days, better ponds"
+ },
+ "speakers": {
+  "left": "The CPI(M) in a statement, and Vikram Singh of the farm workers’ union, December 2025.",
+  "right": "Shivraj Singh Chouhan of the BJP, minister for the villages, December 2025."
+ },
+ "agree": [
+  {
+   "t": "The poor in the villages need work from the state, and more than a hundred days of it.",
+   "s": [
+    "l-cpim-gramg25",
+    "r-pib-gramg25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is it more or less than before?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Less, said the Left. The 125 days are “merely cosmetic”. What counted was that everybody could ask and the state had to give. The new law “completely negates the basic character of the MNREGA”. It “legally absolves the Union government from its responsibility to allocate funds according to the demand”. When the money of the year is gone, there is no work.",
+    "s": [
+     "l-cpim-gramg25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shivraj Singh Chouhan, BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "More, said the Right. “My labourer brothers, now there is a legal guarantee of 125 days of work, not just 100”, said the minister. It is “not a replacement, but a stronger and more forward-looking continuation”. More than 1.5 lakh crore rupees were planned for it in a year. Water, roads and a living in the villages are to come first.",
+    "s": [
+     "r-pib-gramg25",
+     "w-vbgramg"
+    ]
+   }
+  },
+  {
+   "q": "Who pays?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "The states, said the Left, and they cannot. The share of Delhi for the wages falls from a hundred to sixty per cent. That “places an unsustainable financial burden on state governments”. The poorest states have the most people who need work and the least money. In the end they will simply offer less, and Delhi will say that it is not its fault.",
+    "s": [
+     "l-cpim-gramg25",
+     "l-pd-gramg25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The government",
+      "w": "2025"
+     }
+    ],
+    "t": "Both, as in most programmes, said the Right. The states had already paid “25 per cent for material and 50 per cent towards admin costs”. A fixed sum helps them to plan: “Predictable normative allocation will aid budgeting.” Without a limit there had been “unpredictable allocations and mismatched budgeting”. The mountain states pay only ten per cent.",
+    "s": [
+     "n-tri-2025-12-16",
+     "w-vbgramg"
+    ]
+   }
+  },
+  {
+   "q": "Why should the work rest at harvest time?",
+   "left": {
+    "by": [
+     {
+      "n": "Vikram Singh, farm workers’ union",
+      "w": "2025"
+     }
+    ],
+    "t": "So that the big farmers get cheap hands, said the Left. In just those weeks a labourer could ask for a good wage, because he had another choice. That is taken from him. “This clause will give a free hand to landlords and rich peasants to exploit agricultural labourers”, wrote Vikram Singh. And nobody had asked the workers.",
+    "s": [
+     "l-pd-gramg25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The government",
+      "w": "2025"
+     },
+     {
+      "n": "Shivraj Singh Chouhan, BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "So that everybody has something from it, said the Right. At sowing and harvest there is work enough in the fields, and the small farmer finds nobody. The 125 days remain, spread over the other three hundred: “So farmers and labourers both benefit.” “Special provisions have been made for small and marginal farmers”, said the minister.",
+    "s": [
+     "n-tri-2025-12-16",
+     "r-pib-gramg25"
+    ]
+   }
+  },
+  {
+   "q": "Why is Gandhi’s name gone?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Because those who govern never liked him, said the Left. “The sinister change in the scheme’s name from MNREGA to G RAM G also reflects the BJP-RSS ideological bent.” A right that stood in the law becomes something for which one says thank you to Ram. “The very nomenclature of this Bill exposes one of its real intents”, wrote Vikram Singh.",
+    "s": [
+     "l-cpim-gramg25",
+     "l-pd-gramg25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Shivraj Singh Chouhan, BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "It had been put there for votes, said the Right. The name was added “with an eye on 2009 elections”, the minister told the house. And the Congress itself had killed Gandhi’s ideals: he had wanted the party to be dissolved after independence. A little later the budget brought a programme for homespun, hand weaving and crafts that bears his name.",
+    "s": [
+     "n-out-2025-12-18",
+     "w-vbgramg"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Vikram Singh",
+    "role": "All India Agricultural Workers’ Union",
+    "when": "December 2025",
+    "text": "MGNREGA is a demand-driven programme that legally obligates the State to provide employment.",
+    "s": [
+     "l-pd-gramg25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Shivraj Singh Chouhan",
+    "role": "Minister for the villages, BJP",
+    "when": "21 December 2025",
+    "text": "This law is for the rights of the poor and the prosperity of the nation",
+    "s": [
+     "r-pib-gramg25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did everybody get his hundred days before?",
+    "a": "No. On average a family got about 45, and wages often came late then too. The Left wanted to mend that and not to end it.",
+    "s": [
+     "w-nrega",
+     "l-cpim-gramg25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Why are so many wages unpaid?",
+    "a": "The count of December 2026 comes from critics of the law, but it rests on the ministry’s own figures. No answer of the ministry to it was found for this page.",
+    "s": [
+     "k-wire-gramg26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "NREGA Sangharsh Morcha, union of workers’ groups, December 2026",
+   "t": "“An employment programme cannot be called a guarantee if workers cannot demand work”.",
+   "s": [
+    "k-wire-gramg26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Is there more work or less?",
+   "t": "In the first five months it was about the same in the whole country and very different from state to state. A full year has not passed yet.",
+   "s": [
+    "k-wire-gramg26"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "manmohan-singh"
+ ]
+}

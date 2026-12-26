@@ -1,0 +1,341 @@
+{
+ "id": "tirupati-2024",
+ "chapter": 13,
+ "n": 3,
+ "state": "andhra-pradesh",
+ "when": "September 2024 to November 2026",
+ "start": "2024-09-18",
+ "place": "Tirupati, Andhra Pradesh",
+ "touches": [
+  "andhra-pradesh",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Tirumala",
+   "lon": 79.35,
+   "lat": 13.68
+  }
+ ],
+ "title": "The god’s own sweet",
+ "oneLine": "Millions carry home a sweet from the temple on the seven hills. Then the chief minister says that there was animal fat in it.",
+ "story": [
+  {
+   "h": "Three hundred years",
+   "d": "Before 2024",
+   "p": [
+    {
+     "t": "On the hill of Tirumala stands one of the holiest temples of India. Whoever has seen the god takes home a laddu, a round sweet of chickpea flour, sugar, nuts and ghee. It has been offered there for more than three hundred years, and nobody else may sell it under this name. The ghee is bought from dairies. Until the election of 2024 the state and the temple’s board were in the hands of the party of Y. S. Jagan Mohan Reddy.",
+     "s": [
+      "n-tri-2024-09-20",
+      "n-out-2026-02-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One sentence",
+   "d": "September and October 2024",
+   "p": [
+    {
+     "t": "In September 2024 {chandrababu-naidu|Chandrababu Naidu}, now chief minister in place of Reddy, says that animal fat had been in the ghee: beef tallow, lard and fish oil. His party shows the paper of a laboratory. All over India people are horrified. Reddy’s party speaks of a lie for gain. On 30 September the judges of the Supreme Court are angry. “At least, we expect the Gods to be kept away from politics”, they say. On 4 October they hand the case to investigators under the CBI.",
+     "s": [
+      "n-tri-2024-09-20",
+      "k-bi-laddu24",
+      "k-ttoday-laddu26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Palm oil",
+   "d": "23 January 2026",
+   "p": [
+    {
+     "t": "On 23 January 2026 the investigators are done. They accuse 36 people. The dairies are said to have delivered ghee that was hardly ghee at all: palm oil, colour and aroma. Almost six crore kilos of it reached the temple between 2019 and 2024, and the damage is put at 234 crore rupees. Two laboratories looked for animal fat. One found no lard, the other thought tallow and fish oil very unlikely.",
+     "s": [
+      "k-tnm-laddu26",
+      "k-ttoday-laddu26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Both feel right",
+   "d": "February to November 2026",
+   "p": [
+    {
+     "t": "Now both parties say that they were right. For one the ghee was false, for the other there was no animal fat. {chandrababu-naidu|Naidu}’s government has the report examined by a commission of one. The case is to be tried in Andhra. In November 2026 two of the accused want it moved to another state, because the chief minister and his deputy talk about it too much. The Supreme Court sees no reason: it had already told them all to be silent.",
+     "s": [
+      "n-out-2026-02-08",
+      "k-ttoday-laddu26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2024-09-20"
+   ],
+   "h": "Why Tirupati laddoo is at the centre of a political row",
+   "t": [
+    "Naidu is involved in diversion politics.",
+    "I asked him to share whatever report was available with him."
+   ],
+   "note": {
+    "t": "The first speaker is K. Govardhan Reddy of Reddy’s party, the second J. P. Nadda, health minister of the Centre.",
+    "s": [
+     "n-tri-2024-09-20"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "September 2024",
+    "t": "Chandrababu Naidu speaks of animal fat in the laddu.",
+    "s": [
+     "n-tri-2024-09-20",
+     "n-out-2026-02-08"
+    ]
+   },
+   {
+    "d": "30 September 2024",
+    "t": "The Supreme Court rebukes him.",
+    "s": [
+     "k-bi-laddu24"
+    ]
+   },
+   {
+    "d": "23 January 2026",
+    "t": "The investigators accuse 36 people.",
+    "s": [
+     "k-ttoday-laddu26",
+     "k-tnm-laddu26"
+    ]
+   },
+   {
+    "d": "5 November 2026",
+    "t": "The trial stays in Andhra Pradesh.",
+    "s": [
+     "k-ttoday-laddu26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Accused",
+    "v": "36",
+    "note": "Among them a dairy in Tamil Nadu and one in Uttarakhand",
+    "s": [
+     "k-tnm-laddu26"
+    ]
+   },
+   {
+    "k": "False ghee for the temple",
+    "v": "About 5.97 crore kilos",
+    "note": "2019 to 2024, says the charge sheet",
+    "s": [
+     "k-tnm-laddu26"
+    ]
+   },
+   {
+    "k": "Damage",
+    "v": "About 234.51 crore rupees",
+    "s": [
+     "k-tnm-laddu26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Leave the god out of it",
+  "right": "Give the temples back"
+ },
+ "speakers": {
+  "left": "K. Narayana of the CPI, September 2024, and K. S. Lakshmanarao in People’s Democracy, December 2026.",
+  "right": "Vinod Bansal and Kunti Surender in Organiser, October 2024, and Pawan Kalyan, deputy chief minister and partner of the BJP, December 2025."
+ },
+ "agree": [
+  {
+   "t": "The matter had to be cleared up by investigators and a court.",
+   "s": [
+    "l-etv-narayana24",
+    "r-org-surender24"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was this really about?",
+   "left": {
+    "by": [
+     {
+      "n": "K. Narayana, CPI",
+      "w": "2024"
+     },
+     {
+      "n": "K. S. Lakshmanarao",
+      "w": "2026"
+     }
+    ],
+    "t": "About votes, said the Left. “This needs to be investigated and the matter should not be politicised”, asked K. Narayana of the CPI. Two years later People’s Democracy, without naming the laddu, wrote that the words of Naidu and his deputy “have encouraged the BJP’s agenda” in a state where it had been weak.",
+    "s": [
+     "l-etv-narayana24",
+     "l-pd-andhra26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vinod Bansal, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "About the feelings of Hindus all over the world, said the Right. “The allegation of animal fat in ghee is extremely serious and has grievously attacked Hindu sentiments globally”, wrote Vinod Bansal. What is offered to a god is sacred, and whoever spoils it must be punished. Behind the affair he saw a larger question: who may run the temples.",
+    "s": [
+     "r-org-bansal24"
+    ]
+   }
+  },
+  {
+   "q": "Who should have noticed it?",
+   "left": {
+    "by": [
+     {
+      "n": "K. Narayana, CPI",
+      "w": "2024"
+     }
+    ],
+    "t": "The temple’s own board, said the Left. It “should have tested the ghee used to make laddus”, said Narayana. And if there was a doubt, a judge should look at it and not a minister: “We demand that the apex court should take cognizance of the matter and form a committee.” That is what the court did two weeks later.",
+    "s": [
+     "l-etv-narayana24",
+     "k-ttoday-laddu26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kunti Surender, Organiser",
+      "w": "2024"
+     }
+    ],
+    "t": "The government before, said the Right. “The YSRCP government didn’t care about the quality of the laddu”, said Naidu, whom Kunti Surender quoted. A laboratory had found “an appalling list of adulterants in the ghee”. The people who now run the temple found four tankers of ghee wanting and struck the guilty dairies off their list.",
+    "s": [
+     "r-org-surender24"
+    ]
+   }
+  },
+  {
+   "q": "Who should run the temples?",
+   "left": {
+    "by": [
+     {
+      "n": "K. S. Lakshmanarao",
+      "w": "2026"
+     }
+    ],
+    "t": "Not a party, said the Left. “The BJP is a partner in the coalition government” and used that place to spread its idea of the state. “Protecting secularism, democratic values and the rights of states is essential.” Naidu and his partner should see what they were opening the door to. What the state needs is work: “Unemployment remains one of the most serious problems.”",
+    "s": [
+     "l-pd-andhra26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vinod Bansal, Organiser",
+      "w": "2024"
+     },
+     {
+      "n": "Pawan Kalyan",
+      "w": "2025"
+     }
+    ],
+    "t": "The Hindus themselves, said the Right. “Even after 77 years of Independence, Hindus are not being allowed to manage their own temples”, wrote Bansal. “The ‘secular’ Governments must vacate the ‘sacred’ places.” Pawan Kalyan asked for the same law for all: what protects Muslims and Christians “should apply to Hindus as well”.",
+    "s": [
+     "r-org-bansal24",
+     "r-org-pawan25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "K. Narayana",
+    "role": "CPI",
+    "when": "21 September 2024",
+    "text": "This needs to be investigated and the matter should not be politicised",
+    "s": [
+     "l-etv-narayana24"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Vinod Bansal",
+    "role": "Writer in Organiser",
+    "when": "7 October 2024",
+    "text": "The ‘secular’ Governments must vacate the ‘sacred’ places.",
+    "s": [
+     "r-org-bansal24"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The ghee was indeed false. Was it not right to speak out?",
+    "a": "To have it tested, yes, says the CPI. Its complaint is that the matter was fought out by parties before anything was known.",
+    "s": [
+     "l-etv-narayana24",
+     "k-tnm-laddu26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "No animal fat was found. Did anyone take the words back?",
+    "a": "None that we found. Naidu’s party says the report proved it right, because the ghee was false.",
+    "s": [
+     "n-out-2026-02-08",
+     "k-tnm-laddu26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Supreme Court, 30 September 2024",
+   "t": "“Unless you are sure, how did you go public with that?”",
+   "s": [
+    "k-bi-laddu24"
+   ]
+  },
+  {
+   "who": "Deccan Herald, comment of 8 October 2024",
+   "t": "“It is unfortunate that such matters are raked up for political gain.”",
+   "s": [
+    "n-dh-2024-10-08"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was there ever animal fat in the laddu?",
+   "t": "The charge sheet of January 2026 names plant oils and additives, no animal fat. The accused have not been tried yet.",
+   "s": [
+    "k-ttoday-laddu26",
+    "k-tnm-laddu26"
+   ]
+  }
+ ],
+ "people": [
+  "chandrababu-naidu"
+ ]
+}

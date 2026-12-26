@@ -1,0 +1,363 @@
+{
+ "id": "manipur-2025",
+ "chapter": 13,
+ "n": 7,
+ "state": "manipur",
+ "when": "9 February 2025 to 23 December 2026",
+ "start": "2025-02-09",
+ "place": "Imphal",
+ "touches": [
+  "manipur",
+  "nagaland",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Imphal",
+   "lon": 93.94,
+   "lat": 24.81
+  },
+  {
+   "n": "Churachandpur",
+   "lon": 93.68,
+   "lat": 24.33
+  }
+ ],
+ "title": "The unknown killers",
+ "oneLine": "In Manipur two peoples have shared one state since 2023 as if a border ran through it. The government falls, Delhi governs for a year, a new government comes. Then a third people is drawn in.",
+ "story": [
+  {
+   "h": "The chief minister goes",
+   "d": "9 to 13 February 2025",
+   "p": [
+    {
+     "t": "Since May 2023 the Meitei in the valley and the Kuki in the hills have been fighting. More than 250 people are dead, about 60,000 live in camps. {n-biren-singh|N. Biren Singh} of the BJP, himself a Meitei, has governed all this time. On 9 February 2025 he resigns. Four days later the President puts the state under the rule of Delhi.",
+     "s": [
+      "w-manipur26",
+      "n-out-2025-02-13",
+      "n-tri-2026-02-05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A visit after two years",
+   "d": "February 2025 to February 2026",
+   "p": [
+    {
+     "t": "While Delhi governs, many stolen weapons are given back. On 13 September 2025 {narendra-modi|Narendra Modi} comes, for the first time since the fighting began. In Churachandpur he meets people from the camps. On 4 February 2026 a new government takes over. Its head is Yumnam Khemchand Singh of the BJP, a Meitei; a Kuki and a Naga stand beside him.",
+     "s": [
+      "w-manipur26",
+      "r-swa-modiman25",
+      "n-tri-2026-02-05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The third people",
+   "d": "February to September 2026",
+   "p": [
+    {
+     "t": "In the same month a quarrel breaks out in the hills, small at first, between Kuki and Naga. Armed men drag people away. In May three church leaders of the Kuki are killed on the way home from a meeting with pastors of the Naga. Roads are blocked. In August a baby of three months dies, because its father cannot get it to a hospital 32 kilometres away.",
+     "s": [
+      "k-hrw-manipur26",
+      "w-manipur26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No peace for Christmas",
+   "d": "November and December 2026",
+   "p": [
+    {
+     "t": "In November Naga and Kuki sit down together for the first time, in Kolkata. The churches want a truce for Christmas. On 19 December shots wound three Kuki, and by the 23rd the plan is dead. About 36,000 people have been settled again, some 24,000 are still in camps. More than twelve thousand cases have been opened since 2023, and by May 2026 none of them had led to a conviction.",
+     "s": [
+      "k-nk-manipur26",
+      "n-dh-2026-12-23",
+      "n-aj-2026-05-06"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-tri-2026-02-05"
+   ],
+   "h": "President rule ends in Manipur, Yumnam Khemchand Singh sworn in CM",
+   "t": [
+    "Manipur consists of 36 communities. Our hope now is for all to help foster peace."
+   ],
+   "note": {
+    "t": "The speaker is the new chief minister.",
+    "s": [
+     "n-tri-2026-02-05"
+    ]
+   }
+  },
+  {
+   "at": 3,
+   "s": [
+    "n-aj-2026-05-06"
+   ],
+   "h": "Manipur’s ‘unknown’ killers: Three years of India’s bloody ethnic conflict",
+   "t": [
+    "There is involvement of insurgent groups from all three sides — Meitei, Kuki and Naga"
+   ],
+   "note": {
+    "t": "The speaker is a high official who is not named.",
+    "s": [
+     "n-aj-2026-05-06"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "9 February 2025",
+    "t": "N. Biren Singh resigns.",
+    "s": [
+     "n-out-2025-02-13"
+    ]
+   },
+   {
+    "d": "13 February 2025",
+    "t": "The Centre takes over the state.",
+    "s": [
+     "n-out-2025-02-13"
+    ]
+   },
+   {
+    "d": "13 September 2025",
+    "t": "Narendra Modi visits Manipur.",
+    "s": [
+     "r-swa-modiman25"
+    ]
+   },
+   {
+    "d": "4 February 2026",
+    "t": "Yumnam Khemchand Singh becomes chief minister.",
+    "s": [
+     "k-nk-manipur26"
+    ]
+   },
+   {
+    "d": "23 December 2026",
+    "t": "The truce for Christmas has failed.",
+    "s": [
+     "n-dh-2026-12-23"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead since May 2023",
+    "v": "More than 260",
+    "note": "Up to the end of 2026",
+    "s": [
+     "k-nk-manipur26"
+    ]
+   },
+   {
+    "k": "Dead between Naga and Kuki",
+    "v": "Around 50",
+    "note": "February to December 2026",
+    "s": [
+     "k-nk-manipur26"
+    ]
+   },
+   {
+    "k": "Still in camps",
+    "v": "About 24,000 people",
+    "s": [
+     "k-nk-manipur26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Two engines, and no driver",
+  "right": "No peace can come from outside"
+ },
+ "speakers": {
+  "left": "The CPI(M), its leadership in February and its party congress in April 2025.",
+  "right": "Narendra Modi of the BJP, September 2025, and W. Rorrkychand Singh in Organiser, December 2026."
+ },
+ "agree": [
+  {
+   "t": "Only talks between the peoples can bring peace.",
+   "s": [
+    "l-cpim-manipur25",
+    "r-org-manipur26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the Centre take over the state?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "To save the party, said the Left, not the people. The move was to settle a quarrel inside the ruling alliance. It showed “the utter bankruptcy of the BJP double engine government”. The chief minister had gone only when a court began to look into how he had taken sides. And “President’s Rule is no solution” if nobody talks with the people.",
+    "s": [
+     "l-cpim-manipur25",
+     "l-pd-cong25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "To bring back calm, said the Right. “For development to take root anywhere, peace is essential”, said {narendra-modi|Narendra Modi} in Churachandpur. After months under the governor he saw “a new dawn of hope and trust”. To the people from the camps he said: “I promise I am with you. The Government of India is with you.”",
+    "s": [
+     "r-swa-modiman25"
+    ]
+   }
+  },
+  {
+   "q": "What did the prime minister do?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "He stayed away, said the Left. In two years of dying he had not once set foot in Manipur, and his party had put its own gain above the state. “Now the central government cannot escape its responsibility”, wrote the party congress in April 2025. That he came in September changed little: we found no later word of the party on it.",
+    "s": [
+     "l-pd-cong25",
+     "l-cpim-manipur25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2025"
+     }
+    ],
+    "t": "He came and listened, said the Right. He first met those who had lost their homes and only then spoke to the crowd. “I appeal to you to move forward on the path of peace and make the future of your children better.” He promised roads, houses and help, for the hills as well as for the valley.",
+    "s": [
+     "r-swa-modiman25"
+    ]
+   }
+  },
+  {
+   "q": "What has to happen now?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Everyone at one table, said the Left. The government should take “immediate and sustained action”: talk with all peoples and all parties and guard the rights of all. And there should be elections within a fixed time, from the village council to the assembly. An order from above cannot replace that.",
+    "s": [
+     "l-pd-cong25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "W. Rorrkychand Singh, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "Those who were elected must be allowed to work, said the Right. In December 2026 groups of the Kuki wanted to keep the chief minister out and rebuked their own members of the assembly. “Political engagement cannot remain hostage to threats of disruption”, wrote W. Rorrkychand Singh. “Governance cannot be conducted in a vacuum.”",
+    "s": [
+     "r-org-manipur26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Polit Bureau",
+    "when": "14 February 2025",
+    "text": "President’s Rule is no solution",
+    "s": [
+     "l-cpim-manipur25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime minister, BJP",
+    "when": "Churachandpur, 13 September 2025",
+    "text": "For development to take root anywhere, peace is essential",
+    "s": [
+     "r-swa-modiman25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Under the governor there was less killing. Was the step not right?",
+    "a": "The party said that an order from Delhi solves nothing. It asked for elections within a set time; the assembly came back after a year without one.",
+    "s": [
+     "l-pd-cong25",
+     "w-manipur26",
+     "n-tri-2026-02-05"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP governs in Imphal and in Delhi. Why is there still no peace?",
+    "a": "Its writer points to organisations of the Kuki that rebuke their own members of the assembly for working with the government.",
+    "s": [
+     "r-org-manipur26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Human Rights Watch, September 2026",
+   "t": "“The Manipur government has failed to stop the escalating ethnic violence in the state.”",
+   "s": [
+    "k-hrw-manipur26"
+   ]
+  },
+  {
+   "who": "G. K. Pillai, once the highest official for home affairs in Delhi, May 2026",
+   "t": "“It is a mess they have created.”",
+   "s": [
+    "n-aj-2026-05-06"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many have died?",
+   "t": "The figures lie between 250 and more than 300. An inquiry that Delhi set up in June 2023 had not given its report by September 2026.",
+   "s": [
+    "n-aj-2026-05-06",
+    "n-out-2025-02-13",
+    "k-hrw-manipur26"
+   ]
+  }
+ ],
+ "people": [
+  "n-biren-singh",
+  "narendra-modi"
+ ]
+}

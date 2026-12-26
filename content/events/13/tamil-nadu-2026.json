@@ -1,0 +1,332 @@
+{
+ "id": "tamil-nadu-2026",
+ "chapter": 13,
+ "n": 16,
+ "state": "tamil-nadu",
+ "when": "27 September 2025 to 13 May 2026",
+ "start": "2026-04-23",
+ "place": "Chennai",
+ "touches": [
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "Chennai",
+   "lon": 80.27,
+   "lat": 13.08
+  },
+  {
+   "n": "Karur",
+   "lon": 78.08,
+   "lat": 10.96
+  }
+ ],
+ "title": "The whistle",
+ "oneLine": "For almost sixty years two parties have shared Tamil Nadu between them. Then a film star comes with a whistle on his flag, and both are left behind.",
+ "story": [
+  {
+   "h": "The last film",
+   "d": "February 2024",
+   "p": [
+    {
+     "t": "{vijay|Vijay} has been in front of the camera since he was a child. One of his films has taken in more money than any other in Tamil. In February 2024 he founds a party, the TVK, and says that he will soon make no more films. Tamil Nadu knows this: M. G. Ramachandran and Jayalalithaa, whom he calls his models, came from the cinema too. Since 1967 either the DMK or the AIADMK has governed.",
+     "s": [
+      "w-vijay",
+      "w-tn26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Karur",
+   "d": "27 September 2025",
+   "p": [
+    {
+     "t": "In Karur ten thousand people are allowed on the road. Some 27,000 come and wait in the heat, for almost seven hours. When his bus arrives, all push towards him. Forty-one people die, among them at least nine children. He speaks of a pain that no words can tell, and later of a plot. A man from his party is arrested and freed on bail. The investigators of the Centre question Vijay in January and March 2026.",
+     "s": [
+      "w-karur",
+      "w-vijay"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hundred and eight",
+   "d": "23 April to 4 May 2026",
+   "p": [
+    {
+     "t": "On 23 April 2026 more than 85 in a hundred vote, more than ever in this state. On 4 May the new party has 108 of 234 seats. The DMK has 59, the AIADMK 47, the BJP one. {m-k-stalin|M. K. Stalin} loses even his own seat. But for a majority the winner needs 118.",
+     "s": [
+      "w-tn26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Partners",
+   "d": "5 to 22 May 2026",
+   "p": [
+    {
+     "t": "The Congress leaves Stalin and joins the new man. On 10 May Vijay takes the oath. For the first time several parties sit in the cabinet of Tamil Nadu. The two Communist parties stay outside, but vote for him. On 13 May he has 144 votes in the house, because the AIADMK breaks in two as well. The members of the DMK walk out. “The whistle has changed history”, says Vijay.",
+     "s": [
+      "w-vijay",
+      "w-tn26",
+      "n-out-2026-05-13",
+      "n-dh-2026-05-22-p2"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-out-2026-05-13"
+   ],
+   "from": "Chennai",
+   "h": "Vijay’s TVK Wins Trust Vote, Here’s How it Unfolded",
+   "t": [
+    "We will call ourselves a minority government… a government that will protect the rights of minorities."
+   ],
+   "note": {
+    "t": "The speaker is Vijay.",
+    "s": [
+     "n-out-2026-05-13"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 September 2025",
+    "t": "Forty-one people die in the crush in Karur.",
+    "s": [
+     "w-karur"
+    ]
+   },
+   {
+    "d": "4 May 2026",
+    "t": "The TVK becomes the strongest party.",
+    "s": [
+     "w-tn26"
+    ]
+   },
+   {
+    "d": "10 May 2026",
+    "t": "Vijay is sworn in.",
+    "s": [
+     "w-tn26"
+    ]
+   },
+   {
+    "d": "13 May 2026",
+    "t": "He wins the vote in the house.",
+    "s": [
+     "n-out-2026-05-13"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats",
+    "v": "108 for the TVK, 59 for the DMK, 47 for the AIADMK",
+    "note": "Of 234",
+    "s": [
+     "w-tn26"
+    ]
+   },
+   {
+    "k": "Votes",
+    "v": "34.92 per cent",
+    "note": "For the TVK, in its first election",
+    "s": [
+     "w-tn26"
+    ]
+   },
+   {
+    "k": "Turnout",
+    "v": "85.1 per cent",
+    "s": [
+     "w-tn26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Stalin did not listen",
+  "right": "Their arrogance is crushed"
+ },
+ "speakers": {
+  "left": "The CPI(M), its leadership in May and July 2026.",
+  "right": "T. S. Venkatesan in Organiser, and in it Manoj Tiwari of the BJP, May 2026."
+ },
+ "agree": [
+  {
+   "t": "It was above all the DMK that was voted out.",
+   "s": [
+    "l-cpim-review26",
+    "r-org-tn26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the DMK lose?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "It had moved away from the poor, said the Left, its partner for years. The DMK thought that the “Left would be a stumbling block for the neoliberal policies” and gave it fewer seats. “TVK effectively used the anti-incumbency factor prevailing in the state.” In some places even members of the CPI(M) had voted for Vijay.",
+    "s": [
+     "l-cpim-review26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "T. S. Venkatesan, Organiser",
+      "w": "2026"
+     },
+     {
+      "n": "Manoj Tiwari, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "Because of its pride, said the Right. “The arrogance that Stalin and his son had has been crushed today”, said Manoj Tiwari of the BJP. The results “speak more about DMK defeat and less about TVK victory”, wrote T. S. Venkatesan. Stalin and most of his ministers were washed ashore “in the debutant tsunami waves”.",
+    "s": [
+     "r-org-tn26"
+    ]
+   }
+  },
+  {
+   "q": "Who is this new man?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "Somebody who came at the right moment, said the Left. “The TVK led by Vijay emerged as a major force.” What he wants still has to be seen. The party helped him into office without joining the cabinet, so that nobody who lets the BJP in could govern. It keeps its hands free.",
+    "s": [
+     "l-cpim-may26",
+     "n-out-2026-05-13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "T. S. Venkatesan, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "An old wine in a new bottle, said the Right. The government “appears to be a new version of the DMK or AIADMK”, wrote T. S. Venkatesan after two weeks. It holds on to two languages in the schools and keeps Hindi out. “Are these the changes that TVK promised before the polls?”",
+    "s": [
+     "r-org-tnflak26"
+    ]
+   }
+  },
+  {
+   "q": "What does it say about one’s own party?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "That we are too weak, said the Left openly. “In Tamilnadu our vote share fell from 0.85 percent in 2021 to 0.6 percent in 2026.” That is “a reflection of our failure to expand and consolidate our mass base”. Whoever leans on a big partner for too long is no longer seen. This has to be put right.",
+    "s": [
+     "l-cpim-review26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "T. S. Venkatesan, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "That the ground is moving, said the Right. A party without “organisational strength, political experience, committed cadres” like those of the DMK had overrun both the old ones. The BJP itself won only one seat. But “so far none has voiced accusations against ECI”: this time nobody blamed the machines.",
+    "s": [
+     "r-org-tn26",
+     "w-tn26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M)",
+    "role": "Central Committee",
+    "when": "July 2026",
+    "text": "The DMK won 133 seats in 2021 but could only win 59 in 2026.",
+    "s": [
+     "l-cpim-review26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "T. S. Venkatesan",
+    "role": "Writer in Organiser",
+    "when": "5 May 2026",
+    "text": "Meeting people’s aspirations will now be TVK’s key test, while avoiding the mistakes made by the DMK.",
+    "s": [
+     "r-org-tn26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "First with Stalin, then with Vijay: was that right?",
+    "a": "The parties of the Left did not join the government. In its review the CPI(M) writes that it does not live up to its own standards for alliances.",
+    "s": [
+     "n-out-2026-05-13",
+     "l-cpim-review26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP stood beside the AIADMK and won one seat. Why?",
+    "a": "The article speaks of the fall of the DMK and says little about its own side. The BJP’s one member abstained in the house.",
+    "s": [
+     "r-org-tn26",
+     "n-out-2026-05-13"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Premlatha Vijayakanth, head of another party, May 2026, on the astrologer whom Vijay gave a post",
+   "t": "“If he is your astrologer, keep him in your personal life.”",
+   "s": [
+    "n-out-2026-05-13"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who is to blame for the dead of Karur?",
+   "t": "The government of that time spoke of far too many people and of a late arrival, Vijay of a plot. The investigators of the Centre have the case. Nobody had been convicted by the end of 2026, as far as we found.",
+   "s": [
+    "w-karur",
+    "w-vijay"
+   ]
+  }
+ ],
+ "people": [
+  "m-k-stalin",
+  "vijay"
+ ]
+}

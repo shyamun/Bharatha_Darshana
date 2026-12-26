@@ -1,0 +1,389 @@
+{
+ "id": "caste-census-2025",
+ "chapter": 13,
+ "n": 5,
+ "when": "30 April 2025 to December 2026",
+ "start": "2025-04-30",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "bihar",
+  "telangana",
+  "tamil-nadu",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.24,
+   "lat": 28.62
+  }
+ ],
+ "title": "What caste are you?",
+ "oneLine": "The last time all castes were counted, the British ruled. The government that did not want to ask decides to ask after all.",
+ "story": [
+  {
+   "h": "1931",
+   "d": "Until 2024",
+   "p": [
+    {
+     "t": "Every ten years India counts its people. All castes were counted for the last time in 1931; since independence only the Dalits and the Adivasis. How many belong to the backward castes nobody knows for sure, though seats and posts are set aside for them. The census of 2021 is put off because of the virus and then again and again. In 2023 {nitish-kumar|Nitish Kumar} counts the castes in Bihar alone. {rahul-gandhi|Rahul Gandhi} wants it for the whole country.",
+     "s": [
+      "w-census27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A Wednesday",
+   "d": "30 April 2025",
+   "p": [
+    {
+     "t": "{narendra-modi|Narendra Modi} had been against it. In October 2023 he spoke of those who split society by caste, in April 2024 of the way of thinking of “urban Naxals”. A year later, eight days after an attack in Kashmir, his cabinet decides: the next census will ask for the caste. The minister Ashwini Vaishnaw says that it is the Congress that had always been against it. Rahul Gandhi is glad, and asks when.",
+     "s": [
+      "n-dh-2025-05-26",
+      "r-org-caste25",
+      "n-dh-2025-04-30"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty-one questions",
+   "d": "2026",
+   "p": [
+    {
+     "t": "The census becomes the first one on mobile phones. From April to September 2026 the houses are listed: walls, water, kitchen, telephone. Whoever wants can fill in the answers alone. In August the government names forty questions for the second round. Dalits and Adivasis choose their caste from a list. All others say a name, and it is written down as they say it.",
+     "s": [
+      "w-census27",
+      "l-pd-memo26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How does one write it?",
+   "d": "September 2026 to today",
+   "p": [
+    {
+     "t": "There is a quarrel about that. A count of the castes in 2011 is seen as full of faults. In September the assembly of Tamil Nadu speaks against writing down whatever is said, and Telangana wants the backward castes to be asked for by name. In Uttar Pradesh, where a new assembly will be elected in 2027, counters go from house to house in December 2026. Most of the country follows from 9 to 28 February 2027. The first numbers are expected late in 2027.",
+     "s": [
+      "w-census27",
+      "r-org-census26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-dh-2025-04-30"
+   ],
+   "h": "Rahul Gandhi welcomes govt’s ‘sudden’ caste census decision, wants timeline for its implementation",
+   "t": [
+    "we don’t know what happened. After 11 years of opposing it, they have suddenly announced this."
+   ]
+  },
+  {
+   "at": 2,
+   "s": [
+    "n-dh-2025-05-26"
+   ],
+   "h": "Day after PM lauds caste census decision, Cong takes swipe at him with two videos",
+   "t": [
+    "caste enumeration is a step towards bringing into the mainstream of development those left behind"
+   ],
+   "note": {
+    "t": "So the paper gave the Prime Minister’s words to the chief ministers of his alliance. The next day the Congress showed what he had said earlier.",
+    "s": [
+     "n-dh-2025-05-26"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "30 April 2025",
+    "t": "The cabinet decides to count the castes.",
+    "s": [
+     "r-org-caste25"
+    ]
+   },
+   {
+    "d": "1 April 2026",
+    "t": "The listing of the houses begins.",
+    "s": [
+     "w-census27"
+    ]
+   },
+   {
+    "d": "August 2026",
+    "t": "Forty questions are fixed for the second round.",
+    "s": [
+     "w-census27"
+    ]
+   },
+   {
+    "d": "9 to 28 February 2027",
+    "t": "The people are to be counted in most of India.",
+    "s": [
+     "w-census27"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Last count of all castes",
+    "v": "1931",
+    "s": [
+     "w-census27"
+    ]
+   },
+   {
+    "k": "Late by",
+    "v": "Six years",
+    "note": "It was due in 2021",
+    "s": [
+     "w-census27"
+    ]
+   },
+   {
+    "k": "Questions in the two rounds",
+    "v": "31 and 40",
+    "s": [
+     "w-census27"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Forced to count what they hid",
+  "right": "We do what the Congress never did"
+ },
+ "speakers": {
+  "left": "The CPI(M) in resolutions, and B. V. Raghavulu in People’s Democracy, 2025 and 2026.",
+  "right": "The ministers Ashwini Vaishnaw and Amit Shah, J. P. Nadda, Narendra Modi, and Organiser, 2025 and 2026."
+ },
+ "agree": [
+  {
+   "t": "The castes should be counted in the census itself and not in surveys of single states.",
+   "s": [
+    "l-cpim-census25",
+    "r-org-caste25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why now, after so many years?",
+   "left": {
+    "by": [
+     {
+      "n": "B. V. Raghavulu, CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Because it could not be avoided any longer, said the Left. “The Modi government has consistently resisted demands for a caste census”, wrote B. V. Raghavulu, and still “the BJP has reversed its stance”. Only weeks earlier the congress of the CPI(M) had demanded that the census, “along with caste census be held immediately”.",
+    "s": [
+     "l-pd-caste25",
+     "l-cpim-census25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashwini Vaishnaw, BJP",
+      "w": "2025"
+     },
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     }
+    ],
+    "t": "Because this government dares it, said the Right. “Caste was not included in all the census operations conducted since independence”, said Ashwini Vaishnaw. The Congress had only made a survey of it. {amit-shah|Amit Shah} wrote: “The Congress and its allies opposed the caste census for decades while in power”.",
+    "s": [
+     "r-org-caste25",
+     "r-org-caste25b"
+    ]
+   }
+  },
+  {
+   "q": "What is it good for?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     },
+     {
+      "n": "B. V. Raghavulu, CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "To see who is left behind, said the Left. It shows “the link between caste and socio-economic, educational development”. But it is only a beginning: “Mere enumeration does not ensure justice.” Land, schools and posts have to follow. That is what the Left will measure the government by when the numbers are there.",
+    "s": [
+     "l-cpim-census25",
+     "l-pd-caste25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2025"
+     },
+     {
+      "n": "J. P. Nadda, BJP",
+      "w": "2025"
+     }
+    ],
+    "t": "To help the weak and to bring people together, said the Right. It “will empower all economically and socially backward classes”, wrote {amit-shah|Amit Shah}. J. P. Nadda called it “a milestone in expanding social harmony”. The RSS had said in 2024 that such numbers may be collected for the good of those left behind, but not as a tool in elections.",
+    "s": [
+     "r-org-caste25b",
+     "n-bs-2024-09-02"
+    ]
+   }
+  },
+  {
+   "q": "Is it being done properly?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "No, said the Left. Whoever is neither Dalit nor Adivasi just says a word, and it is written down. That “will lead to a multitude of entries of castes and sub-castes”, wrote the CPI(M) in August 2026. The numbers would be useless. “The design itself is flawed and meant to be so.” Questions about bank accounts and papers should be struck out too.",
+    "s": [
+     "l-pd-memo26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Vivek Kumar, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "It is running, said the Right, and that is what annoys the others. “It will be the first full caste count of all communities since 1931”, wrote Organiser in November 2026. On the very morning when it began in Uttar Pradesh, Akhilesh Yadav demanded it: he “was asking for something that had started that morning”. Whatever one does, there is a new complaint.",
+    "s": [
+     "r-org-census26"
+    ]
+   }
+  },
+  {
+   "q": "Why was the whole census so late?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Because the government does not like numbers, said the Left. “The census has become a victim of the anti-scientific outlook of the BJP and the Hindutva forces.” The third of the seats that women had been promised in Parliament hung on it too, and moved far away. The count had to come “immediately”.",
+    "s": [
+     "l-cpim-census25",
+     "w-census27"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashwini Vaishnaw, BJP",
+      "w": "2025"
+     },
+     {
+      "n": "Vivek Kumar, Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "First came the pandemic, said the Right, and then one wanted to do it well: with telephones instead of paper, and with the caste in it. “If you have accurate and reliable data, your planning will be better”, said {yogi-adityanath|Yogi Adityanath} in November 2026. Surveys of single states, said Vaishnaw, had only served politics.",
+    "s": [
+     "w-census27",
+     "r-org-census26",
+     "r-org-caste25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "B. V. Raghavulu",
+    "role": "CPI(M)",
+    "when": "July 2025",
+    "text": "Mere enumeration does not ensure justice.",
+    "s": [
+     "l-pd-caste25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ashwini Vaishnaw",
+    "role": "Minister, BJP",
+    "when": "30 April 2025",
+    "text": "This demonstrates that the government is committed to the values and interests of the society and the country",
+    "s": [
+     "r-org-caste25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Is it so certain that such numbers help?",
+    "a": "No. Raghavulu himself calls it a monumental task to count thousands of names, and he says that counting alone brings no justice.",
+    "s": [
+     "l-pd-caste25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Was the Prime Minister not against it himself?",
+    "a": "Yes, in 2023 and 2024. To the videos that showed it the BJP gave no answer at first.",
+    "s": [
+     "n-dh-2025-05-26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rahul Gandhi, Congress, 30 April 2025",
+   "t": "“We have shown that we can pressure the BJP into doing the Caste Census.” Next the limit of 50 per cent for reserved places should fall.",
+   "s": [
+    "n-dh-2025-04-30"
+   ]
+  },
+  {
+   "who": "Assemblies of Tamil Nadu and Telangana, September 2026",
+   "t": "Both passed resolutions against the way in which the castes are to be written down.",
+   "s": [
+    "w-census27"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What will come of the numbers?",
+   "t": "The government has not said whether more seats and posts will follow. Rahul Gandhi wants the limit of 50 per cent for reserved places to fall.",
+   "s": [
+    "n-dh-2025-04-30"
+   ]
+  }
+ ],
+ "people": [
+  "narendra-modi",
+  "rahul-gandhi",
+  "nitish-kumar",
+  "amit-shah",
+  "akhilesh-yadav",
+  "yogi-adityanath"
+ ]
+}

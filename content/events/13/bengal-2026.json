@@ -1,0 +1,341 @@
+{
+ "id": "bengal-2026",
+ "chapter": 13,
+ "n": 15,
+ "state": "west-bengal",
+ "when": "23 April to 10 December 2026",
+ "start": "2026-04-23",
+ "place": "Kolkata",
+ "touches": [
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Kolkata",
+   "lon": 88.37,
+   "lat": 22.55
+  }
+ ],
+ "title": "Bhabanipur",
+ "oneLine": "Fifteen years ago Mamata Banerjee brought down the Communists in Bengal. Now a man who once marched beside her brings her down, in her own street.",
+ "story": [
+  {
+   "h": "Nine million names",
+   "d": "November 2025 to April 2026",
+   "p": [
+    {
+     "t": "Before the vote the lists of voters in Bengal are checked, as in many states. In the end about 91 lakh names are gone, almost one in eight. {mamata-banerjee|Mamata Banerjee} fights it in court and in the street. Some 27 lakh people are still waiting for an answer when the voting begins: they may not vote. How the check worked is told on a page of its own.",
+     "s": [
+      "w-wb26",
+      "n-out-2026-12-24-p2",
+      "n-aj-2026-05-05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Record",
+   "d": "23 April to 4 May 2026",
+   "p": [
+    {
+     "t": "On 23 and 29 April people vote as never before in India’s big states, more than nine in ten. 350,000 soldiers and police stand guard. It stays calmer than in other years. On 4 May the BJP has 208 of 294 seats, the party of Mamata Banerjee 80, the CPI(M) one. She loses her own seat of Bhabanipur, in the middle of Kolkata, by some fifteen thousand votes. The winner is {suvendu-adhikari|Suvendu Adhikari}.",
+     "s": [
+      "w-wb26",
+      "k-ians-wb26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On the parade ground",
+   "d": "9 May 2026",
+   "p": [
+    {
+     "t": "Adhikari had been her man in Nandigram, when the farmers rose there in 2007, and later her minister. In December 2020 he went over to the BJP. On 9 May 2026 he takes the oath before a great crowd. {narendra-modi|Narendra Modi} is there. It is the first BJP government in the land where Syama Prasad Mookerjee came from, who founded the party’s forerunner.",
+     "s": [
+      "k-swa-suvendu26",
+      "r-org-modiwb26",
+      "w-mookerjee"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A party falls apart",
+   "d": "June to December 2026",
+   "p": [
+    {
+     "t": "In summer the party of Mamata Banerjee breaks up. Twenty of its members in Delhi go over to a small party, and the name and the sign are frozen. By the end of October five of its former ministers have been arrested; they are accused, not convicted. Poor women now get 3,000 rupees a month under a new name. At the railway stations more than a thousand stalls are cleared away. On 10 December the house wants to call the state Paschim Banga; Parliament has to agree.",
+     "s": [
+      "k-ians-wb26",
+      "n-out-2026-12-24-p2",
+      "l-pd-moulik26",
+      "k-out-ncpi26",
+      "k-noa-anna26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-aj-2026-05-05"
+   ],
+   "h": "What Modi’s big win in Indian state elections could mean for its democracy",
+   "t": [
+    "The Election Commission is the BJP’s commission.",
+    "It’s a race between a Ferrari and a bicycle."
+   ],
+   "note": {
+    "t": "The first speaker is Mamata Banerjee, the second the writer Arundhati Roy, on the money of the parties.",
+    "s": [
+     "n-aj-2026-05-05"
+    ]
+   },
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "23 and 29 April 2026",
+    "t": "Bengal votes.",
+    "s": [
+     "w-wb26"
+    ]
+   },
+   {
+    "d": "4 May 2026",
+    "t": "The BJP wins 208 seats.",
+    "s": [
+     "w-wb26"
+    ]
+   },
+   {
+    "d": "9 May 2026",
+    "t": "Suvendu Adhikari is sworn in.",
+    "s": [
+     "k-swa-suvendu26"
+    ]
+   },
+   {
+    "d": "10 December 2026",
+    "t": "The assembly votes for a new name.",
+    "s": [
+     "n-out-2026-12-24-p2"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats",
+    "v": "208 for the BJP, 80 for the TMC",
+    "note": "Of 294",
+    "s": [
+     "w-wb26"
+    ]
+   },
+   {
+    "k": "Votes",
+    "v": "45.92 and 40.68 per cent",
+    "s": [
+     "w-wb26"
+    ]
+   },
+   {
+    "k": "Names struck off the lists",
+    "v": "About 91 lakh",
+    "note": "Up to April 2026",
+    "s": [
+     "n-out-2026-12-24-p2"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "One evil out, another in",
+  "right": "Bengal has lost its fear"
+ },
+ "speakers": {
+  "left": "The CPI(M), in Delhi and in Bengal, and Subinoy Moulik in People’s Democracy, May 2026.",
+  "right": "Narendra Modi of the BJP, 4 May 2026."
+ },
+ "agree": [
+  {
+   "t": "The people had had enough of the government of Mamata Banerjee.",
+   "s": [
+    "l-cpim-may26",
+    "l-pd-wb26",
+    "r-org-modiwb26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the voters want?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M) West Bengal",
+      "w": "2026"
+     }
+    ],
+    "t": "To be rid of the old rulers, said the Left. They voted “against the TMC’s limitless corruption, autocratic rule, and misgovernance”. But “the BJP has reaped the benefits of this public anger”. Because there was no understanding with the Congress, no third side could be seen. The CPI(M) won one seat. The Left had governed here for 34 years.",
+    "s": [
+     "l-pd-wb26",
+     "w-wb26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2026"
+     }
+    ],
+    "t": "To be free of fear, said the Right. “From today, Bengal is fearless. Bengal has changed”, said {narendra-modi|Narendra Modi}. “Syama Prasad Mookerjee dreamt of a self-reliant Bengal. We had to wait for long. But not anymore.” “Sisters and daughters have punished those who opposed women’s reservation”, he added.",
+    "s": [
+     "r-org-modiwb26"
+    ]
+   }
+  },
+  {
+   "q": "Was the election clean?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2026"
+     }
+    ],
+    "t": "It was poisoned, said the Left. The BJP had won with “its communal, divisive and vitriolic hate campaign” and with the check of the lists. All the same the party took the result as it was: “The CPI(M) respects the people’s verdict.” Even in this heat it had gained a few votes.",
+    "s": [
+     "l-cpim-may26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2026"
+     }
+    ],
+    "t": "Cleaner than any before, said the Right. In earlier years people had been killed around every vote. “This time, no innocent lives were lost”, said {narendra-modi|Modi}. “Today, democracy has won. Today, India’s constitutional bodies have won.” In other years an election in Bengal had meant dead and wounded.",
+    "s": [
+     "r-org-modiwb26"
+    ]
+   }
+  },
+  {
+   "q": "What comes now?",
+   "left": {
+    "by": [
+     {
+      "n": "Subinoy Moulik",
+      "w": "2026"
+     },
+     {
+      "n": "CPI(M) West Bengal",
+      "w": "2026"
+     }
+    ],
+    "t": "The digger, said the Left. “The extrajudicial demolition of property via executive fiat” had now come to Bengal, wrote Subinoy Moulik three weeks after the oath. He asked: “No eviction without comprehensive rehabilitation.” “The rule of law must be strictly upheld in the state”, said the party.",
+    "s": [
+     "l-pd-moulik26",
+     "l-pd-wb26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2026"
+     }
+    ],
+    "t": "A new beginning without revenge, said the Right. “Not badla, but badlav. Not bhay, but bhavishya”, said {narendra-modi|Narendra Modi}: not revenge but change, not fear but a future. “Win and loss are part of the game.” The parties should leave the old fights behind them. “A new sunrise has taken place in Bengal.”",
+    "s": [
+     "r-org-modiwb26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "CPI(M) West Bengal",
+    "role": "State leadership",
+    "when": "May 2026",
+    "text": "Leftist workers will stand by the people regardless of the circumstances.",
+    "s": [
+     "l-pd-wb26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime minister, BJP",
+    "when": "4 May 2026",
+    "text": "From today, Bengal is fearless. Bengal has changed",
+    "s": [
+     "r-org-modiwb26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Did many who once voted for the Left now vote for the BJP?",
+    "a": "The party says that the BJP drew on anger against the government, and that its own work among the workers and farmers had been too weak.",
+    "s": [
+     "l-cpim-review26",
+     "l-pd-wb26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Twenty-seven lakh people could not vote. Was that no problem?",
+    "a": "In his speech the prime minister praised the Election Commission. In the passages we could read he said nothing about those who were still waiting for an answer.",
+    "s": [
+     "r-org-modiwb26",
+     "n-aj-2026-05-05"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Yogendra Yadav, who studies elections, May 2026",
+   "t": "“If these 27 lakh persons were allowed to vote, how would it have affected the outcome?”",
+   "s": [
+    "n-aj-2026-05-05"
+   ]
+  },
+  {
+   "who": "Mamata Banerjee and her party",
+   "t": "They speak of “disenfranchisement” and of “invisible rigging”.",
+   "s": [
+    "n-out-2026-12-24-p2"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the missing names decide it?",
+   "t": "The BJP was about five in a hundred votes ahead. The 27 lakh open cases were about 4.3 in a hundred. How these people would have voted, nobody knows.",
+   "s": [
+    "n-aj-2026-05-05"
+   ]
+  }
+ ],
+ "people": [
+  "mamata-banerjee",
+  "suvendu-adhikari",
+  "narendra-modi"
+ ]
+}
