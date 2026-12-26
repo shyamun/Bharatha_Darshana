@@ -26,6 +26,7 @@
 - Facts from June 2024 to December 2026 for all 36 states and union territories, 53 in all, each with a date and a source.
 - Every story was checked twice against its sources before it went live. The first check changed nearly all 32 stories, most of them in small things: a figure, a day, a word that said more than the source, and here and there a sentence given to the wrong speaker. The second one changed 15 of them once more, such as the turnout of the men in Bihar. The 53 facts for the states were checked twice as well; the second check changed ten.
 - The chapter runs from 9 June 2024, when Narendra Modi was sworn in for the third time, to the last days of December 2026. With it all thirteen chapters are written.
+- The page of Chapter 12 on the new Parliament now goes on to December 2026, when the revised plan for a larger house passed.
 
 ## 0.16: Chapter 12 (27 December 2026)
 

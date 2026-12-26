@@ -60,15 +60,16 @@
   },
   {
    "h": "Three laws",
-   "d": "20 and 21 December 2023",
+   "d": "20 December 2023 to December 2026",
    "p": [
     {
-     "t": "In those same days {amit-shah|Amit Shah} brings in three laws that replace the criminal law of the British from 1860. On 20 December the lower house passes them, the next day the upper house, by calling out. In July 2024 they come into force. And the women? In April 2026 the government wants to hurry up their share and to enlarge the house at the same time. It misses the two thirds.",
+     "t": "In those same days {amit-shah|Amit Shah} brings in three laws that replace the criminal law of the British from 1860. On 20 December the lower house passes them, the next day the upper house, by calling out. In July 2024 they come into force. And the women? In April 2026 the government wants to hurry up their share and to enlarge the house at the same time. It misses the two thirds. In December {#13-delimitation-2026|a revised plan passes}: no new count is needed any more, but the seats must still be divided anew.",
      "s": [
       "k-scr-crim23",
       "r-pib-crim23",
       "w-bns",
       "k-trib-women26",
+      "k-pib-delim26",
       "w-womenbill23"
      ]
     }
@@ -332,10 +333,12 @@
  "hard": {
   "left": [
    {
-    "q": "In 2026 the opposition itself voted down a law that would have brought the women’s share sooner. Why?",
-    "a": "Because it came in one parcel with a bigger house and a new division of the seats. The states in the south feared to lose weight.",
+    "q": "In April 2026 the opposition itself voted down a law that would have brought the women’s share sooner. Why?",
+    "a": "Because it came in one parcel with a bigger house and a new division of the seats. The states in the south feared to lose weight. In December the CPI(M) was against the revised plan too, but it passed.",
     "s": [
      "k-trib-women26",
+     "l-cpim-delim26",
+     "k-pib-delim26",
      "w-womenbill23"
     ]
    }
@@ -343,10 +346,11 @@
   "right": [
    {
     "q": "If the share was so urgent, why did it have to wait?",
-    "a": "The government said that the seats must first be drawn anew by a neutral commission. When it wanted to go faster in 2026, it lacked the votes.",
+    "a": "The government said that the seats must first be drawn anew by a neutral commission. When it wanted to go faster in April 2026, it lacked the votes. In December it had them, and dropped the condition of a new count.",
     "s": [
      "r-pib-women23",
-     "k-trib-women26"
+     "k-trib-women26",
+     "k-pib-delim26"
     ]
    }
   ]

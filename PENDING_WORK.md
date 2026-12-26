@@ -75,7 +75,6 @@ Still going on at the end of December 2026, with the day up to which the page te
 
 Also open:
 
-- The page of Chapter 12 about the new Parliament (parliament-2023) ends in April 2026. Since then the change of the Constitution has passed (1 and 3 December 2026, signed on 12 December). Its last paragraph needs a sentence on that.
 - Words that were looked for and not found are named on the pages.
 - More stories from the states and the Centre, if the owner wants them: the Kumbh Mela of 2025, Air India 171 and Wayanad (now facts of their states), the elections in Haryana and Jharkhand of 2024, Siddaramaiah and D. K. Shivakumar in Karnataka, the Siang dam, Great Nicobar, the coming elections of 2027.
 - Pictures for people who have none.
