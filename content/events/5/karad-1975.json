@@ -1,0 +1,451 @@
+{
+ "id": "karad-1975",
+ "chapter": 5,
+ "n": 4,
+ "state": "maharashtra",
+ "when": "December 1975",
+ "start": "1975-12-02",
+ "place": "Karad",
+ "touches": [
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Karad",
+   "lon": 74.18,
+   "lat": 17.29
+  },
+  {
+   "n": "Mumbai",
+   "lon": 72.88,
+   "lat": 19.08
+  },
+  {
+   "n": "Pune",
+   "lon": 73.86,
+   "lat": 18.52
+  },
+  {
+   "n": "Akola",
+   "lon": 77.01,
+   "lat": 20.71
+  }
+ ],
+ "title": "The minister in the front row",
+ "oneLine": "A scholar of 65 is asked to open a festival of books. She sends a minister of Indira Gandhi down from the stage, and then she speaks.",
+ "story": [
+  {
+   "h": "Two camps in one city",
+   "d": "Summer 1975",
+   "p": [
+    {
+     "t": "Nobody in Maharashtra knows who will stand where. The chief minister, S. B. Chavan, puts a magazine of Bombay under the censor with such zeal that Delhi has to stop him. {bal-thackeray|Bal Thackeray}, the man of the loudest party of Bombay, welcomes the Emergency in his weekly. {vinoba-bhave|Vinoba Bhave}, the old saint of land gifts, calls it a time of discipline. In Pune the head of the RSS sits in jail.",
+     "s": [
+      "k-swa-supporters15",
+      "k-print-vinoba24",
+      "k-out-khushwant",
+      "k-wire-rssletters24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two banners and a weekly",
+   "d": "Autumn 1975",
+   "p": [
+    {
+     "t": "In a flat in Bombay a professor and her husband leave the rooms to their guests and go out. {george-fernandes|George Fernandes} is there, and the socialist {mrinal-gore|Mrinal Gore}. Young people print bulletins on a small duplicating machine and pass them on in secret. When the police catch one of them later, their proof is two cloth banners and some issues of a Marathi weekly.",
+     "s": [
+      "l-khairnar26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No politicians on the stage",
+   "d": "December 1975",
+   "p": [
+    {
+     "t": "Once a year the lovers of the Marathi language meet, this time in the town of Karad. {durga-bhagwat|Durga Bhagwat} is to preside. {yashwantrao-chavan|Yashwantrao Chavan}, foreign minister of India, has organised the welcome. He comes from this district. She says that politicians have no place on the stage of a festival of books. He gets up quietly and sits down in the front row.",
+     "s": [
+      "k-ht-sammelan25",
+      "w-durga",
+      "w-chavan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The speech",
+   "d": "December 1975",
+   "p": [
+    {
+     "t": "Then she tells the audience, and him, that a basic right is being taken from the people: to say what they think. {jayaprakash-narayan|Jayaprakash Narayan} should be free. Some time later she is arrested.",
+     "s": [
+      "r-nb-durga23",
+      "w-durga"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Paid back",
+   "d": "1976 and 1977",
+   "p": [
+    {
+     "t": "Mrinal Gore is caught on 21 December 1975. In Akola she is kept alone in a barrack without a window, between a sick man with leprosy and a man who has lost his mind. In March 1977 she wins a seat in Bombay. Durga Bhagwat goes from meeting to meeting against the Congress. She is offered an office and wants none. She refuses two of the highest honours of India as well.",
+     "s": [
+      "w-mrinal",
+      "w-durga",
+      "r-nb-durga23"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "25 June 1975",
+    "t": "The Emergency begins. Maharashtra has a Congress government.",
+    "s": [
+     "k-swa-supporters15"
+    ]
+   },
+   {
+    "d": "December 1975",
+    "t": "Durga Bhagwat speaks at Karad.",
+    "s": [
+     "r-nb-durga23"
+    ]
+   },
+   {
+    "d": "21 December 1975",
+    "t": "Mrinal Gore is arrested.",
+    "s": [
+     "w-mrinal"
+    ]
+   },
+   {
+    "d": "March 1977",
+    "t": "The Congress wins only 20 of 48 seats in the state.",
+    "s": [
+     "w-ge1977"
+    ]
+   },
+   {
+    "d": "2018",
+    "t": "A BJP government gives the prisoners of 1975 a pension.",
+    "s": [
+     "r-fadnavis22"
+    ]
+   },
+   {
+    "d": "2020 and 2022",
+    "t": "The next government stops it, the one after that brings it back.",
+    "s": [
+     "r-fadnavis22"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Held without trial in Maharashtra",
+    "v": "5,473",
+    "note": "Only two states had more",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "Arrested under other rules",
+    "v": "9,799",
+    "note": "More than anywhere but Uttar Pradesh",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "Seats in Parliament, 1977",
+    "v": "20 of 48",
+    "note": "For the Congress, 19 for the Janata Party",
+    "s": [
+     "w-ge1977"
+    ]
+   },
+   {
+    "k": "Pension for a prisoner of 1975",
+    "v": "20,000 rupees",
+    "note": "A month since 2025, for more than a month in jail",
+    "s": [
+     "k-dc-pension25"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The word belongs to no minister",
+  "right": "A house divided"
+ },
+ "speakers": {
+  "left": "Suresh Khairnar, a socialist of the underground, 2026, and the writers Vinay Hardikar and Amarendra Dhaneshwar, 2018.",
+  "right": "Bal Thackeray in 1975, Sanjay Raut of the Shiv Sena in 2018, Devendra Fadnavis of the BJP in 2022 and NewsBharati, 2023."
+ },
+ "agree": [
+  {
+   "t": "Durga Bhagwat had the right to speak, and her arrest was wrong.",
+   "s": [
+    "r-nb-durga23",
+    "w-durga",
+    "l-khairnar26"
+   ]
+  },
+  {
+   "t": "Bal Thackeray and the Shiv Sena stood behind the Emergency.",
+   "s": [
+    "k-swa-supporters15",
+    "r-raut18"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "May a writer turn a festival of books into a protest?",
+   "left": {
+    "by": [
+     {
+      "n": "Suresh Khairnar",
+      "w": "2026"
+     },
+     {
+      "n": "Vinay Hardikar",
+      "w": "2018"
+     }
+    ],
+    "t": "She must, says the Left, when nobody else can speak. {durga-bhagwat|Durga Bhagwat} was a socialist and belonged to no party. Newspapers were censored, and a stage for literature was one of the last free places. For Suresh Khairnar the resistance in Maharashtra lived from such people: a professor who lent her flat, friends who hid a man in an orchard of oranges. Writers like Vinay Hardikar went to jail in Pune themselves. For this side the word belongs to those who write, not to the ministers who open the festival.",
+    "s": [
+     "w-durga",
+     "l-khairnar26",
+     "k-quint-reject18",
+     "k-ht-sammelan25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "NewsBharati",
+      "w": "2023"
+     }
+    ],
+    "t": "She was allowed to, says the Right, and it is proud of her today. The news centre of the RSS in Assam counts her among the first well-known writers of India to be arrested. NewsBharati praises her “scathing attack on the government” in front of a minister. That she was a socialist does not trouble them. NewsBharati adds that she fought the Congress to the end of her life. Not all on this side thought so at the time. The weekly of {bal-thackeray|Thackeray} praised the very government that she attacked. In Maharashtra the camps ran across all the usual lines.",
+    "s": [
+     "r-nb-durga23",
+     "r-vsk-durga",
+     "w-durga",
+     "k-swa-supporters15"
+    ]
+   }
+  },
+  {
+   "q": "Why did a party of the Right support the Emergency?",
+   "left": {
+    "by": [
+     {
+      "n": "Suresh Khairnar",
+      "w": "2026"
+     }
+    ],
+    "t": "Out of fear and habit, says the Left. The {#4-shiv-sena-1966|Shiv Sena} had grown up under the wing of Congress chief ministers and had broken strikes for them. A strong hand suited it. For this side the split shows something larger. It is not religion or language that makes a party love freedom, but whether it has ever been hunted itself. Khairnar adds a bitter memory of the others. The RSS cared for the families of its own prisoners, and those of all the rest stood there with nothing.",
+    "s": [
+     "k-swa-supporters15",
+     "l-khairnar26",
+     "r-raut18",
+     "l-teltumbde12",
+     "l-dhawale-sena00"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "bal-thackeray",
+      "w": "1975"
+     },
+     {
+      "n": "Sanjay Raut",
+      "w": "2018"
+     }
+    ],
+    "t": "Because it wanted order, says this part of the Right. {bal-thackeray|Bal Thackeray} welcomed the Emergency in his paper Marmik. His party still explained it in 2018: if it makes the country more disciplined, then it is needed. Sanjay Raut wrote that {indira-gandhi|Indira Gandhi} had done great things, and “her one decision of Emergency cannot wash away her contribution”. But a leader of the same party, Manohar Joshi, said later that Balasaheb should not have taken this decision. So even this party is not at ease with its own answer.",
+    "s": [
+     "k-swa-supporters15",
+     "r-raut18"
+    ]
+   }
+  },
+  {
+   "q": "Should the prisoners of 1975 get a pension?",
+   "left": {
+    "by": [
+     {
+      "n": "Amarendra Dhaneshwar",
+      "w": "2018"
+     },
+     {
+      "n": "Vinay Hardikar",
+      "w": "2018"
+     }
+    ],
+    "t": "No, say many on the Left who sat in jail themselves. The singer Amarendra Dhaneshwar was 23 when he was locked up. He “politely declined”. Vinay Hardikar, who was in Yerawada jail from January 1976, said: “There is no need for any compensation after 40 years.” One does not take wages for a duty. They also suspect a second purpose. Whoever pays pensions writes the list of heroes. Suresh Khairnar looks at the newspapers of today and asks: “If this is not an undeclared Emergency, then what is it?”",
+    "s": [
+     "k-quint-reject18",
+     "l-khairnar26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Devendra Fadnavis",
+      "w": "2022"
+     }
+    ],
+    "t": "Yes, says the Right, as a sign of thanks. Devendra Fadnavis brought it in as chief minister in 2018, and it came back in 2022. “Several people were jailed because they protested for reinstating democracy”, he said. “My own father was in jail for two years.” About 3,000 people receive the money, and since 2025 it is twice as much. When a government with {bal-thackeray|Thackeray’s} son at its head had stopped it in 2020, this side saw the hand of the Congress behind it.",
+    "s": [
+     "r-fadnavis22",
+     "k-dc-pension25"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Suresh Khairnar",
+    "role": "Doctor, in the underground of Maharashtra in 1975",
+    "when": "28 June 2026",
+    "text": "We started bringing out cyclostyled bulletins and distributing them.",
+    "s": [
+     "l-khairnar26"
+    ]
+   },
+   {
+    "who": "Vinay Hardikar",
+    "role": "Writer, prisoner in Yerawada from January 1976",
+    "when": "2018",
+    "text": "There is no need for any compensation after 40 years.",
+    "s": [
+     "k-quint-reject18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Devendra Fadnavis",
+    "role": "BJP, deputy chief minister of Maharashtra",
+    "when": "14 July 2022",
+    "text": "My own father was in jail for two years.",
+    "s": [
+     "r-fadnavis22"
+    ]
+   },
+   {
+    "who": "Sanjay Raut",
+    "role": "Shiv Sena, in the party paper Saamana",
+    "when": "2018",
+    "text": "Emergency ought to be forgotten.",
+    "s": [
+     "r-raut18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Vinoba was the saint of the poor and of the Left’s land dreams. Why did he bless the Emergency?",
+    "a": "He said less than was made of it. {vinoba-bhave|Vinoba} was keeping a year of silence when he wrote down the words “anushasan parva”, a time of discipline. The government printed them everywhere as its certificate. His critics called him “the saint of the government”. His pupils say that he meant the discipline of teachers, not of the police. But he did not protest loudly either, and {jayaprakash-narayan|Jayaprakash Narayan}, his old companion, sat in jail. Among the Gandhians it cost him much respect in his last years.",
+    "s": [
+     "k-print-vinoba24",
+     "k-godbole-anushasan90"
+    ]
+   },
+   {
+    "q": "If a pension for prisoners is wrong, was the pension for freedom fighters wrong too?",
+    "a": "That is a fair point. The fighters of 1942 receive one, and nobody on the Left calls it a bribe. The difference, says a spokesman of the Congress, is the enemy: the scheme tries “to belittle the contribution of freedom fighters”. Those who refuse it have a simpler reason. They do not need it and do not want to be used. But not every prisoner was a singer or a professor. For a poor worker who lost his job in 1975, ten thousand rupees a month are no insult. This the Left should say more clearly.",
+    "s": [
+     "k-latest-sawant22",
+     "k-quint-reject18",
+     "r-fadnavis22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "You honour the prisoners of 1975. Do you also tell that Bal Thackeray cheered those who jailed them?",
+    "a": "Swarajya does. It put him on a list of “supporters that will surprise you”, beside the CPI and Mother Teresa. In speeches of the BJP one hears it seldom, because it was the partner of his party for many years, and since 2022 of one part of it. When Eknath Shinde brought the pension back in 2022, the Congress teased him with it: he speaks of {bal-thackeray|Balasaheb’s} legacy and keeps quiet about this. An honest memory would have room for both, the prisoner Fadnavis and the ally Thackeray.",
+    "s": [
+     "k-swa-supporters15",
+     "k-latest-sawant22",
+     "r-fadnavis22"
+    ]
+   },
+   {
+    "q": "Today ministers sit on the stage at festivals of books again. What would Durga Bhagwat say?",
+    "a": "She would probably send them down. In February 2025 the festival of Marathi met in Delhi, and {narendra-modi|Narendra Modi} was invited to open it. A newspaper counted more than fifteen politicians on the programme. The head of the welcome was Sharad Pawar, no friend of the BJP, so all sides like this stage. The Right answers that a Prime Minister who honours a language harms nobody, and that nobody was kept from speaking. That is true. But the rule of Karad was meant for polite times, too. It says that the guest of honour is the word.",
+    "s": [
+     "k-ht-sammelan25",
+     "w-durga"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Yashwantrao Chavan, December 1975",
+   "t": "He left the stage without a word and listened from the front row.",
+   "s": [
+    "k-ht-sammelan25"
+   ]
+  },
+  {
+   "who": "Khushwant Singh, editor in Bombay",
+   "t": "He supported the Emergency and wrote later why. But when the chief minister put his magazine under the censor, he telephoned Delhi, and the order was withdrawn.",
+   "s": [
+    "k-out-khushwant"
+   ]
+  },
+  {
+   "who": "Manohar Joshi of the Shiv Sena, later",
+   "t": "“Balasaheb should not have taken the decision to support the Emergency.”",
+   "s": [
+    "k-swa-supporters15"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What were her words at Karad?",
+   "t": "No full text in English could be found. The reports give the sense, not the wording.",
+   "s": [
+    "r-nb-durga23",
+    "k-ht-sammelan25"
+   ]
+  },
+  {
+   "q": "When was she arrested, and how long was she in jail?",
+   "t": "The sources say only that it was later and because of her protest.",
+   "s": [
+    "r-nb-durga23",
+    "w-durga"
+   ]
+  }
+ ],
+ "people": [
+  "durga-bhagwat",
+  "yashwantrao-chavan",
+  "bal-thackeray",
+  "mrinal-gore",
+  "vinoba-bhave",
+  "george-fernandes",
+  "jayaprakash-narayan"
+ ]
+}

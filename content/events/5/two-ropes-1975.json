@@ -1,0 +1,483 @@
+{
+ "id": "two-ropes-1975",
+ "chapter": 5,
+ "n": 3,
+ "state": "telangana",
+ "when": "25 June to 1 December 1975",
+ "start": "1975-12-01",
+ "place": "Hyderabad",
+ "touches": [
+  "telangana",
+  "andhra-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Hyderabad",
+   "lon": 78.49,
+   "lat": 17.4
+  },
+  {
+   "n": "Asifabad",
+   "lon": 79.28,
+   "lat": 19.36
+  },
+  {
+   "n": "Girayipalli",
+   "lon": 78.62,
+   "lat": 17.72
+  }
+ ],
+ "title": "The tailor and the farmer",
+ "oneLine": "Twice the rope is ready for two poor men, and twice the whole country saves them. The third time a censor sits in every newspaper.",
+ "care": "This page tells of executions and of killings by the police.",
+ "story": [
+  {
+   "h": "Three hundred at the door",
+   "d": "April 1970",
+   "p": [
+    {
+     "t": "In the forest district of Adilabad 300 villagers march to the house of a landlord. He is killed. Twenty-eight are charged with murder. In the end only two remain: Bhoomaiah, a village tailor, and Kishta Goud, a farmer. In January 1972 a court sentences them to death. They call themselves revolutionaries.",
+     "s": [
+      "n-feer-1975-12-26",
+      "l-vvrao17",
+      "k-tsf-vv26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twice saved",
+   "d": "November 1974 and May 1975",
+   "p": [
+    {
+     "t": "In November 1974 the jailer has already measured their necks when a stay comes. Poets and lawyers go from town to town. Jean-Paul Sartre and Noam Chomsky join in from abroad. {george-fernandes|George Fernandes}, {jayaprakash-narayan|Jayaprakash Narayan} and {atal-bihari-vajpayee|Vajpayee} speak for them. In May 1975 three lawyers wake a judge. He holds court in his front yard and stops the hanging, moments before the time.",
+     "s": [
+      "n-feer-1975-12-26",
+      "l-vvrao17",
+      "k-tsf-vv26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four trees",
+   "d": "July 1975",
+   "p": [
+    {
+     "t": "Then comes the Emergency. In the first night poets and lawyers are arrested. On 25 July the police report a fight in the forest near Girayipalli, with four rebels dead. They are students from Warangal. Two years later a committee finds that they had been in the hands of the police for days, tied to trees and shot.",
+     "s": [
+      "l-venugopal-em25",
+      "l-venugopal25",
+      "p-ls-naxal77"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judge’s wish",
+   "d": "3 October 1975",
+   "p": [
+    {
+     "t": "The case is before the Supreme Court. {v-r-krishna-iyer|V. R. Krishna Iyer} is against hanging. But the law knows no political murder, he writes, “murder is murder”. The court “cannot help the hangman’s rope in this case”. He reminds the President that he can show mercy more than once.",
+     "s": [
+      "p-sc-goud75",
+      "l-kannabiran25",
+      "k-tsf-vv26",
+      "w-krishnaiyer"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One inch of news",
+   "d": "1 December 1975",
+   "p": [
+    {
+     "t": "Eighty members of Parliament ask for mercy, many of them from the Congress. The papers may hardly write about it. {indira-gandhi|Indira Gandhi} and the President stay hard. In the early hours of 1 December the two men are hanged. Hours later a short paragraph of three sentences stands in the newspapers.",
+     "s": [
+      "n-feer-1975-12-26",
+      "k-tsf-vv26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 5,
+   "s": [
+    "n-feer-1975-12-26"
+   ],
+   "from": "By Lawrence Lifschultz",
+   "h": "For Whom the Bell Tolls",
+   "t": [
+    "On more than one occasion since India’s Emergency began in June, Prime Minister Indira Gandhi has commented how, in her view, many people, particularly in the West, “seem to have different standards for India than for other countries.”"
+   ],
+   "note": {
+    "t": "The article could be printed in Hong Kong, not in India. A small weekly in Calcutta reprinted it two weeks later.",
+    "s": [
+     "n-feer-1975-12-26"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "April 1970",
+    "t": "The march to the landlord’s house.",
+    "s": [
+     "n-feer-1975-12-26"
+    ]
+   },
+   {
+    "d": "5 January 1972",
+    "t": "The sentence of death.",
+    "s": [
+     "n-feer-1975-12-26"
+    ]
+   },
+   {
+    "d": "26 November 1974",
+    "t": "The first date is stopped.",
+    "s": [
+     "n-feer-1975-12-26",
+     "l-kannabiran25"
+    ]
+   },
+   {
+    "d": "May 1975",
+    "t": "The second date is stopped in a judge’s front yard.",
+    "s": [
+     "n-feer-1975-12-26",
+     "l-vvrao17"
+    ]
+   },
+   {
+    "d": "25 July 1975",
+    "t": "Four students are shot at Girayipalli.",
+    "s": [
+     "l-venugopal25"
+    ]
+   },
+   {
+    "d": "1 December 1975",
+    "t": "The two men are hanged at Hyderabad.",
+    "s": [
+     "l-kannabiran25",
+     "n-feer-1975-12-26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Charged at first",
+    "v": "28 villagers",
+    "note": "Two of them were sentenced",
+    "s": [
+     "n-feer-1975-12-26"
+    ]
+   },
+   {
+    "k": "Members of Parliament who asked for mercy",
+    "v": "80",
+    "note": "And 135 jurists",
+    "s": [
+     "n-feer-1975-12-26"
+    ]
+   },
+   {
+    "k": "Killed in staged fights in the state",
+    "v": "75",
+    "note": "In the Emergency, as the committee of V. M. Tarkunde counted",
+    "s": [
+     "l-venugopal-em25"
+    ]
+   },
+   {
+    "k": "Held without trial in Andhra Pradesh",
+    "v": "1,135",
+    "note": "Telangana was a part of it then",
+    "s": [
+     "p-shah3"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Two poor men and a silent press",
+  "right": "No pity for the gun, but the law for all"
+ },
+ "speakers": {
+  "left": "The poet Varavara Rao, 2017, N. Venugopal and Kalpana Kannabiran, 2025, and Samar Mukherjee of the CPI(M), 1977.",
+  "right": "Amit Shah in 2026, Bandi Sanjay Kumar in 2025 and Charan Singh, home minister of the Janata government, 1977."
+ },
+ "agree": [
+  {
+   "t": "People from every camp asked for mercy for the two.",
+   "s": [
+    "n-feer-1975-12-26",
+    "l-vvrao17",
+    "k-tsf-vv26"
+   ]
+  },
+  {
+   "t": "The police may not kill prisoners, whoever they are.",
+   "s": [
+    "p-ls-naxal77",
+    "l-venugopal25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who were the two men?",
+   "left": {
+    "by": [
+     {
+      "n": "Varavara Rao",
+      "w": "2017"
+     },
+     {
+      "n": "Manish Azad",
+      "w": "2026"
+     }
+    ],
+    "t": "Peasants who had learned to stand up, says the Left. Varavara Rao tells that both had been young in the great rising of Telangana after 1946. Twenty years later the landlords were still there. In a crowd of hundreds, Manish Azad writes, there was no proof against any single man. Of 28 accused only two remained. For him they were punished for a movement, not for a deed. Not everyone on this side wanted armed struggle. But nearly all of it, down to the socialists, asked for their lives.",
+    "s": [
+     "l-vvrao17",
+     "l-azad-bhumaiah26",
+     "n-feer-1975-12-26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     },
+     {
+      "n": "Bandi Sanjay Kumar",
+      "w": "2025"
+     }
+    ],
+    "t": "Two men found guilty of murder, says the Right. A landlord is a person too, and he was killed in his own house. {amit-shah|Amit Shah} told Parliament in March 2026: “The roots of Naxalism are not related to development.” Other districts were just as poor and stayed quiet. What made the difference was an idea that allows killing. Bandi Sanjay Kumar, a BJP leader from Telangana, says it in one line: “Naxalism is not just a movement, it’s a violent ideology.” Whoever makes heroes of its men forgets their victims.",
+    "s": [
+     "r-shah-naxal26",
+     "r-bandi25",
+     "n-feer-1975-12-26"
+    ]
+   }
+  },
+  {
+   "q": "Would they have been hanged without the Emergency?",
+   "left": {
+    "by": [
+     {
+      "n": "Kalpana Kannabiran",
+      "w": "2025"
+     },
+     {
+      "n": "N. Venugopal",
+      "w": "2025"
+     }
+    ],
+    "t": "Hardly, says the Left. Twice the noise in the street had saved them. The third time there was no noise, because poets sat in jail and editors were afraid. The lawyer who had won the first stay was among the first to be arrested. Kalpana Kannabiran, whose father fought for the two, writes that no state should have this power at all: “The death penalty must be abolished. Fifty years is too long.” For this side the one inch of news is the true picture of the Emergency.",
+    "s": [
+     "l-kannabiran25",
+     "l-venugopal-em25",
+     "n-feer-1975-12-26",
+     "w-kannabiran"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1975"
+     }
+    ],
+    "t": "Perhaps not, says the Right, and that is a reproach to the Congress. {atal-bihari-vajpayee|Vajpayee}, the best known man of the Jana Sangh, had asked for their lives too, though nobody was further from their ideas. In December 1975 he was a prisoner himself. But the courts had spoken more than once, and the highest judge of the case was no friend of the rope. Under any government the sentence was lawful. What was wrong was that nobody was allowed to argue about it aloud. This side was silenced by the same censor.",
+    "s": [
+     "l-vvrao17",
+     "k-tsf-vv26",
+     "p-sc-goud75",
+     "w-vajpayee"
+    ]
+   }
+  },
+  {
+   "q": "What may the state do against armed rebels?",
+   "left": {
+    "by": [
+     {
+      "p": "samar-mukherjee",
+      "w": "1977"
+     },
+     {
+      "n": "N. Venugopal",
+      "w": "2025"
+     }
+    ],
+    "t": "What the law allows, says the Left, and nothing more. In June 1977 {samar-mukherjee|Samar Mukherjee} read to Parliament from the report on Girayipalli: “Once again evidence leads us to conclude that no encounter took place at all.” He asked for an inquiry into every such death. A judge began one, but it was broken off when the government of the state wanted closed doors. The finished report on Girayipalli was never published. For N. Venugopal the dark night has not ended: people are still shot in “encounters”, and the story afterwards is always the same.",
+    "s": [
+     "p-ls-naxal77",
+     "l-venugopal25",
+     "l-venugopal-em25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "charan-singh",
+      "w": "1977"
+     },
+     {
+      "p": "amit-shah",
+      "w": "2026"
+     }
+    ],
+    "t": "Fight hard, says the Right, but inside the law. {charan-singh|Charan Singh}, home minister after the Emergency, told the chief minister of the Congress in Hyderabad that the police “cannot take law into their own hands whether they are dealing with Naxalites or any other individuals”. {amit-shah|Amit Shah} puts the weight on the other half. The policy, he said, is “that we will fire if weapons are not laid down”. Whoever comes out of the forest and talks is welcome. On 30 March 2026 he declared the country free of Naxalites, after almost sixty years.",
+    "s": [
+     "p-ls-naxal77",
+     "r-shah-naxal26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Kalpana Kannabiran",
+    "role": "Sociologist, daughter of a lawyer of the two men",
+    "when": "30 November 2025",
+    "text": "The death penalty must be abolished. Fifty years is too long.",
+    "s": [
+     "l-kannabiran25"
+    ]
+   },
+   {
+    "p": "samar-mukherjee",
+    "who": "Samar Mukherjee",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "15 June 1977",
+    "text": "Government should act forthwith.",
+    "s": [
+     "p-ls-naxal77"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "charan-singh",
+    "who": "Charan Singh",
+    "role": "Home minister of the Janata government",
+    "when": "15 June 1977",
+    "text": "These misgivings require immediately to be allayed.",
+    "s": [
+     "p-ls-naxal77"
+    ]
+   },
+   {
+    "who": "Bandi Sanjay Kumar",
+    "role": "BJP, minister in Delhi, from Karimnagar",
+    "when": "3 September 2025",
+    "text": "Naxalism is not just a movement—it’s a violent ideology.",
+    "s": [
+     "r-bandi25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "You speak of two poor men. Who speaks of the landlord and of the villagers whom the Naxalites killed later?",
+    "a": "Too few on this side did. A former official, Dasari Srinivasulu, says of the years that followed: “we often forget the tribals caught in the crossfire”. Rebels shot men they took for informers, and the police shot men they took for rebels. Ministers were murdered, too. Many writers of this side still tell only one half. The honest answer is that a wrong law and a wrong war can stand side by side. Asking mercy for two men does not mean praising what was done in April 1970.",
+    "s": [
+     "r-org-mmri25",
+     "n-feer-1975-12-26"
+    ]
+   },
+   {
+    "q": "The judge who sent them to the rope had once been a minister of the communists. Did the Left forgive him?",
+    "a": "{v-r-krishna-iyer|Krishna Iyer} had been law minister of {e-m-s-namboodiripad|Namboodiripad} in Kerala in 1957. He wrote that the two were “driven by the humanist urge” for justice, and still he said no. Some never forgave him. Kalpana Kannabiran only notes that he “ultimately confirmed the death sentence”. He himself drew a lesson from such cases. In later judgments he worked for the rule that the rope is only for the rarest cases. For the tailor and the farmer that came too late.",
+    "s": [
+     "p-sc-goud75",
+     "l-kannabiran25",
+     "w-krishnaiyer"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Vajpayee asked for mercy for Naxalites. Would a leader of the BJP do that today?",
+    "a": "It is hard to imagine. In 1974 the {jayaprakash-narayan|JP} movement had brought everybody together who was against {indira-gandhi|Indira Gandhi}, and mercy cost little. After that came decades of war in the forest. The student union of this side, the ABVP, counts more than thirty of its people in Telangana and Andhra as killed by communists and Naxalites, the first of them in 1979. That has made the tone hard. {atal-bihari-vajpayee|Vajpayee} asked for the life of two men, not for their cause. This difference is seldom made today.",
+    "s": [
+     "l-vvrao17",
+     "k-tsf-vv26",
+     "r-org-abvp26"
+    ]
+   },
+   {
+    "q": "Charan Singh said the police must obey the law. What came of it in his own time?",
+    "a": "Little. He wrote a letter to Hyderabad and gave no order. The inquiry under Justice Bhargava heard 25 witnesses and stopped when he was asked to go on in secret. The government in Delhi fell in 1979. Under chief ministers of all parties the reports of “encounters” went on. The Right says that a policeman in the forest has seconds, and a judge has years. But the committee whose report was read in Parliament was led by V. M. Tarkunde, a man of {jayaprakash-narayan|JP}, whom this side had followed. He did not accept that excuse.",
+    "s": [
+     "p-ls-naxal77",
+     "l-venugopal25",
+     "l-venugopal-em25"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Lawrence Lifschultz, an American reporter, December 1975",
+   "t": "He compared India with Spain. In September Indians had been angry that Franco executed five rebels. In December they did not learn of their own two dead in time.",
+   "s": [
+    "n-feer-1975-12-26"
+   ]
+  },
+  {
+   "who": "The police, 1975",
+   "t": "They said that the four at Girayipalli had already killed a man and had opened fire first.",
+   "s": [
+    "l-venugopal25"
+   ]
+  },
+  {
+   "who": "The home ministry, 1975",
+   "t": "It is said to have refused mercy because the two were uneducated and so could not be political prisoners.",
+   "s": [
+    "n-feer-1975-12-26"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What exactly were they accused of?",
+   "t": "Lifschultz writes of the killing of one landlord by a crowd. Manish Azad writes that Kishta Goud was accused of killing a policeman.",
+   "s": [
+    "n-feer-1975-12-26",
+    "l-azad-bhumaiah26"
+   ]
+  },
+  {
+   "q": "How many people were killed in staged fights?",
+   "t": "The Tarkunde committee counted 75 in the state, others say “over 70”. The police never accepted the number.",
+   "s": [
+    "l-venugopal-em25",
+    "k-cv-girai25"
+   ]
+  }
+ ],
+ "people": [
+  "v-r-krishna-iyer",
+  "jalagam-vengala-rao",
+  "george-fernandes",
+  "atal-bihari-vajpayee",
+  "charan-singh",
+  "samar-mukherjee",
+  "amit-shah"
+ ]
+}

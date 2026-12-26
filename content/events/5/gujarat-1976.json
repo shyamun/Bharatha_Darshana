@@ -1,0 +1,453 @@
+{
+ "id": "gujarat-1976",
+ "chapter": 5,
+ "n": 7,
+ "state": "gujarat",
+ "when": "June 1975 to March 1976",
+ "start": "1976-03-12",
+ "place": "Ahmedabad and Gandhinagar",
+ "touches": [
+  "gujarat"
+ ],
+ "pins": [
+  {
+   "n": "Ahmedabad",
+   "lon": 72.57,
+   "lat": 23.02
+  },
+  {
+   "n": "Gandhinagar",
+   "lon": 72.64,
+   "lat": 23.22
+  },
+  {
+   "n": "Vadodara",
+   "lon": 73.18,
+   "lat": 22.31
+  }
+ ],
+ "title": "The island goes under",
+ "oneLine": "For nine months one state is ruled by the opponents of Indira Gandhi. Whoever is hunted elsewhere travels to Gujarat. Then the majority melts, one member at a time.",
+ "story": [
+  {
+   "h": "Days before the night",
+   "d": "June 1975",
+   "p": [
+    {
+     "t": "In the middle of June 1975 {babubhai-patel|Babubhai Patel} becomes chief minister in Gandhinagar. He belongs to the old Congress of {morarji-desai|Morarji Desai}, and the Jana Sangh sits in his government. Together they have no full majority. They need the farmers’ party of Chimanbhai Patel, whom {#4-gujarat-1974|students had driven from office} the year before. About ten days later the Emergency comes.",
+     "s": [
+      "r-swa-guj75",
+      "w-babubhai"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An open door",
+   "d": "July to December 1975",
+   "p": [
+    {
+     "t": "Here the opposition itself commands the police. Leaders who are wanted in other states come and sleep in the homes of party workers. A 25-year-old man of the RSS, {narendra-modi|Narendra Modi}, helps to find them beds and rooms. At the end of December members of Parliament meet openly in Gandhinagar, and wanted men sit in the next house.",
+     "s": [
+      "r-balashankar24",
+      "r-modi-book-103"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One after another",
+   "d": "January to March 1976",
+   "p": [
+    {
+     "t": "The government in Delhi is annoyed. Members of the assembly change sides. Some want an office, Modi writes later, and many are afraid of prison without trial. At Baroda the police find dynamite, and Delhi’s detectives take over the case. {#5-baroda-dynamite-1976|Another story} tells of it. On 12 March the government loses an important vote and goes home.",
+     "s": [
+      "r-modi-book-112",
+      "r-modi-book-113",
+      "p-ls-guj76"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Midnight",
+   "d": "13 March 1976",
+   "p": [
+    {
+     "t": "On 11 March the leaders of the resistance have said goodbye to one another. From midnight on the 13th the police go from house to house. They open cupboards, they look into a refrigerator, they poke with sticks in the grain. Gandhian helpers of the villages are taken as well. The state stays quiet.",
+     "s": [
+      "r-modi-book-114",
+      "r-modi-book-115"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two judges",
+   "d": "March 1976",
+   "p": [
+    {
+     "t": "Chunibhai Vaidya, the editor of a small Gandhian paper, Bhoomi Putra, has gone to court. The paper has printed a speech by M. C. Chagla, and the censor is after it. Two judges in Ahmedabad agree with the editor. Peaceful criticism is something else than a call to violence, even in an Emergency. And a censor stands under the law, not above it.",
+     "s": [
+      "p-ghc-bhumi76",
+      "l-pnshah00"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "June 1975",
+    "t": "Babubhai Patel becomes chief minister.",
+    "s": [
+     "w-babubhai",
+     "r-swa-guj75"
+    ]
+   },
+   {
+    "d": "29 and 30 December 1975",
+    "t": "Members of Parliament of the opposition meet at Gandhinagar.",
+    "s": [
+     "r-modi-book-103"
+    ]
+   },
+   {
+    "d": "9 March 1976",
+    "t": "L. K. Advani is brought from his prison to Gujarat to stand for the upper house.",
+    "s": [
+     "r-modi-book-112"
+    ]
+   },
+   {
+    "d": "12 March 1976",
+    "t": "The government falls, and Delhi takes over.",
+    "s": [
+     "p-ls-guj76"
+    ]
+   },
+   {
+    "d": "March 1976",
+    "t": "The High Court decides for the paper Bhoomi Putra.",
+    "s": [
+     "p-ghc-bhumi76"
+    ]
+   },
+   {
+    "d": "11 April 1977",
+    "t": "Babubhai Patel is chief minister again.",
+    "s": [
+     "w-babubhai2"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the Janata Front",
+    "v": "74 of 182",
+    "note": "In June 1975, too few to rule alone",
+    "s": [
+     "r-swa-guj75"
+    ]
+   },
+   {
+    "k": "Held without trial in Gujarat",
+    "v": "1,762",
+    "note": "In the whole of the Emergency",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "Arrested under other rules",
+    "v": "2,643",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "Gujarat in the election of 1977",
+    "v": "16 of 26 seats",
+    "note": "For the Janata Party, 10 for the Congress",
+    "s": [
+     "w-ge1977"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "An alliance without a base",
+  "right": "The last free place"
+ },
+ "speakers": {
+  "left": "C. K. Chandrappan of the CPI and Krishna Chandra Halder of the CPI(M) in Parliament, 1976, and the Gandhian editor Prakash N. Shah, 2000 and 2019.",
+  "right": "Narendra Modi in his book of 1978, R. Balashankar in Outlook, 2024, and Venu Gopal Narayanan in Swarajya, 2022."
+ },
+ "agree": [
+  {
+   "t": "Gujarat was freer than the rest of India until March 1976.",
+   "s": [
+    "r-balashankar24",
+    "r-modi-book-114",
+    "l-pnshah00"
+   ]
+  },
+  {
+   "t": "The government fell because its own members left it.",
+   "s": [
+    "p-ls-guj76",
+    "r-modi-book-113"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What kind of government was it?",
+   "left": {
+    "by": [
+     {
+      "n": "C. K. Chandrappan",
+      "w": "1976"
+     },
+     {
+      "n": "Prakash N. Shah",
+      "w": "2000"
+     }
+    ],
+    "t": "Here the Left was split. The CPI, the friend of {indira-gandhi|Indira Gandhi}, was glad to see it go. “It was an opportunistic alliance”, said C. K. Chandrappan in Parliament. The offices, he said, had been handed to the RSS “on a platter”. Gandhians and socialists saw it differently. Prakash N. Shah had played a large part in building the front. He was jailed for about ten months for his protest. But he drew a line to the partner from 1975. When the BJP wanted to honour the prisoners in the year 2000, he and his friends said that it had “no moral right” to do so.",
+    "s": [
+     "p-ls-guj76",
+     "l-pnshah00",
+     "w-pnshah"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "1978"
+     },
+     {
+      "n": "Venu Gopal Narayanan",
+      "w": "2022"
+     }
+    ],
+    "t": "A brave one, says the Right, and the first in Gujarat without the Congress. {narendra-modi|Narendra Modi} calls the state an island of democracy in his book. Hundreds of professors could sign a protest there, and the front won the elections in four cities. Venu Gopal Narayanan admits its weak spot in Swarajya. The front had won only 74 seats and had to take in Chimanbhai Patel, a man whom {morarji-desai|Morarji Desai} had refused. But it showed that parties as different as the Jana Sangh and the old Congress can govern together.",
+    "s": [
+     "r-modi-book-114",
+     "r-modi-book-108",
+     "r-modi-book-060",
+     "r-swa-guj75"
+    ]
+   }
+  },
+  {
+   "q": "Why did it fall?",
+   "left": {
+    "by": [
+     {
+      "n": "Krishna Chandra Halder",
+      "w": "1976"
+     },
+     {
+      "n": "C. K. Chandrappan",
+      "w": "1976"
+     }
+    ],
+    "t": "Because the Congress bought it, says the Left, and here its two parties sounded alike. “Bribes were offered, warnings were given”, said Krishna Chandra Halder. For him the change of sides for money is a disease of a society of landlords. Even Chandrappan of the CPI spoke of corrupt methods. He had a reason for his anger. As soon as Delhi ruled, two men of his own party were locked up without trial, though it had supported the Emergency.",
+    "s": [
+     "p-ls-guj76"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "1978"
+     }
+    ],
+    "t": "Out of fear, says the Right, more than out of greed. {narendra-modi|Modi} names three reasons for those who left: self-interest, the wish for power, and the law under which anyone could be jailed. The last weighed most. Weeks before, Delhi had dismissed the government of Tamil Nadu. Everyone could see what was coming. The dynamite of Baroda was then used to blacken the name of the front. The minister in Delhi told Parliament simply that there was “no alternative”. This side answers that a new election would have been one.",
+    "s": [
+     "r-modi-book-113",
+     "r-modi-book-112",
+     "p-ls-guj76",
+     "r-modi-book-108"
+    ]
+   }
+  },
+  {
+   "q": "What did the young Narendra Modi do in those months?",
+   "left": {
+    "by": [
+     {
+      "n": "Prakash N. Shah",
+      "w": "2019"
+     },
+     {
+      "n": "Hasmukh Patel",
+      "w": "2017"
+     }
+    ],
+    "t": "Small things, says Prakash N. Shah, who knew the circle around {jayaprakash-narayan|JP} in Gujarat. He was “merely running errands”, and his part is now “unnecessarily inflated”. The front was carried by others: Gandhians, socialists, the old Congress. Hasmukh Patel sat in jail for 11 months with men of the RSS. Aloud they swore never to bow, he tells, and in secret they sent letters of apology. For this side the story of the great underground was written later, by those who had won.",
+    "s": [
+     "l-pnshah19",
+     "l-hpatel17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "R. Balashankar",
+      "w": "2024"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "1978"
+     }
+    ],
+    "t": "A great deal for a man of 25, says the Right. R. Balashankar, once editor of Organiser, calls him the organiser of the whole underground in the state. He hid leaders, printed forbidden papers and went about dressed as a Sikh or a holy man. He tells it in his own book, with streets and names. Papers printed in Ahmedabad were carried to Rajasthan and Maharashtra. {george-fernandes|George Fernandes} met him in hiding. For this side the Emergency is the school in which a Prime Minister learned to organise.",
+    "s": [
+     "r-balashankar24",
+     "r-modi-book-103",
+     "r-modi-book-114",
+     "k-print-modi21",
+     "k-nm-warrior"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Krishna Chandra Halder",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "24 March 1976",
+    "text": "Bribes were offered, warnings were given.",
+    "s": [
+     "p-ls-guj76"
+    ]
+   },
+   {
+    "who": "Prakash N. Shah",
+    "role": "Editor and Gandhian, prisoner in Vadodara",
+    "when": "June 2000",
+    "text": "It is an indication of the sort of undeclared Emergency under constitutional garb.",
+    "s": [
+     "l-pnshah00"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "R. Balashankar",
+    "role": "Former editor of Organiser",
+    "when": "23 September 2024",
+    "text": "The only Opposition-ruled state during those times was Gujarat under Babubhai Patel.",
+    "s": [
+     "r-balashankar24"
+    ]
+   },
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "BJP, chief minister of Gujarat, on his blog",
+    "when": "25 June 2012",
+    "text": "Gujarat played a major role not only in the build up but also in the protests against the Emergency.",
+    "s": [
+     "r-modi-blog12"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The CPI voted with the government that jailed its own men. Was that not blind?",
+    "a": "It was. Chandrappan complained in Parliament that two members of his state council had been “put behind the bars” without trial, while men of the RSS were free. In the same speech he offered {indira-gandhi|Indira Gandhi} his party as “the only reliable force”. The CPI believed that she stood against the rich and against religious parties, and that this counted for more. A few years later it called this line a mistake. The CPI(M) had said so from the first day.",
+    "s": [
+     "p-ls-guj76",
+     "k-cpi-stumble16"
+    ]
+   },
+   {
+    "q": "If Modi only ran errands, why does nobody on your side remember who did the great work?",
+    "a": "Because the front of 1975 had many heads and no heir. {babubhai-patel|Babubhai Patel} ruled again until 1980 and is hardly known outside Gujarat. Bhogilal Gandhi, who led the committee of the resistance, was ill and had to hide from the police. Who knows his name today? The editor Chunibhai Vaidya, who won in court, is remembered by few. Such people left no party that builds monuments. In the year 2000 Prakash N. Shah and his friends refused to be honoured by the BJP. That was consistent. It also left the stage to others.",
+    "s": [
+     "l-pnshah00",
+     "r-modi-book-113",
+     "w-babubhai",
+     "p-ghc-bhumi76"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "Your main witness for the underground is the hero himself. Can one trust his book?",
+    "a": "One should read it as what it is: a report by a man of the RSS, first printed in 1978, when he was nobody. He had no office to defend then. Much of it can be checked, like the date on which the government fell or the visit of {l-k-advani|Advani}. Other things rest on his word alone. A newspaper that retold his adventures in 2021 did so from his own account. People on the other side remember him as a helper among many. The truth may well be a busy young helper.",
+    "s": [
+     "r-modi-book-113",
+     "r-modi-book-112",
+     "k-print-modi21",
+     "l-pnshah19"
+    ]
+   },
+   {
+    "q": "In 1976 defectors broke a government of yours. How does the BJP treat defectors today?",
+    "a": "It takes them in, and gladly. In Maharashtra in 2022 most members of the Shiv Sena in the assembly left their own government. Within days their leader, Eknath Shinde, was chief minister with the help of the BJP. The Right says that these people came of their own will, because their party had betrayed its ideas. The {#state-gujarat|Gujarat} of 1976 asks a simple question back: how free is a choice when offices and officers wait at the door? Modi himself wrote then that such changes are a cause of democracy’s decline.",
+    "s": [
+     "r-modi-book-113",
+     "w-mahacrisis22"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "K. Brahmananda Reddy, home minister of the Congress, March 1976",
+   "t": "The front lost its majority on the floor of the house. “To have too frequent elections is not democracy.”",
+   "s": [
+    "p-ls-guj76"
+   ]
+  },
+  {
+   "who": "Maniben Patel, the daughter of Vallabhbhai Patel, March 1976",
+   "t": "She defended the fallen government in Parliament, in Hindi. She told of a raid on the press that Gandhi had founded.",
+   "s": [
+    "p-ls-guj76"
+   ]
+  },
+  {
+   "who": "The judges of the High Court, March 1976",
+   "t": "They ruled that the press may print peaceful and constructive criticism.",
+   "s": [
+    "p-ghc-bhumi76"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did the RSS write letters of apology in Gujarat’s jails?",
+   "t": "Hasmukh Patel says that he saw it. For the letters of the RSS chief from Poona there is proof. {#5-rss-ban-1975|Another story} has them. For Gujarat there is his word.",
+   "s": [
+    "l-hpatel17",
+    "k-wire-rssletters24"
+   ]
+  },
+  {
+   "q": "Did money change hands?",
+   "t": "Members of both communist parties said so in Parliament. The Congress denied it.",
+   "s": [
+    "p-ls-guj76"
+   ]
+  }
+ ],
+ "people": [
+  "babubhai-patel",
+  "narendra-modi",
+  "morarji-desai",
+  "l-k-advani",
+  "george-fernandes",
+  "indira-gandhi"
+ ]
+}

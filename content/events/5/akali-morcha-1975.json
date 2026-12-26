@@ -1,0 +1,460 @@
+{
+ "id": "akali-morcha-1975",
+ "chapter": 5,
+ "n": 1,
+ "state": "punjab",
+ "when": "June 1975 to January 1977",
+ "start": "1975-07-07",
+ "place": "Amritsar",
+ "touches": [
+  "punjab",
+  "chandigarh",
+  "haryana"
+ ],
+ "pins": [
+  {
+   "n": "Amritsar",
+   "lon": 74.88,
+   "lat": 31.62
+  },
+  {
+   "n": "Wadala",
+   "lon": 75.4,
+   "lat": 31.35
+  },
+  {
+   "n": "Bathinda",
+   "lon": 74.95,
+   "lat": 30.21
+  }
+ ],
+ "title": "Every day a few more",
+ "oneLine": "Elsewhere in India the Emergency is quiet after a week. From the Golden Temple in Amritsar men walk into jail for nineteen months, day after day.",
+ "story": [
+  {
+   "h": "An offer",
+   "d": "26 to 30 June 1975",
+   "p": [
+    {
+     "t": "On the first day, {parkash-singh-badal|Parkash Singh Badal} will tell later, a messenger comes from {indira-gandhi|Indira Gandhi}. The party of the Sikhs, the Akali Dal, can rule in Punjab if it does not oppose her. On 30 June its leaders meet in the Golden Temple. They decide to fight “the fascist tendency of the Congress”.",
+     "s": [
+      "k-tri-badal15",
+      "k-sikhri17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Save democracy",
+   "d": "From July 1975",
+   "p": [
+    {
+     "t": "On 7 July the first leaders let themselves be arrested. From then on a group gathers at the temple every day and walks to the police station. When the big names are in jail, {harchand-singh-longowal|Harchand Singh Longowal} leads the campaign. At the end of the year 100 to 150 people go every day. They call it the “Save Democracy” campaign.",
+     "s": [
+      "k-sikhri17",
+      "k-khalsa23",
+      "w-longowal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The guest at the well",
+   "d": "Summer 1975",
+   "p": [
+    {
+     "t": "The communists of the CPI(M) do it another way: they hide. {harkishan-singh-surjeet|Harkishan Singh Surjeet} jumps from the roof of his house when the police come, and hurts his ankle. {jyoti-basu|Jyoti Basu} travels from Calcutta under a false name. An Akali, Kuldip Singh Wadala, puts the leaders of the party up on his farm for three days. At night he takes them to stay with relatives, so that one raid cannot catch them all. Basu wants a photograph with the family, beside the well.",
+     "s": [
+      "k-tri-basu10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One barrack",
+   "d": "1975 and 1976",
+   "p": [
+    {
+     "t": "In the jail of Bathinda 64 men live in one barrack. In July come Akalis, people of the Jana Sangh, communists of the CPI(M) and trade unionists. Outside they have often been opponents. In jail, a chronicle says, Badal begins to talk with the others about one common party against the Congress.",
+     "s": [
+      "l-chaman25",
+      "k-khalsa23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The harvest",
+   "d": "March to June 1977",
+   "p": [
+    {
+     "t": "In January 1977 the jails open. In March the Congress loses every one of the 13 seats in Punjab. In June the Akalis win the state together with the Janata Party and the CPI(M), and Badal becomes chief minister. The Congress keeps 17 seats of 66.",
+     "s": [
+      "k-tri-pb77",
+      "w-longowal",
+      "w-ge1977"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "26 June 1975",
+    "t": "Surjeet escapes over a roof.",
+    "s": [
+     "k-tri-basu10"
+    ]
+   },
+   {
+    "d": "30 June 1975",
+    "t": "The Akalis decide to resist.",
+    "s": [
+     "k-sikhri17"
+    ]
+   },
+   {
+    "d": "7 July 1975",
+    "t": "The first arrests at Amritsar.",
+    "s": [
+     "k-sikhri17"
+    ]
+   },
+   {
+    "d": "January 1977",
+    "t": "The campaign ends.",
+    "s": [
+     "w-longowal"
+    ]
+   },
+   {
+    "d": "March 1977",
+    "t": "The Congress loses all seats of Punjab in Parliament.",
+    "s": [
+     "w-ge1977"
+    ]
+   },
+   {
+    "d": "20 June 1977",
+    "t": "Badal becomes chief minister.",
+    "s": [
+     "k-tri-pb77"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Akalis who went to jail",
+    "v": "About 40,000",
+    "note": "As the party counts, another report says 43,000",
+    "s": [
+     "k-sikhri17",
+     "k-tri-pb77"
+    ]
+   },
+   {
+    "k": "Held without trial in Punjab",
+    "v": "440",
+    "note": "And 2,423 arrested under rules of the Emergency",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "Length of the campaign",
+    "v": "Nineteen months",
+    "note": "July 1975 to January 1977",
+    "s": [
+     "k-sikhri17",
+     "w-longowal"
+    ]
+   },
+   {
+    "k": "Congress in the assembly",
+    "v": "17 seats",
+    "note": "It had 66 before",
+    "s": [
+     "k-tri-pb77"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Many flags in one cell",
+  "right": "Badal, a rock in the storm"
+ },
+ "speakers": {
+  "left": "Chaman Lal, who was in the jail of Bathinda as a young man, 2025, and People’s Democracy, the paper of the CPI(M), 2008 and 2018.",
+  "right": "Narendra Modi in 2015, Amit Shah in 2023 and Nirendra Dev in Organiser, 2023."
+ },
+ "agree": [
+  {
+   "t": "No party of its size sent so many people to jail as the Akali Dal.",
+   "s": [
+    "k-tri-pb77",
+    "r-shah-badal23",
+    "k-tri-badal15"
+   ]
+  },
+  {
+   "t": "In these months old enemies helped one another.",
+   "s": [
+    "k-tri-basu10",
+    "l-chaman25",
+    "r-org-badal23"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who resisted in Punjab?",
+   "left": {
+    "by": [
+     {
+      "n": "Chaman Lal",
+      "w": "2025"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "More than one party, says the Left. Chaman Lal was taken to the jail of Bathinda on 27 June 1975, before the Akalis had decided anything. In July, he remembers, there came “leaders of the Shiromani Akali Dal, Jana Sangh, CPM and trade unions”. The leaders of the CPI(M) worked from hiding places, and that brings no big numbers. “Many leaders and cadres of the CPI(M) were jailed during this period”, writes its paper. Men like the Akali Wadala helped it.",
+    "s": [
+     "l-chaman25",
+     "l-pd-emer18",
+     "k-tri-basu10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Amit Shah",
+      "w": "2023"
+     },
+     {
+      "n": "Nirendra Dev",
+      "w": "2023"
+     }
+    ],
+    "t": "The Akalis before all others, says the Right, with the Jana Sangh at their side. {amit-shah|Amit Shah} said in Badal’s village in 2023: “Badal sahab stood like a rock against Emergency to protect democracy.” Nirendra Dev recalls that he was first held in the jail of Karnal in Haryana. He adds that Badal later was one of the founders of the alliance led by the BJP. This side tells the campaign as a piece of its own family history: the Akalis and the Jana Sangh went to jail for the same cause.",
+    "s": [
+     "r-shah-badal23",
+     "r-org-badal23"
+    ]
+   }
+  },
+  {
+   "q": "What did they fight for?",
+   "left": {
+    "by": [
+     {
+      "n": "Chaman Lal",
+      "w": "2025"
+     },
+     {
+      "n": "People’s Democracy",
+      "w": "2018"
+     }
+    ],
+    "t": "For freedom, says the Left, and that begins with small things. Chaman Lal was charged with “disturbing peace”. In 1976 he won a place to study and was refused “in view of the police report”. The Akalis fought for the rights of a state, too. They had asked in 1973 for “a real federal shape” of India, and Delhi had not listened. The CPI(M) stood beside them in the election of 1977, though a party of one faith was not its idea of politics.",
+    "s": [
+     "l-chaman25",
+     "l-pd-emer18",
+     "k-sikhri17",
+     "k-tri-pb77"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Amit Shah",
+      "w": "2023"
+     }
+    ],
+    "t": "For democracy and nothing else, says the Right. They had been offered the government of Punjab and had turned it down. {parkash-singh-badal|Badal} said it himself: “We decided to launch a morcha against the Emergency”, a campaign, instead of thinking of posts. For this side that is the proof that it was no bargain. {amit-shah|Amit Shah} said that he stood there “to protect democracy”. What the Akalis wanted for their own state came second in these months. The banner said “Save Democracy”, not “Save Punjab”.",
+    "s": [
+     "r-shah-badal23",
+     "k-tri-badal15"
+    ]
+   }
+  },
+  {
+   "q": "What became of the friendship of the barrack?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy",
+      "w": "2008"
+     },
+     {
+      "n": "Chaman Lal",
+      "w": "2025"
+     }
+    ],
+    "t": "It did not last, says the Left, but it was not for nothing. {harkishan-singh-surjeet|Surjeet}, the son of an Akali, later stood up against the armed separatists of Punjab. The Akalis went with the BJP. In 2020 farmers from Punjab camped before Delhi against three new laws, with unions of the Left among them. The Akalis broke with the BJP over these laws, and the old {parkash-singh-badal|Badal} sent back a high medal. In November 2026 the two parties found each other again. The Left stands on the other side.",
+    "s": [
+     "l-pd-surjeet08",
+     "l-cc-surjeet21",
+     "w-badal",
+     "w-farmlaws",
+     "k-air-alliance26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Nirendra Dev",
+      "w": "2023"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2015"
+     }
+    ],
+    "t": "It carried the two for a long time, says the Right. The Akalis were among the founders of the alliance that made {atal-bihari-vajpayee|Vajpayee} prime minister, and for ten years they ruled Punjab with the BJP. Organiser calls it “a good example of Hindu-Sikh amity”. In 2015, on the birthday of {jayaprakash-narayan|Jayaprakash Narayan}, {narendra-modi|Narendra Modi} bowed to the old man and called him the Nelson Mandela of India, the prisoner who became president of South Africa. In November 2026, after six years apart, {amit-shah|Amit Shah} announced that the two would go together again, as “a symbol of Hindu-Sikh brotherhood”.",
+    "s": [
+     "r-org-badal23",
+     "k-bs-mandela15",
+     "w-badal",
+     "k-air-alliance26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Chaman Lal",
+    "role": "Teacher and writer, prisoner in Bathinda",
+    "when": "25 June 2025",
+    "text": "In one barrack, there were 64 prisoners.",
+    "s": [
+     "l-chaman25"
+    ]
+   },
+   {
+    "who": "People’s Democracy",
+    "role": "Weekly of the CPI(M)",
+    "when": "27 June 2018",
+    "text": "During the Emergency, the CPI(M) worked indefatigably to organise people against the attacks on democracy.",
+    "s": [
+     "l-pd-emer18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "amit-shah",
+    "who": "Amit Shah",
+    "role": "BJP, home minister, in the village of Badal",
+    "when": "4 May 2023",
+    "text": "Badal sahab stood like a rock against Emergency to protect democracy.",
+    "s": [
+     "r-shah-badal23"
+    ]
+   },
+   {
+    "who": "Nirendra Dev",
+    "role": "Journalist, in Organiser",
+    "when": "26 April 2023",
+    "text": "The Akali Dal-BJP relationship was later seen as a good example of Hindu-Sikh amity.",
+    "s": [
+     "r-org-badal23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Akali Dal is a party of one faith. Why did communists sleep under its roof?",
+    "a": "Because the police were at their own door. But there was more to it. The father of {harkishan-singh-surjeet|Surjeet} was an Akali leader with ties to the rebels of the Ghadar Party. Kuldip Singh Wadala said later: “Those were the times when strong rivals in the political arena used to be otherwise good friends.” The Left does not like religion in politics. Here its leaders sat for three days at the table of a man of a religious party.",
+    "s": [
+     "k-tri-basu10",
+     "l-pd-surjeet08"
+    ]
+   },
+   {
+    "q": "The other communist party, the CPI, was a friend of the Congress in Punjab. What did it do?",
+    "a": "It stood by {indira-gandhi|Indira Gandhi}, as everywhere in India. So the comrades of one party hid from the police, and those of the other supported the government that sent the police. In the list of parties that Chaman Lal met in the jail of Bathinda, the CPI is missing. The party later called its support for the Emergency a mistake. {#5-emergency-1975|The story of the first night} tells more of it. On the Left this split hurt for a long time, and in Punjab as elsewhere the two parties only slowly worked together again.",
+    "s": [
+     "k-cpi-stumble16",
+     "l-chaman25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "You praise Badal as a hero. Why did his party leave the BJP in 2020?",
+    "a": "Over three laws on farming. In September 2020 the Akali minister left the government of {narendra-modi|Narendra Modi} in protest, and nine days later the party left the alliance. In December {parkash-singh-badal|Badal}, almost 93 years old, gave back the Padma Vibhushan, the second highest honour of India. In November 2021 Parliament took the laws back. In November 2026 the two parties made peace, and {amit-shah|Amit Shah} spoke of the “oldest ally”. Critics see in it only the election that Punjab holds in 2027. This side answers that old friends may quarrel.",
+    "s": [
+     "w-badal",
+     "w-farmlaws",
+     "k-air-alliance26"
+    ]
+   },
+   {
+    "q": "The Akalis were offered power and went to jail. The head of the RSS wrote letters to Indira Gandhi. Who was braver?",
+    "a": "In the letters {balasaheb-deoras|Balasaheb Deoras} asked for the ban to be lifted and spoke kindly of her programme. {#5-rss-ban-1975|The story of the ban} tells of it. The Right says that he wanted to free his men and never gave up the struggle, and that tens of thousands of them went to jail as well. But of the Akalis no such letters are known. They were offered a share of power, as {parkash-singh-badal|Badal} tells it, and said no. On this side one can admire both, but the straighter line is the one of the Akalis.",
+    "s": [
+     "k-wire-rssletters24",
+     "k-tri-badal15",
+     "r-shah-badal23"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Amarinder Singh of the Congress, October 2015",
+   "t": "He called the comparison an insult to Mandela. “Most of the jail terms of Mr Badal were voluntary”, he said.",
+   "s": [
+    "k-bs-mandela15"
+   ]
+  },
+  {
+   "who": "Kuldip Singh Wadala, the Akali host",
+   "t": "He moved his guests about at night, he said, because “all should not be arrested together”.",
+   "s": [
+    "k-tri-basu10"
+   ]
+  },
+  {
+   "who": "The Akali leaders, 30 June 1975",
+   "t": "They called the Emergency “the fascist tendency of the Congress”.",
+   "s": [
+    "k-sikhri17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many went to jail?",
+   "t": "The Akalis say 40,000, and a newspaper 43,000. The judge counted 2,863 arrests under the special laws. Others, like Chaman Lal, were held for disturbing the peace, and some only for a short time.",
+   "s": [
+    "k-sikhri17",
+    "k-tri-pb77",
+    "p-shah3",
+    "l-chaman25"
+   ]
+  },
+  {
+   "q": "Was there really an offer from Delhi?",
+   "t": "Badal said so forty years later. Others report talks about religious demands of the Sikhs just before. The article that reports the talks does not say how they ended.",
+   "s": [
+    "k-tri-badal15",
+    "k-khalsa23"
+   ]
+  }
+ ],
+ "people": [
+  "parkash-singh-badal",
+  "harchand-singh-longowal",
+  "harkishan-singh-surjeet",
+  "jyoti-basu",
+  "amit-shah",
+  "narendra-modi"
+ ]
+}

@@ -1,0 +1,457 @@
+{
+ "id": "shillong-accord-1975",
+ "chapter": 5,
+ "n": 2,
+ "state": "nagaland",
+ "when": "11 November 1975",
+ "start": "1975-11-11",
+ "place": "Shillong and Kohima",
+ "touches": [
+  "nagaland",
+  "meghalaya",
+  "manipur"
+ ],
+ "pins": [
+  {
+   "n": "Shillong",
+   "lon": 91.88,
+   "lat": 25.57
+  },
+  {
+   "n": "Kohima",
+   "lon": 94.11,
+   "lat": 25.67
+  },
+  {
+   "n": "Chedema",
+   "lon": 94.15,
+   "lat": 25.72
+  }
+ ],
+ "title": "Peace, signed by the brother",
+ "oneLine": "Men of the Naga underground accept India’s constitution, at the darkest hour of the Emergency. The leader far away in London says neither yes nor no.",
+ "story": [
+  {
+   "h": "No government",
+   "d": "March 1975",
+   "p": [
+    {
+     "t": "In the hills of Nagaland there has been war for almost twenty years, with pauses. The ceasefire of 1964 is over. In March 1975 so many members of the assembly change sides that Delhi sends them all home and rules by itself. In June the Emergency is added. The army now has a free hand in the forest.",
+     "s": [
+      "p-ls-naga75",
+      "r-idr-naga",
+      "k-mor-golden25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Out of the jungle",
+   "d": "April to August 1975",
+   "p": [
+    {
+     "t": "Hundreds of fighters give up. An officer later counts 1,214 between April and August. Those who are left have hardly any place to hide. Church people of the Peace Council carry messages between the camps and the governor, L. P. Singh.",
+     "s": [
+      "r-idr-naga",
+      "k-mor-signers11",
+      "w-shillongaccord"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two days in Shillong",
+   "d": "10 and 11 November 1975",
+   "p": [
+    {
+     "t": "The governor invites the men of the underground to Shillong. One of them is Kevi Yalley, the younger brother of {angami-zapu-phizo|Phizo}, the leader, who has lived in London since 1960. They talk four times in two days. Then they sign. They accept the Constitution of India “without condition”. The weapons will be handed in. For everything else they are to have “reasonable time”.",
+     "s": [
+      "w-shillongaccord"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sixty-eight guns",
+   "d": "To February 1976",
+   "p": [
+    {
+     "t": "The weapons are brought to a camp at Chedema near Kohima. By the end of February the minister in Delhi has counted 68, and 4,783 rounds of ammunition. Prisoners who agree to the accord may go home. The shooting stops. “A distinct landmark”, the minister calls it.",
+     "s": [
+      "p-ls-naga76",
+      "p-ls-naga76aug",
+      "k-mor-signers11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The men on the border",
+   "d": "1976 to 2026",
+   "p": [
+    {
+     "t": "About 150 fighters are on their way back from China. Their leaders, Isak Swu and {thuingaleng-muivah|Thuingaleng Muivah}, call it treason. They ask Phizo to condemn it. He is silent for a long time. In 1980 the two found an army of their own, the NSCN. It fights India until 1997 and has been talking with Delhi ever since. At the end of 2026 there is still no last signature.",
+     "s": [
+      "w-shillongaccord",
+      "w-muivah",
+      "r-idr-naga",
+      "k-pio-naga26"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "22 March 1975",
+    "t": "Delhi takes over the government of Nagaland.",
+    "s": [
+     "p-ls-naga76aug"
+    ]
+   },
+   {
+    "d": "11 November 1975",
+    "t": "The accord is signed at Shillong.",
+    "s": [
+     "w-shillongaccord"
+    ]
+   },
+   {
+    "d": "5 January 1976",
+    "t": "A second paper says how the weapons are to be collected.",
+    "s": [
+     "w-shillongaccord"
+    ]
+   },
+   {
+    "d": "14 June 1977",
+    "t": "Morarji Desai and Phizo meet in London, without result.",
+    "s": [
+     "p-ls-phizo77"
+    ]
+   },
+   {
+    "d": "November 1977",
+    "t": "Nagaland elects an assembly again.",
+    "s": [
+     "w-nl77"
+    ]
+   },
+   {
+    "d": "2 February 1980",
+    "t": "Swu, Muivah and Khaplang found the NSCN.",
+    "s": [
+     "w-shillongaccord"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Weapons handed in",
+    "v": "68",
+    "note": "By the end of February 1976, with 4,783 rounds",
+    "s": [
+     "p-ls-naga76"
+    ]
+   },
+   {
+    "k": "Fighters who gave up",
+    "v": "1,214",
+    "note": "April to August 1975, as an Indian officer counts",
+    "s": [
+     "r-idr-naga"
+    ]
+   },
+   {
+    "k": "Violent incidents",
+    "v": "8",
+    "note": "From March to November 1975, against 83 in 1974",
+    "s": [
+     "p-ls-naga76"
+    ]
+   },
+   {
+    "k": "Held without trial in Nagaland",
+    "v": "95",
+    "note": "In the whole of the Emergency",
+    "s": [
+     "p-shah3"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A good peace, a bad way to rule",
+  "right": "The Constitution first"
+ },
+ "speakers": {
+  "left": "Dasarath Deb of the CPI(M) in Parliament, 1976, Sitaram Yechury, 2015, and the leaders of the CPI(M), 2016.",
+  "right": "S. P. Sinha, an officer, 2011, Syed Ata Hasnain in Swarajya, 2015, and Anil Kamboj in Organiser, 2015."
+ },
+ "agree": [
+  {
+   "t": "The accord stopped most of the shooting of 1975.",
+   "s": [
+    "p-ls-naga76",
+    "p-ls-naga76aug",
+    "r-idr-naga"
+   ]
+  },
+  {
+   "t": "It did not end the war, because an important part of the Naga leaders never accepted it.",
+   "s": [
+    "r-hasnain15",
+    "r-org-naga15",
+    "p-ls-naga76"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the accord a success?",
+   "left": {
+    "by": [
+     {
+      "p": "dasarath-deb",
+      "w": "1976"
+     }
+    ],
+    "t": "Half of one, says the Left. In March 1976 {dasarath-deb|Dasarath Deb}, himself from a hill tribe of Tripura, welcomed it in Parliament and praised the missionaries for their help. It could have come “much earlier”, he said. But a paper is not yet peace. Most of the weapons, he warned, were still in the forest. And the government paid 4,000 or 5,000 rupees for each. That, he said, only teaches people to earn money with rifles. What was missing was an elected government that people could trust. Without it the third point of the paper, the open questions, stayed open.",
+    "s": [
+     "p-ls-naga76"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Syed Ata Hasnain",
+      "w": "2015"
+     },
+     {
+      "n": "Anil Kamboj",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes and no, says the Right. For the first time Nagas of the underground wrote that they belong to India. That remained. But the general Syed Ata Hasnain also sees the other side: “There was an immediate resistance by younger leaders.” Anil Kamboj wrote in Organiser that the accord “opened new wounds”. For both the lesson is the same. An agreement must include those who still have the guns. That is why this side praised the talks with {thuingaleng-muivah|Muivah} that {narendra-modi|Narendra Modi} sealed with a paper in 2015.",
+    "s": [
+     "r-hasnain15",
+     "r-org-naga15"
+    ]
+   }
+  },
+  {
+   "q": "Did the hard hand of the Emergency help?",
+   "left": {
+    "by": [
+     {
+      "p": "dasarath-deb",
+      "w": "1976"
+     },
+     {
+      "n": "Polit Bureau of the CPI(M)",
+      "w": "2016"
+     }
+    ],
+    "t": "It made silence, says the Left, not trust. “The de facto authority is the army”, said {dasarath-deb|Deb}, the real ruler. If a rebel came to a village and asked for tax, nobody could refuse. If a soldier asked for something, nobody could refuse him either. He demanded an election at once. For this side the root is the law of 1958 that protects soldiers from the courts. In 2016 the CPI(M) wrote that under it forces can “kill people without being brought to justice”. Such a law was there before the Emergency, and it is there still.",
+    "s": [
+     "p-ls-naga76",
+     "l-cpim-afspa16",
+     "k-air-afspa26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "S. P. Sinha",
+      "w": "2011"
+     }
+    ],
+    "t": "It did, says the Right, at least the soldiers among them. The brigadier S. P. Sinha writes that the Emergency “gave a free hand to the security forces”. In five months 1,214 people came out of the jungle. Only a tired enemy signs. This side does not love the Emergency. But it asks what is worse for a village: a strict year or twenty years between two armies. In Delhi the minister said the same with numbers: 83 violent incidents in 1974, and only eight after the state was ruled from Delhi.",
+    "s": [
+     "r-idr-naga",
+     "p-ls-naga76"
+    ]
+   }
+  },
+  {
+   "q": "Who may speak for the Nagas?",
+   "left": {
+    "by": [
+     {
+      "n": "Sitaram Yechury",
+      "w": "2015"
+     },
+     {
+      "p": "dasarath-deb",
+      "w": "1975"
+     }
+    ],
+    "t": "The people who live there, says the Left, by voting. In March 1975 {dasarath-deb|Deb} called the end of the elected assembly an attempt to “over-throw the non-Congress Government”. In 2015, when a new accord was signed, {sitaram-yechury|Sitaram Yechury} had the same complaint. No accord could be made overnight, he said, and asked: “What were the terms and conditions?” The other parties should have been asked first. A paper between a government and a few armed men, this side finds, has failed before.",
+    "s": [
+     "p-ls-naga75",
+     "l-yechury-naga15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "morarji-desai",
+      "w": "1977"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "2003"
+     }
+    ],
+    "t": "Those who accept that Nagaland is part of India, says the Right. {morarji-desai|Morarji Desai}, Prime Minister since the end of the Emergency, met {angami-zapu-phizo|Phizo} in London in June 1977. First he should agree that Nagas are citizens of India. Phizo would not, so there was nothing to discuss. {atal-bihari-vajpayee|Vajpayee} chose a warmer tone. In Kohima in 2003 he said that it was time “to leave the sad chapter of conflict and violence”. Firm on the border, soft in the voice: that is how this side sees its line.",
+    "s": [
+     "p-ls-phizo77",
+     "r-abv-kohima03"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "dasarath-deb",
+    "who": "Dasarath Deb",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "11 March 1976",
+    "text": "The de facto authority is the army.",
+    "s": [
+     "p-ls-naga76"
+    ]
+   },
+   {
+    "p": "sitaram-yechury",
+    "who": "Sitaram Yechury",
+    "role": "General secretary of the CPI(M)",
+    "when": "6 August 2015",
+    "text": "What were the terms and conditions?",
+    "s": [
+     "l-yechury-naga15"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "BJP, Prime Minister, at Kohima",
+    "when": "28 October 2003",
+    "text": "I am convinced that there is an overwhelming desire among the Naga people for permanent peace.",
+    "s": [
+     "r-abv-kohima03"
+    ]
+   },
+   {
+    "who": "S. P. Sinha",
+    "role": "Retired brigadier, in Indian Defence Review",
+    "when": "10 May 2011",
+    "text": "Between April and August 1975, a spate of surrenders took place.",
+    "s": [
+     "r-idr-naga"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Deb wanted an election at once, with thousands of rifles still in the villages. Is that not dreaming?",
+    "a": "The minister said so, politely: “it is not opportune to have the elections.” Even a friend of the Left, S. M. Banerjee of Kanpur, voted with the government in August 1976 “only because of certain conditions prevailing in Nagaland”. So the Left was not of one mind. But Nagaland had voted in war before, in 1964 and after it. And when the vote came at last, in November 1977, the opponents of the Congress won it clearly, and no new war broke out over it. {dasarath-deb|Deb} had not dreamed.",
+    "s": [
+     "p-ls-naga76aug",
+     "p-ls-naga76",
+     "w-nl77",
+     "w-nagavote64"
+    ]
+   },
+   {
+    "q": "Would the Left let the Nagas leave India if they voted for it?",
+    "a": "No. In the 1940s communists spoke of a right of every people to go its own way. That is long over. The CPI(M) wants wide self-rule inside India, elected councils and an end of the special powers of the army. The wish to unite all areas where Nagas live, across the borders of Manipur and Assam, its paper calls the most contentious point of all. Many Nagas find this no better than the answer from Delhi. For them the Left is one more party from the plains.",
+    "s": [
+     "p-cpi-pakistan",
+     "l-pd-naga15",
+     "l-cpim-afspa16",
+     "l-cpim-oting21"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The accord was signed while prisoners were waiting to go home. Is a signature under pressure worth anything?",
+    "a": "A Naga who defends the signers writes that they were “compelled by the pressing circumstances” and signed “to protect the life and freedom of their people”. The army had nearly destroyed them. The Right answers that wars usually end like this, and that nobody has fought in the name of those signers since. But it is also true that a signature under such pressure binds only the hand that writes it. {thuingaleng-muivah|Muivah} was not in the room, and his war lasted another 22 years.",
+    "s": [
+     "k-mor-signers11",
+     "w-shillongaccord",
+     "w-muivah"
+    ]
+   },
+   {
+    "q": "In 2015 the BJP celebrated its own accord as the end of the matter. Where is it?",
+    "a": "Unfinished. On 3 August 2015 {narendra-modi|Modi} and {thuingaleng-muivah|Muivah} signed a framework, and Organiser spoke of “another feather to the cap” of the Prime Minister. Then came the old questions: a flag and a constitution of their own, and the Nagas in Manipur. The talks have hardly moved since 2021. In October 2026 a retired general, Ashok Mehta, warned that “time is running out”. Those who called 1975 a half peace now have a half peace of their own.",
+    "s": [
+     "r-org-naga15",
+     "k-pio-naga26",
+     "w-nagaaccord"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "“A concerned Naga senior citizen”, 2011",
+   "t": "The signers were “not willing parties to the accord”. They wanted to save their people from the army.",
+   "s": [
+    "k-mor-signers11"
+   ]
+  },
+  {
+   "who": "Kaka D. Iralu, a Naga writer, 2013",
+   "t": "The arms were “deposited (not surrendered)”. The third point of the paper was never dealt with, so for him the whole is no treaty.",
+   "s": [
+    "k-mor-iralu13"
+   ]
+  },
+  {
+   "who": "Phizo, in London",
+   "t": "For a long time he neither praised nor condemned it. Later he said: “I had nothing to do with the Shillong Accord.”",
+   "s": [
+    "w-shillongaccord",
+    "k-mor-iralu13"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Whom did the signers represent?",
+   "t": "The paper says “representatives of the underground organisations”. Many Nagas say that neither the Naga National Council nor its government had sent them.",
+   "s": [
+    "w-shillongaccord",
+    "k-mor-signers11",
+    "k-mor-iralu13"
+   ]
+  },
+  {
+   "q": "How many weapons, how many fighters?",
+   "t": "The minister counted 946 people who came out of the forest in the first months, the officer 1,214. Of weapons he had 68 by February 1976. A Naga writer speaks of about 150 in the end. Dasarath Deb said that most were still missing.",
+   "s": [
+    "p-ls-naga76",
+    "r-idr-naga",
+    "k-mor-iralu13"
+   ]
+  }
+ ],
+ "people": [
+  "angami-zapu-phizo",
+  "thuingaleng-muivah",
+  "dasarath-deb",
+  "morarji-desai",
+  "atal-bihari-vajpayee",
+  "narendra-modi",
+  "sitaram-yechury"
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "id": "tamil-nadu-1976",
+ "chapter": 5,
+ "n": 5,
+ "state": "tamil-nadu",
+ "when": "July 1975 to June 1977",
+ "start": "1976-01-31",
+ "place": "Madras",
+ "touches": [
+  "tamil-nadu",
+  "delhi",
+  "puducherry"
+ ],
+ "pins": [
+  {
+   "n": "Madras",
+   "lon": 80.27,
+   "lat": 13.08
+  }
+ ],
+ "title": "A government gone in one evening",
+ "oneLine": "For seven months Tamil Nadu does not quite obey the Emergency. Then a proclamation comes from Delhi, and the buses to the jail begin to roll.",
+ "story": [
+  {
+   "h": "An island",
+   "d": "June 1975 to January 1976",
+   "p": [
+    {
+     "t": "In Madras the Emergency feels different. {m-karunanidhi|M. Karunanidhi} of the DMK, the chief minister, tells a great crowd on the beach that India is in no danger. The papers are less afraid here than elsewhere. Hunted men like {george-fernandes|George Fernandes} find a room. His son will say later that messengers from Delhi had given a warning: if the DMK opposes the Emergency, its government falls “the next second”.",
+     "s": [
+      "k-tnm-deva18",
+      "k-bs-georgetn19",
+      "k-outlook-stalin23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fifty-four charges",
+   "d": "Since 1972",
+   "p": [
+    {
+     "t": "The DMK has an enemy at home. The film star {m-g-ramachandran|M. G. Ramachandran}, whom all call MGR, was thrown out of the party in 1972. He carried a list of 54 charges of corruption to Delhi. The CPI brought charges as well. For three years nobody looked into them.",
+     "s": [
+      "p-ls-1976-03-09t",
+      "k-tsf-dmk26",
+      "w-mgr"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "31 January 1976",
+   "d": "One evening",
+   "p": [
+    {
+     "t": "At a school in Madras Karunanidhi says that this may be his last speech as chief minister. In the evening the cabinet meets in Delhi. The governor reports corruption, misuse of power and talk of leaving India. The assembly has only weeks left in any case. By night the government is dismissed.",
+     "s": [
+      "k-tsf-dmk26",
+      "p-ls-1976-03-10t",
+      "n-spec-1976-04-24-p10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Central Prison",
+   "d": "February 1976",
+   "p": [
+    {
+     "t": "The next evening 39 men are brought to the jail of Madras. In the night of 2 February warders beat them, one after the other. Among them are a member of Parliament, C. Chittibabu, who dies a year later, and Karunanidhi’s son, 22 years old. {m-k-stalin|M. K. Stalin} will be chief minister himself, 45 years later. In the whole state more than 400 people of the DMK are held without trial.",
+     "s": [
+      "k-tnm-ismail26",
+      "p-shah3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The voters",
+   "d": "1976 to 1977",
+   "p": [
+    {
+     "t": "A judge, Ranjit Singh Sarkaria, examines 28 of the charges. He decides on seven and finds six of them true, at least in part. No court ever convicts Karunanidhi. In March 1977, when the north throws the Congress out, Tamil Nadu gives it and MGR 34 of 39 seats. In June MGR becomes chief minister.",
+     "s": [
+      "k-tnm-sarkaria26",
+      "k-tsf-dmk26",
+      "w-karunanidhi",
+      "w-mgr"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-spec-1976-04-24-p10"
+   ],
+   "from": "By Amit Roy, in Madras",
+   "h": "Gandhism in Madras",
+   "t": [
+    "The reasons given for the dismissal of the DMK Government, which controlled 170 out of 234 seats in the Tamilnadu state assembly, were that it had not only become corrupt but had also preached secession.",
+    "In fact, the emergency brought to a head a long running conflict between Madras and Delhi."
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "4 November 1972",
+    "t": "MGR gives the President his list of charges.",
+    "s": [
+     "w-mgr"
+    ]
+   },
+   {
+    "d": "12 July 1975",
+    "t": "Karunanidhi speaks on the Marina beach against the Emergency.",
+    "s": [
+     "k-tnm-deva18"
+    ]
+   },
+   {
+    "d": "31 January 1976",
+    "t": "The government is dismissed.",
+    "s": [
+     "k-tsf-dmk26"
+    ]
+   },
+   {
+    "d": "3 February 1976",
+    "t": "The Sarkaria Commission is set up.",
+    "s": [
+     "k-tsf-dmk26"
+    ]
+   },
+   {
+    "d": "5 January 1977",
+    "t": "C. Chittibabu dies.",
+    "s": [
+     "k-tnm-ismail26"
+    ]
+   },
+   {
+    "d": "30 June 1977",
+    "t": "MGR becomes chief minister.",
+    "s": [
+     "w-mgr"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the DMK in the assembly",
+    "v": "170 of 234",
+    "note": "When its government was dismissed",
+    "s": [
+     "n-spec-1976-04-24-p10"
+    ]
+   },
+   {
+    "k": "Held without trial",
+    "v": "1,027",
+    "note": "570 of them for politics, more than 400 of the DMK",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "Orders the state took back",
+    "v": "1",
+    "note": "Of 1,027",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "March 1977",
+    "v": "34 of 39 seats",
+    "note": "For MGR’s party, the Congress and their friends",
+    "s": [
+     "k-tsf-dmk26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A blow against the states",
+  "right": "Its crime was to stand up"
+ },
+ "speakers": {
+  "left": "Dinen Bhattacharyya of the CPI(M) and Parvathi Krishnan of the CPI in the Lok Sabha in March 1976, against each other. Later: Sitaram Yechury of the CPI(M), 2018.",
+  "right": "H. M. Patel, who spoke for the opposition in Parliament in February and March 1976. Later: Nitin Gadkari, 2018, and A. N. S. Prasad, 2025, both of the BJP."
+ },
+ "agree": [
+  {
+   "t": "The charges of corruption had to be examined by a judge. All asked for it, and the DMK said that it welcomed it.",
+   "s": [
+    "p-ls-1976-03-09t",
+    "p-ls-1976-03-10t"
+   ]
+  },
+  {
+   "t": "Nobody may be beaten in jail.",
+   "s": [
+    "k-tnm-ismail26",
+    "p-ls-1976-03-09t"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was it right to dismiss the government?",
+   "left": {
+    "by": [
+     {
+      "n": "Dinen Bhattacharyya",
+      "w": "1976"
+     },
+     {
+      "n": "Parvathi Krishnan",
+      "w": "1976"
+     }
+    ],
+    "t": "The Left was split. Dinen Bhattacharyya of the CPI(M) called it “a blatant example of how the Constitution is being subverted by the ruling party at the Centre”. He warned of a “one party dictatorship”. Parvathi Krishnan, member for Coimbatore, said the opposite: the CPI “has welcomed the dismissal of the DMK Government”. It had asked for it for years. The DMK, she said, had broken its promises to the people of 1971. She was angry only that Delhi had kept its “heads buried in sand for all this time”.",
+    "s": [
+     "p-ls-1976-03-09t",
+     "p-ls-1976-03-10t"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1976"
+     }
+    ],
+    "t": "No, said {h-m-patel|H. M. Patel}, and he spoke for most of the opposition that was not in jail. “The people of a State elect their own Government, and that Government is answerable to them.” For him it was “a clear case of mala fide exercise of power”. He asked why this state and no other. His answer was short: “The DMK Government chose to stand up for its right. That was its crime.” The Emergency needed obedience, and Madras had not obeyed.",
+    "s": [
+     "p-ls-1976-02-02t",
+     "p-ls-1976-03-10t"
+    ]
+   }
+  },
+  {
+   "q": "How corrupt was the DMK?",
+   "left": {
+    "by": [
+     {
+      "n": "Parvathi Krishnan",
+      "w": "1976"
+     },
+     {
+      "n": "Dinen Bhattacharyya",
+      "w": "1976"
+     }
+    ],
+    "t": "Very, said the CPI, and it had collected cases itself. Parvathi Krishnan told how the police “ran hay-wire” against workers and how party men lived off contracts. She wanted “Popular Committees” to clean up. The CPI(M) did not call the DMK clean either. But it turned the question round: “Does not your Government at the Centre here use its power for its own interests?” Who has Haryana and the car factory of {sanjay-gandhi|Sanjay Gandhi} at his door, it meant, should not preach in Madras.",
+    "s": [
+     "p-ls-1976-03-10t",
+     "p-ls-1976-03-09t"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "h-m-patel",
+      "w": "1976"
+     },
+     {
+      "n": "A. N. S. Prasad",
+      "w": "2025"
+     }
+    ],
+    "t": "That should have been asked in time, said {h-m-patel|H. M. Patel}. He welcomed the judge. But the charges had lain in Delhi since 1972, and they were taken out only when the DMK became inconvenient. “Was it that it was a bad administration, that it was corrupt more than any other Government?” The BJP of today is harder on the DMK than he was. For A. N. S. Prasad the party of Karunanidhi stands for “political opportunism”, then in its business and now in its friends.",
+    "s": [
+     "p-ls-1976-03-10t",
+     "r-prasad25"
+    ]
+   }
+  },
+  {
+   "q": "What does the memory ask of the DMK today?",
+   "left": {
+    "by": [
+     {
+      "n": "Sitaram Yechury",
+      "w": "2018"
+     }
+    ],
+    "t": "To look at the present, says the Left. When Karunanidhi was dead, the opposition of all India met in Madras in August 2018. {sitaram-yechury|Sitaram Yechury} of the CPI(M) did not speak long about 1976. “This undeclared Emergency is worse than the declared Emergency”, he said, and he meant the government of the BJP. So the DMK, the Congress that had jailed its men, and both communist parties went into the next elections side by side. In their eyes the rights of the states were in danger again, only from another side.",
+    "s": [
+     "k-dh-karuna18",
+     "w-tn26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "A. N. S. Prasad",
+      "w": "2025"
+     },
+     {
+      "n": "Nitin Gadkari",
+      "w": "2018"
+     }
+    ],
+    "t": "To remember who did it, says the Right. “It is ironic that the DMK, which suffered during the Emergency, has chosen to form an alliance with the Congress party”, said A. N. S. Prasad. How can a man embrace the party in whose jail he was beaten? Nitin Gadkari of the BJP was friendlier at the meeting of 2018. “And Karunanidhiji opposed the Emergency in 1975”, he said, side by side with those who later founded the BJP. Such a past, this side finds, should bind.",
+    "s": [
+     "r-prasad25",
+     "k-dh-karuna18"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Dinen Bhattacharyya",
+    "role": "CPI(M), in the Lok Sabha",
+    "when": "9 March 1976",
+    "text": "The ruling party is dragging our country to one party dictatorship.",
+    "s": [
+     "p-ls-1976-03-09t"
+    ]
+   },
+   {
+    "who": "Parvathi Krishnan",
+    "role": "CPI, in the Lok Sabha",
+    "when": "10 March 1976",
+    "text": "Why did you have your heads buried in sand for all this time?",
+    "s": [
+     "p-ls-1976-03-10t"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "h-m-patel",
+    "who": "H. M. Patel",
+    "role": "Bharatiya Lok Dal, in the Lok Sabha",
+    "when": "10 March 1976",
+    "text": "The DMK Government chose to stand up for its right. That was its crime.",
+    "s": [
+     "p-ls-1976-03-10t"
+    ]
+   },
+   {
+    "who": "A. N. S. Prasad",
+    "role": "BJP, spokesman in Tamil Nadu",
+    "when": "25 June 2025",
+    "text": "DMK Chief Minister Stalin’s alliance with the Congress party is a stark display of political opportunism.",
+    "s": [
+     "r-prasad25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 1959 Delhi dismissed the first communist government in Kerala. How could the CPI cheer in 1976?",
+    "a": "It is hard to explain. {#3-kerala-1959|In Kerala} the CPI had said that only voters may send an elected government home. In 1976 Parvathi Krishnan argued that corruption and police violence were another matter, and that the people themselves had asked for it. But in 1959 the Congress had said just the same. The truth is that the CPI was now an ally of {indira-gandhi|Indira Gandhi}, and the DMK was in her way. Two years later the party called its support for the Emergency a mistake.",
+    "s": [
+     "p-ls-1976-03-10t",
+     "k-cpi-stumble16"
+    ]
+   },
+   {
+    "q": "The CPI(M) called the dismissal a crime against the states. What did it say when others were dismissed?",
+    "a": "In April 1977 the new government in Delhi sent home nine governments of the Congress at once, because their voters had just voted against it. One of them ruled West Bengal. The CPI(M) had been hunted by that government for years, and in June it won the state for itself. A great protest for the rights of states was not heard from it that spring. Later it became the party that warned most loudly against this article of the Constitution, also because it had states to lose.",
+    "s": [
+     "w-presrule",
+     "w-ge1977"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "H. M. Patel said that Delhi may not dismiss an elected government. One year later he sat in Delhi. What did he do?",
+    "a": "He was minister of finance in the Janata government, and in April 1977 that government dismissed nine state governments of the Congress. It said that the voters had just shown what they thought of them. The Supreme Court let it pass. In 1980 {indira-gandhi|Indira Gandhi} did the same to nine states of her opponents, and with the same reason. {h-m-patel|H. M. Patel}’s fine sentence about the people of a state was forgotten on all sides for a long time.",
+    "s": [
+     "w-presrule",
+     "w-hmpatel",
+     "p-ls-1976-03-10t"
+    ]
+   },
+   {
+    "q": "The BJP blames the DMK for its friends. Were they not once its own?",
+    "a": "They were. From 1999 to 2003 the DMK sat in the government of {atal-bihari-vajpayee|Atal Bihari Vajpayee}, and a nephew of {m-karunanidhi|M. Karunanidhi} was a minister there. Nobody in the BJP spoke of the Sarkaria Commission then. The BJP has also stood with the party that MGR founded, and that party went with the Congress in 1977 while the men of the DMK were just out of jail. In Tamil Nadu nearly everybody has once been the friend of everybody else.",
+    "s": [
+     "w-dmk",
+     "w-aiadmk",
+     "k-tsf-dmk26"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Era Sezhiyan of the DMK, 9 March 1976",
+   "t": "“I am not for secession; my party is not for secession.” And on the dismissal: “the most heinous fraud that could be perpetrated on the Constitution”.",
+   "s": [
+    "p-ls-1976-03-09t"
+   ]
+  },
+  {
+   "who": "Brahmananda Reddy, home minister",
+   "t": "“The State was turned into a base for propaganda against the Emergency.”",
+   "s": [
+    "p-ls-1976-03-09t"
+   ]
+  },
+  {
+   "who": "Amit Roy, in The Spectator, April 1976",
+   "t": "“Mrs Gandhi should be criticised, not because she dismissed the ministry in Madras, but because she did not do it sooner.”",
+   "s": [
+    "n-spec-1976-04-24-p10"
+   ]
+  },
+  {
+   "who": "Jayaprakash Narayan, in his prison diary",
+   "t": "He was glad about Madras: “I am happy. Very happy. The DMK is standing up to it.”",
+   "s": [
+    "k-tnm-deva18"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was M. K. Stalin really held for politics?",
+   "t": "His opponents have doubted it. The report of Justice Ismail names him among the political prisoners who were beaten in February 1976.",
+   "s": [
+    "k-tnm-ismail26"
+   ]
+  },
+  {
+   "q": "Did the blows kill C. Chittibabu?",
+   "t": "He died of his heart eleven months later, after two operations. The judge wrote that the beatings had made his suffering worse, not that they had killed him.",
+   "s": [
+    "k-tnm-ismail26"
+   ]
+  },
+  {
+   "q": "What became of the charges?",
+   "t": "Sarkaria found some of them true, and the DMK called him a tool of Delhi. The cases never came to a verdict.",
+   "s": [
+    "k-tnm-sarkaria26",
+    "w-karunanidhi"
+   ]
+  }
+ ],
+ "people": [
+  "m-karunanidhi",
+  "m-g-ramachandran",
+  "h-m-patel",
+  "m-k-stalin",
+  "sitaram-yechury",
+  "indira-gandhi"
+ ]
+}

@@ -1,52 +1,236 @@
 {
  "title": "Bharatha Darshana",
  "span": "1942 – 2026",
- "faces": [["mahatma-gandhi", "Gandhi"], ["aruna-asaf-ali", "Aruna Asaf Ali"], ["subhas-chandra-bose", "Bose"], ["muhammad-ali-jinnah", "Jinnah"], ["vinayak-damodar-savarkar", "Savarkar"], ["jawaharlal-nehru", "Nehru"], ["vallabhbhai-patel", "Patel"], ["b-r-ambedkar", "Ambedkar"], ["jayaprakash-narayan", "J. P. Narayan"], ["m-s-golwalkar", "Golwalkar"], ["e-v-ramasamy", "Periyar"], ["kamaladevi-chattopadhyay", "Kamaladevi"]],
+ "faces": [
+  [
+   "mahatma-gandhi",
+   "Gandhi"
+  ],
+  [
+   "aruna-asaf-ali",
+   "Aruna Asaf Ali"
+  ],
+  [
+   "subhas-chandra-bose",
+   "Bose"
+  ],
+  [
+   "muhammad-ali-jinnah",
+   "Jinnah"
+  ],
+  [
+   "vinayak-damodar-savarkar",
+   "Savarkar"
+  ],
+  [
+   "jawaharlal-nehru",
+   "Nehru"
+  ],
+  [
+   "vallabhbhai-patel",
+   "Patel"
+  ],
+  [
+   "b-r-ambedkar",
+   "Ambedkar"
+  ],
+  [
+   "jayaprakash-narayan",
+   "J. P. Narayan"
+  ],
+  [
+   "m-s-golwalkar",
+   "Golwalkar"
+  ],
+  [
+   "e-v-ramasamy",
+   "Periyar"
+  ],
+  [
+   "kamaladevi-chattopadhyay",
+   "Kamaladevi"
+  ]
+ ],
  "chapters": [
-  {"n": 1, "years": "1942–1947", "title": "Quit India to Partition", "about": "Quit India, Bose’s army, the Bengal famine, failed talks, riots, and two new countries.", "ready": true},
-  {"n": 2, "years": "1947–1950", "title": "Making the Union", "about": "Princely states, Kashmir, the murder of Gandhi, the RSS ban and the Constitution.", "ready": true},
-  {"n": 3, "years": "1950–1964", "title": "Nehru’s India", "about": "The first elections, the Jana Sangh, linguistic states, five-year plans and the war with China.", "ready": true},
-  {"n": 4, "years": "1964–1975", "title": "From Shastri to Indira", "about": "Two wars, the Congress split, Naxalbari, Bangladesh and the JP movement.", "ready": true},
-  {"n": 5, "years": "1975–1977", "title": "The Emergency", "about": "Twenty-one months with rights suspended, and the election that ended them.", "ready": false},
-  {"n": 6, "years": "1977–1984", "title": "Janata, Punjab and Blue Star", "about": "The first non-Congress government, the birth of the BJP, Punjab, and the killings of 1984.", "ready": false},
-  {"n": 7, "years": "1984–1989", "title": "The Rajiv years", "about": "Shah Bano, Bofors, Sri Lanka, computers and the opening of the locks at Ayodhya.", "ready": false},
-  {"n": 8, "years": "1989–1998", "title": "Mandal, Mandir, Market", "about": "Reservations, the Babri Masjid, economic reform, Kashmir and coalition rule.", "ready": false},
-  {"n": 9, "years": "1998–2004", "title": "The Vajpayee years", "about": "Pokhran, Kargil, Parliament attacked, Gujarat 2002 and India Shining.", "ready": false},
-  {"n": 10, "years": "2004–2014", "title": "The UPA decade", "about": "New rights laws, the nuclear deal, the Mumbai attack, scams and the Anna movement.", "ready": false},
-  {"n": 11, "years": "2014–2019", "title": "Modi’s first term", "about": "A clear majority after thirty years, demonetisation, GST, mob killings and the Balakot strike.", "ready": false},
-  {"n": 12, "years": "2019–2026", "title": "Modi’s second and third terms", "about": "Article 370, the citizenship law, farm laws, the pandemic, the Ram temple and after.", "ready": false}
+  {
+   "n": 1,
+   "years": "1942–1947",
+   "title": "Quit India to Partition",
+   "about": "Quit India, Bose’s army, the Bengal famine, failed talks, riots, and two new countries.",
+   "ready": true
+  },
+  {
+   "n": 2,
+   "years": "1947–1950",
+   "title": "Making the Union",
+   "about": "Princely states, Kashmir, the murder of Gandhi, the RSS ban and the Constitution.",
+   "ready": true
+  },
+  {
+   "n": 3,
+   "years": "1950–1964",
+   "title": "Nehru’s India",
+   "about": "The first elections, the Jana Sangh, linguistic states, five-year plans and the war with China.",
+   "ready": true
+  },
+  {
+   "n": 4,
+   "years": "1964–1975",
+   "title": "From Shastri to Indira",
+   "about": "Two wars, the Congress split, Naxalbari, Bangladesh and the JP movement.",
+   "ready": true
+  },
+  {
+   "n": 5,
+   "years": "1975–1977",
+   "title": "The Emergency",
+   "about": "Twenty-one months with rights suspended, and the election that ended them.",
+   "ready": false
+  },
+  {
+   "n": 6,
+   "years": "1977–1984",
+   "title": "Janata, Punjab and Blue Star",
+   "about": "The first non-Congress government, the birth of the BJP, Punjab, and the killings of 1984.",
+   "ready": false
+  },
+  {
+   "n": 7,
+   "years": "1984–1989",
+   "title": "The Rajiv years",
+   "about": "Shah Bano, Bofors, Sri Lanka, computers and the opening of the locks at Ayodhya.",
+   "ready": false
+  },
+  {
+   "n": 8,
+   "years": "1989–1998",
+   "title": "Mandal, Mandir, Market",
+   "about": "Reservations, the Babri Masjid, economic reform, Kashmir and coalition rule.",
+   "ready": false
+  },
+  {
+   "n": 9,
+   "years": "1998–2004",
+   "title": "The Vajpayee years",
+   "about": "Pokhran, Kargil, Parliament attacked, Gujarat 2002 and India Shining.",
+   "ready": false
+  },
+  {
+   "n": 10,
+   "years": "2004–2014",
+   "title": "The UPA decade",
+   "about": "New rights laws, the nuclear deal, the Mumbai attack, scams and the Anna movement.",
+   "ready": false
+  },
+  {
+   "n": 11,
+   "years": "2014–2019",
+   "title": "Modi’s first term",
+   "about": "A clear majority after thirty years, demonetisation, GST, mob killings and the Balakot strike.",
+   "ready": false
+  },
+  {
+   "n": 12,
+   "years": "2019–2026",
+   "title": "Modi’s second and third terms",
+   "about": "Article 370, the citizenship law, farm laws, the pandemic, the Ram temple and after.",
+   "ready": false
+  }
  ],
  "papers": {
   "bc": {
    "name": "The Bombay Chronicle",
    "t": "The Bombay Chronicle, a daily of Bombay, stood with Gandhi and the Congress and against the Muslim League’s Pakistan.",
-   "s": ["k-brelvi", "w-chronicle"]
+   "s": [
+    "k-brelvi",
+    "w-chronicle"
+   ]
   },
   "ew": {
    "name": "The Economic Weekly",
    "t": "The Economic Weekly of Bombay, founded in 1949, was the place where India’s economists argued about planning. Its successor, the Economic and Political Weekly, is known as left-leaning.",
-   "s": ["k-ew", "w-epw"]
+   "s": [
+    "k-ew",
+    "w-epw"
+   ]
   },
   "tm": {
    "name": "TIME",
    "noPage": true,
    "t": "TIME, a weekly of New York, saw India from America. Its chief editor, Henry Luce, was a man of the Republican Party and supported causes against communism.",
-   "s": ["w-time", "w-luce"]
+   "s": [
+    "w-time",
+    "w-luce"
+   ]
   },
   "mr": {
    "name": "The Modern Review",
    "t": "The Modern Review, a monthly of Calcutta, was founded by Ramananda Chatterjee in 1907. Before independence many great minds of the country wrote in it. Its “Notes” are the opinion of its editors.",
-   "s": ["k-bs-modrev16", "p-mr-owner65"]
+   "s": [
+    "k-bs-modrev16",
+    "p-mr-owner65"
+   ]
   },
-  "dawn": {"name": "Dawn", "noPage": true, "t": "Dawn was founded in Delhi in 1941 by Muhammad Ali Jinnah, as the voice of the Muslim League. Since 1947 it is a daily of Karachi and sees these events from Pakistan. It prints some of its old reports again fifty years later.", "s": ["w-dawn"]},
-  "nh": {"name": "National Herald", "noPage": true, "t": "The National Herald was founded by Jawaharlal Nehru at Lucknow in 1938. It is the paper of the Congress, and after 1969 it stood with Indira Gandhi.", "s": ["w-nh"]},
-  "hindu": {"name": "The Hindu", "noPage": true, "t": "The Hindu, a daily of Madras, was founded in 1878 and belongs to the Kasturi family. It is called liberal, and by many a little to the left of the middle.", "s": ["w-thehindu"]},
-  "toi": {"name": "The Times of India", "noPage": true, "t": "The Times of India, a daily of Bombay, was founded in 1838 by British merchants. In 1971 a board chosen by a court and the government looked after the company.", "s": ["w-toi"]},
+  "dawn": {
+   "name": "Dawn",
+   "noPage": true,
+   "t": "Dawn was founded in Delhi in 1941 by Muhammad Ali Jinnah, as the voice of the Muslim League. Since 1947 it is a daily of Karachi and sees these events from Pakistan. It prints some of its old reports again fifty years later.",
+   "s": [
+    "w-dawn"
+   ]
+  },
+  "nh": {
+   "name": "National Herald",
+   "noPage": true,
+   "t": "The National Herald was founded by Jawaharlal Nehru at Lucknow in 1938. It is the paper of the Congress, and after 1969 it stood with Indira Gandhi.",
+   "s": [
+    "w-nh"
+   ]
+  },
+  "hindu": {
+   "name": "The Hindu",
+   "noPage": true,
+   "t": "The Hindu, a daily of Madras, was founded in 1878 and belongs to the Kasturi family. It is called liberal, and by many a little to the left of the middle.",
+   "s": [
+    "w-thehindu"
+   ]
+  },
+  "toi": {
+   "name": "The Times of India",
+   "noPage": true,
+   "t": "The Times of India, a daily of Bombay, was founded in 1838 by British merchants. In 1971 a board chosen by a court and the government looked after the company.",
+   "s": [
+    "w-toi"
+   ]
+  },
   "chp": {
    "name": "The Press",
    "t": "The Press, a daily of Christchurch in New Zealand, printed what the reporters of agencies like Reuter sent from Delhi. In the Emergency these reports went where no Indian censor could reach the page. The reporters themselves could still be sent out of the country.",
-   "s": ["k-paperspast"]
+   "s": [
+    "k-paperspast"
+   ]
   },
-  "ff": {"name": "Freedom First", "t": "Freedom First was a small monthly of Bombay, started and edited by Minoo Masani. It fought for free enterprise and against communism, and it stood close to the Swatantra Party.", "s": ["w-masani"]}
+  "ff": {
+   "name": "Freedom First",
+   "t": "Freedom First was a small monthly of Bombay, started and edited by Minoo Masani. It fought for free enterprise and against communism, and it stood close to the Swatantra Party.",
+   "s": [
+    "w-masani"
+   ]
+  },
+  "spec": {
+   "name": "The Spectator",
+   "t": "The Spectator, a weekly of London, was founded in 1828. It stands close to the British Conservatives.",
+   "s": [
+    "w-spectator"
+   ]
+  },
+  "feer": {
+   "name": "Far Eastern Economic Review",
+   "noPage": true,
+   "t": "The Far Eastern Economic Review was a weekly of Hong Kong, founded in 1946. It wrote about politics and business in Asia. No Indian censor could reach its pages.",
+   "s": [
+    "w-feer"
+   ]
+  }
  }
 }

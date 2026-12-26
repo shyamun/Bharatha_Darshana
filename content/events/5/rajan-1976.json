@@ -1,0 +1,456 @@
+{
+ "id": "rajan-1976",
+ "chapter": 5,
+ "n": 6,
+ "state": "kerala",
+ "when": "March 1976 to April 1977",
+ "start": "1976-03-01",
+ "place": "Kozhikode",
+ "touches": [
+  "kerala"
+ ],
+ "pins": [
+  {
+   "n": "Kozhikode",
+   "lon": 75.78,
+   "lat": 11.26
+  },
+  {
+   "n": "Kakkayam",
+   "lon": 75.89,
+   "lat": 11.55
+  },
+  {
+   "n": "Kochi",
+   "lon": 76.27,
+   "lat": 9.98
+  }
+ ],
+ "title": "A leaf and a bowl of rice",
+ "oneLine": "A student is taken from his college at dawn. His father goes from door to door for a year, and then he brings down a government.",
+ "care": "This page tells of torture and of a death in the hands of the police.",
+ "story": [
+  {
+   "h": "Taken",
+   "d": "1 March 1976",
+   "p": [
+    {
+     "t": "Maoist rebels have attacked a police station in the hills and carried off its rifles. The police want names. Early in the morning they come to the college for engineers near Kozhikode and take two students with them. One is P. Rajan. He is brought to a camp beside the dam of Kakkayam, where the police torture people to make them talk. The next day he is dead. The body disappears.",
+     "s": [
+      "w-rajancase",
+      "k-week-rajan26",
+      "k-tnm-rajan17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The father",
+   "d": "1976",
+   "p": [
+    {
+     "t": "T. V. Eachara Varier, a professor, writes to the state and to Delhi. He gets no answer. He goes to the chief minister, {c-achutha-menon|C. Achutha Menon} of the CPI, who says that he can do nothing: the police belong to the home minister, {k-karunakaran|K. Karunakaran} of the Congress. At home the mother is told no more than that the boy is away. The father always has a bowl of rice and a plantain leaf put aside for his son.",
+     "s": [
+      "w-rajancase",
+      "p-varier04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Others",
+   "d": "September 1975 to January 1976",
+   "p": [
+    {
+     "t": "He is not the only one who was beaten. A young member of the assembly from the CPI(M), {pinarayi-vijayan|Pinarayi Vijayan}, was taken from his home in September 1975, and five policemen kicked him until they were tired. In the winter thousands from the RSS and its friends broke the rules on purpose and went to jail.",
+     "s": [
+      "l-pinarayi77",
+      "r-org-kochi26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Kerala votes",
+   "d": "March 1977",
+   "p": [
+    {
+     "t": "In the north the Congress is swept away. Kerala gives the front of Congress and CPI every one of its 20 seats in Parliament and 111 of 140 in the assembly. On 25 March Karunakaran becomes chief minister. On the same day the father hands a paper to the High Court: where is my son?",
+     "s": [
+      "w-ge1977",
+      "w-kerala77",
+      "k-tnm-rajan17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One month",
+   "d": "April 1977",
+   "p": [
+    {
+     "t": "The government swears that Rajan was never arrested. But two fellow students saw it, and another prisoner saw him in the camp. The judges call it “indisputably proved that the police had taken Rajan into custody” and want to see him by 21 April. The government has to say that it cannot bring him. On 25 April Karunakaran resigns. The body has never been found.",
+     "s": [
+      "k-tnm-rajan17",
+      "w-rajancase"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "28 September 1975",
+    "t": "The police take Pinarayi Vijayan from his home.",
+    "s": [
+     "l-pinarayi77"
+    ]
+   },
+   {
+    "d": "28 February 1976",
+    "t": "An attack on the police station of Kayanna.",
+    "s": [
+     "k-week-rajan26"
+    ]
+   },
+   {
+    "d": "1 March 1976",
+    "t": "Rajan is arrested.",
+    "s": [
+     "w-rajancase"
+    ]
+   },
+   {
+    "d": "25 March 1977",
+    "t": "Karunakaran becomes chief minister. The father goes to court.",
+    "s": [
+     "k-tnm-rajan17"
+    ]
+   },
+   {
+    "d": "19 April 1977",
+    "t": "The government cannot bring Rajan.",
+    "s": [
+     "k-tnm-rajan17"
+    ]
+   },
+   {
+    "d": "25 April 1977",
+    "t": "Karunakaran resigns.",
+    "s": [
+     "k-tnm-rajan17"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Held without trial in Kerala",
+    "v": "790",
+    "note": "And 7,134 arrested under other rules of the Emergency",
+    "s": [
+     "p-shah3"
+    ]
+   },
+   {
+    "k": "The government fell after",
+    "v": "One month",
+    "note": "From 25 March to 25 April 1977",
+    "s": [
+     "k-tnm-rajan17"
+    ]
+   },
+   {
+    "k": "The front in March 1977",
+    "v": "111 of 140 seats",
+    "note": "The CPI(M) alone won 17",
+    "s": [
+     "w-kerala77"
+    ]
+   },
+   {
+    "k": "Convicted of murder",
+    "v": "Nobody",
+    "note": "A court in Coimbatore found no proof",
+    "s": [
+     "k-week-rajan26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Who gave the police free rein?",
+  "right": "A red and blue government"
+ },
+ "speakers": {
+  "left": "Pinarayi Vijayan of the CPI(M) in the assembly in March 1977. On the other side of the family quarrel Navayugam, the paper of the CPI, in 2022.",
+  "right": "Organiser in 2019 and 2026, and T. Satisan, who writes for it and for the RSS in Kerala, in 2025."
+ },
+ "agree": [
+  {
+   "t": "Rajan was killed by the police, and the government lied about it.",
+   "s": [
+    "k-tnm-rajan17",
+    "r-org-kerala19",
+    "l-pinarayi77"
+   ]
+  },
+  {
+   "t": "The father won because he did not give up.",
+   "s": [
+    "w-rajancase",
+    "r-org-kochi26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who bears the guilt?",
+   "left": {
+    "by": [
+     {
+      "p": "pinarayi-vijayan",
+      "w": "1977"
+     },
+     {
+      "n": "Navayugam",
+      "w": "2022"
+     }
+    ],
+    "t": "The Left still argues about it. For the CPI(M) it was {k-karunakaran|Karunakaran} and his police. “Today, you are the Chief Minister. Do you intend to repeat this?” {pinarayi-vijayan|Pinarayi Vijayan} asked him to his face, five days after the vote. But a man of the CPI stood at the head of that government. The paper of the CPI defended him in 2022 with a question of its own: “Will those criticising Achutha Menon for the death of Rajan criticise the present chief minister for killing Maoists?” The present one was Pinarayi himself.",
+    "s": [
+     "l-pinarayi77",
+     "l-navayugam22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2019"
+     },
+     {
+      "n": "T. Satisan",
+      "w": "2025"
+     }
+    ],
+    "t": "Both partners, says the Right. Organiser names {k-karunakaran|K. Karunakaran} as home minister, but adds each time that he served “in the CPI-Congress alliance led by CPI veteran” Achutha Menon. A chief minister who tells a father that he is helpless has given up his office. Rajan’s death, it writes, “shook the entire political apple cart of the state”. T. Satisan goes further back. As early as 1970 the police had shot the rebel Varghese in Wayanad and had called it a fight, and a communist was chief minister then, too.",
+    "s": [
+     "r-org-kerala19",
+     "r-org-satisan25",
+     "w-rajancase"
+    ]
+   }
+  },
+  {
+   "q": "Who resisted in Kerala?",
+   "left": {
+    "by": [
+     {
+      "p": "pinarayi-vijayan",
+      "w": "1977"
+     }
+    ],
+    "t": "The workers of the CPI(M), says its side. {pinarayi-vijayan|Pinarayi Vijayan} told the assembly how it went. “They knocked at my door, and I opened it.” Then: “Five of them were beating me up, and they did it in all ways possible.” In the jail he asked that his bruises be written down, and was told that only open wounds counted. He sat there for one and a half years. In March 1977 he came to the assembly in the clothes with the blood of that night on them.",
+    "s": [
+     "l-pinarayi77",
+     "w-pinarayi"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2026"
+     },
+     {
+      "n": "Organiser",
+      "w": "2019"
+     }
+    ],
+    "t": "The RSS above all, says the Right. For two months from 14 November 1975 its people went out to be arrested, “more than 7,000 valiant workers” in Kerala alone. Women were beaten by policemen. Two full-time workers of the RSS were tortured so badly that Organiser finds no example for it since 1947. Of the CPI(M) it has a low opinion. The party “did not have any programme to fight against Emergency”, it writes, and it lived on the secret papers that others printed.",
+    "s": [
+     "r-org-kochi26",
+     "r-org-kerala19"
+    ]
+   }
+  },
+  {
+   "q": "What should Kerala take from it?",
+   "left": {
+    "by": [
+     {
+      "p": "pinarayi-vijayan",
+      "w": "1977"
+     },
+     {
+      "n": "Navayugam",
+      "w": "2022"
+     }
+    ],
+    "t": "That the police need a master who holds them back, says the Left. “Do you plan to let the cops run wild?” asked Pinarayi in 1977. “If an ordinary Opposition party worker cannot conduct normal political work, that is a terrible situation.” The sentence came back to him. From 2016 he governed himself, and his police shot Maoists in the forests. The paper of the CPI, a partner in his government, spoke of “killing” and held it up to him.",
+    "s": [
+     "l-pinarayi77",
+     "l-navayugam22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "T. Satisan",
+      "w": "2025"
+     },
+     {
+      "n": "Organiser",
+      "w": "2026"
+     }
+    ],
+    "t": "That the Left measures twice, says the Right. T. Satisan finds that communists weep for armed rebels when others are in power, and send the police when they rule themselves. For him the lesson is another one: “terrorism is no good for any civilised society”. Rajan himself was no terrorist, and Organiser honours him as a victim. In Kochi the veterans meet every year on 25 June. They remind the young that the Congress, which now “flaunts a copy of the Constitution”, once locked it away.",
+    "s": [
+     "r-org-satisan25",
+     "r-org-kochi26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "pinarayi-vijayan",
+    "who": "Pinarayi Vijayan",
+    "role": "CPI(M), in the assembly of Kerala",
+    "when": "30 March 1977",
+    "text": "If you think that can be controlled by sending the cops to beat us up, that won’t happen.",
+    "s": [
+     "l-pinarayi77"
+    ]
+   },
+   {
+    "who": "Navayugam",
+    "role": "Paper of the CPI in Kerala",
+    "when": "April 2022",
+    "text": "Will those criticising Achutha Menon for the death of Rajan criticise the present chief minister for killing Maoists?",
+    "s": [
+     "l-navayugam22"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Organiser",
+    "role": "Weekly close to the RSS",
+    "when": "25 June 2019",
+    "text": "P. Rajan’s custodial death in Kerala shook the entire political apple cart of the state.",
+    "s": [
+     "r-org-kerala19"
+    ]
+   },
+   {
+    "who": "Organiser",
+    "role": "On a meeting of the RSS in Kochi",
+    "when": "9 July 2026",
+    "text": "More than 7,000 valiant workers came forward.",
+    "s": [
+     "r-org-kochi26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "A communist was chief minister when Rajan died. Has his party ever asked the father for pardon?",
+    "a": "Not in a form that is easy to find. {c-achutha-menon|C. Achutha Menon} told the father that he was helpless, and stayed in office for another year. In Kerala many still praise him, because in his time tenants became owners of their land. The paper of the CPI answered in 2022 with a counter-question about the police of today. That is clever, but it is no answer. He was the first man of the state, and one word of his would have opened the camp.",
+    "s": [
+     "w-rajancase",
+     "l-navayugam22",
+     "w-amenon"
+    ]
+   },
+   {
+    "q": "As chief minister Pinarayi Vijayan had police of his own. Did he keep to his speech of 1977?",
+    "a": "His critics say no, and some of them sat in his own government. While he ruled, the police of Kerala shot Maoists dead in the forest. The paper of the CPI asked in 2022 how that was different from Rajan’s death. His friends answer that an armed band is not a student taken from his college. That is true. But the question of 1977 was who holds back the police, and whether one may believe what it reports. He had put that question himself.",
+    "s": [
+     "l-navayugam22",
+     "l-pinarayi77",
+     "w-pinarayi"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "In March 1977 Kerala voted for the parties of the Emergency. If the resistance was so strong, why?",
+    "a": "Because most people heard nothing of it. The papers were censored, and the story of Rajan came out only after the vote. The government had given land to tenants and houses to the poor, and trains and offices ran on time. The RSS brought 7,000 people into the jails, but the Jana Sangh won no seat in Kerala. Organiser hardly mentions the result of the election. It does not fit into a tale of a people in revolt.",
+    "s": [
+     "w-kerala77",
+     "r-org-kerala19",
+     "r-org-kochi26",
+     "k-tnm-rajan17"
+    ]
+   },
+   {
+    "q": "In 1975 the RSS and the CPI(M) fought on the same side. What became of that?",
+    "a": "Blood. In June 2025 M. V. Govindan of the CPI(M) spoke of an understanding with the RSS at that time, and it caused an uproar in his own camp. {pinarayi-vijayan|Pinarayi Vijayan} answered: “As many as 215 CPI(M) comrades were killed by RSS.” The police of Kerala counted 85 dead of the CPI(M) and 65 of the RSS and the BJP for the years 2000 to 2017 alone. Neither side likes to recall that for twenty months the same police had beaten the men of both.",
+    "s": [
+     "k-dh-govindan25",
+     "k-tnm-kannur17",
+     "r-org-kerala19"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "T. V. Eachara Varier, the father",
+   "t": "“I always asked my wife to keep apart a bowl of rice and a plantain leaf for him.”",
+   "s": [
+    "p-varier04"
+   ]
+  },
+  {
+   "who": "The High Court of Kerala, April 1977",
+   "t": "It was “indisputably proved that the police had taken Rajan into custody”.",
+   "s": [
+    "k-tnm-rajan17"
+   ]
+  },
+  {
+   "who": "The government of Kerala, before the court",
+   "t": "Rajan “had never been picked up by the police, and was not in police custody”. It was untrue.",
+   "s": [
+    "k-tnm-rajan17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How did he die and where is he?",
+   "t": "The officers never told. The police admitted that he died in the camp. Divers searched the lake for two days. Some say that the body was burnt with sugar.",
+   "s": [
+    "k-week-rajan26",
+    "r-org-kochi26"
+   ]
+  },
+  {
+   "q": "Was Rajan a rebel?",
+   "t": "No proof was ever shown. He had a scholarship and was known at the college as a singer and performer.",
+   "s": [
+    "k-tnm-rajan17",
+    "k-week-rajan26"
+   ]
+  },
+  {
+   "q": "Who was punished?",
+   "t": "A high police officer was convicted, and a higher court set him free again. For murder nobody was convicted.",
+   "s": [
+    "w-rajancase",
+    "k-week-rajan26"
+   ]
+  }
+ ],
+ "people": [
+  "c-achutha-menon",
+  "k-karunakaran",
+  "pinarayi-vijayan"
+ ]
+}
