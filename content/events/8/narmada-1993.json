@@ -1,0 +1,403 @@
+{
+ "id": "narmada-1993",
+ "chapter": 8,
+ "n": 4,
+ "state": "gujarat",
+ "when": "30 March to August 1993",
+ "start": "1993-03-30",
+ "place": "The Narmada valley",
+ "touches": [
+  "gujarat",
+  "madhya-pradesh",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Sardar Sarovar Dam",
+   "lon": 73.75,
+   "lat": 21.83
+  },
+  {
+   "n": "Harsud",
+   "lon": 76.73,
+   "lat": 22.1
+  }
+ ],
+ "title": "Water for some, water over others",
+ "oneLine": "A dam in Gujarat is to bring water to millions who have too little of it. For that 245 villages have to go. A movement of farmers and Adivasis drives the World Bank out of the project, but not the dam.",
+ "story": [
+  {
+   "h": "A river for four states",
+   "d": "1961 to 1987",
+   "p": [
+    {
+     "t": "The Narmada flows from the middle of India to the west into the sea. In 1961 {jawaharlal-nehru|Jawaharlal Nehru} lays a stone for a dam in Gujarat. For almost twenty years the states quarrel about the water. In 1979 a tribunal divides it up: who gets how much, and that every farmer who loses his land must get land in return. In 1987 the builders begin in earnest, with money from the World Bank.",
+     "s": [
+      "w-sardarsarovar",
+      "k-swarth-narmada"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Those above the dam",
+   "d": "1985 to 1991",
+   "p": [
+    {
+     "t": "Behind the wall the water will rise and cover 245 villages, most of them in Madhya Pradesh. Many belong to Adivasis who have never held a paper on their land. {medha-patkar|Medha Patkar}, a social worker from Bombay, walks from village to village. In 1989 60,000 people gather in Harsud. In the winter of 1990 thousands march to Gujarat, and at its border the police stop them. Seven of them fast for 22 days.",
+     "s": [
+      "k-swarth-narmada",
+      "w-nba",
+      "p-ls-1993-04-26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The bank leaves",
+   "d": "June 1992 to March 1993",
+   "p": [
+    {
+     "t": "The World Bank sends examiners. Their report comes in 1992 and is a slap in the face: hardly anybody has asked what becomes of the people and of nature. The bank sets conditions with a date. One day before it runs out, on 30 March 1993, India declares that it does without the rest of the money. Gujarat goes on building with its own.",
+     "s": [
+      "k-probe-narmada93",
+      "w-nba",
+      "k-swarth-narmada"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Manibeli",
+   "d": "Summer of 1993",
+   "p": [
+    {
+     "t": "Manibeli is the first village in Maharashtra that the water will reach. In June Medha Patkar fasts again. The government promises to examine everything once more. Police stand around the village. Some of the movement announce that they will rather go into the water than leave. In 1995 the Supreme Court stops the building for some years.",
+     "s": [
+      "k-dte-manibeli93",
+      "w-sardarsarovar",
+      "w-nba"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The wall is finished",
+   "d": "2000 to 2017",
+   "p": [
+    {
+     "t": "In October 2000 the court decides with two votes to one: the dam may grow, step by step, and each step only when the people have been given new land. On 17 September 2017 {narendra-modi|Narendra Modi} dedicates it to the nation. It supplies thousands of villages with drinking water, as far as the dry districts in the north. In the valley the movement still counts families without land.",
+     "s": [
+      "w-sardarsarovar",
+      "w-nba",
+      "r-quint-modi17",
+      "l-cpm-narmada17"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1979",
+    "t": "A tribunal divides the water and promises land for land.",
+    "s": [
+     "w-sardarsarovar",
+     "w-nba"
+    ]
+   },
+   {
+    "d": "January 1991",
+    "t": "Twenty-two days of fasting at the border of Gujarat.",
+    "s": [
+     "k-swarth-narmada"
+    ]
+   },
+   {
+    "d": "30 March 1993",
+    "t": "India does without the loan of the World Bank.",
+    "s": [
+     "k-probe-narmada93"
+    ]
+   },
+   {
+    "d": "1995",
+    "t": "The Supreme Court stops the building.",
+    "s": [
+     "w-sardarsarovar"
+    ]
+   },
+   {
+    "d": "October 2000",
+    "t": "It allows it again, under conditions.",
+    "s": [
+     "w-sardarsarovar",
+     "w-nba"
+    ]
+   },
+   {
+    "d": "17 September 2017",
+    "t": "The dam is dedicated.",
+    "s": [
+     "w-sardarsarovar",
+     "r-quint-modi17"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Villages under water",
+    "v": "245",
+    "note": "As the government said in 1993",
+    "s": [
+     "p-ls-1993-04-26"
+    ]
+   },
+   {
+    "k": "Families affected",
+    "v": "39,044",
+    "note": "As the government said in 1993. The movement counts far more",
+    "s": [
+     "p-ls-1993-04-26",
+     "k-swarth-narmada"
+    ]
+   },
+   {
+    "k": "Land to be watered",
+    "v": "1.9 million hectares",
+    "note": "That was the plan",
+    "s": [
+     "w-sardarsarovar"
+    ]
+   },
+   {
+    "k": "Villages with drinking water from the dam",
+    "v": "9,490",
+    "note": "In Gujarat, by the figures of the project",
+    "s": [
+     "w-sardarsarovar"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "First the people, then the wall",
+  "right": "The lifeline that they wanted to cut"
+ },
+ "speakers": {
+  "left": "The Politburo of the CPI(M), 2009 and 2017, and the movement of Medha Patkar, 1993.",
+  "right": "Gabhaji Thakore, a member for Gujarat, in the Lok Sabha, April 1993, Atal Bihari Vajpayee, 1993, and Narendra Modi, 2017."
+ },
+ "agree": [
+  {
+   "t": "Whoever loses his land for a dam must get land in return.",
+   "s": [
+    "l-cpm-narmada09",
+    "p-ls-1993-04-26"
+   ]
+  },
+  {
+   "t": "India must not depend on a foreign bank for such a work.",
+   "s": [
+    "k-probe-narmada93",
+    "r-quint-modi17"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Is the dam a blessing?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2017"
+     },
+     {
+      "p": "medha-patkar",
+      "w": "1993"
+     }
+    ],
+    "t": "Not for everybody, says the Left. The CPI(M) never demanded that the wall be torn down. It asked who pays. In 2017 more than 40,000 families still had no proper new home by its count, and nobody had thought of the farm hands, potters and fishermen at all. The movement went further. For it such giants bring water to the big farms and the factories first, and the poor of the valley pay with everything they have.",
+    "s": [
+     "l-cpm-narmada17",
+     "w-nba"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Gabhaji Thakore, Gujarat",
+      "w": "1993"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2017"
+     }
+    ],
+    "t": "Yes, says the Right, and more than that. The project is “the question of survival for Gujarat”, said Gabhaji Thakore in the Lok Sabha in 1993. Women there walk for hours for a jar of water, and fields lie dry year after year. For Narendra Modi the dam stands for a new India. When it was opened in 2017, he said: “No other project in the world has faced as many hurdles”.",
+    "s": [
+     "p-ls-1993-04-26",
+     "r-quint-modi17"
+    ]
+   }
+  },
+  {
+   "q": "Was it good that the World Bank left?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2009"
+     },
+     {
+      "p": "medha-patkar",
+      "w": "1993"
+     }
+    ],
+    "t": "For the movement it was the greatest victory. Villagers without power had shown the richest bank in the world that it had not looked closely. In America, Japan and Europe people had stood up for them. But the money was replaced, and then nobody from outside checked any more whether the promises were kept. That is why the Left kept asking for one thing over the years: no metre higher before the last family has its land.",
+    "s": [
+     "k-swarth-narmada",
+     "k-probe-narmada93",
+     "l-cpm-narmada09"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1993"
+     },
+     {
+      "p": "narendra-modi",
+      "w": "2017"
+     }
+    ],
+    "t": "It was a gain, said Vajpayee at once: “At least we can now stand on our own feet.” The BJP in Gujarat scolded the government in Delhi for giving up the money so quickly. But it drew strength from it. The state sold bonds to its own citizens and built on. Twenty-four years later Modi put it like this: “World Bank or no World Bank”, the dam would be built. In his eyes foreigners had wanted to hold India down.",
+    "s": [
+     "k-probe-narmada93",
+     "r-quint-modi17"
+    ]
+   }
+  },
+  {
+   "q": "Was the resistance right?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "2017"
+     }
+    ],
+    "t": "Yes, says the Left. Without it nobody would have counted the people. The tribunal of 1979 had promised land for land, but it was the marches and the fasts that made courts and governments take the promise seriously. The CPI(M) stood by the struggle that Medha Patkar led. “No one must be displaced”, it demanded as late as August 2017, before every condition was met.",
+    "s": [
+     "l-cpm-narmada17",
+     "w-nba"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2017"
+     }
+    ],
+    "t": "No, says the Right. It cost Gujarat years in which children grew up without clean water. Modi claimed to have a list “of all those who tried to stall this project”. For him they stood in the way of the many for the sake of a few. In Gujarat all large parties agreed on the dam, the Congress as well. The highest court found in the end that it should be completed “as expeditiously as possible”.",
+    "s": [
+     "r-quint-modi17",
+     "w-nba",
+     "w-sardarsarovar"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Politburo of the CPI(M)",
+    "role": "In a statement on the height of the dam",
+    "when": "9 August 2009",
+    "text": "Thousands of families who were affected by the project earlier have not yet been re-settled with provision of land.",
+    "s": [
+     "l-cpm-narmada09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "narendra-modi",
+    "who": "Narendra Modi",
+    "role": "Prime Minister, at the dedication of the dam",
+    "when": "17 September 2017",
+    "text": "No other project in the world has faced as many hurdles as the Sardar Sarovar Dam.",
+    "s": [
+     "r-quint-modi17"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The dam gives water to millions. Would it not be there today if the movement had won?",
+    "a": "The movement wanted to stop it, at least at that height, and it would have been satisfied with smaller dams and tanks. Whether these would have been enough for Kutch and Saurashtra, many experts doubt. Today people in dry districts drink water from the Narmada, and hardly anyone there would want to do without it. The Left parties never took part in the demand to give the dam up. They asked for the land first.",
+    "s": [
+     "w-nba",
+     "w-sardarsarovar",
+     "l-cpm-narmada09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the dam was right, why have so many families still no land?",
+    "a": "Because the promise was easier to give than to keep. Gujarat found land for many. Madhya Pradesh, where most of the villages lay, declared that it had none, and offered money. The BJP governed both states during most of the time after 2003. Even its supporters admit that money in the hand of people who have never had any does not last. The water in the canals came sooner than justice in the valley.",
+    "s": [
+     "l-cpm-narmada09",
+     "l-cpm-narmada17",
+     "n-csm-1999-08-05"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Supreme Court, October 2000",
+   "t": "“Every endeavour shall be made to see that the project is completed as expeditiously as possible”.",
+   "s": [
+    "w-nba"
+   ]
+  },
+  {
+   "who": "Montek Singh Ahluwalia, a high official in the finance ministry, 1993",
+   "t": "India gave up the loan so that the matter would not become a political quarrel abroad.",
+   "s": [
+    "k-probe-narmada93"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people had to leave?",
+   "t": "The government spoke of 39,000 families in 1993. Groups that support the movement say more than 320,000 people because of the dam alone. The canals also took land.",
+   "s": [
+    "p-ls-1993-04-26",
+    "k-swarth-narmada"
+   ]
+  },
+  {
+   "q": "Does the dam water as much land as was planned?",
+   "t": "The wall was finished before all canals were. How much land really gets water is argued about.",
+   "s": [
+    "w-sardarsarovar"
+   ]
+  }
+ ],
+ "people": [
+  "medha-patkar",
+  "jawaharlal-nehru",
+  "narendra-modi",
+  "atal-bihari-vajpayee"
+ ]
+}

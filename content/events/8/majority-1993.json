@@ -1,0 +1,410 @@
+{
+ "id": "majority-1993",
+ "chapter": 8,
+ "n": 9,
+ "when": "26 to 28 July 1993",
+ "start": "1993-07-28",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "jharkhand",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Fourteen votes",
+ "oneLine": "The government of Narasimha Rao has no majority and wins the vote of confidence all the same. Three years later a member of Parliament tells how that came about. The courts need thirty years for the question.",
+ "story": [
+  {
+   "h": "A broker and a suitcase of questions",
+   "d": "1992 to 1993",
+   "p": [
+    {
+     "t": "In April 1992 it comes out that brokers had used money of the banks to drive up the price of shares. The best known is Harshad Mehta of Bombay. Thousands of crores are missing. {manmohan-singh|Manmohan Singh} accepts responsibility for the officials of his ministry. In June 1993 Mehta goes further: he says that he gave money to the Prime Minister himself. {p-v-narasimha-rao|P. V. Narasimha Rao} denies it.",
+     "s": [
+      "w-scam92",
+      "p-ls-1992-08-03",
+      "n-upi-1993-06-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three days in July",
+   "d": "26 to 28 July 1993",
+   "p": [
+    {
+     "t": "On 26 July Ajoy Mukhopadhyay of the CPI(M) moves a vote of no confidence. The BJP is for it as well, and so is the Janata Dal. For three days the house debates the scandal, the loan of the IMF and the mosque of Ayodhya. P. Chidambaram of the Congress regrets that communists and the BJP join hands. The Congress has 251 members. It is thirteen short.",
+     "s": [
+      "p-ls-1993-07-26",
+      "p-ls-1993-07-27",
+      "k-sco-absurd24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "251 to 265",
+   "d": "28 July 1993",
+   "p": [
+    {
+     "t": "In the evening the votes are counted. 251 are against the government, 265 for it. Four members of the Jharkhand Mukti Morcha, a small party from the south of Bihar, have voted with Rao. Others from the Janata Dal have changed sides or stayed away. By the end of the year the Congress has a majority of its own.",
+     "s": [
+      "k-dh-noconf23",
+      "k-sco-absurd24",
+      "p-ls-1996-02-28",
+      "w-pvnr"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A member talks",
+   "d": "February 1996",
+   "p": [
+    {
+     "t": "In February 1996 {atal-bihari-vajpayee|Atal Bihari Vajpayee} stands up in the Lok Sabha. Soon after the vote, he says, lakhs of rupees were paid into the accounts of four members on a single day. One of the four, Shailendra Mahato, has said that it was money for the vote. The leader of the party, {shibu-soren|Shibu Soren}, and the others deny it. So does the Congress.",
+     "s": [
+      "p-ls-1996-02-28",
+      "w-pvnr",
+      "k-sco-absurd24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three judgments",
+   "d": "1998 to 2024",
+   "p": [
+    {
+     "t": "In 1998 the Supreme Court finds, with three votes to two, that a member who took money and then voted cannot be tried, because Parliament is free. Those who gave the money can. In 2000 a court in Delhi convicts Rao. In 2002 a higher court acquits him. In March 2024 seven judges overturn the judgment of 1998. From now on a bribe is a crime, whether the vote was cast or not.",
+     "s": [
+      "k-sco-absurd24",
+      "w-pvnr"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "26 July 1993",
+    "t": "The CPI(M) moves the vote of no confidence.",
+    "s": [
+     "p-ls-1993-07-26"
+    ]
+   },
+   {
+    "d": "28 July 1993",
+    "t": "The government wins it by fourteen votes.",
+    "s": [
+     "k-dh-noconf23"
+    ]
+   },
+   {
+    "d": "28 February 1996",
+    "t": "Vajpayee speaks of money in the accounts of four members.",
+    "s": [
+     "p-ls-1996-02-28"
+    ]
+   },
+   {
+    "d": "1998",
+    "t": "The Supreme Court: a member who voted for money cannot be tried.",
+    "s": [
+     "k-sco-absurd24"
+    ]
+   },
+   {
+    "d": "2000 and 2002",
+    "t": "Rao is convicted, then acquitted.",
+    "s": [
+     "w-pvnr"
+    ]
+   },
+   {
+    "d": "4 March 2024",
+    "t": "The Supreme Court overturns its judgment of 1998.",
+    "s": [
+     "k-sco-absurd24",
+     "r-modi-jmm24"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Votes for the government",
+    "v": "265",
+    "note": "Against it 251",
+    "s": [
+     "k-dh-noconf23"
+    ]
+   },
+   {
+    "k": "Missing for a majority",
+    "v": "13",
+    "note": "The Congress had 251 members",
+    "s": [
+     "k-sco-absurd24"
+    ]
+   },
+   {
+    "k": "Money of the banks in the scandal",
+    "v": "About 4,000 crore rupees",
+    "note": "As later accounts estimate",
+    "s": [
+     "w-scam92"
+    ]
+   },
+   {
+    "k": "From the vote to the last judgment",
+    "v": "30 years",
+    "note": "July 1993 to March 2024",
+    "s": [
+     "k-sco-absurd24"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A government without a right to rule",
+  "right": "Bought, and nobody was punished"
+ },
+ "speakers": {
+  "left": "Ajoy Mukhopadhyay and Somnath Chatterjee of the CPI(M) in the Lok Sabha, July 1993 and February 1996.",
+  "right": "Jaswant Singh and Atal Bihari Vajpayee of the BJP in the Lok Sabha, July 1993 and February 1996, and Narendra Modi, 2024."
+ },
+ "agree": [
+  {
+   "t": "Corruption had become a part of the system.",
+   "s": [
+    "p-ls-1993-07-27",
+    "p-ls-1993-07-26"
+   ]
+  },
+  {
+   "t": "The government of 1993 no longer had the moral right to rule.",
+   "s": [
+    "p-ls-1993-07-26",
+    "p-ls-1996-02-28b"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the opposition want to bring Rao down?",
+   "left": {
+    "by": [
+     {
+      "n": "Ajoy Mukhopadhyay, CPI(M)",
+      "w": "1993"
+     }
+    ],
+    "t": "Because of his whole course, said the Left. Ajoy Mukhopadhyay tied three things together: the scandal, the lenders and the mosque. To let the banks loose “has led to the worst corruption scandal in the post-independence period”. The economic policy was made “at the dictates of the IMF and the World Bank”. And whoever competes with the Hindu parties for the faithful strikes a blow at the secular Constitution. Harshad Mehta, he called across to the ministers, was a product “of your policy”.",
+    "s": [
+     "p-ls-1993-07-26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaswant Singh, BJP",
+      "w": "1993"
+     }
+    ],
+    "t": "Because it had lost all authority, said the BJP. Jaswant Singh spoke of Kashmir, of Indian soldiers in Somalia and of the unpunished bribes for the guns from Bofors. “The erosion of the moral authority of this Government is complete.” It had “no right to remain in office even for a single additional day”. About the reforms themselves he said little against it. His party had called them long overdue two years before.",
+    "s": [
+     "p-ls-1993-07-26",
+     "p-ls-1991-12-16"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to vote together with the other side?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1993"
+     }
+    ],
+    "t": "The Left voted its own motion and let the others come. Somnath Chatterjee made sure that nobody mistook it for a friendship: the government was “equally guilty” with the BJP for the events of 6 December, he said. To bring down one did not mean to forgive the other. The history of the Congress was for him “the history of the betrayal of the common people”. If the motion had passed, there would have been an election.",
+    "s": [
+     "p-ls-1993-07-27"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1993"
+     }
+    ],
+    "t": "The BJP had no scruples about it. It was the largest party of the opposition and wanted an election anyway. Vajpayee spoke less of the others than of the sickness of the whole: “Corruption has become a part of the system, it has become a way of life.” He would gladly believe the Prime Minister, he said, “but my belief is not enough”. And he warned that horse trading could not “do justice to the country”.",
+    "s": [
+     "p-ls-1993-07-27",
+     "n-csm-1992-12-17"
+    ]
+   }
+  },
+  {
+   "q": "What did the money do to Parliament?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1996"
+     }
+    ],
+    "t": "It took away the people’s trust, said Chatterjee in February 1996. “The Prime Minister is being accused of taking money, but there is no response.” When voters then despise all politicians, “can we blame the common people?” The government had lost its right to stay. The Left could speak easily here: none of its own members was accused of having taken money for the vote of 1993.",
+    "s": [
+     "p-ls-1996-02-28b",
+     "k-sco-absurd24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1996"
+     }
+    ],
+    "t": "It made a majority out of nothing, said Vajpayee. The voters had not given Rao one. He had bought it in the house: “lakhs of rupees were deposited on a single day in the bank accounts of those four hon. Members”. Buta Singh of the Congress denied that he had paid anybody. The court in Delhi that convicted Rao and Buta Singh in 2000 believed the witness. The higher court in 2002 did not.",
+    "s": [
+     "p-ls-1996-02-28",
+     "w-pvnr"
+    ]
+   }
+  },
+  {
+   "q": "Were the judges of 1998 or those of 2024 right?",
+   "left": {
+    "by": [
+     {
+      "n": "Ajoy Mukhopadhyay, CPI(M)",
+      "w": "1993"
+     }
+    ],
+    "t": "We have found no word of a leader of the Left on the judgment of 2024. In 1993 its speaker had asked for something simple: a Prime Minister who is accused should step down until the matter is cleared up. That puts the weight on politics and not on the judge. The question whether a member may be tried for his vote was then not yet asked. That came only with the case that grew out of this very evening.",
+    "s": [
+     "p-ls-1993-07-26",
+     "k-sco-absurd24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Narendra Modi",
+      "w": "2024"
+     }
+    ],
+    "t": "Those of 2024, says the Right without a doubt. “SWAGATAM!”, welcome, wrote Narendra Modi on the same day. It was “a great judgment”, which would “ensure clean politics and deepen people’s faith in the system”. The seven judges had argued that a bribe is complete with the taking of the money. What the member does afterwards in the house does not matter. The case that brought them to it also came from the Soren family of Jharkhand.",
+    "s": [
+     "r-modi-jmm24",
+     "k-sco-absurd24"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Ajoy Mukhopadhyay",
+    "role": "CPI(M), Krishnanagar, who moved the motion",
+    "when": "26 July 1993",
+    "text": "The credibility of this Government is at stake.",
+    "s": [
+     "p-ls-1993-07-26"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "BJP, leader of the opposition, in the Lok Sabha",
+    "when": "27 July 1993",
+    "text": "Corruption has become a part of the system, it has become a way of life.",
+    "s": [
+     "p-ls-1993-07-27"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Would the fall of Rao in 1993 not have helped the BJP to power?",
+    "a": "P. Chidambaram said this to them at the time: the parties of the Left were making a mistake when they stood beside the BJP. Half a year after Ayodhya an election might well have made the BJP stronger. The Left took the risk, as in 1989. In 1996, when the BJP did become the largest party, it did the opposite. It carried a government with the Congress so that Vajpayee would not stay in office.",
+    "s": [
+     "p-ls-1993-07-27",
+     "w-ge96"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP condemned the bought votes. Did it later never win over members of other parties?",
+    "a": "It did, like others. In 1998 it kept its government in Uttar Pradesh with a large group that had left the Congress and other parties. Nearly all of them became ministers. Whether money played a part no court has found. The Supreme Court’s judgment of 2024 now holds for everybody. Before that, members of every party had been able to rely on the judgment of 1998 for a quarter of a century.",
+    "s": [
+     "k-sco-absurd24",
+     "w-kalyan"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "P. Chidambaram, Congress, in the debate of 1993",
+   "t": "“I deeply regret that the Left Front and the National Front should have joined hands with the BJP”.",
+   "s": [
+    "p-ls-1993-07-27"
+   ]
+  },
+  {
+   "who": "Justice S. P. Bharucha, for the majority of 1998",
+   "t": "“We are acutely conscious of the seriousness of the offence”. But Parliament had to be free.",
+   "s": [
+    "k-sco-absurd24"
+   ]
+  },
+  {
+   "who": "The seven judges of 2024",
+   "t": "“The offence of bribery is agnostic to the performance of the agreed action”.",
+   "s": [
+    "k-sco-absurd24"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Rao know of the money?",
+   "t": "The court of 2000 said yes and sentenced him to three years. The High Court found in 2002 that the chief witness could not be relied on, and acquitted him. That is the last word of the law.",
+   "s": [
+    "w-pvnr"
+   ]
+  },
+  {
+   "q": "Did Harshad Mehta give money to the Prime Minister?",
+   "t": "He said so in public. Rao denied it, and no court has found it to be true.",
+   "s": [
+    "w-scam92",
+    "w-pvnr"
+   ]
+  }
+ ],
+ "people": [
+  "p-v-narasimha-rao",
+  "atal-bihari-vajpayee",
+  "somnath-chatterjee",
+  "manmohan-singh",
+  "shibu-soren",
+  "narendra-modi"
+ ]
+}

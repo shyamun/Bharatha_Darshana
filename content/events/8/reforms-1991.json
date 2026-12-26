@@ -1,0 +1,460 @@
+{
+ "id": "reforms-1991",
+ "chapter": 8,
+ "n": 4,
+ "when": "July 1991",
+ "start": "1991-07-24",
+ "place": "Bombay and New Delhi",
+ "touches": [
+  "maharashtra",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.97
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Forty-seven tonnes of gold",
+ "oneLine": "India has money for two weeks of imports. It flies its gold to London, and in the same month it gives up the system of permits by which it had governed its economy for forty years.",
+ "story": [
+  {
+   "h": "Money for two weeks",
+   "d": "August 1990 to June 1991",
+   "p": [
+    {
+     "t": "Iraq attacks Kuwait, oil becomes dear, and Indians who work in the Gulf send less money home. The Soviet Union, a great customer, falls apart. The foreign debt has reached 71 billion dollars, and no bank wants to lend more. In May 1991 the government of {chandra-shekhar|Chandra Shekhar}, in office only until the election, has twenty tonnes of gold shipped abroad and sold. The gold had been taken from smugglers.",
+     "s": [
+      "w-liberal91",
+      "n-csm-1991-07-03",
+      "p-ls-1991-07-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Boxes for London",
+   "d": "July 1991",
+   "p": [
+    {
+     "t": "{p-v-narasimha-rao|P. V. Narasimha Rao} has been Prime Minister for ten days when the rupee is made cheaper, on 1 July and again on the 3rd. Then the gold of the Reserve Bank goes to the Bank of England as a pledge, 46.91 tonnes. On the way one of the vans breaks down in the middle of Bombay. On 18 July {manmohan-singh|Manmohan Singh}, the finance minister, tells Parliament. No more gold will leave, he promises.",
+     "s": [
+      "p-ls-1991-07-18",
+      "k-bs-goldvan21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "24 July",
+   "d": "24 July 1991",
+   "p": [
+    {
+     "t": "On one day the government presents a new policy for industry and a budget. Factories need no permit any longer, except in eighteen branches. Foreign firms may own 51 per cent in many fields. Fertiliser becomes forty per cent dearer on average. Singh calls it “adjustment with a human face”. He ends with a sentence of Victor Hugo: no power on earth can stop an idea whose time has come.",
+     "s": [
+      "p-budget91",
+      "w-liberal91",
+      "n-csm-1991-08-01",
+      "k-print-mms91"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A minority that stays",
+   "d": "1991 to 1992",
+   "p": [
+    {
+     "t": "Rao has no majority. The communists and the Janata Dal are against him, and yet his budget passes. The BJP does not bring him down over it. In November people close to the RSS found the Swadeshi Jagran Manch, a movement for Indian goods. In January 1992 the CPI(M) calls for protest against the loan of the International Monetary Fund.",
+     "s": [
+      "r-org-rao21",
+      "k-print-sjm20",
+      "n-csm-1992-01-13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What grew",
+   "d": "Since 1991",
+   "p": [
+    {
+     "t": "Foreign money comes: 132 million dollars in the first year, 5.3 billion in 1995 and 1996. In 1992 a broker is found to have used money of the banks for the stock market. The economy grows faster than before. The share of the very poor falls. But the richest tenth now earns a far larger part of the whole than in 1991, and scholars argue about how much of all this the reforms caused.",
+     "s": [
+      "w-liberal91",
+      "w-scam92"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-csm-1991-07-03"
+   ],
+   "h": "India Deals With Economic Crisis",
+   "t": [
+    "Traditionally in India if someone takes out the gold, that means there’s nothing else left to sell."
+   ],
+   "front": 2
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "May 1991",
+    "t": "Twenty tonnes of gold leave India.",
+    "s": [
+     "p-ls-1991-07-18"
+    ]
+   },
+   {
+    "d": "1 and 3 July 1991",
+    "t": "The rupee is made cheaper twice.",
+    "s": [
+     "p-ls-1991-07-18"
+    ]
+   },
+   {
+    "d": "18 July 1991",
+    "t": "The last of the Reserve Bank’s gold goes to London, and Parliament is told.",
+    "s": [
+     "p-ls-1991-07-18"
+    ]
+   },
+   {
+    "d": "24 July 1991",
+    "t": "A new policy for industry, and the budget.",
+    "s": [
+     "p-budget91",
+     "w-liberal91"
+    ]
+   },
+   {
+    "d": "22 November 1991",
+    "t": "The Swadeshi Jagran Manch is founded in Nagpur.",
+    "s": [
+     "k-print-sjm20"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Foreign money left in June 1991",
+    "v": "2,500 crore rupees",
+    "note": "Enough for imports of about two weeks",
+    "s": [
+     "p-budget91"
+    ]
+   },
+   {
+    "k": "Gold sent to London",
+    "v": "46.91 tonnes",
+    "note": "And twenty tonnes sold before that",
+    "s": [
+     "p-ls-1991-07-18"
+    ]
+   },
+   {
+    "k": "Branches of industry that still needed a permit",
+    "v": "18",
+    "note": "Before that almost all did",
+    "s": [
+     "w-liberal91"
+    ]
+   },
+   {
+    "k": "Rise in the price of fertiliser",
+    "v": "40 per cent",
+    "note": "On average. Small farmers were to be spared a part of it later",
+    "s": [
+     "p-budget91"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "India at the feet of the IMF",
+  "right": "Long overdue, and still too timid"
+ },
+ "speakers": {
+  "left": "The Left parties in a joint statement, 1991, Harkishan Singh Surjeet, January 1992, and E. M. S. Namboodiripad in Frontline, 1992.",
+  "right": "Jaswant Singh of the BJP in the Lok Sabha, 16 December 1991, the founders of the Swadeshi Jagran Manch, 1991, and the weekly Organiser, 2021."
+ },
+ "agree": [
+  {
+   "t": "In the summer of 1991 India could hardly pay for its imports.",
+   "s": [
+    "l-ems-frontline",
+    "p-ls-1991-12-16"
+   ]
+  },
+  {
+   "t": "The poor must not pay for the crisis.",
+   "s": [
+    "l-ems-frontline",
+    "p-ls-1991-12-16"
+   ]
+  },
+  {
+   "t": "Going to the IMF again and again is no solution.",
+   "s": [
+    "n-csm-1991-08-01",
+    "p-ls-1991-12-16"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was there another way?",
+   "left": {
+    "by": [
+     {
+      "n": "The Left parties, joint statement",
+      "w": "1991"
+     }
+    ],
+    "t": "Yes, said the Left. “The IMF path offers no solution to the present crisis”, its parties declared in the summer of 1991. They feared the price of it: with dearer fertiliser, the report said, food would cost more for everybody. In January 1992 the CPI(M) decided at its congress to turn the people’s anger into protest. It had only 35 seats in the Lok Sabha. But it was strong in the unions of the state companies, and Rao had no majority of his own.",
+    "s": [
+     "n-csm-1991-08-01",
+     "n-csm-1992-01-13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaswant Singh, BJP",
+      "w": "1991"
+     }
+    ],
+    "t": "No, said the BJP, only an earlier one. These were “reforms which we in the BJP have consistently held were long overdue”, Jaswant Singh told the house. Now even the Congress was giving up what Nehru had left behind. But he scolded, too: India had run to the lenders before, and “with sickening regularity we have gone back”. Who wants no more loans, he argued, must put his own house in order.",
+    "s": [
+     "p-ls-1991-12-16"
+    ]
+   }
+  },
+  {
+   "q": "Did India sell its freedom?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1992"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1992"
+     }
+    ],
+    "t": "Yes, said the Left. “The country will be subject to the diktats of the United States”, warned Harkishan Singh Surjeet when his party met in January 1992. “India will have lost its sovereignty.” E. M. S. Namboodiripad accused the government of “surrendering India’s freedom and sovereignty to the World Bank and the International Monetary Fund”. He wrote this in Frontline, in the column that he kept there until his death in 1998.",
+    "s": [
+     "n-csm-1992-01-13",
+     "l-ems-frontline"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaswant Singh, BJP",
+      "w": "1991"
+     },
+     {
+      "p": "dattopant-thengadi",
+      "w": "1991"
+     }
+    ],
+    "t": "No, answered Jaswant Singh. “I do not believe that India is a country that can easily be sold to anyone”. No power on earth could buy it. Whoever lends money sets conditions, that is all. But in the family of the RSS not everybody was so calm. Dattopant Thengadi, the founder of its trade union, helped to start the Swadeshi Jagran Manch a few weeks before that speech. It wanted Indian goods and Indian capital first.",
+    "s": [
+     "p-ls-1991-12-16",
+     "k-print-sjm20"
+    ]
+   }
+  },
+  {
+   "q": "Who won, and who paid?",
+   "left": {
+    "by": [
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1992"
+     }
+    ],
+    "t": "The rich won and the poor paid, wrote Namboodiripad in May 1992. The new policy was a mechanism through which “the rich are made richer and the poor further impoverished”. Numbers from later years are quoted for this view today. The share of the richest tenth in all income rose from 35 per cent in 1991 to 57 in 2014, and that of the poorer half fell. The word for growth that brings few new jobs is “jobless growth”.",
+    "s": [
+     "l-ems-frontline",
+     "w-liberal91"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2021"
+     }
+    ],
+    "t": "India won, says the Right. The country “unleashed its energy” once the reforms were there, Organiser wrote in 2021, with words of Arun Jaitley. It gives credit to Rao and Singh, although they were of the Congress: they had set new founders of firms free and opened wider chances. And it recalls that some leaders of that party were highly doubtful about taking down the building of Nehru. It counts Advani and Vajpayee among those who helped from the other side of the house.",
+    "s": [
+     "r-org-rao21"
+    ]
+   }
+  },
+  {
+   "q": "What should the state still do?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1992"
+     }
+    ],
+    "t": "Keep its companies, said the CPI(M). At its congress in January 1992 it promised to fight against three things: the welcome for foreign investors, the cuts in the offices of the state, and the sale of industry that belonged to all. The government had just been given a loan of four billion dollars. For Surjeet such a loan was no help but a leash, and the state companies were what India could still call its own.",
+    "s": [
+     "n-csm-1992-01-13",
+     "l-ems-frontline"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaswant Singh, BJP",
+      "w": "1991"
+     }
+    ],
+    "t": "Less, but not nothing, said Jaswant Singh. He had “seen the god of centralised planning perish”, and he did not want to put another idol in its place. The offices with their “undergrowth and uncontrollable weeds of bureaucracy” had to go. But 350 million people below the poverty line could not wait for the market. They needed “a State that is just”, one “that is caring”.",
+    "s": [
+     "p-ls-1991-12-16"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "harkishan-singh-surjeet",
+    "who": "Harkishan Singh Surjeet",
+    "role": "General secretary of the CPI(M)",
+    "when": "January 1992",
+    "text": "India will have lost its sovereignty.",
+    "s": [
+     "n-csm-1992-01-13"
+    ]
+   },
+   {
+    "who": "The Left parties",
+    "role": "In a joint statement",
+    "when": "Summer of 1991",
+    "text": "The IMF path offers no solution to the present crisis.",
+    "s": [
+     "n-csm-1991-08-01"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Jaswant Singh",
+    "role": "BJP, Chittorgarh, in the Lok Sabha",
+    "when": "16 December 1991",
+    "text": "I do not believe that India is a country that can easily be sold to anyone.",
+    "s": [
+     "p-ls-1991-12-16"
+    ]
+   },
+   {
+    "who": "Jaswant Singh",
+    "role": "On the state and the poor, in the same speech",
+    "when": "16 December 1991",
+    "text": "[They] require State intervention from a State that is just, from a State that is caring.",
+    "s": [
+     "p-ls-1991-12-16"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Three years later Jyoti Basu’s own government in Calcutta courted private companies. Was the Left wrong in 1991?",
+    "a": "In 1994 West Bengal turned sharply away from its own industrial policy of 1978 and used the end of the permits to do so. Jyoti Basu and Somnath Chatterjee travelled to capitalist countries to look for investors. In Delhi the party went on fighting the reforms. The money that came did not stop the decline of industry in the state, one scholar found.",
+    "s": [
+     "k-dte-wbind19"
+    ]
+   },
+   {
+    "q": "The Left foresaw poverty and lost freedom. Why did so many people become better off?",
+    "a": "Because growth did come. The share of the very poor fell from 36 per cent in 1993 to 24 in 1999. How far the reforms caused it is disputed. India had already grown faster in the eighties. The gap between rich and poor has grown at the same time, as the Left had foretold. Both are true, and each side likes to quote only one of them.",
+    "s": [
+     "w-liberal91"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the reforms were long overdue, why did people of the RSS march against them?",
+    "a": "Because the family was divided. Jaswant Singh and other leaders wanted fewer permits and less state. Thengadi and the Swadeshi Jagran Manch stood up against “mindless globalisation in the name of liberalisation”, as ThePrint puts it. Their word was swadeshi, an old one from the struggle against the British. Organiser today calls the BJP the country’s “free economy” party. In 1991 both voices could be heard.",
+    "s": [
+     "k-print-sjm20",
+     "p-ls-1991-12-16",
+     "r-org-rao21"
+    ]
+   },
+   {
+    "q": "Did the BJP support Rao, or did it only not disturb him?",
+    "a": "Organiser says today that until December 1992 Rao “got all cooperation from the BJP”. It recalls that the party left the hall at one vote and so helped him over the hurdle. At the time it sounded less friendly: in the debate of December 1991 the party attacked him for rising prices. The mosque of Ayodhya ended the truce.",
+    "s": [
+     "r-org-rao21",
+     "p-ls-1991-12-16"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "A sentence that an American paper heard in India in July 1991",
+   "t": "“License raj has met its Waterloo because there’s no choice today”.",
+   "s": [
+    "n-csm-1991-08-01"
+   ]
+  },
+  {
+   "who": "Manmohan Singh, finance minister, in July 1991",
+   "t": "“Let the world hear it loud and clear”.",
+   "s": [
+    "n-csm-1991-08-01"
+   ]
+  },
+  {
+   "who": "Manmohan Singh, in the Lok Sabha on 18 July 1991",
+   "t": "India would “honour all our international commitments”.",
+   "s": [
+    "p-ls-1991-07-18"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much poverty did the reforms end?",
+   "t": "The share of the very poor fell in the nineties. Economists do not agree on how much of it goes back to the reforms.",
+   "s": [
+    "w-liberal91"
+   ]
+  }
+ ],
+ "people": [
+  "p-v-narasimha-rao",
+  "manmohan-singh",
+  "chandra-shekhar",
+  "harkishan-singh-surjeet",
+  "e-m-s-namboodiripad",
+  "dattopant-thengadi",
+  "arun-jaitley",
+  "jyoti-basu"
+ ]
+}

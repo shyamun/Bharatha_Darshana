@@ -1,0 +1,417 @@
+{
+ "id": "hawala-1996",
+ "chapter": 8,
+ "n": 12,
+ "when": "16 January 1996",
+ "start": "1996-01-16",
+ "place": "New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "The diary with the initials",
+ "oneLine": "The police look for the money of militants and find a diary with payments beside the initials of politicians. Five years later ministers fall over it, and so does the leader of the BJP. In the end no court convicts any of them.",
+ "story": [
+  {
+   "h": "A search in 1991",
+   "d": "March to May 1991",
+   "p": [
+    {
+     "t": "In March 1991 a man is arrested in Delhi who is said to belong to a group of militants from Kashmir. Its money has come by hawala: you give cash to a trader in one country, and a partner pays it out in another, with no bank and no paper. The trail leads to the house of the businessman Surendra Kumar Jain and his brothers. There the police find cash, two diaries and two notebooks. Beside sums of money stand only initials.",
+     "s": [
+      "w-hawala",
+      "n-csm-1996-01-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nothing happens",
+   "d": "1991 to 1995",
+   "p": [
+    {
+     "t": "The initials fit names from nearly all the big parties. The Central Bureau of Investigation, the CBI, puts the diaries away, and its officers are transferred. Two journalists of a Hindi paper write about them. In October 1993 the journalist Vineet Narain and others go to the Supreme Court: why does nobody investigate? From then on the judges keep asking.",
+     "s": [
+      "w-hawala"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "16 January",
+   "d": "January 1996",
+   "p": [
+    {
+     "t": "In January 1996, three months before an election, the CBI brings its first charges. Among those charged are ministers of the Congress, among them Madhavrao Scindia. The best known name is that of {l-k-advani|L. K. Advani}, who heads the BJP. He gives up his seat in the Lok Sabha at once and swears not to stand again before he is cleared. {p-v-narasimha-rao|P. V. Narasimha Rao} says that the CBI has acted on its own. Many observers see politics behind it.",
+     "s": [
+      "n-csm-1996-01-22",
+      "p-ls-1996-02-28",
+      "w-hawala"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Prime Minister too",
+   "d": "February 1996",
+   "p": [
+    {
+     "t": "On 28 February the Lok Sabha debates the affair. {atal-bihari-vajpayee|Atal Bihari Vajpayee} reads out that Jain claims to have given three crore rupees to the Prime Minister himself. The Congress answers that the paper is not even signed.",
+     "s": [
+      "p-ls-1996-02-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not enough for a court",
+   "d": "1997 to 1998",
+   "p": [
+    {
+     "t": "In April 1997 the High Court in Delhi drops the charges against Advani and the Congress politician V. C. Shukla. Diaries alone prove nothing, says the judge. The Supreme Court agrees in 1998, and one after another the others are cleared. In December 1997 the judges draw a lesson from it all: nobody shall be able to push the head of the CBI out of office for two years.",
+     "s": [
+      "k-bs-hawala97",
+      "w-hawala",
+      "k-bs-hawala98"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-csm-1996-01-22"
+   ],
+   "h": "Corruption Charges in India Throw Politics Into Chaos",
+   "t": [
+    "It is no doubt a gamble, which, if it pays, will fetch handsome political returns for the prime minister"
+   ],
+   "note": {
+    "t": "The words are those of the journalist Nikhil Chakravarty, on Rao’s part in the affair.",
+    "s": [
+     "n-csm-1996-01-22"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "May 1991",
+    "t": "The police search the house of the Jains and find the diaries.",
+    "s": [
+     "n-csm-1996-01-22",
+     "w-hawala"
+    ]
+   },
+   {
+    "d": "October 1993",
+    "t": "Citizens go to the Supreme Court because nobody investigates.",
+    "s": [
+     "w-hawala"
+    ]
+   },
+   {
+    "d": "January 1996",
+    "t": "The first charges. Advani gives up his seat.",
+    "s": [
+     "n-csm-1996-01-22",
+     "p-ls-1996-02-28"
+    ]
+   },
+   {
+    "d": "8 April 1997",
+    "t": "The High Court drops the charges against Advani and Shukla.",
+    "s": [
+     "k-bs-hawala97"
+    ]
+   },
+   {
+    "d": "18 December 1997",
+    "t": "The Supreme Court gives the CBI more protection from the government.",
+    "s": [
+     "w-hawala"
+    ]
+   },
+   {
+    "d": "5 May 1998",
+    "t": "Nineteen more politicians are discharged.",
+    "s": [
+     "k-bs-hawala98"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Sum noted in the diaries",
+    "v": "About 18 million dollars",
+    "note": "Later estimates differ a little",
+    "s": [
+     "w-hawala"
+    ]
+   },
+   {
+    "k": "Officials and politicians who appear in them",
+    "v": "More than 100",
+    "note": "As an American paper reported in 1996",
+    "s": [
+     "n-csm-1996-01-22"
+    ]
+   },
+   {
+    "k": "Politicians discharged on one day in May 1998",
+    "v": "19",
+    "note": "From several parties",
+    "s": [
+     "k-bs-hawala98"
+    ]
+   },
+   {
+    "k": "Politicians convicted",
+    "v": "None",
+    "note": "The diaries were not enough as evidence",
+    "s": [
+     "w-hawala"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "All of them on one list, only we are not",
+  "right": "He went, and he came back clean"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee in the Lok Sabha, 28 February 1996, and the Politburo of the CPI(M), 1997.",
+  "right": "Atal Bihari Vajpayee in the Lok Sabha, 28 February 1996, and L. K. Advani, looking back in 2015."
+ },
+ "agree": [
+  {
+   "t": "The CBI must not depend on the government.",
+   "s": [
+    "p-ls-1996-02-28",
+    "p-ls-1996-02-28b"
+   ]
+  },
+  {
+   "t": "Whoever is under suspicion should give up his office until he is cleared.",
+   "s": [
+    "p-ls-1996-02-28",
+    "k-bs-sharad97"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What did the diary show?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1996"
+     }
+    ],
+    "t": "A state that belongs to others, said the Left. “The network of the mafia is virtually running a parallel Government”, said Somnath Chatterjee. The Congress was for him a party “synonymous with bribery and scandal”. But the BJP, he called across the hall, “is also keeping you company”. His own side could speak freely. An American paper reported in those weeks that the two communist parties would come out of the affair nearly without a stain.",
+    "s": [
+     "p-ls-1996-02-28b",
+     "n-csm-1996-01-22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1996"
+     }
+    ],
+    "t": "A republic in danger, said Vajpayee. The affair had “unearthed the horrible truth about the degradation of our social as well as national life”. He did not claim that only the others were affected; the leader of his own party stood on the list. But he turned the finger on one man above all: “The Prime Minister has come under the cloud.” Whoever is accused by the same witness must also be investigated in the same way, he demanded.",
+    "s": [
+     "p-ls-1996-02-28"
+    ]
+   }
+  },
+  {
+   "q": "Why were charges brought only in 1996?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1996"
+     }
+    ],
+    "t": "Because the government had slept on purpose, said Chatterjee. For years the matter had lain with the police. “Was the matter referred to the Government at any point of time during these three years?” Without the Supreme Court nothing at all would have happened, he said. And even now: accusations against the Prime Minister lay on the table, “but there is no response”. Such a government had lost its right to remain in power.",
+    "s": [
+     "p-ls-1996-02-28b"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1996"
+     }
+    ],
+    "t": "Because it suited Rao, said the BJP. An election was at hand, and at one blow he was rid of rivals in his own party and of the leader of the strongest opposition. The CBI was no court. “It is under the Government’s control”, said Vajpayee, and the Prime Minister “exercises full control” over it. Mani Shankar Aiyar of the Congress denied this, but he added that he personally held Advani to be an honest man.",
+    "s": [
+     "p-ls-1996-02-28"
+    ]
+   }
+  },
+  {
+   "q": "Was it right of Advani to resign?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "1997"
+     }
+    ],
+    "t": "It is what everybody should do, said the Left, and it applied this to its own friends too. In August 1997 its parties asked Sharad Yadav, the president of the Janata Dal, to step aside. He sat with them in the same alliance. He had admitted that he had taken three lakh rupees for his party. It would be better, declared the CPI(M), if somebody else led the Janata Dal until the matter was settled.",
+    "s": [
+     "k-bs-sharad97"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2015"
+     }
+    ],
+    "t": "It was a question of honour, said the BJP. Advani gave up his seat although nobody could force him to. He stayed out of the Lok Sabha for two years and returned in 1998, after the courts had cleared him. In 2015 he looked back on it: “I quit over Hawala because I listened to my conscience.” Many in Delhi heard this as a hint to ministers of his own party who did not want to resign then.",
+    "s": [
+     "w-hawala",
+     "p-ls-1996-02-28",
+     "k-bs-hawala97"
+    ]
+   }
+  },
+  {
+   "q": "Were the acquittals just?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "1997"
+     }
+    ],
+    "t": "No, said the CPI(M). “Some powerful pressures were working to see that the case was given a decent burial”, declared its Politburo in June 1997. It demanded that the government take the case to the Supreme Court, although the Left itself supported this government then. “The government owes an explanation to the people.” The judgment of the High Court it called “a flawed one”. Everybody named in the diaries should have stood trial.",
+    "s": [
+     "k-bs-hawleft97",
+     "k-bs-sharad97"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "2015"
+     }
+    ],
+    "t": "Yes, said the BJP. There was “no evidence against the petitioners except the diaries, note books and loose sheets of papers”, wrote Justice M. Shamim. Anybody can write a name or two letters into a book. If that were enough for a sentence, no citizen would be safe. The highest court saw it in the same way in 1998. For the party its leader had not slipped through a gap. He had been accused without proof.",
+    "s": [
+     "k-bs-hawala97",
+     "k-bs-hawala98"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), Bolpur, in the Lok Sabha",
+    "when": "28 February 1996",
+    "text": "The Prime Minister is being accused of taking money, but there is no response.",
+    "s": [
+     "p-ls-1996-02-28b"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "BJP, looking back",
+    "when": "June 2015",
+    "text": "I quit over Hawala because I listened to my conscience.",
+    "s": [
+     "w-hawala"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left ruled with Sharad Yadav’s party after 1996. Was its outcry not cheap?",
+    "a": "It did sit at one table with him, and with other men whose names stood in the diaries. From 1996 to 1998 it supported a government of thirteen parties. When a court in Delhi decided in 1997 that Yadav must stand trial, the Left asked him in public to step aside. It did not break up the alliance over it. To keep the BJP out of power was more important to it.",
+    "s": [
+     "k-bs-sharad97",
+     "w-uf96"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP says its leader was cleared. Was he proved innocent?",
+    "a": "The courts found that there was no evidence that would hold, and in law that means that he is innocent. The money itself was never explained: who wrote the initials, and for whom? The Jains were never properly questioned about it in all those years. Advani drew the hardest line of all, for himself. It was his own rule and not that of Indian politics. Sharad Yadav, of whom the Left asked the same in 1997, stayed at the head of his party.",
+    "s": [
+     "w-hawala",
+     "k-bs-hawala98"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Mani Shankar Aiyar, Congress, in the debate",
+   "t": "“The CBI as an institution is doing its best”.",
+   "s": [
+    "p-ls-1996-02-28"
+   ]
+  },
+  {
+   "who": "Justice M. Shamim, High Court of Delhi, April 1997",
+   "t": "“There is no evidence against the petitioners except the diaries, note books and loose sheets of papers”.",
+   "s": [
+    "k-bs-hawala97"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Did Rao take money from Jain?",
+   "t": "Jain is said to have claimed so. Rao denied it, and he was never charged with it.",
+   "s": [
+    "p-ls-1996-02-28",
+    "n-csm-1996-01-22"
+   ]
+  },
+  {
+   "q": "Who wrote the diaries, and are they true?",
+   "t": "That was never cleared up in a trial. The courts held only that such notes prove nothing without other evidence.",
+   "s": [
+    "k-bs-hawala97",
+    "k-bs-hawala98",
+    "w-hawala"
+   ]
+  }
+ ],
+ "people": [
+  "l-k-advani",
+  "p-v-narasimha-rao",
+  "atal-bihari-vajpayee",
+  "somnath-chatterjee",
+  "sharad-yadav"
+ ]
+}

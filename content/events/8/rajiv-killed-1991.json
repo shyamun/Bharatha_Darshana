@@ -1,0 +1,469 @@
+{
+ "id": "rajiv-killed-1991",
+ "chapter": 8,
+ "n": 3,
+ "when": "20 May to 21 June 1991",
+ "start": "1991-05-21",
+ "place": "Sriperumbudur in Tamil Nadu, and New Delhi",
+ "touches": [
+  "tamil-nadu",
+  "delhi",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Sriperumbudur",
+   "lon": 79.95,
+   "lat": 12.97
+  },
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Between two days of voting",
+ "oneLine": "India has begun to vote. On the second evening a bomb kills Rajiv Gandhi at a rally near Madras. The rest of the country votes three weeks later.",
+ "care": "This page tells of a murder in which many bystanders died too. It names no victim but Rajiv Gandhi.",
+ "story": [
+  {
+   "h": "Four months on borrowed votes",
+   "d": "November 1990 to March 1991",
+   "p": [
+    {
+     "t": "{chandra-shekhar|Chandra Shekhar} governs with 64 members of his own. All others come from the Congress of {rajiv-gandhi|Rajiv Gandhi}. In March 1991 the Congress walks out of Parliament and accuses the government of spying on its leader. Chandra Shekhar resigns. The country has to vote again, eighteen months after the last time.",
+     "s": [
+      "w-chandrashekhar",
+      "n-csm-1991-03-12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Among the people",
+   "d": "May 1991",
+   "p": [
+    {
+     "t": "Rajiv Gandhi travels almost without protection and lets people touch him. In 1989 he had seemed far away behind his guards. “Either you campaign or you look after your security”, he says. On 20 May the first 211 of 534 seats are voted on.",
+     "s": [
+      "n-tm-1991-06-03",
+      "w-ge91"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sriperumbudur",
+   "d": "21 May 1991",
+   "p": [
+    {
+     "t": "Late in the evening he comes to a rally in Sriperumbudur, a small town near Madras. A young woman in the row of well-wishers carries a bomb. He is dead at once, and about fifteen others die with him. She belonged to the Tamil Tigers of Sri Lanka. {#7-sri-lanka-1987|From 1987 to 1990 Indian soldiers had fought them there}, sent by Rajiv Gandhi. In London the Tigers deny it.",
+     "s": [
+      "w-rajivmurder",
+      "n-upi-1991-06-15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The old man from Andhra",
+   "d": "May and June 1991",
+   "p": [
+    {
+     "t": "The voting stops for three weeks. The Congress asks his widow {sonia-gandhi|Sonia Gandhi} to lead it. She refuses. It chooses {p-v-narasimha-rao|P. V. Narasimha Rao}, who is expected to serve only for a while. On 12 and 15 June the others vote. The Congress gets 232 seats, the BJP 120, the Janata Dal 59. Rao has no majority. On 21 June he becomes Prime Minister, and he stays for five years.",
+     "s": [
+      "n-csm-1991-05-30",
+      "w-ge91",
+      "w-pvnr"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty-one years",
+   "d": "1991 to 2022",
+   "p": [
+    {
+     "t": "In 1998 a court in Madras sentences all 26 accused to death. In 1999 the Supreme Court confirms four of these sentences and lowers or lifts the others. Nobody is hanged. In November 2022 the same court sets the last six free, after more than thirty years. In 2006 a spokesman of the Tigers had called the murder a “great tragedy”.",
+     "s": [
+      "w-rajivmurder"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1991-06-03"
+   ],
+   "h": "India: Death’s Return Visit",
+   "t": [
+    "Security was light: a scattering of police, no automatic rifles, no metal detectors in evidence, if present at all."
+   ],
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "6 March 1991",
+    "t": "The Congress withdraws its support from Chandra Shekhar.",
+    "s": [
+     "w-chandrashekhar"
+    ]
+   },
+   {
+    "d": "20 May 1991",
+    "t": "First day of voting.",
+    "s": [
+     "w-ge91"
+    ]
+   },
+   {
+    "d": "21 May 1991",
+    "t": "Rajiv Gandhi is murdered.",
+    "s": [
+     "w-rajivmurder"
+    ]
+   },
+   {
+    "d": "12 and 15 June 1991",
+    "t": "The rest of the country votes.",
+    "s": [
+     "w-ge91"
+    ]
+   },
+   {
+    "d": "21 June 1991",
+    "t": "P. V. Narasimha Rao becomes Prime Minister.",
+    "s": [
+     "w-pvnr"
+    ]
+   },
+   {
+    "d": "11 May 1999",
+    "t": "The Supreme Court confirms four of the 26 death sentences.",
+    "s": [
+     "w-rajivmurder"
+    ]
+   },
+   {
+    "d": "11 November 2022",
+    "t": "The Supreme Court frees the last six prisoners.",
+    "s": [
+     "w-rajivmurder"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the Congress",
+    "v": "232",
+    "note": "With Punjab, which voted in 1992, 244",
+    "s": [
+     "w-ge91"
+    ]
+   },
+   {
+    "k": "Seats of the BJP",
+    "v": "120",
+    "note": "It had 85 before. Its share of the vote rose to 20 per cent",
+    "s": [
+     "w-ge91"
+    ]
+   },
+   {
+    "k": "Seats voted on before the murder",
+    "v": "211 of 534",
+    "note": "There the Congress won about 38 in a hundred, afterwards about 45",
+    "s": [
+     "w-ge91"
+    ]
+   },
+   {
+    "k": "Turnout",
+    "v": "57 per cent",
+    "note": "The lowest in an election to the Lok Sabha until then",
+    "s": [
+     "w-ge91"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Ballots, not bullets",
+  "right": "He paid for Sri Lanka"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee of the CPI(M) and Indrajit Gupta of the CPI in the Lok Sabha, 11 July 1991, the CPI(M) on the election, 1996, and its leaders in Tamil Nadu, 2022.",
+  "right": "L. K. Advani to a newspaper in May 1991 and in the Lok Sabha, 11 July 1991, the weekly Organiser, 2021, and K. Annamalai of the BJP in Tamil Nadu, 2022."
+ },
+ "agree": [
+  {
+   "t": "The murder was an attack on democracy itself.",
+   "s": [
+    "p-ls-1991-07-11"
+   ]
+  },
+  {
+   "t": "Rajiv Gandhi was a courteous opponent.",
+   "s": [
+    "p-ls-1991-07-11"
+   ]
+  },
+  {
+   "t": "Behind the woman with the bomb stood others.",
+   "s": [
+    "p-ls-1991-07-11",
+    "w-rajivmurder"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "How did his opponents speak of him?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1991"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1991"
+     }
+    ],
+    "t": "With respect, and at once about democracy. “A heinous crime has been committed against our democratic polity”, said Somnath Chatterjee when the new house met. Indrajit Gupta put it into one sentence that was often repeated: “We are accustomed to bringing about changes through the ballot, not through the bullet.” Both had fought him for years over Bofors, over taxes and over Punjab. On this day they did not speak of it.",
+    "s": [
+     "p-ls-1991-07-11"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1991"
+     }
+    ],
+    "t": "With warmth, too. L. K. Advani told of a meeting with him in 1985: “he was very polite, very cordial and very gentle.” He warned that India would “have to face dire consequences” if the politics of violence and murder could not be stopped. In May some had been angry with him. A few days after the murder he had asked his party to go back to the campaign with a “killer instinct”, a newspaper wrote.",
+    "s": [
+     "p-ls-1991-07-11",
+     "n-csm-1991-05-30-hindu"
+    ]
+   }
+  },
+  {
+   "q": "Who was behind it?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1991"
+     },
+     {
+      "p": "indrajit-gupta",
+      "w": "1991"
+     }
+    ],
+    "t": "More than one woman and one group, said the Left. Chatterjee spoke of “machinations of imperialist forces” and wanted those behind the murder to be found. Gupta too said that it was “not only the direct assassins who count”. In the summer of 1991 much was still unknown. The courts later found the Tamil Tigers guilty. For a foreign power behind them no court has found proof, as far as we could see.",
+    "s": [
+     "p-ls-1991-07-11",
+     "w-rajivmurder"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2021"
+     }
+    ],
+    "t": "The Tamil Tigers, says the Right, and behind that a mistake of his own. For Organiser it was the blunder of his policy in Sri Lanka that “ultimately took away his life”. He had sent soldiers against men whom India itself had once helped. The weekly calls its text a “homage to a man who is no longer with us” and then lists his mistakes one by one, from Shah Bano to the words about the big tree.",
+    "s": [
+     "r-org-rajiv21",
+     "w-ipkf"
+    ]
+   }
+  },
+  {
+   "q": "Did the bomb decide the election?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), Central Committee",
+      "w": "1996"
+     }
+    ],
+    "t": "The Left looks past the bomb to something larger. “The 1989 and 1991 elections saw the end of the single party dominance of the Congress”, its report of 1996 says. Even in mourning the country did not give the party a majority. Rao got one only later, when members of other parties came over to him. For the Left the more worrying news of 1991 was the other one: every fifth voter had chosen the BJP.",
+    "s": [
+     "l-cpim-review96",
+     "w-ge91"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1991"
+     }
+    ],
+    "t": "It changed the question, said Advani at the end of May. “Before, the debate was pro-Congress and anti-Congress”. Now the country could be “polarized between my viewpoint and my antagonists’”. That did not come about at once: after the murder the Congress won a larger part of the seats than before it. But in Uttar Pradesh, which voted in June as well, the BJP swept the state. It was now the second party of India.",
+    "s": [
+     "n-csm-1991-05-30-hindu",
+     "w-ge91"
+    ]
+   }
+  },
+  {
+   "q": "Was it right to free the prisoners in 2022?",
+   "left": {
+    "by": [
+     {
+      "n": "K. Balakrishnan, CPI(M)",
+      "w": "2022"
+     },
+     {
+      "n": "R. Mutharasan, CPI",
+      "w": "2022"
+     }
+    ],
+    "t": "Yes, said the Left in Tamil Nadu when the first of them came free in May 2022. For K. Balakrishnan of the CPI(M) it was a blow to the Governor and to the government in Delhi, who had left a decision of the state’s assembly lying for years. He sent greetings to the prisoner and to his mother. The CPI said that the Governor must act as the Constitution says.",
+    "s": [
+     "k-dtnext-perari22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "K. Annamalai, BJP",
+      "w": "2022"
+     }
+    ],
+    "t": "The BJP accepted it without joy. Its leader in Tamil Nadu, K. Annamalai, pointed out that the court had used a special power of its own. He trusted that it would not allow anything that harmed “our unity, security and integrity”. That was a careful answer in a state where many had asked for mercy. The Congress, his own party, was against the release to the end.",
+    "s": [
+     "k-dtnext-perari22",
+     "k-tnm-release22"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, Midnapore, in the Lok Sabha",
+    "when": "11 July 1991",
+    "text": "We are accustomed to bringing about changes through the ballot, not through the bullet.",
+    "s": [
+     "p-ls-1991-07-11"
+    ]
+   },
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), Bolpur, in the Lok Sabha",
+    "when": "11 July 1991",
+    "text": "A heinous crime has been committed against our democratic polity.",
+    "s": [
+     "p-ls-1991-07-11"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "BJP, leader of the opposition, in the Lok Sabha",
+    "when": "11 July 1991",
+    "text": "He was very polite, very cordial and very gentle.",
+    "s": [
+     "p-ls-1991-07-11"
+    ]
+   },
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "To a reporter from America",
+    "when": "May 1991",
+    "text": "It’s a debate. Let it go on.",
+    "s": [
+     "n-csm-1991-05-30-hindu"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Chatterjee spoke of imperialist forces. Was there proof?",
+    "a": "None that he named. In the Left it was a habit of those years to look for a foreign hand when a leader of the Third World was killed. The investigators led the trail to the Tamil Tigers, and the Supreme Court confirmed it. A second commission of inquiry later named other persons and agencies as suspects. Nothing came of it in court. Chatterjee’s demand that those behind the murder must be found was not wrong for that.",
+    "s": [
+     "p-ls-1991-07-11",
+     "w-rajivmurder"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP had held the government of V. P. Singh in office. Did that government not take his guards away?",
+    "a": "Rajiv Gandhi lost the special guard of a Prime Minister after his defeat in 1989, and his party has complained of it ever since. The commission that looked into the evening found that the protection in Sriperumbudur would have been enough. Local people of the Congress had disturbed it. The Congress first rejected this report and then accepted it. He himself had chosen to go among the crowd.",
+    "s": [
+     "w-rajivmurder",
+     "n-tm-1991-06-03"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajiv Gandhi, a few weeks before his death",
+   "t": "“Either you campaign or you look after your security.”",
+   "s": [
+    "n-tm-1991-06-03"
+   ]
+  },
+  {
+   "who": "P. V. Narasimha Rao, in the Lok Sabha",
+   "t": "“His sudden demise left us in darkness at noon.”",
+   "s": [
+    "p-ls-1991-07-11"
+   ]
+  },
+  {
+   "who": "V. P. Singh, in the Lok Sabha",
+   "t": "“He was firm in his convictions.”",
+   "s": [
+    "p-ls-1991-07-11"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Was the protection too weak?",
+   "t": "A commission found the plan sufficient and blamed people of his own party who broke through it. TIME saw little police and no metal detectors.",
+   "s": [
+    "w-rajivmurder",
+    "n-tm-1991-06-03"
+   ]
+  },
+  {
+   "q": "How many people died with him?",
+   "t": "Our sources give fourteen, fifteen or sixteen others.",
+   "s": [
+    "w-rajivmurder"
+   ]
+  }
+ ],
+ "people": [
+  "rajiv-gandhi",
+  "sonia-gandhi",
+  "p-v-narasimha-rao",
+  "chandra-shekhar",
+  "l-k-advani",
+  "somnath-chatterjee",
+  "indrajit-gupta"
+ ]
+}

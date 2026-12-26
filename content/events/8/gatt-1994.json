@@ -1,0 +1,406 @@
+{
+ "id": "gatt-1994",
+ "chapter": 8,
+ "n": 10,
+ "when": "29 March to 15 April 1994",
+ "start": "1994-04-15",
+ "place": "New Delhi and Bangalore",
+ "touches": [
+  "delhi",
+  "karnataka",
+  "maharashtra",
+  "uttar-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Bangalore",
+   "lon": 77.59,
+   "lat": 12.97
+  }
+ ],
+ "title": "The treaty that came by post",
+ "oneLine": "India signs a treaty with more than a hundred countries that binds its trade, its farmers and its medicine. Parliament may talk about it but not vote on it. Left and Right say no together, and many farmers are out on the streets.",
+ "story": [
+  {
+   "h": "A word from Geneva",
+   "d": "1986 to 1993",
+   "p": [
+    {
+     "t": "Since 1986 the trading countries of the world have been negotiating about lower customs duties. This time it is also about farming, about services and about patents. Arthur Dunkel, the head of the office in Geneva, writes down a draft. In India his name becomes a swear word. Two things frighten people most: that medicines will become dear, and that farmers may no longer pass on their own seeds.",
+     "s": [
+      "w-uruguay",
+      "k-dte-dunkel93"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Farmers against farmers",
+   "d": "1993",
+   "p": [
+    {
+     "t": "In Karnataka M. D. Nanjundaswamy leads a union of farmers. In 1993 its people burn the papers in an office of the American seed company Cargill and then a plant that is still being built. On 2 October a great crowd gathers in Bangalore; the organisers speak of half a million and more. In the north Mahendra Singh Tikait calls to a rally in Delhi. But Sharad Joshi, who leads the farmers of Maharashtra, is for the treaty. Whoever opposes it, he says, does not know it.",
+     "s": [
+      "n-gl-1993-11-10",
+      "k-dte-dunkel93"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two days in the house",
+   "d": "29 and 30 March 1994",
+   "p": [
+    {
+     "t": "In December 1993 the negotiators agree. At the end of March 1994 the Lok Sabha talks about it for two days. The BJP and the communists attack the government with nearly the same words. Pranab Mukherjee, the minister of commerce, answers for the government of {p-v-narasimha-rao|P. V. Narasimha Rao}. India would get a safe place in world trade, he says, and nobody could force it to open the markets for its farmers’ goods.",
+     "s": [
+      "p-ls-1994-03-29",
+      "p-ls-1994-03-30",
+      "w-uruguay"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Signed in Marrakesh",
+   "d": "15 April 1994",
+   "p": [
+    {
+     "t": "On 15 April 1994 the treaty is signed in Marrakesh, in Morocco. In India a government does not need the consent of Parliament for a treaty. On 26 April the opposition demands a vote. {l-k-advani|L. K. Advani} of the BJP and {indrajit-gupta|Indrajit Gupta} of the CPI stand up one after the other. There is no vote.",
+     "s": [
+      "p-ls-1994-04-26",
+      "w-uruguay"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "And afterwards",
+   "d": "Since 1995",
+   "p": [
+    {
+     "t": "On 1 January 1995 the World Trade Organization begins its work, and India is a member from the first day. In 1999 a government of the BJP begins to change the law on patents for it. In 2005 India protects medicines themselves by patent, as the treaty demands. A patent on a small change to an old medicine it does not grant.",
+     "s": [
+      "w-wto",
+      "k-wsws-pat99",
+      "w-novartis"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1986",
+    "t": "The negotiations of the Uruguay Round begin.",
+    "s": [
+     "w-uruguay"
+    ]
+   },
+   {
+    "d": "2 October 1993",
+    "t": "Farmers gather against the treaty in Bangalore.",
+    "s": [
+     "n-gl-1993-11-10"
+    ]
+   },
+   {
+    "d": "29 and 30 March 1994",
+    "t": "The Lok Sabha debates it.",
+    "s": [
+     "p-ls-1994-03-29",
+     "p-ls-1994-03-30"
+    ]
+   },
+   {
+    "d": "15 April 1994",
+    "t": "The treaty is signed in Marrakesh.",
+    "s": [
+     "w-uruguay"
+    ]
+   },
+   {
+    "d": "26 April 1994",
+    "t": "The opposition demands a vote and does not get one.",
+    "s": [
+     "p-ls-1994-04-26"
+    ]
+   },
+   {
+    "d": "1 January 1995",
+    "t": "The World Trade Organization begins its work.",
+    "s": [
+     "w-wto"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Countries that negotiated",
+    "v": "123",
+    "note": "The largest round of trade talks up to then",
+    "s": [
+     "w-uruguay"
+    ]
+   },
+   {
+    "k": "Years of negotiation",
+    "v": "More than seven",
+    "note": "From September 1986 to December 1993",
+    "s": [
+     "w-uruguay"
+    ]
+   },
+   {
+    "k": "Farmers who exchange seeds with each other",
+    "v": "65 per cent",
+    "note": "A figure given by a member of the BJP in the debate",
+    "s": [
+     "p-ls-1994-03-30"
+    ]
+   },
+   {
+    "k": "Votes on the treaty in the Lok Sabha",
+    "v": "None",
+    "note": "There were only debates",
+    "s": [
+     "p-ls-1994-04-26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "India becomes a colony again",
+  "right": "A victory for the great powers, not for us"
+ },
+ "speakers": {
+  "left": "Rupchand Pal and Malini Bhattacharya of the CPI(M) and Indrajit Gupta of the CPI in the Lok Sabha, March and April 1994.",
+  "right": "Jaswant Singh, Ashtbhuja Prasad Shukla and L. K. Advani of the BJP in the Lok Sabha, March and April 1994, and Dattopant Thengadi of the RSS family."
+ },
+ "agree": [
+  {
+   "t": "The treaty gave more to the rich countries than to India.",
+   "s": [
+    "p-ls-1994-03-29",
+    "p-ls-1994-03-30"
+   ]
+  },
+  {
+   "t": "Parliament should have voted on it.",
+   "s": [
+    "p-ls-1994-04-26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was wrong with the treaty?",
+   "left": {
+    "by": [
+     {
+      "n": "Rupchand Pal, CPI(M)",
+      "w": "1994"
+     },
+     {
+      "n": "Malini Bhattacharya, CPI(M)",
+      "w": "1994"
+     }
+    ],
+    "t": "It served the big companies, said the Left. The rules on patents were for Rupchand Pal, a member from Hooghly, “an instrument of subjugation”. They would “re-colonise a country like India”. Malini Bhattacharya warned of what the sick would feel. India had built up its own medicine industry, and now “our pharmaceutical technology is being run down”. She asked the government whether it was about to “barter away our sovereignty”.",
+    "s": [
+     "p-ls-1994-03-29",
+     "p-ls-1994-03-30"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaswant Singh, BJP",
+      "w": "1994"
+     }
+    ],
+    "t": "It served the strong states, said the BJP. Jaswant Singh was no enemy of trade. He had greeted the reforms of 1991. But this text “signifies a near total victory for the major economic powers”, he said. “We are not convinced that national interests are best served by the adoption of this Final Act.” India had negotiated badly and late, his party thought, and had given away more than it received. A committee of Parliament had found the same.",
+    "s": [
+     "p-ls-1994-03-29",
+     "p-ls-1994-03-30"
+    ]
+   }
+  },
+  {
+   "q": "What would become of the farmers?",
+   "left": {
+    "by": [
+     {
+      "n": "Malini Bhattacharya, CPI(M)",
+      "w": "1994"
+     }
+    ],
+    "t": "They would lose control over their seeds, feared the Left. Whoever breeds a plant could demand money for it, year after year. A small farmer would then stand alone against a company from America. The Left also saw the subsidies in danger, for fertiliser and for cheap grain in the ration shops. Behind the talk of free trade, Malini Bhattacharya suspected an old order: some countries sell knowledge, and the others pay for it.",
+    "s": [
+     "p-ls-1994-03-30",
+     "n-gl-1993-11-10"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ashtbhuja Prasad Shukla, BJP",
+      "w": "1994"
+     }
+    ],
+    "t": "“The farmers are very much worried about the Dunkel proposal”, reported Ashtbhuja Prasad Shukla, who came from the plains of Uttar Pradesh. He counted for the house that 65 per cent of them “exchange seeds with each other”. For them that is no trade but neighbourhood. If the treaty touched that custom, it touched every village. The BJP’s speakers did not oppose modern seeds. They opposed that somebody abroad should hold the key.",
+    "s": [
+     "p-ls-1994-03-30"
+    ]
+   }
+  },
+  {
+   "q": "Why was there no vote?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1994"
+     }
+    ],
+    "t": "Because the government would have lost face, said the Left. Indrajit Gupta raised a question of law. Farming belongs to the states under the Constitution. A treaty on farming therefore “transgresses on the Constitutional rights of the States”. Nobody had asked them. He demanded that Delhi should not sign away what did not belong to it alone. The Left governed West Bengal and Tripura then, and it spoke for them as well.",
+    "s": [
+     "p-ls-1994-04-26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1994"
+     }
+    ],
+    "t": "Because the government hid behind a rule, said the BJP. Advani wanted a debate that ends with a yes or a no. “Let not anyone take advantage of a device in which the House is not allowed to express its opinion”, he said. In his eyes a treaty of such weight could not be handled like the post of a ministry. Several parties, from the Janata Dal to the Left, supported him at that moment.",
+    "s": [
+     "p-ls-1994-04-26"
+    ]
+   }
+  },
+  {
+   "q": "Did it turn out as they feared?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy, paper of the CPI(M)",
+      "w": "2013"
+     }
+    ],
+    "t": "Partly, says the Left, and it wants the credit for the rest. In 2005 the government of the Congress needed its votes when the law on patents was changed. So “the Left was able to force the inclusion of several changes”, its weekly wrote in 2013. One clause refuses a patent when somebody only changes an old medicine a little. Who first thought of that clause is disputed. But it was the law from then on, and it hurt large companies.",
+    "s": [
+     "l-pd-novartis13",
+     "k-spicy-3d13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "dattopant-thengadi",
+      "w": "1994"
+     }
+    ],
+    "t": "In the family of the RSS some went on fighting. “Bharat should not rush to join the World Trade Organization”, said Dattopant Thengadi, the founder of its trade union. When a government led by the BJP changed the law on patents in January 1999, people from his circle called it a betrayal of swadeshi, of the vow to rely on Indian goods. The party in power had to keep the treaty that it had once attacked.",
+    "s": [
+     "r-org-theng25",
+     "k-wsws-pat99"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Malini Bhattacharya",
+    "role": "CPI(M), Jadavpur, in the Lok Sabha",
+    "when": "30 March 1994",
+    "text": "Our pharmaceutical technology is being run down.",
+    "s": [
+     "p-ls-1994-03-30"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Jaswant Singh",
+    "role": "BJP, Chittorgarh, in the Lok Sabha",
+    "when": "29 March 1994",
+    "text": "We are not convinced that national interests are best served by the adoption of this Final Act.",
+    "s": [
+     "p-ls-1994-03-29"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "India did not become a colony. Its factories sell medicine all over the world. Was the warning wrong?",
+    "a": "The worst did not come true. The Left answers that this has to do with the clause of 2005. In 2013 the Supreme Court refused the company Novartis a patent on a form of its cancer drug because of it. Novartis had asked 2,666 dollars a month for the drug, Indian makers no more than 266. But that is a single drug. How much dearer other new medicines are than they would be without the treaty, we cannot say.",
+    "s": [
+     "w-novartis",
+     "l-pd-novartis13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP attacked the treaty in 1994. Why did it keep it when it governed?",
+    "a": "Because the treaty was signed and had dates in it. In January 1999 the trade organisation was waiting for a new law on patents by 19 April. So the government of Vajpayee changed the law by an ordinance. The Left and the unions called strikes against it. The trade union, the students and the farmers of the RSS protested as well. The Congress, which had signed the treaty, helped the BJP with its votes in the upper house.",
+    "s": [
+     "k-wsws-pat99",
+     "w-wto"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Pranab Mukherjee, minister of commerce, in the debate",
+   "t": "India’s safe place in world trade was “the first gain”. As for the markets for farm goods, “nobody can compel us to open them up”.",
+   "s": [
+    "p-ls-1994-03-30"
+   ]
+  },
+  {
+   "who": "Sharad Joshi, leader of farmers in Maharashtra",
+   "t": "“Opposition to the Dunkel proposals arises from ignorance.”",
+   "s": [
+    "k-dte-dunkel93"
+   ]
+  },
+  {
+   "who": "Mahendra Singh Tikait, leader of farmers in Uttar Pradesh",
+   "t": "“If the Dunkel proposals come into effect, multinational companies will dictate Indian agriculture.”",
+   "s": [
+    "k-dte-dunkel93"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many farmers came to Bangalore on 2 October 1993?",
+   "t": "The organisers spoke of half a million to a million. We found no independent count.",
+   "s": [
+    "n-gl-1993-11-10"
+   ]
+  }
+ ],
+ "people": [
+  "l-k-advani",
+  "indrajit-gupta",
+  "p-v-narasimha-rao",
+  "pranab-mukherjee",
+  "dattopant-thengadi",
+  "atal-bihari-vajpayee"
+ ]
+}

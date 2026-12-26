@@ -1,0 +1,373 @@
+{
+ "id": "lalu-1997",
+ "chapter": 8,
+ "n": 12,
+ "state": "bihar",
+ "when": "23 June to 28 July 1997",
+ "start": "1997-07-25",
+ "place": "Patna",
+ "touches": [
+  "bihar",
+  "jharkhand"
+ ],
+ "pins": [
+  {
+   "n": "Patna",
+   "lon": 85.14,
+   "lat": 25.59
+  },
+  {
+   "n": "Chaibasa",
+   "lon": 85.8,
+   "lat": 22.55
+  }
+ ],
+ "title": "Fodder for cows that never lived",
+ "oneLine": "For years officials in Bihar have been paying for cattle feed that nobody ever delivered. When the trail leads to the chief minister, he hands over the office to his wife.",
+ "story": [
+  {
+   "h": "A raid in the forest country",
+   "d": "27 January 1996",
+   "p": [
+    {
+     "t": "In January 1996 a young official opens the cupboards of the veterinary office in Chaibasa, in the south of Bihar. He finds bills for feed and medicine, for cows that do not exist, from firms that nobody knows. Over the years about 940 crore rupees have vanished in this way. The schools of the state have no chalk at that time.",
+     "s": [
+      "w-fodder"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The hero of the backward",
+   "d": "1990 to 1996",
+   "p": [
+    {
+     "t": "Since 1990 {lalu-prasad|Lalu Prasad} has governed Bihar. He comes from a family of cowherds, he jokes, he speaks the language of the village. People who had to step off the road before a landlord now sit on a chair in the office. “He gave us no roads, but he gave us a voice”, many think. The High Court gives the case to the CBI. He himself had ordered an inquiry, says Lalu.",
+     "s": [
+      "w-lalu",
+      "w-fodder"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Friends turn away",
+   "d": "April to June 1997",
+   "p": [
+    {
+     "t": "In April 1997 it becomes known that the CBI wants to charge him. He is the president of the Janata Dal, the party of the Prime Minister in Delhi. The communist parties, which help to hold up the government there, demand his resignation. So does the BJP. On 17 June the governor permits the trial. On 5 July Lalu leaves the Janata Dal and founds a party of his own, the Rashtriya Janata Dal.",
+     "s": [
+      "k-bs-lalu97a",
+      "k-bs-lalu97b",
+      "w-lalu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "25 July",
+   "d": "25 July 1997",
+   "p": [
+    {
+     "t": "On 25 July he is about to be arrested. He resigns, and on the same evening his wife {rabri-devi|Rabri Devi} takes the oath. She has nine children, went to school for five years and has never held an office. The country laughs, not always kindly. Three days later the assembly votes: 194 for her, 110 against. The Congress helps her.",
+     "s": [
+      "w-rabri",
+      "w-fodder",
+      "k-bs-rabri97"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "1997 to 2025",
+   "p": [
+    {
+     "t": "She governs, with interruptions, until 2005. In 2000 the south of Bihar becomes a state of its own, Jharkhand. In 2013 a court convicts Lalu Prasad for the first time, and in 2017, 2018 and 2022 again. He goes to prison, falls ill and is released on bail in 2021. In the election of 2025 his party wins only 25 of 243 seats.",
+     "s": [
+      "w-rabri",
+      "w-fodder",
+      "w-lalu"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 January 1996",
+    "t": "The raid in Chaibasa uncovers the fraud.",
+    "s": [
+     "w-fodder"
+    ]
+   },
+   {
+    "d": "23 June 1997",
+    "t": "The CBI charges Lalu Prasad and 55 others.",
+    "s": [
+     "w-fodder"
+    ]
+   },
+   {
+    "d": "25 July 1997",
+    "t": "He resigns, and Rabri Devi becomes chief minister.",
+    "s": [
+     "w-fodder",
+     "w-rabri"
+    ]
+   },
+   {
+    "d": "28 July 1997",
+    "t": "She wins the vote of confidence.",
+    "s": [
+     "w-fodder",
+     "k-bs-rabri97"
+    ]
+   },
+   {
+    "d": "30 September 2013",
+    "t": "A court convicts Lalu Prasad for the first time.",
+    "s": [
+     "w-fodder"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Money that vanished",
+    "v": "About 940 crore rupees",
+    "note": "From the treasury of undivided Bihar",
+    "s": [
+     "w-fodder"
+    ]
+   },
+   {
+    "k": "Accused in the first case",
+    "v": "56",
+    "note": "Lalu Prasad and 55 others",
+    "s": [
+     "w-fodder"
+    ]
+   },
+   {
+    "k": "Votes for Rabri Devi",
+    "v": "194 to 110",
+    "note": "On 28 July 1997",
+    "s": [
+     "k-bs-rabri97"
+    ]
+   },
+   {
+    "k": "Years that she and Lalu governed",
+    "v": "15",
+    "note": "From 1990 to 2005, with short breaks",
+    "s": [
+     "w-lalu",
+     "w-rabri"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Whoever is accused must go, our friends too",
+  "right": "A government by remote control"
+ },
+ "speakers": {
+  "left": "Harkishan Singh Surjeet of the CPI(M) and Atul Kumar Anjaan of the CPI, June 1997, and Somnath Chatterjee of the CPI(M) in the Lok Sabha, 25 July 1997.",
+  "right": "Yashwant Sinha of the BJP, June 1997, Atal Bihari Vajpayee in the Lok Sabha, 25 July 1997, and Sushil Kumar Modi in Patna, 28 July 1997."
+ },
+ "agree": [
+  {
+   "t": "A chief minister who is charged should resign.",
+   "s": [
+    "k-bs-lalu97b",
+    "p-ls-1997-07-25"
+   ]
+  },
+  {
+   "t": "The money of the poor had been stolen.",
+   "s": [
+    "w-fodder",
+    "k-bs-lalu97b"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did Lalu Prasad have to go?",
+   "left": {
+    "by": [
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1997"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "1997"
+     }
+    ],
+    "t": "Yes, and at once, said the Left, although he was an ally. That was “long-pending demand” of its parties, a paper wrote in June 1997. Harkishan Singh Surjeet repeated it, although the government in Delhi hung on the peace among its thirteen parties. On 25 July Somnath Chatterjee stood up in the Lok Sabha: “I request the Chief Minister of Bihar, Shri Laloo Prasad Yadav to resign”. His own lawyers could defend him then, but not from that chair.",
+    "s": [
+     "k-bs-lalu97b",
+     "p-ls-1997-07-25",
+     "k-bs-lalu97a"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Yashwant Sinha, BJP",
+      "w": "1997"
+     }
+    ],
+    "t": "He “has no right to continue” as chief minister “even for a second”, said Yashwant Sinha for the BJP. The governor’s consent to the trial was right and came much too late. If he did not go by himself, Delhi should dismiss him and take over the state. The BJP had been on the track of the affair for years: Sushil Kumar Modi, its leader in the assembly, had been among those who brought it to court.",
+    "s": [
+     "k-bs-lalu97b",
+     "w-sushilmodi"
+    ]
+   }
+  },
+  {
+   "q": "What did the friends in Delhi do?",
+   "left": {
+    "by": [
+     {
+      "n": "Atul Kumar Anjaan, CPI",
+      "w": "1997"
+     }
+    ],
+    "t": "They hesitated, and the Left was angry about it. The Janata Dal in Bihar should simply elect somebody else, proposed Atul Kumar Anjaan of the CPI. The Congress said that this was a matter within the United Front and none of its business. Chandrababu Naidu, who held the front together, let it be known that he would not stand by a man who was charged. In the end Lalu split the party rather than give way.",
+    "s": [
+     "k-bs-lalu97b",
+     "w-lalu"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1997"
+     }
+    ],
+    "t": "They covered for him, said Vajpayee. “Is it right to first indulge in corruption and then resign?”, he asked the house. Prime Minister Gujral came from the same party and had long been silent. For the BJP the affair proved what the front was made of: parties that held together only because each knew something about the others. And the Congress, it pointed out, saved the government in Patna three days later with its votes.",
+    "s": [
+     "p-ls-1997-07-25",
+     "k-bs-rabri97"
+    ]
+   }
+  },
+  {
+   "q": "What did it mean that Rabri Devi took over?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1997"
+     }
+    ],
+    "t": "A trick, thought most people on the Left. The office had been treated like a cow that stays in the family. But the Left did not want to laugh with those who laughed at a woman from the village. The reason why she was there was scandalous, and not her five years of school. On the day itself the Left asked for one thing: that the accused should resign. That his wife would follow it had not imagined.",
+    "s": [
+     "p-ls-1997-07-25",
+     "w-rabri"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sushil Kumar Modi, BJP",
+      "w": "1997"
+     }
+    ],
+    "t": "That it was “a government by remote control”, said Sushil Kumar Modi in the assembly. The man who was charged would go on governing from the next room, and later from his cell. The Congress accused the BJP of a campaign of insults. The BJP stood by its word. It took eight more years, but in 2005 the BJP and Nitish Kumar together won Bihar, with the promise of roads, light and order.",
+    "s": [
+     "k-bs-rabri97",
+     "w-rabri"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), Bolpur, in the Lok Sabha",
+    "when": "25 July 1997",
+    "text": "I request the Chief Minister of Bihar, Shri Laloo Prasad Yadav to resign.",
+    "s": [
+     "p-ls-1997-07-25"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "BJP, leader of the opposition, in the Lok Sabha",
+    "when": "25 July 1997",
+    "text": "Is it right to first indulge in corruption and then resign?",
+    "s": [
+     "p-ls-1997-07-25"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left demanded his resignation and later allied itself with him again. How does that fit together?",
+    "a": "Badly. In June 1997 it said that a charge is reason enough to leave the office. After that it stood by him in several elections, because it wanted to keep the BJP out of Bihar. In 2004 it supported a government in Delhi in which he was a minister, with the trial still going on. The Left explains it with the greater danger. For voters who had believed its word of 1997 that was hard to understand.",
+    "s": [
+     "k-bs-lalu97b",
+     "w-lalu"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP blamed only Lalu Prasad. Was the fraud not older than his government?",
+    "a": "It was. The courts found that the stealing had begun before 1990, under governments of the Congress. Jagannath Mishra, who had been chief minister for that party, was convicted in 2013 together with Lalu; later a higher court cleared him in one case. That people from many parties and castes had lived well from the feed, the BJP mentioned less often. It was more useful to have one face for it.",
+    "s": [
+     "w-fodder"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Lalu Prasad’s party",
+   "t": "It called the charges a plot of the upper castes against a son of the backward classes.",
+   "s": [
+    "p-ls-1997-07-25",
+    "w-lalu"
+   ]
+  },
+  {
+   "who": "The Congress, through its leader in the assembly of Bihar",
+   "t": "It voted for Rabri Devi and accused the BJP of a “vilification campaign”.",
+   "s": [
+    "k-bs-rabri97"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much did Lalu Prasad know?",
+   "t": "The courts have convicted him in several cases. He says that he was the one who had the fraud investigated, and he has appealed.",
+   "s": [
+    "w-fodder",
+    "w-lalu"
+   ]
+  }
+ ],
+ "people": [
+  "lalu-prasad",
+  "rabri-devi",
+  "harkishan-singh-surjeet",
+  "somnath-chatterjee",
+  "atal-bihari-vajpayee",
+  "nitish-kumar",
+  "i-k-gujral"
+ ]
+}

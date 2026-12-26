@@ -1,0 +1,371 @@
+{
+ "id": "beawar-1996",
+ "chapter": 8,
+ "n": 11,
+ "state": "rajasthan",
+ "when": "6 April to 16 May 1996",
+ "start": "1996-04-06",
+ "place": "Beawar",
+ "touches": [
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "Beawar",
+   "lon": 74.32,
+   "lat": 26.1
+  },
+  {
+   "n": "Devdungri",
+   "lon": 74.05,
+   "lat": 25.7
+  }
+ ],
+ "title": "Our money, our accounts",
+ "oneLine": "Women from dry villages sit down under a tent roof in a small town of Rajasthan and stay for forty days. They want to see the bills of the government.",
+ "story": [
+  {
+   "h": "A wage that is too small",
+   "d": "1987 to 1994",
+   "p": [
+    {
+     "t": "{aruna-roy|Aruna Roy} was once a high official. In 1987 she moves with two friends into a hut in the village of Devdungri. Nearby, people dig for a drought relief work of the state and get less than the minimum wage. They want to see the list on which their work is written. The answer: that is a state secret.",
+     "s": [
+      "w-arunaroy",
+      "k-week-beawar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Reading aloud",
+   "d": "1990 to 1995",
+   "p": [
+    {
+     "t": "In 1990 they found a union of workers and peasants, the MKSS. In December 1994 it calls a public hearing for the first time. Somebody has got hold of the official papers, and now they are read out in front of the whole village. Again and again the papers do not fit what the listeners know from their own eyes. On 5 April 1995 chief minister {bhairon-singh-shekhawat|Bhairon Singh Shekhawat} of the BJP promises in the assembly that everybody shall see such papers and copy them for a fee.",
+     "s": [
+      "k-undp-raj",
+      "w-mazdoorks",
+      "n-dte-1996-05-14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Forty days",
+   "d": "6 April to 16 May 1996",
+   "p": [
+    {
+     "t": "A year later nothing has happened. On 6 April 1996 the villagers sit down in Beawar, in the middle of the election campaign. On the same day the government allows them to look into the papers, but not to copy them. They stay. Vegetable sellers bring vegetables, doctors come for nothing, a retired sweeper cleans the place every morning and gives five rupees a day. The villages around send wheat.",
+     "s": [
+      "k-undp-raj",
+      "n-dte-1996-05-14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A song, a slogan",
+   "d": "1996 and 1997",
+   "p": [
+    {
+     "t": "There is singing, puppet theatre and a mock procession for the god of swindlers. After forty days the government appoints a committee, and the people go home. One of them, Sushila, is asked in Delhi later that year what a woman with so little schooling wants with such a law. Her answer becomes a slogan: “Hamara paisa, hamara hisaab”, our money, our accounts. In 1997 they sit in Jaipur for another 53 days, until the right to copies is there.",
+     "s": [
+      "k-undp-raj",
+      "k-week-beawar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A law for all",
+   "d": "2000 to 2026",
+   "p": [
+    {
+     "t": "Rajasthan passes a law of its own in 2000, under a government of the Congress. In 2002 the parliament in Delhi passes a weak one that never comes into force. On 12 October 2005 a strong one does. It gives everybody a right to information. Now any citizen may question an office. A new law on data, passed in 2023, takes a piece away from it. Whether it may do so is before the Supreme Court.",
+     "s": [
+      "k-week-beawar",
+      "k-chri-rti",
+      "k-ll-rti26"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "2 December 1994",
+    "t": "The first public hearing takes place in Kot Kirana.",
+    "s": [
+     "k-undp-raj"
+    ]
+   },
+   {
+    "d": "5 April 1995",
+    "t": "The chief minister promises the right to see and copy papers.",
+    "s": [
+     "k-undp-raj",
+     "n-dte-1996-05-14"
+    ]
+   },
+   {
+    "d": "6 April 1996",
+    "t": "The sit-in in Beawar begins. It lasts forty days.",
+    "s": [
+     "k-undp-raj",
+     "w-mazdoorks"
+    ]
+   },
+   {
+    "d": "14 July 1997",
+    "t": "A sit-in of 53 days in Jaipur ends with success.",
+    "s": [
+     "k-undp-raj"
+    ]
+   },
+   {
+    "d": "12 October 2005",
+    "t": "The law on the right to information comes into force in all of India.",
+    "s": [
+     "k-chri-rti"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Length of the sit-in in Beawar",
+    "v": "40 days",
+    "note": "From 6 April to 16 May 1996",
+    "s": [
+     "k-undp-raj"
+    ]
+   },
+   {
+    "k": "Money given by the people of the town and others",
+    "v": "About 46,000 rupees",
+    "note": "Many gave five or ten",
+    "s": [
+     "k-undp-raj"
+    ]
+   },
+   {
+    "k": "Wheat from the villages",
+    "v": "20 quintals",
+    "note": "That is 2,000 kilograms",
+    "s": [
+     "k-undp-raj"
+    ]
+   },
+   {
+    "k": "Villages that supported it",
+    "v": "More than 150",
+    "note": "By the account of the MKSS",
+    "s": [
+     "w-mazdoorks"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Won from below",
+  "right": "Promised by Shekhawat, begun by Vajpayee"
+ },
+ "speakers": {
+  "left": "Aruna Roy, and the parties of the Left: Basudeb Acharia of the CPI(M), July 2006, the paper People’s Democracy, June 2013, and John Brittas, April 2025.",
+  "right": "Bhairon Singh Shekhawat in 1996, an editorial in Organiser, October 2011, and Narendra Modi, October 2015."
+ },
+ "agree": [
+  {
+   "t": "Where nobody can look, money disappears.",
+   "s": [
+    "n-dte-1996-05-14",
+    "l-scroll-aroy"
+   ]
+  },
+  {
+   "t": "The right to ask makes the government stronger and not weaker.",
+   "s": [
+    "r-bs-modirti15",
+    "l-scroll-aroy"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who won the right to information?",
+   "left": {
+    "by": [
+     {
+      "p": "aruna-roy",
+      "w": "2022"
+     }
+    ],
+    "t": "The people in the tent. In Beawar the residents and the unions kept the sit-in alive, says Aruna Roy; every family gave grain and days of its time. Two unions of the Left, AITUC and CITU, marched for it. The union close to the BJP, which governed the state, stayed away. That the movement does not belong to a party is important to Roy: it is “political not in the sense of competing for state power, but for realising constitutional rights”.",
+    "s": [
+     "l-scroll-aroy",
+     "k-undp-raj"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Bhairon Singh Shekhawat",
+      "w": "1996"
+     },
+     {
+      "n": "Organiser",
+      "w": "2011"
+     }
+    ],
+    "t": "The BJP was there early, says the Right. No chief minister before Shekhawat had stood up in an assembly and promised such a thing. “This lack of transparency is at the root of corruption”, he told a magazine in the days of Beawar. And in Delhi, Organiser recalled in 2011, “The first real step was taken under the NDA, when in 2002, Vajpayee tried to pass it in Parliament”. The Congress had improved the text and then taken all the praise.",
+    "s": [
+     "n-dte-1996-05-14",
+     "r-org-rti11"
+    ]
+   }
+  },
+  {
+   "q": "Why did it take the government so long?",
+   "left": {
+    "by": [
+     {
+      "p": "aruna-roy",
+      "w": "2022"
+     }
+    ],
+    "t": "Because it had something to lose, the movement says. With the copies in hand, a village can prove who has eaten its money. In four villages alone it had found gaps of 61,927 rupees in one year. That is why the village heads and officials fought against it. The chief minister promised, the officials delayed, and only when people sat in the street did something move. “People realised that transparency is an important way to fight corruption and arbitrary power.”",
+    "s": [
+     "l-scroll-aroy",
+     "k-dte-tellus96",
+     "n-dte-1996-05-14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Bhairon Singh Shekhawat",
+      "w": "1996"
+     }
+    ],
+    "t": "Because one has to be able to carry it out, said Shekhawat. A copying machine in every village was simply not possible. If the officials did nothing but answer questions, the building of roads and wells “would grind to a halt”. His highest official wanted to make sure that nobody misused the right to torment honest clerks. The government would look into every case with evidence, he promised. But he would not let anybody make politics out of it in an election month.",
+    "s": [
+     "k-dte-tellus96",
+     "n-dte-1996-05-14"
+    ]
+   }
+  },
+  {
+   "q": "Is the right in danger today?",
+   "left": {
+    "by": [
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "2006"
+     },
+     {
+      "n": "John Brittas, CPI(M)",
+      "w": "2025"
+     }
+    ],
+    "t": "Yes, says the Left, and it has said so under more than one government. “We do not want any dilution of the law”, declared Basudeb Acharia in 2006, when the Congress wanted to hide the notes of officials. The change of 2023 is worse, it holds. The rule that a private detail must be given out if the public interest demands it was struck from its place in the law. “At a stroke, they have done away with the RTI Act”, said John Brittas of the CPI(M) in 2025.",
+    "s": [
+     "l-uni-rti06",
+     "l-bs-brittas25"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "narendra-modi",
+      "w": "2015"
+     }
+    ],
+    "t": "The government wants more light and not less, said Narendra Modi in 2015, when the law was ten years old. The citizen “should have the right to question those in power”. A small question could force an entire ministry to change its policy. Whatever is put on the internet by itself does not even have to be asked for. As for the change of 2023, the government holds that private data deserve protection too, and that another paragraph of the law still puts the public interest first.",
+    "s": [
+     "r-bs-modirti15",
+     "k-chambers-dpdp"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "aruna-roy",
+    "who": "Aruna Roy",
+    "role": "Mazdoor Kisan Shakti Sangathan",
+    "when": "2022",
+    "text": "People realised that transparency is an important way to fight corruption and arbitrary power.",
+    "s": [
+     "l-scroll-aroy"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "bhairon-singh-shekhawat",
+    "who": "Bhairon Singh Shekhawat",
+    "role": "BJP, chief minister of Rajasthan",
+    "when": "May 1996",
+    "text": "This lack of transparency is at the root of corruption.",
+    "s": [
+     "n-dte-1996-05-14"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "When citizens wanted to use this law on the parties themselves, what did the CPI(M) say?",
+    "a": "It said no. In 2013 the Information Commission decided that big parties too must answer questions, because they get cheap land and other help from the state. All of them were against it, and the CPI(M) was among the loudest. Parties, it wrote, “are not governmental organisations or state funded entities”. It pointed out that it had been the first to make its tax papers public. Yet a party that wants others to be transparent gave a weak picture here.",
+    "s": [
+     "l-pd-rti13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP promised it in 1995. Why did people have to sit in the street for 93 days?",
+    "a": "Because the promise was not kept. In June 1997 a business paper counted: more than two years, several repetitions and no order. When one was found, it had been in the official gazette for half a year, and nobody had told the people. The law of 2002, of which Organiser is proud, never came into force. The parties of the BJP’s rivals passed the state laws. A good sentence about corruption is not yet a paper that one may copy.",
+    "s": [
+     "k-bs-rti97",
+     "k-undp-raj",
+     "k-chri-rti"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Atal Bihari Vajpayee, in opposition, July 1996",
+   "t": "He sent the Press Council a letter in which he promised to support a law on the right to information.",
+   "s": [
+    "k-undp-raj"
+   ]
+  },
+  {
+   "who": "The chief secretary of Rajasthan, May 1996",
+   "t": "He had nothing against copies in principle, he said, but nobody was to misuse them.",
+   "s": [
+    "n-dte-1996-05-14"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Does the change of 2023 break the constitution?",
+   "t": "An activist, a campaign for the right to information and a group of reporters have gone to the Supreme Court. In February 2026 it passed the question to a larger bench and did not stop the change.",
+   "s": [
+    "k-ll-rti26"
+   ]
+  }
+ ],
+ "people": [
+  "aruna-roy",
+  "bhairon-singh-shekhawat",
+  "atal-bihari-vajpayee",
+  "narendra-modi"
+ ]
+}

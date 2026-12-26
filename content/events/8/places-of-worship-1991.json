@@ -1,0 +1,407 @@
+{
+ "id": "places-of-worship-1991",
+ "chapter": 8,
+ "n": 5,
+ "when": "23 August to 18 September 1991",
+ "start": "1991-08-23",
+ "place": "New Delhi",
+ "touches": [
+  "uttar-pradesh",
+  "jammu-and-kashmir",
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Varanasi",
+   "lon": 83.01,
+   "lat": 25.31
+  },
+  {
+   "n": "Mathura",
+   "lon": 77.67,
+   "lat": 27.5
+  }
+ ],
+ "title": "As it was on 15 August 1947",
+ "oneLine": "Parliament decides that every temple, mosque and church shall stay what it was on the day of independence. One place is left out: Ayodhya. Today the law itself stands before the judges.",
+ "story": [
+  {
+   "h": "More than one mosque",
+   "d": "1990 to 1991",
+   "p": [
+    {
+     "t": "The quarrel about {#8-rath-yatra-1990|the mosque of Ayodhya} has brought down a government. Now other places are named: a mosque beside the temple of Shiva in Varanasi, another beside the temple of Krishna in Mathura. Some Hindus believe that Mughal rulers had temples torn down there. The Congress has promised in its election programme to freeze such disputes. In June 1991 it comes to power, and {p-v-narasimha-rao|P. V. Narasimha Rao} keeps the promise.",
+     "s": [
+      "p-ls-1991-08-23",
+      "k-bnb-pow23",
+      "r-swa-pow22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A black day, a good day",
+   "d": "23 August 1991",
+   "p": [
+    {
+     "t": "On 23 August the home minister, S. B. Chavan, brings in the bill. The house is loud. “It is the blackest Bill in the Indian Parliament”, says Ram Naik of the BJP. {somnath-chatterjee|Somnath Chatterjee} of the CPI(M) asks all to pass it with one voice. {l-k-advani|L. K. Advani}, the leader of the opposition, answers: “We cannot associate ourselves with this Bill.” Then he walks out, and his party goes with him.",
+     "s": [
+      "p-ls-1991-08-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One date for all",
+   "d": "September 1991",
+   "p": [
+    {
+     "t": "On 10 September the Lok Sabha passes the bill, two days later the upper house. On 18 September it is law. Nobody may turn a place of worship into one of another faith. What it was on 15 August 1947 it shall remain. Courts may not take up new cases about it, and old ones end. Ayodhya is excepted. Jammu and Kashmir is left out as well.",
+     "s": [
+      "k-bnb-pow23",
+      "w-pow91",
+      "p-ls-1991-08-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The law before the judges",
+   "d": "2019 to 2026",
+   "p": [
+    {
+     "t": "In 2019 the Supreme Court gives the ground at Ayodhya to the Hindus. In the same judgment it praises the law of 1991: it was “designed to protect the secular features of the Indian polity”. A year later a lawyer asks the court to strike the law down. On 12 December 2024 the court forbids new cases about places of worship until it has decided. In February 2026 it promises a final hearing. In August 2026 the case was still open.",
+     "s": [
+      "w-upadhyay20",
+      "k-sco-pow",
+      "k-mp-pow26",
+      "p-sc-2019"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "23 August 1991",
+    "t": "The bill is brought in. The BJP walks out.",
+    "s": [
+     "p-ls-1991-08-23"
+    ]
+   },
+   {
+    "d": "10 September 1991",
+    "t": "The Lok Sabha passes it.",
+    "s": [
+     "k-bnb-pow23"
+    ]
+   },
+   {
+    "d": "18 September 1991",
+    "t": "The President signs, and it is law.",
+    "s": [
+     "k-bnb-pow23"
+    ]
+   },
+   {
+    "d": "June 2020",
+    "t": "A lawyer asks the Supreme Court to strike the law down.",
+    "s": [
+     "w-upadhyay20"
+    ]
+   },
+   {
+    "d": "12 December 2024",
+    "t": "The court stops new cases about places of worship for the time being.",
+    "s": [
+     "k-sco-pow"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "The day that counts",
+    "v": "15 August 1947",
+    "note": "As a place of worship was then, so it stays",
+    "s": [
+     "w-pow91"
+    ]
+   },
+   {
+    "k": "Places left out",
+    "v": "1",
+    "note": "The mosque and birthplace of Rama at Ayodhya",
+    "s": [
+     "w-pow91"
+    ]
+   },
+   {
+    "k": "Days from the bill to the law",
+    "v": "26",
+    "note": "From 23 August to 18 September 1991",
+    "s": [
+     "k-bnb-pow23"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "One Ayodhya is enough",
+  "right": "A lock on history"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee of the CPI(M) in the Lok Sabha, 23 August 1991, and Prakash Karat for the CPI(M) before the Supreme Court, December 2024.",
+  "right": "L. K. Advani, Ram Naik and Uma Bharti of the BJP in the Lok Sabha, August and September 1991, Swarajya, 2022, and Organiser, 2025."
+ },
+ "agree": [
+  {
+   "t": "The law came because of the quarrel over Ayodhya.",
+   "s": [
+    "p-ls-1991-08-23",
+    "k-fed-pow22"
+   ]
+  },
+  {
+   "t": "The Supreme Court will have to decide whether it stands.",
+   "s": [
+    "l-cpim-pow24",
+    "r-org-pow25"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Should the past be left alone?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1991"
+     }
+    ],
+    "t": "Yes, said the Left, for the sake of the living. “Our endeavour is to stop this country becoming a burial ground and a cremation ground”, Somnath Chatterjee told the house. He asked everybody to pass the bill together. In that same week his party friend Zainal Abedin had moved a resolution of his own that wanted the same thing: all holy places as on 15 August 1947, only Ayodhya to be settled by talks or by law.",
+    "s": [
+     "p-ls-1991-08-23",
+     "p-ls-1991-08-23b"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "uma-bharti",
+      "w": "1991"
+     }
+    ],
+    "t": "No, said Uma Bharti, a wound does not heal because one looks away. To keep things as they were in 1947 “is like closing eyes”. The disputed places were for her “wounds and marks of slavery on our ‘Bharat Mata’”. She spoke of the mosque in Varanasi and of a grave on the hill of Pavagadh. Peace could not come, she argued, if only the Hindus were asked to give up their claim.",
+    "s": [
+     "r-swa-pow22",
+     "k-fed-pow22"
+    ]
+   }
+  },
+  {
+   "q": "Is the law fair to all faiths?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2024"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "1991"
+     }
+    ],
+    "t": "Yes, says the Left. It names no faith and forbids everybody the same thing. A mosque may not become a temple, and a temple may not become a mosque. Chatterjee added that it does “not purport to restrict anybody going to a place of worship”. In December 2024 the CPI(M) asked the court to be heard in the case. The many new lawsuits, it wrote, threaten “to undermine the principles of secularism and the rule of law”.",
+    "s": [
+     "p-ls-1991-08-23",
+     "l-cpim-pow24"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ram Naik, BJP",
+      "w": "1991"
+     },
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "No, says the Right. The day chosen favours those who took the places before. Ram Naik said in 1991 that the bill would “legalise all encroachments upon Hindu temples made during Mughal and British rule”. Organiser prints the same argument today: the law “disregards the civilisational aspirations of Hindus to reclaim temples”. It quotes a lawyer who says that it discriminates against Hindus, Sikhs, Jains and Buddhists.",
+    "s": [
+     "p-ls-1991-08-23",
+     "r-org-pow25"
+    ]
+   }
+  },
+  {
+   "q": "May Parliament shut the door of the courts?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1991"
+     }
+    ],
+    "t": "It may, said Chatterjee, himself a lawyer. The BJP had objected that pilgrimages are a matter for the states. He answered that a pilgrimage is a journey, and a mosque or a temple is a building. The Constitution gives Parliament the right to make laws about religious bodies. The Supreme Court saw it much the same way in 2019, when it praised the law in its judgment on Ayodhya, though the case then was another one.",
+    "s": [
+     "p-ls-1991-08-23",
+     "w-upadhyay20",
+     "k-bnb-pow23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Jaswant Singh, BJP",
+      "w": "1991"
+     },
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "No, says the Right, for then nobody hears the one who was wronged. Jaswant Singh asked in 1991: “How can you separate pilgrimage from worship?” He saw the rights of the states and the freedom of religion in danger, and he asked why Jammu and Kashmir was left out. Those who sue today say that a citizen must be able to go to a judge. Organiser adds that the law keeps “the potential unravelling of historical truths” from the light.",
+    "s": [
+     "p-ls-1991-08-23",
+     "r-org-pow25"
+    ]
+   }
+  },
+  {
+   "q": "What will the law still be worth?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "2024"
+     }
+    ],
+    "t": "Everything, says the Left, if the courts keep to it. The CPI(M) complains of “the alarming proliferation of litigation” against mosques. Since 2019 such cases had been brought in one town after another. The party went to court because the government in Delhi had given no answer for years. The court’s order of December 2024, no new cases for now, is what the party had asked for.",
+    "s": [
+     "l-cpim-pow24",
+     "w-upadhyay20",
+     "k-sco-pow"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Swarajya",
+      "w": "2022"
+     },
+     {
+      "n": "Organiser",
+      "w": "2025"
+     }
+    ],
+    "t": "Little, says the Right, for it was wrong from the first day. Swarajya calls it “a historical wrong”. For Organiser it is “a flawed secularism that subjugates one religion to politically and socially benefit others”. Neither text says why the BJP, which walked out in 1991, has not repealed the law, although it has governed in Delhi since 2014. The government lets the judges decide.",
+    "s": [
+     "r-swa-pow22",
+     "r-org-pow25",
+     "k-bnb-pow23",
+     "k-mp-pow26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), Bolpur, in the Lok Sabha",
+    "when": "23 August 1991",
+    "text": "Our endeavour is to stop this country becoming a burial ground and a cremation ground.",
+    "s": [
+     "p-ls-1991-08-23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "BJP, leader of the opposition, in the Lok Sabha",
+    "when": "23 August 1991",
+    "text": "We cannot associate ourselves with this Bill.",
+    "s": [
+     "p-ls-1991-08-23"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why did the Left accept that Ayodhya was left out?",
+    "a": "Because a case about it was already before the courts, and because without the exception the bill might have made the quarrel there worse. The resolution of its own member also left Ayodhya out and wanted a solution by talks or by law. Fifteen months later the mosque was torn down. A law that protected all others had not protected the one that was in danger. Whether another wording would have helped, nobody can say.",
+    "s": [
+     "p-ls-1991-08-23",
+     "p-ls-1991-08-23b",
+     "k-bnb-pow23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP has governed since 2014. Why has it not repealed the law?",
+    "a": "It has not said so plainly. Before the Supreme Court the government asked again and again for more time and had still filed no answer in February 2026. Friends of the law see in this a silent yes to those who sue. Its opponents among Hindus complain of the same silence. A writer who finds the law wrong reminds the party that it once walked out over it and has now had more than nine years to act.",
+    "s": [
+     "w-upadhyay20",
+     "k-mp-pow26",
+     "k-bnb-pow23"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Ram Vilas Paswan, Janata Dal, on 9 September 1991",
+   "t": "India became free on 15 August 1947. Beyond that day he did not “want to go into history”.",
+   "s": [
+    "k-bnb-pow23"
+   ]
+  },
+  {
+   "who": "Ghulam Nabi Azad, Congress, in the debate of 1991",
+   "t": "“… the time has come when through this Bill we can impose some check on some political parties”.",
+   "s": [
+    "r-swa-pow22"
+   ]
+  },
+  {
+   "who": "The Supreme Court of India, 9 November 2019",
+   "t": "The law is “a legislative instrument designed to protect the secular features of the Indian polity”.",
+   "s": [
+    "w-upadhyay20"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Were temples torn down at Varanasi and Mathura?",
+   "t": "Many historians write that the emperor Aurangzeb had temples destroyed in both towns in the seventeenth century. What follows from it for today is the real quarrel. The law of 1991 says: nothing, before a court.",
+   "s": [
+    "k-bnb-pow23",
+    "r-swa-pow22"
+   ]
+  }
+ ],
+ "people": [
+  "somnath-chatterjee",
+  "l-k-advani",
+  "uma-bharti",
+  "prakash-karat",
+  "p-v-narasimha-rao",
+  "ram-vilas-paswan"
+ ]
+}

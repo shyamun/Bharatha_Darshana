@@ -1,0 +1,422 @@
+{
+ "id": "thirteen-days-1996",
+ "chapter": 8,
+ "n": 13,
+ "when": "15 May to 1 June 1996",
+ "start": "1996-05-28",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "west-bengal",
+  "karnataka"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Calcutta",
+   "lon": 88.36,
+   "lat": 22.57
+  }
+ ],
+ "title": "Thirteen days",
+ "oneLine": "For the first time the BJP is the strongest party, and its government lasts for thirteen days. Then the office is offered to a communist, and his own party says no.",
+ "story": [
+  {
+   "h": "Nobody has won",
+   "d": "April and May 1996",
+   "p": [
+    {
+     "t": "Three days of voting, almost 340 million votes, and no winner. The Congress of {p-v-narasimha-rao|P. V. Narasimha Rao} falls from 244 seats to 140, the lowest number in its history up to then. The BJP rises to 161 and is the largest party for the first time. But 272 are needed. The rest of the house belongs to the communists, to the Janata Dal and to strong parties from single states.",
+     "s": [
+      "w-ge96"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A guest in the house",
+   "d": "15 to 27 May 1996",
+   "p": [
+    {
+     "t": "On 15 May the President asks {atal-bihari-vajpayee|Atal Bihari Vajpayee} to form a government, as the leader of the largest party. He is to prove his majority by the end of the month. An American agency calls him the lonely man on the right. With its partners his party counts 195 members. For two weeks it looks for more. But the others hold that its programme puts the Muslims and other minorities at a disadvantage, and nearly all of them stay away.",
+     "s": [
+      "n-upi-1996-05-15",
+      "n-csm-1996-05-29",
+      "w-ge96"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "He does not wait for the vote",
+   "d": "28 May 1996",
+   "p": [
+    {
+     "t": "On the second day of the debate Vajpayee speaks for a long time, half bitter and half cheerful. “We wanted majority but we could not get”, he says. He has sat in Parliament for forty years. Now he will sit in the opposition again. Then he goes to the President and hands in his resignation, before anybody has voted.",
+     "s": [
+      "p-ls-1996-05-28",
+      "n-csm-1996-05-29"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A call to Calcutta",
+   "d": "May 1996",
+   "p": [
+    {
+     "t": "Thirteen parties have joined hands so that the BJP does not govern. They need a Prime Minister. {v-p-singh|V. P. Singh} does not want the office again. He names {jyoti-basu|Jyoti Basu}, who has governed West Bengal since 1977. Basu is willing. But the Central Committee of the CPI(M) decides: we do not take part in a government in which we cannot carry out our policy. Asked once more, it says no once more.",
+     "s": [
+      "k-bs-basupm10",
+      "w-uf96"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A farmer from Hassan",
+   "d": "1 June 1996",
+   "p": [
+    {
+     "t": "So the choice falls on {h-d-deve-gowda|H. D. Deve Gowda}, the chief minister of Karnataka, whom the north hardly knows. On 1 June he is sworn in. The Congress supports him without joining. {indrajit-gupta|Indrajit Gupta}, a communist of the CPI, becomes home minister at the end of the month. And Basu? In January 1997 he says aloud what he thinks of the decision of his party: it was a blunder of historic size.",
+     "s": [
+      "w-devegowda",
+      "n-out-1997-01-06",
+      "w-indrajit"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 1,
+   "s": [
+    "n-csm-1996-05-29"
+   ],
+   "h": "India’s Hindu Coalition Felled After 13 Days",
+   "t": [
+    "We bow before the strength of numbers. We are ready to sit in the opposition."
+   ],
+   "note": {
+    "t": "The words are Vajpayee’s, in Parliament on 28 May 1996.",
+    "s": [
+     "n-csm-1996-05-29"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "27 April to 7 May 1996",
+    "t": "India votes.",
+    "s": [
+     "w-ge96"
+    ]
+   },
+   {
+    "d": "15 May 1996",
+    "t": "Vajpayee is asked to form a government.",
+    "s": [
+     "n-upi-1996-05-15",
+     "w-ge96"
+    ]
+   },
+   {
+    "d": "28 May 1996",
+    "t": "He resigns without a vote.",
+    "s": [
+     "p-ls-1996-05-28",
+     "n-csm-1996-05-29"
+    ]
+   },
+   {
+    "d": "May 1996",
+    "t": "The CPI(M) turns down the office of Prime Minister for Jyoti Basu, twice.",
+    "s": [
+     "k-bs-basupm10"
+    ]
+   },
+   {
+    "d": "1 June 1996",
+    "t": "H. D. Deve Gowda is sworn in.",
+    "s": [
+     "w-devegowda"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the BJP",
+    "v": "161",
+    "note": "In 1991 it had 120",
+    "s": [
+     "w-ge96"
+    ]
+   },
+   {
+    "k": "Seats of the Congress",
+    "v": "140",
+    "note": "With 29 per cent of the votes, more than any other party",
+    "s": [
+     "w-ge96"
+    ]
+   },
+   {
+    "k": "Votes for the BJP",
+    "v": "20 per cent",
+    "note": "Hardly more than in 1991, but better spread",
+    "s": [
+     "w-ge96",
+     "l-cpm-review96"
+    ]
+   },
+   {
+    "k": "Parties in the United Front",
+    "v": "13",
+    "note": "Supported by the Congress from outside",
+    "s": [
+     "w-uf96"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Kept out, and rightly so",
+  "right": "The largest party, locked out by all the others"
+ },
+ "speakers": {
+  "left": "The Central Committee of the CPI(M), July 1996, and Jyoti Basu and Harkishan Singh Surjeet in Outlook, January 1997.",
+  "right": "Atal Bihari Vajpayee in the Lok Sabha, 28 May 1996."
+ },
+ "agree": [
+  {
+   "t": "The voters had not given any party a majority.",
+   "s": [
+    "p-ls-1996-05-28",
+    "l-cpm-review96"
+   ]
+  },
+  {
+   "t": "The days in which the Congress ruled alone were over.",
+   "s": [
+    "l-cpm-review96",
+    "w-ge96"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did Vajpayee have the right to govern?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "1996"
+     }
+    ],
+    "t": "No, said the Left. The BJP had 161 seats of 543, and four out of five voters had chosen somebody else. In its review the CPI(M) did the sums: the share of the BJP had grown by less than one point. It had more seats because the votes of its opponents were scattered. A party that wins like this has no mandate to turn the state upside down. That the others joined hands at once was for the CPI(M) the real result of the election.",
+    "s": [
+     "l-cpm-review96",
+     "w-ge96"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1996"
+     }
+    ],
+    "t": "Yes, said Vajpayee, at least the right to try. He had not pushed himself forward; the President had called the largest party, as is the custom. “I have never done anything wrong in pursuit of power.” He had been offered power by way of a split in another party, he said, and he would be the last man even to think of it. The other parties claimed that the people had voted against the BJP. How could that be, he asked, when most of them had fought against the Congress?",
+    "s": [
+     "p-ls-1996-05-28",
+     "n-csm-1996-05-29"
+    ]
+   }
+  },
+  {
+   "q": "Was the BJP isolated because of its ideas?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "1996"
+     }
+    ],
+    "t": "Yes, and it had earned it, said the Left. Whoever breaks down a mosque and wants to end the special rights of Kashmir and the Muslims’ own family law frightens many people in the country. In the review the CPI(M) counted it as a success of its own that all the others had come together. That “led to the fall of the BJP government”, it wrote. For this the party accepted that the Congress, its opponent of old, held the new government up.",
+    "s": [
+     "l-cpm-review96",
+     "n-csm-1996-05-29"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1996"
+     }
+    ],
+    "t": "“We are not isolated”, answered Vajpayee. The people had made his party the largest, how could it be alone? Isolated were for him those who find each other only in their fear of the BJP. He defended the RSS, in which he had grown up. One could be of another opinion, he said, but the charges against it were not just. And he asked both sides not to let the bitterness grow. For him the BJP was no danger to be fenced in but a party that had waited forty years for its turn.",
+    "s": [
+     "p-ls-1996-05-28"
+    ]
+   }
+  },
+  {
+   "q": "Should Jyoti Basu have become Prime Minister?",
+   "left": {
+    "by": [
+     {
+      "p": "jyoti-basu",
+      "w": "1997"
+     },
+     {
+      "p": "harkishan-singh-surjeet",
+      "w": "1997"
+     }
+    ],
+    "t": "On this the Left quarrels with itself to this day. The majority of the Central Committee said no: the party was not strong enough to carry its policy through in such a government. Basu called this a “historical, political blunder”. He did not want the matter to be buried in a file. “Let there be self-criticism”, he said in Calcutta. “In the open.” Surjeet, who had been on his side in May, played it down: Basu had not criticised the party.",
+    "s": [
+     "k-bs-basupm10",
+     "n-out-1997-01-06",
+     "w-ge96"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1996"
+     }
+    ],
+    "t": "To the BJP the search for a name was the proof of its point. A front that looks for its leader only after the election has an opponent in common and nothing else, it held. It would live by the grace of the Congress. So it came. Within two years the Congress brought down two Prime Ministers of the United Front. The BJP drew a lesson for itself: before the next election it looked for partners in good time.",
+    "s": [
+     "p-ls-1996-05-28",
+     "w-devegowda",
+     "w-uf96",
+     "w-ge98"
+    ]
+   }
+  },
+  {
+   "q": "What did the thirteen days leave behind?",
+   "left": {
+    "by": [
+     {
+      "n": "Central Committee of the CPI(M)",
+      "w": "1996"
+     }
+    ],
+    "t": "A warning, said the Left. The BJP was the largest party now, and it would try again. In its review the party also looked at its own weakness. Outside West Bengal, Kerala and Tripura its result was “generally unsatisfactory”. It could keep the BJP from power only together with others. So it had to do two things at once: support the government’s good measures and yet “preserve its independent identity”.",
+    "s": [
+     "l-cpm-review96"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1996"
+     }
+    ],
+    "t": "Respect for its leader, said people in the BJP. The country had seen a Prime Minister who goes without a scene. “I do wish to renounce politics”, he had said with a smile. “But politics itself refuses to part company with me.” Two years later the same man was back. This time he had more than a dozen partners, and his party had 182 seats of its own.",
+    "s": [
+     "p-ls-1996-05-28",
+     "w-ge98"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "jyoti-basu",
+    "who": "Jyoti Basu",
+    "role": "Chief minister of West Bengal, CPI(M), in a speech in Calcutta",
+    "when": "January 1997",
+    "text": "Let there be self-criticism. In the open.",
+    "s": [
+     "n-out-1997-01-06"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister for thirteen days, in the Lok Sabha",
+    "when": "28 May 1996",
+    "text": "I do wish to renounce politics. But politics itself refuses to part company with me.",
+    "s": [
+     "p-ls-1996-05-28"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Why did the CPI(M) support a government from outside that it did not want to lead?",
+    "a": "It wanted the influence without the responsibility, say its critics, and some of its own people too. The CPI took part and provided the home minister. The CPI(M) stayed on the benches of the house. The party answered that this was honest: in the government it would have had to defend a policy that it could not shape. Its leaders were divided on this. The Politburo had first wanted to go in, and the larger committee had stopped it. Basu’s word about the blunder has stuck to the party.",
+    "s": [
+     "k-bs-basupm10",
+     "n-out-1997-01-06",
+     "w-indrajit"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the BJP was sure that it had no majority, why did Vajpayee take the oath?",
+    "a": "It hoped to win over more partners in two weeks, and it did not succeed. The party answers its critics with Vajpayee’s own words: the President had called him because he led the largest party in the house. A largest party that does not even try would have disappointed its voters. In any case he did not wait to be voted out. He went by himself, on the second day of the debate.",
+    "s": [
+     "p-ls-1996-05-28",
+     "n-csm-1996-05-29",
+     "n-upi-1996-05-15"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "V. P. Singh, in 1996",
+   "t": "He did not want to be Prime Minister again and proposed Jyoti Basu.",
+   "s": [
+    "k-bs-basupm10"
+   ]
+  },
+  {
+   "who": "Harkishan Singh Surjeet, general secretary of the CPI(M), in January 1997",
+   "t": "“Basu has not criticised the party.”",
+   "s": [
+    "n-out-1997-01-06"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Would a government under Basu have lasted longer?",
+   "t": "Nobody can know. It too would have hung on the votes of the Congress, which brought down both Prime Ministers of the front within two years.",
+   "s": [
+    "k-bs-basupm10",
+    "w-uf96"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "jyoti-basu",
+  "v-p-singh",
+  "h-d-deve-gowda",
+  "harkishan-singh-surjeet",
+  "indrajit-gupta",
+  "p-v-narasimha-rao"
+ ]
+}

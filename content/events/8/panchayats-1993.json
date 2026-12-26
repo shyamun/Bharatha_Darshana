@@ -1,0 +1,398 @@
+{
+ "id": "panchayats-1993",
+ "chapter": 8,
+ "n": 8,
+ "when": "22 December 1992 to 24 April 1993",
+ "start": "1993-04-24",
+ "place": "New Delhi and the villages",
+ "touches": [
+  "delhi",
+  "west-bengal",
+  "tripura",
+  "karnataka",
+  "rajasthan"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "A third of the chairs",
+ "oneLine": "Sixteen days after the mosque of Ayodhya falls, a divided Parliament agrees on something almost without a dissenting vote. Every village gets an elected council, and in every third chair sits a woman.",
+ "story": [
+  {
+   "h": "What Rajiv Gandhi had wanted",
+   "d": "1989 to 1992",
+   "p": [
+    {
+     "t": "Village councils are old in India, but most states let them fall asleep. Some put off elections for fifteen years. In 1989 {rajiv-gandhi|Rajiv Gandhi} wanted to write them into the Constitution. {#7-panchayat-1989|The upper house stopped him by a few votes}. Two years later {p-v-narasimha-rao|P. V. Narasimha Rao} tries again, this time with two bills, one for the villages and one for the towns. A committee of all parties works on them.",
+     "s": [
+      "p-ls-1992-12-02",
+      "w-panchayat",
+      "p-ls-1992-12-01b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who shall choose the head?",
+   "d": "1 and 2 December 1992",
+   "p": [
+    {
+     "t": "Four days before the mosque falls, the Lok Sabha debates calmly. Hardly anybody is against the bills. The quarrel is over details. Should the people elect the head of the village directly, or the council? May voters call back a member who disappoints them? Who pays? {nitish-kumar|Nitish Kumar} is for the right to recall. Ram Nihore Rai warns that it could be used against the lowest castes.",
+     "s": [
+      "p-ls-1992-12-02",
+      "p-ls-1992-12-01b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "317 to nothing",
+   "d": "22 December 1992",
+   "p": [
+    {
+     "t": "The country still counts its dead when the vote comes. On 22 December 317 members are for the village bill and nobody against it. The upper house agrees too. On 24 April 1993 the change of the Constitution comes into force. That date is now the day of the village councils in the calendar of the government.",
+     "s": [
+      "p-ls-1992-12-22b",
+      "w-panchayat"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What it says",
+   "d": "Since 1993",
+   "p": [
+    {
+     "t": "Councils at three levels, two in the smallest states, and all of them elected anew every five years. Seats for Dalits and Adivasis by their share of the people. A third of all seats for women, and a third of the heads too. A list names 29 subjects, from fields to schools. What the councils really get of it is decided by each state for itself.",
+     "s": [
+      "w-panchayat",
+      "w-73rd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fourteen and a half lakh women",
+   "d": "Today",
+   "p": [
+    {
+     "t": "In December 1996 the law is extended to the regions of the Adivasis in several states, with rights of their own for the village assembly. In 2026 the government counts more than fourteen and a half lakh elected women in the councils, about 46 of every hundred members. Many states have raised the share for women to half.",
+     "s": [
+      "w-panchayat",
+      "p-pib-women26"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "22 December 1992",
+    "t": "The Lok Sabha passes the bill for the villages.",
+    "s": [
+     "p-ls-1992-12-22b"
+    ]
+   },
+   {
+    "d": "24 April 1993",
+    "t": "The change of the Constitution comes into force.",
+    "s": [
+     "w-panchayat"
+    ]
+   },
+   {
+    "d": "24 December 1996",
+    "t": "The law is extended to the regions of the Adivasis.",
+    "s": [
+     "w-panchayat"
+    ]
+   },
+   {
+    "d": "March 2026",
+    "t": "The government counts more than 14.5 lakh elected women.",
+    "s": [
+     "p-pib-women26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Votes in the Lok Sabha",
+    "v": "317 to 0",
+    "note": "22 December 1992",
+    "s": [
+     "p-ls-1992-12-22b"
+    ]
+   },
+   {
+    "k": "Seats for women",
+    "v": "At least one third",
+    "note": "And a third of the heads of councils",
+    "s": [
+     "w-panchayat"
+    ]
+   },
+   {
+    "k": "Elected women today",
+    "v": "More than 14.5 lakh",
+    "note": "About 46 per cent of all members",
+    "s": [
+     "p-pib-women26"
+    ]
+   },
+   {
+    "k": "Subjects on the list",
+    "v": "29",
+    "note": "The states decide how much of it they hand over",
+    "s": [
+     "w-panchayat"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "West Bengal had shown the way",
+  "right": "Village rule, but with money"
+ },
+ "speakers": {
+  "left": "Anil Basu of the CPI(M) in the Lok Sabha, 1 and 2 December 1992, and E. M. S. Namboodiripad on the councils of Kerala.",
+  "right": "Kalka Das and Kashiram Rana of the BJP in the Lok Sabha, 1 and 2 December 1992, and M. Venkaiah Naidu in Organiser, 2020."
+ },
+ "agree": [
+  {
+   "t": "Councils that can be put to sleep for years are no councils.",
+   "s": [
+    "p-ls-1992-12-02"
+   ]
+  },
+  {
+   "t": "Without money of their own the villages can do little.",
+   "s": [
+    "p-ls-1992-12-01b",
+    "p-ls-1992-12-02",
+    "r-naidu-panch20"
+   ]
+  },
+  {
+   "t": "Women and the lowest castes need reserved seats there.",
+   "s": [
+    "p-ls-1992-12-02"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the village councils sleep for so long?",
+   "left": {
+    "by": [
+     {
+      "n": "Anil Basu, CPI(M)",
+      "w": "1992"
+     }
+    ],
+    "t": "Because those above did not want to share, said Anil Basu. The Centre had lacked the will, and power had moved to Delhi more and more. “Most of the resources are pooled at the Centre and the State Governments are left with little resource.” Whoever stood against giving power to the villages was the real obstacle. In Tripura, he said, the Congress had even thrown out four hundred village councils after it came to power.",
+    "s": [
+     "p-ls-1992-12-01b",
+     "p-ls-1992-12-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kalka Das, BJP",
+      "w": "1992"
+     }
+    ],
+    "t": "Because nobody protected them by law, said Kalka Das. “They have no definite tenure. If dissolved, they remain in this state for as many as 15 years.” He knew it from Delhi, whose own council had been dissolved for years. And even those that existed were poor: they “always experience financial hardship”. So his party was for the bills, although they came from the Congress.",
+    "s": [
+     "p-ls-1992-12-02"
+    ]
+   }
+  },
+  {
+   "q": "Who had shown that it works?",
+   "left": {
+    "by": [
+     {
+      "n": "Anil Basu, CPI(M)",
+      "w": "1992"
+     },
+     {
+      "p": "e-m-s-namboodiripad",
+      "w": "1996"
+     }
+    ],
+    "t": "West Bengal, said the Left with pride. Basu, who came from there, called its councils “a local self-Government truly in spirit”. {#6-operation-barga-1978|The Left Front had first secured the land of the sharecroppers} and then let the villages vote. In Kerala E. M. S. Namboodiripad pushed for more from 1996 on: the villages were to make their own plans, with money of the state. For the Left the new law wrote down what it had tried out before.",
+    "s": [
+     "p-ls-1992-12-01b",
+     "l-ems-frontline"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "2020"
+     }
+    ],
+    "t": "Gandhi, says the Right, and long before him the old villages of India. Venkaiah Naidu, at that time vice president of India, called up “self-reliant village republics as envisaged by the Father of the Nation, Mahatma Gandhi”. He linked them with the rule of Rama, a state that listens to its people. West Bengal does not appear in his text, nor does Rajiv Gandhi. The councils belong for him to an older India than that of the parties.",
+    "s": [
+     "r-naidu-panch20"
+    ]
+   }
+  },
+  {
+   "q": "What do the villages lack?",
+   "left": {
+    "by": [
+     {
+      "n": "Anil Basu, CPI(M)",
+      "w": "1992"
+     }
+    ],
+    "t": "Land and money, said Basu. He called for land reform along with the councils. And he did not want the head of the village to be elected directly by all, but by the council. In this his party stood against members of the Congress and of the Janata Dal, who wanted a direct vote.",
+    "s": [
+     "p-ls-1992-12-02"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kashiram Rana, BJP",
+      "w": "1992"
+     },
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "2020"
+     }
+    ],
+    "t": "Money above all, said the BJP. “Without funds there will be no developmental work”, warned Kashiram Rana, and somebody must check how it is spent. Twenty-eight years later Venkaiah Naidu still said the same: some states had not handed over funds, tasks and officials. He praised the government of Narendra Modi, which had given the villages more than three times as much as before in the years from 2015.",
+    "s": [
+     "p-ls-1992-12-01b",
+     "r-naidu-panch20"
+    ]
+   }
+  },
+  {
+   "q": "What came of the women in the chairs?",
+   "left": {
+    "by": [
+     {
+      "n": "Anil Basu, CPI(M)",
+      "w": "1992"
+     }
+    ],
+    "t": "Reserved seats were right, said Basu, for the lowest castes, for Adivasis and for women, “including Scheduled Caste and Scheduled Tribe women”. For the Lok Sabha itself {#8-womens-bill-1996|the same rule was proposed in 1996}, with the Left in the first row. It took twenty-seven years. In the villages it went faster: there the women were in their chairs after the next election, whatever the men of the family said.",
+    "s": [
+     "p-ls-1992-12-02",
+     "p-pib-women26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Kalka Das, BJP",
+      "w": "1992"
+     }
+    ],
+    "t": "“Reservation of seats should be made for SCs, STs, Backward Classes and Women”, said Kalka Das, and so he went a step further than the bill: he wanted places for the backward castes too. The law leaves that to the states. Today the government of the BJP likes to show the numbers: more than fourteen and a half lakh women in office. In March 2026 it called them to Delhi and gave honours to the best of them.",
+    "s": [
+     "p-ls-1992-12-02",
+     "p-pib-women26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Anil Basu",
+    "role": "CPI(M), Arambagh, in the Lok Sabha",
+    "when": "2 December 1992",
+    "text": "Most of the resources are pooled at the Centre and the State Governments are left with little resource.",
+    "s": [
+     "p-ls-1992-12-02"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Kalka Das",
+    "role": "BJP, Karol Bagh in Delhi, in the Lok Sabha",
+    "when": "2 December 1992",
+    "text": "They have no definite tenure. If dissolved, they remain in this state for as many as 15 years.",
+    "s": [
+     "p-ls-1992-12-02"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "In 1989 the Left had helped to stop the same idea in the upper house. Why was it for it now?",
+    "a": "In 1989 it had seen a trick in it: Rajiv Gandhi wanted to deal with the villages over the heads of the states, shortly before an election. This time a committee of all parties had worked on the text, and the states kept more say. P. G. Narayanan from Tamil Nadu found even now that the bills were “encroachments upon the powers of the State”. The CPI(M) had one of its changes accepted and voted for the bill.",
+    "s": [
+     "p-ls-1992-12-01",
+     "p-ls-1992-12-02",
+     "p-ls-1992-12-22b"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The Right speaks of Gandhi’s villages. Did it do more for them than others?",
+    "a": "It voted for the law and gives itself credit for the money since 2015. The law itself was the work of a Congress government. Whether the villages decide more today is disputed. Naidu himself complains that many states keep back money, tasks and officials. That is true of states under every party. In his text he asks that the law of 1993 be followed “in letter and spirit”, and so admits that this has not happened.",
+    "s": [
+     "r-naidu-panch20",
+     "p-ls-1992-12-02"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Rajiv Gandhi, 1989, as Mani Shankar Aiyar quoted him in the house",
+   "t": "“With these two Bills we redeem our pledge to our people, power to the people.”",
+   "s": [
+    "p-ls-1992-12-02"
+   ]
+  },
+  {
+   "who": "P. G. Narayanan, All India Anna Dravida Munnetra Kazhagam",
+   "t": "The bills are “encroachments upon the powers of the State”.",
+   "s": [
+    "p-ls-1992-12-02"
+   ]
+  },
+  {
+   "who": "Rajesh Kumar, member from Gaya, on the right to recall",
+   "t": "“Humbuggery and deceit”.",
+   "s": [
+    "p-ls-1992-12-02"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How much power do the villages really have?",
+   "t": "The law names 29 subjects and leaves it to the states to hand them over. How far each state has gone differs widely, and our sources give no number for it.",
+   "s": [
+    "w-panchayat",
+    "r-naidu-panch20"
+   ]
+  }
+ ],
+ "people": [
+  "p-v-narasimha-rao",
+  "rajiv-gandhi",
+  "nitish-kumar",
+  "e-m-s-namboodiripad",
+  "narendra-modi"
+ ]
+}

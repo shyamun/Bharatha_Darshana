@@ -1,0 +1,405 @@
+{
+ "id": "hindutva-1995",
+ "chapter": 8,
+ "n": 11,
+ "when": "11 December 1995",
+ "start": "1995-12-11",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Bombay",
+   "lon": 72.88,
+   "lat": 19.1
+  }
+ ],
+ "title": "A way of life",
+ "oneLine": "May a candidate ask for votes in the name of Hindutva? Three judges say that the word means a way of life and not only a religion. One politician loses his seat all the same, another keeps his. The quarrel over a few lines lasts for thirty years.",
+ "story": [
+  {
+   "h": "A law from 1951",
+   "d": "Since 1951",
+   "p": [
+    {
+     "t": "Whoever asks for votes in the name of religion, or stirs up hatred between religions, can lose his seat. So says the law on elections. In the eighties the Shiv Sena, the party of {bal-thackeray|Bal Thackeray} in Bombay, begins to speak openly for the Hindus. The losers of elections go to court, and the High Court in Bombay unseats winners.",
+     "s": [
+      "n-out-1995-12-18",
+      "k-il-verma"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two cases from Bombay",
+   "d": "1987 to 1995",
+   "p": [
+    {
+     "t": "In 1987 Ramesh Prabhoo of the Shiv Sena wins the seat of Vile Parle. Thackeray has spoken for him, with ugly words about Muslims. In 1990 Manohar Joshi, also of the Shiv Sena, says in his campaign that the first Hindu state will be set up in Maharashtra. By the time that the Supreme Court decides, Joshi is chief minister of the state.",
+     "s": [
+      "k-il-verma",
+      "n-out-1995-12-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "11 December",
+   "d": "11 December 1995",
+   "p": [
+    {
+     "t": "Three judges sit on the bench, with J. S. Verma at their head. Prabhoo has lost his seat rightly, they say. Thackeray’s speeches they condemn sharply. But Joshi keeps his seat: to voice the hope of a Hindu state is not yet to ask for votes in the name of religion. And then come the sentences that everybody will quote. Hindutva is not to be equated with narrow Hindu fundamentalism. As a rule the word means a way of life of the people of the country.",
+     "s": [
+      "k-il-verma",
+      "r-org-verma12",
+      "n-out-1995-12-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Joy and anger",
+   "d": "Winter 1995",
+   "p": [
+    {
+     "t": "The BJP is delighted. {l-k-advani|L. K. Advani} speaks of a seal of the judges on his party’s idea. The CPI(M) fears that religion will now be used for politics even more. The Congress says only that it respects the court. Among the lawyers one calls the verdict statesmanlike, another an artificial picture of Hinduism. And the man who had sued Joshi asks whether Hinduism is now the same as the nation.",
+     "s": [
+      "n-out-1995-12-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What became of the words",
+   "d": "1999 to 2026",
+   "p": [
+    {
+     "t": "In 1999 Thackeray himself loses the right to vote and to stand for six years, because of the speeches of 1987. In January 2017 seven judges decide by four to three that nobody may ask for votes in the name of the religion of the candidate, of his rival or of the voters. About the word Hindutva they say nothing. In May 2026, during a case about the temple of Sabarimala, the court declines once more to go back to the words of 1995.",
+     "s": [
+      "n-tri-1999-07-29",
+      "k-quint-abhiram17",
+      "r-nb-hind26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 2,
+   "s": [
+    "n-out-1995-12-18"
+   ],
+   "h": "Endorsing Hindutva",
+   "t": [
+    "The judgement is a seal of judicial imprimatur to the BJP’s ideology of Hindutva"
+   ],
+   "note": {
+    "t": "The sentence is by L. K. Advani, whom the magazine quotes.",
+    "s": [
+     "n-out-1995-12-18"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "December 1987",
+    "t": "Ramesh Prabhoo wins in Vile Parle with speeches by Bal Thackeray.",
+    "s": [
+     "k-il-verma"
+    ]
+   },
+   {
+    "d": "11 December 1995",
+    "t": "The Supreme Court decides on Prabhoo and on Manohar Joshi.",
+    "s": [
+     "k-il-verma",
+     "n-out-1995-12-18"
+    ]
+   },
+   {
+    "d": "July 1999",
+    "t": "Thackeray is barred from voting and standing for six years.",
+    "s": [
+     "n-tri-1999-07-29"
+    ]
+   },
+   {
+    "d": "2 January 2017",
+    "t": "Seven judges tighten the ban on asking for votes in the name of religion.",
+    "s": [
+     "k-quint-abhiram17"
+    ]
+   },
+   {
+    "d": "May 2026",
+    "t": "The Supreme Court leaves the words of 1995 as they are.",
+    "s": [
+     "r-nb-hind26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Judges on the bench",
+    "v": "3",
+    "note": "J. S. Verma, N. P. Singh and K. Venkataswami",
+    "s": [
+     "n-out-1995-12-18"
+    ]
+   },
+   {
+    "k": "Years without a vote for Thackeray",
+    "v": "6",
+    "note": "Decided in 1999",
+    "s": [
+     "n-tri-1999-07-29"
+    ]
+   },
+   {
+    "k": "Judges in 2017",
+    "v": "4 to 3",
+    "note": "For a stricter reading of the law",
+    "s": [
+     "k-quint-abhiram17"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A judge lends his robe to a slogan",
+  "right": "The highest court has understood"
+ },
+ "speakers": {
+  "left": "The Politburo of the CPI(M) in Outlook, December 1995, and the lawyer Abhik Chimni, 2016.",
+  "right": "L. K. Advani in Outlook, December 1995, the weekly Organiser, 2012, and NewsBharati, 2026."
+ },
+ "agree": [
+  {
+   "t": "Hate against another religion has no place in an election.",
+   "s": [
+    "k-il-verma",
+    "l-chimni16"
+   ]
+  },
+  {
+   "t": "The judgment gave the word Hindutva a new weight.",
+   "s": [
+    "n-out-1995-12-18",
+    "r-org-verma12"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What does the word mean?",
+   "left": {
+    "by": [
+     {
+      "n": "Abhik Chimni",
+      "w": "2016"
+     }
+    ],
+    "t": "It is the name of a political programme, says this side, and not another word for Hinduism. The lawyer Abhik Chimni put it into the title of his essay: “Hindutva, Not Hinduism: A Peril To Secularism”. The judges had used both words as if they were one. They had not even mentioned the book in which {vinayak-damodar-savarkar|V. D. Savarkar} had filled the word with meaning. So they had washed clean an idea that they should first have read.",
+    "s": [
+     "l-chimni16"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2012"
+     }
+    ],
+    "t": "It is what the judges say, answers the Right. They quoted an older sentence of the court: Hinduism may be described “as a way of life and nothing more”. Organiser set this beside words of {m-s-golwalkar|M. S. Golwalkar}, the second head of the RSS, and found the same thought in both. The Hindus are then no church with a creed but a people with a culture, and everybody in the country has a share in it. Such a word can shut nobody out, in this view.",
+    "s": [
+     "r-org-verma12"
+    ]
+   }
+  },
+  {
+   "q": "What did the court really decide?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "1995"
+     }
+    ],
+    "t": "Nothing clear, complained the CPI(M). “The judgement is ambiguous on the question of the use of religion for electoral purposes”, declared its Politburo. One man of the Shiv Sena lost his seat, another kept it for a sentence about a Hindu state. The verdict “will encourage the use of religion for political ends”, the party feared. The lawyer Rajeev Dhavan reminded readers of the moment in which the judges spoke. The most difficult election that India had ever faced was only a few months away.",
+    "s": [
+     "n-out-1995-12-18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1995"
+     }
+    ],
+    "t": "That Hindutva may be used as a word in politics, said the BJP. Advani called the judgment “a seal of judicial imprimatur to the BJP’s ideology of Hindutva”. The court had found that the term is “used and understood as a synonym for Indianisation”. The BJP did not dwell on the other half of the day: the same judges had condemned Thackeray’s speeches in the sharpest words and confirmed that his candidate had lost his seat.",
+    "s": [
+     "n-out-1995-12-18",
+     "k-il-verma"
+    ]
+   }
+  },
+  {
+   "q": "Did the judgment change Indian politics?",
+   "left": {
+    "by": [
+     {
+      "n": "Abhik Chimni",
+      "w": "2016"
+     }
+    ],
+    "t": "Yes, and for the worse, say its critics. “The court decided that using the term Hindutva in electoral appeals is lawful”, wrote Chimni. Since then a speaker can point to the judges when he uses the word on a platform. India has many communities, he argued, and this judgment looked at them through the eyes of one. In 2016 seven judges had the chance to correct it. They left the question where it was.",
+    "s": [
+     "l-chimni16",
+     "k-quint-abhiram17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "NewsBharati",
+      "w": "2026"
+     }
+    ],
+    "t": "It cleared up a slander, says the Right. For years opponents had set Hindutva equal to hatred. Then the highest judges said in black and white that this is wrong. NewsBharati, which is close to the RSS, rejoiced once more in May 2026 when the court let the old words stand. It saw in that a confirmation of India’s own civilisation, which is older than all its parties and all its laws.",
+    "s": [
+     "r-nb-hind26",
+     "r-org-verma12"
+    ]
+   }
+  },
+  {
+   "q": "May religion have a place in an election at all?",
+   "left": {
+    "by": [
+     {
+      "n": "Politburo of the CPI(M)",
+      "w": "1995"
+     }
+    ],
+    "t": "No, said the CPI(M), and it wanted a clearer law on elections. For the communists faith is a matter of each person, and the state must keep its distance from all of them alike. The majority of 2017 came close to this. It forbade every appeal to religion, caste or language, no matter whether those of the candidate or of the voter. Chief Justice T. S. Thakur gave the reason: Indian democracy stands on a secular foundation.",
+    "s": [
+     "n-out-1995-12-18",
+     "k-quint-abhiram17"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1995"
+     }
+    ],
+    "t": "In the sense of culture yes, said the BJP. A Hindu who speaks of Ram does not speak against a Muslim, it argued. The three judges who were outvoted in 2017 worried about something similar, though for other reasons. A person who has been put down because of caste or faith may say so to the voters, they held. That is how Ambedkar had moved people.",
+    "s": [
+     "n-out-1995-12-18",
+     "k-quint-abhiram17"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Politburo of the CPI(M)",
+    "role": "On the day after the judgment, quoted by Outlook",
+    "when": "December 1995",
+    "text": "The judgement is ambiguous on the question of the use of religion for electoral purposes.",
+    "s": [
+     "n-out-1995-12-18"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "l-k-advani",
+    "who": "L. K. Advani",
+    "role": "President of the BJP, quoted by Outlook",
+    "when": "December 1995",
+    "text": "The judgement is a seal of judicial imprimatur to the BJP’s ideology of Hindutva.",
+    "s": [
+     "n-out-1995-12-18"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The same judges took a seat from the Shiv Sena and scolded Thackeray. Why does the Left not say so?",
+    "a": "It says so, but in a low voice. The judgment on Prabhoo was a victory for those who had complained for years about speeches of hate. Four years later Thackeray lost his right to vote because of it. Critics find this small beside the sentences on Hindutva, which reach far beyond the case. Chimni granted that the court had punished one man for one speech. His complaint was that it had made the word itself respectable.",
+    "s": [
+     "k-il-verma",
+     "n-tri-1999-07-29",
+     "l-chimni16"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If Hindutva is only a way of life, why did the judges condemn the speeches made in its name?",
+    "a": "Because the judges looked at each speech and not at the word. Whoever incites against Muslims breaks the law, whatever he calls his cause. Defenders of the judgment quote this today as a proof of its fairness. But the case shows as well that the word was used in just that way, by a partner of the BJP and before thousands of listeners. The court did not say that Hindutva can never be misused.",
+    "s": [
+     "k-il-verma",
+     "r-org-verma12"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "The Supreme Court on Bal Thackeray’s speeches",
+   "t": "Justice Verma was distressed that the leader of a party spoke like this, without restraint and with words that put down a whole group of people.",
+   "s": [
+    "k-il-verma"
+   ]
+  },
+  {
+   "who": "Four of the seven judges, January 2017",
+   "t": "Whoever asks for votes in the name of religion, caste or language breaks the law, be it the candidate’s own or that of the voters.",
+   "s": [
+    "k-quint-abhiram17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Has the Supreme Court declared Hindutva and Hinduism to be the same?",
+   "t": "No. It spoke about the meaning that the word usually has, and it said that each speech must be looked at by itself. How far its words reach is still argued about.",
+   "s": [
+    "k-il-verma",
+    "l-chimni16"
+   ]
+  },
+  {
+   "q": "Did the court of 2017 overturn the judgment of 1995?",
+   "t": "No. It declined to go into it.",
+   "s": [
+    "k-quint-abhiram17"
+   ]
+  }
+ ],
+ "people": [
+  "l-k-advani",
+  "bal-thackeray",
+  "vinayak-damodar-savarkar",
+  "m-s-golwalkar"
+ ]
+}

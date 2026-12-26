@@ -1,0 +1,389 @@
+{
+ "id": "punjab-1995",
+ "chapter": 8,
+ "n": 10,
+ "state": "punjab",
+ "when": "31 August to October 1995",
+ "start": "1995-08-31",
+ "place": "Chandigarh and Amritsar",
+ "touches": [
+  "punjab"
+ ],
+ "pins": [
+  {
+   "n": "Chandigarh",
+   "lon": 76.79,
+   "lat": 30.74
+  },
+  {
+   "n": "Amritsar",
+   "lon": 74.87,
+   "lat": 31.63
+  }
+ ],
+ "title": "The list from the cremation ground",
+ "oneLine": "Peace returns to Punjab after fifteen years of terror. Within one week the chief minister is killed by a bomb, and a man who has counted the nameless dead is taken from his home by the police.",
+ "care": "This page speaks of terror, of torture and of secret killings by the police. The guilt lies with those who did it, not with a faith.",
+ "story": [
+  {
+   "h": "Fifteen years",
+   "d": "1980 to 1992",
+   "p": [
+    {
+     "t": "Armed men want to make Punjab a state of the Sikhs, Khalistan. They shoot Hindus in buses, and even more Sikhs who do not obey them. The police shoot back, and not only at the guilty. In 1991 alone more than 5,000 people die. In February 1992 there is an election. The Akalis, the party of the Sikhs, stay away, and only few people vote. The Congress wins, and {beant-singh|Beant Singh} becomes chief minister.",
+     "s": [
+      "w-punjabins",
+      "w-kpsgill",
+      "w-beants"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The hard hand",
+   "d": "1992 to 1995",
+   "p": [
+    {
+     "t": "He gives a free hand to one man, the head of the police, {k-p-s-gill|K. P. S. Gill}. The police now fight without mercy. There is money for a dead militant. Young men are fetched at night and do not come back. But in 1993 the number of the dead falls below 500. Buses drive again in the evening, and weddings last until midnight.",
+     "s": [
+      "w-kpsgill",
+      "w-punjabins",
+      "n-tm-1995-08-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A bank man counts",
+   "d": "January to 6 September 1995",
+   "p": [
+    {
+     "t": "{jaswant-singh-khalra|Jaswant Singh Khalra} works at a bank in Amritsar and is active in the Akali party. He is looking for friends who have vanished. In the books of the town’s cremation grounds he finds them: hundreds of bodies that the police brought and had burned as unknown, with a receipt for the wood. He speaks of up to 25,000 in all of Punjab. On 6 September men of the police seize him in front of his house. He is tortured for weeks and killed at the end of October.",
+     "s": [
+      "w-khalra",
+      "k-hrw-punjab07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The bomb",
+   "d": "31 August 1995",
+   "p": [
+    {
+     "t": "Six days before that, on 31 August, Beant Singh gets into his car in front of the seat of the government in Chandigarh. A man with explosives on his body blows himself up. The chief minister and sixteen or seventeen others die. A group that fights for Khalistan had planned it.",
+     "s": [
+      "w-beants",
+      "k-ll-rajoana26",
+      "n-tm-1995-08-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the courts found",
+   "d": "1996 to 2026",
+   "p": [
+    {
+     "t": "The CBI confirms Khalra’s list for one district: 2,097 bodies burned in secret. In 2005 and 2007 six policemen are convicted for his murder. For the 2,097 themselves hardly anyone is. A helper of the bomber is sentenced to death in 2007 and still waits: in November 2026 the Supreme Court hears him once more. In July 2026 a film about Khalra vanishes from the screens after two days.",
+     "s": [
+      "w-khalra",
+      "k-hrw-punjab07",
+      "k-ll-rajoana26",
+      "k-fed-satluj26"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 3,
+   "s": [
+    "n-tm-1995-08-31"
+   ],
+   "h": "PUNJAB CHIEF MINISTER ASSASSINATED",
+   "t": [
+    "Singh and his police chief were widely credited with ending years of violence in Punjab."
+   ],
+   "note": {
+    "t": "On the first day TIME counted eleven dead. It was more.",
+    "s": [
+     "n-tm-1995-08-31",
+     "w-beants"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "25 February 1992",
+    "t": "Beant Singh becomes chief minister.",
+    "s": [
+     "w-beants"
+    ]
+   },
+   {
+    "d": "31 August 1995",
+    "t": "He is killed by a bomb in Chandigarh.",
+    "s": [
+     "w-beants"
+    ]
+   },
+   {
+    "d": "6 September 1995",
+    "t": "Police seize Jaswant Singh Khalra in Amritsar.",
+    "s": [
+     "w-khalra",
+     "k-hrw-punjab07"
+    ]
+   },
+   {
+    "d": "18 November 2005",
+    "t": "Six policemen are convicted for his murder.",
+    "s": [
+     "w-khalra",
+     "k-hrw-punjab07"
+    ]
+   },
+   {
+    "d": "5 July 2026",
+    "t": "A film about Khalra is taken off the internet in India.",
+    "s": [
+     "k-fed-satluj26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Bodies burned in secret in one district",
+    "v": "2,097",
+    "note": "Confirmed by the CBI",
+    "s": [
+     "w-khalra",
+     "k-hrw-punjab07"
+    ]
+   },
+   {
+    "k": "Civilians killed in the years of terror",
+    "v": "About 11,700",
+    "note": "Most of them Sikhs, killed by militants",
+    "s": [
+     "w-punjabins"
+    ]
+   },
+   {
+    "k": "Militants killed",
+    "v": "About 7,900",
+    "note": "By the count of a research institute",
+    "s": [
+     "w-punjabins"
+    ]
+   },
+   {
+    "k": "Dead in 1991 and in 1993",
+    "v": "Over 5,000 and under 500",
+    "note": "In all of Punjab",
+    "s": [
+     "w-kpsgill"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Terror was beaten, but not by terror alone",
+  "right": "The man who saved Punjab"
+ },
+ "speakers": {
+  "left": "Satyapal Dang, a communist of the CPI from Amritsar, in essays printed in 2004, and Parminder Singh in Countercurrents, August 2026.",
+  "right": "Aravindan Neelakandan in Swarajya, May 2017, and Ravneet Singh Bittu, minister of the BJP and grandson of Beant Singh, July 2026. K. P. S. Gill speaks for himself in a letter of 1997."
+ },
+ "agree": [
+  {
+   "t": "The armed fight for Khalistan had to be stopped.",
+   "s": [
+    "l-dang-punjab",
+    "r-swa-gill17"
+   ]
+  },
+  {
+   "t": "Most of the victims of the militants were Sikhs themselves.",
+   "s": [
+    "w-punjabins",
+    "l-dang-punjab"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who defeated the terror?",
+   "left": {
+    "by": [
+     {
+      "n": "Satyapal Dang, CPI",
+      "w": "2004"
+     }
+    ],
+    "t": "The police and the people together, said Satyapal Dang. He did not talk it small: “Undoubtedly, Mr. K.P.S. Gill is a supercop as far as fight against terrorism is concerned”. But long before the state got serious, others had stood up. “The Left campaigned even in the terrorist ridden rural areas losing many lives.” Dang and his wife stayed in their quarter near Amritsar all those years. Without neighbours who no longer hide a killer, he held, no policeman wins.",
+    "s": [
+     "l-dang-punjab"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Aravindan Neelakandan",
+      "w": "2017"
+     }
+    ],
+    "t": "One man above all, says the Right. “The cop who saved Punjab has passed away”, wrote Swarajya when Gill died in 2017, and it called him one of the greatest sons of Mother India. He had understood that such a war takes long and needs nerves, while in Delhi one government after another wavered. Beant Singh had backed him and paid for it with his life. Both of them were Sikhs, and that had mattered.",
+    "s": [
+     "r-swa-gill17",
+     "w-beants"
+    ]
+   }
+  },
+  {
+   "q": "Were the secret killings a price that had to be paid?",
+   "left": {
+    "by": [
+     {
+      "n": "Satyapal Dang, CPI",
+      "w": "2004"
+     }
+    ],
+    "t": "No, said Dang. “Such police excesses in Punjab have been many”, he wrote. Some considered the killing of innocent people a necessary price. That was a mistake: each such death gave the militants new friends. The state must hold itself to the law that it defends. It can strike hard without that, and he demanded that it should strike hard. He said so in a town where he was on the lists of the killers himself.",
+    "s": [
+     "l-dang-punjab"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Aravindan Neelakandan",
+      "w": "2017"
+     }
+    ],
+    "t": "One must see who is asking, answers Swarajya. It speaks of a “human rights mafia” that had helped the terrorists with its complaints. Gill himself wrote to the Prime Minister in 1997, after an accused officer had been found dead on a railway line. He was asking for no immunity, he said, neither for his men nor for himself. But he could not keep silent when the memory of those was dragged through the mud who had given their lives under him.",
+    "s": [
+     "r-swa-gill17",
+     "p-gill-letter97"
+    ]
+   }
+  },
+  {
+   "q": "How should one remember Khalra?",
+   "left": {
+    "by": [
+     {
+      "n": "Parminder Singh",
+      "w": "2026"
+     }
+    ],
+    "t": "Honestly, with everything that belongs to it, says Parminder Singh, who taught in Amritsar. The film of 2026 shows what the police did, and to cut or hide it he calls “draconian”. But he misses the other half: the murders by the militants, and the communists and other secular people who had resisted for ten years. A film that makes only one man a hero and is silent about these is for him “an insincere act”.",
+    "s": [
+     "l-cc-satluj26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ravneet Singh Bittu, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "On this the BJP quarrels in Punjab. Ravneet Singh Bittu, a minister in Delhi, is the grandson of Beant Singh. “Forget 25,000, I am saying even the data for 5,000” did not exist, he said in July 2026. Another leader of the party, Iqbal Singh Lalpura, once a policeman himself, contradicted him at once: whoever wanted the figures could ask the Human Rights Commission. “Everybody should stay within their limit.”",
+    "s": [
+     "r-fed-bittu26",
+     "k-fed-satluj26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Satyapal Dang",
+    "role": "CPI, Amritsar",
+    "when": "2004",
+    "text": "Such police excesses in Punjab have been many.",
+    "s": [
+     "l-dang-punjab"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Aravindan Neelakandan",
+    "role": "In the magazine Swarajya",
+    "when": "26 May 2017",
+    "text": "The cop who saved Punjab has passed away.",
+    "s": [
+     "r-swa-gill17"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left praises Gill and scolds the police in one breath. Is that not cheap?",
+    "a": "It would be, if it came from Delhi. Dang lived among those who were being shot at, and he needed the protection of this police. He wrote that the state had been right to go on until the back of the terrorists was broken. That the same state burned bodies in secret he knew as well. But how it could have won without that, he did not say in detail. He only insisted that nobody had tried hard enough.",
+    "s": [
+     "l-dang-punjab"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If the police saved Punjab, why were 2,097 people burned without a name?",
+    "a": "Swarajya does not mention the number, and it does not mention Khalra. The figure comes from the state’s own investigators. Not all of these dead were innocent. But in a state of law a militant too has a right to a name, a judge and a grave. Six policemen were convicted for the murder of the man who had counted. Those who gave the orders never stood in court. Gill denied to the end that he had had a part in it.",
+    "s": [
+     "w-khalra",
+     "k-hrw-punjab07",
+     "r-swa-gill17"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "K. P. S. Gill, in 1997",
+   "t": "“I am not asking for immunity, either for any member of the Punjab Police, or for myself.”",
+   "s": [
+    "p-gill-letter97"
+   ]
+  },
+  {
+   "who": "Human Rights Watch, 2007",
+   "t": "For the secret cremations the families of 1,051 dead were promised money, without anybody admitting a crime.",
+   "s": [
+    "k-hrw-punjab07"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people did the police kill in secret?",
+   "t": "For one district 2,097 cremations are confirmed. Khalra estimated up to 25,000 for all of Punjab. Nobody has ever counted the other districts officially.",
+   "s": [
+    "w-khalra",
+    "k-hrw-punjab07",
+    "r-fed-bittu26"
+   ]
+  },
+  {
+   "q": "Did K. P. S. Gill know of Khalra’s murder?",
+   "t": "A witness said that Gill had seen the prisoner. Gill denied it, and he was never charged.",
+   "s": [
+    "k-hrw-punjab07"
+   ]
+  }
+ ],
+ "people": [
+  "beant-singh",
+  "k-p-s-gill",
+  "jaswant-singh-khalra"
+ ]
+}

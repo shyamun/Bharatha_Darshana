@@ -1,0 +1,382 @@
+{
+ "id": "calcutta-1993",
+ "chapter": 8,
+ "n": 5,
+ "state": "west-bengal",
+ "when": "21 July 1993",
+ "start": "1993-07-21",
+ "place": "Calcutta",
+ "touches": [
+  "west-bengal"
+ ],
+ "pins": [
+  {
+   "n": "Esplanade, Calcutta",
+   "lon": 88.35,
+   "lat": 22.56
+  }
+ ],
+ "title": "A march for a photograph",
+ "oneLine": "The youth of the Congress wants every voter to have a card with a photograph. On the way to the seat of the government the police shoot thirteen of them. The day makes a young woman the great rival of the CPI(M).",
+ "care": "This page speaks of shots at a crowd. It names no victim.",
+ "story": [
+  {
+   "h": "Sixteen years of the same",
+   "d": "Until 1993",
+   "p": [
+    {
+     "t": "Since 1977 the CPI(M) and its partners have governed West Bengal, with {jyoti-basu|Jyoti Basu} at their head. In 1991 they have won once more. The opposition says: with votes of people who are dead or were never there. A leader of the youth of the Congress says it louder than anybody: {mamata-banerjee|Mamata Banerjee}. In 1990 followers of the CPI(M) have beaten her badly at a rally. Her skull was fractured.",
+     "s": [
+      "w-kolk93",
+      "w-mamata"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "To the red building",
+   "d": "21 July 1993, in the morning",
+   "p": [
+    {
+     "t": "On 21 July she leads her people toward the Writers’ Building, where the government sits. They demand a card with a photograph for every voter. Thousands come from several sides. Around eleven o’clock the police stop them at the Esplanade, in the middle of the city.",
+     "s": [
+      "w-kolk93",
+      "l-dc-buddha14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seventy-five bullets",
+   "d": "21 July 1993",
+   "p": [
+    {
+     "t": "There is gas, there are sticks and stones. Then the police fire, about 75 times. Thirteen people die. Mamata Banerjee is hurt as well. The state government reports to Delhi that 88 policemen were injured. A judge who looks for proof of this twenty years later finds none.",
+     "s": [
+      "w-kolk93",
+      "p-ls-1993-08-03",
+      "k-bs-firing14",
+      "l-dc-buddha14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Well done",
+   "d": "Summer of 1993",
+   "p": [
+    {
+     "t": "The home minister in Delhi, S. B. Chavan of the Congress, advises Basu to have a judge look into the matter. Basu does not. The police have done a good job, he says. An inquiry within the authorities follows, and its file will later be missing.",
+     "s": [
+      "w-kolk93",
+      "p-ls-1993-08-03",
+      "l-dc-buddha14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What became of the day",
+   "d": "Since 1997",
+   "p": [
+    {
+     "t": "In the winter of 1997 Mamata Banerjee leaves the Congress and founds a party of her own, the Trinamool Congress. Every year on 21 July its largest rally fills the Esplanade. In 2011 she defeats the CPI(M) and its partners after 34 years. A judge whom she appoints calls the shots unjustified in 2014. In 2026 she loses the state to the BJP, and only the new government lays the judge’s report before the assembly.",
+     "s": [
+      "w-mamata",
+      "w-kolk93",
+      "k-bs-firing14",
+      "k-air-firing26"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1991",
+    "t": "The CPI(M) and its partners win the election. The opposition speaks of fraud.",
+    "s": [
+     "w-kolk93"
+    ]
+   },
+   {
+    "d": "21 July 1993",
+    "t": "The police shoot at the march of the Youth Congress. Thirteen people die.",
+    "s": [
+     "w-kolk93"
+    ]
+   },
+   {
+    "d": "3 August 1993",
+    "t": "The home minister in Delhi speaks of it in the Lok Sabha.",
+    "s": [
+     "p-ls-1993-08-03"
+    ]
+   },
+   {
+    "d": "2011",
+    "t": "Mamata Banerjee becomes chief minister and has a judge investigate.",
+    "s": [
+     "w-kolk93"
+    ]
+   },
+   {
+    "d": "29 December 2014",
+    "t": "The judge finds that the shots were not necessary.",
+    "s": [
+     "k-bs-firing14"
+    ]
+   },
+   {
+    "d": "20 July 2026",
+    "t": "The report is laid before the assembly.",
+    "s": [
+     "r-print-suvendu26",
+     "k-air-firing26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Dead",
+    "v": "13",
+    "note": "The government first spoke of 12",
+    "s": [
+     "w-kolk93",
+     "p-ls-1993-08-03"
+    ]
+   },
+   {
+    "k": "Bullets",
+    "v": "About 75",
+    "note": "As the commission found",
+    "s": [
+     "k-bs-firing14"
+    ]
+   },
+   {
+    "k": "Policemen injured, by the state’s report of 1993",
+    "v": "88",
+    "note": "The commission found no record of any in hospital",
+    "s": [
+     "p-ls-1993-08-03",
+     "l-dc-buddha14"
+    ]
+   },
+   {
+    "k": "Witnesses heard by the commission",
+    "v": "More than 300",
+    "note": "Between 2011 and 2014",
+    "s": [
+     "r-print-suvendu26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "They came with bombs, not with ballots",
+  "right": "Shot because they asked for honest votes"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee of the CPI(M) in the Lok Sabha, 3 August 1993, Biman Bose, 2013, and Buddhadeb Bhattacharjee, 2014.",
+  "right": "The weekly Organiser, 2020, and Suvendu Adhikari of the BJP, chief minister of West Bengal, July 2026. From 1993 we have found no words of the BJP on this day."
+ },
+ "agree": [
+  {
+   "t": "Thirteen people died who need not have died.",
+   "s": [
+    "k-bs-firing14",
+    "l-dc-buddha14"
+   ]
+  },
+  {
+   "t": "That the file of the first inquiry disappeared is wrong.",
+   "s": [
+    "l-dc-buddha14",
+    "r-print-suvendu26"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Did the police have to shoot?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1993"
+     },
+     {
+      "n": "Biman Bose",
+      "w": "2013"
+     }
+    ],
+    "t": "They had to protect the seat of the government, said the Left. When the minister in Delhi reported on the day, Somnath Chatterjee missed something: “Not one word, Sir, that the so-called protesters had used violent means.” Twenty years later Biman Bose said before the commission that the marchers “were carrying arms including bombs”. That was the difference to the hungry people of 1959, he argued, whom the police of the Congress had shot. They had come with empty hands.",
+    "s": [
+     "p-ls-1993-08-03",
+     "l-bs-biman13"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Suvendu Adhikari, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "No, says the BJP, which was not part of the quarrel then. It relies on the judge. “There was no necessity to resort to firing that caused the death of 13 persons”, he had written. As chief minister Suvendu Adhikari brought this report before the assembly in July 2026, and he pointed to those who had been in office on that day. The weekly Organiser recalls Jyoti Basu’s word that the police had done a good job.",
+    "s": [
+     "r-print-suvendu26",
+     "k-bs-firing14",
+     "r-org-bengal20"
+    ]
+   }
+  },
+  {
+   "q": "Was the vote in West Bengal honest?",
+   "left": {
+    "by": [
+     {
+      "n": "Buddhadeb Bhattacharjee",
+      "w": "2014"
+     }
+    ],
+    "t": "The Left Front had won five elections in a row, and it pointed to why: land for the sharecroppers and councils in the villages. The march was no request, in its eyes, but an attempt to storm the government. Buddhadeb Bhattacharjee, in charge of the police in 1993 and later chief minister, stood by the police to the end. A judicial inquiry had not been needed: “I still stick to my views.”",
+    "s": [
+     "l-dc-buddha14",
+     "w-kolk93"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Organiser",
+      "w": "2020"
+     }
+    ],
+    "t": "Hardly, says the Right. For it the Left Front ruled by fear for three decades. “Political violence is the history of Bengal politics”, Organiser quotes a teacher from Asansol, and it lays this heritage at the door of the Congress and the Left together. The demand of the marchers was a modest one, from today’s point of view: soon afterwards the Election Commission began to give out cards with photographs all over India. Nobody would call it a storm on the state now.",
+    "s": [
+     "r-org-bengal20",
+     "w-voterid"
+    ]
+   }
+  },
+  {
+   "q": "Who has made use of the dead?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M)",
+      "w": "2014"
+     }
+    ],
+    "t": "Mamata Banerjee, said the CPI(M). It called the judge’s report of 2014 “a political leaflet”. He had even written that the day was worse than the massacre of Jallianwala Bagh, where hundreds had died. For the Left that showed whom he wanted to please. The party would not accept such a paper. Behind the commission stood the woman who had led the march, and it reported to her as chief minister. A judge in his own cause, said the Left.",
+    "s": [
+     "k-bs-firing14"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Suvendu Adhikari, BJP",
+      "w": "2026"
+     }
+    ],
+    "t": "Mamata Banerjee, says the BJP as well. “The July 21 incident was used politically”, said Suvendu Adhikari, who had long been a minister under her himself. “Many people have built their political and personal fortunes on it.” For twelve years she had not laid the report before the assembly and had not paid the families what the judge had proposed. He promised them the money now.",
+    "s": [
+     "r-print-suvendu26",
+     "k-air-firing26",
+     "w-suvendu"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Buddhadeb Bhattacharjee",
+    "role": "CPI(M), in charge of the police in 1993, before the commission",
+    "when": "26 February 2014",
+    "text": "In principle I did not feel the need for a judicial inquiry and I still stick to my views.",
+    "s": [
+     "l-dc-buddha14"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Suvendu Adhikari",
+    "role": "BJP, chief minister of West Bengal",
+    "when": "20 July 2026",
+    "text": "The July 21 incident was used politically.",
+    "s": [
+     "r-print-suvendu26"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left mourns workers whom the police have shot everywhere in India. Why not these?",
+    "a": "This question has followed it for thirty years. A government that called itself the government of the poor let its police shoot into a crowd, and its leader praised them. Most of the dead came from simple families. The Left points to the bombs that some marchers are said to have carried. The commission found nothing that would have justified 75 bullets. The man who was responsible for the police at the time still held the shots to be right in 2014.",
+    "s": [
+     "w-kolk93",
+     "k-bs-firing14",
+     "l-bs-biman13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP blames others for silence. What did it say in 1993?",
+    "a": "We have looked for a word of its leaders from those days and found none. The party was small in West Bengal then. Five years later it governed India together with Mamata Banerjee, and she could have raised the matter in Delhi at any time. That the report became public in 2026 is due to a BJP government. It came one day before her rally. That it was used politically can be said of this date as well.",
+    "s": [
+     "r-print-suvendu26",
+     "k-air-firing26",
+     "w-mamata"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "S. B. Chavan, Congress, home minister in Delhi, on 3 August 1993",
+   "t": "He had “advised” Jyoti Basu “to direct judicial inquiry into the incidents”.",
+   "s": [
+    "p-ls-1993-08-03"
+   ]
+  },
+  {
+   "who": "The commission of 2011 to 2014",
+   "t": "The officers in the control room were “vicariously responsible”. It proposed 25 lakh rupees for each family of the dead.",
+   "s": [
+    "k-bs-firing14"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who gave the order to fire?",
+   "t": "Nobody has admitted it. The commission blamed the leadership of the police and the state together.",
+   "s": [
+    "k-bs-firing14",
+    "w-kolk93"
+   ]
+  },
+  {
+   "q": "Did the marchers carry bombs?",
+   "t": "Leaders of the Left said so. The commission did not find it proved.",
+   "s": [
+    "l-bs-biman13",
+    "k-bs-firing14"
+   ]
+  }
+ ],
+ "people": [
+  "mamata-banerjee",
+  "jyoti-basu",
+  "somnath-chatterjee"
+ ]
+}

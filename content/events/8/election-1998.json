@@ -1,0 +1,431 @@
+{
+ "id": "election-1998",
+ "chapter": 8,
+ "n": 15,
+ "when": "April 1997 to 28 March 1998",
+ "start": "1998-03-19",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "tamil-nadu"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  {
+   "n": "Coimbatore",
+   "lon": 76.96,
+   "lat": 11.02
+  }
+ ],
+ "title": "The door opens",
+ "oneLine": "The Congress brings down one Prime Minister and then the next. India votes again after less than two years. This time the BJP finds partners in time, and Atal Bihari Vajpayee returns.",
+ "story": [
+  {
+   "h": "One falls, another comes",
+   "d": "April 1997",
+   "p": [
+    {
+     "t": "{sitaram-kesri|Sitaram Kesri}, 77 years old, heads the Congress. In the spring of 1997 he suddenly takes away its support from {h-d-deve-gowda|H. D. Deve Gowda}. On 11 April the Prime Minister asks the house for its confidence and loses. But nobody wants an election. The thirteen parties of the United Front agree on {i-k-gujral|Inder Kumar Gujral}, a quiet man who was born in what is Pakistan today. On 21 April he takes the oath.",
+     "s": [
+      "w-devegowda",
+      "w-gujral",
+      "p-ls-1997-04-11",
+      "k-bs-kesri17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A report on a murder",
+   "d": "November 1997",
+   "p": [
+    {
+     "t": "In November a report on {#8-rajiv-killed-1991|the murder of Rajiv Gandhi} leaks out. Judge Jain names no party as part of the plot. But he finds that the DMK, which governs Tamil Nadu, had encouraged the Tamil fighters from Sri Lanka. The DMK has ministers in Delhi. The Congress demands: they must go. Gujral refuses. There is “no question of punishing any party or individual”, he writes. On 28 November Kesri withdraws the support, and on 4 December the President dissolves the house.",
+     "s": [
+      "n-bs-1997-11-25",
+      "p-dissolve97",
+      "k-bs-kesri17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seven months of partners",
+   "d": "Winter 1997 to 1998",
+   "p": [
+    {
+     "t": "The BJP has learned from {#8-thirteen-days-1996|its thirteen days}. Before the vote it makes agreements in state after state: with J. Jayalalithaa in Tamil Nadu, with {mamata-banerjee|Mamata Banerjee} in West Bengal, with Naveen Patnaik in Odisha. For the Congress {sonia-gandhi|Sonia Gandhi} speaks to crowds for the first time. On 14 February bombs go off in Coimbatore, where {l-k-advani|L. K. Advani} is to speak. Fifty-eight people die. Later a court convicts the founder of a group of Islamists.",
+     "s": [
+      "w-ge98",
+      "w-coimb98",
+      "n-csm-1998-03-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A result with a hole",
+   "d": "March 1998",
+   "p": [
+    {
+     "t": "The BJP wins 182 seats, the Congress 141. With its partners the BJP comes close to half of the house. The Telugu Desam of Andhra had belonged to the United Front until then. Now it helps from outside, and one of its men becomes speaker. On 14 March the Congress puts Kesri aside and chooses Sonia Gandhi.",
+     "s": [
+      "w-ge98",
+      "n-csm-1998-03-16",
+      "k-bs-kesri17",
+      "k-bs-balayogi98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "19 March",
+   "d": "19 and 28 March 1998",
+   "p": [
+    {
+     "t": "On 19 March 1998 {atal-bihari-vajpayee|Atal Bihari Vajpayee} takes the oath for the second time. On the same day {e-m-s-namboodiripad|E. M. S. Namboodiripad} dies in Kerala, the old man of the Indian communists. A few hours before, he had still dictated two articles. On 28 March the new Prime Minister asks the house for its confidence, and this time he gets it.",
+     "s": [
+      "w-vajp2",
+      "w-ems",
+      "p-ls-1998-03-28"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-csm-1998-03-16"
+   ],
+   "h": "News In Brief",
+   "t": [
+    "was summoned to the president’s mansion to be invited to form a government"
+   ],
+   "note": {
+    "t": "The sentence is about Vajpayee. The same short report names Sonia Gandhi as the new head of the Congress.",
+    "s": [
+     "n-csm-1998-03-16"
+    ]
+   },
+   "front": 1
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "11 April 1997",
+    "t": "Deve Gowda loses the vote of confidence.",
+    "s": [
+     "p-ls-1997-04-11",
+     "w-devegowda"
+    ]
+   },
+   {
+    "d": "21 April 1997",
+    "t": "Inder Kumar Gujral becomes Prime Minister.",
+    "s": [
+     "w-gujral"
+    ]
+   },
+   {
+    "d": "28 November 1997",
+    "t": "The Congress withdraws its support again.",
+    "s": [
+     "p-dissolve97"
+    ]
+   },
+   {
+    "d": "16 to 28 February 1998",
+    "t": "India votes.",
+    "s": [
+     "w-ge98"
+    ]
+   },
+   {
+    "d": "14 March 1998",
+    "t": "Sonia Gandhi becomes head of the Congress.",
+    "s": [
+     "n-csm-1998-03-16",
+     "k-bs-kesri17"
+    ]
+   },
+   {
+    "d": "19 March 1998",
+    "t": "Atal Bihari Vajpayee is sworn in.",
+    "s": [
+     "w-vajp2"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Seats of the BJP",
+    "v": "182",
+    "note": "One in three",
+    "s": [
+     "w-ge98"
+    ]
+   },
+   {
+    "k": "Seats of the Congress",
+    "v": "141",
+    "note": "With slightly more votes than the BJP: 25.8 against 25.6 per cent",
+    "s": [
+     "w-ge98"
+    ]
+   },
+   {
+    "k": "Voters who took part",
+    "v": "62 per cent",
+    "note": "Four points more than in 1996",
+    "s": [
+     "w-ge98"
+    ]
+   },
+   {
+    "k": "Killed in the bombs of Coimbatore",
+    "v": "58",
+    "note": "More than 200 people were injured",
+    "s": [
+     "w-coimb98"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "A coalition for power and nothing else",
+  "right": "India wants to be governed at last"
+ },
+ "speakers": {
+  "left": "Somnath Chatterjee of the CPI(M) in the Lok Sabha, 27 March 1998.",
+  "right": "Atal Bihari Vajpayee in the Lok Sabha, 27 and 28 March 1998."
+ },
+ "agree": [
+  {
+   "t": "The Congress had brought down two governments without being able to form one itself.",
+   "s": [
+    "p-ls-1998-03-27",
+    "p-dissolve97"
+   ]
+  },
+  {
+   "t": "No party could govern India alone any longer.",
+   "s": [
+    "p-ls-1998-03-27",
+    "p-ls-1998-03-27b"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why did the United Front fall?",
+   "left": {
+    "by": [
+     {
+      "n": "The United Front, communiqué of the President",
+      "w": "1997"
+     }
+    ],
+    "t": "Because the Congress wanted it to, said the parties of the front, the Left among them. They stood by the DMK. No member of it was charged with the murder of Rajiv Gandhi, and a verdict of the court was due in a few weeks. To throw ministers out on mere suspicion would have been unjust. The front also ruled out helping a government of the Congress into office. It preferred to go before the voters.",
+    "s": [
+     "n-bs-1997-11-25",
+     "p-dissolve97"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     }
+    ],
+    "t": "Because it had been built on sand, said the BJP. Parties that had fought each other in the states sat together in Delhi and were held up by their old enemy. When the Congress had brought down the second Prime Minister, it could not put a government in his place. “Now who will trust Congress?”, asked Vajpayee. The quarrel had harmed the whole country: “political instability is not only damaging our economy”, he said.",
+    "s": [
+     "p-ls-1998-03-27",
+     "p-dissolve97"
+    ]
+   }
+  },
+  {
+   "q": "What held the new coalition together?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1998"
+     }
+    ],
+    "t": "The wish for office, said Somnath Chatterjee. He called it “a more opportunist, a more power hungry” alliance than any before. Its members had been won “by hook or crook or on the basis of give and take”. “This myth of pre-poll alliance has to be exploded”: some of its most important supporters had stood against the BJP in the election. The voters had elected them for something else, he said, and now they were being asked to foot the bill.",
+    "s": [
+     "p-ls-1998-03-27b",
+     "w-ge98"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     }
+    ],
+    "t": "A programme, said Vajpayee. The parties had written down together what they wanted to do. “We have called it National Agenda. We would like to have serious discussion on it.” Whoever joins hands before the vote is more honest than those who do so after it, he argued. His party was by far the largest of them, and it had “not imposed its opinion or programme on any political party”. They decided together.",
+    "s": [
+     "p-ls-1998-03-27",
+     "p-ls-1998-03-28"
+    ]
+   }
+  },
+  {
+   "q": "Was there a hidden plan behind the programme?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1998"
+     }
+    ],
+    "t": "Of course, said the Left. The temple of Ayodhya was not in the National Agenda, but “what has been said by many of our hon. friends?”, asked Chatterjee. Behind them he saw the RSS and its slogan of one nation, one people and one culture. Democracy and the secular state allow no bargain: “We shall never make any compromise” on them. To vote against this government was for him a “patriotic duty”.",
+    "s": [
+     "p-ls-1998-03-27b"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     }
+    ],
+    "t": "No, said Vajpayee. “Our agenda is open and clear.” “We are not concerned with any other agenda.” Before, people had scolded the BJP because it spoke of Ayodhya and of Kashmir’s special rights. Now they scolded it because it did not. “Head I win tail you lose is your policy”, he called to the other side. His party had not given up its convictions. But in this government only what all partners had signed would count.",
+    "s": [
+     "p-ls-1998-03-28"
+    ]
+   }
+  },
+  {
+   "q": "What did the change mean for India?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1998"
+     }
+    ],
+    "t": "A danger, said the Left. For the first time a party of the Hindu movement would have the police, the schools and the radio in its hands for longer than two weeks. The Constitution has made the secular state a foundation, reminded Chatterjee, “to which we all swear”. In the election the Left had held its ground: 32 seats for the CPI(M), nine for the CPI. But its friends of yesterday were scattered, and one of them had just helped Vajpayee.",
+    "s": [
+     "p-ls-1998-03-27b",
+     "w-ge98",
+     "k-bs-balayogi98"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     }
+    ],
+    "t": "The chance of steady work, said the BJP. “The country requires a stable and honest government, and we will fulfil this requirement”. India had seen three Prime Ministers in less than two years. To those who feared for the many religions and languages of the country Vajpayee said: “Diversity is not a sign of our weakness but is the symbol of our rich culture.” His government lasted for thirteen months, and then it lost by a single vote.",
+    "s": [
+     "p-ls-1998-03-27",
+     "w-ge98",
+     "w-vajp2"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "somnath-chatterjee",
+    "who": "Somnath Chatterjee",
+    "role": "CPI(M), Bolpur, in the Lok Sabha",
+    "when": "27 March 1998",
+    "text": "I rise to oppose this motion as I consider this to be my patriotic duty.",
+    "s": [
+     "p-ls-1998-03-27b"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "p": "atal-bihari-vajpayee",
+    "who": "Atal Bihari Vajpayee",
+    "role": "Prime Minister, BJP, in the Lok Sabha",
+    "when": "28 March 1998",
+    "text": "Our agenda is open and clear.",
+    "s": [
+     "p-ls-1998-03-28"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left kept the BJP out for two years with a front that the Congress could bring down at any time. Did it only prepare the BJP’s victory?",
+    "a": "Many saw it so afterwards. The front changed its Prime Minister in the middle of the term and fell over a quarrel in which nobody spoke of the voters’ daily life. The BJP could promise order. The Left answers that the other way would have been a government of the BJP in 1996 already. And the numbers of 1998 were close: with a quarter of the votes the BJP was still far from a majority of its own.",
+    "s": [
+     "w-ge98",
+     "w-uf96"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP had promised the temple, the end of Kashmir’s special rights and one family law. Did it betray its voters in 1998?",
+    "a": "It put these points aside, because its partners would not have signed them. Many of its followers were bitter about it. Vajpayee said openly in the house that only the common programme counted. The aims stayed alive in the party. In 2019 a government of the BJP with a majority of its own ended the special rights of Kashmir, and in 2024 the temple was opened. Its opponents say today: so there was a hidden plan after all.",
+    "s": [
+     "p-ls-1998-03-28",
+     "w-ge98",
+     "w-370end",
+     "w-rammandir"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Inder Kumar Gujral, Prime Minister, to Sitaram Kesri, November 1997",
+   "t": "There was “no question of punishing any party or individual”.",
+   "s": [
+    "n-bs-1997-11-25"
+   ]
+  },
+  {
+   "who": "Pranab Mukherjee, Congress, in his memoirs of 2017",
+   "t": "Kesri “tried to exploit the overarching anti-BJP sentiment while simultaneously undermining the United Front Government”.",
+   "s": [
+    "k-bs-kesri17"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Why did Kesri bring down two governments?",
+   "t": "Pranab Mukherjee, who sat beside him, believed that he wanted to become Prime Minister himself. For the second time Kesri named the ministers of the DMK as his reason. For the first time we found no clear reason from him.",
+   "s": [
+    "k-bs-kesri17",
+    "p-dissolve97"
+   ]
+  }
+ ],
+ "people": [
+  "atal-bihari-vajpayee",
+  "sitaram-kesri",
+  "i-k-gujral",
+  "h-d-deve-gowda",
+  "sonia-gandhi",
+  "somnath-chatterjee",
+  "l-k-advani",
+  "m-karunanidhi",
+  "mamata-banerjee",
+  "e-m-s-namboodiripad"
+ ]
+}

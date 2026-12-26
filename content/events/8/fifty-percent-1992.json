@@ -1,0 +1,405 @@
+{
+ "id": "fifty-percent-1992",
+ "chapter": 8,
+ "n": 6,
+ "when": "16 November 1992 to 8 September 1993",
+ "start": "1992-11-16",
+ "place": "Supreme Court, New Delhi",
+ "touches": [
+  "delhi"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "Fifty per cent, and not one more",
+ "oneLine": "Nine judges decide whether the backward castes get their share of the government’s jobs. They say yes, and draw two lines: half of the posts stay open, and the well-off families must stand aside.",
+ "story": [
+  {
+   "h": "The order that sleeps",
+   "d": "October 1990 to November 1992",
+   "p": [
+    {
+     "t": "In August 1990 {v-p-singh|V. P. Singh} had {#8-mandal-1990|promised the backward castes 27 per cent}. In October the Supreme Court halted the order. One of those who sued was the lawyer Indra Sawhney, and the case bears that name. Nine judges sit over it. Meanwhile two governments have fallen and a third has begun.",
+     "s": [
+      "k-polis-mandal21",
+      "w-indrasawhney"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Six to three",
+   "d": "16 November 1992",
+   "p": [
+    {
+     "t": "On 16 November 1992 the court speaks. Six judges are for the order, three against it. Caste may be taken as a sign that a group has been kept back. But all reservations together may not be more than fifty per cent. They hold for the first job, not for promotions. And whoever has already risen among the backward castes gets no share. The judges call these families the “creamy layer”.",
+     "s": [
+      "w-indrasawhney",
+      "k-polis-mandal21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is the cream?",
+   "d": "February to August 1993",
+   "p": [
+    {
+     "t": "A committee needs three weeks to say who counts as well-off. On 10 March 1993 its report is ready. Then nothing happens for months. On 27 August the Lok Sabha loses its patience. The minister {sitaram-kesri|Sitaram Kesri} says that the parties have not answered his letters. {nitish-kumar|Nitish Kumar} of the Janata Dal calls the statement “politically motivated” and leaves the hall.",
+     "s": [
+      "p-ls-1993-08-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Applied",
+   "d": "8 September 1993",
+   "p": [
+    {
+     "t": "On 8 September 1993 the government of {p-v-narasimha-rao|P. V. Narasimha Rao} puts the 27 per cent into force, thirteen years after Mandal’s report. A family with an income above one lakh rupees a year is left out. The limit is raised again and again. Since 2017 it has stood at eight lakh.",
+     "s": [
+      "k-polis-mandal21",
+      "w-indrasawhney",
+      "w-creamy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The line moves",
+   "d": "2019 to 2022",
+   "p": [
+    {
+     "t": "In 2019 Parliament adds ten per cent for poor families of all other castes. That makes more than half. In November 2022 the Supreme Court lets this stand with three votes to two. The fifty per cent of 1992 is no longer a wall. Several states have gone beyond it too, {#8-sixty-nine-1994|Tamil Nadu first of all}.",
+     "s": [
+      "w-103rd",
+      "l-pd-ews22"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "16 November 1992",
+    "t": "The Supreme Court upholds the 27 per cent.",
+    "s": [
+     "w-indrasawhney"
+    ]
+   },
+   {
+    "d": "10 March 1993",
+    "t": "A committee says who belongs to the well-off families.",
+    "s": [
+     "p-ls-1993-08-27"
+    ]
+   },
+   {
+    "d": "8 September 1993",
+    "t": "The 27 per cent are applied.",
+    "s": [
+     "k-polis-mandal21"
+    ]
+   },
+   {
+    "d": "January 2019",
+    "t": "Ten per cent more for the poor of the other castes.",
+    "s": [
+     "w-103rd"
+    ]
+   },
+   {
+    "d": "7 November 2022",
+    "t": "The Supreme Court confirms the ten per cent, three to two.",
+    "s": [
+     "l-pd-ews22",
+     "w-103rd"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Judges for and against",
+    "v": "6 to 3",
+    "note": "The largest bench in many years, with nine judges",
+    "s": [
+     "w-indrasawhney"
+    ]
+   },
+   {
+    "k": "Upper limit",
+    "v": "50 per cent",
+    "note": "For all reservations together",
+    "s": [
+     "w-indrasawhney"
+    ]
+   },
+   {
+    "k": "From Mandal’s report to the first use",
+    "v": "Almost 13 years",
+    "note": "December 1980 to September 1993",
+    "s": [
+     "w-mandalcomm",
+     "k-polis-mandal21"
+    ]
+   },
+   {
+    "k": "Income limit in 1993",
+    "v": "1 lakh rupees a year",
+    "note": "Today it is eight lakh",
+    "s": [
+     "w-indrasawhney"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "The poor among them first",
+  "right": "Caste written into law"
+ },
+ "speakers": {
+  "left": "Prakash Karat of the CPI(M), 1990, Basudeb Acharia of the CPI(M) in the Lok Sabha, 27 August 1993, and the party in 2006 and 2022.",
+  "right": "Dattatreya Bandaru and Madan Lal Khurana of the BJP in the Lok Sabha, 27 August 1993, and Arun Shourie in a book of 2006."
+ },
+ "agree": [
+  {
+   "t": "Nine months after the judgment the government still had not acted, and that was too long.",
+   "s": [
+    "p-ls-1993-08-27"
+   ]
+  },
+  {
+   "t": "The well-off families were the real point of dispute.",
+   "s": [
+    "p-ls-1993-08-27",
+    "l-cpim-obc06"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Was the court right to let the 27 per cent stand?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "1990"
+     },
+     {
+      "n": "CPI(M), Polit Bureau",
+      "w": "2006"
+     }
+    ],
+    "t": "Yes, says the Left. It had supported Mandal in 1990 and still did so in 2006, when the same share was to be opened at the colleges of the Centre. But it calls such places “a limited step”. Those who really want to free the lower castes must also give them land and change the villages. Here Prakash Karat had already written in 1990 that reservation alone solves none of the great problems.",
+    "s": [
+     "l-karat-mandal90",
+     "l-cpim-obc06"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Madan Lal Khurana, BJP",
+      "w": "1993"
+     },
+     {
+      "p": "arun-shourie",
+      "w": "2006"
+     }
+    ],
+    "t": "In Parliament the Right said yes. Madan Lal Khurana recalled that his party had promised it to the voters in 1989, and accused the Congress of dragging its feet. Outside Parliament others said no. For Arun Shourie the judges had given way. The numbers rested on the census of 1931, and one of the three dissenting judges had called the survey behind them “an eye-wash”. Caste, he argued, had only been given the name of class.",
+    "s": [
+     "p-ls-1993-08-27",
+     "r-shourie-fob06"
+    ]
+   }
+  },
+  {
+   "q": "Should the well-off be left out?",
+   "left": {
+    "by": [
+     {
+      "n": "CPI(M), Polit Bureau",
+      "w": "2006"
+     },
+     {
+      "n": "Basudeb Acharia, CPI(M)",
+      "w": "1993"
+     }
+    ],
+    "t": "Yes, that is what the Left had asked for from the beginning. In 2006 the CPI(M) repeated it: the places should go to the poorer families, not to those who already have good jobs and schools behind them. In 1993 Basudeb Acharia complained only of the manner: “We were not consulted before the acceptance of this Report.” For the Left the line is the core of the matter, because it brings class into a rule about caste.",
+    "s": [
+     "l-cpim-obc06",
+     "p-ls-1993-08-27"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Dattatreya Bandaru, BJP",
+      "w": "1993"
+     }
+    ],
+    "t": "The BJP hesitated. Dattatreya Bandaru warned that with this condition the 27 per cent “would not materialise”: too few would be left who could fill the posts. He asked for the limit to be dropped and for a fixed date. In this he stood close to the Janata Dal, whose speakers did not want to hear of a “creamy layer” at all. Nobody was against it as such, he added, but the government had pushed it into the foreground.",
+    "s": [
+     "p-ls-1993-08-27"
+    ]
+   }
+  },
+  {
+   "q": "Is fifty per cent the right limit?",
+   "left": {
+    "by": [
+     {
+      "n": "People’s Democracy, CPI(M)",
+      "w": "2022"
+     }
+    ],
+    "t": "The Left has not made a principle of it. When the ten per cent for the poor of other castes came, the CPI(M) was for it: it had asked for something like it in 1990, so that the castes would not be set against each other. What it attacked was the measure. A family with almost eight lakh rupees a year counts as poor there. “This means that people who are not poor could avail of the EWS quota.”",
+    "s": [
+     "l-pd-ews22"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "The BJP government",
+      "w": "2019"
+     },
+     {
+      "p": "arun-shourie",
+      "w": "2006"
+     }
+    ],
+    "t": "The Right moved the limit itself. In 2019 the government of Narendra Modi wrote the ten per cent into the Constitution. It argued that poverty is a burden in every caste. Shourie had feared something else in 2006: whenever a court drew a line, Parliament would change the Constitution until the line was gone. The founders, he wrote, had meant such places only for a time, and only with reluctance.",
+    "s": [
+     "w-103rd",
+     "r-shourie-fob06"
+    ]
+   }
+  },
+  {
+   "q": "What did the judgment do to India?",
+   "left": {
+    "by": [
+     {
+      "p": "prakash-karat",
+      "w": "1992"
+     }
+    ],
+    "t": "It came into a country that had already taken sides, one can read in the texts of the Left. In the same year 1992 Karat described how educated people of the upper castes had gone over to the BJP after Mandal, because their best way upwards seemed in danger. He saw in the BJP a party “grounded in the defence of the moribund Hindu social order”. A judgment could settle the rule, but not this quarrel. We have found no words of his on the judgment itself.",
+    "s": [
+     "l-karat-marxist92"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "arun-shourie",
+      "w": "2006"
+     }
+    ],
+    "t": "It made an exception into a rule, says Shourie. The founders had accepted such places for the Scheduled Castes only, and only for ten years. Later governments prolonged them again and again. When a court stood in the way, Parliament changed the Constitution. A reviewer drew a gloomy lesson from the book: there is no point in going to court, for the judges will “either ratify what’s going on or will simply be ignored”. Shourie was a minister of the BJP under Vajpayee. His party has never made this view its own.",
+    "s": [
+     "r-shourie-fob06"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Basudeb Acharia",
+    "role": "CPI(M), Bankura, in the Lok Sabha",
+    "when": "27 August 1993",
+    "text": "We were not consulted before the acceptance of this Report.",
+    "s": [
+     "p-ls-1993-08-27"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Madan Lal Khurana",
+    "role": "BJP, South Delhi, in the Lok Sabha",
+    "when": "27 August 1993",
+    "text": "The Congress Government is not interested in implementing the report.",
+    "s": [
+     "p-ls-1993-08-27"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left wanted a limit by income. Did that not weaken the backward castes?",
+    "a": "Many of their leaders said so. The speakers of the Janata Dal called the “creamy layer” a trick to keep posts empty, and members of other parties, a Congressman among them, said the same. The Left answered that without a limit a few rich families would take everything. Both had a point. The income limit was raised several times. Twenty years after the order, a newspaper counted less than twelve per cent of the backward castes in the government’s jobs.",
+    "s": [
+     "p-ls-1993-08-27",
+     "l-cpim-obc06",
+     "w-mandalcomm"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "In 1990 the BJP let V. P. Singh fall, in 1993 it pressed for his order. What did it want?",
+    "a": "It wanted not to lose the backward castes. Already in September 1990 it had been for the 27 per cent in principle and against the way they came. In 1993 Congress was in office, and the BJP could reproach it with delay. Two of its own great names of those years, Kalyan Singh and Uma Bharti, came from backward castes. But writers near the party, like Shourie, went on fighting the whole idea.",
+    "s": [
+     "p-ls-1993-08-27",
+     "p-ls-1990-09-05",
+     "r-shourie-fob06",
+     "w-kalyan"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Nitish Kumar, Janata Dal, 27 August 1993",
+   "t": "“The Government wants to avoid the implementation of the report some how or the other.”",
+   "s": [
+    "p-ls-1993-08-27"
+   ]
+  },
+  {
+   "who": "Srikanta Jena, Janata Dal, on the same day",
+   "t": "“We do not accept this ‘creamy layer’ business”.",
+   "s": [
+    "p-ls-1993-08-27"
+   ]
+  },
+  {
+   "who": "Three of the nine judges, November 1992",
+   "t": "They held the order to be against the Constitution.",
+   "s": [
+    "w-indrasawhney",
+    "r-shourie-fob06"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "How many people belong to the backward castes?",
+   "t": "The court did not say. Until today every number goes back to estimates and surveys, because the census has not counted all castes since 1931.",
+   "s": [
+    "w-mandalcomm"
+   ]
+  }
+ ],
+ "people": [
+  "v-p-singh",
+  "p-v-narasimha-rao",
+  "sitaram-kesri",
+  "nitish-kumar",
+  "prakash-karat",
+  "arun-shourie"
+ ]
+}

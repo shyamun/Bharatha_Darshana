@@ -1,0 +1,436 @@
+{
+ "id": "womens-bill-1996",
+ "chapter": 8,
+ "n": 14,
+ "when": "12 and 13 September 1996",
+ "start": "1996-09-12",
+ "place": "New Delhi",
+ "touches": [
+  "delhi",
+  "west-bengal",
+  "bihar"
+ ],
+ "pins": [
+  {
+   "n": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  }
+ ],
+ "title": "A third of the chairs",
+ "oneLine": "A bill promises women every third seat in Parliament. Nearly all parties say yes, and yet it is not passed. It takes twenty-seven years until it becomes law, and even then it does not apply at once.",
+ "story": [
+  {
+   "h": "A cup of coffee",
+   "d": "Summer of 1996",
+   "p": [
+    {
+     "t": "{#8-panchayats-1993|In the village councils} women have had a third of the seats for three years. In the Lok Sabha not even one member in ten is a woman. Women from all parties go to {h-d-deve-gowda|H. D. Deve Gowda} together. The new Prime Minister calls his law minister over for coffee and asks for a bill as soon as possible. Three days later there is a draft.",
+     "s": [
+      "k-print-wrb23",
+      "n-bs-1996-09-13",
+      "k-inf-geetam"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two days in September",
+   "d": "12 and 13 September 1996",
+   "p": [
+    {
+     "t": "On 12 September the bill lies before the house. {uma-bharti|Uma Bharti} of the BJP stands up and asks: where are the women of the backward classes? Many men are silent and count. Every third seat would be a seat without them, and nobody knows whose. A paper reports that some have left town before they can be made to vote. On the next day {nitish-kumar|Nitish Kumar} asks for a place for women of the backward classes as well. Then the bill goes to a committee.",
+     "s": [
+      "p-ls-1996-09-12",
+      "p-ls-1996-09-13",
+      "n-bs-1996-09-13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Geeta Mukherjee works fast",
+   "d": "October to December 1996",
+   "p": [
+    {
+     "t": "At the head of the committee sits {geeta-mukherjee|Geeta Mukherjee}, 72 years old, a communist from West Bengal. “We want an absolutely time-bound Joint Committee”, she has said, and she keeps to it. On 9 December she delivers the report. One third it shall be, for fifteen years. On women of the backward classes she advises the government to think again later.",
+     "s": [
+      "p-ls-1996-09-13",
+      "k-inf-geetam",
+      "k-print-wrb23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The word about short hair",
+   "d": "May 1997",
+   "p": [
+    {
+     "t": "In May 1997 the bill comes back, and the house drowns in noise. {sharad-yadav|Sharad Yadav} mocks the women with short hair from the cities, who could never speak for those in the villages. He would rather have half the seats for women, he says, if caste is counted too. The bill is put off. So it goes in 1998, in 1999 and in the years after that.",
+     "s": [
+      "p-ls-1997-05-16",
+      "k-bs-wrb23",
+      "k-out-quota23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Law, but not yet",
+   "d": "2010 to 2026",
+   "p": [
+    {
+     "t": "In 2010 the upper house agrees, but the Lok Sabha never votes. Only in September 2023 do both houses pass the quota, with hardly a vote against it. But it is to wait for a census and new borders of the seats. In December 2026 a further change of the Constitution clears the way. The communist parties speak against it, because more seats and new borders come with it. The quota is now expected to apply in the election of 2029.",
+     "s": [
+      "k-bt-wrb26",
+      "k-adda-delim26",
+      "k-print-wrb23",
+      "l-in-brittas26"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "12 September 1996",
+    "t": "The bill comes before the Lok Sabha.",
+    "s": [
+     "p-ls-1996-09-12",
+     "k-bs-wrb23"
+    ]
+   },
+   {
+    "d": "9 December 1996",
+    "t": "The committee under Geeta Mukherjee hands in its report.",
+    "s": [
+     "k-inf-geetam"
+    ]
+   },
+   {
+    "d": "16 May 1997",
+    "t": "The bill is put off amid noise.",
+    "s": [
+     "p-ls-1997-05-16"
+    ]
+   },
+   {
+    "d": "9 March 2010",
+    "t": "The upper house passes a bill of this kind.",
+    "s": [
+     "k-out-quota23",
+     "k-bt-wrb26"
+    ]
+   },
+   {
+    "d": "20 and 21 September 2023",
+    "t": "Both houses pass the quota.",
+    "s": [
+     "k-bt-wrb26"
+    ]
+   },
+   {
+    "d": "12 December 2026",
+    "t": "The President signs the change that is to bring the quota into force.",
+    "s": [
+     "k-adda-delim26"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Share of the seats for women in the bill",
+    "v": "One third",
+    "note": "Also among the seats for Dalits and Adivasis",
+    "s": [
+     "k-bt-wrb26"
+    ]
+   },
+   {
+    "k": "Women in the Lok Sabha of 1998",
+    "v": "Under 7 per cent",
+    "note": "As Geeta Mukherjee said then",
+    "s": [
+     "k-inf-geetam"
+    ]
+   },
+   {
+    "k": "Votes in the Lok Sabha in 2023",
+    "v": "454 to 2",
+    "note": "For the quota",
+    "s": [
+     "k-print-wrb23"
+    ]
+   },
+   {
+    "k": "Years from the first bill to the law",
+    "v": "27",
+    "note": "1996 to 2023",
+    "s": [
+     "k-bt-wrb26"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Everybody praised it, only the men were afraid",
+  "right": "A promise to the women, broken by others"
+ },
+ "speakers": {
+  "left": "Geeta Mukherjee of the CPI and Somnath Chatterjee of the CPI(M), 1996 to 1998, and Brinda Karat of the CPI(M), 2026.",
+  "right": "Sushma Swaraj, Uma Bharti and Atal Bihari Vajpayee of the BJP, 1996 to 1998, and Narendra Modi, 2026."
+ },
+ "agree": [
+  {
+   "t": "Women should have a third of the seats in Parliament.",
+   "s": [
+    "p-ls-1997-05-16",
+    "p-ls-1998-07-09",
+    "k-inf-geetam"
+   ]
+  },
+  {
+   "t": "The bill was put off again and again by tricks and noise.",
+   "s": [
+    "p-ls-1996-09-13",
+    "p-ls-1997-05-16"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Why does Parliament need a quota?",
+   "left": {
+    "by": [
+     {
+      "p": "geeta-mukherjee",
+      "w": "1998"
+     }
+    ],
+    "t": "Because without one nothing moves, said Geeta Mukherjee. Fifty years after independence fewer than seven of a hundred members were women. “Therefore, why this fear about women?” In the village councils one could see how it works: there the women often did better than the men. She did not believe the fine reasons against it. The men, she said in 1998, were “feeling insecure about their own seats”.",
+    "s": [
+     "k-inf-geetam"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1998"
+     }
+    ],
+    "t": "Because the women have a right to it, said the BJP. Vajpayee had become Prime Minister when he told the house where he stood. “As far as reservation for women is concerned, let me clarify that we will not agree to less than 33%.” A smaller share had been offered as a way out. He believed that all parties could still agree. In his years in office the bill was brought in several times. It never came to a vote.",
+    "s": [
+     "p-ls-1998-07-09",
+     "k-bs-wrb23"
+    ]
+   }
+  },
+  {
+   "q": "Should women of the backward classes have a share of their own?",
+   "left": {
+    "by": [
+     {
+      "p": "geeta-mukherjee",
+      "w": "1998"
+     }
+    ],
+    "t": "Not in this bill, said Geeta Mukherjee. For men of these classes there is no such quota in Parliament either. Where they are many, the parties would put up women from their midst anyway, for they want to win. She found it suspicious who discovered this question now, and when. Whoever loads a cart until it no longer moves does not want it to arrive. All the same her committee asked the government to return to the matter.",
+    "s": [
+     "k-inf-geetam"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "uma-bharti",
+      "w": "1996"
+     },
+     {
+      "p": "sushma-swaraj",
+      "w": "1997"
+     }
+    ],
+    "t": "On this the BJP had two voices. Uma Bharti, a woman from a backward caste herself, stood up on the first day. “My demand is that there should be reservation for backward-caste women also, as in the Panchayati Raj system.” Her party as a whole wanted to pass the bill as it was. “This Bill has crossed all the barriers”, said Sushma Swaraj in May 1997, “and now it should be brought in the House without any further delay.”",
+    "s": [
+     "k-out-quota23",
+     "p-ls-1996-09-12",
+     "p-ls-1997-05-12"
+    ]
+   }
+  },
+  {
+   "q": "Who was to blame that nothing came of it?",
+   "left": {
+    "by": [
+     {
+      "p": "somnath-chatterjee",
+      "w": "1997"
+     },
+     {
+      "p": "geeta-mukherjee",
+      "w": "1997"
+     }
+    ],
+    "t": "All those who made noise and did not vote, said the Left. “Let there be discussion”, called Somnath Chatterjee in May 1997. “Let the Bill be defeated on merits.” The loudest enemies sat in the same alliance as he did, in the Janata Dal and in the party of Mulayam Singh Yadav. In August 1997 Geeta Mukherjee left the hall in protest together with other women. The government that let the bill lie was supported by her own party.",
+    "s": [
+     "p-ls-1997-05-16",
+     "k-inf-geetam",
+     "k-print-wrb23"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "sushma-swaraj",
+      "w": "1996"
+     },
+     {
+      "p": "atal-bihari-vajpayee",
+      "w": "1997"
+     }
+    ],
+    "t": "The government of the United Front, said the BJP. “It appears that a fraud is being committed on the entire women community of India”, called Sushma Swaraj on 13 September 1996, when there was to be a committee instead of a vote. In May 1997 Vajpayee warned that a few members must not stop the whole house. Differences of opinion are natural, he said. But if noise decides, “the democracy would be in danger”.",
+    "s": [
+     "p-ls-1996-09-13",
+     "p-ls-1997-05-16"
+    ]
+   }
+  },
+  {
+   "q": "Is the promise kept today?",
+   "left": {
+    "by": [
+     {
+      "n": "Brinda Karat",
+      "w": "2026"
+     }
+    ],
+    "t": "Late and with a chain on its foot, says the Left. It voted for the quota in 2023, but it was against waiting for new borders of the seats. In April 2026 Brinda Karat wrote to the Prime Minister: “Bring the women’s reservation bill without linkages, without conditions”. One sentence deleted, and it could apply at once. When seats and quota came tied together in December 2026, John Brittas of her party called it a “patriarchy protection bill”.",
+    "s": [
+     "l-dc-karat26",
+     "k-bt-wrb26",
+     "l-in-brittas26"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Narendra Modi",
+      "w": "2026"
+     }
+    ],
+    "t": "Yes, says the BJP, and by us. What others had only talked about since 1996 was passed in 2023 under Narendra Modi, and in December 2026 the last hurdle fell. He called the vote “a powerful symbol” of the honour that India gives to its women. In the party’s view new borders of the seats had to come first. The house grows, so nobody has to give up a chair for it, and that was how a majority was found.",
+    "s": [
+     "r-print-modi26",
+     "k-adda-delim26",
+     "k-bt-wrb26"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "geeta-mukherjee",
+    "who": "Geeta Mukherjee",
+    "role": "CPI, Panskura, in the Lok Sabha",
+    "when": "13 September 1996",
+    "text": "We want an absolutely time-bound Joint Committee.",
+    "s": [
+     "p-ls-1996-09-13"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Sushma Swaraj",
+    "role": "BJP, South Delhi, in the Lok Sabha",
+    "when": "13 September 1996",
+    "text": "It appears that a fraud is being committed on the entire women community of India.",
+    "s": [
+     "p-ls-1996-09-13"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left demands a third of the seats for women. How many did it put up itself?",
+    "a": "Fewer than a third, and the party knows it. In 2005 the CPI(M) wrote down in a paper how things stood in its own house. Only one member in ten was a woman, and “very few” led a branch or a committee. The party should make “special efforts” to put up women, it said. The Left argues that this is just why a law is needed: it binds all parties at the same moment, and none has to go first. But a law is not needed to begin.",
+    "s": [
+     "l-cpm-women05"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP governed from 1998 to 2004. Why did it not pass the bill then?",
+    "a": "Because it had no majority of two thirds and did not want to force the matter. In July 1998 and in December 1999 members of three smaller parties shouted the bill down when it was to be introduced. The Congress and the Left supported it. The BJP asked for agreement among all parties and did not get it. In its own ranks there were doubters as well, Uma Bharti among them.",
+    "s": [
+     "k-bs-wrb23",
+     "p-ls-1998-07-09",
+     "k-out-quota23"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "E. Ahamed, Muslim League, on 12 September 1996",
+   "t": "“We are not against the reservation. It has to be provided but how to provide” it?",
+   "s": [
+    "p-ls-1996-09-12"
+   ]
+  },
+  {
+   "who": "Nitish Kumar, Samata Party, on 13 September 1996",
+   "t": "“The question is not of male versus female.” But “the OBC women should not be neglected”.",
+   "s": [
+    "p-ls-1996-09-13"
+   ]
+  },
+  {
+   "who": "Inder Kumar Gujral, Prime Minister, in August 1997",
+   "t": "“The women in India must come up not only socially but also politically”. But he saw no agreement in the house.",
+   "s": [
+    "p-ls-1997-08-13"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "What exactly did Sharad Yadav say, and when?",
+   "t": "Accounts of the sentence about women with short hair differ, and they date it to 1996, to May or to June 1997. That he said something of the kind nobody disputes.",
+   "s": [
+    "k-bs-wrb23",
+    "k-out-quota23",
+    "k-print-wrb23"
+   ]
+  },
+  {
+   "q": "Would the quota help above all women from rich families?",
+   "t": "That is what its opponents said. In the village councils both was seen: women who only lent their name, and women who took over the office.",
+   "s": [
+    "k-print-wrb23",
+    "k-inf-geetam",
+    "w-panchayat"
+   ]
+  }
+ ],
+ "people": [
+  "geeta-mukherjee",
+  "uma-bharti",
+  "nitish-kumar",
+  "h-d-deve-gowda",
+  "sharad-yadav",
+  "sushma-swaraj",
+  "atal-bihari-vajpayee",
+  "somnath-chatterjee",
+  "mulayam-singh-yadav",
+  "narendra-modi"
+ ]
+}

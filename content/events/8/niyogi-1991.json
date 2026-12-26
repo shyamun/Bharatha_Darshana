@@ -1,0 +1,376 @@
+{
+ "id": "niyogi-1991",
+ "chapter": 8,
+ "n": 2,
+ "state": "chhattisgarh",
+ "when": "28 September 1991 and 1 July 1992",
+ "start": "1991-09-28",
+ "place": "Bhilai",
+ "touches": [
+  "chhattisgarh",
+  "madhya-pradesh"
+ ],
+ "pins": [
+  {
+   "n": "Bhilai",
+   "lon": 81.38,
+   "lat": 21.21
+  },
+  {
+   "n": "Dalli Rajhara",
+   "lon": 81.08,
+   "lat": 20.58
+  }
+ ],
+ "title": "Shot in his sleep",
+ "oneLine": "A union in the iron mines builds a hospital with the pennies of its members. When it goes into the factories of Bhilai, its leader is murdered. Nine months later the police shoot at his people.",
+ "care": "This page speaks of a murder and of shots at a crowd. It says of the accused only what the courts have found.",
+ "story": [
+  {
+   "h": "A hospital of iron and mud",
+   "d": "1977 to 1990",
+   "p": [
+    {
+     "t": "Bhilai has a great steel works of the state, and the ore for it comes from the mines of Dalli Rajhara. There {shankar-guha-niyogi|Shankar Guha Niyogi} founds a union in 1977, for the workers without a fixed contract. He is a Bengali and has married a woman from an Adivasi family. The union wins better wages. Then the women turn against the liquor shops. In 1983 a hospital opens, paid for and built by the members themselves.",
+     "s": [
+      "l-cc-niyogi15",
+      "k-sabr-niyogi",
+      "w-guhaniyogi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Into the factories",
+   "d": "Autumn 1990 to 1991",
+   "p": [
+    {
+     "t": "Around the steel works stand private factories. Most people there work on contract, for a wage that is not enough to live on, and they can be sent away tomorrow. In September 1990 Niyogi’s movement begins to organise them. It asks for eight hours of work, a living wage and fixed jobs. More than 4,000 workers are dismissed. Niyogi himself sits in prison for two months.",
+     "s": [
+      "l-cc-gun18",
+      "k-sacw-shukla05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The night of 28 September",
+   "d": "28 September 1991",
+   "p": [
+    {
+     "t": "At night somebody shoots Niyogi through the window while he sleeps. He is 48 years old. On a tape he has said: “These people will kill me, but I know that by killing me none can finish our movement.”",
+     "s": [
+      "w-guhaniyogi",
+      "l-cc-niyogi15",
+      "k-sabr-niyogi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The railway line",
+   "d": "1 July 1992",
+   "p": [
+    {
+     "t": "The dismissed workers fight on. On 1 July 1992, after talks have failed, thousands of them sit down on the railway line in Bhilai. The state of Madhya Pradesh is governed by the BJP. Toward evening the police fire. Fifteen workers are killed and more than a hundred people are hurt. A police officer is fatally injured too.",
+     "s": [
+      "l-cc-gun18",
+      "p-ls-1992-07-15",
+      "p-ls-1992-07-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine accused and one guilty",
+   "d": "1997 to 2005",
+   "p": [
+    {
+     "t": "In 1997 a court convicts two factory owners, three of their men and the hired gunman. A year later the High Court acquits all of them. In January 2005 the Supreme Court finds the gunman, Paltan Mallah, guilty and gives him prison for life. The acquittal of the others stands: there was not enough evidence against them. Who sent the gunman no court has established.",
+     "s": [
+      "k-sabr-niyogi",
+      "k-case-mallah",
+      "k-sacw-shukla05"
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "1977",
+    "t": "Niyogi founds the union of the mine workers.",
+    "s": [
+     "l-cc-niyogi15"
+    ]
+   },
+   {
+    "d": "1983",
+    "t": "The workers’ own hospital opens in Dalli Rajhara.",
+    "s": [
+     "l-cc-niyogi15"
+    ]
+   },
+   {
+    "d": "28 September 1991",
+    "t": "Niyogi is murdered in Bhilai.",
+    "s": [
+     "w-guhaniyogi"
+    ]
+   },
+   {
+    "d": "1 July 1992",
+    "t": "The police fire at workers on the railway line.",
+    "s": [
+     "p-ls-1992-07-15",
+     "l-cc-gun18"
+    ]
+   },
+   {
+    "d": "January 2005",
+    "t": "The Supreme Court convicts the gunman. The acquittal of the factory owners stands.",
+    "s": [
+     "k-case-mallah"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Workers killed on 1 July 1992",
+    "v": "15",
+    "note": "Official count. The movement counts sixteen, one died later",
+    "s": [
+     "p-ls-1992-07-15",
+     "l-cc-gun18"
+    ]
+   },
+   {
+    "k": "Injured on that day",
+    "v": "115 and 65",
+    "note": "Demonstrators, and policemen and officials",
+    "s": [
+     "p-ls-1992-07-15"
+    ]
+   },
+   {
+    "k": "Workers dismissed in Bhilai",
+    "v": "More than 4,000",
+    "note": "4,200 by the count of the movement",
+    "s": [
+     "k-sacw-shukla05",
+     "l-cc-gun18"
+    ]
+   },
+   {
+    "k": "Beds in the workers’ hospital",
+    "v": "15, later 60",
+    "note": "In 1983 and in 1994",
+    "s": [
+     "l-cc-niyogi15"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "Bullets for a living wage",
+  "right": "An inquiry, not a judgment in advance"
+ },
+ "speakers": {
+  "left": "Punyabrata Gun, a doctor of the workers’ hospital, 2018, and Somnath Chatterjee and Saifuddin Choudhury of the CPI(M) in the Lok Sabha, 9 July 1992.",
+  "right": "Sumitra Mahajan and L. K. Advani of the BJP in the Lok Sabha, 9 July 1992."
+ },
+ "agree": [
+  {
+   "t": "Shots at workers must be investigated.",
+   "s": [
+    "p-ls-1992-07-09",
+    "k-amn-bhilai92"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "What was the movement of Bhilai about?",
+   "left": {
+    "by": [
+     {
+      "n": "Punyabrata Gun",
+      "w": "2018"
+     }
+    ],
+    "t": "About a life with dignity, says Punyabrata Gun, who came to the workers’ hospital as a young doctor. More than nine out of ten people in those factories had no fixed job. The movement wanted that first of all, then a wage to live on, then the return of the dismissed. Its motto was “struggle and create”: fight against what is bad, and at the same time build what is missing, a hospital, a school, a village without liquor.",
+    "s": [
+     "l-cc-gun18",
+     "k-sabr-niyogi"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sumitra Mahajan, BJP",
+      "w": "1992"
+     }
+    ],
+    "t": "About power in the factories as well, answered the BJP. We have found no word of the party on Niyogi’s murder from that autumn. In July 1992 Sumitra Mahajan told the house that his murder and the demonstration had nothing to do with each other. The state government had not been idle in the case: it had handed the investigation over to the CBI, the police of the Centre. Nobody could say that it was protecting somebody.",
+    "s": [
+     "p-ls-1992-07-09"
+    ]
+   }
+  },
+  {
+   "q": "Who was to blame for the dead of 1 July?",
+   "left": {
+    "by": [
+     {
+      "n": "Saifuddin Choudhury, CPI(M)",
+      "w": "1992"
+     },
+     {
+      "p": "somnath-chatterjee",
+      "w": "1992"
+     }
+    ],
+    "t": "A state that shoots at people who are sitting down, said the Left. “Let us have a discussion on Bhilai massacre”, demanded Saifuddin Choudhury. He spoke of 25 dead: “Don’t you think that will spoil our image?” Somnath Chatterjee called to the ministers: “Let us know what the Government is doing in the matter.” The talks had failed because one side did not even come to the table, says the movement. That was the side of the owners.",
+    "s": [
+     "p-ls-1992-07-09",
+     "l-cc-gun18"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Sumitra Mahajan, BJP",
+      "w": "1992"
+     },
+     {
+      "p": "l-k-advani",
+      "w": "1992"
+     }
+    ],
+    "t": "First look, then judge, said the BJP. The crowd had thrown stones for hours, a police officer was dead, and the police had fired as a last resort, reported Sumitra Mahajan. “We are not the lineage of Taimur Lung or Babur that we would kill people.” Advani called shots at workers something to be condemned. But whether too much force was used “can only be established by an independent inquiry”. Why, he asked, did the house only speak about this case?",
+    "s": [
+     "p-ls-1992-07-09"
+    ]
+   }
+  },
+  {
+   "q": "Was justice done?",
+   "left": {
+    "by": [
+     {
+      "n": "Punyabrata Gun",
+      "w": "2018"
+     }
+    ],
+    "t": "No, say Niyogi’s friends. The man who fired sits in prison, those who paid him do not. For them there is no doubt that the employers were behind it. Niyogi had written in his diary and said on a tape whom he feared. The judges knew both and did not find it enough. For the movement the judgment closed the file but not the case. What nobody could take from it was the work of its own hands: the hospital of the miners had grown to sixty beds.",
+    "s": [
+     "l-cc-gun18",
+     "k-sabr-niyogi",
+     "l-cc-niyogi15"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1992"
+     }
+    ],
+    "t": "We have found no word of the BJP on the judgment of 2005. What Advani said in 1992 about the shots at the railway line fits here as well: a grave accusation must be proved. The courts went by this. A first judge had believed that the owners of two factories were guilty. The judges above him held that suspicion, a diary and a voice on a tape do not replace evidence. In law these men are innocent.",
+    "s": [
+     "p-ls-1992-07-09",
+     "k-case-mallah",
+     "k-sabr-niyogi"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "who": "Saifuddin Choudhury",
+    "role": "CPI(M), Katwa, in the Lok Sabha",
+    "when": "9 July 1992",
+    "text": "Let us have a discussion on Bhilai massacre.",
+    "s": [
+     "p-ls-1992-07-09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Sumitra Mahajan",
+    "role": "BJP, Indore, in the Lok Sabha",
+    "when": "9 July 1992",
+    "text": "We are not the lineage of Taimur Lung or Babur that we would kill people.",
+    "s": [
+     "p-ls-1992-07-09"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "Was sitting on a railway line not bound to end in violence?",
+    "a": "It is against the law, and it stopped the trains. The workers had tried strikes, petitions and talks for almost two years before that. The movement says that people sat there quietly from the morning until the police came with gas in the afternoon. The government says that stones flew for hours. That an officer died is beyond dispute. Those who had called the people onto the tracks carry a part of the risk.",
+    "s": [
+     "l-cc-gun18",
+     "p-ls-1992-07-15",
+     "p-ls-1992-07-09"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "The BJP governed the state. What came of its judicial inquiry?",
+    "a": "It appointed a district judge. Human rights groups found this too little and asked for an inquiry from outside. Many leaders of the movement were arrested, some for a long time. In December 1992 the government of Madhya Pradesh was dismissed for another reason, after Ayodhya. We have found no trace that any officer was punished for the shots of Bhilai. For the families nothing was settled.",
+    "s": [
+     "k-amn-bhilai92",
+     "l-cc-gun18",
+     "w-patwa"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Ram Vilas Paswan, Janata Dal, in the debate",
+   "t": "“Instead of Rs. 20-25, Rs. 10 are being paid as wages.” His party condemned the “ghastly killing incident”.",
+   "s": [
+    "p-ls-1992-07-09"
+   ]
+  },
+  {
+   "who": "Amnesty International, July 1992",
+   "t": "It asked for a full and independent inquiry and for the release of 89 people who had been arrested.",
+   "s": [
+    "k-amn-bhilai92"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Who ordered the murder of Niyogi?",
+   "t": "A trial court convicted two factory owners. The High Court and the Supreme Court acquitted them. The question is open.",
+   "s": [
+    "k-case-mallah",
+    "k-sabr-niyogi"
+   ]
+  },
+  {
+   "q": "How many people died on 1 July 1992?",
+   "t": "The government counted fifteen workers and one police officer. Members of Parliament spoke of twenty, 25 and more.",
+   "s": [
+    "p-ls-1992-07-15",
+    "p-ls-1992-07-09"
+   ]
+  }
+ ],
+ "people": [
+  "shankar-guha-niyogi",
+  "somnath-chatterjee",
+  "l-k-advani"
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "id": "bombay-1993",
+ "chapter": 8,
+ "n": 3,
+ "state": "maharashtra",
+ "when": "6 December 1992 to 12 March 1993",
+ "start": "1993-03-12",
+ "place": "Bombay",
+ "touches": [
+  "maharashtra"
+ ],
+ "pins": [
+  {
+   "n": "Bombay",
+   "lon": 72.83,
+   "lat": 18.94
+  }
+ ],
+ "title": "Three blows against a city",
+ "oneLine": "First the riots of December, then those of January, then twelve bombs on one afternoon. More than 1,100 people die in Bombay in a hundred days. For the bombs many are punished, for the riots hardly anyone.",
+ "care": "This page tells of the murder of Muslims and of Hindus. It names no victim. The guilt lies with those who killed, who called for it or who let it happen, not with a faith.",
+ "story": [
+  {
+   "h": "After the mosque",
+   "d": "6 to 12 December 1992",
+   "p": [
+    {
+     "t": "On the evening on which {#8-ayodhya-1992|the mosque of Ayodhya falls}, followers of the Shiv Sena ride through Bombay and celebrate. Angry Muslims go out onto the streets, stones fly, shops burn. The police shoot, and most of those whom they hit are Muslims. After a week it is quiet.",
+     "s": [
+      "w-bomriots",
+      "l-pd-srikr07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "January",
+   "d": "6 to 20 January 1993",
+   "p": [
+    {
+     "t": "In the first days of January porters are murdered in the old town, Hindus. In a house in Jogeshwari six Hindus are burned to death. Now the city goes up in flames. Gangs with lists go from door to door and look for Muslims. The paper of {bal-thackeray|Bal Thackeray} and others stir people up. A judge will later write that he led his followers like a veteran general. In the two waves together about 900 people die, 575 of them Muslims and 275 Hindus.",
+     "s": [
+      "w-bomriots",
+      "k-wsws-srikr98",
+      "l-pd-srikr07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Friday, 12 March",
+   "d": "12 March 1993",
+   "p": [
+    {
+     "t": "On 12 March, between half past one and twenty to four, twelve bombs explode: at the stock exchange, at the tower of Air India, in markets, hotels and a cinema. 257 people die. The smuggler Dawood Ibrahim and his man Tiger Memon had it done, as revenge for the riots, say the investigators. The explosives came by boat across the sea. India accuses Pakistan of having helped.",
+     "s": [
+      "w-bomblasts93",
+      "n-csm-1993-03-25",
+      "p-ls-1993-05-14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A small lie",
+   "d": "The same evening",
+   "p": [
+    {
+     "t": "On television the chief minister of the state, Sharad Pawar, names one place too many, in a Muslim quarter. There was no bomb there. Years later he admits it. He had not wanted the Hindus to think that only they had been hit, and the killing to begin anew. On the next day but one, people go to work.",
+     "s": [
+      "w-bomblasts93"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two ways to a judgment",
+   "d": "1993 to 2015",
+   "p": [
+    {
+     "t": "The trial of the bombs lasts thirteen years. A hundred people are convicted, and in 2015 one of them is hanged, Yakub Memon, the brother of Tiger. On the riots Justice B. N. Srikrishna writes a report after five years of work. The Shiv Sena, he finds, bears the main guilt for January, and policemen helped it. The government of the Shiv Sena and the BJP rejects the report in 1998. In all the cases of the riots three people are convicted.",
+     "s": [
+      "w-bomblasts93",
+      "w-bomriots",
+      "w-srikrishna",
+      "l-pd-srikr07"
+     ]
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-csm-1993-03-25"
+   ],
+   "h": "EVENTS",
+   "t": [
+    "six fugitive members of a Bombay Muslim family had flown to the Pakistani port city of Karachi"
+   ],
+   "note": {
+    "t": "The report is about the Memon family. The foreign minister had asked Pakistan to hand them over.",
+    "s": [
+     "n-csm-1993-03-25"
+    ]
+   }
+  }
+ ],
+ "facts": {
+  "steps": [
+   {
+    "d": "6 to 12 December 1992",
+    "t": "First wave of the riots.",
+    "s": [
+     "w-bomriots"
+    ]
+   },
+   {
+    "d": "6 to 20 January 1993",
+    "t": "Second wave, directed mainly against Muslims.",
+    "s": [
+     "w-bomriots"
+    ]
+   },
+   {
+    "d": "12 March 1993",
+    "t": "Twelve bombs in one afternoon.",
+    "s": [
+     "w-bomblasts93"
+    ]
+   },
+   {
+    "d": "16 February 1998",
+    "t": "Justice Srikrishna hands in his report.",
+    "s": [
+     "l-pd-srikr07"
+    ]
+   },
+   {
+    "d": "6 August 1998",
+    "t": "The government of the state rejects it.",
+    "s": [
+     "l-pd-srikr07",
+     "k-wsws-srikr98"
+    ]
+   },
+   {
+    "d": "30 July 2015",
+    "t": "Yakub Memon is hanged for the bombs.",
+    "s": [
+     "w-bomblasts93"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "k": "Killed in the riots",
+    "v": "About 900",
+    "note": "575 Muslims, 275 Hindus, 50 others or unknown",
+    "s": [
+     "w-bomriots",
+     "l-pd-srikr07"
+    ]
+   },
+   {
+    "k": "Killed by the bombs",
+    "v": "257",
+    "note": "More than 700 were badly injured",
+    "s": [
+     "w-bomblasts93",
+     "l-pd-srikr07"
+    ]
+   },
+   {
+    "k": "Convicted for the bombs",
+    "v": "100",
+    "note": "In 2006",
+    "s": [
+     "w-bomblasts93"
+    ]
+   },
+   {
+    "k": "Convicted for the riots",
+    "v": "3",
+    "note": "In 2008, to one year in prison",
+    "s": [
+     "w-bomriots"
+    ]
+   }
+  ]
+ },
+ "headline": {
+  "left": "For the bombs the rope, for the riots a promotion",
+  "right": "Terror ordered from abroad"
+ },
+ "speakers": {
+  "left": "Indrajit Gupta of the CPI in the Lok Sabha, 23 February 1993, and P. R. Krishnan in People’s Democracy, the weekly of the CPI(M), October 2007.",
+  "right": "L. K. Advani and Ram Naik of the BJP in the Lok Sabha, February and May 1993, and M. Venkaiah Naidu of the BJP, August 1998."
+ },
+ "agree": [
+  {
+   "t": "What happened in Bombay was a disgrace.",
+   "s": [
+    "p-ls-1993-02-23"
+   ]
+  },
+  {
+   "t": "Politicians and smugglers had been too close to each other.",
+   "s": [
+    "p-ls-1993-05-14"
+   ]
+  }
+ ],
+ "tellings": [
+  {
+   "q": "Who was guilty of the riots?",
+   "left": {
+    "by": [
+     {
+      "p": "indrajit-gupta",
+      "w": "1993"
+     }
+    ],
+    "t": "The Shiv Sena, and with it the BJP, said Indrajit Gupta. What had happened was “too horrifying to narrate”. He reminded the house of Thackeray’s “open calls to kick the Muslims out”. “The BJP and the Shiv Sena are very much Political bed-fellows”, and even now they were agreeing on the next election. He was right about that: in 1995 the two won Maharashtra together. The Congress, which governed at the time of the riots, had let the city down.",
+    "s": [
+     "p-ls-1993-02-23",
+     "w-srikrishna"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "p": "l-k-advani",
+      "w": "1993"
+     }
+    ],
+    "t": "Those who struck, said Advani, and nobody else. “Bombay is a shame”, he told the house. Whoever was guilty must be punished, whether he came from the Congress or from the Shiv Sena. But he drew a line between the two places: “Ayodhya has got nothing to do with what happened in Bombay.” The state had a government of the Congress, he reminded his listeners. It had failed to keep order, not the BJP in Delhi.",
+    "s": [
+     "p-ls-1993-02-23"
+    ]
+   }
+  },
+  {
+   "q": "What did the bombs of 12 March show?",
+   "left": {
+    "by": [
+     {
+      "n": "Ramchandra Ghangare, CPI(M)",
+      "w": "1993"
+     }
+    ],
+    "t": "How rotten the coast was, said Ramchandra Ghangare, a communist from Wardha. Tonnes of explosives do not come ashore unseen. There was a “nexus” of officials, customs men and police with the smugglers, and it “must be broken”. The weekly of his party later insisted on the order of events. Without December and January there would have been no March. That excuses nothing, but whoever wants to prevent it must know it.",
+    "s": [
+     "p-ls-1993-05-14",
+     "l-pd-srikr07"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "Ram Naik, BJP",
+      "w": "1993"
+     }
+    ],
+    "t": "That India was under attack, said Ram Naik, the member for Bombay North. “There seems to be a big conspiracy behind it.” Dawood Ibrahim had been pulling his strings from Dubai for years, and the government had looked on. It should go after the “master operators behind the blasts” and not after drivers and porters. He asked why the Memons had been able to leave the country, and which politicians had protected such people.",
+    "s": [
+     "p-ls-1993-05-14"
+    ]
+   }
+  },
+  {
+   "q": "Was there equal justice for both?",
+   "left": {
+    "by": [
+     {
+      "n": "P. R. Krishnan, CPI(M)",
+      "w": "2007"
+     }
+    ],
+    "t": "No, says the Left. For the bombs there was a special court, a hundred sentences and the gallows. For the riots, in which more than three times as many died, there was a report that the government “simply kept in cold storage”. The judge had named policemen and politicians. “Nine long years after the submission of the report no action has been taken”, wrote People’s Democracy in 2007. Its party went onto the streets for it.",
+    "s": [
+     "l-pd-srikr07",
+     "w-bomblasts93"
+    ]
+   },
+   "right": {
+    "by": [
+     {
+      "n": "M. Venkaiah Naidu, BJP",
+      "w": "1998"
+     }
+    ],
+    "t": "The report was not fair, said the parties that then governed the state. Chief minister Manohar Joshi called it “anti-Hindu” and “pro-Muslim”. The BJP in Delhi chose softer words. M. Venkaiah Naidu defended the right of a government not to accept such a report, and he pointed out that many others had been put aside before. The judge, his party complained, had only touched on the bombs, although they too belonged to his task.",
+    "s": [
+     "k-bs-srikr98",
+     "k-wsws-srikr98"
+    ]
+   }
+  }
+ ],
+ "voices": {
+  "left": [
+   {
+    "p": "indrajit-gupta",
+    "who": "Indrajit Gupta",
+    "role": "CPI, Midnapore, in the Lok Sabha",
+    "when": "23 February 1993",
+    "text": "The BJP and the Shiv Sena are very much Political bed-fellows.",
+    "s": [
+     "p-ls-1993-02-23"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "who": "Ram Naik",
+    "role": "BJP, Bombay North, in the Lok Sabha",
+    "when": "14 May 1993",
+    "text": "There seems to be a big conspiracy behind it.",
+    "s": [
+     "p-ls-1993-05-14"
+    ]
+   }
+  ]
+ },
+ "hard": {
+  "left": [
+   {
+    "q": "The Left speaks loudly of the Shiv Sena. Does it say as clearly that Hindus were murdered too?",
+    "a": "Its texts mention the 275 dead Hindus in one line and give the rest of the space to the police and the Shiv Sena. The report itself is more exact. It says that Muslims rioted in December and that it was no mere outburst without leaders. It names the murder of the porters and of the family in Jogeshwari, and it says that these acts drove the second wave. Whoever quotes the judge should quote these pages as well.",
+    "s": [
+     "w-bomriots",
+     "k-wsws-srikr98",
+     "l-pd-srikr07"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "q": "If all the guilty should be punished, as Advani said, why did his party’s government reject the report?",
+    "a": "The answer of 1998 was that the report was one-sided. In truth the BJP governed the state together with the party on which the judge laid the main guilt. In January 1996 this government had even sent the commission home. In May, under pressure, it had to call it back, and it told the judge to look into the bombs as well. For the dead of the riots nobody of rank ever stood in court until a verdict.",
+    "s": [
+     "l-pd-srikr07",
+     "w-srikrishna",
+     "w-bomriots"
+    ]
+   }
+  ]
+ },
+ "outside": [
+  {
+   "who": "Justice B. N. Srikrishna on the Congress government of 1992 and 1993",
+   "t": "It showed “effete political leadership”.",
+   "s": [
+    "k-wsws-srikr98"
+   ]
+  },
+  {
+   "who": "Nitish Kumar, in February 1993, on people from Bihar and Uttar Pradesh",
+   "t": "“2-4 lakh people of Bihar and Uttar Pradesh have been turned out from Bombay.”",
+   "s": [
+    "p-ls-1993-02-23"
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "q": "Were the bombs revenge for the riots?",
+   "t": "The court saw it so, and so did the commission. Others stress that smugglers from abroad had their own aims. Pakistan denies having had a part.",
+   "s": [
+    "w-bomblasts93",
+    "l-pd-srikr07"
+   ]
+  },
+  {
+   "q": "Why did Sharad Pawar name a thirteenth bomb?",
+   "t": "To prevent a new outbreak, he said later. Some praise him for it, others say that a government must not lie.",
+   "s": [
+    "w-bomblasts93"
+   ]
+  }
+ ],
+ "people": [
+  "bal-thackeray",
+  "l-k-advani",
+  "indrajit-gupta",
+  "nitish-kumar"
+ ]
+}
