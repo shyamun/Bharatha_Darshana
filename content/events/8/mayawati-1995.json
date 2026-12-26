@@ -16,8 +16,8 @@
    "lat": 26.85
   }
  ],
- "title": "The bolted door",
- "oneLine": "Two parties of the poor have together beaten the BJP. Then they fall out, and a mob besieges a guest house in which a woman has locked herself in. On the next evening she governs the largest state of India.",
+ "title": "Night in the guest house",
+ "oneLine": "Two parties of the poor have together beaten the BJP. Then they fall out, and a mob storms the guest house in which the leader of one of them sits. On the next evening she governs the largest state of India.",
  "care": "This page tells of an attack on elected members. It repeats no insults.",
  "story": [
   {
@@ -52,7 +52,7 @@
    "d": "2 June 1995",
    "p": [
     {
-     "t": "On 2 June Mayawati sits with her members in a guest house of the state in Lucknow. A crowd appears, followers of Mulayam’s party. Members are beaten and dragged away. The power and the telephone are cut. Mayawati bolts the door of her room and stays inside until late in the night. The police of the state obey the attackers, says Vajpayee in Delhi. In the Lok Sabha on the next day members of nearly all parties are appalled.",
+     "t": "On 2 June Mayawati sits with her members in a guest house of the state in Lucknow. A crowd appears, followers of Mulayam’s party. The members close the door of the hall. The attackers break it open, beat them and drag some of them away. The power and the telephone are cut. Men also reach the room in which Mayawati is staying. Among those who protect her is a member of the BJP who lives close by. The siege lasts for many hours. The police of the state obey the attackers, says Vajpayee in Delhi. In the Lok Sabha on the next day members of nearly all parties are appalled.",
      "s": [
       "k-lok-june2",
       "p-ls-1995-06-03",
@@ -244,15 +244,15 @@
    "right": {
     "by": [
      {
-      "n": "Rajnath Sonkar Shastri",
+      "p": "atal-bihari-vajpayee",
       "w": "1995"
      },
      {
-      "p": "atal-bihari-vajpayee",
+      "p": "l-k-advani",
       "w": "1995"
      }
     ],
-    "t": "Yes, said the BJP, and it was proud of it. Vajpayee called her “elected the leader” of her party, whose right had been trampled on. “Kumari Mayawati will be the first Scheduled Caste Chief Minister”, rejoiced the member for Saidpur, Rajnath Sonkar Shastri, a Dalit himself. For a party that people liked to call one of priests and traders it was a door to voters who had never voted for it.",
+    "t": "Yes, said the BJP. Vajpayee pointed out that she had been elected leader of her party in the assembly, and that she had laid her claim before the governor. Advani gave the reason in one sentence. Otherwise “a Government of goondas, criminals murderers would continue”, a government of toughs and murderers. That for the first time a woman from the Dalits would lead a state, another member called out in the hall. It was no speaker of the BJP.",
     "s": [
      "p-ls-1995-06-03",
      "p-ls-1995-06-03b"
@@ -349,6 +349,13 @@
    "t": "He called Mayawati’s rise a “miracle of democracy”.",
    "s": [
     "w-mayawati"
+   ]
+  },
+  {
+   "who": "Rajnath Sonkar Shastri, member for Saidpur, a Dalit himself",
+   "t": "“Kumari Mayawati will be the first Scheduled Caste Chief Minister.”",
+   "s": [
+    "p-ls-1995-06-03b"
    ]
   },
   {
