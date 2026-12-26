@@ -22,6 +22,13 @@
 - No page names a person who was hurt in a riot or in a camp.
 - The browser test knows all twelve papers that are quoted now.
 
+**After a look at the live pages**
+- Short quotes close with a quotation mark, and a remark such as “He spoke in Hindi” stands outside it.
+- The small source number stays on the line of the last word, also after a question mark.
+- The people of Chapters 4 and 5 stand on the pages of their states.
+- A person with one name has one letter in place of a picture, not the same letter twice.
+- One sentence in the story of Rajan, one quote in the story of the RSS, and quotation marks in the story of Turkman Gate.
+
 ## 0.8: Chapter 4 (25 and 26 December 2026)
 
 **Chapter 4, From Shastri to Indira, 1964–1975**
