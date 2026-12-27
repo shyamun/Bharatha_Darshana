@@ -104,7 +104,7 @@ const lookOver = ([known, name]) => {
   for (const bad of ['undefined', 'NaN', '[object', 'null,']) if (text.includes(bad)) faults.push(`shows "${bad}"`);
   const code = main.innerText.match(/.{0,20}\{#?[a-z0-9-]+\|.{0,20}/);
   if (code) faults.push(`shows the code of a link: ${code[0]}`);
-  const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|draft|jump|about|error)\.[a-z]+(\.[a-z]+)*\b/g);
+  const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|fold|draft|jump|about|error)\.[a-z]+(\.[a-z]+)*\b/g);
   if (raw && raw.some((w) => !/\.(com|in|org)$/.test(w))) faults.push(`shows a word key: ${raw[0]}`);
   for (const img of main.querySelectorAll('img')) { img.loading = 'eager'; if (!img.getAttribute('src')) faults.push('has a picture without a file'); }
   for (const a of document.querySelectorAll('a[href^="#"]:not([data-cite]):not(.skip)')) {
@@ -276,14 +276,44 @@ const PARTS = {
     }));
   },
 
-  // The states: every state is listed once, opens from the list, and shows facts for every ready chapter.
+  // The states: every state is listed once, from A to Z with West Bengal at the end, with its stories in the order of the
+  // years. It opens from the list and shows facts for every ready chapter. A long list is folded until its button is pressed.
   async states() {
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind);
       await page.go('states');
-      const listed = await page.evaluate(() => [...document.querySelectorAll('.state-list a')].map((a) => a.getAttribute('href').slice(1)));
-      check(listed.length === states.length && new Set(listed).size === states.length, `${kind}: all ${states.length} states are listed once (${listed.length})`);
-      await page.locator('.state-list a[href="#state-kerala"]').click(); await ready(page, 'state-kerala');
+      const rows = await page.evaluate(() => [...document.querySelectorAll('.state-row')].map((r) => ({
+        id: r.querySelector('.state-head a').getAttribute('href').slice(1), name: r.querySelector('.state-head a').textContent, letter: r.closest('.letter').querySelector('h2').textContent,
+        told: [...r.querySelectorAll('.story-list a')].map((a) => a.getAttribute('href').slice(1)), from: [...r.querySelectorAll('.story-list .when')].map((w) => w.textContent.slice(0, 4)),
+        tidy: new Set([...r.querySelectorAll('.story-list .when')].map((w) => Math.round(w.getBoundingClientRect().left))).size <= (document.documentElement.dataset.layout === 'laptop' ? 2 : 1),
+      })));
+      check(rows.length === states.length && new Set(rows.map((r) => r.id)).size === states.length, `${kind}: all ${states.length} states are listed once (${rows.length})`);
+      const names = rows.map((r) => r.name);
+      check(names.join() === [...names].sort((a, b) => a.localeCompare(b, 'en')).join() && names.at(-1) === 'West Bengal', `${kind}: the states stand from A to Z, West Bengal at the end (${names})`);
+      check(rows.every((r) => r.letter === r.name[0]), `${kind}: every state stands under its letter`);
+      check(JSON.stringify(rows.flatMap((r) => r.told).sort()) === JSON.stringify([...stories].sort()), `${kind}: every story of a state is in the list once`);
+      check(rows.every((r) => r.tidy && r.from.join() === [...r.from].sort().join()), `${kind}: the stories of a state stand under each other in the order of the years`);
+      const list = page.locator('#fold-west-bengal');
+      const button = page.locator('[data-fold="west-bengal"]');
+      check(await list.isVisible() === (kind === 'laptop') && await button.isVisible() === (kind === 'phone'), `${kind}: the stories are open on a laptop and folded on a phone`);
+      if (kind === 'phone') {
+        await button.click();
+        check(await list.isVisible() && await button.getAttribute('aria-expanded') === 'true', `${kind}: a tap opens the stories of a state`);
+      }
+      await list.locator('a').first().click(); await ready(page, rows.at(-1).told[0]);
+      await page.goBack(); await ready(page, 'states');
+      check(await list.isVisible(), `${kind}: Back finds the list open`);
+      const letter = page.locator('.az-jump button').last();
+      await letter.click(); await settle(page);
+      check(await page.locator('.state-head a[href="#state-west-bengal"]').isVisible(), `${kind}: a letter leads to its states`);
+      await page.to('state-delhi');
+      const long = page.locator('#fold-delhi-4 li');
+      const seen = () => long.evaluateAll((all) => all.filter((li) => li.offsetParent).length);
+      check(await seen() === 4, `${kind}: a long list on the page of a state is folded`);
+      await page.locator('[data-fold="delhi-4"]').click();
+      check(await seen() === await long.count(), `${kind}: its button shows the rest`);
+      await page.to('states');
+      await page.locator('.state-head a[href="#state-kerala"]').click(); await ready(page, 'state-kerala');
       const parts = await page.evaluate(() => [...document.querySelectorAll('[id^="years-"]')].map((e) => e.querySelectorAll('.steps li').length));
       check(parts.length === opened.length && parts.every((n) => n > 0), `${kind}: Kerala has facts for every chapter (${parts})`);
       const story = await page.locator('.state-story a[href^="#1-"]').first().getAttribute('href');

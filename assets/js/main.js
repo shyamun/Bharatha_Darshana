@@ -8,7 +8,7 @@ import { initPanels, closePanels } from './panels.js';
 import { initSources, newPage, setSources, unfold } from './cite.js';
 import { initListen, showListen, stopListening } from './listen.js';
 import { initOffline } from './offline.js';
-import { REPO } from './parts.js';
+import { REPO, initFolds } from './parts.js';
 import { home } from './views/home.js';
 import { chapter } from './views/chapter.js';
 import { event } from './views/event.js';
@@ -141,6 +141,7 @@ async function start() {
   initPanels();
   initSources();
   initListen();
+  initFolds();
   pageButtons();
   onChange((name) => { if (name === 'side') { writeAddress(); stopListening(); } });
   try { history.scrollRestoration = 'manual'; } catch (e) { /* fine without */ }

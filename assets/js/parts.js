@@ -1,8 +1,9 @@
 // Pieces of a page that several views share.
-import { esc, icon } from './util.js';
+import { $, $$, esc, icon } from './util.js';
 import { t } from './i18n.js';
 import { cite, source } from './cite.js';
 import { control } from './settings.js';
+import { keepPlace } from './place.js';
 
 export const REPO = 'https://github.com/shyamun/Bharatha_Darshana';
 
@@ -124,5 +125,26 @@ export function pageTools(name) {
 
 export const draftNote = () => `<p class="draft"><b>${t('draft.word')}</b> ${t('draft.text')}</p>`;
 
-export const jump = (items) => `<nav class="jump" aria-label="${t('jump.label')}"><div class="in">${
+export const jump = (items, cls = '') => `<nav class="jump ${cls}" aria-label="${t('jump.label')}"><div class="in">${
   items.map(([id, label]) => `<button type="button" data-goto="${id}">${label}</button>`).join('')}</div></nav>`;
+
+// ---- lists that fold ----
+// A button and a list with the id "fold-" and the same key. The stylesheet says what a closed list still shows. The lists
+// that a reader has opened are remembered, so that Back finds the page as it was left.
+const opened = new Set();
+export const foldClass = (key) => (opened.has(key) ? ' open' : '');
+export const foldButton = (key, more, less = more) => `<button type="button" class="fold" data-fold="${key}" aria-expanded="${opened.has(key)}" aria-controls="fold-${key}"><span class="if-shut">${more}</span><span class="if-open">${less}</span>${icon('down')}</button>`;
+
+export function initFolds() {
+  document.addEventListener('click', (e) => {
+    const button = e.target.closest('[data-fold]');
+    if (!button) return;
+    const key = button.dataset.fold;
+    const list = $(`#fold-${key}`);
+    const open = !opened.has(key);
+    const next = open && list.nextElementSibling === button ? $$('li', list).find((li) => !li.offsetParent) : null;
+    opened[open ? 'add' : 'delete'](key);
+    keepPlace(() => { list.classList.toggle('open', open); button.setAttribute('aria-expanded', String(open)); }, button);
+    if (next) $('a', next).focus({ preventScroll: true });     // the rest came in above the button: the Tab key goes on there
+  });
+}

@@ -1,5 +1,16 @@
 # Changes
 
+## 0.18: The states from A to Z (27 December 2026)
+
+- **One list from A to Z.** The page of the states had six regions. Now all 36 stand in one list by name, under their letters, with West Bengal at the end. A bar with the 18 letters leads to each of them.
+- **The stories of a state are a real list.** Before, their titles ran on under the name without a year, and from about the seventh story on they slipped into the narrow column under the code of the state. Now each story has its years in front, stands in the order of the years, and opens with one tap. On a laptop the stories stand beside the state. On a phone they open below its name, so that the list of the states stays short.
+- Each state says whether it is a state or a union territory, and what it was in 1942. A state without a full story says so.
+- **The page of a state** has three kinds of lists, and each now has its own heading: the full story, what happened here, and the national events that touched it. A list of more than six national events shows four and a button for the rest (Delhi has up to 27 in one chapter).
+- On a laptop the bar of years on that page was too long and hid Sources. The years are shorter there now (1942–47), and everything fits.
+- Lists that a reader has opened are still open when they come back to the page.
+- The words of the interface now come fresh from the network like the code, so that a reader who was here before does not see a new page with old words.
+- The regions are gone from `content/states.json` and from the checks, because nothing uses them any more. The test for the states checks the order, the letters, the stories and the folded lists.
+
 ## 0.17: Chapter 13, the last chapter (27 December 2026)
 
 **Chapter 13, Modi’s third term, 2024–2026**
