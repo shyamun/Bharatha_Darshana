@@ -148,6 +148,18 @@ const PARTS = {
       });
       check(!home.said, `${kind}: the start page says "${home.said}" before the story`);
       check(home.told.length === opened.length && home.told.every(([p, n]) => p > 0 && n === 3), `${kind}: the start page tells every chapter, with three numbers (${JSON.stringify(home.told)})`);
+      // All chapters stand on one screen, each with a picture of its own, and a picture leads to its story further down.
+      const glance = await page.evaluate(() => {
+        const bars = [...document.querySelectorAll('#top, #dock')].filter((el) => ['sticky', 'fixed'].includes(getComputedStyle(el).position)).reduce((sum, el) => sum + el.offsetHeight, 0);
+        const all = [...document.querySelectorAll('#glance button')];
+        return { n: all.length, pictures: new Set(all.map((b) => b.querySelector('svg').innerHTML)).size, over: document.querySelector('#glance').offsetHeight - (innerHeight - bars) };
+      });
+      check(glance.n === opened.length && glance.pictures === opened.length && glance.over <= 1, `${kind}: every chapter has its picture, all on one screen (${JSON.stringify(glance)})`);
+      for (const n of opened) {
+        await page.locator(`#glance [data-goto="told-${n}"]`).click(); await settle(page);
+        const top = await page.evaluate((id) => document.getElementById(id).getBoundingClientRect().top, `told-${n}`);
+        check(top >= 0 && top < 90, `${kind}: the picture of chapter ${n} leads to its story (${top})`);
+      }
       await page.locator('.head a.button').click(); await ready(page, 'chapter-1');
       await page.locator('.head a.button').click(); await ready(page, events[0]);
       check(true, `${kind}: two taps lead from the start page to the first event`);
