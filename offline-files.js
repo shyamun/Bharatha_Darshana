@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '0bf358ef821b';
+self.VERSION = '1e881bacdf84';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -728,19 +728,25 @@ self.TONGUES = {
   "content/events/11/kashmir-2016.kn.json",
   "content/events/11/land-2015.kn.json",
   "content/events/11/yogi-2017.kn.json",
+  "content/events/12/adani-2023.kn.json",
   "content/events/12/agnipath-2022.kn.json",
   "content/events/12/air-india-2021.kn.json",
   "content/events/12/article-370-2019.kn.json",
   "content/events/12/ayodhya-2019.kn.json",
+  "content/events/12/bihar-2023.kn.json",
   "content/events/12/bilkis-2022.kn.json",
   "content/events/12/delhi-2020.kn.json",
+  "content/events/12/governor-2023.kn.json",
   "content/events/12/hijab-2022.kn.json",
   "content/events/12/maharashtra-2022.kn.json",
+  "content/events/12/rahul-2023.kn.json",
   "content/events/13/assam-2026.kn.json",
+  "content/events/13/bihar-2025.kn.json",
   "content/events/13/chhattisgarh-2025.kn.json",
   "content/events/13/coalition-2024.kn.json",
   "content/events/13/kashmir-2024.kn.json",
   "content/events/13/kolkata-2024.kn.json",
+  "content/events/13/ladakh-2025.kn.json",
   "content/events/13/one-election-2024.kn.json",
   "content/events/13/tariffs-2025.kn.json",
   "content/events/13/tirupati-2024.kn.json",
