@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '16c0cedd6732';
+self.VERSION = 'f557806a9a77';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -87,6 +87,7 @@ self.FILES = [
  "assets/img/people/vallabhbhai-patel.webp",
  "assets/img/people/vinayak-damodar-savarkar.webp",
  "assets/js/boot.js",
+ "assets/js/chapter-icons.js",
  "assets/js/cite.js",
  "assets/js/i18n.js",
  "assets/js/listen.js",

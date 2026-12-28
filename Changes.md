@@ -1,5 +1,11 @@
 # Changes
 
+## 0.19: Every chapter at a glance (28 December 2026)
+
+- **All chapters on one screen.** The start page now shows the thirteen chapters together before the long list: a picture, the years and the name of each. A tap on a picture goes to the story of those years further down. The long list itself is unchanged.
+- **Thirteen drawn pictures**, each from the chapter it stands for: a cracked crown, a jigsaw, Nehru’s rose, wheat, a barred window, people under a star, a computer, a person with a temple and a coin, the heights of Kargil, papers under a glass, banknotes, the new Parliament and a ballot box. They show no sign of a party, and they do not use the red and the saffron of the two sides.
+- The overview fits one screen on a laptop, a tablet and a phone, also when the phone is held sideways. With larger text it grows longer, so that nothing is cut off.
+
 ## 0.18: The states from A to Z (27 December 2026)
 
 - **One list from A to Z.** The page of the states had six regions. Now all 36 stand in one list by name, under their letters, with West Bengal at the end. A bar with the 18 letters leads to each of them.
