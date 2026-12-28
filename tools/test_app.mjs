@@ -535,6 +535,20 @@ const PARTS = {
         check(await html(page, 'layout') === 'laptop', 'Automatic brings the laptop layout back');
       },
       async () => {
+        // The way to the election results: beside the colours on a laptop, in the settings on a phone, always in a new tab.
+        const page = await start('laptop');
+        const link = page.locator('#top .seg-theme + a[href="https://shyamun.github.io/india-election-results/"][target="_blank"]');
+        check(await link.isVisible() && /new tab/.test(await link.getAttribute('aria-label')) && /new tab/.test(await link.getAttribute('title')), 'the election results stand beside the colours, with their name');
+        for (const width of [900, 1019, 1020, 1139, 1140, 1280]) {
+          await page.setViewportSize({ width, height: 900 }); await settle(page);
+          const right = await page.evaluate(() => { const top = document.querySelector('#top'); return [top.scrollWidth - top.clientWidth, document.querySelector('#top .menu').getBoundingClientRect().right - document.querySelector('#top .tools').getBoundingClientRect().left]; });
+          check(right[0] <= 0 && right[1] <= 0, `the top bar fits at ${width} pixels (${right})`);
+        }
+        const phone = await start('phone');
+        await phone.locator('#top .gear').click();
+        check(await phone.locator('#settings a[href="https://shyamun.github.io/india-election-results/"][target="_blank"]').isVisible(), 'on a phone the election results stand in the settings');
+      },
+      async () => {
         const page = await start('phone');
         await page.locator('#top .gear').click();
         await pick(page, 'view', 'laptop', '#settings');

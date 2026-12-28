@@ -8,8 +8,9 @@
 - **The whole life of 105 people**, copied from the older project Itihāsa: how they grew up, what they did in politics, what remains, how we know it, and what is disputed. It stands on their page before the two sides. The short life, and what each side says, are still there. The other 203 people are as they were. [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md) has both lists.
 - Each of these lives was compared with the Wikipedia article about the person. In 28 of them a fact differed from it or from another page of this site, or had to be brought up to date. The same document lists every change.
 - **The tab “Story” is called “Chapters” now.**
+- **The way to the election results.** A ballot box beside the colours in the top bar opens [India Election Results](https://shyamun.github.io/india-election-results/), the sister site with every seat and candidate, in a new tab. On a phone it stands in the settings, below the colours. The foot of every page has the link too.
 - The checks know the lives and the index of the search. New: `tools/test_search.mjs`, which needs no browser, and the parts `lives` and `search` of `tools/test_app.mjs`.
-- The name of the site is a little smaller on a phone, so that the magnifying glass fits beside it.
+- The name of the site is a little smaller on a phone, so that the magnifying glass fits beside it. In a laptop window narrower than 1140 pixels only its sign is shown, so that the whole bar fits.
 
 ## 0.19: Every chapter at a glance (28 December 2026)
 

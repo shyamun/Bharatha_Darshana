@@ -77,6 +77,8 @@ All words have to be on the page. The pages where they stand together come first
 | Layout | Automatic, Laptop, Phone | the same place |
 | Text size | five sizes | settings button |
 
+The ballot box beside the colours opens [India Election Results](https://shyamun.github.io/india-election-results/), the sister site with the results of every seat, in a new tab. On a phone it stands in the settings.
+
 The reader stays at the same question when the telling flips. Choices are kept on the reader's own device, and a copied link opens on the side it was copied from.
 
 ## Run it on your computer

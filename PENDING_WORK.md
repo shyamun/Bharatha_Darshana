@@ -15,6 +15,7 @@ Last updated: 28 December 2026.
 7. **The Centre and the states.** Every state has a page, and prominent stories get the full treatment from both sides. The owner will say later which states need more.
 8. **The states from A to Z**, with West Bengal at the end, and their lists set out properly. (This replaces the regions.)
 9. **A search bar in every tab** that searches the text, not only the headings.
+   Also a link to his election results, with an icon beside the one for the colours. It opens in another tab.
 10. **The full life stories of the people** from the older project Itihāsa, with the political side where there is one. Whoever has no full story there stays as they are for now.
 
 ## 2. Where things stand
@@ -227,7 +228,7 @@ All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, becau
 
 ### Small things in the code
 
-- The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. So were the search bars and the whole lives (version 0.20). Run `node tools/test_app.mjs states lives search pages panels offline` where one is installed.
+- The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. So were the search bars, the whole lives and the link to the election results (version 0.20). Run `node tools/test_app.mjs states lives search pages layout panels offline` where one is installed.
 - The pictures in the README (`docs/pictures/`) were taken before version 0.20. They still show the tab “Story” and no search.
 - The test `story` asks that the start page does not name a side. One number of Chapter 10 there is called “Seats of the four Left parties”.
 - The names on the map of the states still leave out Chandigarh, Assam and Nagaland, where there is no room for the letters.
