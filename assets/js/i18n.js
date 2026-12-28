@@ -7,20 +7,8 @@ export const LANGUAGES = { en: 'English' };
 let lang = 'en';
 let words = {};
 
-// The saved copy for offline reading can give new code the old words once. Whoever comes from an older version has no word
-// with this key yet. Then the saved words are thrown away and read again.
-const NEWEST = 'find.hint';
-async function readAgain(url) {
-  try {
-    for (const name of await caches.keys()) if (name.startsWith('bharatha-')) await (await caches.open(name)).delete(url);
-    return await (await fetch(url, { cache: 'no-cache' })).json();
-  } catch (e) { return words; }
-}
-
 export async function loadWords() {
-  const url = `content/i18n/${lang}.json`;
-  words = await getJSON(url);
-  if (!words[NEWEST]) words = await readAgain(url);
+  words = await getJSON(`content/i18n/${lang}.json`);
   document.documentElement.lang = lang;
 }
 

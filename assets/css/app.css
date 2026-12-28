@@ -607,8 +607,8 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
   [data-layout="laptop"] .state-row { grid-template-columns: 17rem minmax(0, 1fr); gap: 2rem; } [data-layout="laptop"] .story-list { columns: 1; }
   [data-layout="laptop"] .told > li { grid-template-columns: 11.5rem minmax(0, 1fr) 15rem; gap: 2.25rem; } [data-layout="laptop"] .told .years { font-size: 2.6rem; }
 }
-/* the bar with the name is 1012 pixels wide, without it 813 */
-@media (max-width: 1139px) { [data-layout="laptop"] .brand span { display: none; } }
+/* the bar with the name is 830 pixels wide */
+@media (max-width: 939px) { [data-layout="laptop"] .brand span { display: none; } }
 
 /* ---- phone layout ---- */
 [data-layout="phone"] body { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }

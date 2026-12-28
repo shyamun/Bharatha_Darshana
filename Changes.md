@@ -1,5 +1,15 @@
 # Changes
 
+## 0.21: Updates reach everyone at once (28 December 2026)
+
+- **The whole lives were missing for readers who had been here before.** Their device had saved the site for reading without internet. After version 0.20 it took the new scripts from the network but still the old list of people from the saved copy, and that list knew nothing of the lives. The page left them out without a word. New readers saw them.
+- **From now on a reader who comes back sees the new site whole on the first visit**, whatever has changed: texts, lists, data or pictures. The saved copy is used only while it is of the version that is online. Without internet it is used whole, old text with old scripts, until the new version is saved. This works for everybody who was here before, too.
+- If a life cannot be loaded, its page says so.
+- **The top bar is shorter.** It keeps Light, Dark and the ballot box. The colours of the device and the choice of the layout are in the settings. When the colours follow the device, the bar marks the ones on the screen.
+- The name of the site now stands in the bar in every laptop window from 940 pixels on.
+- New: `tools/test_update.mjs` plays an update and a day without internet, and needs no browser. `tools/check_content.py` fails when the version was not made anew after a change.
+- The 203 people without a whole life were compared once more with all 1,006 stories of Itihāsa, by all their names there and by their years. None of them has a story there.
+
 ## 0.20: Search, whole lives, and the tab Chapters (28 December 2026)
 
 - **A search bar in every tab.** It stands at the top of Chapters, States, People and About and looks through every sentence there, not only the titles. Each result shows where the words stand (“The story · 1942”, “Day by day”, “The Left’s telling”) and opens its page at that place, with the words marked. Back finds the results again. If the words are also in another tab, a button leads there. A magnifying glass in the top bar leads to the search from every page.

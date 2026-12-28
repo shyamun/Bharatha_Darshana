@@ -73,9 +73,11 @@ All words have to be on the page. The pages where they stand together come first
 | Switch | Choices | Where |
 |---|---|---|
 | Whose telling | Left, Both, Right | below the story, on events, chapters and people. Nowhere else |
-| Colours | Light, Dark, Device | in the top bar on a laptop; behind the settings button on a phone |
-| Layout | Automatic, Laptop, Phone | the same place |
+| Colours | Light, Dark, Device | behind the settings button; Light and Dark also in the top bar on a laptop |
+| Layout | Automatic, Laptop, Phone | settings button |
 | Text size | five sizes | settings button |
+
+With **Device** the colours follow the phone or the computer, and the bar marks the one that is on the screen.
 
 The ballot box beside the colours opens [India Election Results](https://shyamun.github.io/india-election-results/), the sister site with the results of every seat, in a new tab. On a phone it stands in the settings.
 
@@ -107,6 +109,7 @@ On Android, open that address in Chrome and choose **Add to Home screen**. After
 python3 tools/check_content.py       # content: sources, links, stories that take no side, equal treatment
 python3 tools/make_lists.py          # refresh the lists of events and people, the index of the search and the offline files
 node tools/test_search.mjs           # is every sentence in the index, and do questions find the right pages? Needs no browser
+node tools/test_update.mjs           # does a reader who was here before see an update at once, and read without internet? Needs no browser
 node tools/test_app.mjs              # open every page in a real browser, laptop and phone
 python3 tools/check_links.py         # now and then: does every source still open?
 ```

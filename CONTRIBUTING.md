@@ -100,6 +100,10 @@ Create `content/chapters/<n>.json` and `content/events/<n>/`, then set `"ready":
 
 Put the interface words in `content/i18n/<code>.json` and each translated file beside the English one with the code before `.json`, for example `quit-india.hi.json`. Add the code to `LANGUAGES` in `assets/js/i18n.js`. A text that is not translated yet appears in English. A menu to choose the language still has to be built, see [PENDING_WORK.md](PENDING_WORK.md).
 
+## Updates and saved copies
+
+The site saves itself on the device of a reader, for reading without internet. That copy belongs to one version, and the version is made from all files by `tools/make_lists.py`. After an update everything comes from the network until the new version is saved whole. This works only when the version changes with the files, so run `tools/make_lists.py` after every change, also after a small one made on GitHub. `tools/check_content.py` fails when it was forgotten.
+
 ## Code
 
-Plain HTML, CSS and JavaScript modules, no build step and no outside libraries. Layout styles hang on `html[data-layout]`, not on the window width, so that the reader's own choice always wins. Run `node tools/test_search.mjs` and `node tools/test_app.mjs` before you send a change.
+Plain HTML, CSS and JavaScript modules, no build step and no outside libraries. Layout styles hang on `html[data-layout]`, not on the window width, so that the reader's own choice always wins. Run `node tools/test_search.mjs`, `node tools/test_update.mjs` and `node tools/test_app.mjs` before you send a change.

@@ -17,6 +17,8 @@ Last updated: 28 December 2026.
 9. **A search bar in every tab** that searches the text, not only the headings.
    Also a link to his election results, with an icon beside the one for the colours. It opens in another tab.
 10. **The full life stories of the people** from the older project Itihāsa, with the political side where there is one. Whoever has no full story there stays as they are for now.
+11. **The colours of the device and the layout only in the settings**, not in the top bar.
+12. **The complete site in Kannada**, as the first translation, after the life stories.
 
 ## 2. Where things stand
 
@@ -54,7 +56,7 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 ## 3. Questions for the owner
 
-- **Languages.** Only English exists. Hindi, Kannada and others are possible. Which ones, and now or after more chapters?
+- **Languages.** Only English exists. Kannada comes first, see below. Which one after it?
 - **Reports.** "Report a problem" opens a GitHub form, which needs a GitHub account. The older project Itihāsa sends reports to an email inbox instead. Should this site use the same inbox?
 - **States.** Which states should get more full stories?
 - **Look.** Is the new order right (story, numbers, days, then the two sides)? What else should change: colours, letters, the home page?
@@ -211,6 +213,10 @@ All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, becau
 - Papers after 1950. Of the Chronicle only weekly issues of 1951–1953 and 1956–1958 were found.
 - Some archives (Papers Past, the New York Times, NLB Singapore) do not allow programs to read them. A person can.
 
+### Kannada
+
+The owner wants the complete site in Kannada: interface, chapters, events, states, people and the page About. Itihāsa has all 105 whole lives in Kannada already (`content/i18n/kn/people/`). They are a good start, but the lives here differ from them where facts were corrected, see [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md). The search cuts words of the Latin alphabet only and will need Kannada letters. How a language is added is in [CONTRIBUTING.md](CONTRIBUTING.md#add-a-language).
+
 ### The whole lives of the people
 
 105 of the 308 people have their whole life on their page. The names of the other 203 are in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md). Also open:
@@ -221,15 +227,15 @@ All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, becau
 
 ### Features that can come later
 
-- A menu for languages
+- A menu for languages, needed with Kannada
 - A timeline across all chapters, with the two headlines for each year
 - A page that follows one question (Kashmir, reservation, secularism, land) through all chapters
 - A short word list: dominion, dewan, premier, princely state
 
 ### Small things in the code
 
-- The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. So were the search bars, the whole lives and the link to the election results (version 0.20). Run `node tools/test_app.mjs states lives search pages layout panels offline` where one is installed.
-- The pictures in the README (`docs/pictures/`) were taken before version 0.20. They still show the tab “Story” and no search.
+- The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. The search bars, a whole life, the settings and the link to the election results (version 0.20) were seen in one on the live site, but `tools/test_app.mjs` has not been run on versions 0.20 and 0.21. Run it where a browser is installed.
+- The pictures in the README (`docs/pictures/`) were taken before version 0.20. They still show the tab “Story”, the long top bar and no search.
 - The test `story` asks that the start page does not name a side. One number of Chapter 10 there is called “Seats of the four Left parties”.
 - The names on the map of the states still leave out Chandigarh, Assam and Nagaland, where there is no room for the letters.
 - "Chapters" in the menu opens the home page. It could remember the chapter that was read last.

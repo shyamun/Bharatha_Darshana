@@ -1,6 +1,7 @@
 // Starts the site, draws the header, and shows the page named in the address.
 // Addresses: #home  #chapter-1  #1-quit-india  #states  #state-kerala  #people  #person-jawaharlal-nehru  #about
 // A side can be added for sharing: #1-quit-india--left
+import './version.js';           // the service worker looks at it: which version of the site is this page?
 import { $, $$, debounce, getJSON, icon, root, toast } from './util.js';
 import { loadWords, t } from './i18n.js';
 import { control, initSettings, onChange, prefs, setPref } from './settings.js';
@@ -41,7 +42,7 @@ function drawFrame() {
   const newTab = `${t('elections.name')} (${t('elections.tab')})`;
   $('#top').innerHTML = `<a class="brand" href="#home"><img src="assets/img/icons/icon.svg" alt="" width="36" height="36"><span>${t('app.name')}</span></a>
     <nav class="menu" aria-label="${t('nav.label')}">${links(false)}</nav>
-    <div class="tools"><div class="inline">${control('theme', { style: 'icons' })}<a class="round" ${elections} title="${newTab}" aria-label="${newTab}">${icon('ballot')}</a>${control('view', { style: 'icons' })}</div>
+    <div class="tools"><div class="inline">${control('theme', { style: 'icons', short: true })}<a class="round" ${elections} title="${newTab}" aria-label="${newTab}">${icon('ballot')}</a></div>
       <button type="button" class="round" data-find aria-label="${t('find.open')}">${icon('search')}</button>
       <button type="button" class="round gear" data-panel="settings" aria-controls="settings" aria-expanded="false" aria-label="${t('settings.title')}">${icon('gear')}</button></div>`;
   $('#dock').setAttribute('aria-label', t('nav.label'));

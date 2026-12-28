@@ -18,9 +18,11 @@ const LOOK = {
 let serial = 0;
 
 // One group of radio buttons. style: 'words' shows text, 'icons' shows icons with a hidden name.
-export function control(name, { style = 'words', cls = '' } = {}) {
+// short: only Light and Dark, for the top bar. It marks the colours that are on the screen now. "Device" is found in the settings.
+const chosen = (name, short) => (short ? (BD.isDark() ? 'dark' : 'light') : prefs[name]);
+export function control(name, { style = 'words', cls = '', short = false } = {}) {
   const id = `${name}-${++serial}`;
-  const options = name === 'size' ? BD.choices.size.slice().sort((a, b) => a - b) : Object.keys(LOOK[name]);
+  const options = name === 'size' ? BD.choices.size.slice().sort((a, b) => a - b) : Object.keys(LOOK[name]).filter((value) => !short || value !== 'device');
   const items = options.map((value) => {
     const label = t(`${name}.${value}`);
     const pic = LOOK[name]?.[value];
@@ -28,14 +30,14 @@ export function control(name, { style = 'words', cls = '' } = {}) {
       ? `<span style="font-size:${13 + 13 * (value - 0.9)}px" aria-hidden="true">Aa</span><span class="sr">${label}</span>`
       : style === 'icons' ? `${icon(pic)}<span class="sr">${label}</span>` : `${pic ? icon(pic) : ''}<span>${label}</span>`;
     return `<label class="opt opt-${value}"${style === 'icons' ? ` title="${label}"` : ''}>
-      <input type="radio" name="${id}" value="${value}" data-pref="${name}"${prefs[name] === value ? ' checked' : ''}>
+      <input type="radio" name="${id}" value="${value}" data-pref="${name}"${short ? ' data-short' : ''}${chosen(name, short) === value ? ' checked' : ''}>
       <span class="face">${face}</span></label>`;
   }).join('');
   return `<fieldset class="seg seg-${name} ${cls}"><legend class="sr">${t(`${name}.legend`)}</legend>${items}</fieldset>`;
 }
 
 export function sync() {
-  $$('input[data-pref]').forEach((input) => { input.checked = input.value === prefs[input.dataset.pref]; });
+  $$('input[data-pref]').forEach((input) => { input.checked = input.value === chosen(input.dataset.pref, 'short' in input.dataset); });
 }
 
 export function setPref(name, value, { save = true, from = null } = {}) {
@@ -66,6 +68,7 @@ function applyTheme() {
   const dark = BD.isDark();
   root.dataset.mode = dark ? 'dark' : 'light';
   document.querySelector('meta[name="theme-color"]').content = dark ? '#14112a' : '#ffffff';
+  sync();                                    // the colours can change by themselves in the evening
 }
 
 // Laptop layout on a small screen: on a phone the page is laid out 1280px wide and zoomed out, like a

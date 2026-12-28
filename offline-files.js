@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '93ba69f326d9';
+self.VERSION = 'f63250418e44';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -100,6 +100,7 @@ self.FILES = [
  "assets/js/search.js",
  "assets/js/settings.js",
  "assets/js/util.js",
+ "assets/js/version.js",
  "assets/js/views/about.js",
  "assets/js/views/chapter.js",
  "assets/js/views/event.js",

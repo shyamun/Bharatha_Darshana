@@ -11,6 +11,8 @@ content/search/     the words of all pages, for the search bars (see tools/make_
 offline-files.js    every file the reader needs, for offline reading (used by sw.js). Its version is
                     made from the files themselves, so readers get the new copy as soon as anything
                     changes. Drafts of a chapter that is not ready yet are left out.
+assets/js/version.js   the same version for the pages. By it the service worker sees that what a
+                    reader saved on an earlier visit is out of date.
 
 Run it before each commit, after changing any text, picture or code.
 """
@@ -25,8 +27,9 @@ import make_search
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 KEEP = {".html", ".js", ".css", ".json", ".webmanifest", ".woff2", ".svg", ".png", ".webp"}
-SKIP = {"sw.js", "offline-files.js"}
+SKIP = {"sw.js", "offline-files.js", "version.js"}
 SIDES = ("left", "right")
+VERSION_FILE = "assets/js/version.js"
 
 
 def read(path):
@@ -102,6 +105,19 @@ def build_search():
     return make_search.build(read, lambda path: (CONTENT / path).exists())
 
 
+def build_version():
+    """Every file that a reader needs, and a version made from what is in them."""
+    drafts = [x for c in read("index.json")["chapters"] if not c["ready"] for x in (f"content/events/{c['n']}/", f"content/chapters/{c['n']}.json")]
+    files = [p for p in sorted(ROOT.rglob("*")) if p.is_file() and p.suffix in KEEP and p.name not in SKIP
+             and p.relative_to(ROOT).parts[0] in {"assets", "content", "data", "index.html", "manifest.webmanifest"}
+             and not p.relative_to(ROOT).as_posix().startswith(tuple(drafts))]
+    digest = hashlib.sha256()
+    for p in files:
+        digest.update(p.relative_to(ROOT).as_posix().encode() + p.read_bytes())
+    names = ["./"] + [p.relative_to(ROOT).as_posix() for p in sorted([*files, ROOT / VERSION_FILE])]
+    return names, digest.hexdigest()[:12], sum(p.stat().st_size for p in files)
+
+
 def main():
     (CONTENT / "search").mkdir(exist_ok=True)
     index = build_search()
@@ -111,19 +127,11 @@ def main():
     for name, text in index.items():
         (CONTENT / "search" / name).write_text(text, encoding="utf-8")
     (CONTENT / "list.json").write_text(build_list(), encoding="utf-8")
-    drafts = [x for c in read("index.json")["chapters"] if not c["ready"] for x in (f"content/events/{c['n']}/", f"content/chapters/{c['n']}.json")]
-    files = [p for p in sorted(ROOT.rglob("*")) if p.is_file() and p.suffix in KEEP and p.name not in SKIP
-             and p.relative_to(ROOT).parts[0] in {"assets", "content", "data", "index.html", "manifest.webmanifest"}
-             and not p.relative_to(ROOT).as_posix().startswith(tuple(drafts))]
-    digest = hashlib.sha256()
-    for p in files:
-        digest.update(p.relative_to(ROOT).as_posix().encode() + p.read_bytes())
-    names = ["./"] + [p.relative_to(ROOT).as_posix() for p in files]
-    size = sum(p.stat().st_size for p in files)
+    names, version, size = build_version()
+    note = "// Made by tools/make_lists.py. Do not edit by hand.\n"
     (ROOT / "offline-files.js").write_text(
-        "// Made by tools/make_lists.py. Do not edit by hand.\n"
-        f"self.VERSION = '{digest.hexdigest()[:12]}';\n"
-        f"self.FILES = {json.dumps(names, indent=1)};\n", encoding="utf-8")
+        f"{note}self.VERSION = '{version}';\nself.FILES = {json.dumps(names, indent=1)};\n", encoding="utf-8")
+    (ROOT / VERSION_FILE).write_text(f"{note}export const VERSION = '{version}';\n", encoding="utf-8")
     print(f"{len(names)} files, {size / 1024:.0f} KB")
 
 

@@ -522,6 +522,12 @@ try:
 except (KeyError, FileNotFoundError) as e:
     err("search", f"the index cannot be made: {e!r}")
 
+# Readers who come back see an update only when the version has changed with it.
+version = make_lists.build_version()[1]
+for name in ("offline-files.js", make_lists.VERSION_FILE):
+    if f"VERSION = '{version}'" not in (make_lists.ROOT / name).read_text(encoding="utf-8"):
+        err(name, "is old, so readers who were here before would not see the changes. Run python3 tools/make_lists.py")
+
 KINDS = {"fact", "news", "primary", "study", "left", "right"}
 for sid, s in sources.items():
     if s.get("k") not in KINDS:
