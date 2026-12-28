@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Makes the two lists that nobody has to write by hand:
+"""Makes the files that nobody has to write by hand:
 
     python3 tools/make_lists.py
 
 content/list.json   a short line for every chapter, event, state story and person, so that a page can
-                    show them without loading every file, and knows where each person appears. For a
-                    chapter also the headlines of the time that are marked "front".
+                    show them without loading every file, and knows where each person appears and who has
+                    a whole life in content/lives/. For a chapter also the headlines of the time that are
+                    marked "front".
+content/search/     the words of all pages, for the search bars (see tools/make_search.py).
 offline-files.js    every file the reader needs, for offline reading (used by sw.js). Its version is
                     made from the files themselves, so readers get the new copy as soon as anything
                     changes. Drafts of a chapter that is not ready yet are left out.
@@ -17,6 +19,8 @@ import json
 import re
 from datetime import date
 from pathlib import Path
+
+import make_search
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -87,12 +91,25 @@ def build_list():
                     first.setdefault(pid, n)
     lines = lambda d: ",\n".join(f"{json.dumps(str(k))}: {json.dumps(v, ensure_ascii=False)}" for k, v in d.items())
     everybody = {pid: {**{k: p[k] for k in ("name", "role", "camp")}, **({"img": {"src": p["img"]["src"]}} if p.get("img") else {}),
-                       **({"first": first[pid]} if pid in first else {}), **people.get(pid, {})}
+                       **({"first": first[pid]} if pid in first else {}), **people.get(pid, {}),
+                       **({"life": 1} if (CONTENT / "lives" / f"{pid}.json").exists() else {})}
                  for pid, p in read("people.json")["people"].items()}
     return f'{{"chapters": {{\n{lines(chapters)}\n}}, "events": {{\n{lines(events)}\n}}, "people": {{\n{lines(everybody)}\n}}}}\n'
 
 
+def build_search():
+    """The index for the search bars: name of the file -> its text."""
+    return make_search.build(read, lambda path: (CONTENT / path).exists())
+
+
 def main():
+    (CONTENT / "search").mkdir(exist_ok=True)
+    index = build_search()
+    for old in (CONTENT / "search").glob("*.json"):
+        if old.name not in index:
+            old.unlink()
+    for name, text in index.items():
+        (CONTENT / "search" / name).write_text(text, encoding="utf-8")
     (CONTENT / "list.json").write_text(build_list(), encoding="utf-8")
     drafts = [x for c in read("index.json")["chapters"] if not c["ready"] for x in (f"content/events/{c['n']}/", f"content/chapters/{c['n']}.json")]
     files = [p for p in sorted(ROOT.rglob("*")) if p.is_file() and p.suffix in KEEP and p.name not in SKIP

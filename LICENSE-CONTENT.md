@@ -9,6 +9,8 @@ You may share and adapt this text for any purpose, including commercially, as lo
 - **give credit**: "Bharatha Darshana contributors, https://github.com/shyamun/Bharatha_Darshana", with a link to the licence and a note of any changes; and
 - **share alike**: release your version under the same licence.
 
+The whole lives in [`content/lives/`](content/lives/) come from Itihāsa: "Itihāsa contributors, https://github.com/shyamun/Indian_History", CC BY-SA 4.0. They were changed: links and form were adapted to this site, sources were added, and the facts listed in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md) were corrected.
+
 Short quotes from books, speeches, newspapers and party papers belong to their authors. They are used here for comment, with the source beside each one.
 
 | Part | Licence |

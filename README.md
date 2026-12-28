@@ -32,8 +32,9 @@
 - **615 newspaper reports of the time**, word for word and with a link to each report. They come from 600 issues, among them The Bombay Chronicle, The Economic Weekly, The Modern Review, TIME, The Press of New Zealand, The Christian Science Monitor and The Tribune.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **308 people**, each with one life story and then how each side sees that person.
-- **5,750 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- **308 people**, each with a short life and then how each side sees that person. **105 of them have their whole life**, copied from the older project Itihāsa. Who has one, who does not, and which facts were corrected is in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
+- **A search bar in every tab.** It looks through every sentence of that tab, shows where the words stand, and opens the page at that place. It also works without internet.
+- **5,768 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
 - All thirteen chapters are written. What is still open stands in [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
@@ -54,6 +55,19 @@ And at the end **Outside the two camps**, for people who do not fit on a line fr
 
 The rules behind this are in [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md).
 
+## The search
+
+The bar stands at the top of each of the four tabs, and the magnifying glass in the top bar leads to it from every page.
+
+| Tab | What it looks through |
+|---|---|
+| Chapters | the pages of the chapters and all events, also those from the states: story, reports of the time, numbers, days, open questions and both tellings |
+| States | the page of each state and the stories from the states |
+| People | the short life, the whole life, and how each side sees that person |
+| About | the sections of that page |
+
+All words have to be on the page. The pages where they stand together come first. The beginning of a word is enough, initials can be written in any way (V. P. Singh, v p singh), and a word that is nowhere gives way to the nearest spelling. What a side says is marked as the telling of that side. If the words are also in another tab, a button leads there.
+
 ## The switches
 
 | Switch | Choices | Where |
@@ -62,6 +76,8 @@ The rules behind this are in [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md
 | Colours | Light, Dark, Device | in the top bar on a laptop; behind the settings button on a phone |
 | Layout | Automatic, Laptop, Phone | the same place |
 | Text size | five sizes | settings button |
+
+The ballot box beside the colours opens [India Election Results](https://shyamun.github.io/india-election-results/), the sister site with the results of every seat, in a new tab. On a phone it stands in the settings.
 
 The reader stays at the same question when the telling flips. Choices are kept on the reader's own device, and a copied link opens on the side it was copied from.
 
@@ -89,7 +105,8 @@ On Android, open that address in Chrome and choose **Add to Home screen**. After
 
 ```sh
 python3 tools/check_content.py       # content: sources, links, stories that take no side, equal treatment
-python3 tools/make_lists.py          # refresh the lists of events, people and offline files
+python3 tools/make_lists.py          # refresh the lists of events and people, the index of the search and the offline files
+node tools/test_search.mjs           # is every sentence in the index, and do questions find the right pages? Needs no browser
 node tools/test_app.mjs              # open every page in a real browser, laptop and phone
 python3 tools/check_links.py         # now and then: does every source still open?
 ```
@@ -101,14 +118,15 @@ The first one fails when a story takes a side, or when one side gets noticeably 
 ```
 index.html, sw.js, offline-files.js, manifest.webmanifest
 assets/css/app.css        one stylesheet for all layouts and colours
-assets/js/                boot (first paint), settings, place (keeps the reader's place), cite (sources), views/
+assets/js/                boot (first paint), settings, place (keeps the reader's place), cite (sources), search, views/
 content/index.json        the thirteen chapters
 content/chapters/*.json   a page for each chapter
 content/events/*/*.json   one file for each event, in a folder for its chapter
 content/states.json       the states, and content/states/*.json with a page for each
-content/people.json       people and picture credits
+content/people.json       people and picture credits, and content/lives/*.json with the whole life of some of them
 content/sources.json      every source, once
 content/i18n/en.json      the words of the interface
+content/search/*.json     the index of the search, made by tools/make_lists.py
 data/map/india.json       coast and rivers, no borders
 tools/                    the checks above
 ```

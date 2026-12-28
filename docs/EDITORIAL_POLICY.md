@@ -91,3 +91,12 @@ A report from a newspaper of those days stands inside the story, at the part it 
 - A paper has a view of its own. `content/index.json` says where each paper stood, and every page with a report shows it.
 - If the report is only one side of a quarrel, look for a report of the other side.
 - Leave out insults against a community, the names of children, and people known only as victims of sexual violence.
+
+## 15. The whole lives
+
+Some people have their whole life on their page, before the part about the two sides.
+
+- It follows rule 1: it takes no side, and every paragraph has a source. What people say for and against that person may stand in it when both are heard.
+- It may name parties, like the Left Front. It does not speak of "the Left" or "the Right".
+- **How we know this** keeps apart what is on record, what is handed down, and what is still disputed.
+- The first of these lives come from Itihāsa. A fact that differs from the sources or from another page of this site is settled at the source, and the change is listed in [LIFE_STORIES.md](LIFE_STORIES.md).

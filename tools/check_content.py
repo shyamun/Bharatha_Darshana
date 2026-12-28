@@ -24,8 +24,11 @@ TELLINGS = 4          # questions on a page about the Centre
 STATE_TELLINGS = 3    # a story from a state may have three
 MIN_STORY, MAX_STORY = 230, 450   # words of a story, and it has three to six parts
 MIN_NEWS, MAX_NEWS = 10, 100      # words quoted from one newspaper report
+MIN_LIFE, MAX_LIFE = 200, 550     # words of a whole life, and it has three to six parts
 LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")   # {person-id|their name} or {#address|words}
 CAMPS = re.compile(r"\b[Tt]he (Left|Right)\b|\b(both|two) camps\b|\bthis side\b|\b[Bb]oth sides (agree|say|claim)\b")
+NAMES = re.compile(r"\b[Tt]he (?=Left (Front|Democratic Front)\b|Right to Information\b)")     # a party and a law. In a life these may be named
+KNOW = {"evidence", "tradition", "debated"}
 
 errors, warnings = [], []
 
@@ -151,6 +154,46 @@ def check_story(where, story, needs_people=True):
     if needs_people and not any(not h for part in parts for b in part.get("p", []) for h, _, _ in LINK.findall(b.get("t") or "")):
         err(where, "names nobody. Who is who would be empty")
     return n
+
+
+def check_life(pid, life):
+    """The whole life of a person. It comes before the two sides as well."""
+    w = f"life {pid}"
+    if pid not in people:
+        err(w, "belongs to nobody in people.json")
+        return
+    parts = life.get("story") or []
+    if not 3 <= len(parts) <= 6:
+        err(w, f"needs three to six parts, has {len(parts)}")
+    for i, part in enumerate(parts):
+        check_text(f"{w}[{i}].h", part.get("h"))
+        if "d" in part:
+            check_text(f"{w}[{i}].d", part["d"])
+        if not part.get("p"):
+            err(f"{w}[{i}]", "has no text")
+    told = [(f"{w}[{i}].p[{j}]", b) for i, part in enumerate(parts) for j, b in enumerate(part.get("p", []))]
+    after = [(f"{w}.remains[{j}]", b) for j, b in enumerate(life.get("remains") or [])]
+    if not after:
+        err(w, "does not say what remains")
+    for where, b in told + after:
+        plain = unlinked(where, b.get("t"))
+        check_block(where, {**b, "t": plain})
+        check_neutral(where, NAMES.sub("", plain))
+    n = sum(words(LINK.sub(r"\3", b.get("t") or "")) for _, b in told)
+    if not MIN_LIFE <= n <= MAX_LIFE:
+        err(w, f"{n} words, should be {MIN_LIFE} to {MAX_LIFE}")
+    if not life.get("know"):
+        err(w, "does not say how we know it")
+    for i, k in enumerate(life.get("know") or []):
+        if k.get("k") not in KNOW:
+            err(f"{w}.know[{i}]", f"unknown kind '{k.get('k')}'")
+        plain = unlinked(f"{w}.know[{i}]", k.get("t"))
+        check_text(f"{w}.know[{i}]", plain)
+        check_neutral(f"{w}.know[{i}]", NAMES.sub("", plain))
+    for i, r in enumerate(life.get("read") or []):
+        check_text(f"{w}.read[{i}]", r.get("t"))
+        if not str(r.get("u", "")).startswith("https://"):
+            err(f"{w}.read[{i}]", "address must start with https://")
 
 
 def check_numbers(where, numbers, low, high):
@@ -461,12 +504,23 @@ for pid, p in people.items():
             if not img.get(k):
                 err(w, f"picture has no {k}")
 
+lives = sorted((CONTENT / "lives").glob("*.json"))
+for path in lives:
+    check_life(path.stem, load(path) or {})
+
 try:
     fresh = make_lists.build_list()
     if (CONTENT / "list.json").read_text(encoding="utf-8") != fresh:
         err("list.json", "is old. Run python3 tools/make_lists.py")
 except (KeyError, FileNotFoundError) as e:
     err("list.json", f"cannot be made: {e!r}")
+
+try:
+    index_now = make_lists.build_search()
+    if {p.name: p.read_text(encoding="utf-8") for p in (CONTENT / "search").glob("*.json")} != index_now:
+        err("search", "the index of the search is old. Run python3 tools/make_lists.py")
+except (KeyError, FileNotFoundError) as e:
+    err("search", f"the index cannot be made: {e!r}")
 
 KINDS = {"fact", "news", "primary", "study", "left", "right"}
 for sid, s in sources.items():
@@ -479,7 +533,7 @@ for sid, s in sources.items():
 for sid in sorted(set(sources) - used):
     warn(f"source {sid}", "listed but never used")
 
-print(f"\n{len(sources)} sources, {len(people)} people, {len(states)} states and territories")
+print(f"\n{len(sources)} sources, {len(people)} people, {len(lives)} of them with a whole life, {len(states)} states and territories")
 print("Most quoted:", ", ".join(f"{people[p]['name']} {sum(c.values())}" for p, c in sorted(speaking.items(), key=lambda x: -sum(x[1].values()))[:12] if p in people))
 for x in warnings:
     print("warning:", x)

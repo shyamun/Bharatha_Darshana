@@ -8,7 +8,8 @@ import { initPanels, closePanels } from './panels.js';
 import { initSources, newPage, setSources, unfold } from './cite.js';
 import { initListen, showListen, stopListening } from './listen.js';
 import { initOffline } from './offline.js';
-import { REPO, initFolds } from './parts.js';
+import { ELECTIONS, REPO, initFolds } from './parts.js';
+import { arrive, initSearch, withSearch } from './search.js';
 import { home } from './views/home.js';
 import { chapter } from './views/chapter.js';
 import { event } from './views/event.js';
@@ -17,14 +18,14 @@ import { people, person } from './views/people.js';
 import { about } from './views/about.js';
 
 const ROUTES = [
-  [/^(?:home)?$/, home, 'home'],
+  [/^(?:home)?$/, withSearch('home', home), 'home'],
   [/^chapter-(\d+)$/, (n) => chapter(Number(n)), 'home'],
   [/^(\d+)-([a-z0-9-]+)$/, (n, id) => event(Number(n), id), 'home'],
-  [/^states$/, states, 'states'],
+  [/^states$/, withSearch('states', states), 'states'],
   [/^state-([a-z-]+)$/, state, 'states'],
-  [/^people$/, people, 'people'],
+  [/^people$/, withSearch('people', people), 'people'],
   [/^person-([a-z0-9-]+)$/, person, 'people'],
-  [/^about$/, about, 'about'],
+  [/^about$/, withSearch('about', about), 'about'],
 ];
 
 const MENU = [['home', '#home', 'book'], ['states', '#states', 'pin'], ['people', '#people', 'people'], ['about', '#about', 'info']];
@@ -36,17 +37,21 @@ function address() {
 function drawFrame() {
   $('#skip').textContent = t('skip');
   const links = (withIcons) => MENU.map(([name, href, pic]) => `<a href="${href}" data-nav="${name}">${withIcons ? icon(pic) : ''}<span>${t(`nav.${name}`)}</span></a>`).join('');
+  const elections = `href="${ELECTIONS}" target="_blank" rel="noopener"`;
+  const newTab = `${t('elections.name')} (${t('elections.tab')})`;
   $('#top').innerHTML = `<a class="brand" href="#home"><img src="assets/img/icons/icon.svg" alt="" width="36" height="36"><span>${t('app.name')}</span></a>
     <nav class="menu" aria-label="${t('nav.label')}">${links(false)}</nav>
-    <div class="tools"><div class="inline">${control('theme', { style: 'icons' })}${control('view', { style: 'icons' })}</div>
+    <div class="tools"><div class="inline">${control('theme', { style: 'icons' })}<a class="round" ${elections} title="${newTab}" aria-label="${newTab}">${icon('ballot')}</a>${control('view', { style: 'icons' })}</div>
+      <button type="button" class="round" data-find aria-label="${t('find.open')}">${icon('search')}</button>
       <button type="button" class="round gear" data-panel="settings" aria-controls="settings" aria-expanded="false" aria-label="${t('settings.title')}">${icon('gear')}</button></div>`;
   $('#dock').setAttribute('aria-label', t('nav.label'));
   $('#dock').innerHTML = links(true);
   $('#settings').innerHTML = `<header><h2>${t('settings.title')}</h2><button type="button" class="round" data-close aria-label="${t('close')}">${icon('close')}</button></header>
-    ${['theme', 'view', 'size'].map((name) => `<div class="set"><p>${t(`${name}.legend`)}</p>${control(name)}</div>`).join('')}<p class="hint">${t('settings.hint')}</p>`;
+    ${['theme', 'view', 'size'].map((name) => `<div class="set"><p>${t(`${name}.legend`)}</p>${control(name)}</div>`).join('')}<p class="hint">${t('settings.hint')}</p>
+    <p class="sister"><a ${elections}>${icon('ballot')}<span>${t('elections.name')} <small>${t('elections.tab')}</small></span></a></p>`;
   $('#settings').setAttribute('aria-label', t('settings.title'));
   $('#drawer').setAttribute('aria-label', t('sources.title'));
-  $('#foot').innerHTML = `<div class="in"><p><b>${t('app.name')}</b> ${t('foot.text')}</p><p><a href="#about">${t('nav.about')}</a> <a href="${REPO}" target="_blank" rel="noopener">${t('foot.code')}</a></p><p>${t('foot.licence')}</p></div>`;
+  $('#foot').innerHTML = `<div class="in"><p><b>${t('app.name')}</b> ${t('foot.text')}</p><p><a href="#about">${t('nav.about')}</a> <a href="${REPO}" target="_blank" rel="noopener">${t('foot.code')}</a> <a ${elections}>${t('elections.name')}</a></p><p>${t('foot.licence')}</p></div>`;
 }
 
 // ---- pages ----
@@ -102,7 +107,7 @@ async function show() {
   writeAddress();
   showListen();
   window.scrollTo({ top: goTop ? 0 : places.get(name), behavior: 'instant' });
-  if (!first) $('h1', main)?.focus({ preventScroll: true });
+  if (!arrive(name, main) && !first) $('h1', main)?.focus({ preventScroll: true });
 }
 
 function pageButtons() {
@@ -142,6 +147,7 @@ async function start() {
   initSources();
   initListen();
   initFolds();
+  initSearch();
   pageButtons();
   onChange((name) => { if (name === 'side') { writeAddress(); stopListening(); } });
   try { history.scrollRestoration = 'manual'; } catch (e) { /* fine without */ }

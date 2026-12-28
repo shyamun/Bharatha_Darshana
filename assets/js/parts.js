@@ -6,6 +6,7 @@ import { control } from './settings.js';
 import { keepPlace } from './place.js';
 
 export const REPO = 'https://github.com/shyamun/Bharatha_Darshana';
+export const ELECTIONS = 'https://shyamun.github.io/india-election-results/';   // the sister site with every result
 
 // A sentence or paragraph with its source numbers. data-say marks what "Listen" reads.
 export const para = (block, cls = '') => `<p${cls ? ` class="${cls}"` : ''} data-say>${rich(block.t)}${cite(block.s)}</p>`;
