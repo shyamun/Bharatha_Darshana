@@ -45,6 +45,7 @@ const ICONS = {
   laptop: '<path d="M4.5 5.5h15v10h-15zM2 19h20"/>',
   phone: '<rect x="7" y="2.8" width="10" height="18.4" rx="2"/><path d="M10.8 18.2h2.4"/>',
   gear: '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/>',
+  search: '<circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 5 5"/>',
   home: '<path d="M4 11.2 12 4l8 7.2V20h-5.4v-5.4H9.4V20H4z"/>',
   book: '<path d="M12 6.2C10 4.8 7.4 4.4 4 4.6v13.6c3.4-.2 6 .2 8 1.6 2-1.4 4.6-1.8 8-1.6V4.6c-3.4-.2-6 .2-8 1.6ZM12 6.2v13.6"/>',
   pin: '<path d="M12 21c-3.6-4-6.4-7.6-6.4-11a6.4 6.4 0 0 1 12.8 0c0 3.4-2.8 7-6.4 11Z"/><circle cx="12" cy="10" r="2.3"/>',

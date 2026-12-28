@@ -76,6 +76,22 @@ Each state has a file in `content/states/`. The list for a chapter stands under 
 
 Add the person to `content/people.json`: name, role, years, camp, and a life story `bio` with sources. Add `left` and `right`, how each side sees that person, only when you have a source for it.
 
+A whole life goes into a file of its own, `content/lives/<person-id>.json`. The page shows it as soon as `tools/make_lists.py` has run.
+
+| Part | What it holds |
+|---|---|
+| `story` | three to six parts like those of an event, 200 to 550 words together. Every paragraph has its sources `s`. It takes no side. The names of parties, like the Left Front, may stand in it |
+| `remains` | one or two paragraphs on what remains of this life |
+| `know` | how we know it: `k` is `evidence`, `tradition` or `debated`, `t` is the text |
+| `read` | books and pages for further reading that nobody has opened for this page: title `t`, address `u` |
+| `from` | the short name of the person in Itihāsa, if the life was copied from there |
+
+Then add the name to [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
+
+## The search
+
+`tools/make_lists.py` writes the index into `content/search/`. Do not change those files by hand. When a page gets a new kind of text, add it to `tools/make_search.py` and give it a name in `whereIs` in `assets/js/search.js`. `node tools/test_search.mjs` says when a text is missing from the index.
+
 ## Add a chapter
 
 Create `content/chapters/<n>.json` and `content/events/<n>/`, then set `"ready": true` for that chapter in `content/index.json`. A chapter needs a short `lead`, which also stands on the home page, a `story` that links every event, and six `numbers`, of which the first three stand on the home page. The home page, the links between chapters and the people pages follow by themselves.
@@ -86,4 +102,4 @@ Put the interface words in `content/i18n/<code>.json` and each translated file b
 
 ## Code
 
-Plain HTML, CSS and JavaScript modules, no build step and no outside libraries. Layout styles hang on `html[data-layout]`, not on the window width, so that the reader's own choice always wins. Run `node tools/test_app.mjs` before you send a change.
+Plain HTML, CSS and JavaScript modules, no build step and no outside libraries. Layout styles hang on `html[data-layout]`, not on the window width, so that the reader's own choice always wins. Run `node tools/test_search.mjs` and `node tools/test_app.mjs` before you send a change.

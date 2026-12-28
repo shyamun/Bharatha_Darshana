@@ -1,11 +1,11 @@
 // Opens the real site in a real browser and checks it the way a reader would use it.
 //
 //   node tools/test_app.mjs                 every test
-//   node tools/test_app.mjs pages offline   only these parts (story, news, pages, names, states, switch, layout, panels, offline)
+//   node tools/test_app.mjs pages offline   only these parts (story, news, pages, names, states, lives, search, switch, layout, panels, offline)
 //
 // Needs Node 18 or newer and Playwright with Chromium.
 import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -104,7 +104,7 @@ const lookOver = ([known, name]) => {
   for (const bad of ['undefined', 'NaN', '[object', 'null,']) if (text.includes(bad)) faults.push(`shows "${bad}"`);
   const code = main.innerText.match(/.{0,20}\{#?[a-z0-9-]+\|.{0,20}/);
   if (code) faults.push(`shows the code of a link: ${code[0]}`);
-  const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|fold|draft|jump|about|error)\.[a-z]+(\.[a-z]+)*\b/g);
+  const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|fold|draft|jump|about|error|find|know)\.[a-z]+(\.[a-z]+)*\b/g);
   if (raw && raw.some((w) => !/\.(com|in|org)$/.test(w))) faults.push(`shows a word key: ${raw[0]}`);
   for (const img of main.querySelectorAll('img')) { img.loading = 'eager'; if (!img.getAttribute('src')) faults.push('has a picture without a file'); }
   for (const a of document.querySelectorAll('a[href^="#"]:not([data-cite]):not(.skip)')) {
@@ -126,7 +126,7 @@ const lookOver = ([known, name]) => {
   if (/\bTODO\b/.test(text)) faults.push('is not finished');
   const sides = main.querySelector('#sides');
   for (const el of document.querySelectorAll('.side, .slab, .flip, .tag, input[data-pref="side"]')) if (!el.closest('#sides')) { faults.push(`lets a side speak outside its part: ${el.outerHTML.slice(0, 80)}`); break; }
-  for (const id of ['story', 'numbers', 'front', 'days', 'people', 'open', 'events', 'in-states', 'before']) {
+  for (const id of ['story', 'know', 'numbers', 'front', 'days', 'people', 'open', 'events', 'in-states', 'before']) {
     const el = main.querySelector(`#${id}`);
     if (sides && el && !(el.compareDocumentPosition(sides) & Node.DOCUMENT_POSITION_FOLLOWING)) faults.push(`shows the two sides before #${id}`);
   }
@@ -335,6 +335,70 @@ const PARTS = {
     }));
   },
 
+  // The whole life of a person: it stands before the two sides, every paragraph has a source, and it says where it comes from.
+  async lives() {
+    const whole = (await readdir(join(ROOT, 'content/lives'))).map((f) => f.slice(0, -5));
+    check(whole.length > 100, `there are whole lives (${whole.length})`);
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go('people');
+      for (const id of whole) {
+        const life = await read(`content/lives/${id}.json`);
+        await page.to(`person-${id}`);
+        const got = await page.evaluate(() => ({
+          parts: document.querySelectorAll('#story .part').length, bare: [...document.querySelectorAll('#story .part p:not(.date)')].filter((p) => !p.querySelector('.cite')).length,
+          know: document.querySelectorAll('#know .cards li').length, read: document.querySelectorAll('.to-read a').length, from: document.querySelector('#story .about-papers a')?.href,
+        }));
+        check(got.parts === life.story.length + 1 && !got.bare && got.know === life.know.length && got.read === life.read.length && /Indian_History$/.test(got.from), `${kind} ${id}: the whole life is shown (${JSON.stringify(got)})`);
+      }
+      const short = persons.find((name) => !whole.includes(name.slice(7)));
+      await page.to(short);
+      check(await page.locator('#story, #know').count() === 0, `${kind}: ${short} has only the short life`);
+      await page.context().close();
+    }));
+  },
+
+  // The search bar of every tab: it looks into the text, shows the place, and opens the page at that place. The index itself
+  // is checked in tools/test_search.mjs.
+  async search() {
+    const TABS = { home: 'grocers', states: 'Diviseema', people: 'Aayirathil Oruvan', about: 'Wikipedia' };       // words that stand in no title
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind, { saved: { side: 'right' } });
+      const ask = async (words) => { await page.locator('#find').fill(words); await page.waitForFunction((w) => { const mark = document.querySelector('.hit mark'); return mark && w.toLowerCase().startsWith(mark.textContent.toLowerCase().slice(0, 4)); }, words); };
+      await page.go('');
+      for (const [tab, words] of Object.entries(TABS)) {
+        await page.to(tab);
+        check(await page.locator('#find').isVisible() && await page.evaluate(() => document.querySelector('#find').getBoundingClientRect().bottom < innerHeight / 2), `${kind} ${tab}: the search bar stands at the top`);
+        await ask(words);
+        check(await page.locator('#tab-page').isHidden() && await page.locator('.hit').first().isVisible(), `${kind} ${tab}: the results take the place of the page`);
+        check(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1), `${kind} ${tab}: the results fit on the screen`);
+        const place = page.locator('.spots a').first();
+        const to = (await place.getAttribute('href')).slice(1);
+        await place.click(); await ready(page, to); await page.waitForSelector('.spot mark');
+        const at = await page.evaluate(() => { const b = document.querySelector('.spot mark').getBoundingClientRect(); return { top: b.top, room: innerHeight, focus: document.activeElement.className.includes('spot') }; });
+        check(at.top > 0 && at.top < at.room && at.focus, `${kind} ${tab}: a result opens ${to} at the words (${JSON.stringify(at)})`);
+        if (to === tab) continue;
+        await page.goBack(); await ready(page, tab);
+        check(await page.locator('#find').inputValue() === words && await page.locator('.hit').first().isVisible(), `${kind} ${tab}: Back finds the results again`);
+      }
+      await page.to('people'); await ask('Naxalbari');
+      await page.locator('[data-ask="states"]').click(); await ready(page, 'states');
+      check(await page.locator('#find').inputValue() === 'Naxalbari' && await page.locator('.hit').count() > 0, `${kind}: the words come along to another tab`);
+      await page.keyboard.press('Escape');
+      await page.locator('#find').focus(); await page.keyboard.press('Escape');
+      check(await page.locator('#tab-page').isVisible(), `${kind}: Escape brings the page back`);
+      await ask('Phailin'); await page.locator('[data-clear]').click();
+      check(await page.locator('#tab-page').isVisible() && await page.locator('#find').inputValue() === '', `${kind}: the button clears the search`);
+      // The words of the side that is hidden show it, and the choice of the reader stays.
+      await page.to('home'); await ask('kilo salt rupees weight');
+      await page.locator('.spots a[data-place$=".left"]').first().click(); await page.waitForSelector('.spot mark');
+      check(await page.locator('.spot mark').first().isVisible() && await page.evaluate(() => localStorage.getItem('bd.side')) === 'right', `${kind}: a place on the hidden side opens`);
+      await page.locator('#top [data-find]').click(); await ready(page, 'states').catch(() => null);
+      check(await page.locator('#find').evaluate((e) => document.activeElement === e), `${kind}: the button in the header leads to the search bar`);
+      await page.context().close();
+    }));
+  },
+
   // The Left / Both / Right switch.
   async switch() {
     const shows = (page) => page.evaluate(() => {
@@ -512,8 +576,8 @@ const PARTS = {
               const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
               return 0.2126 * r + 0.7152 * g + 0.0722 * b;
             };
-            const pairs = [['--ink', '--bg'], ['--ink2', '--bg'], ['--ink2', '--wash'], ['--ink', '--wash'], ['--fact', '--bg'], ['--fact', '--wash'], ['--L-on', '--L'], ['--R-on', '--R'], ['--L-text', '--L-wash'], ['--R-text', '--R-wash'], ['--L-text', '--bg'], ['--R-text', '--bg'], ['--ink', '--L-wash'], ['--ink', '--R-wash'], ['--L-text', '--L-line'], ['--R-text', '--R-line'], ['--ink', '--land']];
-            const band = [['--ink', '--bg'], ['--ink2', '--bg'], ['--fact', '--bg'], ['--ink', '--land'], ['--ink', '--wash']];
+            const pairs = [['--ink', '--bg'], ['--ink2', '--bg'], ['--ink2', '--wash'], ['--ink', '--wash'], ['--fact', '--bg'], ['--fact', '--wash'], ['--L-on', '--L'], ['--R-on', '--R'], ['--L-text', '--L-wash'], ['--R-text', '--R-wash'], ['--L-text', '--bg'], ['--R-text', '--bg'], ['--ink', '--L-wash'], ['--ink', '--R-wash'], ['--L-text', '--L-line'], ['--R-text', '--R-line'], ['--ink', '--land'], ['--ink', '--found']];
+            const band = [['--ink', '--found'], ['--ink', '--bg'], ['--ink2', '--bg'], ['--fact', '--bg'], ['--ink', '--land'], ['--ink', '--wash']];
             const ratio = (css, a, b, where) => { const [x, y] = [light(css, a), light(css, b)].sort((p, q) => q - p); return [`${a} on ${b}${where}`, (x + 0.05) / (y + 0.05)]; };
             return [...pairs.map(([a, b]) => ratio(root, a, b, '')), ...band.map(([a, b]) => ratio(head, a, b, ' in the dark band'))].filter(([, r]) => !(r >= 4.5)).map(([n, r]) => `${n} ${r.toFixed(2)}`);
           });
@@ -633,6 +697,9 @@ const PARTS = {
     });
     check(!missing.length, `files not saved for offline: ${missing}`);
     await page.context().setOffline(true);
+    await page.goto(`${SITE}#people`); await page.reload(); await ready(page, 'people');
+    await page.locator('#find').fill('Naxalbari');
+    check(await page.waitForSelector('.hit mark', { timeout: 8000 }).then(() => true, () => false), 'the search works without internet');
     for (const name of ['home', 'chapter-1', events[11], stories.at(-1), 'state-kerala', persons[0], 'about']) {
       await page.goto(`${SITE}#${name}`); await page.reload();
       const ok = await page.waitForFunction((n) => document.documentElement.dataset.shown === n && document.querySelector('#main h1') && !document.querySelector('#main a.button[href="#home"]'), name, { timeout: 8000 }).then(() => true, () => false);

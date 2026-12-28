@@ -7,9 +7,9 @@ export const LANGUAGES = { en: 'English' };
 let lang = 'en';
 let words = {};
 
-// Up to version 0.17 the saved copy for offline reading could give new code the old words once. Whoever comes from such a
-// version has no word with this key yet. Then the saved words are thrown away and read again.
-const NEWEST = 'states.order';
+// The saved copy for offline reading can give new code the old words once. Whoever comes from an older version has no word
+// with this key yet. Then the saved words are thrown away and read again.
+const NEWEST = 'find.hint';
 async function readAgain(url) {
   try {
     for (const name of await caches.keys()) if (name.startsWith('bharatha-')) await (await caches.open(name)).delete(url);

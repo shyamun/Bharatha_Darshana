@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 27 December 2026.
+Last updated: 28 December 2026.
 
 ## 1. What the owner wants
 
@@ -14,6 +14,8 @@ Last updated: 27 December 2026.
 6. **Names behind every answer.** Each Left and Right answer says which prominent leader or writer held that view. If a leader can be found for both sides, both are named.
 7. **The Centre and the states.** Every state has a page, and prominent stories get the full treatment from both sides. The owner will say later which states need more.
 8. **The states from A to Z**, with West Bengal at the end, and their lists set out properly. (This replaces the regions.)
+9. **A search bar in every tab** that searches the text, not only the headings.
+10. **The full life stories of the people** from the older project Itihāsa, with the political side where there is one. Whoever has no full story there stays as they are for now.
 
 ## 2. Where things stand
 
@@ -208,9 +210,16 @@ All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, becau
 - Papers after 1950. Of the Chronicle only weekly issues of 1951–1953 and 1956–1958 were found.
 - Some archives (Papers Past, the New York Times, NLB Singapore) do not allow programs to read them. A person can.
 
+### The whole lives of the people
+
+105 of the 308 people have their whole life on their page. The names of the other 203 are in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md). Also open:
+
+- The lives lean on one Wikipedia article each. What that article does not mention rests on Itihāsa alone. The books and pages under “More to read” have not been opened for this site. They could become sources of single paragraphs.
+- Seven facts on which the sources differ were left as they are. They are listed at the end of the same document.
+- Rule 8 of the editorial policy leaves out private life. A few lives of living people have a sentence of that kind from Itihāsa, for example the early marriage of Narendra Modi and the kidney that Lalu Prasad got from his daughter. The owner may want to take them out.
+
 ### Features that can come later
 
-- Search
 - A menu for languages
 - A timeline across all chapters, with the two headlines for each year
 - A page that follows one question (Kashmir, reservation, secularism, land) through all chapters
@@ -218,6 +227,8 @@ All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, becau
 
 ### Small things in the code
 
-- The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. Run `node tools/test_app.mjs states pages` where one is installed.
+- The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. So were the search bars and the whole lives (version 0.20). Run `node tools/test_app.mjs states lives search pages panels offline` where one is installed.
+- The pictures in the README (`docs/pictures/`) were taken before version 0.20. They still show the tab “Story” and no search.
+- The test `story` asks that the start page does not name a side. One number of Chapter 10 there is called “Seats of the four Left parties”.
 - The names on the map of the states still leave out Chandigarh, Assam and Nagaland, where there is no room for the letters.
-- "Story" in the menu opens the home page. It could remember the chapter that was read last.
+- "Chapters" in the menu opens the home page. It could remember the chapter that was read last.
