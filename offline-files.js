@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '8c50ec53d230';
+self.VERSION = '554902991efd';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -693,6 +693,12 @@ self.TONGUES = {
   "content/chapters/7.kn.json",
   "content/chapters/8.kn.json",
   "content/chapters/9.kn.json",
+  "content/events/1/bengal-famine.kn.json",
+  "content/events/1/cripps-mission.kn.json",
+  "content/events/1/elections-1945-46.kn.json",
+  "content/events/1/gandhi-jinnah-simla.kn.json",
+  "content/events/1/ina-red-fort.kn.json",
+  "content/events/1/quit-india.kn.json",
   "content/i18n/kn.done.json",
   "content/i18n/kn.json",
   "content/index.kn.json",
