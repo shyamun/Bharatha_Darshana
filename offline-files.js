@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '862df0fc9539';
+self.VERSION = 'd46d9a69866e';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -680,6 +680,19 @@ self.TONGUES = {
   "assets/fonts/anek-kannada.woff2",
   "assets/fonts/noto-serif-kannada.woff2",
   "content/about.kn.json",
+  "content/chapters/1.kn.json",
+  "content/chapters/10.kn.json",
+  "content/chapters/11.kn.json",
+  "content/chapters/12.kn.json",
+  "content/chapters/13.kn.json",
+  "content/chapters/2.kn.json",
+  "content/chapters/3.kn.json",
+  "content/chapters/4.kn.json",
+  "content/chapters/5.kn.json",
+  "content/chapters/6.kn.json",
+  "content/chapters/7.kn.json",
+  "content/chapters/8.kn.json",
+  "content/chapters/9.kn.json",
   "content/i18n/kn.done.json",
   "content/i18n/kn.json",
   "content/index.kn.json",
