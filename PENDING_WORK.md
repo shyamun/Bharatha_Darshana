@@ -13,6 +13,7 @@ Last updated: 27 December 2026.
 5. One chapter at a time: the owner approves a chapter, then gives directions for the next.
 6. **Names behind every answer.** Each Left and Right answer says which prominent leader or writer held that view. If a leader can be found for both sides, both are named.
 7. **The Centre and the states.** Every state has a page, and prominent stories get the full treatment from both sides. The owner will say later which states need more.
+8. **The states from A to Z**, with West Bengal at the end, and their lists set out properly. (This replaces the regions.)
 
 ## 2. Where things stand
 
@@ -217,4 +218,6 @@ All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, becau
 
 ### Small things in the code
 
+- The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. Run `node tools/test_app.mjs states pages` where one is installed.
+- The names on the map of the states still leave out Chandigarh, Assam and Nagaland, where there is no room for the letters.
 - "Story" in the menu opens the home page. It could remember the chapter that was read last.

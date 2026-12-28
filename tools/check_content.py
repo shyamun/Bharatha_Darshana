@@ -409,9 +409,6 @@ for meta in index.get("chapters", []):
     if drafts:
         print(f"\nChapter {meta['n']}: {meta['title']}, {len(drafts)} events in draft, not checked and not shown yet")
 
-listed = [sid for r in places.get("regions", []) for sid in r["states"]]
-if sorted(listed) != sorted(states):
-    err("states.json", f"every state belongs to exactly one region: {set(listed) ^ set(states)}")
 for sid, st in states.items():
     w = f"state {sid}"
     for k in ("name", "code", "was", "since"):

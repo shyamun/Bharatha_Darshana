@@ -1,6 +1,6 @@
 // Lets the site open and read without the internet.
 // The list of files is made by tools/make_lists.py (run it after adding or renaming a file).
-// Pages, scripts and styles come fresh from the network when it is there, and from the saved copy when
+// Pages, scripts, styles and the words of the interface come fresh from the network when it is there, and from the saved copy when
 // it is not. Text, data, fonts and pictures open from the saved copy at once and are refreshed quietly.
 importScripts('offline-files.js');            // sets self.FILES and self.VERSION
 
@@ -23,7 +23,7 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
-const fresh = (path) => path.endsWith('/') || /\.(html|js|css|webmanifest)$/.test(path);
+const fresh = (path) => path.endsWith('/') || path.includes('/i18n/') || /\.(html|js|css|webmanifest)$/.test(path);
 
 self.addEventListener('fetch', (event) => {
   const { request } = event;
