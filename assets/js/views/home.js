@@ -31,7 +31,7 @@ export async function home() {
     html: `<header class="head hero"><div class="in"><div><h1 tabindex="-1">${t('home.title')}</h1><p class="span">${esc(index.span)}</p></div>
         <div><p class="lead">${t('home.lead')}</p><a class="button" href="#chapter-1">${t('home.start')}${icon('next')}</a></div></div>
         <ul class="faces in" aria-label="${t('home.faces')}">${faces}</ul></header>
-      ${draftNote()}
+      ${draftNote('index')}
       <section class="glance" id="glance" data-keep aria-labelledby="glance-h"><div class="in"><header><h2 id="glance-h">${t('home.glance')}</h2><p>${t('home.glance.text')}</p></header><ol>${glance}</ol></div></section>
       <section class="band" id="chapters"><div class="in"><h2>${t('home.story')}</h2><p class="lede">${t(whole > 1 ? 'home.chapters.many' : 'home.chapters.one', { n: whole })}${growing.map((c) => ` ${t('home.chapters.growing', { n: c.n })}`).join('')}</p><ol class="told">${story}</ol></div></section>
       ${soon ? `<section class="band wash" id="soon"><div class="in"><h2>${t('home.soon')}</h2><ol class="soon">${soon}</ol></div></section>` : ''}

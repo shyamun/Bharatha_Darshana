@@ -46,6 +46,15 @@
  "view.laptop": "Laptop",
  "view.phone": "Phone",
 
+ "lang.legend": "Language",
+ "lang.en": "English",
+ "lang.kn": "ಕನ್ನಡ",
+ "lang.done": "This page was translated from English. Quotes and newspaper reports are translated too, and the English page has the original words.",
+ "lang.english": "Read it in English",
+ "lang.missing": "This page is not translated yet, so it stands here in English.",
+ "lang.failed": "This language could not be loaded. Please check the connection and try again.",
+ "original": "The words in English",
+
  "size.legend": "Text size",
  "size.0.9": "Small",
  "size.1": "Normal",

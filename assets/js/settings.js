@@ -1,4 +1,4 @@
-// The reader's four choices: whose telling, colours, layout and text size.
+// The reader's five choices: whose telling, language, colours, layout and text size.
 // Every control on the page is a set of radio buttons marked data-pref, so the header, the settings
 // sheet and the home page always show the same choice.
 import { $$, debounce, icon, root } from './util.js';
@@ -12,6 +12,7 @@ export const onChange = (fn) => listeners.push(fn);
 
 const LOOK = {
   side: { left: '', both: '', right: '' },
+  lang: { en: '', kn: '' },
   theme: { light: 'sun', dark: 'moon', device: 'device' },
   view: { auto: 'auto', laptop: 'laptop', phone: 'phone' },
 };
@@ -101,6 +102,8 @@ export function initSettings() {
   document.addEventListener('click', (e) => {
     const button = e.target.closest('button[data-flip]');
     if (button) setPref('side', button.dataset.flip, { from: button });
+    const tongue = e.target.closest('button[data-lang]');
+    if (tongue) setPref('lang', tongue.dataset.lang);
   });
   window.addEventListener('resize', debounce(applyLayout, 120));
   window.addEventListener('orientationchange', () => setTimeout(applyLayout, 200));

@@ -3,7 +3,7 @@
 // The index is made by tools/make_search.py. It is read only when somebody searches: first the list of pages, then for each
 // word the one file with its first letter. The sentences themselves come from the files of the pages that are shown.
 import { $, $$, debounce, esc, getJSON, icon, root } from './util.js';
-import { content, t } from './i18n.js';
+import { content, language, t } from './i18n.js';
 import { prefs, setPref } from './settings.js';
 import { covered } from './place.js';
 
@@ -14,11 +14,14 @@ const asked = Object.fromEntries(Object.keys(TABS).map((tab) => [tab, { text: ''
 
 // ---- words. The twin of words() and said() in tools/make_search.py; tools/test_search.mjs compares them ----
 const L = 'A-Za-zÀ-ɏḀ-ỿ';
-const WORD = new RegExp(`(?:[${L}]\\.[ \\u00a0]?){2,}|[0-9]+(?:,[0-9]+)*(?:\\.[0-9]+)?(?![${L}0-9])|[${L}0-9]+(?:[’'][${L}]+)*`, 'g');
-const STOP = new Set('a an and are as at be been but by for from had has have he her his in is it its not of on or she that the their there they this to was were which who will with'.split(' '));
+const K = '\\u0c80-\\u0ce5\\u0cf1-\\u0cf3\\u200c\\u200d';             // Kannada: letters, vowel signs, and the two marks without a shape
+const WORD = new RegExp(`(?:[${L}]\\.[ \\u00a0]?){2,}|(?:[${K}]{1,4}\\.){2,}|[${K}]+|[0-9]+(?:,[0-9]+)*(?:\\.[0-9]+)?(?![${L}0-9])|[${L}0-9]+(?:[’'][${L}]+)*`, 'g');
+const STOP = new Set('a an and are as at be been but by for from had has have he her his in is it its not of on or she that the their there they this to was were which who will with'.split(' ')
+  .concat('ಮತ್ತು ಈ ಆ ಅದು ಇದು ಅವು ಇವು ಒಂದು ಅವರು ಅವರ ಅವರನ್ನು ಹಾಗೂ ಅಥವಾ ಆದರೆ ಎಂದು ಎಂಬ ಅದರ ಇದರ ಇದೆ ಇತ್ತು ತಮ್ಮ ಕೂಡ ಎಂದರು'.split(' ')));
 const FIELDS = ['d', 'h', 'sub', 'from', 'who', 'role', 'when', 'q', 'k', 'v', 't', 'a', 'text', 'note'];
 export const unlink = (text) => text.replace(/\{#?[a-z0-9-]+\|([^{}|]+)\}/g, '$1');
 const plain = (piece) => {
+  if (/^[\u0c80-\u0cff]/.test(piece)) return piece.normalize('NFC').replace(/[.\u200c\u200d]/g, '');
   const word = piece.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']s$/, '');
   return word.replace(/^\d/.test(word) ? /[’',\s]/g : /[’'.\s]/g, '');
 };
@@ -29,8 +32,10 @@ export const said = (x) => leaves(x).join(' ');
 export const walk = (data, path) => path.split('.').reduce((x, k) => x?.[k], data);
 
 // What somebody typed: "v p singh" means the initials V. P.
+const NAMES = 'ಎ ಬಿ ಸಿ ಡಿ ಇ ಎಫ್ ಜಿ ಎಚ್ ಐ ಜೆ ಕೆ ಎಲ್ ಎಂ ಎನ್ ಒ ಪಿ ಆರ್ ಎಸ್ ಟಿ ಯು ವಿ ಡಬ್ಲ್ಯೂ ವೈ'.split(' ').join('|');      // ವಿ ಪಿ ಸಿಂಗ್ means ವಿ.ಪಿ. too
 export function wanted(text) {
-  const joined = text.replace(new RegExp(`(^|\\s)([${L}](?:\\s+[${L}])+)(?=\\s|$)`, 'g'), (all, before, letters) => before + letters.replace(/\s+/g, ''));
+  const joined = text.replace(new RegExp(`(^|\\s)((?:${NAMES})(?:\\s+(?:${NAMES}))+)(?=\\s|$)`, 'g'), (all, before, letters) => before + letters.replace(/\s+/g, ''))
+    .replace(new RegExp(`(^|\\s)([${L}](?:\\s+[${L}])+)(?=\\s|$)`, 'g'), (all, before, letters) => before + letters.replace(/\s+/g, ''));
   return [...new Set(words(joined))];
 }
 
@@ -38,27 +43,33 @@ export function wanted(text) {
 export function fits(word, want) {
   if (word === want) return 2;
   if (want.length > 2 && word.startsWith(want)) return 1;
+  // Kannada bends the end of a word: ಕಾನೂನು, ಕಾನೂನಿನ
+  if (want.length > 3 && /[\u0cbf\u0cc1\u0cc2\u0ccd]$/.test(want) && word.startsWith(want.slice(0, -1))) return 1;
   return want.length > 4 && want.endsWith('s') && word === want.slice(0, -1) ? 1 : 0;
 }
 
 // ---- the index ----
+const shelf = () => `content/search/${language() === 'en' ? '' : `${language()}/`}`;     // every language has an index of its own
 let ready = null;
 async function theIndex() {
-  if (ready) return ready;
-  const { files, pages } = await getJSON('content/search/pages.json');
+  if (ready?.of === language()) return ready;
+  const of = language();
+  const { files, pages } = await getJSON(`${shelf()}pages.json`);
   let first = 0;
   const list = pages.map(([address, tabs, paths], order) => {
     const page = { address, tabs, order, title: first, first: first + 2, paths: paths.split(' ') };       // the title, what stands beside it, then the passages
     first += page.paths.length + 2;
     return page;
   });
-  ready = { pages: list, total: first, files: new Set(files.split(' ')) };
+  ready = { of, pages: list, total: first, files: new Set(files.split(' ')) };
   return ready;
 }
 
+// The name of a file has only plain letters: ಕಾ is c95cbe.
+export const fileOf = (start) => [...start].map((c) => (c > '\u0c7f' ? c.codePointAt(0).toString(16) : c)).join('');
 async function wordsLike(word, { files }) {
-  const name = files.has(word.slice(0, 2)) ? word.slice(0, 2) : word[0];
-  return files.has(name) ? getJSON(`content/search/${name}.json`) : {};
+  const name = [word.slice(0, 2), word[0]].map(fileOf).find((x) => files.has(x));
+  return name ? getJSON(`${shelf()}${name}.json`) : {};
 }
 
 function marks(list, total, how) {
@@ -200,7 +211,7 @@ export function stretch(text, list) {
   const count = (a) => new Set(hits.filter((x) => x.from >= a.from && x.to <= a.from + ROOM - 40).map((x) => x.want)).size;
   const best = hits.reduce((a, b) => (count(b) > count(a) ? b : a));
   const before = text.slice(0, best.from);
-  const ends = [...before.matchAll(/[a-z0-9’”)]{2}[.?!]”? /g)].at(-1);           // not after initials: V. P. Singh
+  const ends = [...before.matchAll(/(?:[a-z0-9’”)]{2}|[\u0c80-\u0cff\u200c]{4}[’”)]?)[.?!]”? /g)].at(-1);           // not after initials: V. P. Singh
   const sentence = ends ? ends.index + ends[0].length : 0;
   let from = sentence;
   if (best.from - from > 90) from = text.indexOf(' ', best.from - 60) + 1;

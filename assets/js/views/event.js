@@ -5,7 +5,7 @@ import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { cite, sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
-import { agreed, dayList, draftNote, duo, figures, flipTo, jump, pageTools, para, quote, rich, says, sides, storyText, tag, whoIsWho } from '../parts.js';
+import { agreed, dayList, draftNote, duo, figures, flipTo, jump, pageTools, para, quote, rich, says, sides, storyText, tag, tongue, whoIsWho } from '../parts.js';
 
 export async function event(n, id) {
   const [ch, ev, { people, events }, { papers }] = await Promise.all([content(`chapters/${n}`), content(`events/${n}/${id}`), content('list'), content('index')]);
@@ -40,13 +40,13 @@ export async function event(n, id) {
   return {
     title: ev.title,
     nav: ev.state ? 'states' : 'home',
-    html: `<article>
+    html: `<article${tongue(`events/${n}/${id}`)}>
       <header class="head"><div class="in"><div class="head-text">
         <p class="crumbs"><a href="#chapter-${n}">${t('ch.word')} ${n}: ${esc(ch.title)}</a> <span>${where}</span></p>
         <h1 tabindex="-1">${esc(ev.title)}</h1><p class="years">${esc(ev.when)}<span>${esc(ev.place)}</span></p>
         <p class="lead" data-say>${esc(ev.oneLine)}</p>${pageTools(ev.title)}</div>${map}</div>
         <nav class="ticks in" aria-label="${t(ev.state ? 'ev.all.states' : 'ev.all')}">${ticks}</nav></header>
-      ${draftNote()}
+      ${draftNote(`events/${n}/${id}`)}
       ${jump([['story', t('ev.story')], ['numbers', t('ev.numbers')], ['days', t('ev.days')], ['people', t('ev.people')], ['open', t('ev.disputed')], ['sides', t('sides.short')], ['outside', t('ev.outside')], ['sources', t('sources.title')]])}
       ${ev.care ? `<div class="in"><p class="care"><b>${t('ev.care')}</b> ${esc(ev.care)}</p></div>` : ''}
       <div class="band flow in"><section class="main story" id="story"><h2>${t('ev.story')}</h2>${story}</section>

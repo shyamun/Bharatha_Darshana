@@ -3,7 +3,7 @@
 import { $, $$, esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { sourceList } from '../cite.js';
-import { draftNote, duo, flipTo, jump, pageTools, para, personCard, picture, rich, sides, storyText, tag } from '../parts.js';
+import { draftNote, duo, flipTo, jump, pageTools, para, personCard, picture, rich, sides, storyText, tag, tongue } from '../parts.js';
 
 const CAMPS = ['left', 'centre', 'right', 'outside', 'british'];
 
@@ -18,7 +18,7 @@ export async function people() {
   return {
     title: t('nav.people'),
     html: `<header class="head"><div class="in one"><div class="head-text"><h1 tabindex="-1">${t('people.title')}</h1><p class="lead">${t('people.lead')}</p></div></div></header>
-      ${draftNote()}<div class="in people-list">${groups}
+      ${draftNote('people')}<div class="in people-list">${groups}
       <div class="only-camp"><p>${t('people.filter')}</p><div class="chips" role="group" aria-label="${t('people.filter')}">${chips}</div></div></div>`,
     ready(main) {
       $('.chips', main).addEventListener('click', (e) => {
@@ -62,11 +62,11 @@ export async function person(id) {
   const seen = p.left || p.right ? sides({ title: t('people.views'), text: t(`people.camp.${p.camp}`), inside: duo('', view('left'), view('right'), 'ask no-mid') }) : '';
   return {
     title: p.name,
-    html: `<article><header class="head person"><div class="in"><div class="portrait">${picture(p, 240)}</div><div class="names">
+    html: `<article${tongue(life ? `lives/${id}` : 'people')}><header class="head person"><div class="in"><div class="portrait">${picture(p, 240)}</div><div class="names">
       <p class="crumbs"><a href="#people">${t('nav.people')}</a></p>
       <h1 tabindex="-1">${esc(p.name)}</h1><p class="years">${esc(p.life)}<span>${esc(p.role)}</span></p></div>
       <div class="life">${bio}${pageTools(p.name)}${credit}</div></div></header>
-      ${draftNote()}
+      ${draftNote(life ? `lives/${id}` : 'people')}
       ${whole ? jump([['story', t('people.life')], ...(life === 'failed' ? [] : [['know', t('people.know')]]), ...(events || places ? [['appears', t('people.events')]] : []), ...(seen ? [['sides', t('sides.short')]] : []), ['sources', t('sources.title')]]) : ''}${whole}
       ${events || places ? `<section class="band${whole ? ' wash' : ''}" id="appears"><div class="in"><h2>${t('people.events')}</h2><ul class="links">${events}${places}</ul></div></section>` : ''}${seen}${sourceList()}</article>`,
   };

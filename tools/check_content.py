@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 import make_lists
+import translate
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -49,6 +50,11 @@ def load(path):
     except json.JSONDecodeError as e:
         err(path.relative_to(ROOT), f"not valid JSON (line {e.lineno}: {e.msg})")
     return None
+
+
+def english(*folder):
+    """The files of a folder, without the translations: quit-india.json, not quit-india.kn.json."""
+    return sorted(p for p in CONTENT.joinpath(*folder).glob("*.json") if "." not in p.stem)
 
 
 def words(text):
@@ -408,7 +414,7 @@ def check_chapter(meta):
     for pid in set(ch["cast"]) & set(ch["later"]):
         err(w, f"{pid} is in both cast and later")
 
-    files = {p.stem for p in (CONTENT / "events" / str(n)).glob("*.json")}
+    files = {p.stem for p in english("events", str(n))}
     listed = ch["events"] + ch["states"]
     for missing in files - set(listed):
         err(w, f"event file {missing} is not listed in the chapter")
@@ -446,7 +452,7 @@ for meta in index.get("chapters", []):
     if meta.get("ready"):
         check_chapter(meta)
         continue
-    drafts = sorted((CONTENT / "events" / str(meta.get("n"))).glob("*.json"))      # not shown to readers yet
+    drafts = english("events", str(meta.get("n")))      # not shown to readers yet
     for path in drafts:
         check_sources(f"draft {path.stem}", cited(load(path)))
     if drafts:
@@ -473,7 +479,7 @@ for sid, st in states.items():
             err(w, f"says nothing about chapter {meta['n']}")
         for i, x in enumerate(facts or []):
             check_block(f"{w}.{meta['n']}[{i}]", x, ("d", "t"))
-for p in (CONTENT / "states").glob("*.json"):
+for p in english("states"):
     if p.stem not in states:
         err(f"state {p.stem}", "is not listed in states.json")
 
@@ -504,23 +510,32 @@ for pid, p in people.items():
             if not img.get(k):
                 err(w, f"picture has no {k}")
 
-lives = sorted((CONTENT / "lives").glob("*.json"))
+lives = english("lives")
 for path in lives:
     check_life(path.stem, load(path) or {})
 
-try:
-    fresh = make_lists.build_list()
-    if (CONTENT / "list.json").read_text(encoding="utf-8") != fresh:
-        err("list.json", "is old. Run python3 tools/make_lists.py")
-except (KeyError, FileNotFoundError) as e:
-    err("list.json", f"cannot be made: {e!r}")
-
-try:
-    index_now = make_lists.build_search()
-    if {p.name: p.read_text(encoding="utf-8") for p in (CONTENT / "search").glob("*.json")} != index_now:
-        err("search", "the index of the search is old. Run python3 tools/make_lists.py")
-except (KeyError, FileNotFoundError) as e:
-    err("search", f"the index cannot be made: {e!r}")
+for lang in ("en", *make_lists.LANGUAGES):
+    own, folder = ("list.json", "search") if lang == "en" else (f"list.{lang}.json", f"search/{lang}")
+    try:
+        if not (CONTENT / own).exists() or (CONTENT / own).read_text(encoding="utf-8") != make_lists.build_list(lang):
+            err(own, "is old. Run python3 tools/make_lists.py")
+        if {p.name: p.read_text(encoding="utf-8") for p in (CONTENT / folder).glob("*.json")} != make_lists.build_search(lang):
+            err(folder, "the index of the search is old. Run python3 tools/make_lists.py")
+    except (KeyError, FileNotFoundError) as e:
+        err(own, f"cannot be made: {e!r}")
+    if lang == "en":
+        continue
+    if (CONTENT / "i18n" / f"{lang}.done.json").read_text(encoding="utf-8") != make_lists.build_done(lang):
+        err(f"i18n/{lang}.done.json", "is old. Run python3 tools/make_lists.py")
+    ours, theirs = load(CONTENT / "i18n" / "en.json"), load(CONTENT / "i18n" / f"{lang}.json")
+    for key in ours.keys() ^ theirs.keys():
+        err(f"i18n/{lang}.json", f"'{key}' is only in one of the two files of words")
+    for key in ours.keys() & theirs.keys():
+        if sorted(re.findall(r"\{\w+\}", ours[key])) != sorted(re.findall(r"\{\w+\}", theirs[key])):
+            err(f"i18n/{lang}.json", f"'{key}' has other places to fill than the English")
+    for name, fault, how in translate.check(lang):
+        (err if how == "error" else warn)(f"{name}.{lang}", fault)
+    print(f"\n{lang}: {sum((CONTENT / f'{x}.{lang}.json').exists() for x in translate.names())} of {len(translate.names())} files are translated")
 
 # Readers who come back see an update only when the version has changed with it.
 version = make_lists.build_version()[1]

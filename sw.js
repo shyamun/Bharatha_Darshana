@@ -5,18 +5,36 @@
 // it is there. Text, data, fonts and pictures open from the saved copy at once, but only while the page that asks is of the same
 // version. After an update they come from the network too, so that a reader who comes back sees the new site whole on the first
 // visit. Without the network the saved copy is used for everything.
-importScripts('offline-files.js');            // sets self.FILES and self.VERSION
+importScripts('offline-files.js');            // sets self.FILES, self.TONGUES and self.VERSION
 
 const NAME = `bharatha-whole-${self.VERSION}`; // up to version 0.20 it was bharatha-<version>, see read() in assets/js/util.js
 const MARK = 'assets/js/version.js';
 const PATIENCE = 4000;                        // how long to wait for the version online, in milliseconds
 
+// English is saved for everybody. Another language is saved for whoever reads in it: the page says which one it is, and that is
+// kept on a shelf of its own, so that the next version is saved in that language too.
+const TONGUES = 'tongues';
+const chosen = async () => (!(await caches.keys()).includes(TONGUES) ? [] : await (await caches.open(TONGUES)).keys()).map((request) => new URL(request.url).pathname.split('/').pop());
+// One by one, so a single missing file does not stop the rest.
+const save = (cache, files) => Promise.all(files.map((file) => cache.add(new Request(file, { cache: 'reload' })).catch(() => null)));
+
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
-    const cache = await caches.open(NAME);
-    // One by one, so a single missing file does not stop the rest.
-    await Promise.all(self.FILES.map((file) => cache.add(new Request(file, { cache: 'reload' })).catch(() => null)));
+    const more = (await chosen()).flatMap((tongue) => self.TONGUES[tongue] || []);
+    await save(await caches.open(NAME), [...self.FILES, ...more]);
     await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('message', (event) => {
+  const files = self.TONGUES[event.data?.tongue];
+  if (!files) return;
+  event.waitUntil((async () => {
+    await (await caches.open(TONGUES)).put(event.data.tongue, new Response(''));
+    const cache = await caches.open(NAME);
+    const missing = [];
+    for (const file of files) if (!await cache.match(file)) missing.push(file);
+    if (await upToDate()) await save(cache, missing);
   })());
 });
 

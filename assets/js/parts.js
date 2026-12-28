@@ -1,6 +1,6 @@
 // Pieces of a page that several views share.
 import { $, $$, esc, icon } from './util.js';
-import { t } from './i18n.js';
+import { t, language, translated } from './i18n.js';
 import { cite, source } from './cite.js';
 import { control } from './settings.js';
 import { keepPlace } from './place.js';
@@ -27,13 +27,17 @@ export const storyText = (parts, news = [], papers = {}) => parts.map((part, i) 
 // square brackets, and the note below, is ours.
 function cutting(n) {
   const paper = source(n.s[0]);
-  const [day, page] = paper.d.split(', ');
+  const [name, day, page] = n.paper || [paper.t, ...paper.d.split(', ')];
   const text = n.t.map((words, i) => `<p data-say>${i || !n.from ? '' : `<span class="from">${esc(n.from)}:</span> `}${esc(words).replace(/\[[^\]]+\]/g, '<span class="ours">$&</span>')}${i === n.t.length - 1 ? cite(n.s) : ''}</p>`).join('');
-  return `<figure class="cutting" data-keep><figcaption data-say><b>${esc(paper.t)}</b> <span>${esc(day)}</span> <span>${esc(page)}</span></figcaption>
+  return `<figure class="cutting" data-keep><figcaption data-say><b>${esc(name)}</b> <span>${esc(day)}</span> <span>${esc(page)}</span></figcaption>
     <blockquote><h4 data-say>${esc(n.h)}</h4>${n.sub ? `<p class="deck">${esc(n.sub)}</p>` : ''}${text}</blockquote>
+    ${n.o ? original([n.o.h, n.o.sub, ...n.o.t]) : ''}
     ${n.note ? `<p class="note" data-say><b>${t('news.note')}</b> ${esc(n.note.t)}${cite(n.note.s)}</p>` : ''}
     <a class="printed" href="${esc(paper.u)}" target="_blank" rel="noopener">${t(page ? 'news.page' : 'news.whole')}${icon('out')}</a></figure>`;
 }
+
+// What was really said or printed, under its translation.
+const original = (lines) => `<details class="original"><summary>${t('original')}${icon('down')}</summary><div lang="en">${lines.filter(Boolean).map((x) => `<p>${esc(x)}</p>`).join('')}</div></details>`;
 
 // The names of the papers a list of headlines comes from.
 export const papersOf = (list, papers) => {
@@ -80,7 +84,9 @@ export function duo(middle, left, right, cls = '') {
     <div class="side R" data-keep><div>${right}</div></div></div>`;
 }
 
-const initials = (name) => { const w = name.replace(/^(Master|Lord|Sheikh|Swami|Acharya|Sir|Sant|Sardar) /, '').split(' '); return w[0][0] + (w.length > 1 ? w[w.length - 1][0] : ''); };
+// ಜವಾಹರಲಾಲ್ ನೆಹರೂ is ಜನೆ: a letter of Kannada goes with its vowel.
+const initials = (name) => { if (/^[\u0c80-\u0cff]/.test(name)) { const k = name.replace(/^(ಮಾಸ್ಟರ್|ಲಾರ್ಡ್|ಶೇಖ್|ಸ್ವಾಮಿ|ಸಂತ|ಸರ್ದಾರ್|ಮಹಂತ) /, '').split(/[ .]+/); return [k[0], k.length > 1 ? k.at(-1) : ''].map((w) => w.match(/^.\p{M}*/u)?.[0].replace(/\u0ccd$/, '') || '').join(''); }
+  const w = name.replace(/^(Master|Lord|Sheikh|Swami|Acharya|Sir|Sant|Sardar) /, '').split(' '); return w[0][0] + (w.length > 1 ? w[w.length - 1][0] : ''); };
 export const picture = (person, size = 120) => person.img
   ? `<img src="${esc(person.img.src)}" alt="" width="${size}" height="${Math.round(size * 1.2)}" loading="lazy" decoding="async">`
   : `<span class="letters" aria-hidden="true">${esc(initials(person.name))}</span>`;
@@ -102,7 +108,7 @@ export const says = (by, people) => (!by?.length ? '' : `<ul class="says" aria-l
 export const quote = (v, people) => {
   const person = people[v.p];
   const who = `<span><b>${esc(v.who)}</b> ${esc(v.role)}, ${esc(v.when)}</span>`;
-  return `<figure class="quote"><blockquote data-say>“${esc(v.text).replace(/( \([^()]*\))?$/, '”$1')}${cite(v.s)}</blockquote><figcaption>${person ? `<a href="#person-${v.p}">${mini(person)}${who}</a>` : who}</figcaption></figure>`;
+  return `<figure class="quote"><blockquote data-say>“${esc(v.text).replace(/( \([^()]*\))?$/, '”$1')}${cite(v.s)}</blockquote>${v.o ? original([`“${v.o}”`]) : ''}<figcaption>${person ? `<a href="#person-${v.p}">${mini(person)}${who}</a>` : who}</figcaption></figure>`;
 };
 
 // One line in a list of events: when, what happened, and one number that sticks.
@@ -124,7 +130,11 @@ export function pageTools(name) {
     <a href="${esc(reportLink(name))}" target="_blank" rel="noopener">${icon('flag')}<span>${t('tool.report')}</span></a></div>`;
 }
 
-export const draftNote = () => `<p class="draft"><b>${t('draft.word')}</b> ${t('draft.text')}</p>`;
+// file: the content file of the page. In another language the note says that this is a translation, or that there is none yet.
+export const draftNote = (file) => `<p class="draft"><b>${t('draft.word')}</b> ${t('draft.text')}${language() === 'en' ? ''
+  : translated(file) ? ` ${t('lang.done')} <button type="button" data-lang="en">${t('lang.english')}</button>` : ` <b>${t('lang.missing')}</b>`}</p>`;
+// Text that is still in English says so to a screen reader and to the voice that reads aloud.
+export const tongue = (file) => (translated(file) ? '' : ' lang="en"');
 
 export const jump = (items, cls = '') => `<nav class="jump ${cls}" aria-label="${t('jump.label')}"><div class="in">${
   items.map(([id, label]) => `<button type="button" data-goto="${id}">${label}</button>`).join('')}</div></nav>`;

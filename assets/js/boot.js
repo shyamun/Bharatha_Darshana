@@ -6,7 +6,8 @@
     side: ['both', 'left', 'right'],            // first one is the default
     theme: ['device', 'light', 'dark'],
     view: ['auto', 'laptop', 'phone'],
-    size: ['1', '0.9', '1.12', '1.25', '1.4']
+    size: ['1', '0.9', '1.12', '1.25', '1.4'],
+    lang: ['en', 'kn']
   };
   var BD = window.BD = { choices: CHOICES, prefs: {} };
 
@@ -18,9 +19,12 @@
     BD.prefs[name] = CHOICES[name].indexOf(v) >= 0 ? v : CHOICES[name][0];
   });
 
-  // A shared link can carry a side: #1-quit-india--left
-  var inLink = (location.hash.split('--')[1] || '');
-  if (CHOICES.side.indexOf(inLink) >= 0) BD.prefs.side = inLink;
+  // A shared link can carry a side and a language: #1-quit-india--left--kn
+  BD.inLink = function (name) {
+    return location.hash.split('--').slice(1).filter(function (x) { return CHOICES[name].indexOf(x) >= 0; })[0];
+  };
+  BD.prefs.side = BD.inLink('side') || BD.prefs.side;
+  BD.prefs.lang = BD.inLink('lang') || BD.prefs.lang;
 
   BD.framed = (function () {
     try { return window.self !== window.top; } catch (e) { return true; }
@@ -43,6 +47,7 @@
     return !!window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
   };
 
+  root.setAttribute('lang', BD.prefs.lang);
   root.setAttribute('data-side', BD.prefs.side);
   root.setAttribute('data-mode', BD.isDark() ? 'dark' : 'light');
   root.setAttribute('data-layout', BD.layoutFor(BD.prefs.view));

@@ -9,6 +9,9 @@
 @font-face { font-family: Eczar; src: url(../fonts/eczar.woff2) format("woff2"); font-weight: 400 800; font-display: swap; }
 @font-face { font-family: Martel; src: url(../fonts/martel-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: Martel; src: url(../fonts/martel-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+/* only the letters of Kannada. Latin letters and numbers come from the typefaces above in every language */
+@font-face { font-family: "Anek Kannada"; src: url(../fonts/anek-kannada.woff2) format("woff2"); font-weight: 100 800; font-display: swap; unicode-range: U+0C80-0CFF, U+200C-200D, U+25CC; }
+@font-face { font-family: "Noto Serif Kannada"; src: url(../fonts/noto-serif-kannada.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0C80-0CFF, U+200C-200D, U+25CC; }
 
 :root {
   color-scheme: light;
@@ -21,6 +24,11 @@
   --head: Eczar, "Noto Serif", Georgia, serif;
   --read: Martel, "Noto Serif", Georgia, serif;
   --gut: 16px; --bar: 60px; --spine: 240px;
+}
+:root[lang="kn"] {
+  --ui: "Anek Latin", "Anek Kannada", "Noto Sans Kannada", "Nirmala UI", system-ui, sans-serif;
+  --head: Eczar, "Noto Serif Kannada", "Noto Sans Kannada", "Nirmala UI", serif;
+  --read: Martel, "Noto Serif Kannada", "Noto Sans Kannada", "Nirmala UI", serif;
 }
 :root[data-mode="dark"] {
   color-scheme: dark;
@@ -77,6 +85,8 @@ main [id] { scroll-margin-top: 10px; }
 .tools { margin-left: auto; display: flex; align-items: center; gap: 12px; }
 .inline { display: flex; gap: 10px; }
 .round { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; background: none; border: 1.5px solid var(--line); border-radius: 8px; font-size: 18px; }
+.tongue { height: 44px; padding: 0 11px; background: none; border: 1.5px solid var(--line); border-radius: 8px; font: 600 16px/1 var(--ui); white-space: nowrap; }
+.tongue:hover { border-color: var(--ink2); } .tongue[lang="kn"] { font-family: "Anek Latin", "Noto Sans Kannada", "Nirmala UI", "Kannada Sangam MN", system-ui, sans-serif; }
 .round:hover { border-color: var(--ink2); } a.round { color: inherit; text-decoration: none; }
 
 .seg { display: inline-flex; margin: 0; padding: 3px; gap: 2px; border: 1.5px solid var(--ink); border-radius: 8px; background: var(--bg); }
@@ -122,7 +132,7 @@ main [id] { scroll-margin-top: 10px; }
 .map a { cursor: pointer; } .map a:hover .pin, .map a:focus-visible .pin { r: 9px; } .map a:hover text { text-decoration: underline; }
 .ticks { display: none; }
 .draft { background: var(--wash); color: var(--ink2); padding: .65rem var(--gut); font-size: .9375rem; line-height: 1.4; }
-.draft b { color: var(--ink); }
+.draft b { color: var(--ink); } .draft button { padding: .3rem 0; background: none; border: 0; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
 .jump { border-bottom: 1px solid var(--line); background: var(--bg); }
 .jump .in { display: flex; gap: 2px; overflow-x: auto; padding: 0 calc(var(--gut) - 10px); scrollbar-width: none; }
 .jump button { flex: none; background: none; border: 0; padding: 13px 10px; font-size: 1rem; font-weight: 550; color: var(--ink2); }
@@ -245,6 +255,8 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 .cutting .from { font-variant-caps: all-small-caps; letter-spacing: .03em; font-size: 1.08em; }
 .cutting .ours { font: .9688rem/1 var(--ui); color: var(--ink2); }
 .part .cutting .note { margin-top: .9rem; padding-top: .6rem; border-top: 1px solid var(--ink2); font: 1rem/1.45 var(--ui); }
+.original { margin-top: .5rem; font-size: .9688rem; } .original summary { display: inline-flex; align-items: center; gap: .4rem; min-height: 40px; cursor: pointer; list-style: none; color: var(--ink2); font-weight: 600; }
+.original summary::-webkit-details-marker { display: none; } .original[open] .ic { transform: rotate(180deg); } .original > div { padding: .2rem 0 .4rem .8rem; border-left: 2px solid var(--line); } .original p + p { margin-top: .4rem; }
 .printed { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; margin-top: .2rem; font-size: .9688rem; font-weight: 600; }
 .printed .ic { font-size: .8em; }
 .about-papers { margin-top: 1.6rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--ink2); font-size: .9688rem; line-height: 1.45; }
@@ -607,14 +619,14 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
   [data-layout="laptop"] .state-row { grid-template-columns: 17rem minmax(0, 1fr); gap: 2rem; } [data-layout="laptop"] .story-list { columns: 1; }
   [data-layout="laptop"] .told > li { grid-template-columns: 11.5rem minmax(0, 1fr) 15rem; gap: 2.25rem; } [data-layout="laptop"] .told .years { font-size: 2.6rem; }
 }
-/* the bar with the name is 830 pixels wide */
-@media (max-width: 939px) { [data-layout="laptop"] .brand span { display: none; } }
+/* the bar with the name is about 915 pixels wide */
+@media (max-width: 1019px) { [data-layout="laptop"] .brand span { display: none; } }
 
 /* ---- phone layout ---- */
 [data-layout="phone"] body { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }
 [data-layout="phone"] .menu, [data-layout="phone"] .inline, [data-layout="phone"] .only-laptop { display: none; }
-/* the name, the search and the settings have to fit beside each other on a phone of 360 pixels */
-[data-layout="phone"] .brand { font-size: 18px; gap: 8px; } [data-layout="phone"] .tools { gap: 8px; }
+/* the name, the other language, the search and the settings have to fit beside each other on a phone of 360 pixels */
+[data-layout="phone"] .brand { font-size: 17px; gap: 8px; } [data-layout="phone"] .brand span { width: min-content; white-space: normal; line-height: 1.08; } [data-layout="phone"] .tongue { padding: 0 9px; } [data-layout="phone"] .tools { gap: 8px; }
 @media (max-width: 349px) { [data-layout="phone"] .brand span { display: none; } }
 .dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(4, 1fr); padding-bottom: env(safe-area-inset-bottom, 0px); background: var(--bg); border-top: 1px solid var(--line); font-size: 14px; }
 .dock a { display: grid; justify-items: center; gap: 2px; padding: 8px 2px 9px; text-decoration: none; color: var(--ink2); font-weight: 550; line-height: 1.2; }
@@ -692,6 +704,25 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
 /* ---- paper ---- */
+/* ---- Kannada ----
+   Its letters carry signs above and below the line, and its words are long: more room between the lines, and
+   headings a little smaller, which may be divided when nothing else helps. */
+:root[lang="kn"] body { line-height: 1.6; }
+:root[lang="kn"] :is(h1, h2, h3, h4, .headline) { line-height: 1.35; overflow-wrap: break-word; letter-spacing: 0; }
+:root[lang="kn"] h1 { font-size: 1.95rem; } :root[lang="kn"] h2 { font-size: 1.5rem; } :root[lang="kn"] h3 { font-size: 1.22rem; }
+:root[lang="kn"] .hero h1 { font-size: 2.3rem; line-height: 1.25; }
+:root[lang="kn"][data-layout="laptop"] h1 { font-size: 2.8rem; } :root[lang="kn"][data-layout="laptop"] h2 { font-size: 1.9rem; }
+:root[lang="kn"][data-layout="laptop"] .hero h1 { font-size: 3.3rem; } :root[lang="kn"][data-layout="laptop"] .head.person h1 { font-size: 2.7rem; }
+:root[lang="kn"] .brand { line-height: 1.3; } :root[lang="kn"][data-layout="phone"] .brand { font-size: 16px; } :root[lang="kn"][data-layout="phone"] .brand span { line-height: 1.15; }
+:root[lang="kn"] :is(.lead, .told .text, .spots a, .draft, .hint, .find-count) { line-height: 1.6; }
+:root[lang="kn"] .part > div p { line-height: 1.8; font-size: 1.0938rem; } :root[lang="kn"] .side :is(p, blockquote) { line-height: 1.85; }
+:root[lang="kn"] .part .cutting p:not(.deck) { line-height: 1.8; }
+:root[lang="kn"] :is(.glance b, .fronts b, .fronts small, .soon b, .how b, .cards b, .links b, .pager b, .choose p, .stands .group th, .cutting .deck, .cutting figcaption b, .side .headline, .head .years, .figs dt, .figs .note, .one-fig, .who-role, .faces a, .glance header p, .was, .story-list a, .quote figcaption) { line-height: 1.45; }
+:root[lang="kn"] .glance b { font-size: .875rem; } :root[lang="kn"] .fronts b { font-size: 1.15rem; }
+:root[lang="kn"] .cutting .from { font-variant-caps: normal; letter-spacing: 0; font-size: 1em; }
+:root[lang="kn"] .letters { font-size: 1.7rem; } :root[lang="kn"] .dock { font-size: 13px; }
+:root[lang="kn"] .find-box input { line-height: 1.5; }
+
 @media print {
   :root, .head, :root[data-mode="dark"], :root[data-mode="dark"] .head { --bg: #fff; --ink: #000; --ink2: #444; --line: #bbb; --fact: #3b2f7a; --L-wash: #fff; --R-wash: #fff; --wash: #fff; --paper: #fff; --sea: #eee; --land: #fff; }
   .skip, .top, .dock, .finder, .glance, .jump, .button, .page-tools, .pager, .choose, .flip, .panel, .scrim, .toast, .ticks, .foot, .fold, summary { display: none !important; }

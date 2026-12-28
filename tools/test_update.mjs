@@ -26,6 +26,7 @@ class Shelf {
   async put(request, answer) { this.files.set(address(request), new Response(await answer.arrayBuffer())); }
   async match(request, { ignoreSearch } = {}) { const at = address(request); return this.files.get(ignoreSearch ? at.split('?')[0] : at)?.clone(); }
   async delete(request) { return this.files.delete(address(request)); }
+  async keys() { return [...this.files.keys()].map((url) => ({ url })); }
 }
 class Shelves {
   constructor(net) { this.net = net; this.all = new Map(); }
@@ -63,6 +64,7 @@ function worker(code, net, caches) {
   return {
     quiet,
     start: async () => { await run('install'); await quiet(); await run('activate'); await quiet(); },
+    message: async (data) => { await run('message', { data }); await quiet(); },
     fetch: async (at, options = {}) => {
       const request = new Req(at, options.cache ? { cache: options.cache } : {});
       if (options.mode) Object.defineProperty(request, 'mode', { value: options.mode });
@@ -177,6 +179,29 @@ for (const [name, code] of [['0.20 or older', OLD_WORKER], ['this version or lat
   const { getJSON } = await import('../assets/js/util.js?visit=first');
   check(whole(await getJSON(LIST)), 'a window without saved copies reads from the network');
   check(await getJSON('content/none.json').then(() => false, (error) => /404/.test(error.message)), 'a file that does not exist is an error');
+}
+
+// ---- a reader in Kannada ----
+{
+  const KN = 'content/index.kn.json';
+  const site = { ...now, [KN]: 'ಕನ್ನಡ' };
+  site['offline-files.js'] = site['offline-files.js'].replace(/self\.TONGUES = \{[^}]*\}/, `self.TONGUES = { kn: ['${KN}'] }`);
+  const older = { ...site };
+  for (const name of ['assets/js/version.js', 'offline-files.js']) older[name] = site[name].replaceAll(VERSION, 'be4be4be4be4');
+  const net = new Net(older);
+  const caches = new Shelves(net);
+  const first = worker(NOW_WORKER, net, caches);
+  await first.start();
+  check(!net.asked.includes(KN), 'who reads in English does not load the Kannada files');
+  await first.message({ tongue: 'kn' });
+  net.state = 'off';
+  check(await say(first.fetch(KN)) === 'ಕನ್ನಡ', 'who reads in Kannada can do so without internet');
+  net.state = 'on';
+  net.files = { ...site, [KN]: 'ಹೊಸ ಕನ್ನಡ' };
+  const next = worker(NOW_WORKER, net, caches);
+  await next.start();
+  net.state = 'off';
+  check(await say(next.fetch(KN)) === 'ಹೊಸ ಕನ್ನಡ', 'and has the new version in Kannada after an update, too');
 }
 
 console.log(`\n${passed} checks passed, ${failed.length} failed`);

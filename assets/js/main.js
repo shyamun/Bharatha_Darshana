@@ -1,14 +1,15 @@
 // Starts the site, draws the header, and shows the page named in the address.
 // Addresses: #home  #chapter-1  #1-quit-india  #states  #state-kerala  #people  #person-jawaharlal-nehru  #about
-// A side can be added for sharing: #1-quit-india--left
+// A side and a language can be added for sharing: #1-quit-india--left--kn
 import './version.js';           // the service worker looks at it: which version of the site is this page?
 import { $, $$, debounce, getJSON, icon, root, toast } from './util.js';
-import { loadWords, t } from './i18n.js';
+import { LANGUAGES, language, loadWords, t } from './i18n.js';
 import { control, initSettings, onChange, prefs, setPref } from './settings.js';
 import { initPanels, closePanels } from './panels.js';
 import { initSources, newPage, setSources, unfold } from './cite.js';
 import { initListen, showListen, stopListening } from './listen.js';
-import { initOffline } from './offline.js';
+import { initOffline, keepLanguage } from './offline.js';
+import { covered } from './place.js';
 import { ELECTIONS, REPO, initFolds } from './parts.js';
 import { arrive, initSearch, withSearch } from './search.js';
 import { home } from './views/home.js';
@@ -40,15 +41,19 @@ function drawFrame() {
   const links = (withIcons) => MENU.map(([name, href, pic]) => `<a href="${href}" data-nav="${name}">${withIcons ? icon(pic) : ''}<span>${t(`nav.${name}`)}</span></a>`).join('');
   const elections = `href="${ELECTIONS}" target="_blank" rel="noopener"`;
   const newTab = `${t('elections.name')} (${t('elections.tab')})`;
+  // The other language, in its own letters, so that whoever needs it can read it.
+  const tongues = Object.entries(LANGUAGES).filter(([code]) => code !== language())
+    .map(([code, name]) => `<button type="button" class="tongue" data-lang="${code}" lang="${code}" title="${t('lang.legend')}: ${name}">${name}</button>`).join('');
   $('#top').innerHTML = `<a class="brand" href="#home"><img src="assets/img/icons/icon.svg" alt="" width="36" height="36"><span>${t('app.name')}</span></a>
     <nav class="menu" aria-label="${t('nav.label')}">${links(false)}</nav>
     <div class="tools"><div class="inline">${control('theme', { style: 'icons', short: true })}<a class="round" ${elections} title="${newTab}" aria-label="${newTab}">${icon('ballot')}</a></div>
+      ${tongues}
       <button type="button" class="round" data-find aria-label="${t('find.open')}">${icon('search')}</button>
       <button type="button" class="round gear" data-panel="settings" aria-controls="settings" aria-expanded="false" aria-label="${t('settings.title')}">${icon('gear')}</button></div>`;
   $('#dock').setAttribute('aria-label', t('nav.label'));
   $('#dock').innerHTML = links(true);
   $('#settings').innerHTML = `<header><h2>${t('settings.title')}</h2><button type="button" class="round" data-close aria-label="${t('close')}">${icon('close')}</button></header>
-    ${['theme', 'view', 'size'].map((name) => `<div class="set"><p>${t(`${name}.legend`)}</p>${control(name)}</div>`).join('')}<p class="hint">${t('settings.hint')}</p>
+    ${['lang', 'theme', 'view', 'size'].map((name) => `<div class="set"><p>${t(`${name}.legend`)}</p>${control(name)}</div>`).join('')}<p class="hint">${t('settings.hint')}</p>
     <p class="sister"><a ${elections}>${icon('ballot')}<span>${t('elections.name')} <small>${t('elections.tab')}</small></span></a></p>`;
   $('#settings').setAttribute('aria-label', t('settings.title'));
   $('#drawer').setAttribute('aria-label', t('sources.title'));
@@ -64,16 +69,42 @@ let drawing = 0;
 // On a page with the two sides the address keeps the chosen one, so a copied link opens the same telling.
 // Addresses written here are marked as ours, so the back button does not undo a later choice.
 function writeAddress() {
-  const want = `#${address() || 'home'}${prefs.side === 'both' || !$('#sides') ? '' : `--${prefs.side}`}`;
+  const want = `#${address() || 'home'}${prefs.side === 'both' || !$('#sides') ? '' : `--${prefs.side}`}${language() === 'en' ? '' : `--${language()}`}`;
   if (location.hash === want && history.state?.ours) return;
   try { history.replaceState({ ours: true }, '', want); } catch (e) { /* not allowed in some previews */ }
 }
 
-// A shared link that is opened where the site is already open switches to its side.
+// A shared link that is opened where the site is already open switches to its side and its language.
 function follow() {
-  const side = location.hash.split('--')[1];
-  if (side && !history.state?.ours) setPref('side', side, { save: false });
+  const [side, tongue] = history.state?.ours ? [] : [window.BD.inLink('side'), window.BD.inLink('lang')];
+  if (side) setPref('side', side, { save: false });
+  if (tongue && tongue !== language()) { setPref('lang', tongue, { save: false }); return; }
   show();
+}
+
+// Another language: the frame and the page are drawn again, and the reader stays at the same passage. The blocks of a page are
+// the same in every language, so the number of a block finds it again.
+async function translate() {
+  const before = language();
+  try { await loadWords(prefs.lang); } catch (error) {
+    toast(t('lang.failed'));
+    setPref('lang', before);
+    return;
+  }
+  if (language() === before) return;
+  const blocks = () => $$('#main [data-keep]');
+  const top = (el) => el.getBoundingClientRect().top;
+  const all = window.scrollY < 40 ? [] : blocks();
+  const at = all.findIndex((el) => el.getBoundingClientRect().bottom > covered() + 60);
+  const from = at < 0 ? 0 : top(all[at]);
+  drawFrame();
+  places.set(address(), window.scrollY);
+  shown = null;
+  await show();
+  const block = at < 0 ? null : blocks()[at];
+  if (block) window.scrollBy({ top: top(block) - Math.max(from, covered() + 12 - block.offsetHeight / 2), behavior: 'instant' });
+  $('#top .tongue')?.focus({ preventScroll: true });
+  keepLanguage(language());
 }
 
 async function show() {
@@ -136,7 +167,8 @@ function pageButtons() {
 
 async function start() {
   try {
-    const [, sources] = await Promise.all([loadWords(), getJSON('content/sources.json')]);
+    const own = loadWords(prefs.lang).catch(() => loadWords());          // without internet, and never read in this language: English
+    const [, sources] = await Promise.all([own, getJSON('content/sources.json')]);
     setSources(sources);
   } catch (error) {
     $('#main').innerHTML = '<p class="loading">The pages could not be loaded. Please check the connection and open the site again.</p>';
@@ -150,12 +182,15 @@ async function start() {
   initFolds();
   initSearch();
   pageButtons();
-  onChange((name) => { if (name === 'side') { writeAddress(); stopListening(); } });
+  onChange((name) => {
+    if (name === 'side') { writeAddress(); stopListening(); }
+    if (name === 'lang') translate();
+  });
   try { history.scrollRestoration = 'manual'; } catch (e) { /* fine without */ }
   window.addEventListener('hashchange', follow);
   window.addEventListener('scroll', debounce(() => { if (shown !== null) places.set(shown, window.scrollY); }, 150), { passive: true });
   await show();
-  initOffline();
+  initOffline(language());
 }
 
 start();

@@ -4,7 +4,7 @@ import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
-import { dayList, draftNote, eventRow, foldButton, foldClass, jump, pageTools, para, personCard } from '../parts.js';
+import { dayList, draftNote, eventRow, foldButton, foldClass, jump, pageTools, para, personCard, tongue } from '../parts.js';
 
 const storiesOf = (events, id) => Object.entries(events).filter(([, e]) => e.state === id);
 
@@ -40,7 +40,7 @@ export async function states() {
   return {
     title: t('nav.states'),
     html: `<header class="head"><div class="in"><div class="head-text"><h1 tabindex="-1">${t('states.title')}</h1><p class="lead">${t('states.lead')}</p><p class="lede">${t('states.how')}</p></div>${map}</div></header>
-      ${draftNote()}${jump([...byLetter.keys()].map((letter) => [`letter-${letter}`, letter]), 'az-jump')}<div class="in az"><p class="lede">${t('states.order')}</p>${groups}</div>`,
+      ${draftNote('states')}${jump([...byLetter.keys()].map((letter) => [`letter-${letter}`, letter]), 'az-jump')}<div class="in az"><p class="lede">${t('states.order')}</p>${groups}</div>`,
   };
 }
 
@@ -73,11 +73,11 @@ export async function state(id) {
   const who = page.people?.length ? `<section class="band" id="people"><div class="in"><h2>${t('state.people')}</h2><div class="who-cards">${page.people.map((p) => personCard(p, people[p])).join('')}</div></div></section>` : '';
   return {
     title: s.name,
-    html: `<article><header class="head"><div class="in"><div class="head-text">
+    html: `<article${tongue(`states/${id}`)}><header class="head"><div class="in"><div class="head-text">
         <p class="crumbs"><a href="#states">${t('nav.states')}</a> <span>${t(`state.${s.kind}`)}</span></p>
         <h1 tabindex="-1">${esc(s.name)}</h1><p class="years">${esc(s.since)}</p>
         ${lead}${pageTools(s.name)}</div>${map}</div></header>
-      ${draftNote()}${jump([...ready.map((c) => [`years-${c.n}`, esc(short(c.years))]), ...(who ? [['people', t('nav.people')]] : []), ['sources', t('sources.title')]])}
+      ${draftNote(`states/${id}`)}${jump([...ready.map((c) => [`years-${c.n}`, esc(short(c.years))]), ...(who ? [['people', t('nav.people')]] : []), ['sources', t('sources.title')]])}
       ${parts}${who}${sourceList()}</article>`,
   };
 }
