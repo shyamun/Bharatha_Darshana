@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '554902991efd';
+self.VERSION = '406d6012018f';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -693,12 +693,25 @@ self.TONGUES = {
   "content/chapters/7.kn.json",
   "content/chapters/8.kn.json",
   "content/chapters/9.kn.json",
+  "content/events/1/assam-grouping.kn.json",
   "content/events/1/bengal-famine.kn.json",
+  "content/events/1/cabinet-mission.kn.json",
+  "content/events/1/calcutta-noakhali-bihar.kn.json",
   "content/events/1/cripps-mission.kn.json",
+  "content/events/1/dravida-nadu.kn.json",
   "content/events/1/elections-1945-46.kn.json",
   "content/events/1/gandhi-jinnah-simla.kn.json",
   "content/events/1/ina-red-fort.kn.json",
+  "content/events/1/independent-travancore.kn.json",
+  "content/events/1/naval-mutiny.kn.json",
+  "content/events/1/one-bengal-or-two.kn.json",
+  "content/events/1/partition-independence.kn.json",
+  "content/events/1/peasant-risings.kn.json",
+  "content/events/1/punjab-unionists.kn.json",
   "content/events/1/quit-india.kn.json",
+  "content/events/1/quit-kashmir.kn.json",
+  "content/events/1/road-to-partition.kn.json",
+  "content/events/1/satara-parallel-government.kn.json",
   "content/i18n/kn.done.json",
   "content/i18n/kn.json",
   "content/index.kn.json",
