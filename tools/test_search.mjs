@@ -54,7 +54,7 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
   say(same(onDisk, files.split(' ').sort()), 'pages.json names every file of the index');
   const [{ people }, { sections }, { states }, { chapters }] = await Promise.all(['people', 'about', 'states', 'index'].map(own));
   const english = { people: (await read('content/people.json')).people, states: (await read('content/states.json')).states };
-  const also = (text) => (lang === 'en' ? [] : [text]);           // the English name stands beside a title
+  const also = (text) => (lang === 'en' ? '' : ` ${text}`);           // the English name belongs to the title
   const made = new Map();
   let n = 0;
   let empty = 0;
@@ -67,10 +67,10 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
     else if (kind === 'person') {
       data = people[rest];
       if (paths.includes('life.')) data = { ...data, life: await own(`lives/${rest}`) };
-      head = [data.name, data.role, people[rest].life, ...also(english.people[rest].name)];
-    } else if (kind === 'chapter') { data = await own(`chapters/${rest}`); head = [data.title, data.years, `${chapterWord} ${rest}`, ...also((await read(`content/chapters/${rest}.json`)).title)]; }
-    else if (kind === 'state') { data = await own(`states/${rest}`); head = [states[rest].name, states[rest].was, states[rest].since, ...also(english.states[rest].name)]; }
-    else { data = await own(`events/${kind}/${rest}`); head = [data.title, data.when, data.place, data.state ? states[data.state].name : '', ...also((await read(`content/events/${kind}/${rest}.json`)).title)]; }
+      head = [data.name + also(english.people[rest].name), data.role, people[rest].life];
+    } else if (kind === 'chapter') { data = await own(`chapters/${rest}`); head = [data.title + also((await read(`content/chapters/${rest}.json`)).title), data.years, `${chapterWord} ${rest}`]; }
+    else if (kind === 'state') { data = await own(`states/${rest}`); head = [states[rest].name + also(english.states[rest].name), states[rest].was, states[rest].since]; }
+    else { data = await own(`events/${kind}/${rest}`); head = [data.title + also((await read(`content/events/${kind}/${rest}.json`)).title), data.when, data.place, data.state ? states[data.state].name : '']; }
     add(head[0]);
     add(head.slice(1).join(' '));
     for (const path of paths.split(' ')) {

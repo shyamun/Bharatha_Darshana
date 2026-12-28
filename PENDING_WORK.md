@@ -56,7 +56,7 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 ## 3. Questions for the owner
 
-- **Languages.** Only English exists. Kannada comes first, see below. Which one after it?
+- **Languages.** Kannada is on its way, see below. Which one after it?
 - **Reports.** "Report a problem" opens a GitHub form, which needs a GitHub account. The older project Itihāsa sends reports to an email inbox instead. Should this site use the same inbox?
 - **States.** Which states should get more full stories?
 - **Look.** Is the new order right (story, numbers, days, then the two sides)? What else should change: colours, letters, the home page?
@@ -215,7 +215,21 @@ All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, becau
 
 ### Kannada
 
-The owner wants the complete site in Kannada: interface, chapters, events, states, people and the page About. Itihāsa has all 105 whole lives in Kannada already (`content/i18n/kn/people/`). They are a good start, but the lives here differ from them where facts were corrected, see [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md). The search cuts words of the Latin alphabet only and will need Kannada letters. How a language is added is in [CONTRIBUTING.md](CONTRIBUTING.md#add-a-language).
+The owner wants the complete site in Kannada. Done (version 0.22): the switch, the interface, the search, the home page, About, the 308 people, the 105 whole lives, the 13 chapter pages and the 36 states.
+
+**Left: the 355 event pages**, about 606,000 English words, chapter by chapter from 1 to 13. `python3 tools/translate.py left kn` lists what is not translated yet. The way of one page:
+
+1. `python3 tools/translate.py show kn events/1/quit-india` prints its lines with numbers.
+2. Write the Kannada into a file, one line for each number, as [docs/KANNADA.md](docs/KANNADA.md) says, with the names of `tools/words.kn.json`.
+3. `python3 tools/translate.py put kn events/1/quit-india FILE` makes `quit-india.kn.json` and names what looks wrong.
+4. After a batch: `python3 tools/make_lists.py`, `python3 tools/check_content.py`, `node tools/test_search.mjs`, `node tools/test_update.mjs`.
+
+An English text that is changed later has to be changed in Kannada too: `check_content.py` says which translations are older than their English file.
+
+Also open:
+
+- Somebody who reads Kannada every day should read a few pages. The translation has not been read by a second person.
+- The Kannada letters have not been looked at in a real browser yet, on a laptop or on a phone.
 
 ### The whole lives of the people
 
@@ -227,7 +241,6 @@ The owner wants the complete site in Kannada: interface, chapters, events, state
 
 ### Features that can come later
 
-- A menu for languages, needed with Kannada
 - A timeline across all chapters, with the two headlines for each year
 - A page that follows one question (Kashmir, reservation, secularism, land) through all chapters
 - A short word list: dominion, dewan, premier, princely state

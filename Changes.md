@@ -1,5 +1,16 @@
 # Changes
 
+## 0.22: The site in Kannada, first part (28 December 2026)
+
+- **ಕನ್ನಡ in the top bar turns the whole site into Kannada**, and English brings it back. The reader stays at the same passage. The choice is remembered, stands in the settings too, and goes along in a shared link (`#1-quit-india--kn`).
+- **In Kannada now:** every menu, button and message, the home page, the page About, all 308 people, the 105 whole lives, the 13 chapter pages, and the 36 states and union territories with their lists.
+- **Still in English:** the 355 event pages. In Kannada they open in English and say so at the top. They follow chapter by chapter.
+- Quotes and newspaper reports are translated, and the words in English stand behind “The words in English” under each of them. A translated page also leads to its English page. The titles of sources stay in their own language, so that they can be found.
+- **The search works in Kannada** and with the letters of either language: ಕೇರಳ and Kerala find the same page.
+- Without internet the site keeps Kannada only for those who have read in Kannada, so that nobody else has to load it.
+- Two typefaces with Kannada letters: Anek Kannada and Noto Serif Kannada. They are loaded only where Kannada stands.
+- New for translators: [docs/KANNADA.md](docs/KANNADA.md) says how the Kannada of this site reads, `tools/words.kn.json` holds the names, and `tools/translate.py` turns a file into Kannada and refuses a translation that lost a link, a number or a quote. `tools/check_content.py` compares each translation with its English file.
+
 ## 0.21: Updates reach everyone at once (28 December 2026)
 
 - **The whole lives were missing for readers who had been here before.** Their device had saved the site for reading without internet. After version 0.20 it took the new scripts from the network but still the old list of people from the saved copy, and that list knew nothing of the lives. The page left them out without a word. New readers saw them.

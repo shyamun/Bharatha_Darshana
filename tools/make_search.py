@@ -91,27 +91,27 @@ def of_person(p, life):
 def pages(read, exists, english=None, chapter="Chapter"):
     """Every page: its address, its tabs, its title and what stands beside it (date, place, role), and its passages.
 
-    english reads the English files. In another language the English name stands beside a title too, so that Nehru finds ನೆಹರೂ.
+    english reads the English files. In another language the English name belongs to the title too, so that Nehru finds ನೆಹರೂ.
     """
-    also = lambda path, *keys: [functools.reduce(lambda x, k: x[k], keys, english(path))] if english else []
+    also = lambda path, *keys: " " + functools.reduce(lambda x, k: x[k], keys, english(path)) if english else ""
     states = read("states.json")["states"]
     found = []
     for meta in read("index.json")["chapters"]:
         if not meta["ready"]:
             continue
         n, ch = meta["n"], read(f"chapters/{meta['n']}.json")
-        found.append((f"chapter-{n}", "c", [ch["title"], ch["years"], f"{chapter} {n}", *also(f"chapters/{n}.json", "title")], of_chapter(ch)))
+        found.append((f"chapter-{n}", "c", [ch["title"] + also(f"chapters/{n}.json", "title"), ch["years"], f"{chapter} {n}"], of_chapter(ch)))
         for eid in ch["events"] + ch["states"]:
             ev = read(f"events/{n}/{eid}.json")
             home = [states[ev["state"]]["name"]] if ev.get("state") else []
-            found.append((f"{n}-{eid}", "cs" if home else "c", [ev["title"], ev["when"], ev["place"], *home, *also(f"events/{n}/{eid}.json", "title")], of_event(ev)))
+            found.append((f"{n}-{eid}", "cs" if home else "c", [ev["title"] + also(f"events/{n}/{eid}.json", "title"), ev["when"], ev["place"], *home], of_event(ev)))
     for sid in read("states.json")["states"]:
         page, st = read(f"states/{sid}.json"), states[sid]
         facts = [y for n, items in page["chapters"].items() for y in rows(f"chapters.{n}", items)]
-        found.append((f"state-{sid}", "s", [st["name"], st["was"], st["since"], *also("states.json", "states", sid, "name")], [("lead", page["lead"])] + facts))
+        found.append((f"state-{sid}", "s", [st["name"] + also("states.json", "states", sid, "name"), st["was"], st["since"]], [("lead", page["lead"])] + facts))
     for pid, p in read("people.json")["people"].items():
         life = read(f"lives/{pid}.json") if exists(f"lives/{pid}.json") else None
-        found.append((f"person-{pid}", "p", [p["name"], p["role"], p["life"], *also("people.json", "people", pid, "name")], of_person(p, life)))
+        found.append((f"person-{pid}", "p", [p["name"] + also("people.json", "people", pid, "name"), p["role"], p["life"]], of_person(p, life)))
     for i, part in enumerate(read("about.json")["sections"]):
         body = [y for at, x in rows(f"sections.{i}.body", part["body"]) for y in (rows(at, x) if isinstance(x, list) else [(at, x)])]
         found.append(("about", "a", [part["title"]], [(f"sections.{i}", "")] + body))
