@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 28 December 2026.
+Last updated: 29 December 2026.
 
 ## 1. What the owner wants
 
@@ -56,7 +56,7 @@ The engine is complete for reading: switch, three themes, three layouts, five te
 
 ## 3. Questions for the owner
 
-- **Languages.** Kannada is on its way, see below. Which one after it?
+- **Languages.** The site is complete in Kannada. Which language next?
 - **Reports.** "Report a problem" opens a GitHub form, which needs a GitHub account. The older project Itihāsa sends reports to an email inbox instead. Should this site use the same inbox?
 - **States.** Which states should get more full stories?
 - **Look.** Is the new order right (story, numbers, days, then the two sides)? What else should change: colours, letters, the home page?
@@ -215,9 +215,9 @@ All reports in Chapters 1 and 2 come from one paper, The Bombay Chronicle, becau
 
 ### Kannada
 
-The owner wants the complete site in Kannada. Done (version 0.22): the switch, the interface, the search, the home page, About, the 308 people, the 105 whole lives, the 13 chapter pages and the 36 states.
+The complete site is in Kannada since version 0.23: the interface, the search, the home page, About, the people, the whole lives, the chapters, the states and all 355 event pages.
 
-**Left: the 355 event pages**, about 606,000 English words, chapter by chapter from 1 to 13. `python3 tools/translate.py left kn` lists what is not translated yet. The way of one page:
+A new English page needs its Kannada too. `python3 tools/translate.py left kn` lists what is not translated yet. The way of one page:
 
 1. `python3 tools/translate.py show kn events/1/quit-india` prints its lines with numbers.
 2. Write the Kannada into a file, one line for each number, as [docs/KANNADA.md](docs/KANNADA.md) says, with the names of `tools/words.kn.json`.
@@ -226,7 +226,7 @@ The owner wants the complete site in Kannada. Done (version 0.22): the switch, t
 
 An English text that is changed later has to be changed in Kannada too: `check_content.py` says which translations are older than their English file.
 
-Also open:
+Still open:
 
 - Somebody who reads Kannada every day should read a few pages. The translation has not been read by a second person.
 - The Kannada letters have not been looked at in a real browser yet, on a laptop or on a phone.

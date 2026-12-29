@@ -1,6 +1,6 @@
 # The Kannada of this site
 
-For everybody who translates or corrects a page. How a file is translated: `python3 tools/translate.py` explains itself. Names, parties, places and offices are in [tools/words.kn.json](../tools/words.kn.json); use them exactly like that.
+For everybody who translates or corrects a page. How a file is translated: `python3 tools/translate.py` explains itself. Names, parties, places and offices are in [tools/words.kn.json](../tools/words.kn.json); use them exactly like that. More names and terms, from the event pages, are in [tools/more-words.kn.txt](../tools/more-words.kn.txt).
 
 ## How it reads
 
@@ -14,6 +14,7 @@ For everybody who translates or corrects a page. How a file is translated: `pyth
 
 - Digits as in English (1942, 105). 1942ರಲ್ಲಿ, 2000ದಲ್ಲಿ, 8 ಆಗಸ್ಟ್ 1942ರಂದು. Million and billion become ಲಕ್ಷ and ಕೋಟಿ: 1.9 million is 19 ಲಕ್ಷ.
 - Initials without spaces: ವಿ.ಪಿ. ಸಿಂಗ್, ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್. Abbreviations in Kannada letters: ಬಿಜೆಪಿ, ಆರ್‌ಎಸ್‌ಎಸ್, ಸಿಪಿಐ(ಎಂ), ಡಿಎಂಕೆ.
+- The story of a page is told in the past, also where the English is in the present tense. The lines of “Day by day” stay in the present tense.
 - The names of the time stay: ಬಾಂಬೆ, ಮದ್ರಾಸ್, ಕಲ್ಕತ್ತಾ where the English says Bombay, Madras, Calcutta.
 
 ## Words

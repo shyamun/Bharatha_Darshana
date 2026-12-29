@@ -1,5 +1,13 @@
 # Changes
 
+## 0.23: The whole site in Kannada (29 December 2026)
+
+- **All 355 event pages are in Kannada**, from the Cripps mission of 1942 to December 2026: the story, the reports of the time, day by day, the numbers, the answers of the Left and of the Right, the voices, the hard questions and what is disputed. With the first part (0.22) the site is complete in Kannada.
+- In Kannada the story is told in the past, also where the English tells it in the present. Quotes and reports keep their English words behind “The words in English”.
+- The search finds the event pages in Kannada.
+- Names and terms are spelled the same on every page. The ones that came up on the event pages are in `tools/more-words.kn.txt`.
+- Not done yet: a second person who reads Kannada every day has not read the pages.
+
 ## 0.22: The site in Kannada, first part (28 December 2026)
 
 - **ಕನ್ನಡ in the top bar turns the whole site into Kannada**, and English brings it back. The reader stays at the same passage. The choice is remembered, stands in the settings too, and goes along in a shared link (`#1-quit-india--kn`).

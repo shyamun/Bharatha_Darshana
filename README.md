@@ -33,7 +33,7 @@
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
 - **308 people**, each with a short life and then how each side sees that person. **105 of them have their whole life**, copied from the older project Itihāsa. Who has one, who does not, and which facts were corrected is in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
-- **English and ಕನ್ನಡ.** A button in the top bar turns the site into Kannada. Menus, people, whole lives, chapter pages and states are translated, the event pages follow chapter by chapter.
+- **English and ಕನ್ನಡ.** A button in the top bar turns the site into Kannada. Everything is translated: menus, people, whole lives, chapters, states and all 355 event pages.
 - **A search bar in every tab.** It looks through every sentence of that tab, shows where the words stand, and opens the page at that place. It also works without internet.
 - **5,768 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
 - All thirteen chapters are written. What is still open stands in [PENDING_WORK.md](PENDING_WORK.md).
