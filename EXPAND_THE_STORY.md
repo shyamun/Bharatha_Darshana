@@ -7,17 +7,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 ## Where it stands now
 
 <!-- progress: kept by tools/next_story.py -->
-**Being worked on:** nothing at the moment. The next session takes the first line under “Next”.
+**Being worked on:** the event *The Cripps Mission* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (collecting the facts).
 
 **Finished last:** the event *Quit India* (Chapter 1), the life of *P. C. Joshi*, the part of *The Muslim League* for 1942–1947, the part of *The Muslim League* for 1947–1950, on 30 December 2026.
 
 **Next:**
 
-1. The event *The Cripps Mission* (Chapter 1).
-2. The event *The Bengal famine* (Chapter 1).
-3. The event *Bose’s army and the Red Fort trials* (Chapter 1).
-4. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
-5. The event *The elections of 1945–46* (Chapter 1).
+1. The event *The Bengal famine* (Chapter 1).
+2. The event *Bose’s army and the Red Fort trials* (Chapter 1).
+3. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
+4. The event *The elections of 1945–46* (Chapter 1).
+5. The event *The naval mutiny* (Chapter 1).
 
 **How far:** 4 of 814 pieces are told in full. Chapter 1: 3 of 80 pieces. Chapter 2: 1 of 56 pieces.
 <!-- end of progress -->
