@@ -4,6 +4,24 @@ The owner wants the chapters, the events, the people and the groups of this site
 
 Only the **story** of a page grows. The numbers, the days, the two sides, the voices and the synopsis stay, unless a new fact proves them wrong.
 
+## Where it stands now
+
+<!-- progress: kept by tools/next_story.py -->
+**Being worked on:** the preparation, getting the site and its checks ready for long pages (section 7), on the branch `claude/expand-preparation`, since 30 December 2026.
+
+**Finished last:** nothing yet. Every page still has its short story.
+
+**Next:**
+
+1. The event *Quit India* (sample)
+2. The person *P. C. Joshi* (sample)
+3. The group *Muslim League*, 1942 to 1950 (sample)
+4. The owner reads the three samples and says whether the length and the tone are right.
+5. Chapter 1, 1942–1947, beginning with *The Cripps Mission*
+<!-- end of progress -->
+
+This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8.
+
 ## 1. Every session starts like this
 
 1. Read this file. Read [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md) and, before the first Kannada line, [docs/KANNADA.md](docs/KANNADA.md). Leave the rest of the repository closed until you need it.
@@ -77,7 +95,7 @@ A new source goes into `content/sources.json` once, with its mark (`fact`, `news
 
 ## 5. One piece, step by step
 
-1. **Claim it.** Make `work/<id>.md` (or `work/chapter-1.md`, `work/group-congress-1.md`) with the date and the word `facts`, commit, push. If the push is refused, somebody else was faster: pull, and take the next piece. A claim whose last commit is older than a day may be taken over, with the facts in it.
+1. **Claim it.** Make `work/<id>.md` (or `work/chapter-1.md`, `work/group-congress-1.md`) with the date and the word `facts`, bring “Where it stands now” up to date, commit, push. If the push is refused, somebody else was faster: pull, and take the next piece. A claim whose last commit is older than a day may be taken over, with the facts in it.
 2. **Read the old page** with `python3 tools/next_story.py show <piece>`. It gives the story, the sources with their addresses, and the other pages about it.
 3. **Collect the facts** in the work file. Commit, push.
 4. **Write the English.** The story takes no side. The check refuses “the Left”, “the Right” and “both sides” in it: name the party or the people instead. Link each person and each event at the first mention only. Do not link somebody from a later time in an early chapter, because the list of people sorts everybody by the chapter in which a story first links them. Curly quotes only.
@@ -91,7 +109,7 @@ A new source goes into `content/sources.json` once, with its mark (`fact`, `news
    node tools/test_search.mjs && node tools/test_update.mjs
    ```
 
-8. **Save:** delete the work file, commit, push. One commit for each finished piece, with its name.
+8. **Save:** delete the work file, bring “Where it stands now” up to date, commit, push. One commit for each finished piece, with its name.
 
 Save after steps 3, 4 and 6 as well, and write the word that says where you are (`facts`, `english`, `kannada`) into the work file. On the branch the check may fail in between. When the usage runs out in the middle, nothing is lost, and the next session goes on from that word. Do not begin a piece that will not fit into what is left; collect facts for the next one instead.
 
