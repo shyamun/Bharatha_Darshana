@@ -7,6 +7,7 @@
 
  "nav.label": "Main menu",
  "nav.home": "Chapters",
+ "nav.events": "Events",
  "nav.states": "States",
  "nav.people": "People",
  "nav.about": "About",
@@ -15,6 +16,7 @@
  "elections.tab": "opens in a new tab",
  "find.open": "Search",
  "find.label.home": "Search the chapters and every story in them",
+ "find.label.events": "Search the events",
  "find.label.states": "Search the states and their stories",
  "find.label.people": "Search the people and their lives",
  "find.label.about": "Search the About page",
@@ -260,6 +262,11 @@
  "people.camp.centre": "This history places this person between the two camps.",
  "people.camp.outside": "This history places this person outside the two camps.",
  "people.camp.british": "This person was sent by Britain and belongs to neither camp.",
+
+ "events.title": "The events",
+ "events.lead": "All {n} events of this history in the order of their days, each in three sentences. A long story stands in the year of its main day. The title opens the whole page.",
+ "events.count": "{n} events",
+ "events.years": "The years of this chapter",
 
  "states.title": "The states",
  "states.lead": "All 28 states and 8 union territories of today, and what each of them was in 1942, when this history begins.",

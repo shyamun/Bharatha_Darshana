@@ -1,5 +1,15 @@
 # Changes
 
+## 0.25: The tab Events (30 December 2026)
+
+- **A fifth tab, Events, beside Chapters.** It lists all 355 events of the thirteen chapters in the order of the days, from March 1942 to December 2026. Each has its date, its title and a synopsis of three sentences, and opens its page. A story from a state says which state it is.
+- **Getting through the list:** a bar with the years of the thirteen chapters stays in view and marks the chapter on the screen. Under the name of each chapter stand its years as buttons.
+- **The 355 synopses are new**, in English and in Kannada. Each is written only from the page of its event and is shown whole. They stand in `content/synopses/`. The short line of an event on the other pages stays as it was.
+- The search has its bar in this tab too, and it looks through the synopses.
+- The bottom bar of the phone holds five tabs. On a narrow laptop window the name of the site and then the switch for the colours give way in the top bar; the colours are in the settings as before.
+- `tools/check_content.py` checks that every event has its three sentences.
+- Not checked yet: the tab in a real browser and on a real phone, and the new Kannada by a second reader.
+
 ## 0.24: One spelling for each name in Kannada (30 December 2026)
 
 - About twenty people were spelled two ways in the Kannada text, among them Advani, Lal Bahadur Shastri, Liaquat Ali Khan, Syama Prasad Mookerjee and Suhrawardy. Each now has one spelling on every page, so that the search finds all the pages about them.

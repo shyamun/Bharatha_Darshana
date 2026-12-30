@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = 'd12c1ebc4a8b';
+self.VERSION = '40a892faeb4b';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -104,6 +104,7 @@ self.FILES = [
  "assets/js/views/about.js",
  "assets/js/views/chapter.js",
  "assets/js/views/event.js",
+ "assets/js/views/events.js",
  "assets/js/views/home.js",
  "assets/js/views/people.js",
  "assets/js/views/states.js",
@@ -671,6 +672,19 @@ self.FILES = [
  "content/states/uttarakhand.json",
  "content/states/west-bengal.json",
  "content/states.json",
+ "content/synopses/1.json",
+ "content/synopses/10.json",
+ "content/synopses/11.json",
+ "content/synopses/12.json",
+ "content/synopses/13.json",
+ "content/synopses/2.json",
+ "content/synopses/3.json",
+ "content/synopses/4.json",
+ "content/synopses/5.json",
+ "content/synopses/6.json",
+ "content/synopses/7.json",
+ "content/synopses/8.json",
+ "content/synopses/9.json",
  "data/map/india.json",
  "index.html",
  "manifest.webmanifest"
@@ -1325,6 +1339,19 @@ self.TONGUES = {
   "content/states/uttar-pradesh.kn.json",
   "content/states/uttarakhand.kn.json",
   "content/states/west-bengal.kn.json",
-  "content/states.kn.json"
+  "content/states.kn.json",
+  "content/synopses/1.kn.json",
+  "content/synopses/10.kn.json",
+  "content/synopses/11.kn.json",
+  "content/synopses/12.kn.json",
+  "content/synopses/13.kn.json",
+  "content/synopses/2.kn.json",
+  "content/synopses/3.kn.json",
+  "content/synopses/4.kn.json",
+  "content/synopses/5.kn.json",
+  "content/synopses/6.kn.json",
+  "content/synopses/7.kn.json",
+  "content/synopses/8.kn.json",
+  "content/synopses/9.kn.json"
  ]
 };

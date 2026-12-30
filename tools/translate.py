@@ -337,6 +337,7 @@ def names():
     found = ["index", "states", "about", "people"]
     found += [f"lives/{p.stem}" for p in sorted((CONTENT / "lives").glob("*.json")) if "." not in p.stem]
     found += [f"chapters/{c['n']}" for c in index["chapters"] if c["ready"]]
+    found += [f"synopses/{c['n']}" for c in index["chapters"] if c["ready"]]
     found += [f"states/{sid}" for sid in read("states")["states"]]
     for c in index["chapters"]:
         if c["ready"]:

@@ -7,7 +7,7 @@ import { content, language, t } from './i18n.js';
 import { prefs, setPref } from './settings.js';
 import { covered } from './place.js';
 
-const TABS = { home: 'c', states: 's', people: 'p', about: 'a' };
+const TABS = { home: 'c', events: 'e', states: 's', people: 'p', about: 'a' };
 const FIRST = 10;                    // pages shown at once
 const PLACES = 3;                    // places shown for one page
 const asked = Object.fromEntries(Object.keys(TABS).map((tab) => [tab, { text: '', shown: FIRST }]));     // kept, so that Back finds the results again
@@ -111,7 +111,7 @@ function nearest(word, list) {
   return best?.word;
 }
 
-const weight = (path) => (/^(oneLine|lead|bio)/.test(path) ? 4 : /^(life\.)?story/.test(path) ? 3 : /\b(left|right)\b/.test(path) ? 1 : 1.5);
+const weight = (path) => (/^(oneLine|synopsis|lead|bio)/.test(path) ? 4 : /^(life\.)?story/.test(path) ? 3 : /\b(left|right)\b/.test(path) ? 1 : 1.5);
 
 // Every page that has all the words, the best first. First the pages where they stand together, then those where they are spread over the page.
 export async function search(text) {
@@ -151,7 +151,9 @@ export async function search(text) {
     if (!title && !together.length && !seen.every(Boolean)) continue;
     const spread = !title && !together.length;
     const score = (spread ? -1000 : 0) + (name.every(Boolean) ? 60 : title ? 20 : 0) + name.reduce((a, v) => a + v * 6, 0) + 8 * Math.log2(1 + (spread ? some.length / 4 : sum));
-    hits.push({ page, score, places: spread ? some : together });
+    const places = spread ? some : together;
+    const onPage = places.filter((x) => x.path !== 'synopsis');       // the three sentences stand in the tab Events, not on the page itself
+    hits.push({ page, score, places: onPage.length ? onPage : places });
   }
   return { words: list, swapped, hits: hits.sort((a, b) => b.score - a.score || a.page.order - b.page.order) };
 }
@@ -164,7 +166,9 @@ async function dataOf(address, whole) {
     const { people } = await content('people');
     return { ...people[rest], ...(whole ? { life: await content(`lives/${rest}`) } : {}) };
   }
-  return content(kind === 'chapter' ? `chapters/${rest}` : kind === 'state' ? `states/${rest}` : `events/${kind}/${rest}`);
+  if (kind === 'chapter' || kind === 'state') return content(`${kind}s/${rest}`);
+  const [event, { years }] = await Promise.all([content(`events/${kind}/${rest}`), content(`synopses/${kind}`)]);
+  return { ...event, synopsis: Object.values(years).find((list) => rest in list)?.[rest] };
 }
 
 async function headOf(address) {
@@ -261,7 +265,9 @@ async function results(tab) {
   if (!wanted(text).length) return { count: t('find.longer'), html: '', words: [] };
   const { words: list, swapped, hits } = await search(text);
   const here = hits.filter((x) => x.page.tabs.includes(TABS[tab]));
-  const elsewhere = Object.keys(TABS).filter((x) => x !== tab).map((x) => [x, hits.filter((h) => h.page.tabs.includes(TABS[x])).length]).filter(([, n]) => n);
+  // Another tab is only named when it has a page that this one has not: every event is in the tab Chapters too.
+  const elsewhere = Object.keys(TABS).map((x) => [x, hits.filter((h) => h.page.tabs.includes(TABS[x]))])
+    .filter(([, list]) => list.some((h) => !h.page.tabs.includes(TABS[tab]))).map(([x, list]) => [x, list.length]);
   const items = await Promise.all(here.slice(0, shown).map((x) => result(x, list)));
   const change = swapped.map(([from, to]) => `${t('find.swapped', { from, to })} `).join('');
   const count = change + t(here.length > 1 ? 'find.many' : here.length ? 'find.one' : 'find.none', { n: here.length });

@@ -4,7 +4,7 @@ import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
-import { dayList, draftNote, eventRow, foldButton, foldClass, jump, pageTools, para, personCard, tongue } from '../parts.js';
+import { dayList, draftNote, eventRow, foldButton, foldClass, jump, pageTools, para, personCard, shortYears, tongue } from '../parts.js';
 
 const storiesOf = (events, id) => Object.entries(events).filter(([, e]) => e.state === id);
 
@@ -44,9 +44,6 @@ export async function states() {
   };
 }
 
-// 1942–1947 is 1942–47 in the bar at the top, so that all thirteen chapters fit beside People and Sources.
-const short = (span) => span.replace(/^(\d\d)(\d\d–)\1/, '$1$2');
-
 // The national events beside the facts. Delhi has up to 27 in one chapter, so a list of more than six shows its first four.
 function nearList(near, key) {
   const long = near.length > 6;
@@ -77,7 +74,7 @@ export async function state(id) {
         <p class="crumbs"><a href="#states">${t('nav.states')}</a> <span>${t(`state.${s.kind}`)}</span></p>
         <h1 tabindex="-1">${esc(s.name)}</h1><p class="years">${esc(s.since)}</p>
         ${lead}${pageTools(s.name)}</div>${map}</div></header>
-      ${draftNote(`states/${id}`)}${jump([...ready.map((c) => [`years-${c.n}`, esc(short(c.years))]), ...(who ? [['people', t('nav.people')]] : []), ['sources', t('sources.title')]])}
+      ${draftNote(`states/${id}`)}${jump([...ready.map((c) => [`years-${c.n}`, esc(shortYears(c.years))]), ...(who ? [['people', t('nav.people')]] : []), ['sources', t('sources.title')]])}
       ${parts}${who}${sourceList()}</article>`,
   };
 }

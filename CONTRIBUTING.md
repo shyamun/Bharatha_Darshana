@@ -64,6 +64,17 @@ The report goes into the list `news` of the event:
 
 A new paper needs an entry in `papers` in `content/index.json` that says where it stood. Its short name is the second part of the source id: `bc` for The Bombay Chronicle, `ew` for The Economic Weekly, `tm` for TIME. A paper without printed page numbers in its archive has `"noPage": true` there. When two reports come from the same issue but from different pages, the id of the second one ends with its page, for example `n-bc-1951-06-03-p5`.
 
+## Put an event into the tab Events
+
+The list in the tab Events is made from `content/synopses/<chapter>.json`: under each year the ids of its events, in the order they shall stand, each with its synopsis.
+
+- Write it only from the page of the event, and add nothing that the page does not say.
+- Exactly three sentences, 150 to 280 characters together, in the past tense, without links. The first says what happened, the last how it ended or where it stands.
+- It takes no side: whatever the two sides see differently is said as their words.
+- Year and order follow `start` in the file of the event. For a story that ran over years, that is its main day.
+
+`tools/check_content.py` fails when an event of a chapter is missing here or stands in the wrong year, and when a synopsis is too long or has more or fewer than three sentences. `oneLine` stays the short line on the other pages.
+
 ## Write a story from a state
 
 It is an event file like the others, with two differences: it has `state` with the id of the state, and three or four questions. Its id goes into the list `states` of the chapter file.

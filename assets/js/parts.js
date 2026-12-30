@@ -139,6 +139,9 @@ export const tongue = (file) => (translated(file) ? '' : ' lang="en"');
 export const jump = (items, cls = '') => `<nav class="jump ${cls}" aria-label="${t('jump.label')}"><div class="in">${
   items.map(([id, label]) => `<button type="button" data-goto="${id}">${label}</button>`).join('')}</div></nav>`;
 
+// 1942–1947 is 1942–47 in the bar at the top, so that all thirteen chapters fit beside each other.
+export const shortYears = (span) => span.replace(/^(\d\d)(\d\d–)\1/, '$1$2');
+
 // ---- lists that fold ----
 // A button and a list with the id "fold-" and the same key. The stylesheet says what a closed list still shows. The lists
 // that a reader has opened are remembered, so that Back finds the page as it was left.

@@ -30,6 +30,7 @@
 - **Chapter 12, Modi’s second term (2019–2024)**: sixteen events at the Centre and sixteen stories from the states.
 - **Chapter 13, Modi’s third term (2024–2026)**: sixteen events at the Centre and sixteen stories from the states.
 - **615 newspaper reports of the time**, word for word and with a link to each report. They come from 600 issues, among them The Bombay Chronicle, The Economic Weekly, The Modern Review, TIME, The Press of New Zealand, The Christian Science Monitor and The Tribune.
+- **Events: all 355 in one list**, in the order of the days, each with its title and what happened in three sentences. The bar with the years leads to every chapter and stays in view.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
 - **308 people**, each with a short life and then how each side sees that person. **105 of them have their whole life**, copied from the older project Itihāsa. Who has one, who does not, and which facts were corrected is in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
@@ -58,11 +59,12 @@ The rules behind this are in [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md
 
 ## The search
 
-The bar stands at the top of each of the four tabs, and the magnifying glass in the top bar leads to it from every page.
+The bar stands at the top of each of the five tabs, and the magnifying glass in the top bar leads to it from every page.
 
 | Tab | What it looks through |
 |---|---|
 | Chapters | the pages of the chapters and all events, also those from the states: story, reports of the time, numbers, days, open questions and both tellings |
+| Events | the page of each event, and its three sentences in the list |
 | States | the page of each state and the stories from the states |
 | People | the short life, the whole life, and how each side sees that person |
 | About | the sections of that page |
