@@ -53,17 +53,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The part of *The Congress* for 1942–1947, on 31 December 2026.
+**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, on 31 December 2026.
 
 **Next:**
 
-1. The part of *The Congress* for 1947–1950.
-2. The part of *The Congress* for 1950–1964.
-3. The part of *The Congress* for 1964–1975.
-4. The part of *The Congress* for 1975–1977.
-5. The part of *The Congress* for 1977–1984.
+1. The part of *The Congress* for 1950–1964.
+2. The part of *The Congress* for 1964–1975.
+3. The part of *The Congress* for 1975–1977.
+4. The part of *The Congress* for 1977–1984.
+5. The part of *The Congress* for 1984–1989.
 
-**How far:** 3 of 138. The Congress: 1 of 13. The Muslim League: 2 of 7.
+**How far:** 4 of 138. The Congress: 2 of 13. The Muslim League: 2 of 7.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
