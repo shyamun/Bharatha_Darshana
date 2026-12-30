@@ -1,2 +1,2 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-export const VERSION = '973bac32c538';
+export const VERSION = 'b80ec9a52ebb';
