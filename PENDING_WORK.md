@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 29 December 2026.
+Last updated: 30 December 2026.
 
 ## 1. What the owner wants
 
@@ -19,6 +19,8 @@ Last updated: 29 December 2026.
 10. **The full life stories of the people** from the older project Itihāsa, with the political side where there is one. Whoever has no full story there stays as they are for now.
 11. **The colours of the device and the layout only in the settings**, not in the top bar.
 12. **The complete site in Kannada**, as the first translation, after the life stories.
+13. **A tab Events** beside Chapters, in which every event of the chapters stands with its title and a brief synopsis in three lines.
+14. **More context, later:** “later we need to write more context about all chapters events ppl and groups that we will see later” (30 December 2026). Not to be started before the owner says how.
 
 ## 2. Where things stand
 
@@ -48,11 +50,13 @@ Chapter 12 (2019–2024) is written: sixteen events at the Centre and sixteen st
 
 Chapter 13 (2024–2026) is written: sixteen events at the Centre and sixteen stories from the states (West Bengal twice, Jammu and Kashmir twice, Andhra Pradesh, Maharashtra, Uttar Pradesh, Delhi, Manipur, Chhattisgarh, Ladakh, Bihar, Rajasthan, Assam, Kerala, Tamil Nadu). Version 0.17. It is the last chapter and ends in the last days of December 2026.
 
+The tab Events (version 0.25) lists all 355 events with three sentences each, in English and Kannada. A new event needs a line in `content/synopses/`, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 Every one of these 355 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the thirteen chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
-The engine is complete for reading: switch, three themes, three layouts, five text sizes, sources, people, states, listen, share, print, offline.
+The engine is complete for reading: five tabs, switch, three themes, three layouts, five text sizes, sources, people, states, listen, share, print, offline.
 
 ## 3. Questions for the owner
 
@@ -248,6 +252,7 @@ Still open:
 ### Small things in the code
 
 - The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. The search bars, a whole life, the settings and the link to the election results (version 0.20) were seen in one on the live site, but `tools/test_app.mjs` has not been run on versions 0.20 and 0.21. Run it where a browser is installed.
+- The tab Events (version 0.25) was checked without a real browser: look at it on a laptop and on a phone, in both languages, and run the new part `events` of `tools/test_app.mjs`, which has never run.
 - The pictures in the README (`docs/pictures/`) were taken before version 0.20. They still show the tab “Story”, the long top bar and no search.
 - The test `story` asks that the start page does not name a side. One number of Chapter 10 there is called “Seats of the four Left parties”.
 - The names on the map of the states still leave out Chandigarh, Assam and Nagaland, where there is no room for the letters.

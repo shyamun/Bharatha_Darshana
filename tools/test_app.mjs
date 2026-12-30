@@ -1,7 +1,7 @@
 // Opens the real site in a real browser and checks it the way a reader would use it.
 //
 //   node tools/test_app.mjs                 every test
-//   node tools/test_app.mjs pages offline   only these parts (story, news, pages, names, states, lives, search, switch, layout, panels, offline)
+//   node tools/test_app.mjs pages offline   only these parts (story, news, pages, names, events, states, lives, search, switch, layout, panels, offline)
 //
 // Needs Node 18 or newer and Playwright with Chromium.
 import { createServer } from 'node:http';
@@ -89,8 +89,8 @@ const every = files.flatMap((c) => [...c.events, ...c.states].map((id) => `${c.n
 const persons = Object.keys(peopleFile).map((id) => `person-${id}`);
 const states = Object.keys((await read('content/states.json')).states).map((id) => `state-${id}`);
 const last = files.at(-1);
-const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...every, 'states', ...states, 'people', ...persons, 'about'];
-const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'states', 'state-kerala', 'people', persons[5], 'about'];
+const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...every, 'events', 'states', ...states, 'people', ...persons, 'about'];
+const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'events', 'states', 'state-kerala', 'people', persons[5], 'about'];
 
 // What must be true of every page.
 const lookOver = ([known, name]) => {
@@ -104,7 +104,7 @@ const lookOver = ([known, name]) => {
   for (const bad of ['undefined', 'NaN', '[object', 'null,']) if (text.includes(bad)) faults.push(`shows "${bad}"`);
   const code = main.innerText.match(/.{0,20}\{#?[a-z0-9-]+\|.{0,20}/);
   if (code) faults.push(`shows the code of a link: ${code[0]}`);
-  const raw = text.match(/\b(ev|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|fold|draft|jump|about|error|find|know)\.[a-z]+(\.[a-z]+)*\b/g);
+  const raw = text.match(/\b(ev|events|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|fold|draft|jump|about|error|find|know)\.[a-z]+(\.[a-z]+)*\b/g);
   if (raw && raw.some((w) => !/\.(com|in|org)$/.test(w))) faults.push(`shows a word key: ${raw[0]}`);
   for (const img of main.querySelectorAll('img')) { img.loading = 'eager'; if (!img.getAttribute('src')) faults.push('has a picture without a file'); }
   for (const a of document.querySelectorAll('a[href^="#"]:not([data-cite]):not(.skip)')) {
@@ -288,6 +288,46 @@ const PARTS = {
     }));
   },
 
+  // The tab Events: every event once, in its year, with its three sentences whole. The bar leads to the chapters and the years.
+  async events() {
+    const told = await Promise.all(opened.map((n) => read(`content/synopses/${n}.json`)));
+    const wanted = opened.flatMap((n, i) => Object.entries(told[i].years).flatMap(([year, list]) => Object.entries(list).map(([id, text]) => [`#${n}-${id}`, year, text])));
+    check(wanted.length === every.length && every.every((name) => wanted.some(([to]) => to === `#${name}`)), 'every event has its three sentences');
+    await Promise.all(['laptop', 'phone', 'tablet'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go('events');
+      const rows = await page.evaluate(() => [...document.querySelectorAll('.all-events .rows > li')].map((li) => ({
+        to: li.querySelector('a').getAttribute('href'), year: li.closest('.year').id.split('-')[2], text: li.querySelector('.line').textContent,
+        whole: [...li.querySelectorAll('*')].every((e) => e.scrollHeight <= e.clientHeight + 2 || getComputedStyle(e).overflow === 'visible'),
+      })));
+      check(JSON.stringify(rows.map((r) => [r.to, r.year, r.text])) === JSON.stringify(wanted), `${kind}: all ${wanted.length} events stand in the list, in their years (${rows.length})`);
+      check(rows.every((r) => r.whole), `${kind}: no synopsis is cut`);
+      const menu = await page.evaluate(() => {
+        const links = [...document.querySelectorAll('nav a[href="#events"]')].filter((a) => a.offsetParent)[0]?.closest('nav').querySelectorAll('a') || [];
+        return { n: links.length, now: [...links].filter((a) => a.getAttribute('aria-current')).map((a) => a.getAttribute('href')), high: Math.max(...[...links].map((a) => a.getBoundingClientRect().height)), cut: [...links].some((a) => a.scrollWidth > a.clientWidth + 1) };
+      });
+      check(menu.n === 5 && menu.now.join() === '#events' && !menu.cut, `${kind}: five tabs, Events is marked, and every name fits (${JSON.stringify(menu)})`);
+      // The bar leads to every chapter and stays in view; the years lead to their events.
+      for (const n of [opened.at(-1), opened[0], opened[6]]) {
+        await page.locator(`.years-jump [data-goto="ev-${n}"]`).click();
+        await page.waitForFunction((id) => { const top = document.getElementById(id).getBoundingClientRect().top; return top > 0 && top < innerHeight / 2; }, `ev-${n}`);
+        await page.waitForFunction((id) => document.querySelector('.years-jump [aria-current]')?.dataset.goto === id, `ev-${n}`);
+        check(await page.locator('.years-jump').isVisible() && await page.evaluate(() => document.querySelector('.years-jump').getBoundingClientRect().top < 120), `${kind}: the bar with the years stays in view at chapter ${n}`);
+        const year = Object.keys(told[opened.indexOf(n)].years).at(-1);
+        await page.locator(`[data-goto="ev-${n}-${year}"]`).click();
+        await page.waitForFunction((id) => { const top = document.getElementById(id).getBoundingClientRect().top; return top > 0 && top < innerHeight / 2; }, `ev-${n}-${year}`);
+      }
+      const some = wanted[wanted.length >> 1][0];
+      await page.locator(`.all-events a[href="${some}"]`).first().click(); await ready(page, some.slice(1));
+      check(await page.locator('#story').count() === 1, `${kind}: a row opens its event`);
+      await page.goBack(); await ready(page, 'events');
+      await page.go('events--kn');
+      check(await page.locator('.all-events .rows > li').count() === wanted.length && await page.evaluate(() => [...document.querySelectorAll('.all-events .line')].every((p) => /[\u0c80-\u0cff]/.test(p.textContent))), `${kind}: the list is in Kannada`);
+      check(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1), `${kind}: the Kannada list fits on the screen`);
+      await page.context().close();
+    }));
+  },
+
   // The states: every state is listed once, from A to Z with West Bengal at the end, with its stories in the order of the
   // years. It opens from the list and shows facts for every ready chapter. A long list is folded until its button is pressed.
   async states() {
@@ -361,7 +401,7 @@ const PARTS = {
   // The search bar of every tab: it looks into the text, shows the place, and opens the page at that place. The index itself
   // is checked in tools/test_search.mjs.
   async search() {
-    const TABS = { home: 'grocers', states: 'Diviseema', people: 'Aayirathil Oruvan', about: 'Wikipedia' };       // words that stand in no title
+    const TABS = { home: 'grocers', events: 'Vayalar', states: 'Diviseema', people: 'Aayirathil Oruvan', about: 'Wikipedia' };       // words that stand in no title
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind, { saved: { side: 'right' } });
       const ask = async (words) => { await page.locator('#find').fill(words); await page.waitForFunction((w) => { const mark = document.querySelector('.hit mark'); return mark && w.toLowerCase().startsWith(mark.textContent.toLowerCase().slice(0, 4)); }, words); };
