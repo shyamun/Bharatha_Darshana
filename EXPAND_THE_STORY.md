@@ -37,17 +37,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The life of *Jawaharlal Nehru*, the life of *Lal Bahadur Shastri*, the life of *P. C. Joshi*, on 30 December 2026.
+**Finished last:** The life of *Jawaharlal Nehru*, the life of *Lal Bahadur Shastri*, the life of *Indira Gandhi*, the life of *P. C. Joshi*, on 30 December 2026.
 
 **Next:**
 
-1. The life of *Indira Gandhi*.
-2. The life of *Morarji Desai*.
-3. The life of *Charan Singh*.
-4. The life of *Rajiv Gandhi*.
-5. The life of *V. P. Singh*.
+1. The life of *Morarji Desai*.
+2. The life of *Charan Singh*.
+3. The life of *Rajiv Gandhi*.
+4. The life of *V. P. Singh*.
+5. The life of *Chandra Shekhar*.
 
-**How far:** 3 of 160. Prime ministers: 2 of 15. Those who shaped the country beside them: 1 of 25.
+**How far:** 4 of 160. Prime ministers: 3 of 15. Those who shaped the country beside them: 1 of 25.
 
 ### Parties and groups
 
