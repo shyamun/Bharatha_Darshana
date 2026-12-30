@@ -1,5 +1,25 @@
 # Changes
 
+## 0.27: Three stories told in full, to be judged (30 December 2026)
+
+Samples for [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md): one event, one person, one group, each in English and in Kannada. No chapter begins before the owner has said whether the length and the tone are right.
+
+- **[Quit India](https://shyamun.github.io/Bharatha_Darshana/#1-quit-india)**: 1,976 words in nine parts, before that about 330. New are the days before the arrest, the days after it place by place, the secret radio, the governments of the villages, the fast of 1943, and those who stayed away, each with their reasons.
+- **P. C. Joshi**: his whole life, 1,645 words in nine parts. He had about 60. He stands on 23 event pages.
+- **The Muslim League**: the first page of a party. How it began, what it did in Chapter 1 (all 15 events that name it) and Chapter 2, what became of it, and how each side sees it. About 2,100 words. The tab People has a list of the main groups now.
+- 42 new sources, among them six newspaper reports of 1942, 1943 and 1947, the debates of the Constituent Assembly, and studies.
+- Corrected on the way: the words of Viceroy Linlithgow on the page Quit India. He called it “by far the most serious rebellion since that of 1857”.
+- Not found: a readable copy of what P. C. Joshi wrote in 1950, the minutes of the League’s last meeting in Karachi, and a newspaper of the day on it. The page of the League says about that meeting only what two later accounts say.
+- Checked: `check_content.py`, the search, the update for returning readers, and the pages drawn without a browser in both languages. Not checked: a real browser and a real phone, and the Kannada by a second reader.
+
+## 0.26: Ready for the full stories (30 December 2026)
+
+- Nothing that a reader sees has changed yet, except that **a page opens with less to load**: it reads only the sources of its own chapter, 40 to 170 KB instead of all 1.35 MB.
+- **The site can hold long stories now.** A story of more than six parts begins with a list of its parts. A party or an organisation can have a page of its own, which grows chapter by chapter and stands in the tab People, in the search and in both languages.
+- **[EXPAND_THE_STORY.md](EXPAND_THE_STORY.md) says at its top where the work stands:** what is being worked on and on which branch, what was finished last, and what comes next. The programs keep that part up to date, and the check fails when it is old.
+- New for writers: `tools/next_story.py` names the next piece and gathers what is needed for it, `tools/translate.py again` keeps the Kannada of the lines that did not change, and `tools/check_content.py` knows how long a full story is and how many sources it needs.
+- Checked: all 1,434 pages, drawn without a browser in English and in Kannada, are the same as before. Not checked: a real browser, `tools/test_app.mjs`.
+
 ## 0.25: The tab Events (30 December 2026)
 
 - **A fifth tab, Events, beside Chapters.** It lists all 355 events of the thirteen chapters in the order of the days, from March 1942 to December 2026. Each has its date, its title and a synopsis of three sentences, and opens its page. A story from a state says which state it is.

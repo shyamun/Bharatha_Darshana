@@ -214,6 +214,13 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 .main > h2, .rail > h2 { margin-bottom: 1rem; }
 .rail > h2 { font-size: 1.45rem; }
 .flow > * + * { margin-top: 2.25rem; }
+/* the parts of a long story, before it begins */
+.parts { margin: .9rem 0 1.6rem; padding: .35rem 0 .2rem; border-top: 3px solid var(--fact); }
+.parts ol { counter-reset: part; }
+.parts li { counter-increment: part; }
+.parts button { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr); width: 100%; min-height: 44px; align-items: baseline; padding: .55rem 0; background: none; border: 0; text-align: left; font-size: 1.0313rem; font-weight: 550; line-height: 1.3; }
+.parts button::before { content: counter(part); font-weight: 700; color: var(--fact); }
+.parts button:hover { text-decoration: underline; }
 .part { padding-top: 1.1rem; border-top: 1px solid var(--line); }
 .part + .part { margin-top: 1.6rem; }
 .part h3 { font-size: 1.4rem; font-weight: 700; }
@@ -373,6 +380,8 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 .chips button { min-height: 44px; padding: 6px 14px; background: none; border: 1.5px solid var(--line); border-radius: 8px; font-weight: 550; }
 .chips [aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .people-list { padding-block: .5rem 2.5rem; }
+.years-told { margin-top: 1.25rem; }
+.also { margin-top: 1.6rem; } .also h3 { font-size: 1.3rem; } .also .steps a.date { font-weight: 700; }
 .people-group { padding-top: 1.75rem; }
 .people-group > h2 { font-family: var(--ui); font-stretch: 80%; font-size: 2.1rem; color: var(--fact); }
 .people-group > p { color: var(--ink2); }
@@ -527,6 +536,7 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 [data-layout="laptop"] .main > h2, [data-layout="laptop"] .rail > h2 { margin-bottom: 1.5rem; }
 [data-layout="laptop"] .rail > h2 { font-size: 1.6rem; line-height: 2.464rem; }
 [data-layout="laptop"] #numbers { position: sticky; top: calc(var(--bar) + 70px); }
+[data-layout="laptop"] .parts ol { columns: 2; column-gap: 2.5rem; } [data-layout="laptop"] .parts li { break-inside: avoid; }
 [data-layout="laptop"] .part { display: grid; grid-template-columns: 13.5rem minmax(0, 1fr); gap: 2.5rem; padding-top: 1.4rem; }
 [data-layout="laptop"] .part + .part { margin-top: 2rem; }
 [data-layout="laptop"] .part > div { margin-top: 0; max-width: 40rem; }
@@ -743,7 +753,7 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 
 @media print {
   :root, .head, :root[data-mode="dark"], :root[data-mode="dark"] .head { --bg: #fff; --ink: #000; --ink2: #444; --line: #bbb; --fact: #3b2f7a; --L-wash: #fff; --R-wash: #fff; --wash: #fff; --paper: #fff; --sea: #eee; --land: #fff; }
-  .skip, .top, .dock, .finder, .glance, .jump, .to-year, .button, .page-tools, .pager, .choose, .flip, .panel, .scrim, .toast, .ticks, .foot, .fold, summary { display: none !important; }
+  .skip, .top, .dock, .finder, .glance, .jump, .parts, .to-year, .button, .page-tools, .pager, .choose, .flip, .panel, .scrim, .toast, .ticks, .foot, .fold, summary { display: none !important; }
   .story-list, .links.long li { display: block !important; } .letter > h2 { position: static; }
   body { padding: 0 !important; font-size: 11pt; } .slabs .side { background: none !important; color: #000 !important; } .slabs .side::before, .slabs .side::after { display: none !important; }
   .side.L { border-left: 4px solid #b4173a; } .side.R { border-right: 4px solid #d97706; }

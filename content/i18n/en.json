@@ -197,6 +197,7 @@
  "draft.text": "Checked against the sources listed on each page, but not yet reviewed by a historian.",
 
  "jump.label": "On this page",
+ "parts.label": "The parts of this story",
 
  "sources.marker": "Source {n}",
  "sources.title": "Sources",
@@ -262,6 +263,19 @@
  "people.camp.centre": "This history places this person between the two camps.",
  "people.camp.outside": "This history places this person outside the two camps.",
  "people.camp.british": "This person was sent by Britain and belongs to neither camp.",
+
+ "group.word": "Party or organisation",
+ "group.list": "The main groups",
+ "group.list.text": "Parties and organisations that shaped the country for many years, and what each of them did in the events of this history.",
+ "group.begin": "How it began",
+ "group.end": "What became of it",
+ "group.also": "Also in these years",
+ "group.told": "This page is told up to {year}. The years after that will follow chapter by chapter.",
+ "group.views": "How each side sees this group",
+ "group.camp.left": "This history counts this group on the Left.",
+ "group.camp.right": "This history counts this group on the Right.",
+ "group.camp.centre": "This history places this group between the two camps.",
+ "group.camp.outside": "This history places this group outside the two camps.",
 
  "events.title": "The events",
  "events.lead": "All {n} events of this history in the order of their days, each in three sentences. A long story stands in the year of its main day. The title opens the whole page.",

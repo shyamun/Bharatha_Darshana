@@ -41,7 +41,7 @@ check(stretch(long, ['reservations']).startsWith('Then V. P. Singh spoke of rese
 // ---- the index has every word of every passage, and no other ----
 // The words are cut in Python when the index is made and in JavaScript when somebody searches. Here the whole index is made
 // once more in JavaScript and compared, for every language.
-const NOT_TEXT = /\.(pins|by|cols|when|place|title|years|o|paper|of|sure)(\.|$)/;
+const NOT_TEXT = /^\.role$|\.(pins|by|cols|when|place|title|years|o|paper|of|sure|full|thin|e)(\.|$)/;
 const every = (x, path = '') => (typeof x === 'string' ? [[path, x]] : x && typeof x === 'object' ? Object.entries(x).flatMap(([k, v]) => every(v, `${path}.${k}`)) : []);
 const sizes = [];
 for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ']]) {
@@ -60,7 +60,7 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
   let empty = 0;
   const add = (text) => { for (const word of new Set(words(text))) { if (!made.has(word)) made.set(word, []); made.get(word).push(n); } n += 1; };
   for (const [address, , paths] of pages) {
-    const [, kind, rest] = address.match(/^(chapter|state|person|\d+)-(.+)$/) || [];
+    const [, kind, rest] = address.match(/^(chapter|state|person|group|\d+)-(.+)$/) || [];
     let data;
     let head;
     if (!kind) { data = { sections }; head = [walk(data, paths.split(' ')[0]).title]; }
@@ -69,6 +69,7 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
       if (paths.includes('life.')) data = { ...data, life: await own(`lives/${rest}`) };
       head = [data.name + also(english.people[rest].name), data.role, people[rest].life];
     } else if (kind === 'chapter') { data = await own(`chapters/${rest}`); head = [data.title + also((await read(`content/chapters/${rest}.json`)).title), data.years, `${chapterWord} ${rest}`]; }
+    else if (kind === 'group') { data = await own(`groups/${rest}`); head = [data.name + also((await read(`content/groups/${rest}.json`)).name), data.role, data.life]; }
     else if (kind === 'state') { data = await own(`states/${rest}`); head = [states[rest].name + also(english.states[rest].name), states[rest].was, states[rest].since]; }
     else {
       const told = Object.values((await own(`synopses/${kind}`)).years).find((list) => rest in list);       // its three sentences in the tab Events
@@ -84,7 +85,7 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
     }
     // Nothing is left out: every piece of text in the files of the chapters and events is a passage. The words in the head of a
     // page and the names above an answer are not passages.
-    if (kind === 'chapter' || /^\d/.test(kind || '')) {
+    if (kind === 'chapter' || kind === 'group' || /^\d/.test(kind || '')) {
       const text = paths.split(' ').map((p) => said(walk(data, p))).join('\n');
       const lost = every(data).find(([path, x]) => x.length > 20 && x.includes(' ') && !NOT_TEXT.test(path) && !text.includes(x));
       if (lost) say(false, `the search does not know ${address}${lost[0]}: ${lost[1].slice(0, 60)}`);

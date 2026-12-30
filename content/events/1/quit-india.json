@@ -1,5 +1,6 @@
 {
  "id": "quit-india",
+ "full": "2026-12-30",
  "chapter": 1,
  "n": 2,
  "when": "August 1942",
@@ -44,35 +45,110 @@
  "oneLine": "Gandhi says “Do or Die”. By morning the leaders are in jail and the people carry on without them.",
  "story": [
   {
-   "h": "No more waiting",
-   "d": "Summer 1942",
+   "h": "The war comes closer",
+   "d": "1939 – spring 1942",
    "p": [
     {
-     "t": "After {#1-cripps-mission|Cripps} had failed, {mahatma-gandhi|Gandhi} decided that the British must leave now, war or no war. On 14 July the Congress Working Committee met at Wardha and demanded the end of British rule. Some disagreed. {c-rajagopalachari|Rajagopalachari} had already left the Congress. He warned that no new government could work without an agreement with the Muslim League.",
+     "t": "In 1939 the Viceroy, Lord Linlithgow, had taken India into the war against Germany without consulting the leaders of the country. The ministers of the Congress, who governed eight provinces, resigned. Then Japan attacked. On 15 February 1942 Singapore fell. The British retreated from Malaya and from Burma, and the Indians who lived there had to find their own way home. What had happened to them made people at home angry.",
      "s": [
       "w-quit",
-      "w-rajaji",
-      "r-mookerjee"
+      "k-roy-denial",
+      "k-banglapedia-quit"
+     ]
+    },
+    {
+     "t": "In Bengal people feared that the war would reach them next. By the end of December 1941 more than 630,000 had left Calcutta for fear of air raids. In February the government began a policy that it called denial: an invader was to find nothing on the coast that he could use. Rice that was thought to be spare was taken away, and boats were removed or destroyed. At Contai the magistrate gave people three hours to remove every boat. Hundreds were burnt, and almost nobody was paid for the loss. To take the boats from the people of East Bengal, {mahatma-gandhi|Gandhi} wrote in May, was like “cutting off a vital limb”.",
+     "s": [
+      "k-roy-denial"
      ]
     }
    ]
   },
   {
-   "h": "Do or Die",
-   "d": "8 and 9 August 1942",
+   "h": "“Let them entrust India to God”",
+   "d": "March – July 1942",
    "p": [
     {
-     "t": "On 8 August the All-India Congress Committee met at Gowalia Tank in Bombay and passed the Quit India resolution. Gandhi gave the people a short message: “Do or Die”. He asked for a struggle without violence. The government did not wait for it to begin. Within hours nearly all the leaders of the Congress were in prison without trial, and most of them stayed there until the war was over.",
+     "t": "In March {#1-cripps-mission|Sir Stafford Cripps} had brought an offer from London for the time after the war. It came to nothing. Gandhi now asked for something else: the British should leave at once, in the middle of the war. “Let them entrust India to God or, in modern parlance, to anarchy,” he said. At the end of April the Working Committee of the Congress, its inner circle, talked for five days. {vallabhbhai-patel|Vallabhbhai Patel} and {rajendra-prasad|Rajendra Prasad} stood behind Gandhi. {jawaharlal-nehru|Jawaharlal Nehru} hesitated at first. Then he went along.",
      "s": [
       "w-quit",
+      "k-banglapedia-quit"
+     ]
+    },
+    {
+     "t": "Others thought it was a mistake. {c-rajagopalachari|C. Rajagopalachari} left the Congress over it. No new government could work, he warned, without an agreement with the Muslim League. The Communist Party, which the government had allowed again in July because Britain and the Soviet Union were now allies, wrote an open letter to the Congress. A mass struggle at this moment, it said, would bring the active people to jail, leave the others without leaders and help the Japanese. It wanted the Congress and the League to come together first and to form a national government.",
+     "s": [
+      "w-quit",
+      "w-rajaji",
+      "r-mookerjee",
+      "w-cpi",
+      "p-cpi-letter"
+     ]
+    },
+    {
+     "t": "On 14 July the Working Committee met at Wardha and demanded that British rule should end. The two words for it came from Yusuf Meherally, a socialist who was mayor of Bombay in that year: Quit India.",
+     "s": [
+      "w-quit",
+      "k-quit-slogan",
+      "n-gh-1942-08-10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Do or Die”",
+   "d": "7 and 8 August 1942",
+   "p": [
+    {
+     "t": "The last word belonged to a larger body, the All-India Congress Committee. On 7 August it came together at Gowalia Tank, an open ground in Bombay. About 250 of its members voted for the resolution and 13 against it. Only the communists were opposed. The resolution called for a “mass struggle on non violent lines on the widest possible scale”, led by Gandhi. If the leaders were arrested, every Indian who wanted freedom was to be his own guide.",
+     "s": [
+      "n-tm-1942-08-17",
+      "k-nayar-1942",
+      "k-banglapedia-quit"
+     ]
+    },
+    {
+     "t": "On 8 August Gandhi spoke, first in Hindustani and then in English. He wanted freedom “immediately, this very night, before dawn, if it can be had”. He told every group what it could do. Journalists should refuse the press notes of the government. Servants of the government should say openly that they stood with the Congress. Soldiers should stay in the army, but refuse to fire on their own people. To everybody he gave a mantra, as he called it: “Do or Die.” And he explained it: “We shall either free India or die in the attempt.”",
+     "s": [
       "p-gandhi-1942"
      ]
     },
     {
-     "t": "In the morning {aruna-asaf-ali|Aruna Asaf Ali} raised the flag on the same ground. Then she went into hiding and helped to lead a movement that had lost its leaders.",
+     "t": "It was not to begin the next morning. First he would go to the Viceroy and plead with him to accept the demand, and that, he thought, would take two or three weeks. And it was to be a struggle without violence. Nobody who had lost his faith in that, he said, should vote for the resolution.",
      "s": [
-      "w-quit",
-      "w-aruna"
+      "p-gandhi-1942"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Arrested at dawn",
+   "d": "9 August 1942",
+   "p": [
+    {
+     "t": "The government did not wait. On Friday, 7 August, the Viceroy’s council had met three times. Of those who decided on the arrests only one was British besides the Viceroy himself. The other eleven were Indians. Early on Sunday three police cars stopped at Birla House, where Gandhi was staying. At five o’clock he said his prayers. He was given an hour, had orange juice and goat’s milk, and left with the Bhagavad Gita, the Koran and an Urdu primer under his arm. A train brought him to Poona, to a palace of the Aga Khan which was now his prison.",
+     "s": [
+      "n-tm-1942-08-17",
+      "n-gh-1942-08-10",
+      "n-nem-1942-08-10"
+     ]
+    },
+    {
+     "t": "In the same hours the whole Working Committee and about fifty leaders of the city were taken. By five in the afternoon 149 people were under arrest in Bombay. Rajendra Prasad was ill and had stayed in Bihar, so the police came to his house. All committees of the Congress were banned. About the movement the papers could print only what came from official sources, news agencies and approved reporters. {abul-kalam-azad|Abul Kalam Azad}, the president of the Congress, had sent out a message in time: if the leaders were seized, “every Congress member becomes Congress President”.",
+     "s": [
+      "n-gh-1942-08-10",
+      "n-nem-1942-08-10",
+      "n-tm-1942-08-17",
+      "k-nayar-1942"
+     ]
+    },
+    {
+     "t": "That morning the flag was to be raised at Gowalia Tank. The police occupied the ground and used batons and tear gas against the crowd. {aruna-asaf-ali|Aruna Asaf Ali} raised it all the same, and then went into hiding. Kasturba Gandhi could have gone with her husband, but had stayed behind. In the evening she tried to speak to 30,000 people in a park, and was arrested too.",
+     "s": [
+      "n-gh-1942-08-10",
+      "n-nem-1942-08-10",
+      "w-aruna",
+      "n-tm-1942-08-17"
      ]
     }
    ]
@@ -82,49 +158,135 @@
    "d": "August and September 1942",
    "p": [
     {
-     "t": "People carried on by themselves. Workers struck. Crowds cut telegraph wires and attacked railway stations, post offices and police posts. {usha-mehta|Usha Mehta} and her friends ran a secret radio station. In Ballia, Satara, Talcher and Tamluk people set up governments of their own for a time.",
+     "t": "Now nobody was left who could say what came next, and people decided for themselves. In Bombay crowds stopped the traffic and shouted “Quit India!” Buses were set on fire and two grain shops were looted. The police fired. The first reports spoke of five dead in the city, a later one of at least eight. Workers in the mills and factories of Bombay, Ahmedabad, Poona and Jamshedpur stayed away for weeks.",
      "s": [
-      "w-quit",
-      "w-usha"
+      "n-gh-1942-08-10",
+      "n-tm-1942-08-17",
+      "k-quit-slogan"
      ]
     },
     {
-     "t": "The state answered with 57 battalions of soldiers, over 100,000 arrests, heavy fines and gunfire. At Chimur the police fired on a crowd, and the crowd then killed a magistrate and three other officials. The soldiers who came afterwards assaulted the villagers and raped women.",
+     "t": "On 11 August a group of young people in Patna wanted to raise the flag on the Secretariat, from where Bihar was governed. Seven of them were shot dead before they could do it. Six were still at school, one was at college.",
+     "s": [
+      "k-patna-seven"
+     ]
+    },
+    {
+     "t": "From the middle of the month the rising moved from the cities to the villages. Students carried it into Bihar, the east of the United Provinces, Midnapore in Bengal, and parts of Maharashtra, Karnataka and Orissa. Crowds attacked the railway, the post, the telegraph and the police. One count for the six weeks until 21 September has 550 post offices and 250 railway stations attacked, 70 police stations destroyed, and telegraph wires cut about 2,500 times. Nowhere was it more violent than in Bihar.",
+     "s": [
+      "k-banglapedia-quit",
+      "w-quit"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Governments of their own",
+   "d": "August 1942 – 1944",
+   "p": [
+    {
+     "t": "In a few places British rule simply stopped for a while. In Ballia, in the east of the United Provinces, people broke open the jail and freed the leaders of the Congress. On 19 August Chittu Pandey stood at the head of a government of their own, and the collector handed his power over to it. It lasted some days. Then the soldiers came, and the leaders had to flee.",
      "s": [
       "w-quit",
+      "w-chittu"
+     ]
+    },
+    {
+     "t": "In Midnapore tens of thousands marched on several police stations on the same day, 29 September. At Tamluk the police opened fire. Matangini Hazra, a woman of more than seventy, walked on with the flag after the first shots and was killed. Nine others died in the town, and thirteen at Mahisadal. In October a cyclone and a tidal wave struck the same coast. In December the people of the Congress there set up a government with its own courts, before which 2,907 cases were brought. It also gave out clothes, medicine and rice. It ended in August 1944, because Gandhi asked for it. In {#1-satara-parallel-government|Satara} and in Talcher in Orissa there were such governments too.",
+     "s": [
+      "w-matangini",
+      "k-tamluk-maity",
+      "k-roy-denial",
+      "k-banglapedia-quit"
+     ]
+    },
+    {
+     "t": "Those who were hiding worked on. {usha-mehta|Usha Mehta}, a student of 22, and her friends ran a secret radio station in Bombay. “This is the Congress Radio calling on 42.34 metres, from somewhere in India,” she said. It began on 27 August or, by another account, on 3 September and told what the papers were not allowed to print. On 12 November the police came in while the song “Vande Mataram” was playing. She remained in prison until March 1946. In Bihar {jayaprakash-narayan|Jayaprakash Narayan}, a leader of the socialists, climbed over the wall of Hazaribagh jail with some others. He was ill, so Yogendra Shukla carried him to Gaya, 124 kilometres away.",
+     "s": [
+      "w-congress-radio",
+      "k-congress-radio",
+      "w-jp"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The answer of the state",
+   "d": "August 1942 – 1945",
+   "p": [
+    {
+     "t": "The government sent 57 battalions against the rising. In places machine guns fired from the air. There were mass fines, and people who had demonstrated were flogged in public. On 31 August Linlithgow wrote to Winston Churchill, the prime minister, that this was “by far the most serious rebellion since that of 1857”, and that it was being hidden from the world for reasons of military security. Churchill told the House of Commons on 10 September that the Congress “does not represent the majority of the people of India”, and that fewer than 500 people had been killed. Aneurin Bevan of the Labour Party called that “silly language”.",
+     "s": [
+      "w-quit",
+      "k-banglapedia-quit",
+      "p-commons-churchill-1942"
+     ]
+    },
+    {
+     "t": "What could happen away from the cities is known from Chimur, a small town in the Central Provinces. On 16 August the police fired there on a crowd until they had no bullets left. The crowd killed a magistrate and three other officials. Three days later 200 European soldiers and 50 constables arrived. They beat men and boys, smashed what they found in the houses, and raped women. Nothing about it could be printed. A professor, J. P. Bhansali, fasted for 63 days until the government opened the town to visitors again. The courts sentenced 29 men to death. The last seven of them were spared only in August 1945.",
+     "s": [
       "k-chimur"
      ]
-    }
-   ]
-  },
-  {
-   "h": "Not everyone joined",
-   "d": "Those who stayed away",
-   "p": [
+    },
     {
-     "t": "The Muslim League, the Hindu Mahasabha, the Communist Party, the Akali Dal and the princes stayed out or opposed the movement, each for its own reasons. The RSS did not take part as an organisation. {b-r-ambedkar|Ambedkar}, who sat in the Viceroy’s council, called the movement irresponsible.",
+     "t": "How many people died in all is not settled. The government counted 1,028 dead and 3,125 wounded. The Congress estimated between 4,000 and 10,000 dead. More than 100,000 people were arrested.",
      "s": [
-      "w-quit",
-      "w-cpi",
-      "w-rss",
-      "w-ambedkar",
-      "r-opindia-1942",
-      "r-mookerjee"
+      "w-quit"
      ]
     }
    ]
   },
   {
-   "h": "Three years of silence",
-   "d": "After the rising",
+   "h": "Those who stayed out",
+   "d": "August 1942",
    "p": [
     {
-     "t": "By the end of the year the open revolt was broken. Gandhi’s wife Kasturba and his secretary Mahadev Desai died in detention. He himself was freed in May 1944 because he was ill. While the Congress sat in jail, the Muslim League grew. The Viceroy, Linlithgow, had called the movement “by far the most serious rebellion since 1857”.",
+     "t": "Far from everybody took part. {muhammad-ali-jinnah|Muhammad Ali Jinnah}, the leader of the Muslim League, asked the Muslims to keep away. {vinayak-damodar-savarkar|V. D. Savarkar} of the Hindu Mahasabha told members who sat in councils and offices or served in the army: “Stick to your posts.” {syama-prasad-mookerjee|Syama Prasad Mookerjee}, a minister in Bengal from the same party, had written to the government in July about how such a movement should be met. The RSS did not take part as an organisation.",
+     "s": [
+      "n-gh-1942-08-10",
+      "w-quit",
+      "w-rss",
+      "r-mookerjee"
+     ]
+    },
+    {
+     "t": "The Communist Party opposed the movement. Since Germany had attacked the Soviet Union, it stood for the war against Germany and Japan. The Akali Dal and princes stayed out or were against it. {b-r-ambedkar|B. R. Ambedkar}, who sat in the Viceroy’s council, called the movement irresponsible.",
      "s": [
       "w-quit",
-      "p-cpi-welcome",
+      "p-cpi-letter",
+      "w-ambedkar",
+      "r-opindia-1942"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three silent years",
+   "d": "1942 – 1945",
+   "p": [
+    {
+     "t": "In the palace at Poona death came soon. Mahadev Desai, who had been Gandhi’s secretary for 25 years, died on 15 August 1942, six days after the arrest. On 10 February 1943 Gandhi began to fast for 21 days. The Viceroy called it “political blackmail”. Around the twelfth day nine doctors warned that it might soon be too late to save him. He lived, and ended the fast on the morning of 3 March. Kasturba died in the same palace on 22 February 1944. Gandhi, who had been ill with malaria, was set free on 6 May.",
+     "s": [
+      "k-nayar-1942",
+      "k-gandhi-quit-bio",
+      "k-gandhi-1943",
+      "n-tm-1943-03-01"
+     ]
+    },
+    {
+     "t": "By the end of 1942 the open revolt was over. Most leaders remained in prison until 1945. While the Congress could not speak, the Muslim League grew. In the villages of western Bengal it was the {#1-bengal-famine|famine of 1943} that put an end to the revolt.",
+     "s": [
+      "w-quit",
       "w-partition",
       "r-mookerjee"
+     ]
+    },
+    {
+     "t": "Pyarelal, Gandhi’s secretary, later wrote that “in less than five years the seditious slogan of August, 1942, became the official programme of action” of the British government. On 15 August 1947, the day of independence, the foundation stone of a memorial was laid in Patna. Seven young men of bronze stand there today, near the Secretariat that they had tried to reach.",
+     "s": [
+      "k-august-kranti",
+      "p-pyarelal",
+      "k-patna-seven"
      ]
     }
    ]
@@ -132,7 +294,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 4,
    "s": [
     "n-bc-1942-08-10"
    ],

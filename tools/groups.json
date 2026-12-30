@@ -1,0 +1,25 @@
+{
+ "about": "The groups that get a page, chosen by the owner. find: the words by which a program finds a group in the story or the days of an event. The page itself is content/groups/<id>.json. See EXPAND_THE_STORY.md, section 6.",
+ "groups": {
+  "congress": { "name": "The Congress", "camp": "centre", "find": "(?<!Trinamool )(?<!Nationalist )(?<!Union )Congress(?! Socialist)" },
+  "bjp": { "name": "The BJP", "camp": "right", "find": "BJP|Bharatiya Janata Party" },
+  "cpim": { "name": "The CPI(M)", "camp": "left", "find": "CPI\\(M\\)|Communist Party of India \\(Marxist\\)" },
+  "rss": { "name": "The RSS", "camp": "right", "find": "\\bRSS\\b|Rashtriya Swayamsevak" },
+  "cpi": { "name": "The CPI", "camp": "left", "find": "\\bCPI\\b(?! ?\\()|Communist Party(?! of India \\()" },
+  "jana-sangh": { "name": "The Bharatiya Jana Sangh", "camp": "right", "find": "Jana Sangh" },
+  "muslim-league": { "name": "The Muslim League", "camp": "outside", "find": "Muslim League|\\b[Tt]he League\\b(?! of Nations)" },
+  "janata-party": { "name": "The Janata Party", "camp": "centre", "find": "(?<!Bharatiya )Janata Party" },
+  "hindu-mahasabha": { "name": "The Hindu Mahasabha", "camp": "right", "find": "Mahasabha" },
+  "naxalites": { "name": "The Naxalites and Maoists", "camp": "left", "find": "Naxal|Maoist|CPI\\(ML\\)" },
+  "socialists": { "name": "The Socialists", "camp": "left", "find": "Congress Socialist|Socialist Party|\\b[Ss]ocialists?\\b" },
+  "janata-dal": { "name": "The Janata Dal and its heirs", "camp": "centre", "find": "Janata Dal|Samajwadi Party|\\bRJD\\b|JD\\(U\\)|JD\\(S\\)" },
+  "vhp": { "name": "The VHP and the Bajrang Dal", "camp": "right", "find": "\\bVHP\\b|Vish[vw]a Hindu|Bajrang Dal" },
+  "swatantra": { "name": "The Swatantra Party", "camp": "right", "find": "Swatantra" },
+  "ambedkar-parties": { "name": "The parties of Ambedkar and the BSP", "camp": "outside", "find": "Scheduled Castes? Federation|Independent Labour Party|Republican Party|\\bBSP\\b|Bahujan Samaj" },
+  "dravidian-parties": { "name": "The Dravidian movement", "camp": "outside", "find": "DMK|Dravidar? (?:Kazhagam|Munnetra)|Justice Party|Self-Respect Movement" },
+  "akali-dal": { "name": "The Akali Dal", "camp": "outside", "find": "Akali" },
+  "shiv-sena": { "name": "The Shiv Sena", "camp": "right", "find": "Shiv Sena" },
+  "national-conference": { "name": "The National Conference", "camp": "outside", "find": "National Conference" },
+  "trinamool": { "name": "The Trinamool Congress", "camp": "centre", "find": "Trinamool" }
+ }
+}

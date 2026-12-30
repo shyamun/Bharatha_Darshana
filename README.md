@@ -32,11 +32,12 @@
 - **615 newspaper reports of the time**, word for word and with a link to each report. They come from 600 issues, among them The Bombay Chronicle, The Economic Weekly, The Modern Review, TIME, The Press of New Zealand, The Christian Science Monitor and The Tribune.
 - **Events: all 355 in one list**, in the order of the days, each with its title and what happened in three sentences. The bar with the years leads to every chapter and stays in view.
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
+- **The main parties**, one by one: the first is the Muslim League, with what it did in each chapter told so far. The others follow with [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md).
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **308 people**, each with a short life and then how each side sees that person. **105 of them have their whole life**, copied from the older project Itihāsa. Who has one, who does not, and which facts were corrected is in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
+- **308 people**, each with a short life and then how each side sees that person. **106 of them have their whole life**, 105 copied from the older project Itihāsa and the others written here. Who has one, who does not, and which facts were corrected is in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
 - **English and ಕನ್ನಡ.** A button in the top bar turns the site into Kannada. Everything is translated: menus, people, whole lives, chapters, states and all 355 event pages.
 - **A search bar in every tab.** It looks through every sentence of that tab, shows where the words stand, and opens the page at that place. It also works without internet.
-- **5,768 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
+- **5,810 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
 - All thirteen chapters are written. What is still open stands in [PENDING_WORK.md](PENDING_WORK.md).
 
 ## What every event page gives
@@ -130,11 +131,12 @@ content/chapters/*.json   a page for each chapter
 content/events/*/*.json   one file for each event, in a folder for its chapter
 content/states.json       the states, and content/states/*.json with a page for each
 content/people.json       people and picture credits, and content/lives/*.json with the whole life of some of them
-content/sources.json      every source, once
+content/sources.json      every source, once. The pages read it in pieces from content/sources/, made by tools/make_lists.py
+content/groups/*.json     the parties and organisations with a page of their own
 content/i18n/en.json      the words of the interface
 content/search/*.json     the index of the search, made by tools/make_lists.py
 data/map/india.json       coast and rivers, no borders
-tools/                    the checks above
+tools/                    the checks above, and tools/next_story.py: which story is told in full next (EXPAND_THE_STORY.md)
 ```
 
 The engine follows [Itihāsa](https://github.com/shyamun/Indian_History), the older sister project: a plain static site, content in JSON files, laptop and phone layouts with an automatic switch, and sources beside every page.

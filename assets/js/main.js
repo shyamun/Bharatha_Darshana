@@ -1,12 +1,12 @@
 // Starts the site, draws the header, and shows the page named in the address.
-// Addresses: #home  #chapter-1  #1-quit-india  #events  #states  #state-kerala  #people  #person-jawaharlal-nehru  #about
+// Addresses: #home  #chapter-1  #1-quit-india  #events  #states  #state-kerala  #people  #person-jawaharlal-nehru  #group-muslim-league  #about
 // A side and a language can be added for sharing: #1-quit-india--left--kn
 import './version.js';           // the service worker looks at it: which version of the site is this page?
-import { $, $$, debounce, getJSON, icon, root, toast } from './util.js';
+import { $, $$, debounce, icon, root, toast } from './util.js';
 import { LANGUAGES, language, loadWords, t } from './i18n.js';
 import { control, initSettings, onChange, prefs, setPref } from './settings.js';
 import { initPanels, closePanels } from './panels.js';
-import { initSources, newPage, setSources, unfold } from './cite.js';
+import { initSources, newPage, unfold } from './cite.js';
 import { initListen, showListen, stopListening } from './listen.js';
 import { initOffline, keepLanguage } from './offline.js';
 import { covered } from './place.js';
@@ -18,6 +18,7 @@ import { event } from './views/event.js';
 import { events } from './views/events.js';
 import { state, states } from './views/states.js';
 import { people, person } from './views/people.js';
+import { group } from './views/groups.js';
 import { about } from './views/about.js';
 
 const ROUTES = [
@@ -29,6 +30,7 @@ const ROUTES = [
   [/^state-([a-z-]+)$/, state, 'states'],
   [/^people$/, withSearch('people', people), 'people'],
   [/^person-([a-z0-9-]+)$/, person, 'people'],
+  [/^group-([a-z-]+)$/, group, 'people'],
   [/^about$/, withSearch('about', about), 'about'],
 ];
 
@@ -169,9 +171,7 @@ function pageButtons() {
 
 async function start() {
   try {
-    const own = loadWords(prefs.lang).catch(() => loadWords());          // without internet, and never read in this language: English
-    const [, sources] = await Promise.all([own, getJSON('content/sources.json')]);
-    setSources(sources);
+    await loadWords(prefs.lang).catch(() => loadWords());          // without internet, and never read in this language: English
   } catch (error) {
     $('#main').innerHTML = '<p class="loading">The pages could not be loaded. Please check the connection and open the site again.</p>';
     return;

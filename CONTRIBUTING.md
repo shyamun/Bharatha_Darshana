@@ -22,7 +22,7 @@ Use curly quotes (“ ” ’) in the text. Read [docs/EDITORIAL_POLICY.md](docs
 |---|---|
 | `when`, `place`, `title`, `oneLine` | the head of the page |
 | `pins` | places for the map: name, longitude, latitude |
-| `story` | what happened, told once for everybody: four or five parts, 250 to 400 words. Each part has a heading `h`, a date `d` and paragraphs `p`. Write `{person-id\|their name}` to link a person and `{#2-hyderabad\|some words}` to link another page |
+| `story` | what happened, told once for everybody: four or five parts, 250 to 400 words. Told in full it has 6 to 10 parts and 1,200 to 1,800 words (a story from a state 5 to 8 parts and 900 to 1,500), see [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). Each part has a heading `h`, a date `d` and paragraphs `p`. Write `{person-id\|their name}` to link a person and `{#2-hyderabad\|some words}` to link another page |
 | `news` | reports from newspapers of the time, see below |
 | `facts.steps`, `facts.numbers` | the days, in order, and the numbers. `facts.key` says which number stands beside the event in lists (0 is the first) |
 | `headline`, `speakers` | one line for each side, and who is speaking |
@@ -91,13 +91,29 @@ A whole life goes into a file of its own, `content/lives/<person-id>.json`. The 
 
 | Part | What it holds |
 |---|---|
+| `full` | the day on which the life was told in full. Then its `story` has up to 10 parts and 500 to 2,200 words, see [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md) |
 | `story` | three to six parts like those of an event, 200 to 550 words together. Every paragraph has its sources `s`. It takes no side. The names of parties, like the Left Front, may stand in it |
 | `remains` | one or two paragraphs on what remains of this life |
 | `know` | how we know it: `k` is `evidence`, `tradition` or `debated`, `t` is the text |
 | `read` | books and pages for further reading that nobody has opened for this page: title `t`, address `u` |
-| `from` | the short name of the person in Itihāsa, if the life was copied from there |
+| `from` | the short name of the person in Itihāsa, if the life was copied from there. It goes when the life is written anew |
 
 Then add the name to [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
+
+## Add a group
+
+Only the owner decides which party or organisation gets a page. The list is in `tools/groups.json`, with the words by which a program finds the group in the events. The page is `content/groups/<id>.json`:
+
+| Part | What it holds |
+|---|---|
+| `id`, `name`, `life`, `role` | the short name of the file, the name, the years, and who they are in a few words |
+| `bio` | the group in three or four sentences, with sources |
+| `begin` | how it began, before the first chapter told here: parts like those of a story |
+| `chapters` | for each chapter, by its number: `full` with the day, a `story`, and in `events` the events that the story leaves out, each with `e` (its address, like `1-quit-india`), one or two sentences `t` and sources `s` |
+| `end` | what became of the group and where it stands today: parts again |
+| `left`, `right` | how each side sees it, equally long, with sources |
+
+Any text can lead there: `{#group-muslim-league|the League}`. How long the parts are is in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md).
 
 ## The search
 

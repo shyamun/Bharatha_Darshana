@@ -4,11 +4,15 @@
     python3 tools/translate.py show kn events/1/quit-india          writes the English lines, numbered, to look at
     python3 tools/translate.py put  kn events/1/quit-india FILE     makes content/events/1/quit-india.kn.json from FILE
     python3 tools/translate.py lines kn events/1/quit-india         the translation as it stands, numbered the same way
+    python3 tools/translate.py again kn events/1/quit-india FILE    after the English has changed: writes the lines that stayed the
+                                                                    same into FILE, with their translation, and shows the new ones
     python3 tools/translate.py left kn                              what is not translated yet
 
 FILE has one line for every line that "show" printed: its number, a bar, and the translation.
 
     12| ಕಾಂಗ್ರೆಸ್ ನಿರ್ಣಯವನ್ನು ಅಂಗೀಕರಿಸಿತು.
+
+After "again" add the translation of the lines it shows to FILE, then "put" as always.
 
 "show" leaves out what a program can do: dates, plain numbers, and names that have been translated somewhere else already.
 They stand at the end as "known", so that a translator sees them. A line with the number of a known text replaces it.
@@ -19,6 +23,7 @@ newspaper reports beside the translation (o), and refuses a translation that los
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from functools import lru_cache
 from pathlib import Path
@@ -28,7 +33,7 @@ CONTENT = ROOT / "content"
 
 # What is not text for a reader, in any file
 CODES = {"s", "id", "chapter", "state", "touches", "start", "people", "camp", "kind", "side", "url", "src", "license", "credit", "u", "k!", "from!",
-         "events", "states!", "cast", "later", "code", "pin", "read", "faces!", "front", "at", "o", "of", "paper", "noPage", "sure"}
+         "events", "states!", "cast", "later", "code", "pin", "read", "faces!", "front", "at", "o", "of", "paper", "noPage", "sure", "full", "thin", "e"}
 LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")
 
 
@@ -36,7 +41,7 @@ def is_code(kind, path):
     """Is the string at this path an id, an address or a mark, and not something to read?"""
     keys = [k for k in path if isinstance(k, str)]
     last = keys[-1] if keys else ""
-    if any(k in CODES for k in keys if k not in ("people", "states")):
+    if any(k in CODES for k in keys if k not in ("people", "states") and not (kind == "groups" and k == "events")):
         return True
     if last in ("people", "states") and isinstance(path[-1], int):        # a list of ids
         return True
@@ -131,6 +136,8 @@ def known(lang):
         try:
             english, translation = read(name), json.loads(path.read_text(encoding="utf-8"))
         except (FileNotFoundError, json.JSONDecodeError):
+            continue
+        if translation.get("of") != digest(kind_of(name), english):       # behind the English: its lines do not belong together any more
             continue
         there = dict(strings(kind_of(name), translation))
         for where, text in strings(kind_of(name), english):
@@ -311,6 +318,41 @@ def put(lang, name, file):
     print(f"{name}.{lang}.json written, {len(wrong)} things to look at")
 
 
+def first_text(lang, name):
+    """The English text from which a translation was made, out of the history of the file. The mark "of" says which one it is."""
+    mark = json.loads((CONTENT / f"{name}.{lang}.json").read_text(encoding="utf-8")).get("of")
+    git = lambda *what: subprocess.run(["git", *what], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", check=True).stdout
+    path = f"content/{name}.json"
+    for commit in git("log", "--format=%H", "--", path).split():
+        english = json.loads(git("show", f"{commit}:{path}"))
+        if digest(kind_of(name), english) == mark:
+            return english
+    sys.exit(f"{name}: the English text of this translation is not in the history here. In a clone with a short history: git fetch --unshallow")
+
+
+def again(lang, name, file):
+    """Every line of the English that has not changed keeps its translation."""
+    kind, then = kind_of(name), first_text(lang, name)
+    old = json.loads((CONTENT / f"{name}.{lang}.json").read_text(encoding="utf-8"))
+    ours, sure, by_text = dict(strings(kind, old)), set(old.get("sure", [])), {}
+    for path, text in strings(kind, then):
+        by_text.setdefault(text, []).append((path, ours[path] + (" ##" if at(path) in sure else "")))
+    _, ask, have = numbered(name, lang)
+    kept, new, asked = [], [], {i for i, *_ in ask}
+    for i, path, text in sorted([x[:3] for x in ask + have]):
+        if text in by_text:
+            kept.append(f"{i}| {dict(by_text[text]).get(path, by_text[text][0][1])}")
+        elif i in asked:
+            new.append(f"{i} [{at(path)}] {text}")
+    Path(file).write_text("\n".join(kept) + "\n", encoding="utf-8")
+    print("\n".join(new))
+    print("\nknown:")
+    for i, path, text, done in have:
+        if text not in by_text and not re.fullmatch(r"[\d.,–\- %:/+₹]+", text):
+            print(f"{i} [{at(path)}] {text} = {done}")
+    print(f"\n{len(kept)} lines stay and are in {file}, {len(new)} are new")
+
+
 def check(lang):
     """For tools/check_content.py: (file, what is wrong, how bad)."""
     for name in names():
@@ -335,7 +377,7 @@ def names():
     """Every file with text for readers, without .json, in the order of the site."""
     index = read("index")
     found = ["index", "states", "about", "people"]
-    found += [f"lives/{p.stem}" for p in sorted((CONTENT / "lives").glob("*.json")) if "." not in p.stem]
+    found += [f"{folder}/{p.stem}" for folder in ("lives", "groups") for p in sorted((CONTENT / folder).glob("*.json")) if "." not in p.stem]
     found += [f"chapters/{c['n']}" for c in index["chapters"] if c["ready"]]
     found += [f"synopses/{c['n']}" for c in index["chapters"] if c["ready"]]
     found += [f"states/{sid}" for sid in read("states")["states"]]
@@ -360,4 +402,4 @@ def lines(lang, name):
 
 if __name__ == "__main__":
     todo, lang, *more = sys.argv[1:] or sys.exit(__doc__)
-    {"show": show, "put": put, "left": left, "lines": lines}[todo](lang, *more)
+    {"show": show, "put": put, "again": again, "left": left, "lines": lines}[todo](lang, *more)

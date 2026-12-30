@@ -18,8 +18,11 @@ export const rich = (text) => esc(text).replace(LINK, (all, page, to, words) => 
 const named = (story) => [...new Set(story.flatMap((part) => part.p.flatMap((b) => [...b.t.matchAll(LINK)].filter((m) => !m[1]).map((m) => m[2]))))];
 
 // ---- the first half of a page, the same for every reader: the story, the numbers, the days ----
-// The reports of the time stand in the story itself, each after the part it belongs to (at).
-export const storyText = (parts, news = [], papers = {}) => parts.map((part, i) => `<section class="part" data-keep>
+// The reports of the time stand in the story itself, each after the part it belongs to (at). A long story begins with a list
+// of its parts. name: the beginning of their ids, for a page that has more than one story.
+const partList = (parts, name) => `<nav class="parts" aria-label="${t('parts.label')}"><ol>${
+  parts.map((part, i) => `<li><button type="button" data-goto="${name}-${i + 1}">${esc(part.h)}</button></li>`).join('')}</ol></nav>`;
+export const storyText = (parts, { news = [], papers = {}, name = 'part', long = parts.length > 6 } = {}) => (long ? partList(parts, name) : '') + parts.map((part, i) => `<section class="part" id="${name}-${i + 1}" data-keep>
   <header>${part.d ? `<p class="date">${esc(part.d)}</p>` : ''}<h3 data-say>${esc(part.h)}</h3></header>
   <div>${part.p.map((b) => para(b)).join('')}${news.filter((n) => n.at === i + 1).map(cutting).join('')}</div></section>`).join('') + aboutPapers(news, papers);
 
