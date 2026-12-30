@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The elections of 1945–46* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The Cripps Mission* (Chapter 1), the event *Quit India* (Chapter 1), the event *The Bengal famine* (Chapter 1), the event *Bose’s army and the Red Fort trials* (Chapter 1), the event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1), on 30 December 2026.
+**Finished last:** The event *The Cripps Mission* (Chapter 1), the event *Quit India* (Chapter 1), the event *The Bengal famine* (Chapter 1), the event *Bose’s army and the Red Fort trials* (Chapter 1), the event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1) and 1 more, on 30 December 2026.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1).
 5. The event *The road to the 3 June plan* (Chapter 1).
 
-**How far:** 5 of 355. Chapter 1: 5 of 19.
+**How far:** 6 of 355. Chapter 1: 6 of 19.
 
 ### People
 
@@ -47,7 +47,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Next:** They wait until the events of a chapter are told in full.
 
-**How far:** 2 of 151. Chapter 1: 1 of 10. Chapter 2: 1 of 10.
+**How far:** 2 of 152. Chapter 1: 1 of 11. Chapter 2: 1 of 10.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Events and people have their own lines, so that two branches do not change the same ones.
