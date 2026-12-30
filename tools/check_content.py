@@ -29,6 +29,8 @@ MIN_LIFE, MAX_LIFE = 200, 550     # words of a whole life, and it has three to s
 LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")   # {person-id|their name} or {#address|words}
 CAMPS = re.compile(r"\b[Tt]he (Left|Right)\b|\b(both|two) camps\b|\bthis side\b|\b[Bb]oth sides (agree|say|claim)\b")
 NAMES = re.compile(r"\b[Tt]he (?=Left (Front|Democratic Front)\b|Right to Information\b)")     # a party and a law. In a life these may be named
+MIN_SYNOPSIS, MAX_SYNOPSIS = 150, 280   # letters of the three sentences in the tab Events: three lines on a laptop
+END = re.compile(r"(?<!\b[A-Z])[.?!]”?(?= |$)")          # the end of a sentence, not of an initial (V. P. Singh)
 KNOW = {"evidence", "tradition", "debated"}
 
 errors, warnings = [], []
@@ -113,7 +115,7 @@ def opens(address):
         chapter = next((c for c in index.get("chapters", []) if c["n"] == int(kind) and c.get("ready")), None)
         return bool(chapter) and (CONTENT / "events" / kind / f"{rest}.json").exists()
     return {"chapter": any(str(c["n"]) == rest and c.get("ready") for c in index.get("chapters", [])),
-            "state": rest in states, "person": rest in people}.get(kind, address in ("home", "states", "people", "about"))
+            "state": rest in states, "person": rest in people}.get(kind, address in ("home", "events", "states", "people", "about"))
 
 
 def check_neutral(where, text):
@@ -438,6 +440,28 @@ def check_chapter(meta):
               f"   {r['cl']:3}/{r['cr']:<3}   {r['hl']:3}/{r['hr']:<3}")
 
 
+def check_synopses(meta):
+    """The tab Events: every event of the chapter once, under the year in which it began (start), in the order of the days."""
+    n, w = meta["n"], f"synopses {meta['n']}"
+    ch, years = load(CONTENT / "chapters" / f"{n}.json"), (load(CONTENT / "synopses" / f"{n}.json") or {}).get("years", {})
+    start = {eid: (load(CONTENT / "events" / str(n) / f"{eid}.json") or {}).get("start", "") for eid in ch["events"] + ch["states"]}
+    there = [(year, eid) for year, items in years.items() for eid in items]
+    if [eid for _, eid in there] != sorted(start, key=start.get):
+        lost = sorted(set(start) ^ {eid for _, eid in there})
+        err(w, f"is about other events than the chapter: {', '.join(lost)}" if lost else "is not in the order of the days (start)")
+    for year, eid in there:
+        text = years[year][eid]
+        at = f"{w}.{eid}"
+        if eid in start and start[eid][:4] != year:
+            err(at, f"stands under {year}, but begins on {start[eid]}")
+        check_text(at, text)
+        check_neutral(at, text)
+        if len(END.findall(text)) != 3:
+            err(at, f"has {len(END.findall(text))} sentences, should be three")
+        if not MIN_SYNOPSIS <= len(text) <= MAX_SYNOPSIS:
+            err(at, f"{len(text)} letters, should be {MIN_SYNOPSIS} to {MAX_SYNOPSIS}")
+
+
 def cited(data):
     """Every source id anywhere in a file."""
     if isinstance(data, list):
@@ -451,6 +475,7 @@ for meta in index.get("chapters", []):
     check_text(f"index.chapter {meta.get('n')}", meta.get("title"))
     if meta.get("ready"):
         check_chapter(meta)
+        check_synopses(meta)
         continue
     drafts = english("events", str(meta.get("n")))      # not shown to readers yet
     for path in drafts:

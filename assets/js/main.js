@@ -1,5 +1,5 @@
 // Starts the site, draws the header, and shows the page named in the address.
-// Addresses: #home  #chapter-1  #1-quit-india  #states  #state-kerala  #people  #person-jawaharlal-nehru  #about
+// Addresses: #home  #chapter-1  #1-quit-india  #events  #states  #state-kerala  #people  #person-jawaharlal-nehru  #about
 // A side and a language can be added for sharing: #1-quit-india--left--kn
 import './version.js';           // the service worker looks at it: which version of the site is this page?
 import { $, $$, debounce, getJSON, icon, root, toast } from './util.js';
@@ -15,6 +15,7 @@ import { arrive, initSearch, withSearch } from './search.js';
 import { home } from './views/home.js';
 import { chapter } from './views/chapter.js';
 import { event } from './views/event.js';
+import { events } from './views/events.js';
 import { state, states } from './views/states.js';
 import { people, person } from './views/people.js';
 import { about } from './views/about.js';
@@ -23,6 +24,7 @@ const ROUTES = [
   [/^(?:home)?$/, withSearch('home', home), 'home'],
   [/^chapter-(\d+)$/, (n) => chapter(Number(n)), 'home'],
   [/^(\d+)-([a-z0-9-]+)$/, (n, id) => event(Number(n), id), 'home'],
+  [/^events$/, withSearch('events', events), 'events'],
   [/^states$/, withSearch('states', states), 'states'],
   [/^state-([a-z-]+)$/, state, 'states'],
   [/^people$/, withSearch('people', people), 'people'],
@@ -30,7 +32,7 @@ const ROUTES = [
   [/^about$/, withSearch('about', about), 'about'],
 ];
 
-const MENU = [['home', '#home', 'book'], ['states', '#states', 'pin'], ['people', '#people', 'people'], ['about', '#about', 'info']];
+const MENU = [['home', '#home', 'book'], ['events', '#events', 'days'], ['states', '#states', 'pin'], ['people', '#people', 'people'], ['about', '#about', 'info']];
 function address() {
   const text = location.hash.slice(1);
   try { return decodeURIComponent(text).split('--')[0]; } catch (e) { return text; }   // a broken link such as #%

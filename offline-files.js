@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = 'd12c1ebc4a8b';
+self.VERSION = 'e28514dd7c2e';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -104,6 +104,7 @@ self.FILES = [
  "assets/js/views/about.js",
  "assets/js/views/chapter.js",
  "assets/js/views/event.js",
+ "assets/js/views/events.js",
  "assets/js/views/home.js",
  "assets/js/views/people.js",
  "assets/js/views/states.js",
@@ -671,6 +672,19 @@ self.FILES = [
  "content/states/uttarakhand.json",
  "content/states/west-bengal.json",
  "content/states.json",
+ "content/synopses/1.json",
+ "content/synopses/10.json",
+ "content/synopses/11.json",
+ "content/synopses/12.json",
+ "content/synopses/13.json",
+ "content/synopses/2.json",
+ "content/synopses/3.json",
+ "content/synopses/4.json",
+ "content/synopses/5.json",
+ "content/synopses/6.json",
+ "content/synopses/7.json",
+ "content/synopses/8.json",
+ "content/synopses/9.json",
  "data/map/india.json",
  "index.html",
  "manifest.webmanifest"

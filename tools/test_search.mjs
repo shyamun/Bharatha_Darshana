@@ -70,7 +70,11 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
       head = [data.name + also(english.people[rest].name), data.role, people[rest].life];
     } else if (kind === 'chapter') { data = await own(`chapters/${rest}`); head = [data.title + also((await read(`content/chapters/${rest}.json`)).title), data.years, `${chapterWord} ${rest}`]; }
     else if (kind === 'state') { data = await own(`states/${rest}`); head = [states[rest].name + also(english.states[rest].name), states[rest].was, states[rest].since]; }
-    else { data = await own(`events/${kind}/${rest}`); head = [data.title + also((await read(`content/events/${kind}/${rest}.json`)).title), data.when, data.place, data.state ? states[data.state].name : '']; }
+    else {
+      const told = Object.values((await own(`synopses/${kind}`)).years).find((list) => rest in list);       // its three sentences in the tab Events
+      data = { ...await own(`events/${kind}/${rest}`), synopsis: told[rest] };
+      head = [data.title + also((await read(`content/events/${kind}/${rest}.json`)).title), data.when, data.place, data.state ? states[data.state].name : ''];
+    }
     add(head[0]);
     add(head.slice(1).join(' '));
     for (const path of paths.split(' ')) {

@@ -21,7 +21,7 @@ import unicodedata
 
 LIMIT = 90_000        # characters in one file of words, before a letter is divided
 OWN = 8_000           # and in the file of a second letter
-TABS = "cspa"         # chapters, states, people, about
+TABS = "cespa"        # chapters, events, states, people, about
 # words that are on nearly every page and say nothing. search.js has the same list
 STOP = set("a an and are as at be been but by for from had has have he her his in is it its not of on or she that the their there they this to was were which who will with".split()
            + "ಮತ್ತು ಈ ಆ ಅದು ಇದು ಅವು ಇವು ಒಂದು ಅವರು ಅವರ ಅವರನ್ನು ಹಾಗೂ ಅಥವಾ ಆದರೆ ಎಂದು ಎಂಬ ಅದರ ಇದರ ಇದೆ ಇತ್ತು ತಮ್ಮ ಕೂಡ ಎಂದರು".split())
@@ -68,13 +68,19 @@ def story(name, parts):
     return [y for at, part in rows(name, parts) for y in [(at, {k: part[k] for k in ("d", "h") if k in part})] + rows(f"{at}.p", part["p"])]
 
 
-def of_event(ev):
+def synopses(read, n):
+    """What happened in each event of a chapter, in three sentences: id -> text."""
+    return {eid: text for year in read(f"synopses/{n}.json")["years"].values() for eid, text in year.items()}
+
+
+def of_event(ev, synopsis):
     both = ("left", "right")
     return ([("oneLine", ev["oneLine"])] + ([("care", ev["care"])] if ev.get("care") else []) + story("story", ev["story"]) + rows("news", ev.get("news"))
             + rows("facts.numbers", ev["facts"]["numbers"]) + rows("facts.steps", ev["facts"]["steps"]) + rows("disputed", ev.get("disputed")) + rows("agree", ev.get("agree"))
             + [(f"{k}.{s}", ev[k][s]) for k in ("headline", "speakers") for s in both]
             + [y for at, row in rows("tellings", ev["tellings"]) for y in [(at, row["q"])] + [(f"{at}.{s}", row[s]) for s in both]]
-            + [y for k in ("voices", "hard") for s in both for y in rows(f"{k}.{s}", ev[k][s])] + rows("outside", ev.get("outside")))
+            + [y for k in ("voices", "hard") for s in both for y in rows(f"{k}.{s}", ev[k][s])] + rows("outside", ev.get("outside"))
+            + [("synopsis", synopsis)])
 
 
 def of_chapter(ch):
@@ -101,10 +107,11 @@ def pages(read, exists, english=None, chapter="Chapter"):
             continue
         n, ch = meta["n"], read(f"chapters/{meta['n']}.json")
         found.append((f"chapter-{n}", "c", [ch["title"] + also(f"chapters/{n}.json", "title"), ch["years"], f"{chapter} {n}"], of_chapter(ch)))
+        short = synopses(read, n)
         for eid in ch["events"] + ch["states"]:
             ev = read(f"events/{n}/{eid}.json")
             home = [states[ev["state"]]["name"]] if ev.get("state") else []
-            found.append((f"{n}-{eid}", "cs" if home else "c", [ev["title"] + also(f"events/{n}/{eid}.json", "title"), ev["when"], ev["place"], *home], of_event(ev)))
+            found.append((f"{n}-{eid}", "ces" if home else "ce", [ev["title"] + also(f"events/{n}/{eid}.json", "title"), ev["when"], ev["place"], *home], of_event(ev, short[eid])))
     for sid in read("states.json")["states"]:
         page, st = read(f"states/{sid}.json"), states[sid]
         facts = [y for n, items in page["chapters"].items() for y in rows(f"chapters.{n}", items)]

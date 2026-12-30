@@ -132,7 +132,7 @@ def build_done(lang):
 
 def build_version():
     """Every file that a reader needs, and a version made from what is in them."""
-    drafts = [x for c in read("index.json")["chapters"] if not c["ready"] for x in (f"content/events/{c['n']}/", f"content/chapters/{c['n']}.json")]
+    drafts = [x for c in read("index.json")["chapters"] if not c["ready"] for x in (f"content/events/{c['n']}/", f"content/chapters/{c['n']}.json", f"content/synopses/{c['n']}.json")]
     files = [p for p in sorted(ROOT.rglob("*")) if p.is_file() and p.suffix in KEEP and p.name not in SKIP
              and p.relative_to(ROOT).parts[0] in {"assets", "content", "data", "index.html", "manifest.webmanifest"}
              and not p.relative_to(ROOT).as_posix().startswith(tuple(drafts))]
