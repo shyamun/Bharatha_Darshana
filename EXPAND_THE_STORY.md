@@ -13,11 +13,11 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Next:**
 
-1. The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that.
-2. The event *The Cripps Mission* (Chapter 1).
-3. The event *The Bengal famine* (Chapter 1).
-4. The event *Bose’s army and the Red Fort trials* (Chapter 1).
-5. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
+1. The event *The Cripps Mission* (Chapter 1).
+2. The event *The Bengal famine* (Chapter 1).
+3. The event *Bose’s army and the Red Fort trials* (Chapter 1).
+4. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
+5. The event *The elections of 1945–46* (Chapter 1).
 
 **How far:** 4 of 814 pieces are told in full. Chapter 1: 3 of 80 pieces. Chapter 2: 1 of 56 pieces.
 <!-- end of progress -->
@@ -155,7 +155,7 @@ A page grows with the chapters: when chapter 3 is done, each group gets its part
 Tick a line when the whole step is merged.
 
 - [x] **Preparation** (section 7), pull request 13
-- [ ] **Three samples:** the event `1/quit-india`, the person `pc-joshi` (on 23 event pages and without a life), and the group Muslim League in chapters 1 and 2. Then stop. The owner reads them and says whether the length and the tone are right. Write his answer into section 10.
+- [x] **Three samples**, pull request 14: the event `1/quit-india`, the person `pc-joshi` and the group Muslim League in chapters 1 and 2. The owner has judged them (section 10)
 - [ ] Chapter 1 (1942–1947)
 - [ ] Chapter 2 (1947–1950)
 - [ ] Chapter 3 (1950–1964)
@@ -201,3 +201,4 @@ Corrected after the three samples, which cost about twice what was first thought
 What the owner decided:
 
 - 30 December 2026: groups are parties and organisations, only the important ones, with almost all their events.
+- 31 December 2026, about the three samples: their length and their tone are right, and Chapter 1 begins. They are the measure for every piece that follows.
