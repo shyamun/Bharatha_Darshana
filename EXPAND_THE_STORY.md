@@ -7,7 +7,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 ## Where it stands now
 
 <!-- progress: kept by tools/next_story.py -->
-**Being worked on:** the event *Quit India* (Chapter 1), on the branch `claude/expand-samples`, since 30 December 2026 (collecting the facts).
+**Being worked on:** the event *Quit India* (Chapter 1), on the branch `claude/expand-samples`, since 30 December 2026 (writing the Kannada).
 
 **Finished last:** the step “Preparation” (section 7), pull request 13.
 
