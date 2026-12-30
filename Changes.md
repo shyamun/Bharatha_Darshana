@@ -1,5 +1,9 @@
 # Changes
 
+## 0.24: One spelling for each name in Kannada (30 December 2026)
+
+- About twenty people were spelled two ways in the Kannada text, among them Advani, Lal Bahadur Shastri, Liaquat Ali Khan, Syama Prasad Mookerjee and Suhrawardy. Each now has one spelling on every page, so that the search finds all the pages about them.
+
 ## 0.23: The whole site in Kannada (29 December 2026)
 
 - **All 355 event pages are in Kannada**, from the Cripps mission of 1942 to December 2026: the story, the reports of the time, day by day, the numbers, the answers of the Left and of the Right, the voices, the hard questions and what is disputed. With the first part (0.22) the site is complete in Kannada.
