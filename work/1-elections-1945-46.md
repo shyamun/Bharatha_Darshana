@@ -1,5 +1,5 @@
 # 1/elections-1945-46
-2026-12-30 claude/blissful-mayer-udr1ch facts
+2026-12-30 claude/blissful-mayer-udr1ch kannada
 
 1. 26 Nov 1945 (Monday), Bombay votes for the Central Assembly: about 55% of those on the roll; “comparatively tame”, since voters are one-fiftieth of the city; nine booths, lorries, songs, children in processions; six hurt in a clash. Next day the Muslims vote apart: Jinnah against Hooseinbhoy Lalljee, whose advert says a vote for him is a vote for “India’s Integrity And Unity”. [n-bc-1945-11-27]
 2. Jinnah asks for elections (6 Aug 1945). Last vote: Centre 1934, provinces 1936. Governors 1–2 Aug in favour. 21 Aug announced, 19 Sep plan: talks with the new provincial assemblies on a body to write the constitution, new Executive Council. Congress 21 Sep: “vague and inadequate and unsatisfactory”, will contest. [p-vpmenon-power] Patel: a move to gain time; rolls of 1941 or older; those who stay away leave the seats to “fifth columnists”. [p-iar1945-2]
