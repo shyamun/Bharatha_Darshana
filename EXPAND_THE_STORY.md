@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Bose’s army and the Red Fort trials* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The Cripps Mission* (Chapter 1), the event *Quit India* (Chapter 1), the event *The Bengal famine* (Chapter 1), on 30 December 2026.
+**Finished last:** The event *The Cripps Mission* (Chapter 1), the event *Quit India* (Chapter 1), the event *The Bengal famine* (Chapter 1), the event *Bose’s army and the Red Fort trials* (Chapter 1), on 30 December 2026.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *The Cabinet Mission* (Chapter 1).
 5. The event *Calcutta, Noakhali, Bihar* (Chapter 1).
 
-**How far:** 3 of 355. Chapter 1: 3 of 19.
+**How far:** 4 of 355. Chapter 1: 4 of 19.
 
 ### People
 
