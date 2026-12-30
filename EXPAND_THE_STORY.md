@@ -35,19 +35,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The life of *V. P. Singh*, on the branch `claude/expand-people`, since 30 December 2026 (collecting the facts).
 
-**Finished last:** The life of *Jawaharlal Nehru*, the life of *Lal Bahadur Shastri*, the life of *Indira Gandhi*, the life of *Morarji Desai*, the life of *Charan Singh* and 1 more, on 30 December 2026.
+**Finished last:** The life of *Jawaharlal Nehru*, the life of *Lal Bahadur Shastri*, the life of *Indira Gandhi*, the life of *Morarji Desai*, the life of *Charan Singh* and 2 more, on 30 December 2026.
 
 **Next:**
 
-1. The life of *Rajiv Gandhi*.
-2. The life of *V. P. Singh*.
-3. The life of *Chandra Shekhar*.
-4. The life of *P. V. Narasimha Rao*.
-5. The life of *Atal Bihari Vajpayee*.
+1. The life of *Chandra Shekhar*.
+2. The life of *P. V. Narasimha Rao*.
+3. The life of *Atal Bihari Vajpayee*.
+4. The life of *H. D. Deve Gowda*.
+5. The life of *Inder Kumar Gujral*.
 
-**How far:** 6 of 160. Prime ministers: 5 of 15. Those who shaped the country beside them: 1 of 25.
+**How far:** 7 of 160. Prime ministers: 6 of 15. Those who shaped the country beside them: 1 of 25.
 
 ### Parties and groups
 
