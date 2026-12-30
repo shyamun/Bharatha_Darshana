@@ -1,5 +1,14 @@
 # Changes
 
+## 0.29: The events of Chapter 1, told in full (begun on 30 December 2026)
+
+The owner has judged the three samples and said yes. The events are told one after the other in the order of the chapter, each as long as its importance deserves.
+
+- **[The Cripps Mission](https://shyamun.github.io/Bharatha_Darshana/#1-cripps-mission)**: 2,099 words in nine parts, before that about 330. New are the fight between the Viceroy and London before Cripps left, what each visitor told him and what he noted about it, the bombs on Vizagapatam and Cocanada and the flight from Madras while the talks went on, the American who tried to help, the last talk about the king and his cabinet, and what stayed. The main source is the first volume of *The Transfer of Power*, the secret papers of the British government, printed in 1970. Two more reports of The Bombay Chronicle stand in the story.
+- Corrected there: Cripps landed in Karachi on 22 March 1942 and reached Delhi on 23 March (the page said Delhi, 22 March). The famous word of the cheque on a failing bank is traced as far as it goes.
+- **Two sessions can work side by side**, one on the events and one on the people. [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md) shows for each part where it stands and says who does what, and `tools/bring_main.py` brings the newest `main` into a branch without quarrels in the generated files.
+- An event or a life that matters very much may be longer now (`long`, with the reason in one sentence, up to 3,000 words).
+
 ## 0.28: The site in a real browser (30 December 2026)
 
 - **Every page was opened in a real browser**, in English on a laptop and on a phone and in Kannada on a phone: 5,006 checks, none failed. The three stories told in full, the list of their parts, the page of the Muslim League, the tab Events and the Kannada letters were looked at as well.
