@@ -75,7 +75,7 @@ The full story **replaces** the short one in the same place. There is no short a
 
 **Events.** Reports of the time (`news`) stand at a part of the story, by its number (`at`). When the parts change, give each report its new number. For an event that still goes on, say up to which day the page tells it.
 
-**People.** A whole life, not only the years in politics: where they came from, what made them, what they did in each event of this site (link it), what they got wrong as well as right, how it ended, what remains. Rule 8 of the policy holds: no private life unless it decided a public matter. `know`, `remains` and `read` stay as [CONTRIBUTING.md](CONTRIBUTING.md) describes them; `read` may be empty. After a new life, move the name to the first list in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
+**People.** A whole life, not only the years in politics: where they came from, what made them, what they did in each event of this site (link it), what they got wrong as well as right, how it ended, what remains. Rule 8 of the policy holds: no private life unless it decided a public matter. `know`, `remains` and `read` stay as [CONTRIBUTING.md](CONTRIBUTING.md) describes them; `read` may be empty. After a new life, move the name to the list “Written here” in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
 
 **Chapter pages** come last in their chapter and are written from its finished events. They show how one thing led to the next. They link every event once, and bring no fact that no event page has, except for the background.
 
@@ -188,14 +188,14 @@ An estimate from counting the site and from one event tried out, not a promise:
 
 | Kind | Pieces | English words in the end | Tokens, both languages |
 |---|---|---|---|
-| Events | 355 | 480,000 | 11 to 16 million |
-| People | 308 | 315,000 | 6 to 10 million |
-| Groups | about 130 parts on 20 pages | 57,000 | 2 to 3 million |
-| Chapter pages | 13 | 39,000 | about 1 million |
+| Events | 355 | 480,000 | 25 to 35 million |
+| People | 308 | 315,000 | 12 to 18 million |
+| Groups | about 130 parts on 20 pages | 57,000 | 3 to 5 million |
+| Chapter pages | 13 | 39,000 | 1 to 2 million |
 | Preparation and samples | | | about 0.5 million |
-| **Together** | **about 800** | **about 890,000** (today 185,000) | **20 to 30 million** |
+| **Together** | **about 800** | **about 890,000** (before that 185,000) | **40 to 60 million** |
 
-One event costs about 30,000 to 45,000 tokens: roughly half for finding and reading, the rest for the English, the Kannada and the checks. What a long session reads again from its own memory comes on top. Correct these numbers after the samples.
+Corrected after the three samples, which cost about twice what was first thought (20 to 30 million for everything). An event with a full story takes about 70,000 to 100,000 tokens instead of 30,000 to 45,000. The reasons: 25 to 30 pages have to be opened for one good story, and Kannada takes several times as many tokens as English. No session here can see an exact count, so these are guesses from the amount of text. What a long session reads again from its own memory comes on top. A short event, a person on few pages and the part of a group cost much less than the samples.
 
 What the owner decided:
 
