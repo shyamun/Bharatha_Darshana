@@ -1,12 +1,24 @@
 {
- "from": "b-r-ambedkar",
  "story": [
   {
-   "h": "The gunny sack",
-   "d": "1891–1913",
+   "h": "No peon, no water",
+   "d": "1891 – 1912",
    "p": [
     {
-     "t": "He was the fourteenth child of a soldier of the British Indian Army, born at Mhow in central India. At school he sat apart on a sack he had to bring and take home. If he was thirsty, the school servant had to pour water for him from a height; “no peon, no water”, he later wrote. He was the first of his community to pass into Elphinstone College. The ruler of Baroda gave him a scholarship.",
+     "t": "He was the fourteenth child of a soldier in the army of the British, born on 14 April 1891 at Mhow in central India. The family were Mahars, whom other Hindus would not touch. At school in Satara he sat apart, on a piece of sackcloth that he carried home every evening, because the servant would not clean it. When he was thirsty, that servant had to open the tap for him. “No peon, no water”, he wrote later.",
+     "s": [
+      "p-amb-visa",
+      "w-ambedkar"
+     ]
+    },
+    {
+     "t": "When he was nine, he travelled with other children to his father. At a small station the station master asked who these well-dressed boys were. Mahars, he answered. Then no driver would take them. In the end one let them have his cart, if they drove it themselves, and walked beside it. All night nobody gave them water.",
+     "s": [
+      "p-amb-visa"
+     ]
+    },
+    {
+     "t": "He became the only one of his kind at a high school in Bombay, was married at about fifteen to a girl of nine, Ramabai, and took a degree.",
      "s": [
       "w-ambedkar"
      ]
@@ -14,61 +26,189 @@
    ]
   },
   {
-   "h": "Columbia and London",
-   "d": "1913–1923",
+   "h": "Books at the bottom of the sea",
+   "d": "1913 – 1923",
    "p": [
     {
-     "t": "At Columbia University in New York he studied with the philosopher John Dewey, and wrote on caste as a closed class kept shut by controlling women. He came back to Baroda to a good post, and clerks threw files at him so as not to touch him; no landlord would rent him a room. He saved money, returned to London, and finished two more degrees and the bar.",
+     "t": "The ruler of Baroda paid for him to study at Columbia University in New York, from 1913. He read economics, heard the philosopher John Dewey, and wrote his first paper on caste. In 1917 the money ran out. He had to go home, and the ship with his books was sunk by a German submarine.",
      "s": [
+      "k-cu-amb1910",
+      "w-ambedkar"
+     ]
+    },
+    {
+     "t": "In return for the scholarship he had to serve in Baroda. No landlord would have him, so he took a room at an inn for Parsis under a false name. After eleven days a group of men with sticks came up to him. “You have polluted the Parsi inn!” they shouted. He sat in a park until evening and took the night train.",
+     "s": [
+      "p-amb-visa",
+      "k-cu-amb1910"
+     ]
+    },
+    {
+     "t": "He became a professor at a college in Bombay. Some of the other teachers objected when he drank from their jug of water. In 1920 he founded a weekly paper with the help of the Maharaja of Kolhapur, Mooknayak, the leader of those without a voice. In the same year he went back to London with savings and loans. He wrote a book on the rupee, and came home in 1923 as a barrister and a doctor of economics.",
+     "s": [
+      "k-cu-amb1910",
+      "k-cu-amb1920",
       "w-ambedkar"
      ]
     }
    ]
   },
   {
-   "h": "Water",
-   "d": "1927–1930",
+   "h": "A handful of water",
+   "d": "1927",
    "p": [
     {
-     "t": "In March 1927 he led thousands to the Chavdar tank at Mahad and drank from it. The town attacked them, then purified the tank with cow dung. In December he burned the Manusmriti in public. For five years his people stood at the gate of the Kalaram temple in Nashik, which stayed shut.",
+     "t": "On 20 March 1927 he walked with thousands to the Chavdar tank in the little town of Mahad, bent down and drank. By law the tank was open to everybody. Then a rumour ran through the town that they wanted to go into the temple as well, and a mob fell upon them. The people of the upper castes cleaned the tank with 108 pots of cow dung and urine.",
      "s": [
+      "w-mahad",
+      "k-sci-mahad",
+      "w-ambedkar"
+     ]
+    },
+    {
+     "t": "“It is not as if drinking the water of the Chavdar Lake will make us immortal”, he said when they met again in December. The meeting asked for equality in all things. On the 25th they burned the Manusmriti, the old law book of the castes. The court case over the water took ten years. In 1937 the High Court in Bombay gave them right.",
+     "s": [
+      "k-sci-mahad",
+      "w-mahad"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“I have no homeland”",
+   "d": "1930 – 1932",
+   "p": [
+    {
+     "t": "For five years his people stood in front of the Kalaram temple in Nashik. It stayed shut. In August 1931 he went to see {mahatma-gandhi|Gandhi} for the first time. “Gandhiji, I have no homeland”, he said. How could he call a land his own in which his people were treated worse than cats and dogs?",
+     "s": [
+      "w-ambedkar",
+      "p-amb-gandhi31"
+     ]
+    },
+    {
+     "t": "In London the two then fought openly over who spoke for the Untouchables. In August 1932 Ambedkar won what he wanted: they alone were to choose their members. Gandhi stopped eating in prison. The Congress blamed Ambedkar for his state. On 24 September he signed the Poona Pact: 148 seats instead of 71, but all Hindus would vote. “There was nothing noble in the fast”, he wrote.",
+     "s": [
+      "w-ambedkar",
+      "k-tnm-poonapact",
+      "w-poonapact"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The speech that was never given",
+   "d": "1935 – 1936",
+   "p": [
+    {
+     "t": "In October 1935 he said at Yeola that he had been born a Hindu, but would not die as one. Soon after, a club of reformers in Lahore invited him to speak against caste. When they read his text, they asked him to cut it. He would not change a comma, he answered. The meeting was called off. He printed the speech himself, Annihilation of Caste. Meals and marriages between castes were not enough, it said. One had to break with the holy books that the castes rest on.",
+     "s": [
+      "p-amb-prologue36",
+      "k-cu-amb1930",
+      "w-ambedkar"
+     ]
+    },
+    {
+     "t": "Gandhi answered in his paper: “Dr. Ambedkar is a challenge to Hinduism.” But caste had nothing to do with religion, he wrote, and the learned doctor had overproved his case. The two never came together on this.",
+     "s": [
+      "p-gandhi-vindic36"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In the Viceroy’s council",
+   "d": "1936 – 1946",
+   "p": [
+    {
+     "t": "In 1936 he founded the Independent Labour Party, for the workers. A year later it won most of the seats in Bombay for which it stood. In 1938 the Congress made “Harijans” the official name for his people, against his protest, and he walked out of the assembly with his party. In 1940 he wrote a careful study of the demand for Pakistan. When {#1-quit-india|the Congress told the British to quit}, he called it irresponsible. In July 1942 he had become the member for labour in the Viceroy’s council.",
+     "s": [
+      "k-cu-amb1930",
+      "w-ambedkar",
+      "k-leaflet-amblab"
+     ]
+    },
+    {
+     "t": "There he used his four years. In November 1942 he announced that the working day would be cut to eight hours. He climbed down into a coal mine at Dhanbad to see for himself. Laws for trade unions and for mothers in the factories were written under him. But at the {#1-elections-1945-46|election of 1946} his party went under. He only came into the Constituent Assembly because members from Bengal voted for him.",
+     "s": [
+      "k-leaflet-amblab",
       "w-ambedkar"
      ]
     }
    ]
   },
   {
-   "h": "Against Gandhi",
-   "d": "1930–1936",
+   "h": "The man who wrote it down",
+   "d": "1947 – 1950",
    "p": [
     {
-     "t": "“Gandhiji, I have no homeland,” he said when they met in 1931. In London he won separate electorates for the Depressed Classes. {mahatma-gandhi|Gandhi} fasted against it, and in the Poona Pact of 1932 Ambedkar accepted more seats, but joint elections. He never forgot the pressure. In 1936 a group of reformers cancelled his lecture because it went too far; he printed it himself as Annihilation of Caste.",
+     "t": "He had fought the Congress for twenty years. Now it needed him. In August 1947 {jawaharlal-nehru|Nehru} made him law minister, and two weeks later he was chairman of the committee that drafted {#2-constitution|the Constitution}. For almost three years he explained it, clause by clause, although he had diabetes. 7,635 changes were asked for. The credit was not his alone, he said at the end. A part of it belonged to B. N. Rau, who had made the first version.",
      "s": [
+      "w-ambedkar",
+      "p-cad",
+      "p-ambedkar13",
+      "w-constitution"
+     ]
+    },
+    {
+     "t": "Untouchability was forbidden. Seats in Parliament were kept for Dalits and Adivasis, and every adult got a vote. K. T. Shah wanted the words “secular” and “socialist” in the text. How a society organised itself, Ambedkar thought, was for the people of each time to decide, and he was against it.",
+     "s": [
+      "w-constitution",
+      "p-cad",
+      "w-preamble"
+     ]
+    },
+    {
+     "t": "On 25 November 1949 he gave his last great speech. “We are going to enter into a life of contradictions”, he warned. In politics there would be equality, in life there would not. In 1948 he had married again, the doctor who looked after him, Savita.",
+     "s": [
+      "p-ambedkar13",
       "w-ambedkar"
      ]
     }
    ]
   },
   {
-   "h": "The Constitution",
-   "d": "1946–1951",
+   "h": "The lost bill",
+   "d": "1950 – 1954",
    "p": [
     {
-     "t": "He had no majority behind him, yet the Congress made him law minister and chairman of the drafting committee. For nearly three years he explained and defended the text, clause by clause, in spite of diabetes. In his last speech to the assembly he warned that on 26 January 1950 India would enter a life of contradictions, equal in politics and unequal in society. Read {#2-constitution|the Constitution of India}. He resigned from the cabinet in 1951, when his reform of Hindu women’s rights was held up.",
+     "t": "He called the {#3-hindu-code|Hindu Code}, one modern law on marriage and inheritance, the greatest social reform that a parliament had ever tried in India. A woman was to be able to leave her husband, and a daughter to inherit. Monks, the RSS and many in the Congress were against it. In September 1951 the bill was dropped, and he resigned. In his statement he also named the old oppression of his people, which went on, and a cabinet that only signed what others had decided.",
      "s": [
-      "w-ambedkar"
+      "p-amb-resign51",
+      "p-ambedkar14",
+      "k-wire-hcb"
+     ]
+    },
+    {
+     "t": "In {#3-first-election|the first election} he lost in Bombay to a man who had once worked for him. In 1954 he lost again. He sat in the upper house, and in 1953 he said there that he had only been a hack who wrote the Constitution against his will, and that he would be the first to burn it. The next year he warned against trusting China. There was no room in politics for five fine principles, he said.",
+     "s": [
+      "p-amb-petition",
+      "w-ambedkar",
+      "p-ambedkar15"
      ]
     }
    ]
   },
   {
-   "h": "The Buddha",
+   "h": "Twenty-two vows",
    "d": "1956",
    "p": [
     {
-     "t": "He had said in 1935 that he was born a Hindu but would not die one. On 14 October 1956 at Nagpur he became a Buddhist, and several hundred thousand people with him; estimates run from three hundred thousand to half a million. He died in his sleep in Delhi on 6 December, days after finishing The Buddha and His Dhamma.",
+     "t": "He had looked at Islam, at Christianity and at the faith of the Sikhs, and travelled to Ceylon and Burma. In the end he chose the Buddha. He was ill now, and his eyes were failing, but he finished a book on him, The Buddha and His Dhamma. On 14 October 1956 hundreds of thousands stood on a field in Nagpur. An old monk gave the vows to him and his wife, and then {#3-ambedkar-buddha|he gave them to the crowd}, together with twenty-two of his own. They left behind the religion in which they had been untouchable.",
      "s": [
-      "w-ambedkar"
+      "k-cu-amb1950",
+      "w-ambedkar",
+      "k-telt-islam",
+      "w-deeksha",
+      "w-vows"
+     ]
+    },
+    {
+     "t": "Seven weeks later, in the night to 6 December, he died in his sleep in Delhi. Half a million people came to the beach in Bombay where he was cremated. In 1957 his followers founded the Republican Party, as he had planned. By 1961 India had almost eighteen times as many Buddhists as ten years before.",
+     "s": [
+      "w-ambedkar",
+      "p-ls-1956-12-06",
+      "w-rpi",
+      "w-dalitbud"
      ]
     }
    ]
@@ -101,5 +241,6 @@
    "t": "Christophe Jaffrelot, Dr Ambedkar and Untouchability: Analysing and Fighting Caste (Hurst, 2005)",
    "u": "https://openlibrary.org/search?q=Dr+Ambedkar+and+Untouchability+Jaffrelot"
   }
- ]
+ ],
+ "full": "2026-12-30"
 }
