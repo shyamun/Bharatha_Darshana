@@ -11,6 +11,10 @@ content/search/     the words of all pages, for the search bars (see tools/make_
 offline-files.js    every file the reader needs, for offline reading (used by sw.js). Its version is
                     made from the files themselves, so readers get the new copy as soon as anything
                     changes. Drafts of a chapter that is not ready yet are left out.
+content/list.<language>.json, content/search/<language>/, content/i18n/<language>.done.json
+                    the same for every other language, and which files are translated.
+assets/js/version.js   the same version for the pages. By it the service worker sees that what a
+                    reader saved on an earlier visit is out of date.
 
 Run it before each commit, after changing any text, picture or code.
 """
@@ -18,6 +22,7 @@ import hashlib
 import json
 import re
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 
 import make_search
@@ -25,12 +30,26 @@ import make_search
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 KEEP = {".html", ".js", ".css", ".json", ".webmanifest", ".woff2", ".svg", ".png", ".webp"}
-SKIP = {"sw.js", "offline-files.js"}
+SKIP = {"sw.js", "offline-files.js", "version.js"}
 SIDES = ("left", "right")
+VERSION_FILE = "assets/js/version.js"
 
 
+SCRIPT = {"kn": "kannada"}         # how the files of its typefaces end
+LANGUAGES = {"kn": "ಅಧ್ಯಾಯ"}      # every language beside English, and its word for a chapter
+
+
+@lru_cache(maxsize=None)
 def read(path):
     return json.loads((CONTENT / path).read_text(encoding="utf-8"))
+
+
+def reader(lang):
+    """Reads a file in a language, and in English when it is not translated."""
+    def one(path):
+        own = f"{path[:-5]}.{lang}.json"
+        return read(own if lang != "en" and (CONTENT / own).exists() else path)
+    return one
 
 
 def issue(sid):
@@ -57,26 +76,28 @@ def everyone(ev):
     return list(dict.fromkeys(ids))
 
 
-def build_list():
+def build_list(lang="en"):
+    """The words come from the language, who belongs where from the English files: they are the same in both."""
+    told = reader(lang)
     events, people, chapters, first = {}, {}, {}, {}
     papers = read("sources.json")["sources"]
     for meta in read("index.json")["chapters"]:
         if not meta["ready"]:
             continue
         n = meta["n"]
-        chapter = read(f"chapters/{n}.json")
+        chapter, words = read(f"chapters/{n}.json"), told(f"chapters/{n}.json")
         front = []                               # the headlines of the time, for the page of the chapter
-        chapters[n] = {"lead": [p["t"] for p in chapter["lead"]],
-                       "numbers": [{k: x[k] for k in ("k", "v", "note") if x.get(k)} for x in chapter["numbers"][:3]]}
+        chapters[n] = {"lead": [p["t"] for p in words["lead"]],
+                       "numbers": [{k: x[k] for k in ("k", "v", "note") if x.get(k)} for x in words["numbers"][:3]]}
         acting = list(chapter["cast"])
         for eid in chapter["events"] + chapter["states"]:
-            ev = read(f"events/{n}/{eid}.json")
-            line = {"c": n, **{k: ev[k] for k in ("state", "touches", "when", "title", "oneLine", "pins") if ev.get(k)}}
-            num = ev["facts"]["numbers"][ev["facts"].get("key", 0)]
+            ev, own = read(f"events/{n}/{eid}.json"), told(f"events/{n}/{eid}.json")
+            line = {"c": n, **{k: own[k] for k in ("state", "touches", "when", "title", "oneLine", "pins") if ev.get(k)}}
+            num = own["facts"]["numbers"][ev["facts"].get("key", 0)]
             events[f"{n}-{eid}"] = {**line, "num": {k: num[k] for k in ("k", "v")}, "people": everyone(ev)}
             acting += in_story(ev["story"])
-            front += [(date, {"e": eid, "d": papers[x["s"][0]]["d"].split(", ")[0], **{k: x[k] for k in ("h", "sub") if x.get(k)}, "paper": paper, **({"home": True} if x["front"] == 2 else {})})
-                      for x in ev.get("news", []) if x.get("front") for paper, date in [issue(x["s"][0])]]
+            front += [(date, {"e": eid, "d": x["paper"][1] if "paper" in x else papers[x["s"][0]]["d"].split(", ")[0], **{k: x[k] for k in ("h", "sub") if x.get(k)}, "paper": paper, **({"home": True} if x["front"] == 2 else {})})
+                      for x in own.get("news", []) if x.get("front") for paper, date in [issue(x["s"][0])]]
         chapters[n]["front"] = [line for _, line in sorted(front, key=lambda x: x[0])]
         for pid in acting:                       # the chapter in which the story first meets a person
             if pid not in chapter["later"]:      # but not somebody who only looks back from later years
@@ -93,24 +114,24 @@ def build_list():
     everybody = {pid: {**{k: p[k] for k in ("name", "role", "camp")}, **({"img": {"src": p["img"]["src"]}} if p.get("img") else {}),
                        **({"first": first[pid]} if pid in first else {}), **people.get(pid, {}),
                        **({"life": 1} if (CONTENT / "lives" / f"{pid}.json").exists() else {})}
-                 for pid, p in read("people.json")["people"].items()}
+                 for pid, p in told("people.json")["people"].items()}
     return f'{{"chapters": {{\n{lines(chapters)}\n}}, "events": {{\n{lines(events)}\n}}, "people": {{\n{lines(everybody)}\n}}}}\n'
 
 
-def build_search():
+def build_search(lang="en"):
     """The index for the search bars: name of the file -> its text."""
-    return make_search.build(read, lambda path: (CONTENT / path).exists())
+    there = lambda path: (CONTENT / path).exists()
+    return make_search.build(read, there) if lang == "en" else make_search.build(reader(lang), there, read, LANGUAGES[lang])
 
 
-def main():
-    (CONTENT / "search").mkdir(exist_ok=True)
-    index = build_search()
-    for old in (CONTENT / "search").glob("*.json"):
-        if old.name not in index:
-            old.unlink()
-    for name, text in index.items():
-        (CONTENT / "search" / name).write_text(text, encoding="utf-8")
-    (CONTENT / "list.json").write_text(build_list(), encoding="utf-8")
+def build_done(lang):
+    """Which files exist in a language, so that the pages do not have to try."""
+    names = sorted(p.relative_to(CONTENT).as_posix()[:-len(f".{lang}.json")] for p in CONTENT.rglob(f"*.{lang}.json"))
+    return json.dumps({"files": [x for x in names if not x.startswith("search/")]}, indent=0) + "\n"
+
+
+def build_version():
+    """Every file that a reader needs, and a version made from what is in them."""
     drafts = [x for c in read("index.json")["chapters"] if not c["ready"] for x in (f"content/events/{c['n']}/", f"content/chapters/{c['n']}.json")]
     files = [p for p in sorted(ROOT.rglob("*")) if p.is_file() and p.suffix in KEEP and p.name not in SKIP
              and p.relative_to(ROOT).parts[0] in {"assets", "content", "data", "index.html", "manifest.webmanifest"}
@@ -118,12 +139,31 @@ def main():
     digest = hashlib.sha256()
     for p in files:
         digest.update(p.relative_to(ROOT).as_posix().encode() + p.read_bytes())
-    names = ["./"] + [p.relative_to(ROOT).as_posix() for p in files]
-    size = sum(p.stat().st_size for p in files)
+    names = ["./"] + [p.relative_to(ROOT).as_posix() for p in sorted([*files, ROOT / VERSION_FILE])]
+    # English is saved on every device, another language only for its readers
+    tongues = {lang: [x for x in names if re.search(rf"\.{lang}\.json$|/i18n/{lang}\.|/search/{lang}/|-{SCRIPT[lang]}\.woff2$", x)] for lang in LANGUAGES}
+    own = {x for some in tongues.values() for x in some}
+    return ([x for x in names if x not in own], tongues), digest.hexdigest()[:12], sum(p.stat().st_size for p in files)
+
+
+def main():
+    for lang in ("en", *LANGUAGES):
+        folder = CONTENT / "search" / ("" if lang == "en" else lang)
+        folder.mkdir(parents=True, exist_ok=True)
+        index = build_search(lang)
+        for old in folder.glob("*.json"):
+            if old.name not in index:
+                old.unlink()
+        for name, text in index.items():
+            (folder / name).write_text(text, encoding="utf-8")
+        (CONTENT / ("list.json" if lang == "en" else f"list.{lang}.json")).write_text(build_list(lang), encoding="utf-8")
+        if lang != "en":
+            (CONTENT / "i18n" / f"{lang}.done.json").write_text(build_done(lang), encoding="utf-8")
+    (names, tongues), version, size = build_version()
+    note = "// Made by tools/make_lists.py. Do not edit by hand.\n"
     (ROOT / "offline-files.js").write_text(
-        "// Made by tools/make_lists.py. Do not edit by hand.\n"
-        f"self.VERSION = '{digest.hexdigest()[:12]}';\n"
-        f"self.FILES = {json.dumps(names, indent=1)};\n", encoding="utf-8")
+        f"{note}self.VERSION = '{version}';\nself.FILES = {json.dumps(names, indent=1)};\nself.TONGUES = {json.dumps(tongues, indent=1)};\n", encoding="utf-8")
+    (ROOT / VERSION_FILE).write_text(f"{note}export const VERSION = '{version}';\n", encoding="utf-8")
     print(f"{len(names)} files, {size / 1024:.0f} KB")
 
 

@@ -1,26 +1,20 @@
 // Words of the interface, and where to find content in the reader's language.
-// Only English exists now. To add Hindi: put the interface words in content/i18n/hi.json, put each
-// translated file beside the English one with .hi before .json (1.json -> 1.hi.json), and add 'hi' here.
+// How to add a language is in CONTRIBUTING.md. A page that is not translated yet is shown in English and says so.
 import { getJSON } from './util.js';
 
-export const LANGUAGES = { en: 'English' };
+export const LANGUAGES = { en: 'English', kn: 'ಕನ್ನಡ' };
 let lang = 'en';
 let words = {};
+let done = new Set();                // the files that exist in this language, made by tools/make_lists.py
 
-// The saved copy for offline reading can give new code the old words once. Whoever comes from an older version has no word
-// with this key yet. Then the saved words are thrown away and read again.
-const NEWEST = 'find.hint';
-async function readAgain(url) {
-  try {
-    for (const name of await caches.keys()) if (name.startsWith('bharatha-')) await (await caches.open(name)).delete(url);
-    return await (await fetch(url, { cache: 'no-cache' })).json();
-  } catch (e) { return words; }
-}
+export const language = () => lang;
 
-export async function loadWords() {
-  const url = `content/i18n/${lang}.json`;
-  words = await getJSON(url);
-  if (!words[NEWEST]) words = await readAgain(url);
+export async function loadWords(want = 'en') {
+  const [english, own, { files }] = await Promise.all([getJSON('content/i18n/en.json'),
+    ...(want === 'en' ? [{}, { files: [] }] : [getJSON(`content/i18n/${want}.json`), getJSON(`content/i18n/${want}.done.json`)])]);
+  words = { ...english, ...own };
+  done = new Set(files);
+  lang = want;
   document.documentElement.lang = lang;
 }
 
@@ -30,10 +24,8 @@ export function t(key, fill) {
   return text;
 }
 
+// Is this file there in the reader's language?
+export const translated = (path) => lang === 'en' || done.has(path);
+
 // Reads a content file, in the reader's language when it exists and in English when it does not.
-export async function content(path) {
-  if (lang !== 'en') {
-    try { return await getJSON(`content/${path}.${lang}.json`); } catch (e) { /* fall back to English */ }
-  }
-  return getJSON(`content/${path}.json`);
-}
+export const content = (path) => getJSON(`content/${path}${lang !== 'en' && done.has(path) ? `.${lang}` : ''}.json`);

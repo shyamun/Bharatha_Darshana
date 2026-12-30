@@ -5,7 +5,7 @@ import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { cite, sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
-import { agreed, draftNote, duo, eventRow, figures, flipTo, headlines, jump, pageTools, papersOf, para, personCard, sides, storyText } from '../parts.js';
+import { agreed, draftNote, duo, eventRow, figures, flipTo, headlines, jump, pageTools, papersOf, para, personCard, sides, storyText, tongue } from '../parts.js';
 
 const MARK = {
   yes: '<circle cx="8" cy="8" r="6" fill="currentColor"/>',
@@ -52,13 +52,13 @@ export async function chapter(n) {
 
   return {
     title: ch.title,
-    html: `<article>
+    html: `<article${tongue(`chapters/${n}`)}>
       <header class="head"><div class="in"><div class="head-text">
         <p class="crumbs"><a href="#home">${t('nav.home')}</a> <span>${t('ch.of', { n, all: index.chapters.length })}</span></p>
         <h1 tabindex="-1">${esc(ch.title)}</h1><p class="years">${esc(ch.years)}</p>
         ${lead}
         <a class="button" href="#${n}-${ch.events[0]}">${t('ch.start')}${icon('next')}</a>${pageTools(`${t('ch.word')} ${n}: ${ch.title}`)}</div>${map}</div></header>
-      ${draftNote()}${index.chapters.find((c) => c.n === n).growing ? `<p class="draft"><b>${t('ch.growing.word')}</b> ${t('ch.growing.text', { ready: centre.length + local.length })}</p>` : ''}
+      ${draftNote(`chapters/${n}`)}${index.chapters.find((c) => c.n === n).growing ? `<p class="draft"><b>${t('ch.growing.word')}</b> ${t('ch.growing.text', { ready: centre.length + local.length })}</p>` : ''}
       ${jump([['story', t('ev.story')], ...(front.length ? [['front', t('ch.front')]] : []), ['events', t('ch.events')], ['in-states', t('ch.states')], ['before', t('ch.before')], ['sides', t('sides.short')], ['sources', t('sources.title')]])}
       <div class="band flow in"><section class="main story" id="story"><h2>${t('ch.story')}</h2>${story}</section>
         <section class="rail" id="numbers" data-keep><h2>${t('ev.numbers')}</h2>${numbers}</section></div>

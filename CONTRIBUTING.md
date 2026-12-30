@@ -98,8 +98,16 @@ Create `content/chapters/<n>.json` and `content/events/<n>/`, then set `"ready":
 
 ## Add a language
 
-Put the interface words in `content/i18n/<code>.json` and each translated file beside the English one with the code before `.json`, for example `quit-india.hi.json`. Add the code to `LANGUAGES` in `assets/js/i18n.js`. A text that is not translated yet appears in English. A menu to choose the language still has to be built, see [PENDING_WORK.md](PENDING_WORK.md).
+Put the interface words in `content/i18n/<code>.json` and each translated file beside the English one with the code before `.json`, for example `quit-india.hi.json`. Add the code to `LANGUAGES` in `assets/js/i18n.js`. A page that is not translated yet appears in English and says so. The switch in the top bar and in the settings, the search and the copy for reading without internet follow by themselves once `python3 tools/make_lists.py` has run.
+
+Nobody has to write the files by hand. `python3 tools/translate.py show kn events/1/quit-india` prints the lines of a page, and `put` makes the translated file from your lines. Run it without anything behind it and it explains itself. How the Kannada reads is in [docs/KANNADA.md](docs/KANNADA.md), the names are in `tools/words.kn.json`.
+
+**When you change an English text that has a translation**, change the translation too. `python3 tools/check_content.py` names the ones that are older than their English file.
+
+## Updates and saved copies
+
+The site saves itself on the device of a reader, for reading without internet. That copy belongs to one version, and the version is made from all files by `tools/make_lists.py`. After an update everything comes from the network until the new version is saved whole. This works only when the version changes with the files, so run `tools/make_lists.py` after every change, also after a small one made on GitHub. `tools/check_content.py` fails when it was forgotten.
 
 ## Code
 
-Plain HTML, CSS and JavaScript modules, no build step and no outside libraries. Layout styles hang on `html[data-layout]`, not on the window width, so that the reader's own choice always wins. Run `node tools/test_search.mjs` and `node tools/test_app.mjs` before you send a change.
+Plain HTML, CSS and JavaScript modules, no build step and no outside libraries. Layout styles hang on `html[data-layout]`, not on the window width, so that the reader's own choice always wins. Run `node tools/test_search.mjs`, `node tools/test_update.mjs` and `node tools/test_app.mjs` before you send a change.

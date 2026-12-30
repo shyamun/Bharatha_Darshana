@@ -1,5 +1,34 @@
 # Changes
 
+## 0.23: The whole site in Kannada (29 December 2026)
+
+- **All 355 event pages are in Kannada**, from the Cripps mission of 1942 to December 2026: the story, the reports of the time, day by day, the numbers, the answers of the Left and of the Right, the voices, the hard questions and what is disputed. With the first part (0.22) the site is complete in Kannada.
+- In Kannada the story is told in the past, also where the English tells it in the present. Quotes and reports keep their English words behind “The words in English”.
+- The search finds the event pages in Kannada.
+- Names and terms are spelled the same on every page. The ones that came up on the event pages are in `tools/more-words.kn.txt`.
+- Not done yet: a second person who reads Kannada every day has not read the pages.
+
+## 0.22: The site in Kannada, first part (28 December 2026)
+
+- **ಕನ್ನಡ in the top bar turns the whole site into Kannada**, and English brings it back. The reader stays at the same passage. The choice is remembered, stands in the settings too, and goes along in a shared link (`#1-quit-india--kn`).
+- **In Kannada now:** every menu, button and message, the home page, the page About, all 308 people, the 105 whole lives, the 13 chapter pages, and the 36 states and union territories with their lists.
+- **Still in English:** the 355 event pages. In Kannada they open in English and say so at the top. They follow chapter by chapter.
+- Quotes and newspaper reports are translated, and the words in English stand behind “The words in English” under each of them. A translated page also leads to its English page. The titles of sources stay in their own language, so that they can be found.
+- **The search works in Kannada** and with the letters of either language: ಕೇರಳ and Kerala find the same page.
+- Without internet the site keeps Kannada only for those who have read in Kannada, so that nobody else has to load it.
+- Two typefaces with Kannada letters: Anek Kannada and Noto Serif Kannada. They are loaded only where Kannada stands.
+- New for translators: [docs/KANNADA.md](docs/KANNADA.md) says how the Kannada of this site reads, `tools/words.kn.json` holds the names, and `tools/translate.py` turns a file into Kannada and refuses a translation that lost a link, a number or a quote. `tools/check_content.py` compares each translation with its English file.
+
+## 0.21: Updates reach everyone at once (28 December 2026)
+
+- **The whole lives were missing for readers who had been here before.** Their device had saved the site for reading without internet. After version 0.20 it took the new scripts from the network but still the old list of people from the saved copy, and that list knew nothing of the lives. The page left them out without a word. New readers saw them.
+- **From now on a reader who comes back sees the new site whole on the first visit**, whatever has changed: texts, lists, data or pictures. The saved copy is used only while it is of the version that is online. Without internet it is used whole, old text with old scripts, until the new version is saved. This works for everybody who was here before, too.
+- If a life cannot be loaded, its page says so.
+- **The top bar is shorter.** It keeps Light, Dark and the ballot box. The colours of the device and the choice of the layout are in the settings. When the colours follow the device, the bar marks the ones on the screen.
+- The name of the site now stands in the bar in every laptop window from 940 pixels on.
+- New: `tools/test_update.mjs` plays an update and a day without internet, and needs no browser. `tools/check_content.py` fails when the version was not made anew after a change.
+- The 203 people without a whole life were compared once more with all 1,006 stories of Itihāsa, by all their names there and by their years. None of them has a story there.
+
 ## 0.20: Search, whole lives, and the tab Chapters (28 December 2026)
 
 - **A search bar in every tab.** It stands at the top of Chapters, States, People and About and looks through every sentence there, not only the titles. Each result shows where the words stand (“The story · 1942”, “Day by day”, “The Left’s telling”) and opens its page at that place, with the words marked. Back finds the results again. If the words are also in another tab, a button leads there. A magnifying glass in the top bar leads to the search from every page.

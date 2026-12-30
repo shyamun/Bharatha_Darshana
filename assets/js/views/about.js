@@ -11,6 +11,6 @@ export async function about() {
   return {
     title: t('nav.about'),
     html: `<header class="head"><div class="in one"><div class="head-text"><h1 tabindex="-1">${t('about.title')}</h1><p class="lead">${t('about.lead')}</p>${pageTools(t('nav.about'))}</div></div></header>
-      ${draftNote()}<div class="in about">${text}<section id="pictures"><h2>${t('about.pictures')}</h2><p>${t('about.pictures.text')}</p><ul class="credits">${credits}</ul></section></div>`,
+      ${draftNote('about')}<div class="in about">${text}<section id="pictures"><h2>${t('about.pictures')}</h2><p>${t('about.pictures.text')}</p><ul class="credits">${credits}</ul></section></div>`,
   };
 }

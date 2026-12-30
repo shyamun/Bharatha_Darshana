@@ -525,7 +525,8 @@ const PARTS = {
         await page.waitForFunction(() => document.documentElement.dataset.layout === 'phone', null, { timeout: 3000 }).then(() => check(true), () => check(false, 'Automatic follows a window that gets narrow'));
         await page.setViewportSize({ width: 1440, height: 900 });
         await page.waitForFunction(() => document.documentElement.dataset.layout === 'laptop', null, { timeout: 3000 }).then(() => check(true), () => check(false, 'Automatic follows a window that gets wide'));
-        await pick(page, 'view', 'phone', '#top');
+        await page.locator('#top .gear').click();
+        await pick(page, 'view', 'phone', '#settings');
         const narrow = await page.evaluate(() => [document.documentElement.dataset.layout, document.body.getBoundingClientRect().width]);
         check(narrow[0] === 'phone' && narrow[1] < 430, `Phone on a laptop shows a phone-sized page (${narrow})`);
         await page.reload(); await ready(page);
@@ -539,10 +540,18 @@ const PARTS = {
         const page = await start('laptop');
         const link = page.locator('#top .seg-theme + a[href="https://shyamun.github.io/india-election-results/"][target="_blank"]');
         check(await link.isVisible() && /new tab/.test(await link.getAttribute('aria-label')) && /new tab/.test(await link.getAttribute('title')), 'the election results stand beside the colours, with their name');
-        for (const width of [900, 1019, 1020, 1139, 1140, 1280]) {
+        for (const width of [900, 939, 940, 1020, 1280]) {
           await page.setViewportSize({ width, height: 900 }); await settle(page);
           const right = await page.evaluate(() => { const top = document.querySelector('#top'); return [top.scrollWidth - top.clientWidth, document.querySelector('#top .menu').getBoundingClientRect().right - document.querySelector('#top .tools').getBoundingClientRect().left]; });
           check(right[0] <= 0 && right[1] <= 0, `the top bar fits at ${width} pixels (${right})`);
+        }
+        // The bar has only Light and Dark and marks the one on the screen. Device and the layouts are in the settings.
+        for (const colorScheme of ['light', 'dark']) {
+          const other = await start('laptop', { colorScheme });
+          const bar = await other.evaluate(() => [...document.querySelectorAll('#top input')].map((i) => `${i.dataset.pref}-${i.value}${i.checked ? '*' : ''}`).join(' '));
+          check(bar === (colorScheme === 'dark' ? 'theme-light theme-dark*' : 'theme-light* theme-dark'), `the bar on a ${colorScheme} device: ${bar}`);
+          check(await other.locator('#settings input[value="device"]:checked').count() === 1 && await other.locator('#settings input[data-pref="view"]').count() === 3, 'the settings hold Device and the layouts');
+          await other.context().close();
         }
         const phone = await start('phone');
         await phone.locator('#top .gear').click();

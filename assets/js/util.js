@@ -14,11 +14,34 @@ export function debounce(fn, ms) {
   return (...args) => { clearTimeout(timer); timer = setTimeout(() => fn(...args), ms); };
 }
 
+// The service worker of version 0.20 and before hands out the text as it was saved on the last visit, also after an update, while
+// the code comes new from the network. New code with an old list once left out the whole lives of the people. That worker is still
+// on the devices of its readers until the new one has taken its place. So a copy from its shelf (bharatha-<version>) is put aside
+// and the file is read again. Only when that fails does the old copy have to do. The new worker (sw.js) sees to this by itself.
+const OLD_SHELF = /^bharatha-[0-9a-f]{12}$/;
+async function read(url) {
+  let old = null;
+  try {
+    for (const name of await caches.keys()) {
+      const copy = OLD_SHELF.test(name) && await caches.match(url, { cacheName: name });
+      if (!copy) continue;
+      const shelf = await caches.open(name);
+      await shelf.delete(url);
+      old = { copy, shelf };
+    }
+  } catch (e) { /* this window has no saved copies */ }
+  let answer = null;
+  try { answer = await fetch(url, { cache: 'no-cache' }); } catch (e) { if (!old) throw e; }
+  if (answer?.ok || !old) return answer;
+  await old.shelf.put(url, old.copy.clone()).catch(() => null);
+  return old.copy;
+}
+
 // Every content file is fetched once and kept while the page is open.
 const kept = new Map();
 export function getJSON(url) {
   if (!kept.has(url)) {
-    const job = fetch(url).then((res) => {
+    const job = read(url).then((res) => {
       if (!res.ok) throw new Error(`${url} (${res.status})`);
       return res.json();
     });

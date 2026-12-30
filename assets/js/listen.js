@@ -1,14 +1,16 @@
 // Reads the page aloud with the device's own voice: first the facts, then the telling that is showing.
 import { $$, icon } from './util.js';
-import { t } from './i18n.js';
+import { language, t } from './i18n.js';
 
 const synth = window.speechSynthesis;
 let queue = [];
 let current = null;
 
-const voice = () => {
+// The language of a text: a page that is not translated yet is read in English.
+const tongue = (el) => el?.closest('[lang]')?.lang || language();
+const voice = (lang) => {
   const list = synth?.getVoices() || [];
-  return list.find((v) => v.lang.replace('_', '-') === 'en-IN') || list.find((v) => v.lang.startsWith('en')) || null;
+  return list.find((v) => v.lang.replace('_', '-') === `${lang}-IN`) || list.find((v) => v.lang.startsWith(lang)) || null;
 };
 
 // Some voices stop in the middle of a long paragraph, so each one is read sentence by sentence.
@@ -17,7 +19,7 @@ function sentences(el) {
   const copy = el.cloneNode(true);
   copy.querySelectorAll('.cite, .sr').forEach((x) => x.remove());
   const text = copy.textContent.replace(/\s+/g, ' ').trim();
-  return text.replace(/([a-z0-9’”)]{2}[.?!]”?) /g, '$1\n').split('\n').map((words) => ({ el, words }));
+  return text.replace(/((?:[a-z0-9’”)]{2}|[\u0c80-\u0cff\u200c]{4}[”)]?)[.?!]”?) /g, '$1\n').split('\n').map((words) => ({ el, words }));
 }
 
 function buttons(on) {
@@ -42,7 +44,7 @@ function next() {
   if (before !== current?.el) before?.classList.remove('reading');
   if (!current) { buttons(false); return; }
   const words = new SpeechSynthesisUtterance(current.words);
-  const v = voice();
+  const v = voice(tongue(current.el));
   if (v) { words.voice = v; words.lang = v.lang; }
   const mine = current;
   words.onend = () => { if (current === mine) next(); };
@@ -57,7 +59,7 @@ function next() {
 // The button shows only when the device has a voice.
 export function showListen() {
   if (!synth) return;
-  const ok = !!voice();
+  const ok = !!voice(tongue(document.querySelector('#main [data-say]')));
   $$('[data-listen]').forEach((b) => { b.hidden = !ok; });
 }
 
