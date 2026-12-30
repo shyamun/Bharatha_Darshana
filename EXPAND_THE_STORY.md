@@ -7,7 +7,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 ## Where it stands now
 
 <!-- progress: kept by tools/next_story.py -->
-**Being worked on:** the part of *The Muslim League* for 1942–1947, on the branch `claude/expand-samples`, since 30 December 2026 (collecting the facts).
+**Being worked on:** nothing at the moment. The next session takes the first line under “Next”.
 
 **Finished last:** the event *Quit India* (Chapter 1), the life of *P. C. Joshi*, the part of *The Muslim League* for 1942–1947, the part of *The Muslim League* for 1947–1950, on 30 December 2026.
 

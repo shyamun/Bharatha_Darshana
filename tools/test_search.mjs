@@ -41,7 +41,7 @@ check(stretch(long, ['reservations']).startsWith('Then V. P. Singh spoke of rese
 // ---- the index has every word of every passage, and no other ----
 // The words are cut in Python when the index is made and in JavaScript when somebody searches. Here the whole index is made
 // once more in JavaScript and compared, for every language.
-const NOT_TEXT = /\.(pins|by|cols|when|place|title|years|o|paper|of|sure|full|thin|e)(\.|$)/;
+const NOT_TEXT = /^\.role$|\.(pins|by|cols|when|place|title|years|o|paper|of|sure|full|thin|e)(\.|$)/;
 const every = (x, path = '') => (typeof x === 'string' ? [[path, x]] : x && typeof x === 'object' ? Object.entries(x).flatMap(([k, v]) => every(v, `${path}.${k}`)) : []);
 const sizes = [];
 for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ']]) {
