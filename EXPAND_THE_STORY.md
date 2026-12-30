@@ -23,6 +23,16 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **How far:** 1 of 355. Chapter 1: 1 of 19.
 
+### Pages of the chapters
+
+**Being worked on:** Nothing at the moment.
+
+**Finished last:** None yet.
+
+**Next:** They wait until the events of a chapter are told in full.
+
+**How far:** 0 of 13.
+
 ### People
 
 **Being worked on:** Nothing at the moment.
@@ -32,30 +42,36 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 **Next:**
 
 1. The life of *Jawaharlal Nehru*.
-2. The life of *M. S. Golwalkar*.
-3. The life of *E. M. S. Namboodiripad*.
-4. The life of *Jyoti Basu*.
-5. The life of *Vallabhbhai Patel*.
+2. The life of *Lal Bahadur Shastri*.
+3. The life of *Indira Gandhi*.
+4. The life of *Morarji Desai*.
+5. The life of *Charan Singh*.
 
-**How far:** 1 of 308. Chapter 1: 1 of 51.
+**How far:** 1 of 160. Those who shaped the country beside them: 1 of 25.
 
-### Groups and chapter pages
+### Parties and groups
 
 **Being worked on:** Nothing at the moment.
 
 **Finished last:** The part of *The Muslim League* for 1942–1947, the part of *The Muslim League* for 1947–1950, on 30 December 2026.
 
-**Next:** They wait until the events of a chapter are told in full.
+**Next:**
 
-**How far:** 2 of 151. Chapter 1: 1 of 10. Chapter 2: 1 of 10.
+1. The part of *The Congress* for 1942–1947.
+2. The part of *The Congress* for 1947–1950.
+3. The part of *The Congress* for 1950–1964.
+4. The part of *The Congress* for 1964–1975.
+5. The part of *The Congress* for 1975–1977.
+
+**How far:** 2 of 138. The Muslim League: 2 of 7.
 <!-- end of progress -->
 
-This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Events and people have their own lines, so that two branches do not change the same ones.
+This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
 
 ## 1. Every session starts like this
 
 1. Read this file. Read [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md) and, before the first Kannada line, [docs/KANNADA.md](docs/KANNADA.md). Leave the rest of the repository closed until you need it.
-2. Know your part: the **events** or the **people** (section 8). The owner says which one is yours. If not, take the one whose branch has been quiet for longer.
+2. Know your part: the **events** with the pages of the chapters, or the **people** with the **parties and groups** (section 8). The owner says which one is yours. If not, take the one whose branch has been quiet for longer.
 3. Find the branch of your part: `git fetch origin && git branch -r --no-merged origin/main --sort=-committerdate | head -4`, and the table in section 8. Continue on it, whatever its name is. A session that was given a branch of its own brings that work onto it first: `git merge --ff-only origin/<branch>`. If there is none, start from the newest `main` and write the name of your branch into the table.
 4. Run `python3 tools/next_story.py`. It says for each part how far it is, what is being worked on, and the next piece.
 5. Finish one piece completely (section 5) before you begin another. A piece is one event, one person, one chapter page, or the part of one group in one chapter.
@@ -170,7 +186,7 @@ Only the owner adds or strikes a name.
 - its splits, its leaders (linked), where it was strong, how it changed its mind;
 - where it stands today, and one answer each on how the Left and how the Right see it, equally long.
 
-A page grows with the chapters: when chapter 3 is done, each group gets its part for 1950 to 1964. The page says up to which year it is told. Write the part from the finished events of that chapter, and use their sources.
+A page grows with the chapters: first the beginning with Chapter 1, then one part after the other. The page says up to which year it is told. It does not wait until the events of a chapter are told in full. It is written from what the event pages say today, from their sources and from further ones, and where an event page is finished later and says more, the group’s part may take it over.
 
 ## 7. What the preparation built
 
@@ -189,14 +205,27 @@ The preparation (pull request 13) and three samples (pull request 14: Quit India
 | Part | Pieces | Order | Branch |
 |---|---|---|---|
 | **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/blissful-mayer-udr1ch` |
-| **People** | 308 | chapter by chapter the people whom the site first meets there (`first` in `content/list.json`), those with the most event pages first. People without a `first` come with Chapter 13 | its session writes the name here |
-| **Groups and chapter pages** | 151 | the part of each group in a chapter, then the page of that chapter, once all its events are told in full | the owner has not said yet who writes them |
+| **Pages of the chapters** | 13 | each when all its events are told in full | the same |
+| **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-people` |
+| **Parties and groups** | 20 pages in 138 parts | the order of `tools/groups.json`, in each the chapters in their order | the same |
 
-How far each chapter is stands in “Where it stands now”. No other list is kept.
+How far each kind is stands in “Where it stands now”. No other list is kept.
+
+**The people, in this order.** The owner wants only those told in full who are “famous and influential”: “PMs, CMs, central ministers, other influential people” (31 December 2026). He strikes or adds a name here, and `tools/next_story.py` follows this list. The others keep the page they have. Who belongs under two headings stands under the first.
+
+<!-- people: read by tools/next_story.py. Names as in content/people.json, with a comma between them -->
+- **Prime ministers:** Jawaharlal Nehru, Lal Bahadur Shastri, Indira Gandhi, Morarji Desai, Charan Singh, Rajiv Gandhi, V. P. Singh, Chandra Shekhar, P. V. Narasimha Rao, Atal Bihari Vajpayee, H. D. Deve Gowda, Inder Kumar Gujral, Manmohan Singh, Narendra Modi, Gulzarilal Nanda.
+- **Those who shaped the country beside them:** M. K. Gandhi, Vallabhbhai Patel, B. R. Ambedkar, Syama Prasad Mookerjee, Abul Kalam Azad, Rajendra Prasad, C. Rajagopalachari, Subhas Chandra Bose, Muhammad Ali Jinnah, Jayaprakash Narayan, Ram Manohar Lohia, V. D. Savarkar, M. S. Golwalkar, Deendayal Upadhyaya, L. K. Advani, Amit Shah, Sonia Gandhi, Rahul Gandhi, Sanjay Gandhi, Kanshi Ram, Bal Thackeray, Periyar E. V. Ramasamy, S. A. Dange, A. K. Gopalan, P. C. Joshi.
+- **Chief ministers:** E. M. S. Namboodiripad, Jyoti Basu, K. Kamaraj, C. N. Annadurai, M. Karunanidhi, M. G. Ramachandran, J. Jayalalithaa, N. T. Rama Rao, Sheikh Abdullah, Mulayam Singh Yadav, Mayawati, Lalu Prasad, Nitish Kumar, Mamata Banerjee, Sharad Pawar, Yogi Adityanath, Arvind Kejriwal, N. Chandrababu Naidu, Naveen Patnaik, Pinarayi Vijayan, M. K. Stalin, Bidhan Chandra Roy, Govind Ballabh Pant, Karpoori Thakur, Parkash Singh Badal, Kalyan Singh, Akhilesh Yadav, Buddhadeb Bhattacharjee, K. Chandrashekar Rao, Shibu Soren, Hemant Soren, Farooq Abdullah, Omar Abdullah, Mufti Mohammad Sayeed, Mehbooba Mufti, D. Devaraj Urs, S. R. Bommai, B. S. Yeddyurappa, C. Achutha Menon, K. Karunakaran, V. S. Achuthanandan, Bhairon Singh Shekhawat, Bansi Lal, N. D. Tiwari, Partap Singh Kairon, Gopinath Bordoloi, Tarun Gogoi, Himanta Biswa Sarma, Prafulla Kumar Mahanta, Laldenga, Manik Sarkar, Raman Singh, Arjun Singh, Uma Bharti, Madhavsinh Solanki, Siddhartha Shankar Ray, Nandini Satpathy, Tanguturi Prakasam, Uddhav Thackeray, Bhagwant Mann, N. Biren Singh, Suvendu Adhikari, C. Joseph Vijay, V. D. Satheesan.
+- **Central ministers:** Yashwantrao Chavan, Jagjivan Ram, V. K. Krishna Menon, Pranab Mukherjee, George Fernandes, Arun Jaitley, Sushma Swaraj, P. Chidambaram, Rajnath Singh, Nirmala Sitharaman, Murli Manohar Joshi, Ram Vilas Paswan, Jaswant Singh, Madhu Dandavate, C. Subramaniam, K. M. Munshi, Sharad Yadav, Swaran Singh, H. M. Patel, Madhavrao Scindia, Vidya Charan Shukla, Shanti Bhushan, Arun Shourie, Ram Jethmalani, Jagmohan, Maneka Gandhi, Asoka Mehta.
+- **Presidents, and leaders of parties and movements:** A. P. J. Abdul Kalam, Zail Singh, K. R. Narayanan, V. V. Giri, R. Venkataraman, Sitaram Yechury, Harkishan Singh Surjeet, Prakash Karat, B. T. Ranadive, Indrajit Gupta, Somnath Chatterjee, Mallikarjun Kharge, Balasaheb Deoras, Mohan Bhagwat, Balraj Madhok, Ashok Singhal, Vijaya Raje Scindia, J. B. Kripalani, Minoo Masani, N. G. Ranga, Master Tara Singh, Harchand Singh Longowal, Jarnail Singh Bhindranwale, Angami Zapu Phizo, Charu Majumdar, Raj Narain, Vinoba Bhave, Anna Hazare, Jaipal Singh Munda.
+<!-- end of people -->
+
+The session writes them and the parties in turns: first the prime ministers and the parties they led, because the two pages rest on the same facts.
 
 **So that the two do not get in each other’s way:**
 
-- The events session writes in `content/events/`, the people session in `content/lives/`. Whoever finds a wrong fact on a page of the other part corrects that one fact and names it in [Changes.md](Changes.md), as rule 9 of section 4 says.
+- The events session writes in `content/events/` and `content/chapters/`, the people session in `content/lives/`, `content/groups/` and `content/parties.json`. Whoever finds a wrong fact on a page of the other part corrects that one fact and names it in [Changes.md](Changes.md), as rule 9 of section 4 says.
 - Each part has its own branch and its own pull requests, begun from `main` and never from the branch of the other.
 - An event links people and a life links events as always, whether the other page is told in full already or not.
 - When something of the other part has gone live, bring it in with `python3 tools/bring_main.py`. It makes the made files again, keeps the new sources of both, and names what is left to settle by hand. For a page the version of the session whose part it is counts. In [Changes.md](Changes.md) both entries stay, and the later one takes the next number.
@@ -204,7 +233,7 @@ How far each chapter is stands in “Where it stands now”. No other list is ke
 
 ## 9. Branch, pull request, merge
 
-- Each part of section 8 has one branch and, for each chapter, one pull request. Open it with the first finished piece and keep a list of the finished ones in it. When it is merged, begin the next one from the new `main`.
+- Each session of section 8 has one branch, and one pull request for each chapter or for a handful of people and parties. Open it with the first finished piece and keep a list of the finished ones in it. When it is merged, begin the next one from the new `main`.
 - `main` is the live site. **Merge only when the owner says so for that pull request.** He may want it after some pieces already; every finished piece can go live. No open claim and no error may be left then. Every merge makes returning readers load the whole site again, so do not ask for one after each piece.
 - For each pull request one entry at the top of [Changes.md](Changes.md): a new version, which pieces are told in full, which facts were corrected on other pages, what was not found. Bring [PENDING_WORK.md](PENDING_WORK.md) up to date in the same pull request.
 - Before a merge, run `node tools/test_app.mjs` too, where a browser is installed. It opens every page in both languages. Its parts can run side by side (`node tools/test_app.mjs pages`, `node tools/test_app.mjs story news` and so on), then it takes about a minute and a half.
@@ -231,3 +260,5 @@ What the owner decided:
 - 30 December 2026: groups are parties and organisations, only the important ones, with almost all their events.
 - 31 December 2026, about the three samples: their length and their tone are right, and Chapter 1 begins. They are the measure for every piece that follows.
 - 31 December 2026: one session works through all events, each as long as its relevance and importance ask for, the most important ones longer than the samples. A second session can tell the people at the same time, on a branch of its own.
+- 31 December 2026: another session has the chapters and all events. This part of the work is for the people, only the “famous and influential” ones, and for the political parties and groups: a new tab lists all of them with their names and symbols, and the important ones get their complete story.
+- 31 December 2026: “dont stop until you hit a limit and restart again when it get reset”. So the people’s session goes from one piece straight to the next. A question to him, an open pull request or a merge that waits for his word does not stop the writing.
