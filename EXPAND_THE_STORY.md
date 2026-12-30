@@ -35,9 +35,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** The life of *M. S. Golwalkar*, on the branch `claude/expand-people`, since 30 December 2026 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The life of *Jawaharlal Nehru*, the life of *Lal Bahadur Shastri*, the life of *Indira Gandhi*, the life of *Morarji Desai*, the life of *Charan Singh* and 23 more, on 30 December 2026.
+**Finished last:** The life of *Jawaharlal Nehru*, the life of *Lal Bahadur Shastri*, the life of *Indira Gandhi*, the life of *Morarji Desai*, the life of *Charan Singh* and 24 more, on 30 December 2026.
 
 **Next:**
 
@@ -47,7 +47,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The life of *Sonia Gandhi*.
 5. The life of *Rahul Gandhi*.
 
-**How far:** 28 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 13 of 25.
+**How far:** 29 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 14 of 25.
 
 ### Parties and groups
 
