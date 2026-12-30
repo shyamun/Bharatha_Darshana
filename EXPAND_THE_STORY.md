@@ -35,17 +35,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The life of *Lal Bahadur Shastri*, on the branch `claude/expand-people`, since 30 December 2026 (collecting the facts).
 
 **Finished last:** The life of *Jawaharlal Nehru*, the life of *P. C. Joshi*, on 30 December 2026.
 
 **Next:**
 
-1. The life of *Lal Bahadur Shastri*.
-2. The life of *Indira Gandhi*.
-3. The life of *Morarji Desai*.
-4. The life of *Charan Singh*.
-5. The life of *Rajiv Gandhi*.
+1. The life of *Indira Gandhi*.
+2. The life of *Morarji Desai*.
+3. The life of *Charan Singh*.
+4. The life of *Rajiv Gandhi*.
+5. The life of *V. P. Singh*.
 
 **How far:** 2 of 160. Prime ministers: 1 of 15. Those who shaped the country beside them: 1 of 25.
 
