@@ -7,19 +7,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 ## Where it stands now
 
 <!-- progress: kept by tools/next_story.py -->
-**Being worked on:** the life of *P. C. Joshi*, on the branch `claude/expand-samples`, since 30 December 2026 (writing the Kannada).
+**Being worked on:** the part of *The Muslim League* for 1942–1947, on the branch `claude/expand-samples`, since 30 December 2026 (collecting the facts).
 
-**Finished last:** the event *Quit India* (Chapter 1), on 30 December 2026.
+**Finished last:** the event *Quit India* (Chapter 1), the life of *P. C. Joshi*, on 30 December 2026.
 
 **Next:**
 
-1. The part of *The Muslim League* for 1942–1947.
-2. The part of *The Muslim League* for 1947–1950.
-3. The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that.
-4. The event *The Cripps Mission* (Chapter 1).
-5. The event *The Bengal famine* (Chapter 1).
+1. The part of *The Muslim League* for 1947–1950.
+2. The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that.
+3. The event *The Cripps Mission* (Chapter 1).
+4. The event *The Bengal famine* (Chapter 1).
+5. The event *Bose’s army and the Red Fort trials* (Chapter 1).
 
-**How far:** 1 of 814 pieces are told in full. Chapter 1: 1 of 80 pieces.
+**How far:** 2 of 814 pieces are told in full. Chapter 1: 2 of 80 pieces.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8.
