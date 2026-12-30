@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = 'bc322e543ba2';
+self.VERSION = '57f5ddc473c2';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -1339,6 +1339,19 @@ self.TONGUES = {
   "content/states/uttar-pradesh.kn.json",
   "content/states/uttarakhand.kn.json",
   "content/states/west-bengal.kn.json",
-  "content/states.kn.json"
+  "content/states.kn.json",
+  "content/synopses/1.kn.json",
+  "content/synopses/10.kn.json",
+  "content/synopses/11.kn.json",
+  "content/synopses/12.kn.json",
+  "content/synopses/13.kn.json",
+  "content/synopses/2.kn.json",
+  "content/synopses/3.kn.json",
+  "content/synopses/4.kn.json",
+  "content/synopses/5.kn.json",
+  "content/synopses/6.kn.json",
+  "content/synopses/7.kn.json",
+  "content/synopses/8.kn.json",
+  "content/synopses/9.kn.json"
  ]
 };
