@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *The Cripps Mission* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (collecting the facts).
 
 **Finished last:** The event *Quit India* (Chapter 1), on 30 December 2026.
 
 **Next:**
 
-1. The event *The Cripps Mission* (Chapter 1).
-2. The event *The Bengal famine* (Chapter 1).
-3. The event *Bose’s army and the Red Fort trials* (Chapter 1).
-4. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
-5. The event *The elections of 1945–46* (Chapter 1).
+1. The event *The Bengal famine* (Chapter 1).
+2. The event *Bose’s army and the Red Fort trials* (Chapter 1).
+3. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
+4. The event *The elections of 1945–46* (Chapter 1).
+5. The event *The naval mutiny* (Chapter 1).
 
 **How far:** 1 of 355. Chapter 1: 1 of 19.
 
