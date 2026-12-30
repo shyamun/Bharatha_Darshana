@@ -238,15 +238,17 @@ def show_story(story, marks=True):
             print(b["t"] + (f" [{' '.join(b['s'])}]" if marks else ""))
 
 
-def passages(word, keys, also=()):
-    """What the events say about somebody: each paragraph and each day that has the word."""
+def passages(word, keys, pid=None):
+    """What the events say about somebody: each paragraph and each day that has the word, and what a person says in the answers."""
     seen, ids = re.compile(word), []
     for key in keys:
         n, eid = key.split("-", 1)
         ev = read(f"events/{n}/{eid}.json")
         said = [b for b in told(ev["story"]) + ev["facts"]["steps"] if seen.search(b["t"])]
-        print(f"\n#{key} {ev['title']} ({ev['when']}){' FULL' if ev.get('full') else ''}" + ("" if said else ": not in the story, only in " + ("the answers" if key in also else "the list")))
-        for b in said:
+        own = [{**row[side], "d": f"answer of the {side}, “{row['q']}”:"} for row in ev["tellings"] for side in ("left", "right") if pid and any(b.get("p") == pid for b in row[side].get("by", []))]
+        own += [{**v, "d": f"quoted, {v['when']}:", "t": f"“{v['text']}”"} for side in ("left", "right") for v in ev["voices"][side] if pid and v.get("p") == pid]
+        print(f"\n#{key} {ev['title']} ({ev['when']}){' FULL' if ev.get('full') else ''}" + ("" if said + own else ": only in the list of its people"))
+        for b in said + own:
             print(f"- {b.get('d', '')} {b['t']} [{' '.join(b['s'])}]".replace("-  ", "- "))
             ids += b["s"]
     return ids
@@ -291,9 +293,9 @@ def show(piece):
         print(f"{p['name']}, {p['role']} ({p['life']}). On {len(pages)} event pages: {size[0]} to {size[1]} words in {size[2]} to {size[3]} parts.\n{p['bio']['t']} [{' '.join(p['bio']['s'])}]")
         if data:
             show_story(data["story"])
-        ids = passages(rf"\{{{piece}\||\b{re.escape(p['name'].split()[-1])}\b", pages, pages)
+        ids = passages(rf"\{{{piece}\||\b{re.escape(p['name'])}\b", pages, piece)
         for sid, x in [(sid, x) for sid in read("states.json")["states"] for items in read(f"states/{sid}.json")["chapters"].values() for x in items]:
-            if re.search(rf"\b{re.escape(p['name'].split()[-1])}\b", x["t"]):
+            if p["name"] in x["t"]:
                 print(f"- state-{sid}, {x['d']}: {x['t']} [{' '.join(x['s'])}]")
         show_sources(p["bio"]["s"] + (make_lists.cited(data) if data else []) + ids)
 
