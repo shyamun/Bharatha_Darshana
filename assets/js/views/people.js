@@ -2,13 +2,14 @@
 // life first, for many of them as a whole story, then where the person appears, then how each side sees that life.
 import { $, $$, esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
-import { sourceList } from '../cite.js';
+import { loadSources, sourceList } from '../cite.js';
+import { groupList } from './groups.js';
 import { draftNote, duo, flipTo, jump, pageTools, para, personCard, picture, rich, sides, storyText, tag, tongue } from '../parts.js';
 
 const CAMPS = ['left', 'centre', 'right', 'outside', 'british'];
 
 export async function people() {
-  const [{ people: all }, index] = await Promise.all([content('list'), content('index')]);
+  const [{ people: all, groups: parties }, index] = await Promise.all([content('list'), content('index')]);
   const group = (title, text, first) => {
     const cards = Object.entries(all).filter(([, p]) => (p.first || 0) === first).map(([id, p]) => `<div data-camp="${p.camp}">${personCard(id, p)}</div>`).join('');
     return cards ? `<section class="people-group"><h2>${title}</h2><p>${text}</p><div class="who-cards">${cards}</div></section>` : '';
@@ -18,7 +19,7 @@ export async function people() {
   return {
     title: t('nav.people'),
     html: `<header class="head"><div class="in one"><div class="head-text"><h1 tabindex="-1">${t('people.title')}</h1><p class="lead">${t('people.lead')}</p></div></div></header>
-      ${draftNote('people')}<div class="in people-list">${groups}
+      ${draftNote('people')}<div class="in people-list">${groupList(parties)}${groups}
       <div class="only-camp"><p>${t('people.filter')}</p><div class="chips" role="group" aria-label="${t('people.filter')}">${chips}</div></div></div>`,
     ready(main) {
       $('.chips', main).addEventListener('click', (e) => {
@@ -39,14 +40,14 @@ function wholeLife(life) {
   const know = life.know.map((k) => `<li><b>${t(`know.${k.k}`)}</b><p data-say>${rich(k.t)}</p></li>`).join('');
   const read = life.read.map((r) => `<li><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}${icon('out')}</a></li>`).join('');
   return `<div class="band flow in"><section class="main story" id="story"><h2>${t('people.life')}</h2>
-      ${storyText([...life.story, { h: t('people.remains'), p: life.remains }])}
-      <p class="about-papers">${t('people.life.from')} <a href="${ITIHASA}" target="_blank" rel="noopener">${t('people.life.project')}</a> ${t('people.life.checked')}</p></section>
+      ${storyText([...life.story, { h: t('people.remains'), p: life.remains }], { long: life.story.length > 6 })}
+      ${life.from ? `<p class="about-papers">${t('people.life.from')} <a href="${ITIHASA}" target="_blank" rel="noopener">${t('people.life.project')}</a> ${t('people.life.checked')}</p>` : ''}</section>
     <section class="rail" id="know" data-keep><h2>${t('people.know')}</h2><ul class="cards">${know}</ul>
       ${read ? `<h3>${t('people.read')}</h3><p class="lede">${t('people.read.text')}</p><ul class="to-read">${read}</ul>` : ''}</section></div>`;
 }
 
 export async function person(id) {
-  const [{ people: all }, { events: list, people: short }, { states }] = await Promise.all([content('people'), content('list'), content('states')]);
+  const [{ people: all }, { events: list, people: short }, { states }] = await Promise.all([content('people'), content('list'), content('states'), loadSources('people')]);
   if (!Object.hasOwn(all, id)) throw new Error(id);
   const p = all[id];
   const life = short[id].life ? await content(`lives/${id}`).catch(() => 'failed') : null;

@@ -7,17 +7,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 ## Where it stands now
 
 <!-- progress: kept by tools/next_story.py -->
-**Being worked on:** the preparation, getting the site and its checks ready for long pages (section 7), on the branch `claude/expand-preparation`, since 30 December 2026.
+**Being worked on:** nothing at the moment. The next session takes the first line under “Next”.
 
-**Finished last:** nothing yet. Every page still has its short story.
+**Finished last:** the step “Preparation” (section 7), pull request 13.
 
 **Next:**
 
-1. The event *Quit India* (sample)
-2. The person *P. C. Joshi* (sample)
-3. The group *Muslim League*, 1942 to 1950 (sample)
-4. The owner reads the three samples and says whether the length and the tone are right.
-5. Chapter 1, 1942–1947, beginning with *The Cripps Mission*
+1. The event *Quit India* (Chapter 1).
+2. The life of *P. C. Joshi*.
+3. The part of *The Muslim League* for 1942–1947.
+4. The part of *The Muslim League* for 1947–1950.
+5. The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that.
+
+**How far:** 0 of 814 pieces are told in full.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8.
@@ -26,7 +28,7 @@ This part is for whoever opens the file: what is being worked on and where, what
 
 1. Read this file. Read [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md) and, before the first Kannada line, [docs/KANNADA.md](docs/KANNADA.md). Leave the rest of the repository closed until you need it.
 2. Look at section 8. The first line without a tick is the job.
-3. Is there a file `tools/next_story.py`? If not, the preparation (section 7) is the job. If yes, run it. It names the next piece.
+3. Run `python3 tools/next_story.py`. It says how far everything is, what is being worked on, and the next piece.
 4. `git ls-remote --heads origin 'claude/expand-*'`. If a branch is there that is not merged, continue on it. If not, start one from the newest `main`, for example `claude/expand-chapter-1`.
 5. Finish one piece completely (section 5) before you begin another. A piece is one event, one person, one chapter page, or the part of one group in one chapter.
 
@@ -65,9 +67,9 @@ The numbers are a guide. Facts make the length, never the other way round.
 | Person on 4 to 9 (72) | the same | 900 to 1,400 | 5 to 8 | the same |
 | Person on 3 or fewer (178) | the same | 500 to 900 | 3 to 6 | the same |
 | Chapter page (13) | about 380 | 2,500 to 3,500 | 8 to 12 | `story` in `content/chapters/<n>.json` |
-| Group (20) | nothing | 800 to 1,500 about the group itself, and 40 to 100 for each of its events | by chapters | `content/groups/<id>.json`, new |
+| Group (20) | nothing | 800 to 1,500 about the group itself, and 40 to 100 for each of its events | by chapters | `content/groups/<id>.json`, see [CONTRIBUTING.md](CONTRIBUTING.md) |
 
-The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full": 1` in its file. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
+The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full"` with the day in its file, like `"full": "2026-12-30"`. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
 
 **Is there too little to know?** Then the story stays shorter, down to 500 words for an event and 300 for a person, and the file gets `"thin": "what was looked for and not found"`. A short true story is finished work. A stretched one is not.
 
@@ -95,23 +97,24 @@ A new source goes into `content/sources.json` once, with its mark (`fact`, `news
 
 ## 5. One piece, step by step
 
-1. **Claim it.** Make `work/<id>.md` (or `work/chapter-1.md`, `work/group-congress-1.md`) with the date and the word `facts`, bring “Where it stands now” up to date, commit, push. If the push is refused, somebody else was faster: pull, and take the next piece. A claim whose last commit is older than a day may be taken over, with the facts in it.
+1. **Claim it:** `python3 tools/next_story.py claim <piece>`. It makes the work file `work/<piece>.md` with the day, the branch and the word `facts`, and brings “Where it stands now” up to date. Commit, push. If the push is refused, somebody else was faster: pull, and take the next piece. A claim whose last commit is older than a day may be taken over, with the facts in it.
 2. **Read the old page** with `python3 tools/next_story.py show <piece>`. It gives the story, the sources with their addresses, and the other pages about it.
 3. **Collect the facts** in the work file. Commit, push.
 4. **Write the English.** The story takes no side. The check refuses “the Left”, “the Right” and “both sides” in it: name the party or the people instead. Link each person and each event at the first mention only. Do not link somebody from a later time in an early chapter, because the list of people sorts everybody by the chapter in which a story first links them. Curly quotes only.
 5. **Take a second look, sentence by sentence.** Put the number of the fact behind every sentence of your draft. What has no number goes out, however well it sounds. When this guide was tried on one event, about half of the paragraphs held a detail that no opened source had: “argued through the night”, “the trams and the shops stood still”. They were invented without noticing.
-6. **Write the Kannada at once.** The check fails while the two languages have different parts, so a piece is finished only in both. `python3 tools/translate.py again kn <piece> FILE` fills in the lines that did not change and prints the new ones. Translate those, then `put`.
-7. **Set the mark and check:**
+6. **Write the Kannada at once.** The check fails while the two languages have different parts, so a piece is finished only in both. `python3 tools/translate.py again kn events/<piece> FILE` (or `lives/<id>`, `chapters/<n>`, `groups/<id>`) writes the lines that did not change into FILE, with their old translation, and prints the new ones. Add those to FILE in Kannada, then `put`. A file that has no Kannada yet begins with `show`.
+7. **Set the mark and check.** `done` puts the day into both languages and takes the work file away. `make_lists.py` brings “Where it stands now” up to date.
 
    ```sh
+   python3 tools/next_story.py done <piece>
    python3 tools/make_lists.py
    python3 tools/check_content.py | grep -E "<id>|errors,"
    node tools/test_search.mjs && node tools/test_update.mjs
    ```
 
-8. **Save:** delete the work file, bring “Where it stands now” up to date, commit, push. One commit for each finished piece, with its name.
+8. **Save:** commit, push. One commit for each finished piece, with its name.
 
-Save after steps 3, 4 and 6 as well, and write the word that says where you are (`facts`, `english`, `kannada`) into the work file. On the branch the check may fail in between. When the usage runs out in the middle, nothing is lost, and the next session goes on from that word. Do not begin a piece that will not fit into what is left; collect facts for the next one instead.
+Save after steps 3, 4 and 6 as well, and write the word that says where you are (`facts`, `english`, `kannada`) into the second line of the work file. On the branch the check may fail in between. When the usage runs out in the middle, nothing is lost, and the next session goes on from that word. Do not begin a piece that will not fit into what is left; collect facts for the next one instead.
 
 **Save usage:** never print a whole content file, a whole check or the whole search index. Fetch a page once and keep its facts.
 
@@ -138,25 +141,20 @@ Only the owner adds or strikes a name.
 
 A page grows with the chapters: when chapter 3 is done, each group gets its part for 1950 to 1964. The page says up to which year it is told. Write the part from the finished events of that chapter, and use their sources.
 
-## 7. The preparation: the first job, before any story
+## 7. What the preparation built
 
-A full story breaks today’s checks: they refuse an event or a chapter over 450 words, a life over 550 and any story with more than six parts. Build this once, on the branch `claude/expand-preparation`, and delete this section when it is merged:
-
-1. **`tools/check_content.py`:** for files with `"full": 1` the lengths and parts of section 3 (a tenth more or less is fine), no paragraph over 130 words, the number of sources of section 4, and `thin` as the only way to be shorter. `thin` is a note for us: keep it out of the translation (`CODES` in `translate.py`) and of the search test (`NOT_TEXT` in `test_search.mjs`). Files without the mark keep the old limits.
-2. **`tools/next_story.py`:** without anything behind it, how much is done in each chapter, which pieces are claimed in `work/`, and the next five in the order of section 8. With `show <piece>`, what step 2 of section 5 needs.
-3. **`tools/translate.py again`:** takes the English text from which the Kannada was made (its mark `of` says which one, `main` has it), and gives every line that is still the same its old translation. Without this a session would write some 100 unchanged lines again for each event. In the trial 99 lines could stay and 32 were new.
-4. **Long pages:** a short list of the parts at the top of a story with more than six. The page of a person says “first told in Itihāsa” only for a life that is still the copied one.
-5. **Groups:** `content/groups.json` with a short line and the words by which a program finds each group, `content/groups/<id>.json`, the address `#group-<id>`, links like `{#group-congress|the Congress}`, a list inside the tab People (five tabs are all that a phone can hold), search, Kannada, and a check that names every event of a group that its page leaves out.
-6. **What a phone loads:** a full event is about 25 KB instead of 15, which is little. But every page also loads `content/sources.json` whole: 1.35 MB, 0.3 MB on the way. Let `make_lists.py` write one file of sources for each chapter, one for the states and one for people and groups, and let a page load only its own.
-7. The lengths in [CONTRIBUTING.md](CONTRIBUTING.md), and a part in `tools/test_app.mjs`.
-
-All checks have to pass with the texts as they are today.
+- `tools/next_story.py`: the pieces in their order, `claim`, `show` (the old story, its sources, and what the other pages say about it), `done`, and `read` (a finished piece as plain text, for the pull request). The lengths of section 3 stand at its top.
+- `tools/check_content.py`: the lengths, the paragraphs and the number of sources for everything with `full`. It names the events of a group that its page leaves out. It also fails when “Where it stands now” is older than the files.
+- `tools/translate.py again`: keeps the Kannada of every English line that has not changed.
+- On the page: a story of more than six parts begins with a list of them.
+- The groups: `tools/groups.json` is the list, `content/groups/<id>.json` a page, `#group-<id>` its address, `{#group-congress|the Congress}` a link to it. The tab People shows the groups that have a page. How a file is made is in [CONTRIBUTING.md](CONTRIBUTING.md).
+- `content/sources/`: every page loads only the sources of its chapter, 40 to 170 KB instead of 1.35 MB.
 
 ## 8. The order, and where it stands
 
 Tick a line when the whole step is merged.
 
-- [ ] **Preparation** (section 7)
+- [x] **Preparation** (section 7), pull request 13
 - [ ] **Three samples:** the event `1/quit-india`, the person `pc-joshi` (on 23 event pages and without a life), and the group Muslim League in chapters 1 and 2. Then stop. The owner reads them and says whether the length and the tone are right. Write his answer into section 10.
 - [ ] Chapter 1 (1942–1947)
 - [ ] Chapter 2 (1947–1950)

@@ -13,6 +13,9 @@ offline-files.js    every file the reader needs, for offline reading (used by sw
                     changes. Drafts of a chapter that is not ready yet are left out.
 content/list.<language>.json, content/search/<language>/, content/i18n/<language>.done.json
                     the same for every other language, and which files are translated.
+content/sources/    the sources of content/sources.json once more, in pieces: one file for each chapter with its events,
+                    one for the states, one for people and groups. A page loads only its own.
+EXPAND_THE_STORY.md the part "Where it stands now" (see tools/next_story.py).
 assets/js/version.js   the same version for the pages. By it the service worker sees that what a
                     reader saved on an earlier visit is out of date.
 
@@ -31,6 +34,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 KEEP = {".html", ".js", ".css", ".json", ".webmanifest", ".woff2", ".svg", ".png", ".webp"}
 SKIP = {"sw.js", "offline-files.js", "version.js"}
+WHOLE = "content/sources.json"     # for the programs only. The pages read content/sources/
 SIDES = ("left", "right")
 VERSION_FILE = "assets/js/version.js"
 
@@ -76,6 +80,34 @@ def everyone(ev):
     return list(dict.fromkeys(ids))
 
 
+def cited(data):
+    """Every source id anywhere in a file."""
+    if isinstance(data, list):
+        return [i for x in data for i in cited(x)]
+    if isinstance(data, dict):
+        return [i for k, x in data.items() for i in (x if k == "s" and isinstance(x, list) else cited(x))]
+    return []
+
+
+def english(folder):
+    """The files of a folder without their translations: name -> content."""
+    return {p.stem: read(p.relative_to(CONTENT).as_posix()) for p in sorted((CONTENT / folder).glob("*.json")) if "." not in p.stem}
+
+
+def build_sources():
+    """The sources that a page needs, by the kind of page: name of the file -> its text."""
+    every, papers = read("sources.json")["sources"], read("index.json")["papers"]
+    need = {"states": cited(list(english("states").values())),
+            "people": cited([read("people.json"), list(english("lives").values()), list(english("groups").values())])}
+    for c in read("index.json")["chapters"]:
+        if c["ready"]:
+            events = list(english(f"events/{c['n']}").values())
+            told = {issue(x["s"][0])[0] for ev in events for x in ev.get("news", [])}       # and what we know about the papers
+            need[str(c["n"])] = cited([read(f"chapters/{c['n']}.json"), events, [papers[k] for k in sorted(told)]])
+    return {f"{name}.json": '{"sources": {\n' + ",\n".join(f"{json.dumps(sid)}: {json.dumps(every[sid], ensure_ascii=False)}" for sid in sorted(set(ids))) + "\n}}\n"
+            for name, ids in need.items()}
+
+
 def build_list(lang="en"):
     """The words come from the language, who belongs where from the English files: they are the same in both."""
     told = reader(lang)
@@ -115,7 +147,11 @@ def build_list(lang="en"):
                        **({"first": first[pid]} if pid in first else {}), **people.get(pid, {}),
                        **({"life": 1} if (CONTENT / "lives" / f"{pid}.json").exists() else {})}
                  for pid, p in told("people.json")["people"].items()}
-    return f'{{"chapters": {{\n{lines(chapters)}\n}}, "events": {{\n{lines(events)}\n}}, "people": {{\n{lines(everybody)}\n}}}}\n'
+    groups = {}                                  # only those that have a page already, in the order of tools/groups.json
+    for gid, g in json.loads((ROOT / "tools" / "groups.json").read_text(encoding="utf-8"))["groups"].items():
+        if (CONTENT / "groups" / f"{gid}.json").exists():
+            groups[gid] = {**{k: told(f"groups/{gid}.json")[k] for k in ("name", "role")}, "camp": g["camp"]}
+    return f'{{"chapters": {{\n{lines(chapters)}\n}}, "events": {{\n{lines(events)}\n}}, "people": {{\n{lines(everybody)}\n}}, "groups": {{\n{lines(groups)}\n}}}}\n'
 
 
 def build_search(lang="en"):
@@ -133,7 +169,7 @@ def build_done(lang):
 def build_version():
     """Every file that a reader needs, and a version made from what is in them."""
     drafts = [x for c in read("index.json")["chapters"] if not c["ready"] for x in (f"content/events/{c['n']}/", f"content/chapters/{c['n']}.json", f"content/synopses/{c['n']}.json")]
-    files = [p for p in sorted(ROOT.rglob("*")) if p.is_file() and p.suffix in KEEP and p.name not in SKIP
+    files = [p for p in sorted(ROOT.rglob("*")) if p.is_file() and p.suffix in KEEP and p.name not in SKIP and p.relative_to(ROOT).as_posix() != WHOLE
              and p.relative_to(ROOT).parts[0] in {"assets", "content", "data", "index.html", "manifest.webmanifest"}
              and not p.relative_to(ROOT).as_posix().startswith(tuple(drafts))]
     digest = hashlib.sha256()
@@ -146,16 +182,19 @@ def build_version():
     return ([x for x in names if x not in own], tongues), digest.hexdigest()[:12], sum(p.stat().st_size for p in files)
 
 
+def write_folder(folder, files):
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.json"):
+        if old.name not in files:
+            old.unlink()
+    for name, text in files.items():
+        (folder / name).write_text(text, encoding="utf-8")
+
+
 def main():
+    write_folder(CONTENT / "sources", build_sources())
     for lang in ("en", *LANGUAGES):
-        folder = CONTENT / "search" / ("" if lang == "en" else lang)
-        folder.mkdir(parents=True, exist_ok=True)
-        index = build_search(lang)
-        for old in folder.glob("*.json"):
-            if old.name not in index:
-                old.unlink()
-        for name, text in index.items():
-            (folder / name).write_text(text, encoding="utf-8")
+        write_folder(CONTENT / "search" / ("" if lang == "en" else lang), build_search(lang))
         (CONTENT / ("list.json" if lang == "en" else f"list.{lang}.json")).write_text(build_list(lang), encoding="utf-8")
         if lang != "en":
             (CONTENT / "i18n" / f"{lang}.done.json").write_text(build_done(lang), encoding="utf-8")
@@ -164,6 +203,8 @@ def main():
     (ROOT / "offline-files.js").write_text(
         f"{note}self.VERSION = '{version}';\nself.FILES = {json.dumps(names, indent=1)};\nself.TONGUES = {json.dumps(tongues, indent=1)};\n", encoding="utf-8")
     (ROOT / VERSION_FILE).write_text(f"{note}export const VERSION = '{version}';\n", encoding="utf-8")
+    import next_story                           # here, because it reads with this file
+    next_story.write_guide()
     print(f"{len(names)} files, {size / 1024:.0f} KB")
 
 

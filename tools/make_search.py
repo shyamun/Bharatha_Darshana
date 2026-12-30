@@ -18,6 +18,7 @@ import functools
 import json
 import re
 import unicodedata
+from pathlib import Path
 
 LIMIT = 90_000        # characters in one file of words, before a letter is divided
 OWN = 8_000           # and in the file of a second letter
@@ -94,6 +95,11 @@ def of_person(p, life):
     return [("bio", p["bio"])] + whole + [(s, p[s]) for s in ("left", "right") if s in p]
 
 
+def of_group(g):
+    years = [y for n, c in g["chapters"].items() for y in story(f"chapters.{n}.story", c["story"]) + rows(f"chapters.{n}.events", c.get("events"))]
+    return [("bio", g["bio"])] + story("begin", g["begin"]) + years + story("end", g["end"]) + [(s, g[s]) for s in ("left", "right")]
+
+
 def pages(read, exists, english=None, chapter="Chapter"):
     """Every page: its address, its tabs, its title and what stands beside it (date, place, role), and its passages.
 
@@ -119,6 +125,10 @@ def pages(read, exists, english=None, chapter="Chapter"):
     for pid, p in read("people.json")["people"].items():
         life = read(f"lives/{pid}.json") if exists(f"lives/{pid}.json") else None
         found.append((f"person-{pid}", "p", [p["name"] + also("people.json", "people", pid, "name"), p["role"], p["life"]], of_person(p, life)))
+    for gid in json.loads((Path(__file__).parent / "groups.json").read_text(encoding="utf-8"))["groups"]:
+        if exists(f"groups/{gid}.json"):
+            g = read(f"groups/{gid}.json")
+            found.append((f"group-{gid}", "p", [g["name"] + also(f"groups/{gid}.json", "name"), g["role"], g["life"]], of_group(g)))
     for i, part in enumerate(read("about.json")["sections"]):
         body = [y for at, x in rows(f"sections.{i}.body", part["body"]) for y in (rows(at, x) if isinstance(x, list) else [(at, x)])]
         found.append(("about", "a", [part["title"]], [(f"sections.{i}", "")] + body))

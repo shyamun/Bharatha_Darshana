@@ -111,7 +111,7 @@ function nearest(word, list) {
   return best?.word;
 }
 
-const weight = (path) => (/^(oneLine|synopsis|lead|bio)/.test(path) ? 4 : /^(life\.)?story/.test(path) ? 3 : /\b(left|right)\b/.test(path) ? 1 : 1.5);
+const weight = (path) => (/^(oneLine|synopsis|lead|bio)/.test(path) ? 4 : /^(life\.)?story|^begin|^end|\.story\./.test(path) ? 3 : /\b(left|right)\b/.test(path) ? 1 : 1.5);
 
 // Every page that has all the words, the best first. First the pages where they stand together, then those where they are spread over the page.
 export async function search(text) {
@@ -160,23 +160,24 @@ export async function search(text) {
 
 // ---- what a result shows ----
 async function dataOf(address, whole) {
-  const [, kind, rest] = address.match(/^(chapter|state|person|\d+)-(.+)$/) || [];
+  const [, kind, rest] = address.match(/^(chapter|state|person|group|\d+)-(.+)$/) || [];
   if (!kind) return content(address);
   if (kind === 'person') {
     const { people } = await content('people');
     return { ...people[rest], ...(whole ? { life: await content(`lives/${rest}`) } : {}) };
   }
-  if (kind === 'chapter' || kind === 'state') return content(`${kind}s/${rest}`);
+  if (['chapter', 'state', 'group'].includes(kind)) return content(`${kind}s/${rest}`);
   const [event, { years }] = await Promise.all([content(`events/${kind}/${rest}`), content(`synopses/${kind}`)]);
   return { ...event, synopsis: Object.values(years).find((list) => rest in list)?.[rest] };
 }
 
 async function headOf(address) {
-  const [, kind, rest] = address.match(/^(chapter|state|person|\d+)-(.+)$/) || [];
+  const [, kind, rest] = address.match(/^(chapter|state|person|group|\d+)-(.+)$/) || [];
   const [list, { chapters }, { states }] = await Promise.all([content('list'), content('index'), content('states')]);
   if (kind === 'chapter') { const c = chapters.find((x) => x.n === Number(rest)); return { title: c.title, above: `${t('ch.word')} ${c.n} · ${c.years}` }; }
   if (kind === 'state') return { title: states[rest].name, above: t(`state.${states[rest].kind}`), line: `${t('states.was')} ${states[rest].was}` };
   if (kind === 'person') { const p = list.people[rest]; return { title: p.name, above: t('nav.people'), line: p.role }; }
+  if (kind === 'group') { const g = list.groups[rest]; return { title: g.name, above: t('group.word'), line: g.role }; }
   const e = list.events[address];
   return { title: e.title, above: [`${t('ch.word')} ${kind}`, e.when, ...(e.state ? [states[e.state].name] : [])].join(' · '), line: e.oneLine };
 }
@@ -190,7 +191,8 @@ function whereIs(path, data) {
   if (a === 'story') return part('ev.story', data.story[b]);
   if (a === 'life') return b === 'story' ? part('people.life', data.life.story[c]) : t(`people.${b}`);
   if (a === 'facts') return b === 'steps' ? part('ev.days', data.facts.steps[c]) : t('ev.numbers');
-  if (a === 'chapters') return part('state.facts', data.chapters[b][c]);
+  if (a === 'chapters') return data.begin ? t('ev.story') : part('state.facts', data.chapters[b][c]);
+  if (a === 'begin' || a === 'end') return part(`group.${a}`, data[a][b]);
   if (a === 'sections') return '';
   return t({ news: 'home.papers', numbers: 'ev.numbers', before: 'ch.before', disputed: 'ev.disputed', agree: 'sides.agree', tellings: 'sides.title', outside: 'ev.outside', who: 'ch.who', stands: 'ch.stands', care: 'ev.care' }[a] || 'find.short');
 }

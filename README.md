@@ -130,11 +130,12 @@ content/chapters/*.json   a page for each chapter
 content/events/*/*.json   one file for each event, in a folder for its chapter
 content/states.json       the states, and content/states/*.json with a page for each
 content/people.json       people and picture credits, and content/lives/*.json with the whole life of some of them
-content/sources.json      every source, once
+content/sources.json      every source, once. The pages read it in pieces from content/sources/, made by tools/make_lists.py
+content/groups/*.json     the parties and organisations with a page of their own
 content/i18n/en.json      the words of the interface
 content/search/*.json     the index of the search, made by tools/make_lists.py
 data/map/india.json       coast and rivers, no borders
-tools/                    the checks above
+tools/                    the checks above, and tools/next_story.py: which story is told in full next (EXPAND_THE_STORY.md)
 ```
 
 The engine follows [Itihāsa](https://github.com/shyamun/Indian_History), the older sister project: a plain static site, content in JSON files, laptop and phone layouts with an automatic switch, and sources beside every page.

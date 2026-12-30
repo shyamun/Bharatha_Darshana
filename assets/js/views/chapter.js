@@ -3,7 +3,7 @@
 // wanted what.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
-import { cite, sourceList } from '../cite.js';
+import { cite, loadSources, sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
 import { agreed, draftNote, duo, eventRow, figures, flipTo, headlines, jump, pageTools, papersOf, para, personCard, sides, storyText, tongue } from '../parts.js';
 
@@ -16,7 +16,7 @@ const MARK = {
 const mark = (v) => `<svg class="mark mark-${v}" viewBox="0 0 16 16" role="img" aria-label="${t(`stand.${v}`)}">${MARK[v]}</svg>`;
 
 export async function chapter(n) {
-  const [ch, { people, events, chapters }, { states }, index] = await Promise.all([content(`chapters/${n}`), content('list'), content('states'), content('index')]);
+  const [ch, { people, events, chapters }, { states }, index] = await Promise.all([content(`chapters/${n}`), content('list'), content('states'), content('index'), loadSources(n)]);
   const find = (id) => [`${n}-${id}`, events[`${n}-${id}`]];
   const centre = ch.events.map(find);
   const local = ch.states.map(find);

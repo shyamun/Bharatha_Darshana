@@ -20,7 +20,7 @@ Last updated: 30 December 2026.
 11. **The colours of the device and the layout only in the settings**, not in the top bar.
 12. **The complete site in Kannada**, as the first translation, after the life stories.
 13. **A tab Events** beside Chapters, in which every event of the chapters stands with its title and a brief synopsis in three lines.
-14. **More context, later:** “later we need to write more context about all chapters events ppl and groups that we will see later” (30 December 2026). How every session works on it is in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). The writing starts when the owner says so.
+14. **More context, later:** “later we need to write more context about all chapters events ppl and groups that we will see later” (30 December 2026). How every session works on it is in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). The writing began on 30 December 2026, on the owner’s word. Where it stands is at the top of that file.
 
 ## 2. Where things stand
 

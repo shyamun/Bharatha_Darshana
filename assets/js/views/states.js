@@ -2,7 +2,7 @@
 // there in every chapter, the full stories, and the national events that touched it.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
-import { sourceList } from '../cite.js';
+import { loadSources, sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
 import { dayList, draftNote, eventRow, foldButton, foldClass, jump, pageTools, para, personCard, shortYears, tongue } from '../parts.js';
 
@@ -55,7 +55,7 @@ export async function state(id) {
   const [{ states: all }, { events, people }, index] = await Promise.all([content('states'), content('list'), content('index')]);
   if (!Object.hasOwn(all, id)) throw new Error(id);
   const s = all[id];
-  const page = await content(`states/${id}`);
+  const [page] = await Promise.all([content(`states/${id}`), loadSources('states')]);
   const map = await mapFigure(page.pins);
   const lead = para(page.lead, 'lead');          // first, so that the source numbers follow the reading order
   const ready = index.chapters.filter((c) => c.ready && page.chapters[c.n]);

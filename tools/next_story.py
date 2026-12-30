@@ -1,0 +1,340 @@
+#!/usr/bin/env python3
+"""Which story is told in full next, and what is needed to write it. The rules are in EXPAND_THE_STORY.md.
+
+    python3 tools/next_story.py                  how much is done, who works on what, and the next five pieces
+    python3 tools/next_story.py claim PIECE      takes a piece: makes its work file and says so at the top of the guide
+    python3 tools/next_story.py show PIECE       its story of today, its sources, and what the other pages say about it
+    python3 tools/next_story.py done PIECE       marks it as finished in both languages and takes its work file away
+    python3 tools/next_story.py read PIECE       the story as plain text with its links and sources, to read it outside the site
+
+A PIECE is an event (1/quit-india), a person (pc-joshi), the part of a group in one chapter (group-muslim-league/1; its
+beginning and its end belong to its first part) or the page of a chapter (chapter-1).
+
+What is finished stands in the files themselves: "full" with the day. What is being worked on stands in work/, one file for
+each piece. Its first line is the piece, the second the day, the branch and the word that says how far it is. Everything
+else here, and the part "Where it stands now" of the guide, is made from the two. tools/make_lists.py writes that part too.
+"""
+import json
+import re
+import subprocess
+import sys
+from datetime import date
+from functools import lru_cache
+
+import make_lists
+from make_lists import CONTENT, ROOT, read
+
+GUIDE = ROOT / "EXPAND_THE_STORY.md"
+WORK = ROOT / "work"
+SAMPLES = ["1/quit-india", "pc-joshi", "group-muslim-league/1", "group-muslim-league/2"]
+GROUPS = json.loads((ROOT / "tools" / "groups.json").read_text(encoding="utf-8"))["groups"]
+LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")
+STEPS = {"facts": "collecting the facts", "english": "writing the English", "kannada": "writing the Kannada"}
+
+# words of the whole story, from and to, and its parts, from and to
+CENTRE, STATE, CHAPTER = (1200, 1800, 6, 10), (900, 1500, 5, 8), (2500, 3500, 8, 12)
+LIVES = [(10, (1500, 2200, 6, 10)), (4, (900, 1400, 5, 8)), (0, (500, 900, 3, 6))]      # by the number of event pages of a person
+GROUP, GROUP_EVENT = (800, 1500, 3, 12), (40, 100)        # a group itself, without its events, and what it says about each of them
+
+
+def life_size(pages):
+    return next(size for least, size in LIVES if pages >= least)
+
+
+# ---- the pieces ----
+def ready():
+    return [c for c in read("index.json")["chapters"] if c["ready"]]
+
+
+def plain(text):
+    return LINK.sub(r"\3", text)
+
+
+def told(story):
+    return [b for part in story for b in part["p"]]
+
+
+@lru_cache(maxsize=None)
+def listed():
+    return json.loads(make_lists.build_list())
+
+
+def event_pages(pid):
+    return [key for key, e in listed()["events"].items() if pid in e["people"]]
+
+
+@lru_cache(maxsize=None)
+def acts_in(gid, n):
+    """The events of a chapter whose story or days name a group."""
+    ch, find = read(f"chapters/{n}.json"), re.compile(GROUPS[gid]["find"])
+    evs = [(eid, read(f"events/{n}/{eid}.json")) for eid in ch["events"] + ch["states"]]
+    return [eid for eid, ev in evs if any(find.search(plain(b["t"])) for b in told(ev["story"]) + ev["facts"]["steps"])]
+
+
+def of_chapter(n):
+    """The pieces of a chapter in the order of the guide: Centre, states, people, groups, and the page of the chapter."""
+    ch = read(f"chapters/{n}.json")
+    last = ready()[-1]["n"]
+    people = [pid for pid, p in listed()["people"].items() if p.get("first", last) == n]
+    return ([f"{n}/{eid}" for eid in ch["events"]] + [f"{n}/{eid}" for eid in ch["states"]]
+            + sorted(people, key=lambda pid: -len(event_pages(pid)))
+            + [f"group-{gid}/{n}" for gid in GROUPS if acts_in(gid, n)] + [f"chapter-{n}"])
+
+
+def data_of(piece):
+    """The file of a piece, and the part of it that is meant. None when it does not exist yet."""
+    group = re.fullmatch(r"group-([a-z-]+)/(\d+)", piece)
+    path = (f"groups/{group[1]}.json" if group else f"events/{piece}.json" if "/" in piece
+            else f"chapters/{piece[8:]}.json" if re.fullmatch(r"chapter-\d+", piece) else f"lives/{piece}.json")
+    data = read(path) if (CONTENT / path).exists() else None
+    return path, data["chapters"].get(group[2]) if group and data else data
+
+
+def full(piece):
+    """The day on which a piece was finished."""
+    return (data_of(piece)[1] or {}).get("full")
+
+
+def exists(piece):
+    group = re.fullmatch(r"group-([a-z-]+)/(\d+)", piece)
+    if group:
+        return group[1] in GROUPS and (CONTENT / f"chapters/{group[2]}.json").exists()
+    return piece in listed()["people"] or data_of(piece)[1] is not None
+
+
+def title(piece, chapter=True):
+    group = re.fullmatch(r"group-([a-z-]+)/(\d+)", piece)
+    of = lambda n: next(c for c in ready() if c["n"] == int(n))
+    if group:
+        return f"the part of *{GROUPS[group[1]]['name']}* for {of(group[2])['years']}"
+    if piece.startswith("chapter-"):
+        return f"the page of Chapter {piece[8:]}, *{of(piece[8:])['title']}*"
+    if "/" in piece:
+        ev = read(f"events/{piece}.json")
+        where = f"Chapter {ev['chapter']}" if not ev.get("state") else f"Chapter {ev['chapter']}, {read('states.json')['states'][ev['state']]['name']}"
+        return f"the event *{ev['title']}*" + (f" ({where})" if chapter else "")
+    return f"the life of *{read('people.json')['people'][piece]['name']}*"
+
+
+# ---- where it stands ----
+def steps():
+    """The lines of section 8 of the guide: (name, is it ticked, the rest of the line)."""
+    text = GUIDE.read_text(encoding="utf-8")
+    lines = text.split("## 8.")[1].split("\n## ")[0]
+    return [(m[2].strip("*: "), m[1] == "x", m[3].strip()) for m in re.finditer(r"^- \[([ x])\] (\*\*[^*]+\*\*|Chapter \d+)(.*)$", lines, re.M)]
+
+
+def claims():
+    """What is being worked on: (piece or words, day, branch, how far)."""
+    found = []
+    for path in sorted(WORK.glob("*.md")) if WORK.exists() else []:
+        head, line, *_ = path.read_text(encoding="utf-8").splitlines() + ["", ""]
+        day, branch, *how = line.split(" ") + ["", ""]
+        found.append((head.lstrip("# ").strip(), day, branch, " ".join(how).strip()))
+    return found
+
+
+def order():
+    """Everything that is not finished, in the order of section 8. A sentence stands for something that no program can do."""
+    todo, line = [], {name: done for name, done, _ in steps()}
+    if not line.get("Preparation", True):
+        todo.append("The preparation of the site and its checks (section 7)")
+    if not line.get("Three samples", True):
+        todo += [x for x in SAMPLES if not full(x)] + ["The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that."]
+    return todo + [x for c in ready() for x in of_chapter(c["n"]) if not full(x) and x not in todo]
+
+
+def day(iso):
+    return make_lists.day(iso) if re.fullmatch(r"\d{4}-\d\d-\d\d", iso) else iso
+
+
+upper = lambda text: text[0].upper() + text[1:]
+
+
+def finished():
+    every = [x for c in ready() for x in of_chapter(c["n"])]
+    return sorted(((full(x), x) for x in every if full(x)), key=lambda x: x[0], reverse=True)
+
+
+def progress():
+    """The part "Where it stands now" of the guide."""
+    now = [f"{title(piece) if exists(piece) else piece[0].lower() + piece[1:]}, on the branch `{branch}`, since {day(since)}{f' ({STEPS[how]})' if how in STEPS else ''}."
+           for piece, since, branch, how in claims()]
+    last, ticked = finished(), [f"the step “{name}”" + (rest if rest.startswith((",", ".", " ")) else f" {rest}") for name, done, rest in steps() if done]
+    if last:
+        new = [x for d, x in last if d == last[0][0]]
+        done = f"{', '.join(title(x) for x in new[:5])}{f' and {len(new) - 5} more' if len(new) > 5 else ''}, on {day(last[0][0])}."
+    else:
+        done = f"{ticked[-1]}." if ticked else "nothing yet. Every page still has its short story."
+    held = {piece for piece, *_ in claims()}
+    todo = [x for x in order() if x not in held and not (x.startswith("The preparation") and any(p.lower().startswith("the preparation") for p in held))]
+    coming = "\n".join(f"{i}. {upper(title(x)) + '.' if exists(x) else x}" for i, x in enumerate(todo[:5], 1))
+    counts = {c["n"]: (sum(1 for x in of_chapter(c["n"]) if full(x)), len(of_chapter(c["n"]))) for c in ready()}
+    begun = [f"Chapter {n}: {a} of {b} pieces." for n, (a, b) in counts.items() if a]
+    whole = f"{sum(a for a, _ in counts.values())} of {sum(b for _, b in counts.values())} pieces are told in full."
+    return (f"**Being worked on:** {' Also '.join(now) if now else 'nothing at the moment. The next session takes the first line under “Next”.'}\n\n"
+            f"**Finished last:** {done}\n\n**Next:**\n\n{coming}\n\n**How far:** {' '.join([whole, *begun])}")
+
+
+MARKS = re.compile(r"(<!-- progress[^>]*-->\n).*?(\n<!-- end of progress -->)", re.S)
+
+
+def guide():
+    """The whole guide with this part made anew."""
+    return MARKS.sub(lambda m: m[1] + progress() + m[2], GUIDE.read_text(encoding="utf-8"))
+
+
+def write_guide():
+    GUIDE.write_text(guide(), encoding="utf-8")
+
+
+# ---- what the commands print ----
+def overview():
+    print(re.sub(r"[*`]", "", progress()))
+    print("\nNext, by the names for the other commands:", ", ".join(x for x in order() if exists(x) and x not in {p for p, *_ in claims()})[:300].rsplit(", ", 1)[0])
+
+
+def claim(piece):
+    if not exists(piece):
+        sys.exit(f"There is no piece {piece}")
+    path = WORK / f"{piece.replace('/', '-')}.md"
+    if path.exists() or full(piece):
+        sys.exit(f"{piece} is {'finished' if full(piece) else 'taken already: ' + path.read_text(encoding='utf-8').splitlines()[1]}")
+    branch = subprocess.run(["git", "branch", "--show-current"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    WORK.mkdir(exist_ok=True)
+    path.write_text(f"# {piece}\n{date.today().isoformat()} {branch} facts\n\n", encoding="utf-8")
+    write_guide()
+    print(f"{path.relative_to(ROOT)} is made. Commit it together with the guide and push.")
+
+
+def done(piece):
+    path, data = data_of(piece)
+    if data is None:
+        sys.exit(f"{piece} has no text yet")
+    group = re.fullmatch(r"group-([a-z-]+)/(\d+)", piece)
+    for name in [path, *(f"{path[:-5]}.{lang}.json" for lang in make_lists.LANGUAGES)]:
+        whole = json.loads((CONTENT / name).read_text(encoding="utf-8"))
+        part = whole["chapters"][group[2]] if group else whole
+        part.setdefault("full", date.today().isoformat())
+        if part is whole and "id" in whole:                        # beside the id, where a reader of the file sees it
+            whole = {"id": whole["id"], "full": whole.pop("full"), **{k: v for k, v in whole.items() if k != "id"}}
+        (CONTENT / name).write_text(json.dumps(whole, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (WORK / f"{piece.replace('/', '-')}.md").unlink(missing_ok=True)
+    print(f"{piece} is marked. Now run tools/make_lists.py and the checks.")
+
+
+def show_sources(ids):
+    known = read("sources.json")["sources"]
+    print("\nSOURCES")
+    for sid in dict.fromkeys(ids):
+        s = known[sid]
+        print(f"{sid} [{s['k']}] {s['t']}, {s['by']}{', ' + s['d'] if s.get('d') else ''}: {s['u']}")
+
+
+def show_story(story, marks=True):
+    for i, part in enumerate(story, 1):
+        print(f"\n{i}. {part['h']} ({part.get('d', 'no date')})")
+        for b in part["p"]:
+            print(b["t"] + (f" [{' '.join(b['s'])}]" if marks else ""))
+
+
+def passages(word, keys, also=()):
+    """What the events say about somebody: each paragraph and each day that has the word."""
+    seen, ids = re.compile(word), []
+    for key in keys:
+        n, eid = key.split("-", 1)
+        ev = read(f"events/{n}/{eid}.json")
+        said = [b for b in told(ev["story"]) + ev["facts"]["steps"] if seen.search(b["t"])]
+        print(f"\n#{key} {ev['title']} ({ev['when']}){' FULL' if ev.get('full') else ''}" + ("" if said else ": not in the story, only in " + ("the answers" if key in also else "the list")))
+        for b in said:
+            print(f"- {b.get('d', '')} {b['t']} [{' '.join(b['s'])}]".replace("-  ", "- "))
+            ids += b["s"]
+    return ids
+
+
+def show(piece):
+    path, data = data_of(piece)
+    group = re.fullmatch(r"group-([a-z-]+)/(\d+)", piece)
+    if group:
+        gid, n = group[1], int(group[2])
+        whole = read(path) if (CONTENT / path).exists() else {}
+        if data:
+            show_story(data["story"])
+        print(f"{GROUPS[gid]['name']} in Chapter {n}. {'Its page tells ' + ', '.join(whole['chapters']) if whole else 'It has no page yet'}.")
+        show_sources(passages(GROUPS[gid]["find"], [f"{n}-{eid}" for eid in acts_in(gid, n)]))
+    elif piece.startswith("chapter-"):
+        show_story(data["story"])
+        n = int(piece[8:])
+        print("\nITS EVENTS")
+        for eid in data["events"] + data["states"]:
+            ev = read(f"events/{n}/{eid}.json")
+            print(f"#{n}-{eid} {'FULL' if ev.get('full') else 'short'} {ev['title']} ({ev['when']}): " + "; ".join(p["h"] for p in ev["story"]))
+        show_sources(b for x in told(data["story"]) for b in x["s"])
+    elif "/" in piece:
+        n, eid = piece.split("/")
+        print(f"{data['title']} ({data['when']}, {data['place']})\n{data['oneLine']}")
+        show_story(data["story"])
+        print("\nDAYS")
+        for s in data["facts"]["steps"]:
+            print(f"- {s['d']}: {s['t']} [{' '.join(s['s'])}]")
+        print("\nNUMBERS\n" + "\n".join(f"- {x['k']}: {x['v']}{'. ' + x['note'] if x.get('note') else ''} [{' '.join(x['s'])}]" for x in data["facts"]["numbers"]))
+        if data.get("news"):
+            print("\nREPORTS OF THE TIME\n" + "\n".join(f"- part {x['at']}, {x['s'][0]}: {x['h']}" for x in data["news"]))
+        print("\nDISPUTED\n" + "\n".join(f"- {x['q']} {x['t']} [{' '.join(x['s'])}]" for x in data["disputed"]))
+        links = [f"#{key}" for key, e in listed()["events"].items() if f"{{#{n}-{eid}|" in json.dumps(read(f"events/{key.replace('-', '/', 1)}.json"), ensure_ascii=False)]
+        print(f"\nPEOPLE {', '.join(listed()['events'][f'{n}-{eid}']['people'])}\nPAGES THAT LEAD HERE {', '.join(links) or 'none but the lists'}")
+        show_sources(make_lists.cited(data))
+    else:
+        p = read("people.json")["people"][piece]
+        pages = event_pages(piece)
+        size = life_size(len(pages))
+        print(f"{p['name']}, {p['role']} ({p['life']}). On {len(pages)} event pages: {size[0]} to {size[1]} words in {size[2]} to {size[3]} parts.\n{p['bio']['t']} [{' '.join(p['bio']['s'])}]")
+        if data:
+            show_story(data["story"])
+        ids = passages(rf"\{{{piece}\||\b{re.escape(p['name'].split()[-1])}\b", pages, pages)
+        for sid, x in [(sid, x) for sid in read("states.json")["states"] for items in read(f"states/{sid}.json")["chapters"].values() for x in items]:
+            if re.search(rf"\b{re.escape(p['name'].split()[-1])}\b", x["t"]):
+                print(f"- state-{sid}, {x['d']}: {x['t']} [{' '.join(x['s'])}]")
+        show_sources(p["bio"]["s"] + (make_lists.cited(data) if data else []) + ids)
+
+
+def as_text(piece):
+    """A piece as Markdown, for a reader who is not on the site: names bold at their first link, sources as numbered notes."""
+    path, data = data_of(piece)
+    known, order_ = read("sources.json")["sources"], {}
+    group = re.fullmatch(r"group-([a-z-]+)/(\d+)", piece)
+    whole = read(path)
+
+    def paragraph(b):
+        for sid in b["s"]:
+            order_.setdefault(sid, len(order_) + 1)
+        return f"{plain(b['t'])} <sup>{', '.join(str(x) for x in sorted(order_[sid] for sid in b['s']))}</sup>"
+
+    def parts(story, level="###"):
+        return [x for part in story for x in [f"{level} {part['h']}" + (f" ({part['d']})" if part.get("d") else "")] + [paragraph(b) for b in part["p"]]]
+
+    out = []
+    if group:
+        n = group[2]
+        years = next(c["years"] for c in ready() if c["n"] == int(n))
+        if n == next(iter(whole["chapters"])):
+            out += parts(whole["begin"])
+        out += [f"## {years}", *parts(data["story"])]
+        out += [f"- {listed()['events'][x['e']]['title']}: {paragraph(x)}" for x in data.get("events", [])]
+        if n == list(whole["chapters"])[-1]:
+            out += parts(whole["end"])
+    else:
+        out += parts(data["story"])
+        if data.get("remains"):
+            out += ["### What remains"] + [paragraph(b) for b in data["remains"]]
+    notes = [f"{i}. [{known[sid]['t']}]({known[sid]['u']}), {known[sid]['by']}{', ' + known[sid]['d'] if known[sid].get('d') else ''}" for sid, i in order_.items()]
+    print("\n\n".join(out) + "\n\n<details><summary>Sources</summary>\n\n" + "\n".join(notes) + "\n\n</details>")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        overview()
+    elif len(sys.argv) == 3 and sys.argv[1] in ("claim", "show", "done", "read"):
+        {"claim": claim, "show": show, "done": done, "read": as_text}[sys.argv[1]](sys.argv[2])
+    else:
+        sys.exit(__doc__)

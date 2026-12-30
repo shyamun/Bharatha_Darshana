@@ -1,7 +1,7 @@
 // Opens the real site in a real browser and checks it the way a reader would use it.
 //
 //   node tools/test_app.mjs                 every test
-//   node tools/test_app.mjs pages offline   only these parts (story, news, pages, names, events, states, lives, search, switch, layout, panels, offline)
+//   node tools/test_app.mjs pages offline   only these parts (story, news, pages, names, events, states, lives, groups, long, search, switch, layout, panels, offline)
 //
 // Needs Node 18 or newer and Playwright with Chromium.
 import { createServer } from 'node:http';
@@ -88,8 +88,10 @@ const stories = files.flatMap((c) => c.states.map((id) => `${c.n}-${id}`));
 const every = files.flatMap((c) => [...c.events, ...c.states].map((id) => `${c.n}-${id}`));
 const persons = Object.keys(peopleFile).map((id) => `person-${id}`);
 const states = Object.keys((await read('content/states.json')).states).map((id) => `state-${id}`);
+const names = async (folder) => (await readdir(join(ROOT, folder)).catch(() => [])).filter((f) => /^[^.]+\.json$/.test(f)).map((f) => f.slice(0, -5));       // without the translations
+const groups = await names('content/groups');
 const last = files.at(-1);
-const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...every, 'events', 'states', ...states, 'people', ...persons, 'about'];
+const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...every, 'events', 'states', ...states, 'people', ...persons, ...groups.map((id) => `group-${id}`), 'about'];
 const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'events', 'states', 'state-kerala', 'people', persons[5], 'about'];
 
 // What must be true of every page.
@@ -104,7 +106,7 @@ const lookOver = ([known, name]) => {
   for (const bad of ['undefined', 'NaN', '[object', 'null,']) if (text.includes(bad)) faults.push(`shows "${bad}"`);
   const code = main.innerText.match(/.{0,20}\{#?[a-z0-9-]+\|.{0,20}/);
   if (code) faults.push(`shows the code of a link: ${code[0]}`);
-  const raw = text.match(/\b(ev|events|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|fold|draft|jump|about|error|find|know)\.[a-z]+(\.[a-z]+)*\b/g);
+  const raw = text.match(/\b(ev|events|ch|side|by|flip|theme|view|size|tool|pager|people|home|how|states|state|kind|kinds|camp|stand|sources|map|fold|draft|jump|about|error|find|know|group|parts)\.[a-z]+(\.[a-z]+)*\b/g);
   if (raw && raw.some((w) => !/\.(com|in|org)$/.test(w))) faults.push(`shows a word key: ${raw[0]}`);
   for (const img of main.querySelectorAll('img')) { img.loading = 'eager'; if (!img.getAttribute('src')) faults.push('has a picture without a file'); }
   for (const a of document.querySelectorAll('a[href^="#"]:not([data-cite]):not(.skip)')) {
@@ -377,7 +379,7 @@ const PARTS = {
 
   // The whole life of a person: it stands before the two sides, every paragraph has a source, and it says where it comes from.
   async lives() {
-    const whole = (await readdir(join(ROOT, 'content/lives'))).map((f) => f.slice(0, -5));
+    const whole = await names('content/lives');
     check(whole.length > 100, `there are whole lives (${whole.length})`);
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind);
@@ -389,11 +391,53 @@ const PARTS = {
           parts: document.querySelectorAll('#story .part').length, bare: [...document.querySelectorAll('#story .part p:not(.date)')].filter((p) => !p.querySelector('.cite')).length,
           know: document.querySelectorAll('#know .cards li').length, read: document.querySelectorAll('.to-read a').length, from: document.querySelector('#story .about-papers a')?.href,
         }));
-        check(got.parts === life.story.length + 1 && !got.bare && got.know === life.know.length && got.read === life.read.length && /Indian_History$/.test(got.from), `${kind} ${id}: the whole life is shown (${JSON.stringify(got)})`);
+        check(got.parts === life.story.length + 1 && !got.bare && got.know === life.know.length && got.read === life.read.length && (life.from ? /Indian_History$/.test(got.from) : !got.from), `${kind} ${id}: the whole life is shown (${JSON.stringify(got)})`);
       }
       const short = persons.find((name) => !whole.includes(name.slice(7)));
       await page.to(short);
       check(await page.locator('#story, #know').count() === 0, `${kind}: ${short} has only the short life`);
+      await page.context().close();
+    }));
+  },
+
+  // The page of a group: how it began, a part for every chapter told so far, what became of it, and the events that the story
+  // leaves out. The tab People leads to it.
+  async groups() {
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go('people');
+      check(await page.locator('#groups a').count() === groups.length, `${kind}: the tab People leads to ${groups.length} groups`);
+      for (const id of groups) {
+        const group = await read(`content/groups/${id}.json`);
+        await page.to(`group-${id}`);
+        const got = await page.evaluate(() => ({
+          begin: document.querySelectorAll('#story .part').length, end: document.querySelectorAll('#end .part').length,
+          years: [...document.querySelectorAll('section[id^="years-"].band')].map((s) => [s.querySelectorAll('.part').length, s.querySelectorAll('.also li').length]),
+          bare: [...document.querySelectorAll('.part p:not(.date), .also li')].filter((p) => !p.querySelector('.cite')).length, who: document.querySelectorAll('#people a').length,
+        }));
+        const want = Object.values(group.chapters).map((c) => [c.story.length, (c.events || []).length]);
+        check(got.begin === group.begin.length && got.end === group.end.length && JSON.stringify(got.years) === JSON.stringify(want) && !got.bare && got.who > 0, `${kind} ${id}: the group is told whole (${JSON.stringify(got)})`);
+      }
+      await page.context().close();
+    }));
+  },
+
+  // A story of more than six parts begins with a list of them, and the list leads to each.
+  async long() {
+    const full = [...every.map((name) => [name, `content/events/${name.replace('-', '/')}.json`]), ...(await names('content/lives')).map((id) => [`person-${id}`, `content/lives/${id}.json`]), ...opened.map((n) => [`chapter-${n}`, `content/chapters/${n}.json`])];
+    await Promise.all(['laptop', 'phone'].map(async (kind) => {
+      const page = await reader(kind);
+      await page.go('home');
+      for (const [name, path] of full) {
+        const { story } = await read(path);
+        if (story.length <= 6) continue;
+        await page.to(name);
+        const list = page.locator('.parts button');
+        check(await list.count() === await page.locator('#story .part').count(), `${kind} ${name}: the list names every part`);
+        await list.last().click(); await settle(page);
+        const top = await page.locator('#story .part').last().evaluate((el) => el.getBoundingClientRect().top);
+        check(top > -2 && top < 400, `${kind} ${name}: the list leads to the last part (${top})`);
+      }
       await page.context().close();
     }));
   },

@@ -1,16 +1,18 @@
 // Sources. Each page numbers its own sources in the order they appear. A small number after a sentence
 // opens the drawer with the sources of that sentence; the full list is at the end of the page. On a phone
 // the list is folded, because it is longer than the story.
-import { $, esc, icon } from './util.js';
+import { $, esc, getJSON, icon } from './util.js';
 import { t } from './i18n.js';
 import { openPanel, closePanels } from './panels.js';
 
-let all = {};
+const all = {};
 let order = new Map();
 const unfolded = new Set();          // pages on which the reader opened the list, so that Back finds the same page again
 const here = () => location.hash.split('--')[0];
 
-export const setSources = (data) => { all = data.sources; };
+// All sources together are more than a megabyte. A page reads only its own: those of its chapter, of the states, or of people
+// and groups (content/sources/, made by tools/make_lists.py).
+export const loadSources = async (name) => { Object.assign(all, (await getJSON(`content/sources/${name}.json`)).sources); };
 export const newPage = () => { order = new Map(); };
 export const source = (id) => all[id] || {};
 

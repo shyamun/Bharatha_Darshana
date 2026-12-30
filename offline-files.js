@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '40a892faeb4b';
+self.VERSION = 'a0ed09b05e01';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -105,6 +105,7 @@ self.FILES = [
  "assets/js/views/chapter.js",
  "assets/js/views/event.js",
  "assets/js/views/events.js",
+ "assets/js/views/groups.js",
  "assets/js/views/home.js",
  "assets/js/views/people.js",
  "assets/js/views/states.js",
@@ -634,7 +635,21 @@ self.FILES = [
  "content/search/x.json",
  "content/search/y.json",
  "content/search/z.json",
- "content/sources.json",
+ "content/sources/1.json",
+ "content/sources/10.json",
+ "content/sources/11.json",
+ "content/sources/12.json",
+ "content/sources/13.json",
+ "content/sources/2.json",
+ "content/sources/3.json",
+ "content/sources/4.json",
+ "content/sources/5.json",
+ "content/sources/6.json",
+ "content/sources/7.json",
+ "content/sources/8.json",
+ "content/sources/9.json",
+ "content/sources/people.json",
+ "content/sources/states.json",
  "content/states/andaman-and-nicobar-islands.json",
  "content/states/andhra-pradesh.json",
  "content/states/arunachal-pradesh.json",

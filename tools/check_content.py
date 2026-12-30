@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 import make_lists
+import next_story
 import translate
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,6 +27,12 @@ STATE_TELLINGS = 3    # a story from a state may have three
 MIN_STORY, MAX_STORY = 230, 450   # words of a story, and it has three to six parts
 MIN_NEWS, MAX_NEWS = 10, 100      # words quoted from one newspaper report
 MIN_LIFE, MAX_LIFE = 200, 550     # words of a whole life, and it has three to six parts
+# A page that is told in full has "full" with the day on which it was finished. Its lengths stand in tools/next_story.py, the
+# rules in EXPAND_THE_STORY.md. "thin" says what was looked for and not found, and allows a shorter story with fewer sources.
+SPARE = 0.1                       # a tenth more or less is fine
+THIN = {"event": 500, "life": 300}
+MAX_PARAGRAPH = 130
+SOURCES = {"event": (5, 3), "life": (3, 1), "group": (3, 1)}       # pages behind a full story, and how many of them not Wikipedia
 LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")   # {person-id|their name} or {#address|words}
 CAMPS = re.compile(r"\b[Tt]he (Left|Right)\b|\b(both|two) camps\b|\bthis side\b|\b[Bb]oth sides (agree|say|claim)\b")
 NAMES = re.compile(r"\b[Tt]he (?=Left (Front|Democratic Front)\b|Right to Information\b)")     # a party and a law. In a life these may be named
@@ -115,7 +122,7 @@ def opens(address):
         chapter = next((c for c in index.get("chapters", []) if c["n"] == int(kind) and c.get("ready")), None)
         return bool(chapter) and (CONTENT / "events" / kind / f"{rest}.json").exists()
     return {"chapter": any(str(c["n"]) == rest and c.get("ready") for c in index.get("chapters", [])),
-            "state": rest in states, "person": rest in people}.get(kind, address in ("home", "events", "states", "people", "about"))
+            "state": rest in states, "person": rest in people, "group": (CONTENT / "groups" / f"{rest}.json").exists()}.get(kind, address in ("home", "events", "states", "people", "about"))
 
 
 def check_neutral(where, text):
@@ -135,18 +142,52 @@ def unlinked(where, text):
     return LINK.sub(r"\3", text or "")
 
 
-def check_told(where, block):
+def check_told(where, block, names=False):
     """A paragraph of a story: its text, its links and its sources. Returns the number of words."""
     plain = unlinked(where, block.get("t"))
     check_block(where, {**block, "t": plain})
-    check_neutral(where, plain)
+    check_neutral(where, NAMES.sub("", plain) if names else plain)
     return words(plain)
 
 
-def check_story(where, story, needs_people=True):
-    """What happened, told once for everybody. It stands before the two sides."""
-    parts = story or []
-    if not 3 <= len(parts) <= 6:
+def check_full(where, data, story, size, kind):
+    """What a story that is told in full must have: its day, its length, short paragraphs, enough sources."""
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(data["full"])):
+        err(where, "full is the day on which it was finished, like 2026-12-30")
+    thin = data.get("thin")
+    if thin is not None:
+        check_text(f"{where}.thin", thin)
+        if kind not in THIN:
+            err(where, "only an event or a person can be thin")
+    low, high, least, most = size
+    if thin:
+        low, least = THIN.get(kind, low), 3
+    blocks = [b for part in story for b in part.get("p", [])]
+    n = sum(words(LINK.sub(r"\3", b.get("t") or "")) for b in blocks)
+    if not low * (1 - SPARE) <= n <= high * (1 + SPARE):
+        err(where, f"{n} words, should be {low} to {high}" + ("" if thin or kind not in THIN else ". If nothing more can be found, say so in thin"))
+    if not least <= len(story) <= most:
+        err(where, f"needs {least} to {most} parts, has {len(story)}")
+    for i, part in enumerate(story):
+        for j, b in enumerate(part.get("p", [])):
+            if words(LINK.sub(r"\3", b.get("t") or "")) > MAX_PARAGRAPH:
+                err(f"{where}[{i}].p[{j}]", f"{words(LINK.sub(chr(92) + '3', b['t']))} words in one paragraph, should be 50 to 120")
+    if kind in SOURCES and not thin:
+        check_enough(where, [i for b in blocks for i in b.get("s", [])], *SOURCES[kind])
+    return n
+
+
+def check_enough(where, ids, pages, others):
+    there = set(ids) & set(sources)
+    own = {i for i in there if "wikipedia.org" not in sources[i].get("u", "")}
+    if len(there) < pages or len(own) < others:
+        err(where, f"rests on {len(there)} pages, {len(own)} of them not Wikipedia. Should be {pages} and {others}")
+
+
+def check_story(where, data, size, kind, needs_people=True):
+    """What happened, told once for everybody. It stands before the two sides. size counts when the story is told in full."""
+    parts = data.get("story") or []
+    if "full" not in data and not 3 <= len(parts) <= 6:
         err(where, f"needs three to six parts, has {len(parts)}")
     n = 0
     for i, part in enumerate(parts):
@@ -157,7 +198,9 @@ def check_story(where, story, needs_people=True):
         if not part.get("p"):
             err(f"{where}[{i}]", "has no text")
         n += sum(check_told(f"{where}[{i}].p[{j}]", b) for j, b in enumerate(part.get("p", [])))
-    if not MIN_STORY <= n <= MAX_STORY:
+    if "full" in data:
+        check_full(where, data, parts, size, kind)
+    elif not MIN_STORY <= n <= MAX_STORY:
         err(where, f"{n} words, should be {MIN_STORY} to {MAX_STORY}")
     if needs_people and not any(not h for part in parts for b in part.get("p", []) for h, _, _ in LINK.findall(b.get("t") or "")):
         err(where, "names nobody. Who is who would be empty")
@@ -171,7 +214,7 @@ def check_life(pid, life):
         err(w, "belongs to nobody in people.json")
         return
     parts = life.get("story") or []
-    if not 3 <= len(parts) <= 6:
+    if "full" not in life and not 3 <= len(parts) <= 6:
         err(w, f"needs three to six parts, has {len(parts)}")
     for i, part in enumerate(parts):
         check_text(f"{w}[{i}].h", part.get("h"))
@@ -188,7 +231,15 @@ def check_life(pid, life):
         check_block(where, {**b, "t": plain})
         check_neutral(where, NAMES.sub("", plain))
     n = sum(words(LINK.sub(r"\3", b.get("t") or "")) for _, b in told)
-    if not MIN_LIFE <= n <= MAX_LIFE:
+    if "full" in life:
+        # The pages that name somebody grow in number while other stories are written. So a life that was long enough stays right.
+        size, least = next_story.life_size(len(next_story.event_pages(pid))), next_story.LIVES[-1][1]
+        check_full(w, life, parts, (least[0], size[1], least[2], next_story.LIVES[0][1][3]), "life")
+        if n < size[0] * (1 - SPARE) and not life.get("thin"):
+            warn(w, f"{n} words. By now this person stands on so many event pages that it should be {size[0]} to {size[1]}")
+        if "from" in life:
+            err(w, "is told in full here, so it is no longer the life from Itihāsa. Take out from")
+    elif not MIN_LIFE <= n <= MAX_LIFE:
         err(w, f"{n} words, should be {MIN_LIFE} to {MAX_LIFE}")
     if not life.get("know"):
         err(w, "does not say how we know it")
@@ -202,6 +253,58 @@ def check_life(pid, life):
         check_text(f"{w}.read[{i}]", r.get("t"))
         if not str(r.get("u", "")).startswith("https://"):
             err(f"{w}.read[{i}]", "address must start with https://")
+
+
+def check_group(gid, group):
+    """A party or an organisation: how it began, what it did in each chapter told so far, where it stands."""
+    w = f"group {gid}"
+    if gid not in next_story.GROUPS:
+        err(w, "is not in tools/groups.json. Only the owner adds a group")
+        return
+    if group.get("id") != gid:
+        err(w, "id does not match the file name")
+    for k in ("name", "life", "role"):
+        check_text(f"{w}.{k}", group.get(k))
+    check_block(f"{w}.bio", group.get("bio", {}))
+    for s in SIDES:
+        check_block(f"{w}.{s}", group.get(s, {}))
+    check_pair(w, group.get("left", {}).get("t"), group.get("right", {}).get("t"), MAX_GAP)
+    told = [int(n) for n in group.get("chapters", {})]
+    if not told or told != sorted(told) or not all(any(c["n"] == n and c.get("ready") for c in index.get("chapters", [])) for n in told):
+        err(w, "needs at least one chapter, and its chapters in their order")
+        return
+    parts = {"begin": group.get("begin") or [], "end": group.get("end") or [], **{f"chapters.{n}": group["chapters"][str(n)].get("story") or [] for n in told}}
+    for name, story in parts.items():
+        for i, part in enumerate(story):
+            check_text(f"{w}.{name}[{i}].h", part.get("h"))
+            check_neutral(f"{w}.{name}[{i}].h", part.get("h"))
+            if "d" in part:
+                check_text(f"{w}.{name}[{i}].d", part["d"])
+            for j, b in enumerate(part.get("p", [])):
+                if check_told(f"{w}.{name}[{i}].p[{j}]", b, names=True) > MAX_PARAGRAPH:
+                    err(f"{w}.{name}[{i}].p[{j}]", f"has more than {MAX_PARAGRAPH} words")
+        if not story:
+            err(f"{w}.{name}", "has no text")
+    first = group["chapters"][str(told[0])]
+    check_full(w, {"full": first.get("full")}, parts["begin"] + parts["end"], next_story.GROUP, "group")
+    for n in told:
+        at, chapter = f"{w}.chapters.{n}", group["chapters"][str(n)]
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(chapter.get("full"))):
+            err(at, "full is the day on which this part was finished, like 2026-12-30")
+        more = chapter.get("events", [])
+        size = sum(words(LINK.sub(r"\3", b["t"])) for part in parts[f"chapters.{n}"] for b in part["p"])
+        for i, x in enumerate(more):
+            if not re.match(r"\d", x.get("e", "")) or not opens(x["e"]):
+                err(f"{at}.events[{i}]", f"unknown event '{x.get('e')}'")
+            size += check_told(f"{at}.events[{i}]", x, names=True)
+        there = {x["e"] for x in more} | {to for part in parts[f"chapters.{n}"] for b in part["p"] for h, to, _ in LINK.findall(b["t"]) if h}
+        left_out = [eid for eid in next_story.acts_in(gid, n) if f"{n}-{eid}" not in there]
+        if left_out:
+            warn(at, f"says nothing about {', '.join(left_out)}, where the group is named")
+        events, (low, high) = len([x for x in there if x.startswith(f"{n}-")]), next_story.GROUP_EVENT
+        if not low * (1 - SPARE) * events <= size <= high * (1 + SPARE) * max(events, 3):
+            err(at, f"{size} words for {events} events, should be {low} to {high} for each")
+        check_enough(at, [i for part in parts[f"chapters.{n}"] for b in part["p"] for i in b.get("s", [])], *SOURCES["group"])
 
 
 def check_numbers(where, numbers, low, high):
@@ -307,7 +410,7 @@ def check_event(path, chapter, local=False):
         err(w, "start must look like 1942-08-08")
 
     check_neutral(f"{w}.oneLine", ev.get("oneLine"))
-    told = check_story(f"{w}.story", ev.get("story"))
+    told = check_story(f"{w}.story", ev, next_story.STATE if local else next_story.CENTRE, "event")
     check_news(ev)
     for i, step in enumerate(ev["facts"]["steps"]):
         check_block(f"{w}.facts.steps[{i}]", step, ("d", "t"))
@@ -382,7 +485,7 @@ def check_chapter(meta):
     lead = sum(check_told(f"{w}.lead[{i}]", p) for i, p in enumerate(ch.get("lead", [])))
     if not 50 <= lead <= 130:
         err(f"{w}.lead", f"{lead} words, should be 50 to 130")
-    told = check_story(f"{w}.story", ch.get("story"), needs_people=False)
+    told = check_story(f"{w}.story", ch, next_story.CHAPTER, "chapter", needs_people=False)
     check_numbers(f"{w}.numbers", ch.get("numbers", []), 4, 6)
     for i, b in enumerate(ch.get("before", [])):
         check_block(f"{w}.before[{i}]", b, ("d", "t"))
@@ -462,15 +565,6 @@ def check_synopses(meta):
             err(at, f"{len(text)} letters, should be {MIN_SYNOPSIS} to {MAX_SYNOPSIS}")
 
 
-def cited(data):
-    """Every source id anywhere in a file."""
-    if isinstance(data, list):
-        return [i for x in data for i in cited(x)]
-    if isinstance(data, dict):
-        return [i for k, x in data.items() for i in (x if k == "s" and isinstance(x, list) else cited(x))]
-    return []
-
-
 for meta in index.get("chapters", []):
     check_text(f"index.chapter {meta.get('n')}", meta.get("title"))
     if meta.get("ready"):
@@ -479,7 +573,7 @@ for meta in index.get("chapters", []):
         continue
     drafts = english("events", str(meta.get("n")))      # not shown to readers yet
     for path in drafts:
-        check_sources(f"draft {path.stem}", cited(load(path)))
+        check_sources(f"draft {path.stem}", make_lists.cited(load(path)))
     if drafts:
         print(f"\nChapter {meta['n']}: {meta['title']}, {len(drafts)} events in draft, not checked and not shown yet")
 
@@ -538,6 +632,17 @@ for pid, p in people.items():
 lives = english("lives")
 for path in lives:
     check_life(path.stem, load(path) or {})
+groups = english("groups")
+for path in groups:
+    check_group(path.stem, load(path) or {})
+
+if {p.name: p.read_text(encoding="utf-8") for p in (CONTENT / "sources").glob("*.json")} != make_lists.build_sources():
+    err("content/sources", "is old. Run python3 tools/make_lists.py")
+try:
+    if next_story.GUIDE.read_text(encoding="utf-8") != next_story.guide():
+        err("EXPAND_THE_STORY.md", "“Where it stands now” is old. Run python3 tools/make_lists.py")
+except (KeyError, IndexError, StopIteration) as e:
+    err("EXPAND_THE_STORY.md", f"“Where it stands now” cannot be made: {e!r}")
 
 for lang in ("en", *make_lists.LANGUAGES):
     own, folder = ("list.json", "search") if lang == "en" else (f"list.{lang}.json", f"search/{lang}")
@@ -579,7 +684,7 @@ for sid, s in sources.items():
 for sid in sorted(set(sources) - used):
     warn(f"source {sid}", "listed but never used")
 
-print(f"\n{len(sources)} sources, {len(people)} people, {len(lives)} of them with a whole life, {len(states)} states and territories")
+print(f"\n{len(sources)} sources, {len(people)} people, {len(lives)} of them with a whole life, {len(groups)} groups, {len(states)} states and territories")
 print("Most quoted:", ", ".join(f"{people[p]['name']} {sum(c.values())}" for p, c in sorted(speaking.items(), key=lambda x: -sum(x[1].values()))[:12] if p in people))
 for x in warnings:
     print("warning:", x)

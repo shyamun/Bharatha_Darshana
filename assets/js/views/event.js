@@ -3,12 +3,12 @@
 // Right, or both tell it, and what each of them would rather not be asked.
 import { esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
-import { cite, sourceList } from '../cite.js';
+import { cite, loadSources, sourceList } from '../cite.js';
 import { mapFigure } from '../map.js';
 import { agreed, dayList, draftNote, duo, figures, flipTo, jump, pageTools, para, quote, rich, says, sides, storyText, tag, tongue, whoIsWho } from '../parts.js';
 
 export async function event(n, id) {
-  const [ch, ev, { people, events }, { papers }] = await Promise.all([content(`chapters/${n}`), content(`events/${n}/${id}`), content('list'), content('index')]);
+  const [ch, ev, { people, events }, { papers }] = await Promise.all([content(`chapters/${n}`), content(`events/${n}/${id}`), content('list'), content('index'), loadSources(n)]);
   const { states } = ev.state ? await content('states') : {};
   const group = ev.state ? ch.states : ch.events;      // the stories of the states have their own order
   const at = group.indexOf(id);
@@ -17,7 +17,7 @@ export async function event(n, id) {
   const map = await mapFigure(ev.pins);
 
   // The pieces are made in reading order, because that is how the sources get their numbers.
-  const story = storyText(ev.story, ev.news, papers);
+  const story = storyText(ev.story, { news: ev.news, papers });
   const numbers = figures(ev.facts.numbers);
   const days = dayList(ev.facts.steps);
   const disputed = ev.disputed.map((d) => `<li><b data-say>${esc(d.q)}</b><p data-say>${rich(d.t)}${cite(d.s)}</p></li>`).join('');
