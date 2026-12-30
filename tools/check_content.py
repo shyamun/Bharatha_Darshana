@@ -29,7 +29,7 @@ MIN_NEWS, MAX_NEWS = 10, 100      # words quoted from one newspaper report
 MIN_LIFE, MAX_LIFE = 200, 550     # words of a whole life, and it has three to six parts
 # A page that is told in full has "full" with the day on which it was finished. Its lengths stand in tools/next_story.py, the
 # rules in EXPAND_THE_STORY.md. "thin" says what was looked for and not found, and allows a shorter story with fewer sources.
-# "long" says why an event matters so much that its story may be longer.
+# "long" says why an event or a person matters so much that the story may be longer.
 SPARE = 0.1                       # a tenth more or less is fine
 THIN = {"event": 500, "life": 300}
 MAX_PARAGRAPH = 130
@@ -171,15 +171,15 @@ def check_full(where, data, story, size, kind):
     low, high, least, most = size
     if data.get("long") is not None:
         check_text(f"{where}.long", data["long"])
-        if kind != "event" or thin:
-            err(where, "only an event can be long, and not one that is thin")
+        if kind not in THIN or thin:
+            err(where, "only an event or a person can be long, and nothing that is thin")
         high, most = next_story.LONG
     if thin:
         low, least = THIN.get(kind, low), 3
     blocks = [b for part in story for b in part.get("p", [])]
     n = sum(words(LINK.sub(r"\3", b.get("t") or "")) for b in blocks)
     if not low * (1 - SPARE) <= n <= high * (1 + SPARE):
-        err(where, f"{n} words, should be {low} to {high}" + ("" if thin or kind not in THIN else ". If nothing more can be found, say so in thin" if n < low else ". If it matters so much, say why in long" if kind == "event" and high < next_story.LONG[0] else ""))
+        err(where, f"{n} words, should be {low} to {high}" + ("" if thin or kind not in THIN else ". If nothing more can be found, say so in thin" if n < low else ". If it matters so much, say why in long" if high < next_story.LONG[0] else ""))
     if not least <= len(story) <= most:
         err(where, f"needs {least} to {most} parts, has {len(story)}")
     for i, part in enumerate(story):

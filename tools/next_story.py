@@ -33,7 +33,7 @@ STEPS = {"facts": "collecting the facts", "english": "writing the English", "kan
 
 # words of the whole story, from and to, and its parts, from and to
 CENTRE, STATE, CHAPTER = (1200, 1800, 6, 10), (900, 1500, 5, 8), (2500, 3500, 8, 12)
-LONG = (3000, 14)                                         # an event may go up to here when its file says in "long" why it matters so much
+LONG = (3000, 14)                                         # an event or a person may go up to here when the file says in "long" why they matter so much
 LIVES = [(10, (1500, 2200, 6, 10)), (4, (900, 1400, 5, 8)), (0, (500, 900, 3, 6))]      # by the number of event pages of a person
 GROUP, GROUP_EVENT = (800, 1500, 3, 12), (40, 100)        # a group itself, without its events, and what it says about each of them
 
