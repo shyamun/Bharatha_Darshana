@@ -7,17 +7,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 ## Where it stands now
 
 <!-- progress: kept by tools/next_story.py -->
-**Being worked on:** nothing at the moment. The next session takes the first line under “Next”.
+**Being worked on:** the event *Quit India* (Chapter 1), on the branch `claude/expand-samples`, since 30 December 2026 (collecting the facts).
 
 **Finished last:** the step “Preparation” (section 7), pull request 13.
 
 **Next:**
 
-1. The event *Quit India* (Chapter 1).
-2. The life of *P. C. Joshi*.
-3. The part of *The Muslim League* for 1942–1947.
-4. The part of *The Muslim League* for 1947–1950.
-5. The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that.
+1. The life of *P. C. Joshi*.
+2. The part of *The Muslim League* for 1942–1947.
+3. The part of *The Muslim League* for 1947–1950.
+4. The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that.
+5. The event *The Cripps Mission* (Chapter 1).
 
 **How far:** 0 of 814 pieces are told in full.
 <!-- end of progress -->
