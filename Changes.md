@@ -1,5 +1,12 @@
 # Changes
 
+## 0.28: The site in a real browser (30 December 2026)
+
+- **Every page was opened in a real browser**, in English on a laptop and on a phone and in Kannada on a phone: 5,006 checks, none failed. The three stories told in full, the list of their parts, the page of the Muslim League, the tab Events and the Kannada letters were looked at as well.
+- Corrected: on a narrow phone, and with large text on every phone, the names of some people were wider than the screen, so that their pages slipped sideways (Mohan Kumaramangalam, C. Rajagopalachari and others). They fit now, and in Kannada a long name is no longer divided in the middle of a word. A long word in the table of a chapter page is divided when it does not fit.
+- `tools/test_app.mjs` had not run since version 0.20 and no longer knew the site: chapters with two digits, eleven newer papers, the pages of the groups, the label of the search bar. It compares every report of the time with its source now, so that a new paper needs no line there, and it walks through all pages in Kannada too.
+- Not checked: a real phone, and the Kannada by a second reader.
+
 ## 0.27: Three stories told in full, to be judged (30 December 2026)
 
 Samples for [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md): one event, one person, one group, each in English and in Kannada. No chapter begins before the owner has said whether the length and the tone are right.

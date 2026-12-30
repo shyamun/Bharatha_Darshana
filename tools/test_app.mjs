@@ -26,23 +26,6 @@ await new Promise((done) => server.listen(0, '127.0.0.1', done));
 const SITE = `http://127.0.0.1:${server.address().port}/`;
 const browser = await chromium.launch();
 
-// The papers that the stories quote: where the link to the printed page leads, and how the page is named. TIME gives no page numbers.
-const PAPERS = {
-  bc: { link: /^https:\/\/archive\.org\/details\//, about: /^(The Bombay Chronicle( Weekly)?|Sunday Chronicle) \d+ \w+ 19\d\d (front page|pages? \d+( and \d+)?|page [IVX]+( of the news section)?)$/ },
-  ew: { link: /^https:\/\/www\.epw\.in\/journal\//, about: /^The Economic Weekly (\d+ )?\w+ 19\d\d pages? \d+( and \d+)?$/ },
-  mr: { link: /^https:\/\/archive\.org\/details\//, about: /^The Modern Review \w+ 19\d\d pages? \d+( and \d+)?$/ },
-  tm: { link: /^https:\/\/time\.com\/archive\//, about: /^TIME \d+ \w+ 19\d\d$/ },
-  dawn: { link: /^https:\/\/(www\.)?dawn\.com\/news\//, about: /^Dawn \d+ \w+ 19\d\d$/ },
-  nh: { link: /^https:\/\/archive\.indianliberals\.in\//, about: /^National Herald \d+ \w+ 19\d\d$/ },
-  hindu: { link: /^https:\/\/archive\.indianliberals\.in\//, about: /^The Hindu \d+ \w+ 19\d\d$/ },
-  toi: { link: /^https:\/\/\S+$/, about: /^The Times of India \d+ \w+ 19\d\d$/ },
-  ff: { link: /^https:\/\/archive\.indianliberals\.in\/freedom-first\//, about: /^Freedom First (\d+ )?\w+ 19\d\d page \d+$/ },
-  chp: { link: /^https:\/\/paperspast\.natlib\.govt\.nz\/newspapers\//, about: /^The Press \d+ \w+ 19\d\d page \d+$/ },
-  csm: { link: /^https:\/\/www\.csmonitor\.com\//, about: /^The Christian Science Monitor \d+ \w+ 19\d\d$/ },
-  spec: { link: /^https:\/\/archive\.spectator\.co\.uk\//, about: /^The Spectator \d+ \w+ 19\d\d page \d+$/ },
-  feer: { link: /^https:\/\/frontierweekly\.com\/archive\//, about: /^Far Eastern Economic Review \d+ \w+ 19\d\d$/ },
-};
-const paperOf = (report) => report.s[0].split('-')[1];
 
 let passed = 0;
 const failed = [];
@@ -91,6 +74,8 @@ const states = Object.keys((await read('content/states.json')).states).map((id) 
 const names = async (folder) => (await readdir(join(ROOT, folder)).catch(() => [])).filter((f) => /^[^.]+\.json$/.test(f)).map((f) => f.slice(0, -5));       // without the translations
 const groups = await names('content/groups');
 const last = files.at(-1);
+const { sources } = await read('content/sources.json');
+const paperOf = (report) => report.s[0].split('-')[1];
 const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...every, 'events', 'states', ...states, 'people', ...persons, ...groups.map((id) => `group-${id}`), 'about'];
 const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'events', 'states', 'state-kerala', 'people', persons[5], 'about'];
 
@@ -118,7 +103,7 @@ const lookOver = ([known, name]) => {
   const listed = new Set([...main.querySelectorAll('#sources .src-n')].map((n) => n.textContent));
   for (const c of main.querySelectorAll('.cite')) for (const n of c.textContent.split(', ')) if (!listed.has(n)) faults.push(`source ${n} is not in the list`);
   for (const el of document.querySelectorAll('button, a[href], input')) {
-    const name = el.getAttribute('aria-label') || el.textContent.trim() || el.closest('label')?.textContent.trim();
+    const name = el.getAttribute('aria-label') || el.textContent.trim() || el.labels?.[0]?.textContent.trim();
     if (!name) faults.push(`has a control without a name: ${el.outerHTML.slice(0, 80)}`);
   }
   const ids = [...document.querySelectorAll('[id]')].map((e) => e.id);
@@ -133,7 +118,7 @@ const lookOver = ([known, name]) => {
     if (sides && el && !(el.compareDocumentPosition(sides) & Node.DOCUMENT_POSITION_FOLLOWING)) faults.push(`shows the two sides before #${id}`);
   }
   const switches = document.querySelectorAll('input[data-pref="side"]').length;
-  if (/^(\d+|chapter)-/.test(name) ? switches !== 3 : !/^person-/.test(name) && (sides || switches)) faults.push(`has ${switches} choices of a side`);
+  if (/^(\d+|chapter|group)-/.test(name) ? switches !== 3 : !/^person-/.test(name) && (sides || switches)) faults.push(`has ${switches} choices of a side`);
   return faults;
 };
 
@@ -146,7 +131,7 @@ const PARTS = {
       const home = await page.evaluate(() => {
         const main = document.querySelector('#main').cloneNode(true);
         main.querySelector('.how').remove();             // the only place at the start that explains the two sides
-        return { said: main.textContent.match(/\b(Left|Right)\b/)?.[0], told: [...document.querySelectorAll('.told > li')].map((li) => [li.querySelectorAll('.text p').length, li.querySelectorAll('.figs > div').length]) };
+        return { said: main.textContent.match(/\b(Left|Right)\b(?! parties\b)/)?.[0], told: [...document.querySelectorAll('.told > li')].map((li) => [li.querySelectorAll('.text p').length, li.querySelectorAll('.figs > div').length]) };
       });
       check(!home.said, `${kind}: the start page says "${home.said}" before the story`);
       check(home.told.length === opened.length && home.told.every(([p, n]) => p > 0 && n === 3), `${kind}: the start page tells every chapter, with three numbers (${JSON.stringify(home.told)})`);
@@ -187,7 +172,7 @@ const PARTS = {
   // What a paper printed at the time: every report stands in its part of the story, word for word, with its printed page.
   // Every paper that a story quotes is explained once below its first report.
   async news() {
-    const told = Object.fromEntries(await Promise.all(every.map(async (name) => [name, (await read(`content/events/${name[0]}/${name.slice(2)}.json`)).news || []])));
+    const told = Object.fromEntries(await Promise.all(every.map(async (name) => [name, (await read(`content/events/${name.replace('-', '/')}.json`)).news || []])));
     check(Object.values(told).flat().length > 60, 'there are reports of the time');
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind);
@@ -208,8 +193,9 @@ const PARTS = {
         });
         const right = seen.reports.length === news.length && news.every((n, i) => {
           const r = seen.reports[i];
+          const issue = sources[n.s[0]];          // the paper, the day and, if its archive gives one, the page
           return r.at === n.at && r.h === n.h && r.words.join('|') === n.t.join('|') && r.note === !!n.note && r.ours === n.t.join('').split('[').length - 1
-            && r.fits && PAPERS[paperOf(n)].link.test(r.link) && PAPERS[paperOf(n)].about.test(r.about);
+            && r.fits && r.link === new URL(issue.u).href && r.about === [issue.t, ...issue.d.split(', ')].join(' ');
         });
         check(right && seen.told === new Set(news.map(paperOf)).size, `${kind} ${name}: the reports of the time are shown as printed (${JSON.stringify(seen).slice(0, 400)})`);
       }
@@ -248,6 +234,11 @@ const PARTS = {
       walk('tablet', MAIN), walk('sideways', MAIN),
       walk('phone', MAIN, { size: '1.4', side: 'left' }), walk('laptop', MAIN, { size: '1.4', side: 'right', theme: 'dark' }),
     ]);
+    // In Kannada too, whose words are long.
+    await Promise.all([
+      walk('phone', ALL.slice(0, half), { lang: 'kn' }), walk('phone', ALL.slice(half), { lang: 'kn' }),
+      walk('laptop', MAIN, { lang: 'kn' }), walk('phone', MAIN, { lang: 'kn', size: '1.4' }),
+    ]);
     // Pictures really load.
     const page = await reader('laptop');
     await page.go('people');
@@ -282,6 +273,7 @@ const PARTS = {
         });
         check(seen.questions >= 3 && seen.named >= seen.questions * 2 && !seen.empty, `${kind} ${name}: every answer names its speaker (${JSON.stringify(seen)})`);
       }
+      await page.to(events[0]);                     // the last page may have only speakers without a page of their own
       const link = page.locator('.says a').first();
       const to = (await link.getAttribute('href')).slice(1);
       await link.click(); await ready(page, to);
@@ -448,8 +440,8 @@ const PARTS = {
     const TABS = { home: 'grocers', events: 'Vayalar', states: 'Diviseema', people: 'Aayirathil Oruvan', about: 'Wikipedia' };       // words that stand in no title
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind, { saved: { side: 'right' } });
-      const ask = async (words) => { await page.locator('#find').fill(words); await page.waitForFunction((w) => { const mark = document.querySelector('.hit mark'); return mark && w.toLowerCase().startsWith(mark.textContent.toLowerCase().slice(0, 4)); }, words); };
-      await page.go('');
+      const ask = async (words) => { await page.locator('#find').fill(words); await page.waitForFunction((w) => [...document.querySelectorAll('.hit mark')].some((mark) => w.toLowerCase().startsWith(mark.textContent.toLowerCase().slice(0, 4))), words); };
+      await page.go('home');
       for (const [tab, words] of Object.entries(TABS)) {
         await page.to(tab);
         check(await page.locator('#find').isVisible() && await page.evaluate(() => document.querySelector('#find').getBoundingClientRect().bottom < innerHeight / 2), `${kind} ${tab}: the search bar stands at the top`);
@@ -797,7 +789,7 @@ const PARTS = {
     await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 15000 });
     const missing = await page.evaluate(async () => {
       const code = await (await fetch('offline-files.js')).text();
-      const files = JSON.parse(code.slice(code.indexOf('['), code.lastIndexOf(']') + 1));
+      const files = JSON.parse(code.slice(code.indexOf('['), code.indexOf(']') + 1));       // the list for everybody. The other languages have their own below it
       const gone = [];
       for (const f of files) if (!(await caches.match(new URL(f, location.href)))) gone.push(f);
       return gone;

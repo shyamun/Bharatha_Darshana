@@ -387,7 +387,9 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 .people-group > p { color: var(--ink2); }
 .head.person > .in:first-child { grid-template-columns: 112px minmax(0, 1fr); gap: 1.1rem 1rem; align-items: end; }
 .head.person .life { grid-column: 1 / -1; }
-.head.person h1 { font-size: 1.85rem; }
+/* the name stands beside the picture, and its longest word (--letters) has to fit there, also with large text */
+.head.person .names { container-type: inline-size; }
+.head.person h1 { font-size: 1.85rem; font-size: min(1.85rem, 100cqi / (var(--letters) * .64)); }
 .portrait .letters { font-size: 2.4rem; height: auto; }
 .credit { font-size: .875rem; color: var(--ink2); line-height: 1.4; }
 .to-read { margin-top: .6rem; } .rail > .cards + h3 { margin-top: 2rem; }
@@ -678,7 +680,7 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 [data-layout="phone"] .stands thead { display: none; }
 [data-layout="phone"] .stands tr { display: grid; padding: .7rem 0; border-top: 1px solid var(--line); }
 [data-layout="phone"] .stands .group { padding: 0; border-top: 2px solid var(--ink); margin-top: .8rem; } [data-layout="phone"] .stands .group th { padding: .6rem 0 .2rem; } [data-layout="phone"] .stands .group + tr { border-top: 0; }
-[data-layout="phone"] .stands td { display: grid; grid-template-columns: min(7.2rem, 36%) 20px 1fr; gap: 0 .4rem; padding: .22rem 0; }
+[data-layout="phone"] .stands td { display: grid; grid-template-columns: min(7.2rem, 36%) 20px minmax(0, 1fr); gap: 0 .4rem; padding: .22rem 0; overflow-wrap: break-word; }
 [data-layout="phone"] .stands td::before { content: attr(data-l); color: var(--ink2); }
 [data-layout="phone"] .stands td .mark { margin-top: 4px; }
 /* the stories of a state open below its name, so that the list of the states stays short */
@@ -738,6 +740,7 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 :root[lang="kn"] :is(h1, h2, h3, h4, .headline) { line-height: 1.35; overflow-wrap: break-word; letter-spacing: 0; }
 :root[lang="kn"] h1 { font-size: 1.95rem; } :root[lang="kn"] h2 { font-size: 1.5rem; } :root[lang="kn"] h3 { font-size: 1.22rem; }
 :root[lang="kn"] .hero h1 { font-size: 2.3rem; line-height: 1.25; }
+:root[lang="kn"] .head.person h1 { font-size: min(1.95rem, 100cqi / (var(--letters) * .64)); } :root[lang="kn"] .head .years { overflow-wrap: break-word; }
 :root[lang="kn"][data-layout="laptop"] h1 { font-size: 2.8rem; } :root[lang="kn"][data-layout="laptop"] h2 { font-size: 1.9rem; }
 :root[lang="kn"][data-layout="laptop"] .hero h1 { font-size: 3.3rem; } :root[lang="kn"][data-layout="laptop"] .head.person h1 { font-size: 2.7rem; }
 :root[lang="kn"] .brand { line-height: 1.3; } :root[lang="kn"][data-layout="phone"] .brand { font-size: 16px; } :root[lang="kn"][data-layout="phone"] .brand span { line-height: 1.15; }
