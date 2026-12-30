@@ -477,7 +477,7 @@
 "indira-gandhi": {"name": "Indira Gandhi", "role": "Congress president in 1959, minister in 1964, later Prime Minister", "camp": "centre", "img": {"src": "assets/img/people/indira-gandhi.webp"}, "first": 3, "life": 1},
 "k-kamaraj": {"name": "K. Kamaraj", "role": "Chief minister of Madras, then president of the Congress", "camp": "centre", "first": 3, "places": ["tamil-nadu"], "life": 1},
 "lal-bahadur-shastri": {"name": "Lal Bahadur Shastri", "role": "Home minister, then Prime Minister after Nehru", "camp": "centre", "img": {"src": "assets/img/people/lal-bahadur-shastri.webp"}, "first": 3, "places": ["uttar-pradesh"], "life": 1},
-"morarji-desai": {"name": "Morarji Desai", "role": "Chief minister of Bombay, finance minister, later Prime Minister", "camp": "centre", "img": {"src": "assets/img/people/morarji-desai.webp"}, "first": 3, "places": ["gujarat"]},
+"morarji-desai": {"name": "Morarji Desai", "role": "Chief minister of Bombay, finance minister, later Prime Minister", "camp": "centre", "img": {"src": "assets/img/people/morarji-desai.webp"}, "first": 3, "places": ["gujarat"], "life": 1},
 "vinoba-bhave": {"name": "Vinoba Bhave", "role": "Gandhi’s disciple, who walked for gifts of land", "camp": "centre", "first": 3, "places": ["maharashtra"], "life": 1},
 "bakshi-ghulam-mohammad": {"name": "Bakshi Ghulam Mohammad", "role": "Prime Minister of Kashmir, 1953–63", "camp": "outside", "first": 3, "places": ["jammu-and-kashmir"]},
 "dalai-lama": {"name": "The 14th Dalai Lama", "role": "Spiritual leader of Tibet, in India since 1959", "camp": "outside", "img": {"src": "assets/img/people/dalai-lama.webp"}, "first": 3, "places": ["himachal-pradesh"]},
