@@ -1,5 +1,5 @@
 # 1/bengal-famine
-2026-12-30 claude/blissful-mayer-udr1ch facts
+2026-12-30 claude/blissful-mayer-udr1ch english
 
 New sources: p-fic1945 = Famine Inquiry Commission, Report on Bengal (archive.org/details/in.ernet.dli.2015.206311; the copy dli.ernet.26318 reads better); p-transfer3, p-transfer4 = The Transfer of Power, volumes III and IV; p-narayan-famine = T. G. Narayan of The Hindu, Famine Over Bengal, 1944; p-wavell-journal; k-das-famine = Tarakchandra Das, survey of Calcutta University, 1943/1949; k-siegel-famine = Hungry Nation, chapter 1; k-ograda-famine = Ó Gráda 2010; w-famedia; n-bc-1943-08-24, n-bc-1943-10-29.
 
