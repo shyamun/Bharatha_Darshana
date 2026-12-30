@@ -35,9 +35,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** The life of *Jawaharlal Nehru*, on the branch `claude/expand-people`, since 30 December 2026 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The life of *P. C. Joshi*, on 30 December 2026.
+**Finished last:** The life of *Jawaharlal Nehru*, the life of *P. C. Joshi*, on 30 December 2026.
 
 **Next:**
 
@@ -47,7 +47,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The life of *Charan Singh*.
 5. The life of *Rajiv Gandhi*.
 
-**How far:** 1 of 160. Those who shaped the country beside them: 1 of 25.
+**How far:** 2 of 160. Prime ministers: 1 of 15. Those who shaped the country beside them: 1 of 25.
 
 ### Parties and groups
 
@@ -154,6 +154,7 @@ A new source goes into `content/sources.json` once, with its mark (`fact`, `news
 
    ```sh
    python3 tools/next_story.py done <piece>
+   python3 tools/life_names.py        # after a person: names and counts in the documents
    python3 tools/make_lists.py
    python3 tools/check_content.py | grep -E "<id>|errors,"
    node tools/test_search.mjs && node tools/test_update.mjs
