@@ -7,9 +7,11 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 ## Where it stands now
 
 <!-- progress: kept by tools/next_story.py -->
-**Being worked on:** nothing at the moment. The next session takes the first line under “Next”.
+### Events
 
-**Finished last:** the event *Quit India* (Chapter 1), the life of *P. C. Joshi*, the part of *The Muslim League* for 1942–1947, the part of *The Muslim League* for 1947–1950, on 30 December 2026.
+**Being worked on:** Nothing at the moment.
+
+**Finished last:** The event *Quit India* (Chapter 1), on 30 December 2026.
 
 **Next:**
 
@@ -19,17 +21,43 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
 5. The event *The elections of 1945–46* (Chapter 1).
 
-**How far:** 4 of 814 pieces are told in full. Chapter 1: 3 of 80 pieces. Chapter 2: 1 of 56 pieces.
+**How far:** 1 of 355. Chapter 1: 1 of 19.
+
+### People
+
+**Being worked on:** Nothing at the moment.
+
+**Finished last:** The life of *P. C. Joshi*, on 30 December 2026.
+
+**Next:**
+
+1. The life of *Jawaharlal Nehru*.
+2. The life of *M. S. Golwalkar*.
+3. The life of *E. M. S. Namboodiripad*.
+4. The life of *Jyoti Basu*.
+5. The life of *Vallabhbhai Patel*.
+
+**How far:** 1 of 308. Chapter 1: 1 of 51.
+
+### Groups and chapter pages
+
+**Being worked on:** Nothing at the moment.
+
+**Finished last:** The part of *The Muslim League* for 1942–1947, the part of *The Muslim League* for 1947–1950, on 30 December 2026.
+
+**Next:** They wait until the events of a chapter are told in full.
+
+**How far:** 2 of 151. Chapter 1: 1 of 10. Chapter 2: 1 of 10.
 <!-- end of progress -->
 
-This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8.
+This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Events and people have their own lines, so that two branches do not change the same ones.
 
 ## 1. Every session starts like this
 
 1. Read this file. Read [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md) and, before the first Kannada line, [docs/KANNADA.md](docs/KANNADA.md). Leave the rest of the repository closed until you need it.
-2. Look at section 8. The first line without a tick is the job.
-3. Run `python3 tools/next_story.py`. It says how far everything is, what is being worked on, and the next piece.
-4. Find the branch: `git fetch origin && git branch -r --no-merged origin/main --sort=-committerdate | head -3`. If the newest one holds work on this guide, continue on it, whatever its name is. A session that was given a branch of its own brings that work onto it first: `git merge --ff-only origin/<branch>`. If there is none, start from the newest `main`, for example `claude/expand-chapter-1`.
+2. Know your part: the **events** or the **people** (section 8). The owner says which one is yours. If not, take the one whose branch has been quiet for longer.
+3. Find the branch of your part: `git fetch origin && git branch -r --no-merged origin/main --sort=-committerdate | head -4`, and the table in section 8. Continue on it, whatever its name is. A session that was given a branch of its own brings that work onto it first: `git merge --ff-only origin/<branch>`. If there is none, start from the newest `main` and write the name of your branch into the table.
+4. Run `python3 tools/next_story.py`. It says for each part how far it is, what is being worked on, and the next piece.
 5. Finish one piece completely (section 5) before you begin another. A piece is one event, one person, one chapter page, or the part of one group in one chapter.
 
 ## 2. What a full story is
@@ -71,6 +99,8 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full"` with the day in its file, like `"full": "2026-12-30"`. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
 
+**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. So the weight of an event decides where it lies in its range. One that turned the way of the whole country, or of a state for good, may have up to 3,000 words in 14 parts. Its file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+
 **Is there too little to know?** Then the story stays shorter, down to 500 words for an event and 300 for a person, and the file gets `"thin": "what was looked for and not found"`. A short true story is finished work. A stretched one is not.
 
 **Events.** Reports of the time (`news`) stand at a part of the story, by its number (`at`). When the parts change, give each report its new number. For an event that still goes on, say up to which day the page tells it.
@@ -85,6 +115,7 @@ The full story **replaces** the short one in the same place. There is no short a
 
 1. Begin with the sources that the page already has, then search for more. For an event, open at least five that say something, and at least three that are not Wikipedia, among them a newspaper of the time, a first-hand document or a study. For a person or a group at least three, one of them not Wikipedia. Some pages will not open or give nothing useful, so expect to try more.
 2. Ask the fetch tool for “every concrete fact as numbered lines in order of time, with names, dates, hours, numbers, and quotes word for word”. Its answer is a summary made by a program and can be wrong. For each quote, each number of dead, each charge against somebody, ask again for the exact sentence. A long page may need a second call for its end.
+   Better than any summary is **the text itself**. Many pages can be loaded with `curl` and searched with `grep`: Wikipedia, the full text of old books and papers on archive.org (`https://archive.org/stream/<id>/<file>_djvu.txt`), history.state.gov, the archive of TIME, mkgandhi.org, marxists.org. Machine-read text has mistakes, so check names and numbers in the picture of the page or in a second source.
 3. Write the facts into the work file (section 5), numbered, each with its source. About 50 facts carry 1,200 words. With 20 facts, write 500.
 4. **Sources differ?** Print both numbers and say whose they are, as rule 1 of the policy says. If one is clearly better (a court, a count, a study with documents), say why. If only one side claims it, it does not belong in the story. The page has **Still disputed** for open questions.
 5. A source of one camp never stands alone under a disputed fact.
@@ -146,39 +177,36 @@ A page grows with the chapters: when chapter 3 is done, each group gets its part
 - `tools/next_story.py`: the pieces in their order, `claim`, `show` (the old story, its sources, and what the other pages say about it), `done`, and `read` (a finished piece as plain text, for the pull request). The lengths of section 3 stand at its top.
 - `tools/check_content.py`: the lengths, the paragraphs and the number of sources for everything with `full`. It names the events of a group that its page leaves out. It also fails when “Where it stands now” is older than the files.
 - `tools/translate.py again`: keeps the Kannada of every English line that has not changed.
+- `tools/bring_main.py`: brings the newest `main` into a branch while two sessions write (section 8).
 - On the page: a story of more than six parts begins with a list of them.
 - The groups: `tools/groups.json` is the list, `content/groups/<id>.json` a page, `#group-<id>` its address, `{#group-congress|the Congress}` a link to it. The tab People shows the groups that have a page. How a file is made is in [CONTRIBUTING.md](CONTRIBUTING.md).
 - `content/sources/`: every page loads only the sources of its chapter, 40 to 170 KB instead of 1.35 MB.
 
-## 8. The order, and where it stands
+## 8. The order, and who does what
 
-Tick a line when the whole step is merged.
+The preparation (pull request 13) and three samples (pull request 14: Quit India, P. C. Joshi, the Muslim League in Chapters 1 and 2) are done, and the owner has judged them (section 10). Since 31 December 2026 the work has parts, and two sessions can write at the same time:
 
-- [x] **Preparation** (section 7), pull request 13
-- [x] **Three samples**, pull request 14: the event `1/quit-india`, the person `pc-joshi` and the group Muslim League in chapters 1 and 2. The owner has judged them (section 10)
-- [ ] Chapter 1 (1942–1947)
-- [ ] Chapter 2 (1947–1950)
-- [ ] Chapter 3 (1950–1964)
-- [ ] Chapter 4 (1964–1975)
-- [ ] Chapter 5 (1975–1977)
-- [ ] Chapter 6 (1977–1984)
-- [ ] Chapter 7 (1984–1989)
-- [ ] Chapter 8 (1989–1998)
-- [ ] Chapter 9 (1998–2004)
-- [ ] Chapter 10 (2004–2014)
-- [ ] Chapter 11 (2014–2019)
-- [ ] Chapter 12 (2019–2024)
-- [ ] Chapter 13 (2024–2026)
+| Part | Pieces | Order | Branch |
+|---|---|---|---|
+| **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/blissful-mayer-udr1ch` |
+| **People** | 308 | chapter by chapter the people whom the site first meets there (`first` in `content/list.json`), those with the most event pages first. People without a `first` come with Chapter 13 | its session writes the name here |
+| **Groups and chapter pages** | 151 | the part of each group in a chapter, then the page of that chapter, once all its events are told in full | the owner has not said yet who writes them |
 
-Inside a chapter: the events at the Centre in their order, then the stories from the states, then the people whom the site first meets in this chapter (`first` in `content/list.json`; those with the most event pages first), then the part of each group, and last the page of the chapter. People without a `first` come with Chapter 13.
+How far each chapter is stands in “Where it stands now”. No other list is kept.
 
-One session at a time is best. If two work at once, they share the branch and the claims keep them apart. When files made by `tools/make_lists.py` collide, take either version and run it again. In `content/sources.json` keep both additions.
+**So that the two do not get in each other’s way:**
+
+- The events session writes in `content/events/`, the people session in `content/lives/`. Whoever finds a wrong fact on a page of the other part corrects that one fact and names it in [Changes.md](Changes.md), as rule 9 of section 4 says.
+- Each part has its own branch and its own pull requests, begun from `main` and never from the branch of the other.
+- An event links people and a life links events as always, whether the other page is told in full already or not.
+- When something of the other part has gone live, bring it in with `python3 tools/bring_main.py`. It makes the made files again, keeps the new sources of both, and names what is left to settle by hand. For a page the version of the session whose part it is counts. In [Changes.md](Changes.md) both entries stay, and the later one takes the next number.
+- If two sessions ever work on the same part, they share its branch, and the claims keep them apart.
 
 ## 9. Branch, pull request, merge
 
-- One branch and one pull request for each step of section 8. Open the pull request with the first finished piece and keep a list of the finished ones in it.
+- Each part of section 8 has one branch and, for each chapter, one pull request. Open it with the first finished piece and keep a list of the finished ones in it. When it is merged, begin the next one from the new `main`.
 - `main` is the live site. **Merge only when the owner says so for that pull request.** He may want it after some pieces already; every finished piece can go live. No open claim and no error may be left then. Every merge makes returning readers load the whole site again, so do not ask for one after each piece.
-- For each pull request one entry at the top of [Changes.md](Changes.md): a new version, which pieces are told in full, which facts were corrected on other pages, what was not found. Bring section 8 and [PENDING_WORK.md](PENDING_WORK.md) up to date in the same pull request.
+- For each pull request one entry at the top of [Changes.md](Changes.md): a new version, which pieces are told in full, which facts were corrected on other pages, what was not found. Bring [PENDING_WORK.md](PENDING_WORK.md) up to date in the same pull request.
 - Before a merge, run `node tools/test_app.mjs` too, where a browser is installed. It opens every page in both languages. Its parts can run side by side (`node tools/test_app.mjs pages`, `node tools/test_app.mjs story news` and so on), then it takes about a minute and a half.
 - After a merge, look at two or three of the new pages on the live site, at the width of a laptop and of a phone, in both languages.
 - Tell the owner in a few plain sentences: what is finished, what comes next, and whether something waits for him.
@@ -202,3 +230,4 @@ What the owner decided:
 
 - 30 December 2026: groups are parties and organisations, only the important ones, with almost all their events.
 - 31 December 2026, about the three samples: their length and their tone are right, and Chapter 1 begins. They are the measure for every piece that follows.
+- 31 December 2026: one session works through all events, each as long as its relevance and importance ask for, the most important ones longer than the samples. A second session can tell the people at the same time, on a branch of its own.

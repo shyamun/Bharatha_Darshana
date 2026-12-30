@@ -33,7 +33,7 @@ CONTENT = ROOT / "content"
 
 # What is not text for a reader, in any file
 CODES = {"s", "id", "chapter", "state", "touches", "start", "people", "camp", "kind", "side", "url", "src", "license", "credit", "u", "k!", "from!",
-         "events", "states!", "cast", "later", "code", "pin", "read", "faces!", "front", "at", "o", "of", "paper", "noPage", "sure", "full", "thin", "e"}
+         "events", "states!", "cast", "later", "code", "pin", "read", "faces!", "front", "at", "o", "of", "paper", "noPage", "sure", "full", "thin", "long", "e"}
 LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")
 
 
