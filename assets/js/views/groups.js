@@ -1,6 +1,6 @@
 // One party or organisation: how it began, what it did in each chapter that is told so far, where it stands today, who was in
 // it, and how each side sees it. The pages grow chapter by chapter (EXPAND_THE_STORY.md), so a page says up to which year it is told.
-import { esc, icon } from '../util.js';
+import { esc } from '../util.js';
 import { content, t } from '../i18n.js';
 import { cite, loadSources, sourceList } from '../cite.js';
 import { draftNote, duo, flipTo, jump, pageTools, para, rich, shortYears, sides, storyText, tag, tongue, whoIsWho } from '../parts.js';
@@ -25,7 +25,7 @@ export async function group(id) {
   return {
     title: g.name,
     html: `<article${tongue(`groups/${id}`)}><header class="head"><div class="in one"><div class="head-text">
-      <p class="crumbs"><a href="#people">${t('nav.people')}</a> <span>${t('group.word')}</span></p>
+      <p class="crumbs"><a href="#parties">${t('nav.parties')}</a> <span>${t('group.word')}</span></p>
       <h1 tabindex="-1">${esc(g.name)}</h1><p class="years">${esc(g.life)}<span>${esc(g.role)}</span></p>${bio}${pageTools(g.name)}</div></div></header>
       ${draftNote(`groups/${id}`)}${goesOn}
       ${jump([['story', t('group.begin')], ...told.map((c) => [`years-${c.n}`, esc(shortYears(c.years))]), ['end', t('group.end')], ['people', t('ev.people')], ['sides', t('sides.short')], ['sources', t('sources.title')]])}
@@ -34,9 +34,3 @@ export async function group(id) {
       <section class="band wash" id="people"><div class="in" data-keep><h2>${t('ev.people')}</h2>${who}</div></section>${seen}${sourceList()}</article>`,
   };
 }
-
-// The groups that have a page, for the tab People. Before the first one is written there is no such list.
-export const groupList = (groups) => {
-  const rows = Object.entries(groups).map(([id, g]) => `<li data-camp="${g.camp}"><a href="#group-${id}"><span class="when">${esc(g.role)}</span><b>${esc(g.name)}</b>${icon('next')}</a></li>`).join('');
-  return rows ? `<section class="people-group" id="groups"><h2>${t('group.list')}</h2><p>${t('group.list.text')}</p><ul class="links">${rows}</ul></section>` : '';
-};

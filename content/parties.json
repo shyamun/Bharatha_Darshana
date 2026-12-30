@@ -1,0 +1,2102 @@
+{
+ "parties": {
+  "congress": {
+   "in": "country",
+   "name": "Indian National Congress",
+   "short": "Congress",
+   "life": "Since 1885",
+   "group": "congress",
+   "symbols": [
+    {
+     "icon": "hand",
+     "k": "Hand",
+     "when": "since 1978",
+     "s": [
+      "k-ie-symbols24",
+      "p-eci-2023"
+     ]
+    },
+    {
+     "icon": "cow_calf",
+     "k": "Calf and cow",
+     "when": "1971–1978",
+     "s": [
+      "k-ie-symbols24",
+      "p-eci-1975"
+     ]
+    },
+    {
+     "icon": "bullocks",
+     "k": "Two bullocks with a yoke",
+     "when": "1951–1969",
+     "s": [
+      "k-ie-symbols24"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The oldest of the parties. It led the movement for freedom, won the first five elections to the Lok Sabha and governed India for most of the years up to 2014.",
+    "s": [
+     "w-congress"
+    ]
+   }
+  },
+  "bjp": {
+   "in": "country",
+   "name": "Bharatiya Janata Party",
+   "short": "BJP",
+   "life": "Since 1980",
+   "group": "bjp",
+   "symbols": [
+    {
+     "icon": "lotus",
+     "k": "Lotus",
+     "when": "since 1980",
+     "s": [
+      "k-ie-symbols24",
+      "p-eci-2023"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded on 6 April 1980 by people of the old Jana Sangh. It governed in Delhi under {atal-bihari-vajpayee|Atal Bihari Vajpayee} until 2004, and has governed again under {narendra-modi|Narendra Modi} since 2014.",
+    "s": [
+     "w-bjp",
+     "k-ie-symbols24"
+    ]
+   }
+  },
+  "cpim": {
+   "in": "country",
+   "name": "Communist Party of India (Marxist)",
+   "short": "CPI(M)",
+   "life": "Since 1964",
+   "group": "cpim",
+   "symbols": [
+    {
+     "icon": "hammer_sickle_star",
+     "k": "Hammer, sickle and star",
+     "s": [
+      "p-eci-1975",
+      "p-eci-2023"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Broke away from the CPI in 1964. It governed West Bengal from 1977 to 2011, and has led governments in Kerala and Tripura.",
+    "s": [
+     "w-cpim",
+     "w-cpisplit"
+    ]
+   }
+  },
+  "cpi": {
+   "in": "country",
+   "name": "Communist Party of India",
+   "short": "CPI",
+   "life": "Since 1925",
+   "group": "cpi",
+   "symbols": [
+    {
+     "icon": "corn_sickle",
+     "k": "Ears of corn and sickle",
+     "when": "since 1951",
+     "s": [
+      "k-ctc-symbols51",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The older of the two big communist parties. In 1957 it won Kerala, and {e-m-s-namboodiripad|E. M. S. Namboodiripad} led its first government of a state. It split in 1964.",
+    "s": [
+     "w-cpi",
+     "w-cpisplit"
+    ]
+   }
+  },
+  "bsp": {
+   "in": "country",
+   "name": "Bahujan Samaj Party",
+   "short": "BSP",
+   "life": "Since 1984",
+   "group": "ambedkar-parties",
+   "symbols": [
+    {
+     "icon": "elephant",
+     "k": "Elephant",
+     "s": [
+      "p-eci-2023"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {kanshi-ram|Kanshi Ram} for Dalits, backward classes and minorities. Under {mayawati|Mayawati} it governed Uttar Pradesh four times, the last time from 2007 to 2012.",
+    "s": [
+     "w-bsp",
+     "w-kanshiram",
+     "w-mayawati"
+    ]
+   },
+   "find": "\\bBSP\\b|Bahujan Samaj"
+  },
+  "aap": {
+   "in": "country",
+   "name": "Aam Aadmi Party",
+   "short": "AAP",
+   "life": "Since 2012",
+   "symbols": [
+    {
+     "icon": "broom",
+     "k": "Broom",
+     "s": [
+      "p-eci-2023"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Grew out of the movement against corruption of 2011. {arvind-kejriwal|Arvind Kejriwal} led it into the government of Delhi, where it ruled until 2025. It has governed Punjab since 2022.",
+    "s": [
+     "w-aap",
+     "w-kejriwal"
+    ]
+   },
+   "find": "\\bAAP\\b|Aam Aadmi"
+  },
+  "npp": {
+   "in": "country",
+   "name": "National People’s Party",
+   "short": "NPP",
+   "life": "Since 2013",
+   "symbols": [
+    {
+     "icon": "book",
+     "k": "Book",
+     "s": [
+      "p-eci-2023"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by P. A. Sangma, who had been Speaker of the Lok Sabha. Conrad Sangma has led the government of Meghalaya for it since 2018.",
+    "s": [
+     "w-npp",
+     "p-eci-2023"
+    ]
+   },
+   "find": "National People’s Party|\\bNPP\\b"
+  },
+  "tdp": {
+   "in": "state",
+   "name": "Telugu Desam Party",
+   "short": "TDP",
+   "life": "Since 1982",
+   "state": "andhra-pradesh",
+   "symbols": [
+    {
+     "icon": "bicycle",
+     "k": "Bicycle",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by the film star {n-t-rama-rao|N. T. Rama Rao}, who was chief minister nine months later. Under {chandrababu-naidu|N. Chandrababu Naidu} it has governed Andhra Pradesh again since 2024.",
+    "s": [
+     "w-tdp",
+     "w-ntr"
+    ]
+   },
+   "find": "Telugu Desam|\\bTDP\\b"
+  },
+  "ysrcp": {
+   "in": "state",
+   "name": "Yuvajana Sramika Rythu Congress Party",
+   "short": "YSRCP",
+   "life": "Since 2011",
+   "state": "andhra-pradesh",
+   "symbols": [
+    {
+     "icon": "fan",
+     "k": "Ceiling fan",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The party of Y. S. Jagan Mohan Reddy, who left the Congress. It governed Andhra Pradesh from 2019 to 2024.",
+    "s": [
+     "w-ysrcp"
+    ]
+   },
+   "find": "YSR Congress|YSRCP|Yuvajana Sramika"
+  },
+  "jana-sena": {
+   "in": "state",
+   "name": "Jana Sena Party",
+   "life": "Since 2014",
+   "state": "andhra-pradesh",
+   "symbols": [
+    {
+     "icon": "tumbler",
+     "k": "Glass tumbler",
+     "s": [
+      "k-etv-jsp25",
+      "w-janasena"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by the film star Pawan Kalyan. It has shared the government of Andhra Pradesh since June 2024.",
+    "s": [
+     "w-janasena"
+    ]
+   },
+   "find": "Jana ?[Ss]ena"
+  },
+  "ppa": {
+   "in": "state",
+   "name": "People’s Party of Arunachal",
+   "short": "PPA",
+   "life": "Since 1977",
+   "state": "arunachal-pradesh",
+   "symbols": [
+    {
+     "icon": "maize",
+     "k": "Maize",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "It led the government of the state for 46 days in 1979, and again in 2016 with Pema Khandu.",
+    "s": [
+     "w-ppa"
+    ]
+   },
+   "find": "People’s Party of Arunachal|\\bPPA\\b"
+  },
+  "agp": {
+   "in": "state",
+   "name": "Asom Gana Parishad",
+   "short": "AGP",
+   "life": "Since 1985",
+   "state": "assam",
+   "symbols": [
+    {
+     "icon": "elephant",
+     "k": "Elephant",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Came out of the students’ movement that ended with the Assam Accord. Under {prafulla-mahanta|Prafulla Kumar Mahanta} it governed Assam from 1985 to 1990 and from 1996 to 2001. Today it goes with the BJP.",
+    "s": [
+     "w-agp",
+     "w-mahanta"
+    ]
+   },
+   "find": "Asom Gana|\\bAGP\\b"
+  },
+  "aiudf": {
+   "in": "state",
+   "name": "All India United Democratic Front",
+   "short": "AIUDF",
+   "life": "Since 2005",
+   "state": "assam",
+   "symbols": [
+    {
+     "icon": "lock_key",
+     "k": "Lock and key",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by Maulana Badruddin Ajmal. It won 18 seats in the assembly in 2011, and two in 2026.",
+    "s": [
+     "w-aiudf"
+    ]
+   },
+   "find": "All India United Democratic Front|AIUDF"
+  },
+  "bpf": {
+   "in": "state",
+   "name": "Bodoland People’s Front",
+   "short": "BPF",
+   "life": "Since 2005",
+   "state": "assam",
+   "symbols": [
+    {
+     "icon": "nangol",
+     "k": "Plough of the Bodos (nangol)",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "A party of the Bodos in the west of Assam, led by Hagrama Mohilary. It has governed the council of Bodoland.",
+    "s": [
+     "w-bpf"
+    ]
+   },
+   "find": "Bodoland People’s Front|\\bBPF\\b"
+  },
+  "rjd": {
+   "in": "state",
+   "name": "Rashtriya Janata Dal",
+   "short": "RJD",
+   "life": "Since 1997",
+   "state": "bihar",
+   "group": "janata-dal",
+   "symbols": [
+    {
+     "icon": "lantern",
+     "k": "Hurricane lamp",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {lalu-prasad|Lalu Prasad} when he left the Janata Dal. {rabri-devi|Rabri Devi} was its chief minister of Bihar until 2005. In 2025 it won 25 of 243 seats.",
+    "s": [
+     "w-rjd",
+     "w-lalu"
+    ]
+   },
+   "find": "Rashtriya Janata Dal|\\bRJD\\b"
+  },
+  "jdu": {
+   "in": "state",
+   "name": "Janata Dal (United)",
+   "short": "JD(U)",
+   "life": "Since 2003",
+   "state": "bihar",
+   "group": "janata-dal",
+   "symbols": [
+    {
+     "icon": "arrow",
+     "k": "Arrow",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Formed when the Samata Party and one part of the Janata Dal became one. Under {nitish-kumar|Nitish Kumar} it has been in the government of Bihar since November 2005, now with the BJP, now against it.",
+    "s": [
+     "w-jdu"
+    ]
+   },
+   "find": "Janata Dal \\(United\\)|JD\\(U\\)"
+  },
+  "ljp": {
+   "in": "state",
+   "name": "Lok Janshakti Party (Ram Vilas)",
+   "short": "LJP",
+   "life": "Since 2000",
+   "state": "bihar",
+   "symbols": [
+    {
+     "icon": "helicopter",
+     "k": "Helicopter",
+     "when": "since 2021",
+     "s": [
+      "p-eci-2024"
+     ]
+    },
+    {
+     "icon": "bungalow",
+     "k": "Bungalow",
+     "when": "until 2021",
+     "s": [
+      "p-eci-2016",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {ram-vilas-paswan|Ram Vilas Paswan}. In 2021 it broke in two. This part is led by his son Chirag.",
+    "s": [
+     "w-ljp",
+     "w-paswan"
+    ]
+   },
+   "find": "Lok Jan ?[Ss]hakti|\\bLJP\\b"
+  },
+  "cpiml": {
+   "in": "state",
+   "name": "CPI (Marxist–Leninist) Liberation",
+   "short": "CPI(ML)",
+   "life": "Since 1974",
+   "state": "bihar",
+   "symbols": [
+    {
+     "icon": "flag3",
+     "k": "Flag with three stars",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Grew out of the Naxalite movement and began to stand in elections in the 1980s. It has seats in Bihar and Jharkhand and two in the Lok Sabha.",
+    "s": [
+     "w-cpimlib"
+    ]
+   },
+   "find": "CPI ?\\(ML\\)(?! ?\\(?Peop)|Liberation, the party"
+  },
+  "mgp": {
+   "in": "state",
+   "name": "Maharashtrawadi Gomantak Party",
+   "short": "MGP",
+   "life": "Since 1963",
+   "state": "goa",
+   "symbols": [
+    {
+     "icon": "lion",
+     "k": "Lion",
+     "s": [
+      "p-eci-1975",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {dayanand-bandodkar|Dayanand Bandodkar}, the first chief minister of Goa. It wanted Goa to join Maharashtra, and led the first governments after the Portuguese had gone.",
+    "s": [
+     "w-mgp",
+     "w-bandodkar"
+    ]
+   },
+   "find": "Maharashtrawadi|\\bMGP\\b"
+  },
+  "inld": {
+   "in": "state",
+   "name": "Indian National Lok Dal",
+   "short": "INLD",
+   "life": "Since 1996",
+   "state": "haryana",
+   "symbols": [
+    {
+     "icon": "spectacles",
+     "k": "Spectacles",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by the farmers’ leader Devi Lal. His son Om Prakash Chautala was its chief minister of Haryana from 2000 to 2005.",
+    "s": [
+     "w-inld"
+    ]
+   },
+   "find": "Indian National Lok Dal|INLD"
+  },
+  "jjp": {
+   "in": "state",
+   "name": "Jannayak Janta Party",
+   "short": "JJP",
+   "life": "Since 2018",
+   "state": "haryana",
+   "symbols": [
+    {
+     "icon": "key",
+     "k": "Key",
+     "when": "since 2019",
+     "s": [
+      "p-eci-2024",
+      "w-jjp"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by Dushyant Chautala after a quarrel in the family of Devi Lal. It shared the government of Haryana with the BJP from 2019 to 2024.",
+    "s": [
+     "w-jjp",
+     "w-inld"
+    ]
+   },
+   "find": "Jannayak|\\bJJP\\b"
+  },
+  "national-conference": {
+   "in": "state",
+   "name": "Jammu and Kashmir National Conference",
+   "short": "National Conference",
+   "life": "Since 1932",
+   "state": "jammu-and-kashmir",
+   "group": "national-conference",
+   "symbols": [
+    {
+     "icon": "plough",
+     "k": "Plough",
+     "s": [
+      "p-eci-1979",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The party of {sheikh-abdullah|Sheikh Abdullah}, his son {farooq-abdullah|Farooq} and his grandson {omar-abdullah|Omar}, who has been chief minister since October 2024.",
+    "s": [
+     "w-quit-kashmir"
+    ]
+   }
+  },
+  "pdp": {
+   "in": "state",
+   "name": "Jammu and Kashmir Peoples Democratic Party",
+   "short": "PDP",
+   "life": "Since 1999",
+   "state": "jammu-and-kashmir",
+   "symbols": [
+    {
+     "icon": "inkpot",
+     "k": "Ink pot and pen",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {mufti-mohammad-sayeed|Mufti Mohammad Sayeed} and his daughter {mehbooba-mufti|Mehbooba}. Both were chief minister, she until 2018, together with the BJP.",
+    "s": [
+     "w-pdp",
+     "w-mehbooba"
+    ]
+   },
+   "find": "\\bPDP\\b|Peoples? Democratic Party|People’s Democratic Party"
+  },
+  "jmm": {
+   "in": "state",
+   "name": "Jharkhand Mukti Morcha",
+   "short": "JMM",
+   "life": "Since 1972",
+   "state": "jharkhand",
+   "symbols": [
+    {
+     "icon": "bow_arrow",
+     "k": "Bow and arrow",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {shibu-soren|Shibu Soren}, Binod Bihari Mahto and {a-k-roy|A. K. Roy} for a state of the Adivasis. It leads the government of Jharkhand under {hemant-soren|Hemant Soren}.",
+    "s": [
+     "w-jmm"
+    ]
+   },
+   "find": "Jharkhand Mukti Morcha|\\bJMM\\b"
+  },
+  "ajsu": {
+   "in": "state",
+   "name": "AJSU Party",
+   "life": "Since 1986",
+   "state": "jharkhand",
+   "symbols": [
+    {
+     "icon": "banana",
+     "k": "Banana",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Began as the All Jharkhand Students Union, after the model of the students of Assam.",
+    "s": [
+     "w-ajsu"
+    ]
+   },
+   "find": "AJSU|All Jharkhand Students"
+  },
+  "jds": {
+   "in": "state",
+   "name": "Janata Dal (Secular)",
+   "short": "JD(S)",
+   "life": "Since 1999",
+   "state": "karnataka",
+   "group": "janata-dal",
+   "symbols": [
+    {
+     "icon": "lady_farmer",
+     "k": "Woman farmer with paddy on her head",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The part of the Janata Dal that stayed with {h-d-deve-gowda|H. D. Deve Gowda}. His son H. D. Kumaraswamy was twice chief minister of Karnataka. It has gone with the BJP since 2023.",
+    "s": [
+     "w-jds",
+     "w-devegowda"
+    ]
+   },
+   "find": "Janata Dal \\(Secular\\)|JD\\(S\\)"
+  },
+  "iuml": {
+   "in": "state",
+   "name": "Indian Union Muslim League",
+   "short": "IUML",
+   "life": "Since 1948",
+   "state": "kerala",
+   "symbols": [
+    {
+     "icon": "ladder",
+     "k": "Ladder",
+     "s": [
+      "p-eci-1975",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The Muslim League of those who stayed in India. It has shared governments of Kerala since 1967. In 1979 its leader C. H. Mohammed Koya was chief minister for some weeks.",
+    "s": [
+     "w-iuml"
+    ]
+   },
+   "find": "Indian Union Muslim League|IUML"
+  },
+  "kerala-congress": {
+   "in": "state",
+   "name": "Kerala Congress and Kerala Congress (M)",
+   "life": "Since 1964",
+   "state": "kerala",
+   "symbols": [
+    {
+     "icon": "two_leaves",
+     "k": "Two leaves, Kerala Congress (M)",
+     "s": [
+      "p-eci-2024"
+     ]
+    },
+    {
+     "icon": "horse",
+     "k": "Horse, Kerala Congress",
+     "when": "in the lists of 1975 and 1979",
+     "s": [
+      "p-eci-1975",
+      "p-eci-1979"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Left the Congress in 1964 and has split many times since. The biggest part, Kerala Congress (M), was founded by K. M. Mani in 1979.",
+    "s": [
+     "w-keralac"
+    ]
+   },
+   "find": "Kerala Congress"
+  },
+  "rsp": {
+   "in": "state",
+   "name": "Revolutionary Socialist Party",
+   "short": "RSP",
+   "life": "Since 1940",
+   "state": "kerala",
+   "symbols": [
+    {
+     "icon": "spade_stoker",
+     "k": "Spade and stoker",
+     "when": "since 1951",
+     "s": [
+      "k-ctc-symbols51",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Grew out of a secret society of Bengal. It belonged to the governments of the Left Front in West Bengal, and in Kerala it goes with the Congress today.",
+    "s": [
+     "w-rsp"
+    ]
+   },
+   "find": "Revolutionary Socialist Party|\\bRSP\\b"
+  },
+  "shiv-sena": {
+   "in": "state",
+   "name": "Shiv Sena",
+   "life": "Since 1966",
+   "state": "maharashtra",
+   "group": "shiv-sena",
+   "symbols": [
+    {
+     "icon": "bow_arrow",
+     "k": "Bow and arrow",
+     "when": "since 1989",
+     "s": [
+      "k-dh-sena22",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {bal-thackeray|Bal Thackeray} for the people of Maharashtra. In June 2022 it broke in two. The Election Commission gave the name and the symbol to the part of Eknath Shinde.",
+    "s": [
+     "w-shivsena"
+    ]
+   }
+  },
+  "shiv-sena-ubt": {
+   "in": "state",
+   "name": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+   "life": "Since 2022",
+   "state": "maharashtra",
+   "group": "shiv-sena",
+   "symbols": [
+    {
+     "icon": "torch",
+     "k": "Flaming torch",
+     "when": "since 2022",
+     "s": [
+      "p-eci-2024",
+      "k-nh-symbols"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The part of the Shiv Sena that stayed with {uddhav-thackeray|Uddhav Thackeray}, the son of the founder and chief minister until June 2022.",
+    "s": [
+     "w-shivsena"
+    ]
+   },
+   "find": "Shiv Sena \\(U|Sena of Uddhav"
+  },
+  "ncp": {
+   "in": "state",
+   "name": "Nationalist Congress Party",
+   "short": "NCP",
+   "life": "Since 1999",
+   "state": "maharashtra",
+   "symbols": [
+    {
+     "icon": "clock",
+     "k": "Clock",
+     "s": [
+      "p-eci-2016",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {sharad-pawar|Sharad Pawar} when he left the Congress. In 2023 his nephew Ajit took most of the party into the government of the BJP, and in 2024 he was given its name and its clock.",
+    "s": [
+     "w-ncp"
+    ]
+   },
+   "find": "Nationalist Congress Party(?! \\(Sh)|\\bNCP\\b"
+  },
+  "ncp-sp": {
+   "in": "state",
+   "name": "Nationalist Congress Party (Sharadchandra Pawar)",
+   "short": "NCP (SP)",
+   "life": "Since 2024",
+   "state": "maharashtra",
+   "symbols": [
+    {
+     "icon": "turha",
+     "k": "Man blowing a turha",
+     "when": "since 2024",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The part of the party that stayed with its founder, {sharad-pawar|Sharad Pawar}.",
+    "s": [
+     "w-ncp"
+    ]
+   },
+   "find": "NCP \\(SP\\)|Sharadchandra"
+  },
+  "mns": {
+   "in": "state",
+   "name": "Maharashtra Navnirman Sena",
+   "short": "MNS",
+   "life": "Since 2006",
+   "state": "maharashtra",
+   "symbols": [
+    {
+     "icon": "railway_engine",
+     "k": "Railway engine",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by Raj Thackeray, who had left the Shiv Sena of his uncle. It won 13 seats in 2009 and none in 2024.",
+    "s": [
+     "w-mns"
+    ]
+   },
+   "find": "Maharashtra Navnirman Sena|\\bMNS\\b"
+  },
+  "pwp": {
+   "in": "state",
+   "name": "Peasants and Workers Party",
+   "short": "PWP",
+   "life": "Since 1948",
+   "state": "maharashtra",
+   "symbols": [
+    {
+     "icon": "cart",
+     "k": "Cart",
+     "s": [
+      "p-eci-1975",
+      "p-eci-1979"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by Keshavrao Jedhe, Shankarrao More and others who left the Congress in Maharashtra. {nana-patil|Nana Patil} went with them.",
+    "s": [
+     "w-pwp",
+     "w-jedhe"
+    ]
+   },
+   "find": "Peasants and Workers Party"
+  },
+  "udp": {
+   "in": "state",
+   "name": "United Democratic Party",
+   "short": "UDP",
+   "life": "Since 1997",
+   "state": "meghalaya",
+   "symbols": [
+    {
+     "icon": "drum",
+     "k": "Drum",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "A party of the hills of Meghalaya. Three of its leaders were chief minister between 1998 and 2009.",
+    "s": [
+     "w-udp"
+    ]
+   },
+   "find": "United Democratic Party"
+  },
+  "voice": {
+   "in": "state",
+   "name": "Voice of the People Party",
+   "life": "Since 2021",
+   "state": "meghalaya",
+   "symbols": [
+    {
+     "icon": "winnower",
+     "k": "Winnowing fan",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "A young party of Meghalaya. In 2024 it won the seat of Shillong in the Lok Sabha.",
+    "s": [
+     "w-votpp"
+    ]
+   },
+   "find": "Voice of the People"
+  },
+  "mnf": {
+   "in": "state",
+   "name": "Mizo National Front",
+   "short": "MNF",
+   "life": "Since 1961",
+   "state": "mizoram",
+   "symbols": [
+    {
+     "icon": "star",
+     "k": "Star",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Began as a group for help in the famine, fought for independence from 1966 and made peace in 1986. {laldenga|Laldenga} became chief minister. It last governed Mizoram until 2023.",
+    "s": [
+     "w-mnf",
+     "w-laldenga",
+     "w-mizoram23"
+    ]
+   },
+   "find": "Mizo National Front|\\bMNF\\b"
+  },
+  "zpm": {
+   "in": "state",
+   "name": "Zoram People’s Movement",
+   "short": "ZPM",
+   "life": "Since 2017",
+   "state": "mizoram",
+   "symbols": [
+    {
+     "icon": "hat",
+     "k": "Hat",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Six small groups that became one party under Lalduhoma. It has governed Mizoram since December 2023.",
+    "s": [
+     "w-zpm",
+     "w-mizoram23"
+    ]
+   },
+   "find": "Zoram People’s Movement"
+  },
+  "npf": {
+   "in": "state",
+   "name": "Naga People’s Front",
+   "short": "NPF",
+   "life": "Since 1963",
+   "state": "nagaland",
+   "symbols": [
+    {
+     "icon": "cock",
+     "k": "Cock",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Began as the Democratic Party of Nagaland and governed the state from 2003 to 2018. In October 2025 the NDPP, the party of chief minister Neiphiu Rio, joined it.",
+    "s": [
+     "w-npf"
+    ]
+   },
+   "find": "Naga People’s Front|\\bNPF\\b|NDPP|Nationalist Democratic Progressive"
+  },
+  "bjd": {
+   "in": "state",
+   "name": "Biju Janata Dal",
+   "short": "BJD",
+   "life": "Since 1997",
+   "state": "odisha",
+   "group": "janata-dal",
+   "symbols": [
+    {
+     "icon": "conch",
+     "k": "Conch",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The party of {naveen-patnaik|Naveen Patnaik}, named after his father Biju. It governed Odisha from 2000 to 2024.",
+    "s": [
+     "w-bjd",
+     "w-naveen"
+    ]
+   },
+   "find": "Biju Janata|\\bBJD\\b"
+  },
+  "ainrc": {
+   "in": "state",
+   "name": "All India N. R. Congress",
+   "life": "Since 2011",
+   "state": "puducherry",
+   "symbols": [
+    {
+     "icon": "jug",
+     "k": "Jug",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The party of N. Rangaswamy, who left the Congress. It governed Puducherry from 2011 to 2016 and has done so again since 2021.",
+    "s": [
+     "w-ainrc"
+    ]
+   },
+   "find": "N\\. ?R\\. Congress"
+  },
+  "akali-dal": {
+   "in": "state",
+   "name": "Shiromani Akali Dal",
+   "short": "Akali Dal",
+   "life": "Since 1920",
+   "state": "punjab",
+   "group": "akali-dal",
+   "symbols": [
+    {
+     "icon": "scales",
+     "k": "Scales",
+     "s": [
+      "p-eci-1975",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The party of the Sikhs, born from the struggle for their gurdwaras. {parkash-singh-badal|Parkash Singh Badal} was its chief minister of Punjab until 2017. In 2022 it won three seats.",
+    "s": [
+     "w-akali"
+    ]
+   }
+  },
+  "skm": {
+   "in": "state",
+   "name": "Sikkim Krantikari Morcha",
+   "short": "SKM",
+   "life": "Since 2013",
+   "state": "sikkim",
+   "symbols": [
+    {
+     "icon": "table_lamp",
+     "k": "Table lamp",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by Prem Singh Tamang. It has governed Sikkim since 2019 and won 31 of 32 seats in 2024.",
+    "s": [
+     "w-skm"
+    ]
+   },
+   "find": "Sikkim Krantikari"
+  },
+  "sdf": {
+   "in": "state",
+   "name": "Sikkim Democratic Front",
+   "short": "SDF",
+   "life": "Since 1993",
+   "state": "sikkim",
+   "symbols": [
+    {
+     "icon": "umbrella",
+     "k": "Umbrella",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by Pawan Kumar Chamling, who was chief minister from December 1994 to May 2019.",
+    "s": [
+     "w-sdf"
+    ]
+   },
+   "find": "Sikkim Democratic Front"
+  },
+  "dmk": {
+   "in": "state",
+   "name": "Dravida Munnetra Kazhagam",
+   "short": "DMK",
+   "life": "Since 1949",
+   "state": "tamil-nadu",
+   "group": "dravidian-parties",
+   "symbols": [
+    {
+     "icon": "rising_sun",
+     "k": "Rising sun",
+     "when": "since 1962",
+     "s": [
+      "k-tnm-sun16",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {c-n-annadurai|C. N. Annadurai}. In 1967 it took Madras from the Congress. {m-karunanidhi|M. Karunanidhi} was its chief minister five times, his son {m-k-stalin|M. K. Stalin} from 2021 to 2026.",
+    "s": [
+     "w-dmk"
+    ]
+   },
+   "find": "(?<!AIA)(?<!A)DMK|Dravida Munnetra"
+  },
+  "aiadmk": {
+   "in": "state",
+   "name": "All India Anna Dravida Munnetra Kazhagam",
+   "short": "AIADMK",
+   "life": "Since 1972",
+   "state": "tamil-nadu",
+   "group": "dravidian-parties",
+   "symbols": [
+    {
+     "icon": "two_leaves",
+     "k": "Two leaves",
+     "s": [
+      "p-eci-1975",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by the film star {m-g-ramachandran|M. G. Ramachandran} when he left the DMK. After him {jayalalithaa|J. Jayalalithaa} led it. It last governed until 2021.",
+    "s": [
+     "w-aiadmk"
+    ]
+   },
+   "find": "AIADMK|ADMK|Anna Dravida"
+  },
+  "tvk": {
+   "in": "state",
+   "name": "Tamilaga Vettri Kazhagam",
+   "short": "TVK",
+   "life": "Since 2024",
+   "state": "tamil-nadu",
+   "symbols": [
+    {
+     "icon": "whistle",
+     "k": "Whistle",
+     "when": "since 2026",
+     "s": [
+      "r-org-tvk26"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by the film star {vijay|C. Joseph Vijay}. In May 2026 it became the strongest party in its first election, and he is chief minister of Tamil Nadu.",
+    "s": [
+     "w-vijay",
+     "w-tn26"
+    ]
+   },
+   "find": "\\bTVK\\b|Vettri Kazhagam"
+  },
+  "pmk": {
+   "in": "state",
+   "name": "Pattali Makkal Katchi",
+   "short": "PMK",
+   "life": "Since 1989",
+   "state": "tamil-nadu",
+   "symbols": [
+    {
+     "icon": "mango",
+     "k": "Mango",
+     "s": [
+      "p-eci-2016"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by the doctor S. Ramadoss for the Vanniyars, farming people of the north of Tamil Nadu.",
+    "s": [
+     "w-pmk"
+    ]
+   },
+   "find": "Pattali Makkal|\\bPMK\\b"
+  },
+  "vck": {
+   "in": "state",
+   "name": "Viduthalai Chiruthaigal Katchi",
+   "short": "VCK",
+   "life": "Since 1982",
+   "state": "tamil-nadu",
+   "symbols": [
+    {
+     "icon": "pot",
+     "k": "Clay pot",
+     "s": [
+      "w-vck"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Began in Madurai as the Dalit Panthers of Tamil Nadu. Thol. Thirumavalavan has led it since 1989.",
+    "s": [
+     "w-vck"
+    ]
+   },
+   "find": "Viduthalai Chiruthaigal|\\bVCK\\b"
+  },
+  "brs": {
+   "in": "state",
+   "name": "Bharat Rashtra Samithi",
+   "short": "BRS",
+   "life": "Since 2001",
+   "state": "telangana",
+   "symbols": [
+    {
+     "icon": "car",
+     "k": "Car",
+     "s": [
+      "p-eci-2016",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {k-chandrashekar-rao|K. Chandrashekar Rao} as the Telangana Rashtra Samithi, for a state of Telangana. It governed that state from its first day in 2014 until 2023.",
+    "s": [
+     "w-brs"
+    ]
+   },
+   "find": "Telangana Rashtra Samithi|Bharat Rashtra Samithi|\\bTRS\\b|\\bBRS\\b"
+  },
+  "aimim": {
+   "in": "state",
+   "name": "All India Majlis-e-Ittehadul Muslimeen",
+   "short": "AIMIM",
+   "life": "Since 1927",
+   "state": "telangana",
+   "symbols": [
+    {
+     "icon": "kite",
+     "k": "Kite",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "A party of the Muslims of Hyderabad. After the end of the Nizam’s rule it began anew in 1958. Asaduddin Owaisi leads it.",
+    "s": [
+     "w-aimim"
+    ]
+   },
+   "find": "AIMIM|Majlis"
+  },
+  "tipra-motha": {
+   "in": "state",
+   "name": "Tipra Motha Party",
+   "life": "Since 2019",
+   "state": "tripura",
+   "symbols": [
+    {
+     "icon": "pineapple",
+     "k": "Pineapple",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by Pradyot Debbarma, heir of the kings of Tripura, for the rights of the tribes. It won 13 seats in 2023 and joined the government in March 2024.",
+    "s": [
+     "w-tipra"
+    ]
+   },
+   "find": "Tipra"
+  },
+  "ipft": {
+   "in": "state",
+   "name": "Indigenous People’s Front of Tripura",
+   "short": "IPFT",
+   "life": "",
+   "state": "tripura",
+   "symbols": [
+    {
+     "icon": "dao",
+     "k": "Dao, the knife of the hills",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Wants a state of their own for the tribes of Tripura. In 2018 it won eight seats beside the BJP and helped to end the rule of the CPI(M).",
+    "s": [
+     "w-ipft"
+    ]
+   },
+   "find": "IPFT"
+  },
+  "sp": {
+   "in": "state",
+   "name": "Samajwadi Party",
+   "short": "SP",
+   "life": "Since 1992",
+   "state": "uttar-pradesh",
+   "group": "janata-dal",
+   "symbols": [
+    {
+     "icon": "bicycle",
+     "k": "Bicycle",
+     "s": [
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {mulayam-singh-yadav|Mulayam Singh Yadav}. His son {akhilesh-yadav|Akhilesh} was chief minister of Uttar Pradesh from 2012 to 2017. In 2024 it won 37 seats in the Lok Sabha.",
+    "s": [
+     "w-sp92"
+    ]
+   },
+   "find": "Samajwadi Party"
+  },
+  "rld": {
+   "in": "state",
+   "name": "Rashtriya Lok Dal",
+   "short": "RLD",
+   "life": "Since 1996",
+   "state": "uttar-pradesh",
+   "symbols": [
+    {
+     "icon": "hand_pump",
+     "k": "Hand pump",
+     "s": [
+      "p-eci-2016"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by Ajit Singh, the son of {charan-singh|Charan Singh}, and led by his grandson Jayant Chaudhary. It speaks for the farmers of the west of Uttar Pradesh.",
+    "s": [
+     "w-rld"
+    ]
+   },
+   "find": "Rashtriya Lok Dal|\\bRLD\\b"
+  },
+  "ukd": {
+   "in": "state",
+   "name": "Uttarakhand Kranti Dal",
+   "life": "Since 1979",
+   "state": "uttarakhand",
+   "symbols": [
+    {
+     "icon": "chair",
+     "k": "Chair",
+     "s": [
+      "w-ukd"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded at Nainital for a state of the hills. The state came in the year 2000. Since then the party has at times shared its government.",
+    "s": [
+     "w-ukd"
+    ]
+   },
+   "find": "Uttarakhand Kranti"
+  },
+  "trinamool": {
+   "in": "state",
+   "name": "All India Trinamool Congress",
+   "short": "Trinamool",
+   "life": "Since 1998",
+   "state": "west-bengal",
+   "group": "trinamool",
+   "symbols": [
+    {
+     "icon": "flowers",
+     "k": "Flowers and grass",
+     "s": [
+      "p-eci-2016",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {mamata-banerjee|Mamata Banerjee} when she left the Congress. It governed West Bengal from 2011 to 2026.",
+    "s": [
+     "w-tmc"
+    ]
+   }
+  },
+  "forward-bloc": {
+   "in": "state",
+   "name": "All India Forward Bloc",
+   "life": "Since 1939",
+   "state": "west-bengal",
+   "symbols": [
+    {
+     "icon": "lion",
+     "k": "Lion",
+     "when": "since 1951",
+     "s": [
+      "k-ctc-symbols51",
+      "p-eci-2024"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {subhas-chandra-bose|Subhas Chandra Bose} when he had resigned as president of the Congress. Later it belonged to the Left Front in West Bengal.",
+    "s": [
+     "w-aifb",
+     "w-bose"
+    ]
+   },
+   "find": "Forward Bloc"
+  },
+  "gnlf": {
+   "in": "state",
+   "name": "Gorkha National Liberation Front",
+   "short": "GNLF",
+   "life": "Since 1980",
+   "state": "west-bengal",
+   "none": "unknown",
+   "text": {
+    "t": "Founded by {subhash-ghising|Subhash Ghising} for a state of the Gorkhas around Darjeeling. In 1988 it got a hill council instead.",
+    "s": [
+     "w-gnlf",
+     "w-ghising"
+    ]
+   },
+   "find": "Gorkha National Liberation|GNLF"
+  },
+  "muslim-league": {
+   "in": "past",
+   "name": "All-India Muslim League",
+   "life": "1906–1947",
+   "group": "muslim-league",
+   "none": "before",
+   "text": {
+    "t": "Under {muhammad-ali-jinnah|Muhammad Ali Jinnah} it asked for Pakistan, and got it. With the division it came to an end.",
+    "s": [
+     "w-league"
+    ]
+   }
+  },
+  "justice-party": {
+   "in": "past",
+   "name": "Justice Party",
+   "life": "1916–1944",
+   "state": "tamil-nadu",
+   "group": "dravidian-parties",
+   "none": "before",
+   "text": {
+    "t": "A party of those in Madras who were not Brahmins. In 1944 {e-v-ramasamy|Periyar E. V. Ramasamy} made it the Dravidar Kazhagam, which no longer stood in elections.",
+    "s": [
+     "w-justice",
+     "w-dk"
+    ]
+   },
+   "find": "Justice Party"
+  },
+  "unionist": {
+   "in": "past",
+   "name": "Unionist Party",
+   "life": "1923–1947",
+   "state": "punjab",
+   "none": "before",
+   "text": {
+    "t": "Landowners and farmers of all three faiths governed Punjab together. The election of 1946 swept them away.",
+    "s": [
+     "w-unionist",
+     "w-khizar"
+    ]
+   },
+   "find": "Unionist"
+  },
+  "hindu-mahasabha": {
+   "in": "past",
+   "name": "Akhil Bharatiya Hindu Mahasabha",
+   "life": "Since 1915",
+   "group": "hindu-mahasabha",
+   "symbols": [
+    {
+     "icon": "horse_rider",
+     "k": "Horse and rider",
+     "when": "since 1951",
+     "s": [
+      "k-ctc-symbols51",
+      "w-abhm"
+     ]
+    }
+   ],
+   "text": {
+    "t": "{vinayak-damodar-savarkar|V. D. Savarkar} was its best known president. It still exists, without a seat in the Lok Sabha.",
+    "s": [
+     "w-mahasabha",
+     "w-abhm"
+    ]
+   }
+  },
+  "socialists": {
+   "in": "past",
+   "name": "Socialist Party",
+   "life": "1934–1977, with breaks",
+   "group": "socialists",
+   "symbols": [
+    {
+     "icon": "tree",
+     "k": "Tree",
+     "when": "1951, and again in the list of 1975",
+     "s": [
+      "k-ctc-symbols51",
+      "p-eci-1975"
+     ]
+    }
+   ],
+   "text": {
+    "t": "It began inside the Congress in 1934 with {jayaprakash-narayan|Jayaprakash Narayan} and {ram-manohar-lohia|Ram Manohar Lohia}, left it in 1948, split and joined again, and went into the Janata Party in 1977.",
+    "s": [
+     "w-csp",
+     "w-sp48",
+     "w-janata"
+    ]
+   }
+  },
+  "psp": {
+   "in": "past",
+   "name": "Praja Socialist Party",
+   "short": "PSP",
+   "life": "1952–1972",
+   "group": "socialists",
+   "symbols": [
+    {
+     "icon": "hut",
+     "k": "Hut",
+     "s": [
+      "k-ctc-symbols51",
+      "k-dh-jdu16"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The Socialists and the Kisan Mazdoor Praja Party of {j-b-kripalani|J. B. Kripalani} became one after the first election. For years it was one of the bigger parties of the opposition.",
+    "s": [
+     "w-psp",
+     "w-kmpp",
+     "w-partylist"
+    ]
+   },
+   "find": "Praja Socialist"
+  },
+  "ssp": {
+   "in": "past",
+   "name": "Samyukta Socialist Party",
+   "short": "SSP",
+   "life": "1964–1974",
+   "group": "socialists",
+   "symbols": [
+    {
+     "icon": "banyan",
+     "k": "Banyan tree",
+     "s": [
+      "k-dh-jdu16"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The followers of {ram-manohar-lohia|Ram Manohar Lohia}, who wanted to bring the Congress down together with all its opponents.",
+    "s": [
+     "w-ssp",
+     "w-bld"
+    ]
+   },
+   "find": "Samyukta Socialist"
+  },
+  "scf": {
+   "in": "past",
+   "name": "Scheduled Castes Federation",
+   "life": "1942–1957",
+   "group": "ambedkar-parties",
+   "symbols": [
+    {
+     "icon": "elephant",
+     "k": "Elephant",
+     "when": "1951",
+     "s": [
+      "k-ctc-symbols51"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The party of {b-r-ambedkar|B. R. Ambedkar} for the Dalits. After his death his followers made it the Republican Party.",
+    "s": [
+     "w-partylist",
+     "w-rpi"
+    ]
+   },
+   "find": "Scheduled Castes? Federation"
+  },
+  "rpi": {
+   "in": "past",
+   "name": "Republican Party of India",
+   "short": "RPI",
+   "life": "Since 1957",
+   "group": "ambedkar-parties",
+   "symbols": [
+    {
+     "icon": "elephant",
+     "k": "Elephant",
+     "when": "before it went to the BSP",
+     "s": [
+      "k-nh-symbols"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by the followers of {b-r-ambedkar|B. R. Ambedkar} as he had planned it. It has split so often that many small parties carry its name today.",
+    "s": [
+     "w-rpi"
+    ]
+   },
+   "find": "Republican Party"
+  },
+  "rrp": {
+   "in": "past",
+   "name": "Akhil Bharatiya Ram Rajya Parishad",
+   "life": "1948–1971",
+   "symbols": [
+    {
+     "icon": "rising_sun",
+     "k": "Rising sun",
+     "when": "1951",
+     "s": [
+      "k-ctc-symbols51"
+     ]
+    }
+   ],
+   "text": {
+    "t": "A party of Hindu tradition, founded by the monk {karpatri|Swami Karpatri}. In 1952 it was the main opposition in Rajasthan. Later it went into the Jana Sangh.",
+    "s": [
+     "w-rrp",
+     "w-raj52"
+    ]
+   },
+   "find": "Ram Rajya Parishad"
+  },
+  "jana-sangh": {
+   "in": "past",
+   "name": "Bharatiya Jana Sangh",
+   "short": "Jana Sangh",
+   "life": "1951–1977",
+   "group": "jana-sangh",
+   "symbols": [
+    {
+     "icon": "lamp",
+     "k": "Lamp",
+     "when": "1951–1977",
+     "s": [
+      "k-ie-symbols24",
+      "p-eci-1975"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {syama-prasad-mookerjee|Syama Prasad Mookerjee} with the help of the RSS. In 1977 it went into the Janata Party. In 1980 its people founded the BJP.",
+    "s": [
+     "w-jana-sangh",
+     "k-ie-symbols24"
+    ]
+   }
+  },
+  "swatantra": {
+   "in": "past",
+   "name": "Swatantra Party",
+   "life": "1959–1974",
+   "group": "swatantra",
+   "symbols": [
+    {
+     "icon": "star",
+     "k": "Star",
+     "when": "since 1962",
+     "s": [
+      "k-ie-star75"
+     ]
+    }
+   ],
+   "text": {
+    "t": "{c-rajagopalachari|C. Rajagopalachari} founded it against state planning. In 1967 it had 44 seats, more than any other party of the opposition.",
+    "s": [
+     "w-swatantra"
+    ]
+   }
+  },
+  "praja-parishad": {
+   "in": "past",
+   "name": "Jammu Praja Parishad",
+   "life": "1947–1963",
+   "state": "jammu-and-kashmir",
+   "none": "unknown",
+   "text": {
+    "t": "{balraj-madhok|Balraj Madhok} and others of the RSS founded it in Jammu. It wanted the state to belong to India like any other. {prem-nath-dogra|Prem Nath Dogra} led it later.",
+    "s": [
+     "w-praja"
+    ]
+   },
+   "find": "Praja Parishad"
+  },
+  "jharkhand-party": {
+   "in": "past",
+   "name": "Jharkhand Party",
+   "life": "Since 1949",
+   "state": "jharkhand",
+   "none": "unknown",
+   "text": {
+    "t": "Founded by {jaipal-singh-munda|Jaipal Singh Munda} for a state of the Adivasis. In 1952 it was the main opposition in Bihar. In 1963 it went into the Congress.",
+    "s": [
+     "w-jh-party",
+     "w-jaipal"
+    ]
+   },
+   "find": "Jharkhand Party"
+  },
+  "ganatantra-parishad": {
+   "in": "past",
+   "name": "Ganatantra Parishad",
+   "life": "1950–1962",
+   "state": "odisha",
+   "none": "unknown",
+   "text": {
+    "t": "The party of former princes and landlords in Odisha. In 1959 it shared a government with the Congress. In 1962 it joined the Swatantra Party.",
+    "s": [
+     "w-ganatantra"
+    ]
+   },
+   "find": "Ganatantra Parishad"
+  },
+  "aphlc": {
+   "in": "past",
+   "name": "All Party Hill Leaders’ Conference",
+   "short": "APHLC",
+   "life": "Since 1960",
+   "state": "meghalaya",
+   "symbols": [
+    {
+     "icon": "flower",
+     "k": "Flower",
+     "when": "in the lists of 1975 and 1979",
+     "s": [
+      "p-eci-1975",
+      "p-eci-1979"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Under {williamson-sangma|Williamson Sangma} the hill parties of Assam fought for a state of their own. Meghalaya was the result.",
+    "s": [
+     "w-aphlc",
+     "w-wasangma"
+    ]
+   },
+   "find": "Hill Leaders"
+  },
+  "bangla-congress": {
+   "in": "past",
+   "name": "Bangla Congress",
+   "life": "Since 1966",
+   "state": "west-bengal",
+   "none": "unknown",
+   "text": {
+    "t": "Ajoy Mukherjee left the Congress with it. In 1967 he became the first chief minister of West Bengal who was not from the Congress. Later it went back into the Congress.",
+    "s": [
+     "w-uf67",
+     "w-bangla"
+    ]
+   },
+   "find": "Bangla Congress"
+  },
+  "congress-o": {
+   "in": "past",
+   "name": "Indian National Congress (Organisation)",
+   "short": "Congress (O)",
+   "life": "1969–1977",
+   "symbols": [
+    {
+     "icon": "charkha",
+     "k": "Charkha worked by a woman",
+     "when": "1971–1977",
+     "s": [
+      "k-ie-symbols24",
+      "p-eci-1975"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The old leaders of the Congress, with {morarji-desai|Morarji Desai} and {k-kamaraj|K. Kamaraj}, when {indira-gandhi|Indira Gandhi} split the party. It went into the Janata Party.",
+    "s": [
+     "w-cong-o",
+     "k-ie-symbols24"
+    ]
+   },
+   "find": "Congress \\(O\\)|Congress \\(Organi"
+  },
+  "lok-dal": {
+   "in": "past",
+   "name": "Bharatiya Lok Dal, later Lok Dal",
+   "life": "1974–1988",
+   "symbols": [
+    {
+     "icon": "haldhar_wheel",
+     "k": "Farmer with a plough on his shoulder, in a wheel",
+     "when": "until 1977",
+     "s": [
+      "p-eci-1975",
+      "w-bld"
+     ]
+    },
+    {
+     "icon": "farmer_plough",
+     "k": "Farmer ploughing his field",
+     "when": "in the list of 1989",
+     "s": [
+      "p-eci-1989"
+     ]
+    }
+   ],
+   "text": {
+    "t": "The party of {charan-singh|Charan Singh} and the farmers of the north, made from seven smaller ones. In 1977 all partners of the Janata Party stood with its symbol. After its second beginning in 1979 it had another one.",
+    "s": [
+     "w-bld",
+     "w-lokdal"
+    ]
+   },
+   "find": "(?<!Rashtriya )(?<!National )Lok Dal|Kranti Dal(?<!Uttarakhand Kranti Dal)"
+  },
+  "janata-party": {
+   "in": "past",
+   "name": "Janata Party",
+   "life": "Since 1977",
+   "group": "janata-party",
+   "symbols": [
+    {
+     "icon": "haldhar_wheel",
+     "k": "Farmer with a plough on his shoulder, in a wheel",
+     "s": [
+      "w-janata",
+      "p-eci-1989"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Four parties and rebels of the Congress became one and beat {indira-gandhi|Indira Gandhi} in 1977. {morarji-desai|Morarji Desai} led their government. Most of what was left went into the Janata Dal in 1988.",
+    "s": [
+     "w-janata",
+     "k-ie-symbols24"
+    ]
+   }
+  },
+  "janata-dal": {
+   "in": "past",
+   "name": "Janata Dal",
+   "life": "1988–1999",
+   "group": "janata-dal",
+   "symbols": [
+    {
+     "icon": "wheel",
+     "k": "Wheel",
+     "when": "1989–1999",
+     "s": [
+      "p-eci-1989",
+      "w-janatadal"
+     ]
+    }
+   ],
+   "text": {
+    "t": "Founded by {v-p-singh|V. P. Singh}. Three prime ministers came from it: he himself, {h-d-deve-gowda|H. D. Deve Gowda} and {i-k-gujral|Inder Kumar Gujral}. Many parties of today are its children.",
+    "s": [
+     "w-janatadal"
+    ]
+   }
+  },
+  "samata": {
+   "in": "past",
+   "name": "Samata Party",
+   "life": "1994–2003",
+   "state": "bihar",
+   "symbols": [
+    {
+     "icon": "torch",
+     "k": "Flaming torch",
+     "s": [
+      "w-samata"
+     ]
+    }
+   ],
+   "text": {
+    "t": "{george-fernandes|George Fernandes} and {nitish-kumar|Nitish Kumar} left the Janata Dal with it. In 2003 most of it went into the JD(U).",
+    "s": [
+     "w-samata"
+    ]
+   },
+   "find": "Samata Party"
+  },
+  "rss": {
+   "in": "other",
+   "name": "Rashtriya Swayamsevak Sangh",
+   "short": "RSS",
+   "life": "Since 1925",
+   "group": "rss",
+   "none": "other",
+   "text": {
+    "t": "Volunteers who meet every day for exercise and lessons, for a Hindu nation. Many leaders of the Jana Sangh and the BJP came from it. The government has banned it three times.",
+    "s": [
+     "w-rss"
+    ]
+   }
+  },
+  "vhp": {
+   "in": "other",
+   "name": "Vishva Hindu Parishad",
+   "short": "VHP",
+   "life": "Since 1964",
+   "group": "vhp",
+   "none": "other",
+   "text": {
+    "t": "The World Council of Hindus, close to the RSS. With its youth, the Bajrang Dal, it led the campaign for the temple at Ayodhya.",
+    "s": [
+     "w-vhp"
+    ]
+   }
+  },
+  "abvp": {
+   "in": "other",
+   "name": "Akhil Bharatiya Vidyarthi Parishad",
+   "short": "ABVP",
+   "life": "Since 1949",
+   "none": "other",
+   "text": {
+    "t": "The students’ organisation of the RSS. It stands in elections at universities, not for a parliament.",
+    "s": [
+     "w-abvp"
+    ]
+   },
+   "find": "ABVP|Akhil Bharatiya Vidyarthi"
+  },
+  "bms": {
+   "in": "other",
+   "name": "Bharatiya Mazdoor Sangh",
+   "short": "BMS",
+   "life": "Since 1955",
+   "none": "other",
+   "text": {
+    "t": "The trade union close to the RSS, founded by {dattopant-thengadi|Dattopant Thengadi}.",
+    "s": [
+     "w-bms",
+     "w-thengadi"
+    ]
+   },
+   "find": "Bharatiya Mazdoor Sangh"
+  },
+  "kisan-sabha": {
+   "in": "other",
+   "name": "All India Kisan Sabha",
+   "life": "Since 1936",
+   "none": "other",
+   "text": {
+    "t": "The peasants’ union of all India. Its first president was {sahajanand-saraswati|Swami Sahajanand Saraswati}. Later the communists led it.",
+    "s": [
+     "w-sahajanand",
+     "w-tebhaga"
+    ]
+   },
+   "find": "Kisan Sabha"
+  },
+  "dravidar-kazhagam": {
+   "in": "other",
+   "name": "Dravidar Kazhagam",
+   "life": "Since 1944",
+   "state": "tamil-nadu",
+   "group": "dravidian-parties",
+   "none": "other",
+   "text": {
+    "t": "The movement of {e-v-ramasamy|Periyar E. V. Ramasamy} against caste and the power of the Brahmins. The DMK broke away from it in 1949.",
+    "s": [
+     "w-dk"
+    ]
+   },
+   "find": "Dravidar Kazhagam"
+  },
+  "maoists": {
+   "in": "other",
+   "name": "The Naxalites and the CPI (Maoist)",
+   "life": "Since 1967",
+   "group": "naxalites",
+   "none": "other",
+   "text": {
+    "t": "The armed movement that began at Naxalbari. In 2004 its two biggest groups became the CPI (Maoist), which the government banned in 2009.",
+    "s": [
+     "w-cpimaoist",
+     "w-maoist"
+    ]
+   }
+  },
+  "razakars": {
+   "in": "other",
+   "name": "Razakars",
+   "life": "1938–1948",
+   "state": "telangana",
+   "none": "other",
+   "text": {
+    "t": "The militia of the Majlis in Hyderabad, led by {kasim-razvi|Kasim Razvi}. It ended when the Indian army marched in.",
+    "s": [
+     "w-razakars"
+    ]
+   },
+   "find": "Razakar"
+  },
+  "nnc": {
+   "in": "other",
+   "name": "Naga National Council",
+   "short": "NNC",
+   "life": "Since 1946",
+   "state": "nagaland",
+   "none": "other",
+   "text": {
+    "t": "Under {angami-zapu-phizo|Angami Zapu Phizo} it declared the Nagas independent and held a vote of its own in 1951.",
+    "s": [
+     "w-nnc"
+    ]
+   },
+   "find": "Naga National Council|\\bNNC\\b"
+  },
+  "nscn": {
+   "in": "other",
+   "name": "National Socialist Council of Nagaland",
+   "short": "NSCN",
+   "life": "Since 1980",
+   "state": "nagaland",
+   "none": "other",
+   "text": {
+    "t": "Founded by Isak Swu, {thuingaleng-muivah|Thuingaleng Muivah} and S. S. Khaplang against the Shillong Accord. Since 1997 there has been a truce with the part of Swu and Muivah.",
+    "s": [
+     "w-nscn"
+    ]
+   },
+   "find": "NSCN"
+  },
+  "ulfa": {
+   "in": "other",
+   "name": "United Liberation Front of Asom",
+   "short": "ULFA",
+   "life": "1979–2023",
+   "state": "assam",
+   "none": "other",
+   "text": {
+    "t": "Fought with arms for an independent Assam and was banned in 1990. The part that wanted to talk signed a peace accord in December 2023 and was dissolved. Another part goes on.",
+    "s": [
+     "w-ulfa"
+    ]
+   },
+   "find": "\\bULFA\\b|United Liberation Front"
+  },
+  "hurriyat": {
+   "in": "other",
+   "name": "All Parties Hurriyat Conference",
+   "life": "Since 1993",
+   "state": "jammu-and-kashmir",
+   "none": "other",
+   "text": {
+    "t": "A union of groups in Kashmir that do not want to belong to India. It has kept away from elections.",
+    "s": [
+     "w-hurriyat",
+     "k-crs-kashmir02"
+    ]
+   },
+   "find": "Hurriyat"
+  }
+ }
+}

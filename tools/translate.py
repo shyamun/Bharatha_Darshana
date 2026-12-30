@@ -33,7 +33,8 @@ CONTENT = ROOT / "content"
 
 # What is not text for a reader, in any file
 CODES = {"s", "id", "chapter", "state", "touches", "start", "people", "camp", "kind", "side", "url", "src", "license", "credit", "u", "k!", "from!",
-         "events", "states!", "cast", "later", "code", "pin", "read", "faces!", "front", "at", "o", "of", "paper", "noPage", "sure", "full", "thin", "long", "e"}
+         "events", "states!", "cast", "later", "code", "pin", "read", "faces!", "front", "at", "o", "of", "paper", "noPage", "sure", "full", "thin", "long", "e",
+         "icon", "in", "none", "find", "group"}
 LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")
 
 
@@ -376,7 +377,7 @@ def check(lang):
 def names():
     """Every file with text for readers, without .json, in the order of the site."""
     index = read("index")
-    found = ["index", "states", "about", "people"]
+    found = ["index", "states", "about", "people", "parties"]
     found += [f"{folder}/{p.stem}" for folder in ("lives", "groups") for p in sorted((CONTENT / folder).glob("*.json")) if "." not in p.stem]
     found += [f"chapters/{c['n']}" for c in index["chapters"] if c["ready"]]
     found += [f"synopses/{c['n']}" for c in index["chapters"] if c["ready"]]

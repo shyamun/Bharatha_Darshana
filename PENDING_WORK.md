@@ -240,6 +240,12 @@ Still open:
 - Seven facts on which the sources differ were left as they are. They are listed at the end of the same document.
 - Rule 8 of the editorial policy leaves out private life. A few lives of living people have a sentence of that kind from Itihāsa, for example the early marriage of Narendra Modi and the kidney that Lalu Prasad got from his daughter. The owner may want to take them out.
 
+### The parties and their symbols
+
+- No good source was found yet for the symbol of the Jharkhand Party, the Ganatantra Parishad, the Praja Parishad, the Bangla Congress and the GNLF. The page says so.
+- The symbols of 1951 rest on a blog that repeats the list of the Election Commission. Its own list of that year was not found as text. The lists of 1975, 1979, 1989, 2016, 2023 and 2024 were read at the source.
+- Recognised parties that act in no story and led no government are not in the list yet, for example the RLP, the Goa Forward Party, the DMDK and Apna Dal.
+
 ### Features that can come later
 
 - A timeline across all chapters, with the two headlines for each year

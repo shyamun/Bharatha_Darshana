@@ -52,8 +52,8 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
   const { files, pages } = await read(`${folder}pages.json`);
   const onDisk = (await readdir(join(ROOT, folder))).filter((f) => f.endsWith('.json') && f !== 'pages.json').map((f) => f.slice(0, -5)).sort();
   say(same(onDisk, files.split(' ').sort()), 'pages.json names every file of the index');
-  const [{ people }, { sections }, { states }, { chapters }] = await Promise.all(['people', 'about', 'states', 'index'].map(own));
-  const english = { people: (await read('content/people.json')).people, states: (await read('content/states.json')).states };
+  const [{ people }, { sections }, { states }, { chapters }, { parties }] = await Promise.all(['people', 'about', 'states', 'index', 'parties'].map(own));
+  const english = { people: (await read('content/people.json')).people, states: (await read('content/states.json')).states, parties: (await read('content/parties.json')).parties };
   const also = (text) => (lang === 'en' ? '' : ` ${text}`);           // the English name belongs to the title
   const made = new Map();
   let n = 0;
@@ -63,7 +63,12 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
     const [, kind, rest] = address.match(/^(chapter|state|person|group|\d+)-(.+)$/) || [];
     let data;
     let head;
-    if (!kind) { data = { sections }; head = [walk(data, paths.split(' ')[0]).title]; }
+    if (address === 'parties') {
+      data = { parties };
+      const [first] = paths.split(' ');
+      const p = walk(data, first);
+      head = [p.name + also(walk(english, first).name), p.short || '', p.state ? states[p.state].name : '', p.life];
+    } else if (!kind) { data = { sections }; head = [walk(data, paths.split(' ')[0]).title]; }
     else if (kind === 'person') {
       data = people[rest];
       if (paths.includes('life.')) data = { ...data, life: await own(`lives/${rest}`) };
@@ -79,8 +84,8 @@ for (const [lang, chapterWord] of [['en', 'Chapter'], ['kn', 'ಅಧ್ಯಾಯ
     add(head[0]);
     add(head.slice(1).join(' '));
     for (const path of paths.split(' ')) {
-      const text = unlink(said(walk(data, path)));
-      if (!text && address !== 'about') { empty += 1; console.log(`  nothing at ${address} ${path}`); }
+      const text = /^parties\.[^.]+$/.test(path) ? '' : unlink(said(walk(data, path)));
+      if (!text && !['about', 'parties'].includes(address)) { empty += 1; console.log(`  nothing at ${address} ${path}`); }
       add(text);
     }
     // Nothing is left out: every piece of text in the files of the chapters and events is a passage. The words in the head of a

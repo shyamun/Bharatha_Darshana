@@ -7,7 +7,7 @@ import { content, language, t } from './i18n.js';
 import { prefs, setPref } from './settings.js';
 import { covered } from './place.js';
 
-const TABS = { home: 'c', events: 'e', states: 's', people: 'p', about: 'a' };
+const TABS = { home: 'c', events: 'e', states: 's', people: 'p', parties: 'g', about: 'a' };
 const FIRST = 10;                    // pages shown at once
 const PLACES = 3;                    // places shown for one page
 const asked = Object.fromEntries(Object.keys(TABS).map((tab) => [tab, { text: '', shown: FIRST }]));     // kept, so that Back finds the results again
@@ -193,7 +193,7 @@ function whereIs(path, data) {
   if (a === 'facts') return b === 'steps' ? part('ev.days', data.facts.steps[c]) : t('ev.numbers');
   if (a === 'chapters') return data.begin ? t('ev.story') : part('state.facts', data.chapters[b][c]);
   if (a === 'begin' || a === 'end') return part(`group.${a}`, data[a][b]);
-  if (a === 'sections') return '';
+  if (a === 'sections' || a === 'parties') return '';
   return t({ news: 'home.papers', numbers: 'ev.numbers', before: 'ch.before', disputed: 'ev.disputed', agree: 'sides.agree', tellings: 'sides.title', outside: 'ev.outside', who: 'ch.who', stands: 'ch.stands', care: 'ev.care' }[a] || 'find.short');
 }
 
@@ -249,7 +249,9 @@ function textOf(x, list) {
 async function result({ page, places }, list) {
   const some = choose(places);
   const data = some.length ? await dataOf(page.address, some.some((x) => x.path.startsWith('life.'))) : null;
-  const head = page.address === 'about' ? { title: walk(data || await content('about'), page.paths[0]).title, above: t('nav.about') } : await headOf(page.address);
+  const first = page.paths[0];               // these two pages hold many things, each with a title of its own
+  const inside = { about: 'title', parties: 'name' }[page.address];
+  const head = inside ? { title: walk(data || await content(page.address), first)[inside], above: t(`nav.${page.address}`) } : await headOf(page.address);
   const lines = some.map((x) => {
     const passage = textOf(walk(data, x.path), list);
     if (!pieces(passage).some((y) => list.some((want) => fits(y.word, want)))) return '';       // a saved copy of the page that is older than the index
@@ -257,7 +259,7 @@ async function result({ page, places }, list) {
     return `<li><a href="#${page.address}" data-place="${x.path}">${label ? `<b>${esc(label)}</b>` : ''}<span>${marked(stretch(passage, list), list)}</span></a></li>`;
   }).join('');
   const more = places.length - some.length;
-  return `<li class="hit" data-keep><p class="when">${esc(head.above)}</p><h3><a href="#${page.address}"${page.address === 'about' ? ` data-place="${page.paths[0]}"` : ''}>${marked(head.title, list)}</a></h3>
+  return `<li class="hit" data-keep><p class="when">${esc(head.above)}</p><h3><a href="#${page.address}"${inside ? ` data-place="${first}"` : ''}>${marked(head.title, list)}</a></h3>
     ${lines ? `<ul class="spots">${lines}</ul>` : `<p class="line">${marked(head.line || '', list)}</p>`}
     ${more > 0 ? `<p class="line">${t(more === 1 ? 'find.moreOne' : 'find.more', { n: more })}</p>` : ''}</li>`;
 }
@@ -321,7 +323,7 @@ const shows = (el) => el.getClientRects().length > 0;
 async function remember(address, path, list) {
   const data = await dataOf(address, path.startsWith('life.'));
   const x = walk(data, path);
-  const lines = path.startsWith('sections.') && x.title ? [x.title] : leaves(x).map(unlink);
+  const lines = x.title && path.startsWith('sections.') ? [x.title] : x.name && path.startsWith('parties.') ? [x.name] : leaves(x).map(unlink);
   const count = (line) => { const here = pieces(line); return list.filter((want) => here.some((y) => fits(y.word, want))).length; };
   const line = lines.reduce((a, b) => (count(b) > count(a) ? b : a), lines[0]);
   return { address, line: flat(line), words: list };

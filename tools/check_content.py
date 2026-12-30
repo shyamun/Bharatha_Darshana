@@ -321,6 +321,30 @@ def check_group(gid, group):
         check_enough(at, [i for part in parts[f"chapters.{n}"] for b in part["p"] for i in b.get("s", [])], *SOURCES["group"])
 
 
+def check_parties():
+    """The list of the parties and groups: what each is, and its election symbol or the reason why it has none."""
+    parties = (load(CONTENT / "parties.json") or {}).get("parties", {})
+    drawn = set(re.findall(r"^  (\w+): '", (ROOT / "assets" / "js" / "symbols.js").read_text(encoding="utf-8"), re.M))
+    for pid, p in parties.items():
+        w = f"parties.{pid}"
+        check_text(f"{w}.name", p.get("name"))
+        if p.get("in") not in ("country", "state", "past", "other"):
+            err(w, "in says where it belongs: country, state, past or other")
+        if p.get("in") == "state" and "state" not in p or p.get("state", "kerala") not in states:
+            err(w, "needs the state in which it stands")
+        if "group" in p and p["group"] not in next_story.GROUPS or "find" not in p and "group" not in p:
+            err(w, "group is a name of tools/groups.json. Without one the party needs find, the words by which a program finds it in an event")
+        if bool(p.get("symbols")) == (p.get("none") in ("other", "before", "unknown")):
+            err(w, "needs its symbols, or none with other (stands in no election), before (older than the symbols) or unknown")
+        for i, x in enumerate(p.get("symbols", [])):
+            check_block(f"{w}.symbols[{i}]", x, ("k",))
+            if x.get("icon") not in drawn:
+                err(f"{w}.symbols[{i}]", f"assets/js/symbols.js has no drawing {x.get('icon')}")
+        check_told(f"{w}.text", p.get("text", {}), names=True)
+    if (CONTENT / "named.json").read_text(encoding="utf-8") != make_lists.build_named():
+        err("content/named.json", "is old. Run python3 tools/make_lists.py")
+
+
 def check_numbers(where, numbers, low, high):
     if not low <= len(numbers) <= high:
         err(where, f"needs {low} to {high} numbers, has {len(numbers)}")
@@ -649,6 +673,8 @@ for path in lives:
 groups = english("groups")
 for path in groups:
     check_group(path.stem, load(path) or {})
+
+check_parties()
 
 if {p.name: p.read_text(encoding="utf-8") for p in (CONTENT / "sources").glob("*.json")} != make_lists.build_sources():
     err("content/sources", "is old. Run python3 tools/make_lists.py")

@@ -15,7 +15,7 @@ import sys
 import make_lists
 from make_lists import CONTENT, LANGUAGES, ROOT
 
-MADE = ("content/list", "content/search/", "content/sources/", "offline-files.js", make_lists.VERSION_FILE, *(f"content/i18n/{x}.done.json" for x in LANGUAGES))
+MADE = ("content/list", "content/named.json", "content/search/", "content/sources/", "offline-files.js", make_lists.VERSION_FILE, *(f"content/i18n/{x}.done.json" for x in LANGUAGES))
 SOURCES = "content/sources.json"
 GUIDE = "EXPAND_THE_STORY.md"      # its part "Where it stands now" is made too, the rest of it is not
 

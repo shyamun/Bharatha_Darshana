@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '665ee276d0a5';
+self.VERSION = '0ce8180346d0';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -99,6 +99,7 @@ self.FILES = [
  "assets/js/place.js",
  "assets/js/search.js",
  "assets/js/settings.js",
+ "assets/js/symbols.js",
  "assets/js/util.js",
  "assets/js/version.js",
  "assets/js/views/about.js",
@@ -107,6 +108,7 @@ self.FILES = [
  "assets/js/views/events.js",
  "assets/js/views/groups.js",
  "assets/js/views/home.js",
+ "assets/js/views/parties.js",
  "assets/js/views/people.js",
  "assets/js/views/states.js",
  "content/about.json",
@@ -588,6 +590,8 @@ self.FILES = [
  "content/lives/vijay.json",
  "content/lives/vinayak-damodar-savarkar.json",
  "content/lives/vinoba-bhave.json",
+ "content/named.json",
+ "content/parties.json",
  "content/people.json",
  "content/search/0.json",
  "content/search/1.json",
@@ -650,6 +654,7 @@ self.FILES = [
  "content/sources/7.json",
  "content/sources/8.json",
  "content/sources/9.json",
+ "content/sources/parties.json",
  "content/sources/people.json",
  "content/sources/states.json",
  "content/states/andaman-and-nicobar-islands.json",
@@ -1190,6 +1195,7 @@ self.TONGUES = {
   "content/lives/vijay.kn.json",
   "content/lives/vinayak-damodar-savarkar.kn.json",
   "content/lives/vinoba-bhave.kn.json",
+  "content/parties.kn.json",
   "content/people.kn.json",
   "content/search/kn/0.json",
   "content/search/kn/1.json",

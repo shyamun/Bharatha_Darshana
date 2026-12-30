@@ -169,6 +169,8 @@ Save after steps 3, 4 and 6 as well, and write the word that says where you are 
 
 The owner wants only groups that were “important and relevant for many years” or “very influencing”, and those “much more”, with “almost all events”.
 
+**The list of all of them** is the tab Parties, `content/parties.json`: every party and group that acts in the stories of this site or governs a state, with its years, its election symbol and one to three sentences. A symbol needs a source, best a list of the Election Commission, and its years only where a source gives them. The drawings are in `assets/js/symbols.js`; they are made for this site and are not the Commission's artwork. A group that never stood in an election has none, and the page says so. When a group gets its page, the entry leads there by its `group`.
+
 **Who gets a page:** a party or organisation that shaped the country, or ruled or moved a state, for about twenty years or longer, or that turned its course once and for all. It must act in the stories of this site, not only comment on them. A smaller group gets no page. It is explained in half a line where it appears.
 
 **The list** (behind each name the number of event pages today whose story or days name it):
