@@ -6,6 +6,7 @@
 - **Their election symbols**, 68 drawings. A party that had several shows them with their years: the Congress its hand, the calf and cow, and the two bullocks. The drawings are simple icons made for this site, half of them for [India Election Results](https://github.com/shyamun/india-election-results), and not the artwork of the Election Commission. Which symbol belongs to which party was read in the notifications of the Commission from 1975 to 2024. Where no good source was found, the page says so.
 - The list of the main groups has moved here from the tab People, and so have the pages of the groups. The search has its bar in this tab too.
 - **The work on the full stories is divided now:** one session has the events and the pages of the chapters, another one the people and the parties. [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md) has the list of the 160 famous and influential people who are told in full, the prime ministers first. Whoever strikes or adds a name there changes the order of the work.
+- **All fifteen Prime Ministers are told in full**, from Nehru to Modi, each in English and in Kannada: 680 to 2,480 words, about 20,200 together, with their sources. The page of the Congress has its years from 1885 to 1947.
 - Checked: `check_content.py`, the search, the update for returning readers, all pages drawn in both languages, and the look of the tab at laptop and phone width with a simple renderer. Not checked: a real browser and a real phone, and the Kannada by a second reader.
 
 ## 0.28: The site in a real browser (30 December 2026)
