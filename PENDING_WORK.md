@@ -181,7 +181,6 @@ Also open:
 - The full words of Durga Bhagwat at Karad, in Marathi. The page gives only the sense of her speech.
 - More stories from the states, if the owner wants them: Bihar under water in August 1975, the mine of Chasnala, Odisha and Nandini Satpathy, West Bengal in 1977.
 - Pictures for people who have none.
-- A look at every page in a real browser, on a laptop and on a phone, and the nine test parts in `tools/test_app.mjs`.
 
 ### Chapter 4
 
@@ -192,7 +191,6 @@ Also open:
 - The state stories have no newspaper reports of the time yet, apart from Sikkim. The Economic Weekly and The Modern Review of those years are the first places to look.
 - Pictures for people who have none.
 - Views from each side for Kanu Sanyal and V. V. Giri.
-- A look at every page in a real browser, on a laptop and on a phone, and the nine test parts in `tools/test_app.mjs`.
 
 ### Chapter 3
 
@@ -233,7 +231,6 @@ An English text that is changed later has to be changed in Kannada too: `check_c
 Still open:
 
 - Somebody who reads Kannada every day should read a few pages. The translation has not been read by a second person.
-- The Kannada letters have not been looked at in a real browser yet, on a laptop or on a phone.
 
 ### The whole lives of the people
 
@@ -251,9 +248,6 @@ Still open:
 
 ### Small things in the code
 
-- The new list of the states and the folded lists on the page of a state (version 0.18) were checked without a real browser. The search bars, a whole life, the settings and the link to the election results (version 0.20) were seen in one on the live site, but `tools/test_app.mjs` has not been run on versions 0.20 and 0.21. Run it where a browser is installed.
-- The tab Events (version 0.25) was checked without a real browser: look at it on a laptop and on a phone, in both languages, and run the new part `events` of `tools/test_app.mjs`, which has never run.
 - The pictures in the README (`docs/pictures/`) were taken before version 0.20. They still show the tab “Story”, the long top bar and no search.
-- The test `story` asks that the start page does not name a side. One number of Chapter 10 there is called “Seats of the four Left parties”.
 - The names on the map of the states still leave out Chandigarh, Assam and Nagaland, where there is no room for the letters.
 - "Chapters" in the menu opens the home page. It could remember the chapter that was read last.

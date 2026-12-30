@@ -65,7 +65,7 @@ export async function person(id) {
     title: p.name,
     html: `<article${tongue(life ? `lives/${id}` : 'people')}><header class="head person"><div class="in"><div class="portrait">${picture(p, 240)}</div><div class="names">
       <p class="crumbs"><a href="#people">${t('nav.people')}</a></p>
-      <h1 tabindex="-1">${esc(p.name)}</h1><p class="years">${esc(p.life)}<span>${esc(p.role)}</span></p></div>
+      <h1 tabindex="-1" style="--letters:${Math.max(...p.name.split(/[\s-]+/).map((w) => w.length))}">${esc(p.name)}</h1><p class="years">${esc(p.life)}<span>${esc(p.role)}</span></p></div>
       <div class="life">${bio}${pageTools(p.name)}${credit}</div></div></header>
       ${draftNote(life ? `lives/${id}` : 'people')}
       ${whole ? jump([['story', t('people.life')], ...(life === 'failed' ? [] : [['know', t('people.know')]]), ...(events || places ? [['appears', t('people.events')]] : []), ...(seen ? [['sides', t('sides.short')]] : []), ['sources', t('sources.title')]]) : ''}${whole}

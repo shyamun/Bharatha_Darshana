@@ -13,11 +13,11 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Next:**
 
-1. The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that.
-2. The event *The Cripps Mission* (Chapter 1).
-3. The event *The Bengal famine* (Chapter 1).
-4. The event *Bose’s army and the Red Fort trials* (Chapter 1).
-5. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
+1. The event *The Cripps Mission* (Chapter 1).
+2. The event *The Bengal famine* (Chapter 1).
+3. The event *Bose’s army and the Red Fort trials* (Chapter 1).
+4. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
+5. The event *The elections of 1945–46* (Chapter 1).
 
 **How far:** 4 of 814 pieces are told in full. Chapter 1: 3 of 80 pieces. Chapter 2: 1 of 56 pieces.
 <!-- end of progress -->
@@ -29,7 +29,7 @@ This part is for whoever opens the file: what is being worked on and where, what
 1. Read this file. Read [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md) and, before the first Kannada line, [docs/KANNADA.md](docs/KANNADA.md). Leave the rest of the repository closed until you need it.
 2. Look at section 8. The first line without a tick is the job.
 3. Run `python3 tools/next_story.py`. It says how far everything is, what is being worked on, and the next piece.
-4. `git ls-remote --heads origin 'claude/expand-*'`. If a branch is there that is not merged, continue on it. If not, start one from the newest `main`, for example `claude/expand-chapter-1`.
+4. Find the branch: `git fetch origin && git branch -r --no-merged origin/main --sort=-committerdate | head -3`. If the newest one holds work on this guide, continue on it, whatever its name is. A session that was given a branch of its own brings that work onto it first: `git merge --ff-only origin/<branch>`. If there is none, start from the newest `main`, for example `claude/expand-chapter-1`.
 5. Finish one piece completely (section 5) before you begin another. A piece is one event, one person, one chapter page, or the part of one group in one chapter.
 
 ## 2. What a full story is
@@ -155,7 +155,7 @@ A page grows with the chapters: when chapter 3 is done, each group gets its part
 Tick a line when the whole step is merged.
 
 - [x] **Preparation** (section 7), pull request 13
-- [ ] **Three samples:** the event `1/quit-india`, the person `pc-joshi` (on 23 event pages and without a life), and the group Muslim League in chapters 1 and 2. Then stop. The owner reads them and says whether the length and the tone are right. Write his answer into section 10.
+- [x] **Three samples**, pull request 14: the event `1/quit-india`, the person `pc-joshi` and the group Muslim League in chapters 1 and 2. The owner has judged them (section 10)
 - [ ] Chapter 1 (1942–1947)
 - [ ] Chapter 2 (1947–1950)
 - [ ] Chapter 3 (1950–1964)
@@ -179,6 +179,7 @@ One session at a time is best. If two work at once, they share the branch and th
 - One branch and one pull request for each step of section 8. Open the pull request with the first finished piece and keep a list of the finished ones in it.
 - `main` is the live site. **Merge only when the owner says so for that pull request.** He may want it after some pieces already; every finished piece can go live. No open claim and no error may be left then. Every merge makes returning readers load the whole site again, so do not ask for one after each piece.
 - For each pull request one entry at the top of [Changes.md](Changes.md): a new version, which pieces are told in full, which facts were corrected on other pages, what was not found. Bring section 8 and [PENDING_WORK.md](PENDING_WORK.md) up to date in the same pull request.
+- Before a merge, run `node tools/test_app.mjs` too, where a browser is installed. It opens every page in both languages. Its parts can run side by side (`node tools/test_app.mjs pages`, `node tools/test_app.mjs story news` and so on), then it takes about a minute and a half.
 - After a merge, look at two or three of the new pages on the live site, at the width of a laptop and of a phone, in both languages.
 - Tell the owner in a few plain sentences: what is finished, what comes next, and whether something waits for him.
 
@@ -200,3 +201,4 @@ Corrected after the three samples, which cost about twice what was first thought
 What the owner decided:
 
 - 30 December 2026: groups are parties and organisations, only the important ones, with almost all their events.
+- 31 December 2026, about the three samples: their length and their tone are right, and Chapter 1 begins. They are the measure for every piece that follows.
