@@ -104,7 +104,7 @@ def build_sources():
             events = list(english(f"events/{c['n']}").values())
             told = {issue(x["s"][0])[0] for ev in events for x in ev.get("news", [])}       # and what we know about the papers
             need[str(c["n"])] = cited([read(f"chapters/{c['n']}.json"), events, [papers[k] for k in sorted(told)]])
-    return {f"{name}.json": '{"sources": {\n' + ",\n".join(f"{json.dumps(sid)}: {json.dumps(every[sid], ensure_ascii=False)}" for sid in sorted(set(ids))) + "\n}}\n"
+    return {f"{name}.json": '{"sources": {\n' + ",\n".join(f"{json.dumps(sid)}: {json.dumps(every[sid], ensure_ascii=False)}" for sid in sorted(set(ids) & set(every))) + "\n}}\n"
             for name, ids in need.items()}
 
 
