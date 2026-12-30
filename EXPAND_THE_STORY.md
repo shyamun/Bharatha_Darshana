@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The Cripps Mission* (Chapter 1), the event *Quit India* (Chapter 1), the event *The Bengal famine* (Chapter 1), the event *Bose’s army and the Red Fort trials* (Chapter 1), on 30 December 2026.
+**Finished last:** The event *The Cripps Mission* (Chapter 1), the event *Quit India* (Chapter 1), the event *The Bengal famine* (Chapter 1), the event *Bose’s army and the Red Fort trials* (Chapter 1), the event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1), on 30 December 2026.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Calcutta, Noakhali, Bihar* (Chapter 1).
 5. The event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1).
 
-**How far:** 4 of 355. Chapter 1: 4 of 19.
+**How far:** 5 of 355. Chapter 1: 5 of 19.
 
 ### People
 
@@ -37,7 +37,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The life of *Jyoti Basu*.
 5. The life of *Vallabhbhai Patel*.
 
-**How far:** 1 of 308. Chapter 1: 1 of 51.
+**How far:** 1 of 308. Chapter 1: 1 of 53.
 
 ### Groups and chapter pages
 
