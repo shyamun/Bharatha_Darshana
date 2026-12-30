@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The Cripps Mission* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
 **Finished last:** The event *Quit India* (Chapter 1), on 30 December 2026.
 
 **Next:**
 
-1. The event *The Bengal famine* (Chapter 1).
-2. The event *Bose’s army and the Red Fort trials* (Chapter 1).
-3. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
-4. The event *The elections of 1945–46* (Chapter 1).
-5. The event *The naval mutiny* (Chapter 1).
+1. The event *The Cripps Mission* (Chapter 1).
+2. The event *The Bengal famine* (Chapter 1).
+3. The event *Bose’s army and the Red Fort trials* (Chapter 1).
+4. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
+5. The event *The elections of 1945–46* (Chapter 1).
 
 **How far:** 1 of 355. Chapter 1: 1 of 19.
 
@@ -99,7 +99,7 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full"` with the day in its file, like `"full": "2026-12-30"`. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
 
-**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. So the weight of an event decides where it lies in its range. One that turned the way of the whole country, or of a state for good, may have up to 3,000 words in 14 parts. Its file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. So the weight of an event decides where it lies in its range. One that turned the way of the whole country, or of a state for good, may have up to 3,000 words in 14 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
 
 **Is there too little to know?** Then the story stays shorter, down to 500 words for an event and 300 for a person, and the file gets `"thin": "what was looked for and not found"`. A short true story is finished work. A stretched one is not.
 
