@@ -1,3 +1,3 @@
-# harkishan-singh-surjeet
+# prakash-karat
 2026-12-31 claude/expand-people facts
 
