@@ -481,7 +481,7 @@
 "vinoba-bhave": {"name": "Vinoba Bhave", "role": "Gandhi’s disciple, who walked for gifts of land", "camp": "centre", "first": 3, "places": ["maharashtra"], "life": 1},
 "bakshi-ghulam-mohammad": {"name": "Bakshi Ghulam Mohammad", "role": "Prime Minister of Kashmir, 1953–63", "camp": "outside", "first": 3, "places": ["jammu-and-kashmir"]},
 "dalai-lama": {"name": "The 14th Dalai Lama", "role": "Spiritual leader of Tibet, in India since 1959", "camp": "outside", "img": {"src": "assets/img/people/dalai-lama.webp"}, "first": 3, "places": ["himachal-pradesh"]},
-"j-b-kripalani": {"name": "J. B. Kripalani", "role": "Gandhian, Congress president in 1947, later in opposition", "camp": "outside", "img": {"src": "assets/img/people/j-b-kripalani.webp"}, "first": 3, "places": ["bihar"]},
+"j-b-kripalani": {"name": "J. B. Kripalani", "role": "Gandhian, Congress president in 1947, later in opposition", "camp": "outside", "img": {"src": "assets/img/people/j-b-kripalani.webp"}, "first": 3, "places": ["bihar"], "life": 1},
 "potti-sriramulu": {"name": "Potti Sriramulu", "role": "Gandhian who fasted to death for Andhra", "camp": "outside", "img": {"src": "assets/img/people/potti-sriramulu.webp"}, "first": 3, "places": ["andhra-pradesh"], "life": 1},
 "s-m-joshi": {"name": "S. M. Joshi", "role": "Socialist, secretary of the Samyukta Maharashtra Samiti", "camp": "left", "first": 3, "places": ["maharashtra"]},
 "p-k-atre": {"name": "P. K. Atre", "role": "Writer, editor of the daily Maratha", "camp": "outside", "first": 3, "places": ["maharashtra"]},
