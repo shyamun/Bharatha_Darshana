@@ -3,13 +3,12 @@
 import { $, $$, esc, icon } from '../util.js';
 import { content, t } from '../i18n.js';
 import { loadSources, sourceList } from '../cite.js';
-import { groupList } from './groups.js';
 import { draftNote, duo, flipTo, jump, pageTools, para, personCard, picture, rich, sides, storyText, tag, tongue } from '../parts.js';
 
 const CAMPS = ['left', 'centre', 'right', 'outside', 'british'];
 
 export async function people() {
-  const [{ people: all, groups: parties }, index] = await Promise.all([content('list'), content('index')]);
+  const [{ people: all }, index] = await Promise.all([content('list'), content('index')]);
   const group = (title, text, first) => {
     const cards = Object.entries(all).filter(([, p]) => (p.first || 0) === first).map(([id, p]) => `<div data-camp="${p.camp}">${personCard(id, p)}</div>`).join('');
     return cards ? `<section class="people-group"><h2>${title}</h2><p>${text}</p><div class="who-cards">${cards}</div></section>` : '';
@@ -19,7 +18,7 @@ export async function people() {
   return {
     title: t('nav.people'),
     html: `<header class="head"><div class="in one"><div class="head-text"><h1 tabindex="-1">${t('people.title')}</h1><p class="lead">${t('people.lead')}</p></div></div></header>
-      ${draftNote('people')}<div class="in people-list">${groupList(parties)}${groups}
+      ${draftNote('people')}<div class="in people-list">${groups}
       <div class="only-camp"><p>${t('people.filter')}</p><div class="chips" role="group" aria-label="${t('people.filter')}">${chips}</div></div></div>`,
     ready(main) {
       $('.chips', main).addEventListener('click', (e) => {

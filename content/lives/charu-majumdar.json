@@ -1,50 +1,91 @@
 {
- "from": "charu-majumdar",
  "story": [
   {
-   "h": "A landowner’s son turned communist",
-   "d": "1918–1964",
+   "h": "The landowner’s son",
+   "d": "1918–1948",
    "p": [
     {
-     "t": "He was born in Siliguri in 1918, in a family of landowners. He joined the Communist Party of India during the national movement and worked among the peasants of north Bengal. Reports say he was active during the Bengal famine of 1943 and in the Tebhaga movement of 1946, when sharecroppers demanded two-thirds of the crop instead of half. When the party split in 1964 he went with the new Communist Party of India (Marxist).",
+     "t": "He was born on 15 May 1918 into a family of landowners in the north of Bengal and grew up in Siliguri. His father, a man of the Congress, had fought the British. The son passed his school examination in the first division, but he left college and organised the men and women who roll bidis. In 1939 he joined the Communist Party, which was banned, and soon he had to hide from the police.",
      "s": [
-      "w-charu"
+      "w-charu",
+      "k-hg-charu"
+     ]
+    },
+    {
+     "t": "In the great famine of 1943 he led hungry people to seize the harvest. In 1946 the sharecroppers of Bengal demanded two thirds of the crop in place of half, and he worked for them in the villages around Jalpaiguri. After independence his party called for revolution and was forbidden, and he sat in jail for three years. In 1952 he married Lila Sengupta, a comrade. They had three children.",
+     "s": [
+      "w-charu",
+      "k-week-charu16"
      ]
     }
    ]
   },
   {
-   "h": "Eight papers and Naxalbari",
-   "d": "1965–1969",
+   "h": "Eight papers",
+   "d": "1964–1967",
    "p": [
     {
-     "t": "In the mid-1960s, at his house in Siliguri, he wrote eight short papers, later called the Historic Eight Documents. They said that India was ripe for revolution, that elections were a trap and that peasants should form armed bands and seize land at once.",
+     "t": "When {#3-communist-split|the party split}, he went with the CPI(M). But for him it, too, was waiting for elections. He had a sick heart, and in 1965 he lay in a hospital in Calcutta for many days. In those years, at his house in Siliguri, he wrote eight short papers. India was ripe, they said. Elections were a trap. The farmers should arm themselves, take the land and surround the towns from the villages, as Mao had done in China.",
      "s": [
-      "w-charu"
+      "w-charu",
+      "k-week-charu16",
+      "k-hg-charu"
      ]
     },
     {
-     "t": "In 1967, with {kanu-sanyal|Kanu Sanyal} and Jangal Santhal, he led the rising at Naxalbari. The CPI(M), then sharing power in Calcutta, expelled the rebels. In April 1969 they founded the Communist Party of India (Marxist–Leninist), with Majumdar as its general secretary, and the same year he went underground.",
+     "t": "In May 1967 {#4-naxalbari-1967|the farmers of Naxalbari rose}, not far from his house. {kanu-sanyal|Kanu Sanyal} led them in the villages, and Majumdar gave them the words. By the autumn the police had put the rising down. The CPI(M), which governed in Calcutta by then, threw them all out. “Naxalbari has not died and will not die”, he wrote.",
      "s": [
-      "w-charu"
+      "w-charu",
+      "w-naxalbari",
+      "p-peking67"
      ]
     }
    ]
   },
   {
-   "h": "Annihilation and death",
-   "d": "1969–1972",
+   "h": "“Only annihilation”",
+   "d": "1969–1971",
    "p": [
     {
-     "t": "Majumdar now called for the “annihilation of class enemies”: small secret squads were to kill landlords, moneylenders and policemen. Tribal farmers rose at Srikakulam in Andhra; in Calcutta students left their colleges, broke statues of reformers and killed policemen, traders and members of rival left parties. The police answered with raids and killings in custody, and the party split. Kanu Sanyal and others rejected the killing of individuals. His son has said that the line was misunderstood; a former police chief of West Bengal has said that Majumdar denied the theory but owned the idea of armed revolution.",
+     "t": "In April 1969 they founded a party of their own, the CPI (Marxist–Leninist), and he became its head. He went underground and left his wife and three children behind. Small secret troops were to kill landlords and moneylenders, and later policemen as well. At the congress of 1970 he said: “Only annihilation can solve all our problems.” His party’s slogan was: China’s chairman is our chairman.",
      "s": [
-      "w-charu"
+      "k-week-charu16",
+      "l-upadhyay75",
+      "w-cpiml69",
+      "w-maoist"
      ]
     },
     {
-     "t": "Police arrested him at a hideout in Entally, Calcutta, on 16 July 1972, and he died in the Lalbazar lock-up on 28 July. The police said he died of a heart attack; his family and followers said he had been denied his medicines or ill-treated.",
+     "t": "Students left their colleges. They killed policemen and communists of the other party, and many of them died at the hands of the police. In November 1970 even Peking told the party that it was on a wrong road: another country’s chairman could not be its chairman. Majumdar did not pass the advice on to the party, his comrades complained. From jail Kanu Sanyal and five others wrote that he was “mainly responsible”. “Secret assassination” could not be the only way. A former police chief says that Majumdar denied having ordered the murder of policemen.",
      "s": [
-      "w-charu"
+      "w-maoist",
+      "n-tm-1970-08-24",
+      "k-sen23",
+      "l-sanyal-letter72",
+      "k-week-charu16",
+      "l-karat-nax85"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twelve days",
+   "d": "July 1972",
+   "p": [
+    {
+     "t": "In June 1972 he wrote his last paper. The fight had suffered a setback, he said, and the task now was to keep the party alive. “It is the people’s interest that is the party’s interest.” In July a comrade gave his hiding place away, after torture by the police, as another comrade tells it. On 16 July 1972 they took Majumdar from a house in Calcutta. He was 54, thin and gasping for breath.",
+     "s": [
+      "p-charu-last72",
+      "w-charu",
+      "k-week-charu16"
+     ]
+    },
+    {
+     "t": "For twelve days he sat in the lock-up at Lalbazar, and he was never taken to a court, his son says. On 28 July, at four in the morning, he was dead. His heart, said the police. His children say that the police had taken his medicines away. The family has asked for an inquiry, but we have found none. Armed police stood around the place where he was cremated.",
+     "s": [
+      "w-charu",
+      "k-week-charu16",
+      "k-dna-charu"
      ]
     }
    ]
@@ -52,9 +93,11 @@
  ],
  "remains": [
   {
-   "t": "His name became shorthand for the Maoist movement of the far left, which lasted in changing forms until 2026. Supporters remember him as a champion of the landless; critics, many of them former comrades, blame his call to kill for thousands of deaths.",
+   "t": "His party broke into dozens of pieces. One of them stands in elections today, others went into the forests and fought on until {#13-chhattisgarh-2025|2026}. Thousands of villagers, policemen and rebels have died in this war. His followers honour him every 28 July as a martyr. Others who once stood beside him blame his call to kill for thousands of deaths. He began because the people who ploughed the land did not own it. Many of them still do not.",
    "s": [
-    "w-charu"
+    "w-charu",
+    "w-maoist",
+    "l-simeon17"
    ]
   }
  ],
@@ -81,5 +124,6 @@
    "t": "Sumanta Banerjee, In the Wake of Naxalbari (1980)",
    "u": "https://openlibrary.org/search?q=In+the+Wake+of+Naxalbari"
   }
- ]
+ ],
+ "full": "2026-12-31"
 }

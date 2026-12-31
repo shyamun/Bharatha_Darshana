@@ -20,7 +20,7 @@ Last updated: 30 December 2026.
 11. **The colours of the device and the layout only in the settings**, not in the top bar.
 12. **The complete site in Kannada**, as the first translation, after the life stories.
 13. **A tab Events** beside Chapters, in which every event of the chapters stands with its title and a brief synopsis in three lines.
-14. **More context, later:** “later we need to write more context about all chapters events ppl and groups that we will see later” (30 December 2026). How every session works on it is in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). The writing began on 30 December 2026, on the owner’s word. One session writes all the events, a second one can write the people at the same time. Where it stands is at the top of that file.
+14. **More context, later:** “later we need to write more context about all chapters events ppl and groups that we will see later” (30 December 2026). How every session works on it is in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). The writing began on 30 December 2026, on the owner’s word. One session writes all the events, a second one the famous and influential people and the political parties. Where it stands is at the top of that file.
 
 ## 2. Where things stand
 
@@ -234,11 +234,17 @@ Still open:
 
 ### The whole lives of the people
 
-106 of the 308 people have their whole life on their page. The names of the other 202 are in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md). Also open:
+184 of the 308 people have their whole life on their page. The names of the other 124 are in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md). Also open:
 
 - The lives lean on one Wikipedia article each. What that article does not mention rests on Itihāsa alone. The books and pages under “More to read” have not been opened for this site. They could become sources of single paragraphs.
 - Seven facts on which the sources differ were left as they are. They are listed at the end of the same document.
 - Rule 8 of the editorial policy leaves out private life. A few lives of living people have a sentence of that kind from Itihāsa, for example the early marriage of Narendra Modi and the kidney that Lalu Prasad got from his daughter. The owner may want to take them out.
+
+### The parties and their symbols
+
+- No good source was found yet for the symbol of the Jharkhand Party, the Ganatantra Parishad, the Praja Parishad, the Bangla Congress and the GNLF. The page says so.
+- The symbols of 1951 rest on a blog that repeats the list of the Election Commission. Its own list of that year was not found as text. The lists of 1975, 1979, 1989, 2016, 2023 and 2024 were read at the source.
+- Recognised parties that act in no story and led no government are not in the list yet, for example the RLP, the Goa Forward Party, the DMDK and Apna Dal.
 
 ### Features that can come later
 

@@ -1,44 +1,214 @@
 {
- "from": "m-s-golwalkar",
  "story": [
   {
-   "h": "Teacher and seeker",
-   "d": "1906–1940",
+   "h": "A teacher who went to the monks",
+   "d": "1906 – 1939",
    "p": [
     {
-     "t": "He was born at Ramtek near Nagpur on 19 February 1906. At Banaras Hindu University he took a degree in science in 1927 and a master’s degree two years later. He taught there for a time, which is how students came to call him Guruji. In 1932 he met K. B. Hedgewar, the founder of the RSS. He went back to Nagpur to study law, and in 1936 went to Sargachhi in Bengal to serve Swami Akhandananda of the Ramakrishna order. On his return Hedgewar persuaded him to give his life to the Sangh, and named him as his successor.",
+     "t": "He was born on 19 February 1906 in Ramtek near Nagpur. He studied science in Banaras and then taught zoology there. The students called him Guruji, teacher, and the name stayed with him for life. In the early thirties he met K. B. Hedgewar, a doctor from Nagpur, who had founded the RSS in 1925 to bring young Hindus together and drill them. Golwalkar became secretary of the branch in Nagpur, and a lawyer.",
      "s": [
-      "w-golwalkar"
+      "w-golwalkar",
+      "k-tp-golwalkar",
+      "w-rss"
+     ]
+    },
+    {
+     "t": "In October 1936 he left both, the law and the RSS. He went to Bengal, to an ashram of the Ramakrishna order, and served Swami Akhandananda there. A few months later he was back. Hedgewar talked to him, and he stayed with the RSS for the rest of his life.",
+     "s": [
+      "w-golwalkar",
+      "k-tp-golwalkar"
      ]
     }
    ]
   },
   {
-   "h": "Leading the Sangh",
-   "d": "1940–1948",
+   "h": "The book that would not go away",
+   "d": "1939 – 1963",
    "p": [
     {
-     "t": "He became sarsanghchalak, chief of the RSS, in 1940, at 34. In 1939 a book appeared under his name, We or Our Nationhood Defined. It argued that non-Hindus in India should adopt Hindu culture or live as subordinates without the rights of citizens, and pointed to Germany’s treatment of its Jews as a lesson. The RSS later distanced itself from the book. In 1942 he kept the RSS, as an organisation, out of the {#1-quit-india|Quit India} movement; his critics hold this against him, while his supporters say members were free to join as individuals.",
+     "t": "In 1939 a thin book came out under his name, “We, or Our Nationhood Defined”. Germany had driven out the Jews, it said, and called that race pride “at its highest”. In India the non-Hindus must “adopt the Hindu culture and language”. Or else they might stay in the country “wholly subordinated to the Hindu nation”.",
      "s": [
+      "r-golw-we",
       "w-golwalkar"
      ]
     },
     {
-     "t": "After Nathuram Godse shot Gandhi in January 1948, Golwalkar was arrested and the government banned the RSS. No court found that the Sangh had planned the murder. The ban was lifted in July 1949 after the RSS adopted a written constitution and pledged loyalty to the Constitution of India. Read {#2-rss-ban|about 1948}.",
+     "t": "His critics quote it to this day. His defenders say that Germany fills one paragraph of it, that it was written before the World War, and that his later book is the one that counts. In 1963 he said himself that it was only translated, from a Marathi book by {vinayak-damodar-savarkar|Savarkar’s} brother. Historians who looked into it do not believe that. He had called himself the author.",
      "s": [
-      "w-golwalkar"
+      "r-org-tharoor-golw",
+      "k-mas-golwalkar"
      ]
     }
    ]
   },
   {
-   "h": "The Sangh family",
-   "d": "1949–1973",
+   "h": "Chief at 34",
+   "d": "1940 – 1946",
    "p": [
     {
-     "t": "In the years that followed he travelled the country almost without pause. RSS workers helped found a students’ union, a labour union and the Vishva Hindu Parishad of 1964, and he lent some of his best organisers, among them {deendayal-upadhyaya|Deendayal Upadhyaya}, to the Jan Sangh of 1951. His speeches were collected in Bunch of Thoughts in 1966. It named Muslims, Christians and Communists as threats within the country, and was suspicious of Western-style democracy. He died in Nagpur on 5 June 1973.",
+     "t": "Hedgewar died on 21 June 1940. The new sarsanghchalak, the head of the RSS, was 34, and he remained it until he died. “We need pracharaks”, he said, again and again: men who worked for the RSS and for nothing else. In 1942 48 of them came from Lahore alone, and 52 from Amritsar. A police report of 1943 saw an organisation growing fast in all of India.",
      "s": [
+      "w-golwalkar",
+      "r-tp-golwalkar-pan"
+     ]
+    },
+    {
+     "t": "He closed its military department. When {#1-quit-india|the Congress called on the British to quit} in 1942, the RSS stayed away as an organisation. It had “scrupulously kept itself within the law”, noted the British. The Sangh had vowed to do nothing directly, he explained later. His critics have never forgiven him for it.",
+     "s": [
+      "w-golwalkar",
+      "w-rss",
+      "l-islam"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The months of Partition",
+   "d": "1947",
+   "p": [
+    {
+     "t": "He thought that the Congress gave in too soon. “If only our leaders had tarried for just six more months”, he cried out, Jinnah would have come to terms with Nehru. The young men of the RSS brought food and medicine to the camps. In September the defence minister wanted their help to find more than 20,000 abducted women. But some of them also took revenge. {vallabhbhai-patel|Patel} wrote to him a year later about the “innocent men, women and children” who had suffered.",
+     "s": [
+      "r-seshadri",
+      "r-women",
+      "w-rss"
+     ]
+    },
+    {
+     "t": "On 17 October 1947 he flew to Srinagar. The maharaja of Kashmir could not decide. Patel had wished for the visit, a writer of the RSS tells, and Golwalkar talked the maharaja out of a Kashmir of his own. Nine days later, with raiders from Pakistan on the road to his capital, {#2-kashmir-war|he signed for India}.",
+     "s": [
+      "r-seshadri",
+      "w-war47",
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Behind bars",
+   "d": "1948 – 1949",
+   "p": [
+    {
+     "t": "On 30 January 1948 he sat over his tea in Madras when the news came: {mahatma-gandhi|Gandhi} had been shot. He put the cup down. “What a misfortune for the country!” But {#2-gandhis-last-fast|the murderer} had once been in the RSS. On 4 February the government banned it, and arrested some 20,000 people, Golwalkar among the first. Patel told {jawaharlal-nehru|Nehru} that the RSS had no part in the murder itself. To Golwalkar he wrote that its speeches had been “full of communal poison”.",
+     "s": [
+      "r-gm-myths",
+      "k-ban",
+      "w-gandhi-murder",
+      "p-patel6"
+     ]
+    },
+    {
+     "t": "In December thousands of his men walked into the prisons of their own will, more than 77,000 by their own count. In the end the RSS wrote down what Patel wanted: that it accepted the Constitution and the flag, and rejected violence and secrecy. On 11 July 1949 {#2-rss-ban|the ban was lifted}. When the tongue gets caught between the teeth, he told his men, one does not break the teeth. Both are ours.",
+     "s": [
+      "r-gm-myths",
+      "k-ban",
+      "r-modi-rss"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sixty-five journeys",
+   "d": "1949 – 1966",
+   "p": [
+    {
+     "t": "He was always on the road. The RSS counts 65 journeys through the whole of India. The RSS itself was not to touch politics. But when {syama-prasad-mookerjee|Mookerjee} started {#3-first-election|a party} in 1951, he gave him his “tried and tested” men, among them {deendayal-upadhyaya|Deendayal Upadhyaya}. Others built schools, a students’ union and a union of workers. In 1952 the RSS collected almost 1.8 crore signatures against the killing of cows, and he carried them to President {rajendra-prasad|Rajendra Prasad}. In the sixties the Vishva Hindu Parishad was founded, for the Hindus of the whole world.",
+     "s": [
+      "r-tp-golwalkar-pan",
+      "r-golwalkar",
+      "w-golwalkar",
+      "w-vhp"
+     ]
+    },
+    {
+     "t": "Partition he never accepted. “If Partition is a settled fact, we are here to unsettle it”, he used to say. In February 1950, when {#2-bengal-1950|new crowds of refugees} came from the east, the RSS set up a relief society in West Bengal. When China had taken Tibet, he wrote that India had “offered Tibet on a platter”, only to call China a brother.",
+     "s": [
+      "r-golwalkar",
+      "r-tp-golwalkar-pan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Bunch of Thoughts”",
+   "d": "1966",
+   "p": [
+    {
+     "t": "His speeches became a thick book. It names three dangers inside the country: the Muslims, the Christians and the Communists. In {#2-constitution|the Constitution} he found “absolutely nothing, which can be called our own”. He wanted to do away with {#3-new-map|the states}: “One Country, One State, One Legislature, One Executive”. He did not trust elections, because people without schooling “can easily be swayed by the baser appeals of selfishness”.",
+     "s": [
+      "r-golwalkar",
+      "k-tp-golwalkar"
+     ]
+    },
+    {
+     "t": "Caste, he said in 1969, was a system in which people worked together, and it came from God. Untouchability he rejected. That same year, in Udupi, he was proud when the heads of many Hindu orders called for “the spirit of unity and equality”. The historian Ramachandra Guha called him “a reactionary bigot”. Others answer that by a Hindu nation he meant a culture that has room for everybody.",
+     "s": [
+      "k-mas-golwalkar",
+      "r-golwalkar",
+      "k-tp-golwalkar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Read out in Parliament",
+   "d": "1960 – 1969",
+   "p": [
+    {
+     "t": "Others checked what he said. After {#3-assam-1960|the riots in Assam} in 1960 he accused the Muslims there of setting Assamese and Bengali Hindus against each other. A member of the Congress who had been there told Parliament the opposite: near one town the Muslims had “sheltered and fed about 2,200 Hindus” for nearly eight days. In 1969, after {#4-gujarat-1969|the killing in Gujarat}, the communist P. Ramamurti read to the House from what Golwalkar had written, and asked the Jana Sangh to disown it, if it dared. Golwalkar had said at a rally in Ahmedabad that he bore no hatred against Muslims, but that they should be loyal to the country.",
+     "s": [
+      "r-golwalkar",
+      "p-ls-1960-09-03",
+      "p-ls-1969-12-04c",
+      "s-caravan-guj69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not always as they expected",
+   "d": "1960 – 1972",
+   "p": [
+    {
+     "t": "Sometimes he surprised his own people. In 1960 {#3-punjab-1961|the Hindus of Punjab} were saying that their mother tongue was Hindi. It was Punjabi, he told them in Jalandhar. Leaders of the Jana Sangh begged him to take it back, and he refused. In {#4-war-1965|the war of 1965} he sat with {lal-bahadur-shastri|Shastri} and all the parties, and called on his men to help the government. On {#4-cow-march-1966|the committee for the cow} he sat beside a Marxist. Golwalkar’s friendliness “did really conquer me”, the man wrote later. The dairy expert Verghese Kurien remembered that he had begun the campaign to embarrass the government.",
+     "s": [
+      "w-suba",
+      "r-org-punjabi",
+      "r-org-guruji65",
+      "l-mitra-golw",
+      "k-wire-kurien17"
+     ]
+    },
+    {
+     "t": "In 1963 the RSS took Gandhi into the list of great names that its men recite every day. On his hundredth birthday, in 1969, Golwalkar said that he was born an ordinary man and had reached “the pinnacle of manhood”.",
+     "s": [
+      "k-mas-golwalkar"
+     ]
+    },
+    {
+     "t": "In December 1971, after {#4-bangladesh-1971|the victory in Bangladesh}, he wrote to {indira-gandhi|Indira Gandhi} that the RSS was with her. And did India need one marriage law for all religions? “I do not think so”, he said in 1972. For unity “we need harmony, not uniformity”.",
+     "s": [
+      "k-aajtak-golw25",
+      "k-quint-ucc"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three sealed letters",
+   "d": "1970 – 1973",
+   "p": [
+    {
+     "t": "In May 1970 the doctors found cancer in his chest. He finished his tour first, and let them operate on 1 July. In March 1973 he spoke in Nagpur one last time, for forty minutes, though every word cost him an effort. On 5 June 1973 he died there. The next day three sealed letters were opened. The first named {balasaheb-deoras|Balasaheb Deoras} as the new chief. The second asked them to build him no memorial. The third asked forgiveness of everybody he had ever hurt.",
+     "s": [
+      "k-aajtak-golwlast",
       "w-golwalkar"
+     ]
+    },
+    {
+     "t": "In 2008 {narendra-modi|Narendra Modi} published a book about sixteen men who had inspired him. The longest chapter is about Golwalkar.",
+     "s": [
+      "k-scroll-jyotipunj"
      ]
     }
    ]
@@ -71,5 +241,6 @@
    "t": "Walter K. Andersen and Shridhar D. Damle, The RSS: A View to the Inside (Penguin, 2018)",
    "u": "https://openlibrary.org/search?q=The+RSS+A+View+to+the+Inside+Andersen+Damle"
   }
- ]
+ ],
+ "full": "2026-12-30"
 }

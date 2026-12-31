@@ -76,8 +76,8 @@ const groups = await names('content/groups');
 const last = files.at(-1);
 const { sources } = await read('content/sources.json');
 const paperOf = (report) => report.s[0].split('-')[1];
-const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...every, 'events', 'states', ...states, 'people', ...persons, ...groups.map((id) => `group-${id}`), 'about'];
-const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'events', 'states', 'state-kerala', 'people', persons[5], 'about'];
+const ALL = ['home', ...opened.map((n) => `chapter-${n}`), ...every, 'events', 'states', ...states, 'people', ...persons, 'parties', ...groups.map((id) => `group-${id}`), 'about'];
+const MAIN = ['home', `chapter-${last.n}`, events[1], events[8], stories[1], 'events', 'states', 'state-kerala', 'people', persons[5], 'parties', 'about'];
 
 // What must be true of every page.
 const lookOver = ([known, name]) => {
@@ -300,7 +300,7 @@ const PARTS = {
         const links = [...document.querySelectorAll('nav a[href="#events"]')].filter((a) => a.offsetParent)[0]?.closest('nav').querySelectorAll('a') || [];
         return { n: links.length, now: [...links].filter((a) => a.getAttribute('aria-current')).map((a) => a.getAttribute('href')), high: Math.max(...[...links].map((a) => a.getBoundingClientRect().height)), cut: [...links].some((a) => a.scrollWidth > a.clientWidth + 1) };
       });
-      check(menu.n === 5 && menu.now.join() === '#events' && !menu.cut, `${kind}: five tabs, Events is marked, and every name fits (${JSON.stringify(menu)})`);
+      check(menu.n === 6 && menu.now.join() === '#events' && !menu.cut, `${kind}: six tabs, Events is marked, and every name fits (${JSON.stringify(menu)})`);
       // The bar leads to every chapter and stays in view; the years lead to their events.
       for (const n of [opened.at(-1), opened[0], opened[6]]) {
         await page.locator(`.years-jump [data-goto="ev-${n}"]`).click();
@@ -393,12 +393,19 @@ const PARTS = {
   },
 
   // The page of a group: how it began, a part for every chapter told so far, what became of it, and the events that the story
-  // leaves out. The tab People leads to it.
+  // leaves out. The tab Parties leads to it, and shows every party with its symbol.
   async groups() {
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind);
-      await page.go('people');
-      check(await page.locator('#groups a').count() === groups.length, `${kind}: the tab People leads to ${groups.length} groups`);
+      await page.go('parties');
+      const { parties } = await read('content/parties.json');
+      const { events } = await read('content/named.json');
+      const cards = await page.evaluate(() => ({ all: document.querySelectorAll('.party').length, drawn: document.querySelectorAll('.party-mark .symbol').length, before: document.querySelectorAll('.party-before .symbol').length, led: new Set([...document.querySelectorAll('.party-story')].map((a) => a.hash)).size }));
+      const list = Object.values(parties);
+      check(cards.all === list.length && cards.drawn === list.filter((p) => p.symbols).length && cards.before === list.reduce((sum, p) => sum + Math.max(0, (p.symbols || []).length - 1), 0) && cards.led === groups.length, `${kind}: every party has its card and its symbol, and ${groups.length} of the groups their page (${JSON.stringify(cards)})`);
+      const first = Object.keys(parties)[0];
+      await page.locator(`[data-party="${first}"] summary`).click(); await page.waitForSelector(`[data-party="${first}"] li`);
+      check(await page.locator(`[data-party="${first}"] li`).count() === events[first].length, `${kind}: the card of ${first} opens the list of its events`);
       for (const id of groups) {
         const group = await read(`content/groups/${id}.json`);
         await page.to(`group-${id}`);
@@ -437,7 +444,7 @@ const PARTS = {
   // The search bar of every tab: it looks into the text, shows the place, and opens the page at that place. The index itself
   // is checked in tools/test_search.mjs.
   async search() {
-    const TABS = { home: 'grocers', events: 'Vayalar', states: 'Diviseema', people: 'Aayirathil Oruvan', about: 'Wikipedia' };       // words that stand in no title
+    const TABS = { home: 'grocers', events: 'Vayalar', states: 'Diviseema', people: 'Aayirathil Oruvan', parties: 'Nainital', about: 'Wikipedia' };       // words that stand in no title
     await Promise.all(['laptop', 'phone'].map(async (kind) => {
       const page = await reader(kind, { saved: { side: 'right' } });
       const ask = async (words) => { await page.locator('#find').fill(words); await page.waitForFunction((w) => [...document.querySelectorAll('.hit mark')].some((mark) => w.toLowerCase().startsWith(mark.textContent.toLowerCase().slice(0, 4))), words); };

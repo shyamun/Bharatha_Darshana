@@ -8,8 +8,9 @@
     python3 tools/next_story.py read PIECE       the story as plain text with its links and sources, to read it outside the site
 
 A PIECE is an event (1/quit-india), a person (pc-joshi), the part of a group in one chapter (group-muslim-league/1; its
-beginning and its end belong to its first part) or the page of a chapter (chapter-1). Events and people are written side by
-side by two sessions, so each kind has its own order and its own part in the guide.
+beginning and its end belong to its first part) or the page of a chapter (chapter-1). Two sessions write side by side, one the
+events and the pages of the chapters, one the people and the groups. So each kind has its own order and its own part in the guide.
+Which people are told in full, and in which order, stands in the guide between "<!-- people" and "<!-- end of people -->".
 
 What is finished stands in the files themselves: "full" with the day. What is being worked on stands in work/, one file for
 each piece. Its first line is the piece, the second the day, the branch and the word that says how far it is. Everything
@@ -66,20 +67,31 @@ def event_pages(pid):
 
 @lru_cache(maxsize=None)
 def acts_in(gid, n):
-    """The events of a chapter whose story or days name a group."""
+    """The events of a chapter whose story or days name a group. "from" is the first chapter in which there can be anything about it."""
+    if n < GROUPS[gid].get("from", 1):
+        return []
     ch, find = read(f"chapters/{n}.json"), re.compile(GROUPS[gid]["find"])
     evs = [(eid, read(f"events/{n}/{eid}.json")) for eid in ch["events"] + ch["states"]]
     return [eid for eid, ev in evs if any(find.search(plain(b["t"])) for b in told(ev["story"]) + ev["facts"]["steps"])]
 
 
-def of_chapter(n):
-    """The pieces of a chapter in the order of the guide: Centre, states, people, groups, and the page of the chapter."""
-    ch = read(f"chapters/{n}.json")
-    last = ready()[-1]["n"]
-    people = [pid for pid, p in listed()["people"].items() if p.get("first", last) == n]
-    return ([f"{n}/{eid}" for eid in ch["events"]] + [f"{n}/{eid}" for eid in ch["states"]]
-            + sorted(people, key=lambda pid: -len(event_pages(pid)))
-            + [f"group-{gid}/{n}" for gid in GROUPS if acts_in(gid, n)] + [f"chapter-{n}"])
+CHOSEN = re.compile(r"<!-- people[^>]*-->\n(.*?)\n<!-- end of people -->", re.S)
+
+
+@lru_cache(maxsize=None)
+def chosen():
+    """The people whom the owner wants told in full, from their list in the guide: {heading: [person]}."""
+    ids = {p["name"]: pid for pid, p in read("people.json")["people"].items()}
+    found, seen = {}, set()
+    for line in CHOSEN.search(GUIDE.read_text(encoding="utf-8"))[1].splitlines():
+        head, names = re.fullmatch(r"- \*\*(.+?):\*\* (.+?)\.?", line).groups()
+        names = names.split(", ")
+        wrong = [x for x in names if x not in ids or x in seen] + [x for x in names if names.count(x) > 1]
+        if wrong:
+            sys.exit(f"{GUIDE.name}, the list of the people: not in content/people.json by this name, or there twice: {', '.join(wrong)}")
+        seen.update(names)
+        found[head] = [ids[x] for x in names]
+    return found
 
 
 def data_of(piece):
@@ -118,17 +130,24 @@ def title(piece, chapter=True):
 
 
 # ---- where it stands ----
-KINDS = {"events": "Events", "people": "People", "rest": "Groups and chapter pages"}
+KINDS = {"events": "Events", "chapters": "Pages of the chapters", "people": "People", "groups": "Parties and groups"}
 
 
 def kind_of(piece):
-    return "rest" if piece.startswith(("group-", "chapter-")) else "events" if "/" in piece else "people"
+    return "groups" if piece.startswith("group-") else "chapters" if piece.startswith("chapter-") else "events" if "/" in piece else "people"
 
 
 @lru_cache(maxsize=None)
 def pieces(kind):
-    """All pieces of a kind, chapter by chapter: {number of the chapter: its pieces}."""
-    return {c["n"]: [x for x in of_chapter(c["n"]) if kind_of(x) == kind] for c in ready()}
+    """All pieces of a kind in their order: {the chapter, the group or the heading they stand under: its pieces}."""
+    if kind == "people":
+        return chosen()
+    if kind == "groups":
+        return {g["name"]: [f"group-{gid}/{c['n']}" for c in ready() if acts_in(gid, c["n"])] for gid, g in GROUPS.items()}
+    if kind == "chapters":
+        return {f"Chapter {c['n']}": [f"chapter-{c['n']}"] for c in ready()}
+    chapters = [(c["n"], read(f"chapters/{c['n']}.json")) for c in ready()]
+    return {f"Chapter {n}": [f"{n}/{eid}" for eid in ch["events"] + ch["states"]] for n, ch in chapters}
 
 
 def claims():
@@ -142,9 +161,9 @@ def claims():
 
 
 def order(kind):
-    """What is not finished and not taken, in its order. A group or the page of a chapter waits for the events of that chapter."""
+    """What is not finished and not taken, in its order. The page of a chapter waits for the events of that chapter."""
     held = {piece for piece, *_ in claims()}
-    waits = {n for n, evs in pieces("events").items() if kind == "rest" and not all(map(full, evs))}
+    waits = {n for n, evs in pieces("events").items() if kind == "chapters" and not all(map(full, evs))}
     return [x for n, some in pieces(kind).items() if n not in waits for x in some if x not in held and not full(x)]
 
 
@@ -163,7 +182,7 @@ def progress_of(kind):
     new = [x for d, x in done if d == done[0][0]]
     last = f"{', '.join(title(x) for x in new[:5])}{f' and {len(new) - 5} more' if len(new) > 5 else ''}, on {day(done[0][0])}" if done else "none yet"
     todo = order(kind)
-    counts = [f"Chapter {n}: {sum(1 for x in some if full(x))} of {len(some)}." for n, some in pieces(kind).items() if any(map(full, some))]
+    counts = [f"{n}: {sum(1 for x in some if full(x))} of {len(some)}." for n, some in pieces(kind).items() if any(map(full, some))] if kind != "chapters" else []
     lines = [f"**Being worked on:** {upper('; '.join(now) or 'nothing at the moment')}.", f"**Finished last:** {upper(last)}."]
     if todo:
         lines += ["**Next:**", "\n".join(f"{i}. {upper(title(x))}." for i, x in enumerate(todo[:5], 1))]

@@ -34,7 +34,7 @@
 - **A page for each chapter** with the story of its years, the numbers, the headlines of the time, every event, the dates that explain the start, and then the two sides: a short telling from each, the camps, and a table of who stood where.
 - **The main parties**, one by one: the first is the Muslim League, with what it did in each chapter told so far. The others follow with [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md).
 - **36 states and union territories**, each with a page of its own: what it was in 1942, and what happened there in each chapter.
-- **308 people**, each with a short life and then how each side sees that person. **106 of them have their whole life**, 105 copied from the older project Itihāsa and the others written here. Who has one, who does not, and which facts were corrected is in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
+- **308 people**, each with a short life and then how each side sees that person. **184 of them have their whole life**, 24 copied from the older project Itihāsa and the others written here. Who has one, who does not, and which facts were corrected is in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md).
 - **English and ಕನ್ನಡ.** A button in the top bar turns the site into Kannada. Everything is translated: menus, people, whole lives, chapters, states and all 355 event pages.
 - **A search bar in every tab.** It looks through every sentence of that tab, shows where the words stand, and opens the page at that place. It also works without internet.
 - **5,810 sources**, each marked as a reference page, a newspaper of the time, a first-hand document, a study, or a writer of the Left or the Right.
@@ -60,7 +60,7 @@ The rules behind this are in [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md
 
 ## The search
 
-The bar stands at the top of each of the five tabs, and the magnifying glass in the top bar leads to it from every page.
+The bar stands at the top of each of the six tabs, and the magnifying glass in the top bar leads to it from every page.
 
 | Tab | What it looks through |
 |---|---|
@@ -68,6 +68,7 @@ The bar stands at the top of each of the five tabs, and the magnifying glass in 
 | Events | the page of each event, and its three sentences in the list |
 | States | the page of each state and the stories from the states |
 | People | the short life, the whole life, and how each side sees that person |
+| Parties | the name, the years and the symbols of every party and group, and the whole stories of the important ones |
 | About | the sections of that page |
 
 All words have to be on the page. The pages where they stand together come first. The beginning of a word is enough, initials can be written in any way (V. P. Singh, v p singh), and a word that is nowhere gives way to the nearest spelling. What a side says is marked as the telling of that side. If the words are also in another tab, a button leads there.
@@ -132,7 +133,8 @@ content/events/*/*.json   one file for each event, in a folder for its chapter
 content/states.json       the states, and content/states/*.json with a page for each
 content/people.json       people and picture credits, and content/lives/*.json with the whole life of some of them
 content/sources.json      every source, once. The pages read it in pieces from content/sources/, made by tools/make_lists.py
-content/groups/*.json     the parties and organisations with a page of their own
+content/parties.json      all parties and groups with their symbols, and content/groups/*.json with the whole story of the important ones
+content/named.json        which events name which party, made by tools/make_lists.py
 content/i18n/en.json      the words of the interface
 content/search/*.json     the index of the search, made by tools/make_lists.py
 data/map/india.json       coast and rivers, no borders

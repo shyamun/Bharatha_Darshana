@@ -400,6 +400,20 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 .links .ic { grid-column: 2; grid-row: 1 / 3; }
 .links a:hover b { text-decoration: underline; }
 
+/* ---- parties and groups ---- */
+.parties { margin-top: .4rem; }
+.party { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 0 1rem; padding-block: 1.1rem 1.2rem; border-top: 1px solid var(--line); break-inside: avoid; }
+.party-mark { --ground: var(--wash); align-self: start; width: 4rem; height: 4rem; display: grid; place-items: center; background: var(--ground); border-radius: 8px; color: var(--fact); }
+.party-mark .symbol { width: 2.9rem; height: 2.9rem; } .party-mark.none { color: var(--ink2); font-size: 1.5rem; opacity: .75; }
+.symbol { display: block; fill: currentColor; } .symbol [fill="#fff"] { fill: var(--ground); } .symbol [stroke="#fff"] { stroke: var(--ground); }
+.party h3 { font-size: 1.3rem; line-height: 1.2; } .party h3 small { font: 550 1rem/1 var(--ui); color: var(--ink2); white-space: nowrap; }
+.party-text > * + * { margin-top: .3rem; } .party .when { color: var(--ink2); }
+.party-symbol { line-height: 1.4; } .party-before { --ground: var(--bg); display: grid; gap: .3rem; color: var(--ink2); }
+.party-before li { display: flex; align-items: center; gap: .55rem; line-height: 1.35; } .party-before .symbol { flex: none; width: 1.7rem; height: 1.7rem; }
+.party-story { display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; font-weight: 650; }
+.party summary { display: inline-flex; align-items: center; min-height: 40px; cursor: pointer; font-weight: 600; color: var(--fact); } .party summary:hover { text-decoration: underline; }
+.party .links { margin-top: .2rem; columns: 1 !important; } .party .links b { font-size: 1.05rem; } .party .links a { padding: .55rem 0; }
+
 /* ---- states ---- */
 /* one list from A to Z: the letter, the state, and beside or below it the full stories with their years */
 .az { padding-block: 1.5rem 2.5rem; } .az > .lede { margin: 0 0 1.25rem; }
@@ -578,6 +592,7 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 [data-layout="laptop"] .pager .in { grid-template-columns: 1fr 1fr; } [data-layout="laptop"] .pager .next { grid-column: 2; } [data-layout="laptop"] .pager p { align-self: center; grid-column: 1; grid-row: 1; color: var(--ink2); }
 [data-layout="laptop"] .who-cards { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: 1.4rem 1.1rem; }
 [data-layout="laptop"] .rail .who-cards { grid-template-columns: repeat(3, 1fr); gap: 1.2rem .9rem; }
+[data-layout="laptop"] .parties { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3.5rem; }
 [data-layout="laptop"] .links { columns: 2; column-gap: 3.5rem; } [data-layout="laptop"] .links li { break-inside: avoid; } [data-layout="laptop"] .near .links { columns: 1; }
 
 [data-layout="laptop"] .sides-head { padding-block: 3.5rem 1.75rem; }
@@ -647,9 +662,9 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
   [data-layout="laptop"] .state-row { grid-template-columns: 17rem minmax(0, 1fr); gap: 2rem; } [data-layout="laptop"] .story-list { columns: 1; }
   [data-layout="laptop"] .told > li { grid-template-columns: 11.5rem minmax(0, 1fr) 15rem; gap: 2.25rem; } [data-layout="laptop"] .told .years { font-size: 2.6rem; }
 }
-/* the bar with the name and five tabs is about 1020 pixels wide, without the name 905 at most. The colours are in the settings too */
-@media (max-width: 1119px) { [data-layout="laptop"] .brand span { display: none; } }
-@media (max-width: 999px) { [data-layout="laptop"] .inline .seg { display: none; } }
+/* the bar with the name and six tabs is about 1100 pixels wide, without the name 985 at most. The colours are in the settings too */
+@media (max-width: 1199px) { [data-layout="laptop"] .brand span { display: none; } }
+@media (max-width: 1079px) { [data-layout="laptop"] .inline .seg { display: none; } }
 
 /* ---- phone layout ---- */
 [data-layout="phone"] body { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }
@@ -657,8 +672,9 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 /* the name, the other language, the search and the settings have to fit beside each other on a phone of 360 pixels */
 [data-layout="phone"] .brand { font-size: 17px; gap: 8px; } [data-layout="phone"] .brand span { width: min-content; white-space: normal; line-height: 1.08; } [data-layout="phone"] .tongue { padding: 0 9px; } [data-layout="phone"] .tools { gap: 8px; }
 @media (max-width: 349px) { [data-layout="phone"] .brand span { display: none; } }
-.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(5, 1fr); padding-bottom: env(safe-area-inset-bottom, 0px); background: var(--bg); border-top: 1px solid var(--line); font-size: 14px; }
-.dock a { display: grid; justify-items: center; gap: 2px; padding: 8px 0 9px; white-space: nowrap; text-decoration: none; color: var(--ink2); font-weight: 550; line-height: 1.2; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; padding-bottom: env(safe-area-inset-bottom, 0px); background: var(--bg); border-top: 1px solid var(--line); font-size: 14px; }
+/* six names of different lengths: each gets the room of its word and an equal share of what is left */
+.dock a { flex: 1 1 auto; display: grid; justify-items: center; gap: 2px; padding: 8px 0 9px; white-space: nowrap; text-decoration: none; color: var(--ink2); font-weight: 550; line-height: 1.2; }
 .dock .ic { font-size: 19px; }
 .dock [aria-current] { color: var(--ink); box-shadow: inset 0 3px 0 var(--ink); }
 [data-layout="phone"] .button { width: 100%; }

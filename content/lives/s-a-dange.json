@@ -1,12 +1,18 @@
 {
- "from": "s-a-dange",
  "story": [
   {
-   "h": "Gandhi and Lenin",
-   "d": "1899–1935",
+   "h": "Gandhi or Lenin?",
+   "d": "1899 – 1923",
    "p": [
     {
-     "t": "He was born on 10 October 1899 at Karanjgaon in Nashik district. In 1921 he published a pamphlet, Gandhi vs. Lenin, which preferred Lenin, and in 1922 he started the Socialist, often called the first Marxist journal in India. In 1924 he was convicted in the Kanpur (Cawnpore) Bolshevik conspiracy case and was released in 1925. As general secretary of the Girni Kamgar Union he led the strike of 1928, in which about 150,000 Bombay mill workers stayed out for nearly six months. In March 1929 he was arrested with other union and communist leaders and tried at Meerut. Sentenced in 1933 to twelve years’ transportation, reduced on appeal, he was freed in 1935.",
+     "t": "He was born on 10 October 1899 in the village of Karanjgaon near Nashik, in a Brahmin family that owned much land. Tilak was the hero of his youth. His college threw him out, because he had led a protest against compulsory lessons in the Bible. When {mahatma-gandhi|Gandhi} called on the students in 1920 to leave the colleges of the British, he went with him.",
+     "s": [
+      "w-dange",
+      "k-pmml-dange"
+     ]
+    },
+    {
+     "t": "It lasted a year. In 1921 he published a pamphlet with the title “Gandhi vs. Lenin”. He was twenty-one, and he found Lenin the better leader. The owner of a flour mill in Bombay read it and paid for him to study Marx. With this man’s money he started a weekly in 1922, the Socialist. It is called the first Marxist paper of India.",
      "s": [
       "w-dange"
      ]
@@ -14,11 +20,63 @@
    ]
   },
   {
-   "h": "Unions and Maharashtra",
-   "d": "1935–1962",
+   "h": "The King against Dange",
+   "d": "1924 – 1925",
    "p": [
     {
-     "t": "He became one of the main leaders of the All India Trade Union Congress and was its chairman in the 1940s. In the 1950s he was a leader of the movement for a Marathi-speaking state with Bombay in it, and president of the Samyukta Maharashtra Samiti in 1959–60; Maharashtra was formed on 1 May 1960. Read how {#3-new-map|the states were redrawn}. He was elected to the Lok Sabha from Bombay in 1957 and again in 1967.",
+     "t": "The British took him seriously. In March 1924 he and others were charged in Kanpur with a plan to rob the King Emperor of his rule over India by a violent revolution. The best-known of them, M. N. Roy, was out of reach abroad. Dange got four years. He came out in 1925.",
+     "s": [
+      "w-kanpurcase",
+      "w-dange"
+     ]
+    },
+    {
+     "t": "At the end of that year a conference in Kanpur decided to form a Communist Party of India. He is counted among its founders. Did he write letters from his cell and offer the British his services? The question came up only forty years later, and it helped to break his party in two.",
+     "s": [
+      "w-kanpurcase",
+      "w-dange",
+      "w-cpisplit"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The red flag over the mills",
+   "d": "1928 – 1935",
+   "p": [
+    {
+     "t": "In the spring of 1928 about 145,000 workers of the mills of Bombay stood idle, as a minister told the House of Commons. The owners wanted new ways of work. Out of the strike grew a union, the Girni Kamgar Union. At the end of October it had 324 members, at the end of the year about 54,000. Dange was its general secretary and edited its paper, Kranti, which means revolution.",
+     "s": [
+      "p-hc-strike28",
+      "w-dange"
+     ]
+    },
+    {
+     "t": "On 20 March 1929 the police came for him and 32 others. The trial in Meerut went on for almost four years, and the accused used the courtroom as a platform. In January 1933 he was sentenced to twelve years. A higher court shortened that, and in 1935 he was free. His daughter Roza had been born while he sat in jail.",
+     "s": [
+      "w-meerutcase",
+      "w-dange",
+      "k-pmml-dange",
+      "l-ms-roza20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man of the unions",
+   "d": "1939 – 1947",
+   "p": [
+    {
+     "t": "In 1939 he led the mill workers in a strike again and got four months. In March 1940, during the next one, he was arrested and sent to the camp at Deoli. He was let out in 1943. By then the Communist Party stood behind the war, because Hitler had attacked the Soviet Union, and {#1-quit-india|against the rising of 1942}. That year the great federation of the trade unions, the AITUC, chose him as its chairman.",
+     "s": [
+      "w-dange",
+      "k-pmml-dange",
+      "w-quit",
+      "p-cpi-letter"
+     ]
+    },
+    {
+     "t": "In 1945 he became one of the leaders of a new world federation of trade unions, and in 1946 the workers sent him to the assembly of Bombay. On 15 August 1947 he was not at home. He sat in Moscow, and Andrei Zhdanov, one of Stalin’s closest men, questioned him about the leaders of the Congress.",
      "s": [
       "w-dange"
      ]
@@ -26,19 +84,143 @@
    ]
   },
   {
-   "h": "The split and after",
-   "d": "1962–1991",
+   "h": "In Stalin’s room",
+   "d": "1948 – 1952",
    "p": [
     {
-     "t": "He became chairman of the party in 1962. After {#3-china-war|the war with China}, members who wanted a harder line against the Congress government accused him of being too close to it. In 1964 the Bombay magazine Current published letters said to have been written by Dange from jail in 1924, offering to cooperate with the British government. Dange and the party leadership called them forgeries. The quarrel fed the split that created the CPI(M) later that year.",
+     "t": "In 1948 {#2-communist-revolt|the party called for a rising}. In February 1951 he and three comrades went to Moscow in secret to ask which way to go. Many members only shouted “take up arms!”, he told the Russians. To say that the revolution was a matter of days was adventurism. On the 9th they sat with Stalin. “I cannot consider Nehru’s government to be a puppet”, said the old man. A war of partisans could not be the main road in India. In October the rising in Telangana was called off.",
+     "s": [
+      "p-cpsu-feb4",
+      "p-cpsu-feb9",
+      "p-stalin-1951",
+      "w-telangana"
+     ]
+    },
+    {
+     "t": "He had also written a book, which came out in 1949. In the oldest India, it said, people had lived in a kind of communism, without property and without masters. The historian D. D. Kosambi, a Marxist himself, was not kind to it. One of its claims was so “wildly improbable as to plunge into the ridiculous”, he wrote. After his death his daughter had the book printed again.",
      "s": [
       "w-dange"
      ]
     },
     {
-     "t": "Dange strongly supported {indira-gandhi|Indira Gandhi} during the Emergency of 1975–77. His party later rejected that support, and in May 1981 it expelled him. He joined the All India Communist Party, which later merged into the United Communist Party of India. He died in Bombay on 22 May 1991.",
+     "t": "{#3-first-election|In the first election} he stood in Bombay for Parliament and lost. Another man lost there too: {b-r-ambedkar|Ambedkar}. Every voter had two papers for two different candidates. Dange asked for both, though the second could not count. More than half of the 74,333 lost papers lay in his box.",
      "s": [
+      "p-amb-petition",
       "w-dange"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The state of the Marathi speakers",
+   "d": "1956 – 1960",
+   "p": [
+    {
+     "t": "From February 1956 he led the front of parties that wanted {#3-bombay-1960|Maharashtra with Bombay as its capital}. Socialists stood in it, and even the Hindu Sabha. The police had shot down the crowds; he counted 105 dead in the city. In 1957 the front won 101 of 133 seats in the Marathi districts, and the mill quarter sent him to the Lok Sabha. There he mocked the men who ran the state’s companies without believing in them. “If you do not like nationalisation, please relieve us of your presence, we will manage without you.”",
+     "s": [
+      "w-samy-mov",
+      "p-ls-1960-03-31",
+      "k-ew-rift60",
+      "w-dange",
+      "k-ms-ketkar20",
+      "p-ls-1957-12-16"
+     ]
+    },
+    {
+     "t": "In March 1960 Parliament debated the law that made the new state. An elder brother might help the younger one to set up house, he said about Gujarat. And the workers would be thankful to the Congress that the new state was to be born “on the international day of the working class, the 1st of May”.",
+     "s": [
+      "p-ls-1960-03-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“You get out”",
+   "d": "1962 – 1964",
+   "p": [
+    {
+     "t": "In 1962 he became the first chairman of the Communist Party. He wanted to work with the better part of the Congress. When {#3-china-war|China attacked in October}, he stood by {jawaharlal-nehru|Nehru}. About 1,000 comrades from the other wing were locked up, and some of them said that his friends had given their names to the police.",
+     "s": [
+      "w-dange",
+      "w-cpisplit"
+     ]
+    },
+    {
+     "t": "In March 1964 a weekly in Bombay printed four letters of 1924 from the National Archives. They bore his name. A forgery, he said. {#3-communist-split|In April his opponents} asked him to leave the chair while the matter was discussed. “I will not vacate, you get out”, he shouted. Thirty-two members of the council got out and founded the CPI(M). Seven comrades of the rest examined the letters. Five found them “not likely to be genuine”. Two wrote that it was not proved that they were forged. None saw in him a British agent.",
+     "s": [
+      "w-cpisplit",
+      "l-cpi-sec64",
+      "l-cpi-32",
+      "l-cpi7-dange"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "At Indira’s side",
+   "d": "1966 – 1977",
+   "p": [
+    {
+     "t": "In February 1966 more than two lakh workers stopped all sixty mills of the city for twelve days. He was the president of their union, and in 1967 they sent him back to Parliament. But {#4-shiv-sena-1966|the Shiv Sena}, which promised jobs for Marathi people, drew many of them away. In the city council his party had 18 seats in 1961 and three in 1968. In 1974 he settled with the owners for a raise of four rupees a month.",
+     "s": [
+      "l-sardesai66",
+      "w-dange",
+      "l-dhawale-sena00",
+      "k-out-unions"
+     ]
+    },
+    {
+     "t": "Since {#4-fourteen-banks-1969|the banks were nationalised in 1969} he had put his hope in {indira-gandhi|Indira Gandhi}. “I am the mighty working class pitted against the exploiting classes”, he told her in the Lok Sabha in 1972. In February 1975 he told his party that two dangers threatened India: imperialism, and the “fascist movement” of {jayaprakash-narayan|Jayaprakash Narayan}. In June came {#5-emergency-1975|the Emergency}, and the CPI welcomed it. The CPI(M) and the socialists went to jail. Voters did not forget. In 1977 the party fell from 23 seats to seven.",
+     "s": [
+      "l-ms-dange14",
+      "l-ms-roza20",
+      "l-jhaveri-cpi75",
+      "w-dange"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A party without him",
+   "d": "1978 – 1991",
+   "p": [
+    {
+     "t": "In 1978 the party met at Bhatinda, called its support of the Emergency a mistake and took the chair away from him. He did not agree. Between the Jana Sangh’s heirs and Indira, he said, “I prefer Indira”. In 1980 his daughter and her friends founded a small party of their own. He took it over in March 1981, and in May the CPI expelled one of its own founders. He was 81 years old.",
+     "s": [
+      "w-dange",
+      "w-aicp",
+      "l-ms-dange14"
+     ]
+    },
+    {
+     "t": "He died in Bombay on 22 May 1991, a day after {#8-rajiv-killed-1991|the murder of Rajiv Gandhi}. The state gave the old communist a funeral with honours. The workers had once called him their uncrowned red king. About ten years later most of the mills were shut for good.",
+     "s": [
+      "w-dange",
+      "k-ms-ketkar20",
+      "k-out-unions"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What is left of him",
+   "d": "Since 1991",
+   "p": [
+    {
+     "t": "In December 2004 Prime Minister {manmohan-singh|Manmohan Singh} unveiled his statue in Parliament, nine feet of bronze. A year later a book appeared from the papers of a man of the Soviet secret service. Moscow, it said, had paid the CPI for years, partly through a trading company. Baseless, said the communists; and some of the people named were dead and could not answer.",
+     "s": [
+      "w-dange",
+      "k-dna-kgb05",
+      "n-it-kgb05"
+     ]
+    },
+    {
+     "t": "For Organiser the letters of 1924 show a man who begged the British for mercy. For the thirty-two who walked out he was “tailing behind the bourgeoisie”. His admirers say that he saw earlier than others who the real opponent would be, and wanted communists and Congress to stand together against the Jana Sangh. In 2024 both communist parties stood in one alliance with the Congress, and in Kerala against it.",
+     "s": [
+      "r-org-dange20",
+      "l-cpi-appeal",
+      "l-ms-dange14",
+      "w-ge24"
      ]
     }
    ]
@@ -46,9 +228,11 @@
  ],
  "remains": [
   {
-   "t": "He built the communists’ base among Bombay’s mill workers, and his long alliance with the Congress is the clearest case of the question that divided Indian communists.",
+   "t": "The memory of the great strikes in Bombay, the state of Maharashtra, for which he spoke, and the question that divided India’s communists: with the Congress, or against it?",
    "s": [
-    "w-dange"
+    "w-dange",
+    "w-samy-mov",
+    "w-cpisplit"
    ]
   }
  ],
@@ -71,5 +255,6 @@
    "t": "Gene D. Overstreet and Marshall Windmiller, Communism in India (University of California Press, 1959)",
    "u": "https://openlibrary.org/search?q=Communism+in+India+Overstreet+Windmiller"
   }
- ]
+ ],
+ "full": "2026-12-30"
 }

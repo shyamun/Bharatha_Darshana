@@ -98,7 +98,8 @@ def build_sources():
     """The sources that a page needs, by the kind of page: name of the file -> its text."""
     every, papers = read("sources.json")["sources"], read("index.json")["papers"]
     need = {"states": cited(list(english("states").values())),
-            "people": cited([read("people.json"), list(english("lives").values()), list(english("groups").values())])}
+            "people": cited([read("people.json"), list(english("lives").values()), list(english("groups").values())]),
+            "parties": cited(read("parties.json"))}
     for c in read("index.json")["chapters"]:
         if c["ready"]:
             events = list(english(f"events/{c['n']}").values())
@@ -106,6 +107,23 @@ def build_sources():
             need[str(c["n"])] = cited([read(f"chapters/{c['n']}.json"), events, [papers[k] for k in sorted(told)]])
     return {f"{name}.json": '{"sources": {\n' + ",\n".join(f"{json.dumps(sid)}: {json.dumps(every[sid], ensure_ascii=False)}" for sid in sorted(set(ids) & set(every))) + "\n}}\n"
             for name, ids in need.items()}
+
+
+def build_named():
+    """In which events the story or the days name a party: id -> the events in their order, for the tab with the parties."""
+    groups = json.loads((ROOT / "tools" / "groups.json").read_text(encoding="utf-8"))["groups"]
+    find = {pid: re.compile(p.get("find") or groups[p["group"]]["find"]) for pid, p in read("parties.json")["parties"].items()}
+    named = {pid: [] for pid in find}
+    for c in read("index.json")["chapters"]:
+        if c["ready"]:
+            ch = read(f"chapters/{c['n']}.json")
+            for eid in ch["events"] + ch["states"]:
+                ev = read(f"events/{c['n']}/{eid}.json")
+                text = [make_search.LINK.sub(r"\1", b["t"]) for b in [b for part in ev["story"] for b in part["p"]] + ev["facts"]["steps"]]
+                for pid in find:
+                    if any(map(find[pid].search, text)):
+                        named[pid].append(f"{c['n']}-{eid}")
+    return '{"events": {\n' + ",\n".join(f"{json.dumps(pid)}: {json.dumps(keys)}" for pid, keys in named.items()) + "\n}}\n"
 
 
 def build_list(lang="en"):
@@ -193,6 +211,7 @@ def write_folder(folder, files):
 
 def main():
     write_folder(CONTENT / "sources", build_sources())
+    (CONTENT / "named.json").write_text(build_named(), encoding="utf-8")
     for lang in ("en", *LANGUAGES):
         write_folder(CONTENT / "search" / ("" if lang == "en" else lang), build_search(lang))
         (CONTENT / ("list.json" if lang == "en" else f"list.{lang}.json")).write_text(build_list(lang), encoding="utf-8")

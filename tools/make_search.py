@@ -22,7 +22,7 @@ from pathlib import Path
 
 LIMIT = 90_000        # characters in one file of words, before a letter is divided
 OWN = 8_000           # and in the file of a second letter
-TABS = "cespa"        # chapters, events, states, people, about
+TABS = "cespga"       # chapters, events, states, people, parties and groups, about
 # words that are on nearly every page and say nothing. search.js has the same list
 STOP = set("a an and are as at be been but by for from had has have he her his in is it its not of on or she that the their there they this to was were which who will with".split()
            + "ಮತ್ತು ಈ ಆ ಅದು ಇದು ಅವು ಇವು ಒಂದು ಅವರು ಅವರ ಅವರನ್ನು ಹಾಗೂ ಅಥವಾ ಆದರೆ ಎಂದು ಎಂಬ ಅದರ ಇದರ ಇದೆ ಇತ್ತು ತಮ್ಮ ಕೂಡ ಎಂದರು".split())
@@ -128,7 +128,11 @@ def pages(read, exists, english=None, chapter="Chapter"):
     for gid in json.loads((Path(__file__).parent / "groups.json").read_text(encoding="utf-8"))["groups"]:
         if exists(f"groups/{gid}.json"):
             g = read(f"groups/{gid}.json")
-            found.append((f"group-{gid}", "p", [g["name"] + also(f"groups/{gid}.json", "name"), g["role"], g["life"]], of_group(g)))
+            found.append((f"group-{gid}", "g", [g["name"] + also(f"groups/{gid}.json", "name"), g["role"], g["life"]], of_group(g)))
+    for key, p in read("parties.json")["parties"].items():
+        home = [states[p["state"]]["name"]] if "state" in p else []
+        head = [p["name"] + also("parties.json", "parties", key, "name"), p.get("short", ""), *home, p["life"]]
+        found.append(("parties", "g", head, [(f"parties.{key}", ""), (f"parties.{key}.text", p["text"])] + rows(f"parties.{key}.symbols", p.get("symbols"))))
     for i, part in enumerate(read("about.json")["sections"]):
         body = [y for at, x in rows(f"sections.{i}.body", part["body"]) for y in (rows(at, x) if isinstance(x, list) else [(at, x)])]
         found.append(("about", "a", [part["title"]], [(f"sections.{i}", "")] + body))

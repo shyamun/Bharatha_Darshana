@@ -1,8 +1,8 @@
 {
- "about": "The groups that get a page, chosen by the owner. find: the words by which a program finds a group in the story or the days of an event. The page itself is content/groups/<id>.json. See EXPAND_THE_STORY.md, section 6.",
+ "about": "The groups that get a page, chosen by the owner. find: the words by which a program finds a group in the story or the days of an event. from: the first chapter that counts, where an earlier one only quotes somebody of today. The page itself is content/groups/<id>.json. See EXPAND_THE_STORY.md, section 6.",
  "groups": {
   "congress": { "name": "The Congress", "camp": "centre", "find": "(?<!Trinamool )(?<!Nationalist )(?<!Union )Congress(?! Socialist)" },
-  "bjp": { "name": "The BJP", "camp": "right", "find": "BJP|Bharatiya Janata Party" },
+  "bjp": { "name": "The BJP", "camp": "right", "from": 3, "find": "BJP|Bharatiya Janata Party" },
   "cpim": { "name": "The CPI(M)", "camp": "left", "find": "CPI\\(M\\)|Communist Party of India \\(Marxist\\)" },
   "rss": { "name": "The RSS", "camp": "right", "find": "\\bRSS\\b|Rashtriya Swayamsevak" },
   "cpi": { "name": "The CPI", "camp": "left", "find": "\\bCPI\\b(?! ?\\()|Communist Party(?! of India \\()" },
