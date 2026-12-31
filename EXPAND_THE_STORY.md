@@ -9,19 +9,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The naval mutiny* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (writing the Kannada).
+**Being worked on:** The event *The Cabinet Mission* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 31 December 2026 (collecting the facts).
 
-**Finished last:** The event *The Cripps Mission* (Chapter 1), the event *Quit India* (Chapter 1), the event *The Bengal famine* (Chapter 1), the event *Bose’s army and the Red Fort trials* (Chapter 1), the event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1) and 1 more, on 30 December 2026.
+**Finished last:** The event *The naval mutiny* (Chapter 1), on 31 December 2026.
 
 **Next:**
 
-1. The event *The Cabinet Mission* (Chapter 1).
-2. The event *Calcutta, Noakhali, Bihar* (Chapter 1).
-3. The event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1).
-4. The event *The road to the 3 June plan* (Chapter 1).
-5. The event *Partition and Independence* (Chapter 1).
+1. The event *Calcutta, Noakhali, Bihar* (Chapter 1).
+2. The event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1).
+3. The event *The road to the 3 June plan* (Chapter 1).
+4. The event *Partition and Independence* (Chapter 1).
+5. The event *The parallel government of Satara* (Chapter 1, Maharashtra).
 
-**How far:** 6 of 355. Chapter 1: 6 of 19.
+**How far:** 7 of 355. Chapter 1: 7 of 19.
 
 ### People
 
