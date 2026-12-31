@@ -1,5 +1,9 @@
 # Changes
 
+## 0.31: The rest of the main parties (begun on 31 December 2026)
+
+- Corrected: the pages of the Jana Sangh, the Janata Party, the Swatantra Party and the Hindu Mahasabha said “Still being written”, although they are told to their end. The sentence stands now only where a chapter is really missing.
+
 ## 0.30: The tab Parties (31 December 2026)
 
 - **A sixth tab, Parties, with 94 political parties and groups**, in English and in Kannada: seven in the whole country, 53 at home in one state, 22 of earlier days, and 12 that do not stand in elections. Each has its name, its years, a few sentences, and the events of this site that name it.

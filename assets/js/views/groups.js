@@ -17,7 +17,7 @@ export async function group(id) {
   const years = told.map((c) => `<section class="band" id="years-${c.n}"><div class="in"><h2>${esc(c.years)}</h2><p class="lede"><a href="#chapter-${c.n}">${t('ch.word')} ${c.n}: ${esc(c.title)}</a></p>
       <div class="years-told">${storyText(g.chapters[c.n].story, { name: `years-${c.n}` })}${more(g.chapters[c.n].events)}</div></div></section>`).join('');
   const last = told.at(-1);
-  const goesOn = last === index.chapters.at(-1) ? '' : `<p class="draft"><b>${t('ch.growing.word')}</b> ${t('group.told', { year: last.years.split('–').at(-1) })}</p>`;
+  const goesOn = !groups[id].open ? '' : `<p class="draft"><b>${t('ch.growing.word')}</b> ${t('group.told', { year: last.years.split('–').at(-1) })}</p>`;
   const end = storyText(g.end, { name: 'end' });
   const who = whoIsWho([...g.begin, ...told.flatMap((c) => g.chapters[c.n].story), ...g.end], people);
   const view = (side) => `${tag(side)}${para(g[side])}${flipTo(side)}`;

@@ -201,7 +201,7 @@ The preparation (pull request 13) and three samples (pull request 14: Quit India
 |---|---|---|---|
 | **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/blissful-mayer-udr1ch` |
 | **Pages of the chapters** | 13 | each when all its events are told in full | the same |
-| **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-people` |
+| **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-parties` |
 | **Parties and groups** | 20 pages, in each one part for every chapter that names the group | the order of `tools/groups.json`, in each the chapters in their order | the same |
 
 How far each kind is stands in “Where it stands now”. No other list is kept.
