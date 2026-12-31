@@ -67,7 +67,9 @@ def event_pages(pid):
 
 @lru_cache(maxsize=None)
 def acts_in(gid, n):
-    """The events of a chapter whose story or days name a group."""
+    """The events of a chapter whose story or days name a group. "from" is the first chapter in which there can be anything about it."""
+    if n < GROUPS[gid].get("from", 1):
+        return []
     ch, find = read(f"chapters/{n}.json"), re.compile(GROUPS[gid]["find"])
     evs = [(eid, read(f"events/{n}/{eid}.json")) for eid in ch["events"] + ch["states"]]
     return [eid for eid, ev in evs if any(find.search(plain(b["t"])) for b in told(ev["story"]) + ev["facts"]["steps"])]

@@ -1,5 +1,6 @@
 {
  "id": "ina-red-fort",
+ "full": "2026-12-30",
  "chapter": 1,
  "n": 4,
  "when": "1942 – 1946",
@@ -33,70 +34,298 @@
  "oneLine": "An army of Indian prisoners marches with Japan and loses. Its trial in Delhi shakes the Raj.",
  "story": [
   {
-   "h": "An army of prisoners",
-   "d": "1942 to 1943",
+   "h": "“Like cattle”",
+   "d": "17 February 1942",
    "p": [
     {
-     "t": "When Singapore fell, nearly 45,000 Indian soldiers became prisoners of Japan. Captain Mohan Singh formed the first Indian National Army from such men. By December 1942 he had quarrelled with the Japanese, and his army broke up.",
+     "t": "Two days after Singapore had surrendered to Japan, perhaps 40,000 Indian soldiers stood in Farrer Park, the old racecourse of the city. Their British officers had been sent to another place. A British colonel, Hunt, stepped to the microphone and gave them away. “Today I, on behalf of the British Government, hand you over to the Japanese Government, whose orders you will obey as you have done ours,” he said, as Captain Shah Nawaz Khan later told a court. The Japanese officer who received them, Major Fujiwara, passed them on at once to one of their own, Captain Mohan Singh, “who shall have the power of life and death over you”.",
      "s": [
-      "w-ina"
+      "k-fay-ina",
+      "p-ina-trial"
      ]
     },
     {
-     "t": "{subhas-chandra-bose|Subhas Chandra Bose} gave it a second life. He had slipped out of Calcutta in January 1941, asked Hitler’s Germany for help, and then travelled to Asia by submarine. On 4 July 1943 he took command in Singapore. Indian families in Malaya and Burma joined too, and {lakshmi-sahgal|Lakshmi Sahgal} led a regiment of women. In this army men of all religions and regions served together, and “Jai Hind” was its greeting. In October Bose announced a free Indian government and declared war on Britain and the United States. Nine governments recognised it, all of them on the side of Germany and Japan.",
+     "t": "Mohan Singh said that he was forming an army to free India, and asked who would join. A witness saw the men throw their turbans in the air. They “showed great pleasure”, he said. Others remembered something else as well. Shah Nawaz Khan spoke of “being handed over like cattle by the British to the Japs and by the Japs to Capt. Mohan Singh”. Lieutenant Gurbaksh Singh Dhillon felt “like one deserted by the British”, and then hope.",
      "s": [
-      "w-bose",
-      "w-ina",
-      "w-azadhind"
+      "p-ina-trial",
+      "n-bc-1945-11-23"
      ]
     }
    ]
   },
   {
-   "h": "To Imphal and back",
-   "d": "1944 to 1945",
+   "h": "Who joined and who did not",
+   "d": "1942 – 1945",
    "p": [
     {
-     "t": "In 1944 his men marched with the Japanese towards Imphal and Kohima. At Moirang they raised their flag on Indian soil. On the other side, in the British Indian Army, stood Indian soldiers too. The attack failed. On the long retreat men died of hunger and disease. In August 1945 Japan was beaten, and Bose was reported dead after an air crash in Taiwan. Many Indians refused to believe it.",
+     "t": "Now every man had to choose between his oath and this army. Most wanted above all to survive, wrote one of its officers, Zaman Kiani. “Patriotism in the sense of loyalty to the British did not figure in the decision of joining or not joining.” Jaghri Ram, a labourer from Jullundur, joined to get away from loading coal for the Japanese. The officers feared something else. “We were not sure,” said Shah Nawaz Khan, “whether, when we arrived in India accompanied by the Japanese, the people would welcome us or spit in our faces.” So they resolved to fight only if the Congress and the people called them. Then came the news of {#1-quit-india|Quit India}, and the doubt was gone.",
      "s": [
+      "k-fay-ina"
+     ]
+    },
+    {
+     "t": "By autumn about 40,000 had put down their names and 15,000 had not, a British colonel estimated. Those who refused were put under pressure. In a camp behind barbed wire near Bidadari in Singapore an officer of the new army, Abdul Rashid, had them beaten. At Kranji in August its recruiters had their guards fire at men who would not join. There were deaths, one of the guards among them. The Japanese locked two captains, Dhargalkar and Badhwar, for 88 days into a cage seven feet long, six feet wide and five feet high.",
+     "s": [
+      "k-fay-ina"
+     ]
+    },
+    {
+     "t": "From May 1943 the Japanese shipped about 10,000 Indian prisoners to New Guinea and the islands around it, most of them men who had refused. John Baptist Crasta, an army clerk from near Mangalore, spent more than seven weeks with 3,000 others in the hold of a freighter where nobody could stand upright. The dead were lowered into the sea in their blankets. When the war was over, the Australians counted 6,344 living Indians in their area. In all, the Viceroy said later, 45,000 prisoners had not joined in the end, and 11,000 of them had died of disease, hunger or murder.",
+     "s": [
+      "k-stanley-ng",
+      "k-hazarika-ina",
+      "p-ina-trial"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first army breaks up",
+   "d": "September – December 1942",
+   "p": [
+    {
+     "t": "Some 14,000 men got weapons, which the British had left behind. Their regiments were called Gandhi, Nehru and Azad. But Tokyo did not answer the question that mattered most to them. Was this the army of a free country, or a tool of Japan? “You cannot make arrangements with a child in mother’s womb,” said Colonel Iwakuro, who dealt with them. When the Japanese wanted to send men to Burma, Mohan Singh said no. On 29 December they arrested him, and he stayed their prisoner until the end of the war. Rash Behari Bose kept about 12,000 men together. He was an old revolutionary from Bengal who had found shelter in Japan after the bomb attack on a Viceroy in 1912.",
+     "s": [
+      "k-fay-ina",
+      "k-sundaram-ina"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man from the submarine",
+   "d": "January 1941 – July 1943",
+   "p": [
+    {
+     "t": "Many of the men wanted to follow only one leader. {subhas-chandra-bose|Subhas Chandra Bose} had been president of the Congress twice and had then broken with its leaders. He wanted to use the war and get help from Britain’s enemies. After a hunger strike the British had let him out of jail, and he sat in his family’s house in Calcutta, watched by the police. Early on 17 January 1941 he slipped out in a car, with his nephew Sisir at the wheel. Ten days later he was in Kabul, two months after that in Berlin. Hitler received him once, in 1942. Bose got a legion of about 3,000 Indian prisoners, but no promise for India.",
+     "s": [
+      "k-fay-ina",
+      "w-bose"
+     ]
+    },
+    {
+     "t": "On 8 February 1943 he left the port of Kiel in a German submarine, with one companion, Abid Hasan. Off Madagascar the two changed to a Japanese one in the open sea. On 6 May they stepped ashore on an island off Sumatra. On 4 July, in the hall of the Cathay cinema in Singapore, Rash Behari Bose handed the leadership over to him. The next day the army paraded before him. He gave it a goal, “Chalo Delhi”, on to Delhi, and a greeting, “Jai Hind”, victory to India. His men called him Netaji, the leader.",
+     "s": [
+      "k-fay-ina",
+      "w-ina"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Earrings and rifles",
+   "d": "July – October 1943",
+   "p": [
+    {
+     "t": "On 9 July he told a great crowd what he wanted from the Indians of Malaya, Burma and Thailand: “total mobilization for total war”, and a regiment of women too. He went from town to town. Men gave money, women took off their bangles. The garland that had hung around his neck was sold to whoever paid most. He could also threaten: those who held back their wealth had chosen the side of the English, and for them there was only prison. K. P. K. Menon, who had left the council of the Independence League, refused everything. One foreign rule would only take the place of the other, he thought, and then “I would any day prefer the British”. He said so loudly that the Japanese put him in jail.",
+     "s": [
+      "k-fay-ina"
+     ]
+    },
+    {
+     "t": "In Kuala Lumpur Janaki Davar, seventeen years old, secretly cycled to the field where Bose was speaking and gave him her earrings. The next morning her picture stood on the front page of the newspaper, and her family knew. Soon she asked her father for one more thing: his signature, because she wanted to join. On 22 October the camp of the Rani of Jhansi Regiment opened in Singapore with little more than a hundred women. Its captain was a doctor from Madras, not yet thirty, whom India later knew as {lakshmi-sahgal|Lakshmi Sahgal}. On her first night in the camp Janaki Davar cried.",
+     "s": [
+      "k-fay-ina"
+     ]
+    },
+    {
+     "t": "About 18,000 civilians joined the army. Many were Tamils from Malaya. A Japanese officer and the British secret service both found that they fought better than the former prisoners. In the Indian Army each religion had its own kitchen. Here all were served from the same one, and neither beef nor pork came into it. Muslims held some of the highest posts.",
+     "s": [
+      "k-fay-ina",
+      "k-sundaram-ina",
+      "w-ina"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A government without a country",
+   "d": "October 1943 – January 1944",
+   "p": [
+    {
+     "t": "On 21 October 1943 Bose stood in the same cinema and proclaimed a Provisional Government of Free India. He was its head of state, prime minister, foreign minister and minister of war. It declared war on Britain and the United States. Japan and eight other governments recognised it, most of them dependent on Japan or Germany. But it had “not one square inch” of land, writes the historian Peter Ward Fay. When people were starving in {#1-bengal-famine|Bengal}, Bose offered them 100,000 tons of rice from Burma over the radio. No answer came.",
+     "s": [
+      "k-fay-ina"
+     ]
+    },
+    {
+     "t": "At the end of December he flew to the Andaman Islands, which Japan had conquered and had promised to him. He hoisted the flag in Port Blair and stood before the prison where the British had kept so many revolutionaries. In that prison the Japanese were torturing Indians at the time, because they took them for spies. One was Dr Diwan Singh, a leader of Bose’s own league on the islands. He died of it in January. The Japanese kept Bose away from the people, and it seems that he left without knowing. On 30 January they shot 44 civilians. The governor whom he sent had no power over the police. After seven months he gave up.",
+     "s": [
+      "k-fay-ina",
+      "w-andaman-jp"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Attack Imphal”",
+   "d": "January – June 1944",
+   "p": [
+    {
+     "t": "In January 1944 Bose moved to Rangoon, close to India. In March the Japanese army set out for Imphal and Kohima, and about 7,500 of his men took part. Shah Nawaz Khan led one of the regiments. He found his soldiers building roads, putting out forest fires and driving bullock carts with rice for the Japanese. They were used “as labourers”, he wrote in his diary. “I wonder what is going to be the outcome of all this one-sided co-prosperity.” Co-prosperity was Tokyo’s word for its empire. In June he was at last allowed to choose a task. “Of course, my choice is ‘Attack Imphal’.”",
+     "s": [
+      "p-ina-trial",
+      "k-sundaram-ina"
+     ]
+    },
+    {
+     "t": "Another group had already come further. On 14 April 1944 Colonel Shaukat Malik raised the flag with the leaping tiger in Moirang, a small town in Manipur, before about forty people who lived there. For three months the army had its headquarters in a house of the town. On the other side of the front stood far more Indians, the soldiers of the British Indian Army. One of them was Shah Nawaz Khan’s own brother, who was wounded there. To fight “against my kith and kin”, he said later, had been “the most difficult decision of my life”.",
+     "s": [
+      "r-org-moirang",
       "w-ina",
-      "w-azadhind",
+      "p-ina-trial"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Dying like flies”",
+   "d": "July – September 1944",
+   "p": [
+    {
+     "t": "Imphal did not fall. In July the retreat began, in the rains, through mountains where nothing could be found to eat. “Men did not receive any rations,” Shah Nawaz Khan wrote on 7 July. Four soldiers from Garhwal had starved to death. A week later: “Due to starvation men are dying like flies. Some committing suicide. Japanese are giving no help.” When he asked for help for the sick, a Japanese officer suggested that they should kill themselves. He and his men had to live “on paddy and jungle grass, and even salt was a luxury for us”, he told the court later.",
+     "s": [
+      "p-ina-trial"
+     ]
+    },
+    {
+     "t": "Of the 1,900 men of the Gandhi Regiment 650 were still fit for service at the end of July. Few had run away, British officers found, the others were sick. In the whole campaign about 1,000 men of the army were killed or wounded, and 2,000 to 3,000 died of hunger and disease. In September Bose went north and saw the survivors. He heard that the Japanese had tied ten of his soldiers to trees and killed them with bayonets, because they took them for spies.",
+     "s": [
+      "k-fay-ina",
+      "k-sundaram-ina"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The last year",
+   "d": "January – August 1945",
+   "p": [
+    {
+     "t": "Bose did not give up. “Give me blood, and I will give you freedom,” he told his men. But now the British were coming down into Burma. In February 1945, 900 of his soldiers deserted, and he made death the punishment for it. On 6 March four men who had tried it were shot near Mount Popa, the prosecutors said later. On 24 April he left Rangoon. He walked through the nights with women of the regiment, until his feet were “a mass of blisters”. Sixteen thousand men had gone into Burma under his flag, and less than a tenth came out. Captain Prem Sahgal surrendered on 28 April. Shah Nawaz Khan and Dhillon were taken near Pegu in the middle of May.",
+     "s": [
+      "k-fay-ina",
+      "k-sundaram-ina",
+      "p-ina-trial"
+     ]
+    },
+    {
+     "t": "In August Japan gave up. Bose wanted to go to the Russians. On 18 August, at Taihoku on Formosa, today Taipei, his plane crashed just after it had taken off. Petrol had soaked his uniform, and it caught fire. He died that night in an army hospital. So the witnesses told a committee of the Indian government in 1956. Its third member, Bose’s elder brother Suresh, first signed this too and then refused to sign the report. Many Indians have never believed it either.",
+     "s": [
+      "k-fay-ina",
+      "p-netaji56",
       "w-bose"
      ]
     }
    ]
   },
   {
-   "h": "Three officers in the Red Fort",
-   "d": "November 1945 to January 1946",
+   "h": "White, grey and black",
+   "d": "May – October 1945",
    "p": [
     {
-     "t": "The British now held about 16,000 men of this army. They put three officers on public trial in the Red Fort of Delhi: Shah Nawaz Khan, Prem Sahgal and Gurbaksh Singh Dhillon, a Muslim, a Hindu and a Sikh. The charge was war against the King. The Congress formed a defence committee, with {jawaharlal-nehru|Nehru} on it, and Bhulabhai Desai led the case. The newspapers were full of the trial. Crowds marched against it across the country, and in Calcutta it came to violence. The League asked for the men’s release too, and for a short time the flags of the two parties flew together.",
+     "t": "By October the British had found 16,000 of the 20,000 soldiers who had been in this army. They sorted them by colours. “White” were those who had joined only in order to escape to them. “Grey” were those who had been deceived or threatened. “Black” were those who had joined of their own will. The whites stayed in the Indian Army, the greys were sent home. The blacks were to be dismissed or tried. There were 2,565 of them so far, and about 800 were to come before a court.",
      "s": [
-      "w-ina",
-      "w-trials",
-      "k-trial"
+      "p-transfer6",
+      "k-fay-ina",
+      "p-ina-1945"
      ]
     },
     {
-     "t": "On 3 January 1946 the court found all three guilty and sentenced them to transportation for life. The army chief, Auchinleck, cancelled the sentence.",
+     "t": "The Congress did not approve of their way. But it would be “a tragedy”, its leaders declared in September, if these men and women were “punished for the offence of having laboured, however mistakenly, for the freedom of India”. They formed a committee of lawyers. The army chose the Red Fort in Delhi for the first trial, because there it could let in the newspapers and keep out the crowd. It was “a curious, and in the end unfortunate, choice”, Fay writes. In this same fort the British had tried the last Mughal emperor after the rising of 1857.",
      "s": [
-      "w-trials",
-      "k-trial"
+      "p-transfer6",
+      "k-fay-ina"
      ]
     }
    ]
   },
   {
-   "h": "Heroes without a post",
-   "d": "Afterwards",
+   "h": "Three officers before the court",
+   "d": "5 November – December 1945",
    "p": [
     {
-     "t": "Six weeks later sailors rose in {#1-naval-mutiny|Bombay}, and one of their demands was freedom for the prisoners of the INA. But when India was free, it did not take Bose’s soldiers back into its army.",
+     "t": "At ten o’clock on 5 November 1945 seven officers sat down at a row of tables in a barrack room, four of them British and three Indian. Before them stood Shah Nawaz Khan, Sahgal and Dhillon, a Muslim, a Hindu and a Sikh. That was chance, Fay writes: they were simply “at hand”. All three said that they were not guilty. Then they turned and saluted {jawaharlal-nehru|Jawaharlal Nehru}, who sat among the thirteen lawyers of the defence in a black robe. Sahgal’s father, a judge, was ready to give up his post in order to defend his son.",
      "s": [
-      "w-navy",
-      "w-ina",
-      "r-women"
+      "k-fay-ina"
+     ]
+    },
+    {
+     "t": "They were charged with war against the King, and with murder or a part in it, because of the deserters who had been shot. Bhulabhai Desai, already ill, spoke for them without notes. On trial, he said, was “the right to wage war with immunity on the part of a subject race for their liberation”. Who would deny it to the Dutch or the Poles, he asked. For a court, the prosecutor answered, all that was “entirely irrelevant”. More than eighty men of Shah Nawaz Khan’s family were officers of the Indian Army. “In short the question before me was the King or the country,” he told the court. “I decided to be loyal to my country.”",
+     "s": [
+      "p-ina-trial",
+      "k-mukherjee-ina"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The streets answer",
+   "d": "November 1945 – February 1946",
+   "p": [
+    {
+     "t": "Every day the newspapers printed what the witnesses said, and a country that had known little about this army read about Singapore, the women and the hunger. “There has seldom been a matter which has attracted so much Indian public interest and, it is safe to say, sympathy,” the Intelligence Bureau reported on 20 November, and this sympathy cut “across communal barriers”. The next day about 2,000 students marched in Calcutta. The police stopped them in Dharamtala Street. They sat down on the road, and at eleven at night they were still there. Stones flew, and the police fired. In three days it did so on 14 occasions, soldiers fired too, and 31 people died of the bullets.",
+     "s": [
+      "p-transfer6",
+      "p-ina-trial",
+      "n-bc-1945-11-22"
+     ]
+    },
+    {
+     "t": "Not all had thought so from the beginning. Even Congressmen had told him that everyone would have been pleased “if only they had been shot in Rangoon or Singapore”, the governor in Peshawar, Sir George Cunningham, wrote to the Viceroy. But that feeling was gone, and he saw only one way out, “a clean cut”. The government went half of that way. After 30 November only men accused of cruelty were to be tried, 20 to 50 of them. To begin with three against whom no brutality could be proved had been “a serious blunder”, {lord-wavell|Lord Wavell}, the Viceroy, admitted later.",
+     "s": [
+      "p-transfer6",
+      "p-wavell-journal",
+      "p-ina-1945"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A sentence that nobody carried out",
+   "d": "31 December 1945 – February 1946",
+   "p": [
+    {
+     "t": "On 31 December the court found all three guilty of war against the King. The law left it only death or transportation for life. It chose transportation. Shah Nawaz Khan was also found guilty of a part in a killing, the other two were not. The army chief, Sir Claude Auchinleck, confirmed only that they lost their rank and their pay. On 3 January 1946 they were free. “Any attempt to enforce the sentence would have led to chaos in the country at large and probably to mutiny and dissension in the Army,” he explained to his generals in a secret letter.",
+     "s": [
+      "p-ina-trial",
+      "p-transfer6"
+     ]
+    },
+    {
+     "t": "Two days later such crowds received them in Lahore that the chief of the police saw nothing he could do “but withdraw the Police and keep a low profile”. In February Abdul Rashid, the man of the camp near Bidadari, was sentenced to seven years for beating prisoners. The Muslim League called for a protest, and on 11 and 12 February Hindus and Muslims once more filled the streets of Calcutta together. By May there had been about ten trials.",
+     "s": [
+      "k-fay-ina",
+      "p-transfer6",
+      "w-trials"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What stayed",
+   "d": "1946 and after",
+   "p": [
+    {
+     "t": "A week later sailors rose in {#1-naval-mutiny|Bombay}, and one of their demands was freedom for the prisoners of this army. As an army Bose’s soldiers had been beaten. Together with their trial they gave Britain’s willingness to leave “a powerful, perhaps decisive, boost”, Fay writes. The Indian Army had carried that rule for generations, and now its chief himself no longer trusted that it would hold.",
+     "s": [
+      "k-fay-ina",
+      "p-transfer6",
+      "w-navy"
+     ]
+    },
+    {
+     "t": "Free India opened the prisons for the last of them in August 1947. But on 29 March 1948 Nehru told Parliament that they would not come back into the army. After partition, he said, “the unity of the army, which is so essential, might be affected”. Their dismissal was changed into a discharge, “so that no stigma should attach to the members of the I.N.A.”. The police and the civil service were open to them, and 30 lakh rupees were set aside for them. About a third of them were now in Pakistan.",
+     "s": [
+      "p-nehru2-5"
+     ]
+    },
+    {
+     "t": "Shah Nawaz Khan sat in Parliament later and held minor posts in the government. Prem Sahgal and Lakshmi married in March 1947 and lived in Kanpur. The prisoners who had kept their oath and came home from New Guinea were soon forgotten. The histories of their own regiments leave them out or give them a few lines, the historian Peter Stanley found. “Jai Hind”, the greeting of Bose’s army, stayed. India’s prime ministers end their speeches with it on Independence Day.",
+     "s": [
+      "k-fay-ina",
+      "k-stanley-ng",
+      "w-ina"
      ]
     }
    ]
@@ -104,7 +333,34 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 11,
+   "s": [
+    "n-bc-1945-11-23"
+   ],
+   "from": "Red Fort, Delhi, Nov. 22",
+   "h": "Birth Of First I.N.A.",
+   "sub": "Revelations At Red Fort Trial",
+   "t": [
+    "The scene of the Singapore surrender was described by one of the two prosecution witnesses who appeared today before the I.N.A. Court Martial …",
+    "Capt. Mohan Singh followed Major Fujiwara and said: “The British have handed you over to the Japanese and the Japanese are not prepared to keep you as prisoners, and they are short of rations. We are forming an Indian National Army which will fight to free India. Are you prepared to join the I.N.A.?”",
+    "Witness said the audience lifted their hands, threw their turbans in the air and showed great pleasure."
+   ]
+  },
+  {
+   "at": 12,
+   "s": [
+    "n-bc-1945-11-22"
+   ],
+   "from": "Calcutta, November 22",
+   "h": "Police Fire On Calcutta Students",
+   "sub": "One Killed And 52 Injured: I.N.A. Demonstrators Defy Lathi Charge",
+   "t": [
+    "One person is dead and 51 others have been admitted to hospital with injuries sustained in a clash this evening between a crowd of Indian National Army Day demonstrators and the police in Calcutta.",
+    "Despite police firing and the efforts of Congress leaders to disperse it, the crowd, however, reformed, and at 11 p.m. was still squatting on the road, facing a posse of police, demanding that it should be allowed to proceed to Dalhousie Square."
+   ]
+  },
+  {
+   "at": 13,
    "s": [
     "n-bc-1946-01-04"
    ],
@@ -120,74 +376,123 @@
  "facts": {
   "steps": [
    {
-    "d": "1942",
-    "t": "Mohan Singh forms the first Indian National Army from Indian prisoners in Malaya and Singapore. It breaks up in December after quarrels with the Japanese.",
+    "d": "17 February 1942",
+    "t": "In Farrer Park in Singapore the British hand over about 40,000 Indian soldiers to the Japanese. Captain Mohan Singh asks them to join an Indian National Army.",
     "s": [
-     "w-ina"
+     "k-fay-ina",
+     "p-ina-trial"
+    ]
+   },
+   {
+    "d": "29 December 1942",
+    "t": "The Japanese arrest Mohan Singh, who refuses to send men to Burma. The first army breaks up.",
+    "s": [
+     "k-fay-ina"
     ]
    },
    {
     "d": "4 July 1943",
-    "t": "Subhas Chandra Bose takes command in Singapore. He raises the Rani of Jhansi Regiment, a women’s unit led by Lakshmi Sahgal.",
+    "t": "Subhas Chandra Bose, who has come from Germany by submarine, takes over in Singapore. He raises a women’s regiment under Lakshmi Sahgal.",
     "s": [
-     "w-ina",
+     "k-fay-ina",
      "w-bose"
     ]
    },
    {
-    "d": "October 1943",
-    "t": "Bose announces the Azad Hind government and declares war on Britain and the United States.",
+    "d": "21 October 1943",
+    "t": "Bose proclaims the Provisional Government of Free India. It declares war on Britain and the United States.",
     "s": [
-     "w-azadhind"
+     "k-fay-ina"
     ]
    },
    {
-    "d": "1944",
-    "t": "INA units march with the Japanese towards Imphal and Kohima. The flag is raised at Moirang. The campaign ends in a heavy defeat.",
+    "d": "14 April 1944",
+    "t": "The flag of the INA is raised at Moirang in Manipur. The attack on Imphal fails, and in July a retreat full of hunger begins.",
     "s": [
      "w-ina",
-     "w-azadhind"
+     "r-org-moirang",
+     "p-ina-trial"
     ]
    },
    {
     "d": "18 August 1945",
-    "t": "Bose is reported dead after an air crash in Taiwan. Many Indians refuse to believe it.",
+    "t": "Bose dies after an air crash at Taihoku on Formosa. Many Indians refuse to believe it.",
     "s": [
-     "w-bose"
+     "p-netaji56",
+     "k-fay-ina"
     ]
    },
    {
     "d": "5 November 1945",
     "t": "Shah Nawaz Khan, Prem Sahgal and Gurbaksh Singh Dhillon, a Muslim, a Hindu and a Sikh, go on trial at the Red Fort. Bhulabhai Desai leads the defence.",
     "s": [
-     "w-trials",
-     "k-trial"
+     "k-fay-ina",
+     "p-ina-trial"
+    ]
+   },
+   {
+    "d": "21 November 1945",
+    "t": "In Calcutta the police fire at a march for the prisoners. In three days 31 people are shot dead.",
+    "s": [
+     "p-transfer6",
+     "n-bc-1945-11-22"
+    ]
+   },
+   {
+    "d": "31 December 1945",
+    "t": "The court finds all three guilty of war against the King and sentences them to transportation for life.",
+    "s": [
+     "p-ina-trial"
     ]
    },
    {
     "d": "3 January 1946",
-    "t": "The three are found guilty. The army chief, Auchinleck, cancels the sentence of transportation for life.",
+    "t": "The three are free. The army chief, Auchinleck, has cancelled the sentence.",
     "s": [
-     "w-trials",
-     "k-trial"
+     "p-ina-trial",
+     "n-bc-1946-01-04"
+    ]
+   },
+   {
+    "d": "29 March 1948",
+    "t": "Nehru tells Parliament that the men of the INA will not be taken back into the army.",
+    "s": [
+     "p-nehru2-5"
     ]
    }
   ],
   "numbers": [
    {
-    "k": "People who joined the INA",
+    "k": "People in the INA",
     "v": "About 43,000",
-    "note": "Prisoners of war and civilians from South-East Asia",
+    "note": "20,000 former soldiers, the others civilians from South-East Asia",
     "s": [
-     "w-ina"
+     "p-ina-1945",
+     "p-transfer6"
     ]
    },
    {
-    "k": "INA men captured",
-    "v": "About 16,000",
-    "note": "",
+    "k": "Prisoners who did not join",
+    "v": "About 45,000",
+    "note": "11,000 of them died of disease, hunger or murder, by the Viceroy’s count",
     "s": [
-     "w-ina"
+     "p-ina-trial"
+    ]
+   },
+   {
+    "k": "Losses of the INA in 1944",
+    "v": "3,000 to 4,000 dead or wounded",
+    "note": "2,000 to 3,000 of them died of hunger and disease",
+    "s": [
+     "k-sundaram-ina"
+    ]
+   },
+   {
+    "k": "Shot dead in Calcutta, 21–23 November 1945",
+    "v": "31",
+    "note": "Report of the Governor of Bengal",
+    "s": [
+     "p-transfer6"
     ]
    },
    {
@@ -466,16 +771,26 @@
   },
   {
    "q": "Was Bose wrong to work with Hitler and Tojo?",
-   "t": "He met Hitler in May 1942 and took arms from Japan. Admirers call it necessity. Critics point to what those governments were doing to other peoples at the time.",
+   "t": "He met Hitler in May 1942 and took arms from Japan. Admirers call it necessity. Critics point to what those governments were doing to other peoples at the time, and to the Indians whom the Japanese tortured on the Andaman Islands under his flag.",
    "s": [
-    "w-bose"
+    "w-bose",
+    "w-andaman-jp"
    ]
   },
   {
    "q": "Were INA men guilty of cruelty?",
-   "t": "In February 1946 the government told Parliament that one man had been convicted of brutality to fellow Indians, and that about twenty more such trials were expected.",
+   "t": "In February 1946 the government told Parliament that one man had been convicted of brutality to fellow Indians, and that about twenty more such trials were expected. Prem Sahgal, who served with that man, Abdul Rashid, said later that he had indeed had prisoners beaten.",
    "s": [
-    "p-ina-1946"
+    "p-ina-1946",
+    "k-fay-ina"
+   ]
+  },
+  {
+   "q": "Did Bose die in the crash?",
+   "t": "The committee of 1956 said yes, with one of its three members against it, and so did Justice G. D. Khosla in 1974. Justice M. K. Mukherjee came to the opposite result in 2005: the crash had been staged so that Bose could escape to the Soviet Union. The government rejected this. A Japanese report of 1956, opened in 2016, again describes the crash and his death.",
+   "s": [
+    "p-netaji56",
+    "w-bose-death"
    ]
   }
  ],
@@ -483,6 +798,7 @@
   "subhas-chandra-bose",
   "lakshmi-sahgal",
   "jawaharlal-nehru",
+  "lord-wavell",
   "vinayak-damodar-savarkar",
   "pc-joshi",
   "mahatma-gandhi",
@@ -492,5 +808,6 @@
   "h-v-seshadri",
   "narendra-modi",
   "dhananjay-keer"
- ]
+ ],
+ "long": "It holds two stories, an army and its trial, and the second one took away Britain’s trust in its Indian soldiers."
 }

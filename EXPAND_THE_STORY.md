@@ -11,17 +11,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *Quit India* (Chapter 1), on 30 December 2026.
+**Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), the event *Calcutta, Noakhali, Bihar* (Chapter 1), the event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1), the event *The road to the 3 June plan* (Chapter 1) and 5 more, on 31 December 2026.
 
 **Next:**
 
-1. The event *The Cripps Mission* (Chapter 1).
-2. The event *The Bengal famine* (Chapter 1).
-3. The event *Bose’s army and the Red Fort trials* (Chapter 1).
-4. The event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1).
-5. The event *The elections of 1945–46* (Chapter 1).
+1. The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab).
+2. The event *One Bengal or two?* (Chapter 1, West Bengal).
+3. The event *Travancore declares itself a country* (Chapter 1, Kerala).
+4. The event *A cabinet of rivals, a city of refugees* (Chapter 2).
+5. The event *Five hundred kings and one country* (Chapter 2).
 
-**How far:** 1 of 355. Chapter 1: 1 of 19.
+**How far:** 16 of 355. Chapter 1: 16 of 19.
 
 ### Pages of the chapters
 
@@ -49,13 +49,13 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Next:**
 
-1. The part of *The parties of Ambedkar and the BSP* for 1950–1964.
-2. The part of *The parties of Ambedkar and the BSP* for 1989–1998.
-3. The part of *The parties of Ambedkar and the BSP* for 2004–2014.
-4. The part of *The Dravidian movement* for 1942–1947.
-5. The part of *The Dravidian movement* for 1947–1950.
+1. The part of *The parties of Ambedkar and the BSP* for 1942–1947.
+2. The part of *The parties of Ambedkar and the BSP* for 1950–1964.
+3. The part of *The parties of Ambedkar and the BSP* for 1989–1998.
+4. The part of *The parties of Ambedkar and the BSP* for 2004–2014.
+5. The part of *The Dravidian movement* for 1942–1947.
 
-**How far:** 103 of 138. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 7 of 7. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 6. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 3. The VHP and the Bajrang Dal: 5 of 5. The Swatantra Party: 2 of 2.
+**How far:** 103 of 139. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 7 of 7. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 6. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 3. The VHP and the Bajrang Dal: 5 of 5. The Swatantra Party: 2 of 2.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
@@ -202,7 +202,7 @@ The preparation (pull request 13) and three samples (pull request 14: Quit India
 | **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/blissful-mayer-udr1ch` |
 | **Pages of the chapters** | 13 | each when all its events are told in full | the same |
 | **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-people` |
-| **Parties and groups** | 20 pages in 138 parts | the order of `tools/groups.json`, in each the chapters in their order | the same |
+| **Parties and groups** | 20 pages, in each one part for every chapter that names the group | the order of `tools/groups.json`, in each the chapters in their order | the same |
 
 How far each kind is stands in “Where it stands now”. No other list is kept.
 

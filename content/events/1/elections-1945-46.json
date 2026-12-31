@@ -1,5 +1,6 @@
 {
  "id": "elections-1945-46",
+ "full": "2026-12-30",
  "chapter": 1,
  "n": 6,
  "when": "Winter 1945–46",
@@ -37,78 +38,244 @@
  "oneLine": "Congress sweeps the general seats and the League sweeps the Muslim seats. Most Indians cannot vote.",
  "story": [
   {
-   "h": "Britain wants to know who speaks for whom",
-   "d": "Autumn 1945",
+   "h": "One-fiftieth of the city",
+   "d": "26 – 27 November 1945",
    "p": [
     {
-     "t": "The war was over. In Britain the Labour Party had won, and on 19 September 1945 the Viceroy, {lord-wavell|Wavell}, announced elections. India had last voted in the winter of 1936–37. Since then the Congress had gone to prison, and the Muslim League had asked for a country of its own.",
+     "t": "Bombay woke to shouting on the Monday. Men shot past in lorries and cars and called out slogans, others sang in processions, and small children paraded through the streets. At the nine polling booths rows of volunteers worked on every voter who came. The city was choosing two members for the Central Assembly in Delhi. And yet it was “a comparatively tame affair”, wrote The Bombay Chronicle. The voters were only one-fiftieth of the people of the city, and nobody doubted that the Congress would win.",
      "s": [
-      "w-1945",
-      "w-1937",
-      "w-quit",
-      "w-lahore"
+      "n-bc-1945-11-27"
      ]
     },
     {
-     "t": "Only about one Indian in ten could vote, because the right depended on property and income. And people did not vote together. Muslims voted for Muslim candidates in seats of their own.",
+     "t": "The Muslims voted the day after, for a seat of their own. {muhammad-ali-jinnah|Muhammad Ali Jinnah} stood for the Muslim League against an independent, Hooseinbhoy Lalljee. A vote for Lalljee, said his notice on the front page, was a vote for “India’s Integrity And Unity”. That was the question of the whole winter. Should India stay one country, or should a Pakistan be cut out of it? And who was allowed to answer?",
      "s": [
-      "w-1946"
+      "n-bc-1945-11-27"
      ]
     }
    ]
   },
   {
-   "h": "Two promises",
+   "h": "Why a vote, and why now",
+   "d": "July – September 1945",
+   "p": [
+    {
+     "t": "In July {#1-gandhi-jinnah-simla|the conference at Simla} had broken down over the question who speaks for the Muslims. Jinnah wanted the voters to settle it, and on 6 August he asked for elections. The last ones were long past: 1934 for the Central Assembly, the winter of 1936–37 for the provinces. Since then every general election had been put off. The Governors agreed almost with one voice. On 21 August the Viceroy, {lord-wavell|Lord Wavell}, announced elections for the cold season and left for London, to talk with the new Labour government.",
+     "s": [
+      "p-vpmenon-power",
+      "p-wavell-journal",
+      "w-1937"
+     ]
+    },
+    {
+     "t": "On 19 September he made the plan public. After the vote he would talk with the new provincial assemblies about a body to write India’s constitution, and he would form a government that the main parties supported. The Congress found this “vague and inadequate and unsatisfactory”, for it did not contain the word independence. {vallabhbhai-patel|Vallabhbhai Patel} called it a move to gain time, and he complained that the lists of voters were years old. But he warned that others would take the seats if the Congress stayed away. So it stood.",
+     "s": [
+      "p-vpmenon-power",
+      "p-iar1945-2"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who had a vote",
+   "d": "The rules of 1935",
+   "p": [
+    {
+     "t": "Most Indians were not asked. For the Central Assembly 1.6 million people were on the lists, one in a hundred of the adults of British India. In the provinces more could vote, but only those who paid a certain tax, or owned enough, or had some schooling. In Bihar this shut out nearly sixty per cent of the people in the villages, who had little land or none. Women were thirteen per cent of the voters there, and not one in four of them came to the booth. The people of the princely states had no part in it at all.",
+     "s": [
+      "p-commons-voters46",
+      "k-kuwajima-1946"
+     ]
+    },
+    {
+     "t": "And Indians did not vote together. A Muslim voted in a Muslim constituency and chose among Muslims. Sikhs had their own seats, and most others voted in the “general” ones. This changed what a party had to do. The League needed only Muslim votes to prove that it spoke for the Muslims. The Congress claimed to speak for all Indians, so it had to win everywhere.",
+     "s": [
+      "k-kuwajima-1946"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One word",
+   "d": "The campaign of the League",
+   "p": [
+    {
+     "t": "The League had one word: Pakistan. Every Muslim vote for its men, said Jinnah, was “a vote for Muslim solidarity”. Nobody could stand for it without his approval. In Punjab, on which everything hung, the League held forty to fifty meetings a day. The Unionists, a party of landowners that had governed there since 1920, held hardly any. “We do not believe in public meetings,” said their secretary. They talked to the big men of each village and trusted that the others would follow. The university of Aligarh trained students for the campaign, and more than a thousand worked for the League in Punjab and Sindh.",
+     "s": [
+      "p-iar1945-2",
+      "k-singh-1946"
+     ]
+    },
+    {
+     "t": "The word was carried by faith. A poster in the district of Jhelum let the voter choose between “Din” and “Dunya”, faith and the world: Pakistan on one side, the rule of the unbelievers on the other. Some went further. League men threatened Muslim voters “with ex-communication including a refusal to allow their dead to be buried in Muslim graveyards”, an official in Ambala reported. The Governor, Sir Bertrand Glancy, passed it on to the Viceroy. The Congress, too, sent Muslim divines to win votes in the United Provinces and Bengal.",
+     "s": [
+      "k-singh-1946",
+      "p-transfer6"
+     ]
+    },
+    {
+     "t": "What would Pakistan be? People heard different things. Jinnah assured the Pir of Manki Sharif, a holy man of the Frontier, that it would rest on the laws of the Quran. In Bengal {liaquat-ali-khan|Liaquat Ali Khan} promised that the zamindars would lose their land without payment. Students hoped to be freed from “economic and political bondage”. Pakistan could mean “all things to all men”, writes the historian Anita Inder Singh, and it was intended to.",
+     "s": [
+      "k-singh-1946"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Only one thing counts”",
+   "d": "The campaign of the Congress",
+   "p": [
+    {
+     "t": "“Only one thing counts,” said the manifesto of the Congress: “the freedom and independence of our motherland”. The party went to the voters with the battle cry of {#1-quit-india|Quit India}. It defended {#1-ina-red-fort|the officers of Bose’s army}, and this stirred the whole country. {jawaharlal-nehru|Jawaharlal Nehru} called a revolution inevitable, and Patel spoke of another struggle if Britain gave no answer after the vote. In November Wavell warned London, “with the utmost gravity”, that he expected a rising.",
+     "s": [
+      "p-iar1946-1",
+      "p-vpmenon-power",
+      "p-wavell-journal"
+     ]
+    },
+    {
+     "t": "Patel ran the elections from Bombay. His letters show the other side of the great meetings. He complained of “this mad competition” for a place on the list. In the first days of January the Punjab Congress asked him for five lakh rupees, then for six. One of its men thought that two would do, another a lakh and a half. He sent one lakh and told them to agree first. He had also paid for candidates of the Ahrars, a small Muslim party there. Some of them went over to the League as soon as its own men had been struck off. He feared that “we are wasting good money for nothing”.",
+     "s": [
+      "p-patel2",
+      "k-kuwajima-1946"
+     ]
+    },
+    {
+     "t": "Among Muslims the Congress was weak, and it knew this. “At present there is no touch between us and them,” Dr. B. C. Roy wrote from Calcutta on 3 January 1946. He meant the great mass of the Muslims. In Sindh no Muslim stood for the party, for that would have ruined his chances. {abul-kalam-azad|Abul Kalam Azad}, its president and a Muslim himself, remembered that in Bengal, Punjab and Sindh its Muslim candidates could hardly get a hearing.",
+     "s": [
+      "p-patel2",
+      "k-singh-1946",
+      "p-azad"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Smashed buses, bought villages",
    "d": "Winter 1945–46",
    "p": [
     {
-     "t": "The League of {muhammad-ali-jinnah|Jinnah} went to the Muslims with one word: Pakistan. Landowners and religious men carried it from village to village, and to vote for the League was called a duty of faith. What Pakistan would be, and where its border would run, even educated voters did not know. The Congress of {jawaharlal-nehru|Nehru} and {vallabhbhai-patel|Patel} promised freedom for one undivided India.",
+     "t": "On 30 November {fazlul-huq|A. K. Fazlul Huq}, once Premier of Bengal and now an opponent of the League, was on his way to a meeting. Near Netrakona a group of men stopped his two buses and smashed them with bamboo sticks. The drivers were badly hurt, and stones flew at Huq himself. In Lahore students of the League mobbed the leader of the Khaksars when he tried to speak. If its men had used violence, said the League’s Khwaja Nazimuddin, “no one deplores it more than I do”.",
      "s": [
-      "w-1946",
-      "r-keer",
-      "w-partition"
+      "n-bc-1945-12-03",
+      "p-iar1945-2",
+      "p-iar1946-1"
      ]
     },
     {
-     "t": "Smaller parties were squeezed in between. {b-r-ambedkar|Ambedkar}’s party did badly. The communists fought 108 seats and won 8. One of the eight was a young man from Calcutta, {jyoti-basu|Jyoti Basu}.",
+     "t": "Everyone complained about the officials. In Punjab, said the League, they worked for the Unionists. Many helped the League, Nehru wrote to Sir Stafford Cripps, and in Benares there were more names on the list of Muslim voters than Muslims in the city. Money ran freely. Some seats in Punjab cost seven to ten lakh rupees, a newspaper of Lahore wrote, and whole villages promised themselves to whoever paid most. Wavell noted only “one light touch”. The Santals of Bihar asked for another polling day, because at their festival they were “all drunk for a week”.",
      "s": [
-      "w-ambedkar",
-      "w-1946"
+      "k-singh-1946",
+      "p-transfer6",
+      "p-wavell-journal"
      ]
     }
    ]
   },
   {
-   "h": "The count",
-   "d": "December 1945 to March 1946",
+   "h": "The first round",
+   "d": "December 1945 – January 1946",
    "p": [
     {
-     "t": "In the Central Assembly the League took every one of the 30 Muslim seats. The Congress took 57 of the 102 that were elected. In the provinces the Congress won 923 of 1,585 seats and nine out of ten general seats. The League won nearly nine out of ten Muslim seats, and in Bengal 113 of 119. Nine years before it had won about one in four.",
+     "t": "At the end of December the Central Assembly was complete. The Congress had 57 of the 102 elected seats, and the League had all 30 Muslim ones. In the non-Muslim constituencies 91 per cent of the votes had gone to the Congress, in the Muslim ones nearly 87 per cent to the League. The Hindu Mahasabha, the party of {vinayak-damodar-savarkar|V. D. Savarkar} and {syama-prasad-mookerjee|Syama Prasad Mookerjee}, won nothing. Most of its candidates had given up before the poll. Only two parties still counted in the country, wrote {v-p-menon|V. P. Menon}, the Viceroy’s adviser.",
      "s": [
+      "p-vpmenon-power",
       "w-1945",
+      "w-mookerjee"
+     ]
+    },
+    {
+     "t": "The League kept 11 January as its day of victory. In the Muslim quarters of Bombay stood about 700 gates and arches, and next to a board with the words “Pakistan or Perish” volunteers wheeled a gun along. It was made of cardboard and painted with tar. In Delhi Jinnah told 50,000 people that the Muslims were ready to shed their blood for Pakistan, but for now they need only vote. Nehru did not take the result for an answer. The Muslims, he told visitors from the British Parliament, did not know what they were voting for.",
+     "s": [
+      "n-bc-1946-01-12",
+      "p-vpmenon-power"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eleven provinces",
+   "d": "January – April 1946",
+   "p": [
+    {
+     "t": "Then the provinces voted. The Congress got nineteen million votes and nine out of ten general seats, and it formed the government in eight of the eleven provinces. The League got four and a half million votes. That was three quarters of all that Muslims cast, and it brought nearly nine out of ten Muslim seats. Nine years before, it had won about one in four. In Bombay, Madras and Orissa it took every one, in Bengal 113 of 119.",
+     "s": [
+      "p-iar1946-1",
+      "p-vpmenon-power",
       "w-1946",
       "w-1937"
      ]
     },
     {
-     "t": "There were two great exceptions. The North-West Frontier, almost wholly Muslim, chose the Congress and {khan-abdul-ghaffar-khan|Ghaffar Khan}’s Red Shirts. In Punjab the League became the largest party, but {khizar-tiwana|Khizar Hayat Tiwana} formed a government without it, together with the Congress and the Akalis. Jinnah called it an insult to the will of the Muslims, and the League began a campaign to bring it down.",
+     "t": "The North-West Frontier went the other way. Almost everybody there was Muslim, and yet the Congress of {khan-abdul-ghaffar-khan|Ghaffar Khan} won 19 Muslim seats and the League 17. The Governor, Sir George Cunningham, explained it to Wavell. The League was badly organised and quarrelled within itself, and it had “talked about little but Pakistan”. To a Pathan villager the thought that Hindus might rule him was “only laughable”. The Congress had made promises that poor people understood. Men of the League said that it had won with cloth and sugar, which it could hand out because it was in office. Cunningham called that an excuse.",
      "s": [
-      "w-1946",
-      "w-khudai",
+      "p-transfer6"
+     ]
+    },
+    {
+     "t": "Smaller voices were hardly heard. For the Dalits 151 seats were kept, but all voters of the general list chose who got them. In 43 of these places the Dalits first voted alone. There the Congress had 29 per cent of the votes, and the Scheduled Castes Federation of {b-r-ambedkar|B. R. Ambedkar} had 26. In the end Ambedkar’s party was left with two of the 151 seats. The communists put up 108 candidates and hoped for 25 seats. They won eight. One of the eight was {jyoti-basu|Jyoti Basu}, who stood for the railway workers of Bengal.",
+     "s": [
+      "k-raychaudhury",
+      "k-kuwajima-1946",
+      "w-1946"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The largest party stays outside",
+   "d": "February – March 1946",
+   "p": [
+    {
+     "t": "In Punjab Glancy had expected about 60 seats for the League. It won 75 of the 86 Muslim ones, and the Unionists were left with 20 seats in all. But the house had 175 members, so nobody could govern alone. Azad flew to Lahore. The Congress and the Akalis, the Sikh party of {tara-singh|Tara Singh}, set the League three conditions. The Congress might make Muslims ministers too, the two would name half the government, and Pakistan would be kept out of the provincial house. The League refused.",
+     "s": [
+      "p-wavell-journal",
+      "p-vpmenon-power",
+      "p-azad"
+     ]
+    },
+    {
+     "t": "Its leaders in Lahore might have agreed, Azad told the press, but Jinnah had said no by telephone from Shillong. On 6 March the League’s leader in the province, the Nawab of Mamdot, told the Governor that he had 88 members behind him. Glancy sent for {khizar-tiwana|Khizar Hayat Tiwana} of the Unionists instead. Khizar formed a government with the Congress and the Akalis. The same evening a crowd marched to his house. The League organised one demonstration after another, and a year later {#1-punjab-unionists|Khizar gave up}.",
+     "s": [
+      "n-bc-1946-03-07",
+      "k-singh-1946",
+      "p-vpmenon-power",
       "w-khizar"
+     ]
+    },
+    {
+     "t": "So the largest party of the province stood outside its government. Even in the Congress some found the pact wrong in principle, and Nehru half agreed with them, as Azad remembered. In Sindh it was the turn of the Congress to feel cheated. There it had formed a group with Muslims who had left the League. With the help of one Labour member it was slightly larger, but the Governor asked the League to form the ministry.",
+     "s": [
+      "p-azad",
+      "p-vpmenon-power"
      ]
     }
    ]
   },
   {
    "h": "What the numbers decided",
-   "d": "Afterwards",
+   "d": "March 1946 and after",
    "p": [
     {
-     "t": "The new provincial assemblies also elected the people who would write the Constitution. And at the bargaining table two chairs now counted most. When the {#1-cabinet-mission|Cabinet Mission} arrived in March, it had to find a plan that both the Congress and the League would sign.",
+     "t": "When the {#1-cabinet-mission|Cabinet Mission} came in March, nobody could go round Jinnah any more. But of the five provinces that he claimed for Pakistan and that had voted, his party governed only two, Bengal and Sindh, and in both it needed the help of others, above all of the European members.",
      "s": [
+      "p-vpmenon-power"
+     ]
+    },
+    {
+     "t": "The members chosen that winter did more than govern their provinces. In July 1946 they elected {#2-constitution|the assembly that wrote the Constitution}. In June 1947 the members from Bengal and Punjab decided {#1-road-to-partition|whether their provinces would be divided}. And in the new houses the laws were prepared that took the land from the zamindars. More than seventy per cent of the adults of British India had had no part in choosing them.",
+     "s": [
+      "k-kuwajima-1946",
       "w-assembly",
-      "w-mission"
+      "w-partition"
+     ]
+    },
+    {
+     "t": "Had the Muslims voted for Partition? The League had called the election a vote on Pakistan, and the British did not contradict it. The secretary of Khizar believed that people had come to think Pakistan could not be stopped. To most men of the League, writes Anita Inder Singh, it stood for a rescue from Hindu rule. The League claimed Punjab and Bengal as a whole. In August 1947 both {#1-partition-independence|were cut in two}.",
+     "s": [
+      "k-singh-1946",
+      "p-vpmenon-power",
+      "w-partition"
      ]
     }
    ]
@@ -116,7 +283,37 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 1,
+   "s": [
+    "n-bc-1945-11-27"
+   ],
+   "from": "Bombay",
+   "h": "City Voters Plump For Congress",
+   "sub": "Fifty-Five Per Cent Go To Polls",
+   "t": [
+    "Although the supporters of rival candidates were putting a lot of zest into their campaigning, the election, as elections go in the city, was a comparatively tame affair, first, because the total number of voters constitute but one-fiftieth of the total population of Bombay and secondly, because there was no real contest, the success of the Congress candidates being a foregone conclusion."
+   ]
+  },
+  {
+   "at": 6,
+   "s": [
+    "n-bc-1945-12-03"
+   ],
+   "from": "Mymensingh, Dec. 1",
+   "h": "Hooligans Smash Election Buses",
+   "sub": "Plight Of Ex-Premier Of Bengal: Ghaznavi’s Opponents Do It!",
+   "t": [
+    "Near Parla Village, two miles from Netrakona, the buses were held up by a party. Mr. Fazlul Huq wanted to know why they were being thus held up. It is stated that he was told that he would not be allowed to proceed to Netrakona and address the meeting. Further discussion also proved unfruitful. The buses were attacked with bamboo sticks and were badly damaged."
+   ],
+   "note": {
+    "t": "Huq was campaigning for Sir Abdul Halim Ghaznavi, an independent who stood against the League.",
+    "s": [
+     "n-bc-1945-12-03"
+    ]
+   }
+  },
+  {
+   "at": 7,
    "s": [
     "n-bc-1945-12-22"
    ],
@@ -132,52 +329,105 @@
      "w-1945"
     ]
    }
+  },
+  {
+   "at": 7,
+   "s": [
+    "n-bc-1946-01-12"
+   ],
+   "from": "New Delhi, Jan. 11",
+   "h": "“Muslims Ready To Shed Blood For Pakistan”",
+   "sub": "But Jinnah Says The Time Has Not Yet Come And Asks For Only Votes For Leaguers",
+   "t": [
+    "“But”, said Mr. Jinnah “that time has not yet come. Today we are fighting the elections and I want the Mussalmans not to shed their blood but only to cast their votes for Pakistan and the Muslim League. When the time comes for sheding blood, we shall be ready for it”."
+   ]
+  },
+  {
+   "at": 9,
+   "s": [
+    "n-bc-1946-03-07"
+   ],
+   "from": "Lahore, March 6",
+   "h": "Khizar Invited To Form Cabinet",
+   "sub": "Azad Deplores League’s ‘No’ To Congress Offer",
+   "t": [
+    "“But when the trunk-call was made to Mr. Jinnah at Shillong they got a refusal. Then there was no alternative left. Either we had to tolerate Section 93 rule in province or a coalition had to be formed between the Congress, Akali and Unionist parties.”",
+    "“It is a mistaken idea that a quisling Muslim will be able to dominate the Punjab Muslims with the support of the non-Muslim groups.”"
+   ],
+   "note": {
+    "t": "The first voice is Azad’s, the second that of Liaquat Ali Khan. Section 93 was the rule of the Governor without ministers. A “quisling” is a man who serves the enemy of his own people.",
+    "s": [
+     "n-bc-1946-03-07",
+     "p-vpmenon-power"
+    ]
+   }
   }
  ],
  "facts": {
   "steps": [
    {
-    "d": "September 1945",
-    "t": "After the war ends, Viceroy Wavell announces elections to the central and provincial assemblies.",
+    "d": "21 August 1945",
+    "t": "Viceroy Wavell announces elections for the winter. On 19 September he adds that the new provincial assemblies will help to choose a body to write the constitution.",
     "s": [
-     "r-keer",
-     "w-1945"
+     "p-vpmenon-power"
     ]
    },
    {
-    "d": "The campaign",
-    "t": "The League asks Muslims to vote for one thing, Pakistan. Congress promises freedom for an undivided India.",
+    "d": "26 November 1945",
+    "t": "Bombay votes for the Central Assembly, Madras five days later.",
+    "s": [
+     "n-bc-1945-11-27",
+     "n-bc-1945-12-03"
+    ]
+   },
+   {
+    "d": "End of December 1945",
+    "t": "In the Central Assembly the League wins all 30 Muslim seats. The Congress wins 57 of the 102 elected seats.",
+    "s": [
+     "p-vpmenon-power"
+    ]
+   },
+   {
+    "d": "11 January 1946",
+    "t": "The League celebrates its day of victory.",
+    "s": [
+     "n-bc-1946-01-12"
+    ]
+   },
+   {
+    "d": "January – April 1946",
+    "t": "The provinces vote. The Congress wins 923 of 1,585 seats, the League nearly nine out of ten Muslim seats.",
     "s": [
      "w-1946",
-     "r-keer"
+     "p-vpmenon-power"
     ]
    },
    {
-    "d": "December 1945",
-    "t": "In the Central Assembly the League wins all 30 Muslim seats. Congress wins 57 of the 102 elected seats.",
+    "d": "6 March 1946",
+    "t": "In Punjab the League is the largest party, but the Governor asks the Unionist Khizar Hayat Tiwana to form a government with the Congress and the Akalis.",
     "s": [
-     "w-1945"
+     "n-bc-1946-03-07"
     ]
    },
    {
-    "d": "January – March 1946",
-    "t": "In the provinces Congress wins 923 of 1,585 seats. The League wins about 87% of the Muslim seats.",
+    "d": "March 1946",
+    "t": "The Cabinet Mission arrives. The Congress governs eight provinces, the League Bengal and Sindh.",
     "s": [
-     "w-1946"
-    ]
-   },
-   {
-    "d": "After the count",
-    "t": "Congress forms governments in most provinces. The League governs Bengal and Sindh. In Punjab the Unionist Khizar Hayat Tiwana leads a coalition against the League.",
-    "s": [
-     "w-1946",
-     "w-khizar"
+     "p-vpmenon-power"
     ]
    }
   ],
   "numbers": [
    {
-    "k": "Indians who could vote",
+    "k": "Voters for the Central Assembly",
+    "v": "1.6 million",
+    "note": "About 1% of the adults of British India",
+    "s": [
+     "p-commons-voters46"
+    ]
+   },
+   {
+    "k": "Indians who could vote in the provinces",
     "v": "About 10%",
     "note": "About 13% among Muslims",
     "s": [
@@ -198,6 +448,14 @@
     "note": "Some tables say 425",
     "s": [
      "w-1946"
+    ]
+   },
+   {
+    "k": "Votes in the provinces",
+    "v": "19 million and 4.5 million",
+    "note": "For the Congress and for the League. Seats without a contest are not counted",
+    "s": [
+     "p-iar1946-1"
     ]
    },
    {
@@ -456,31 +714,51 @@
  "disputed": [
   {
    "q": "Was it a vote on Partition?",
-   "t": "The League said yes. Many voters may have understood Pakistan as a promise of dignity or land, with no idea where a border would run. Historians still argue over this.",
+   "t": "The League said yes. Many voters may have understood Pakistan as a promise of dignity or land, with no idea where a border would run. The historian Venkat Dhulipala disagrees: Pakistan, he writes, was argued over in public, and maps of it were printed.",
    "s": [
     "w-1946",
-    "w-partition"
+    "w-partition",
+    "k-singh-1946"
    ]
   },
   {
    "q": "Exactly how many seats?",
-   "t": "Published tables differ for the League total and for Punjab. We show the range instead of picking one.",
+   "t": "Published tables differ for the League’s total and for Punjab. For the seats of the Scheduled Castes, one study gives the Congress 123 of 151, and an Indian yearbook of 1946 gives it 141.",
    "s": [
-    "w-1946"
+    "w-1946",
+    "k-raychaudhury",
+    "p-iar1946-1"
+   ]
+  },
+  {
+   "q": "Did the officials take sides?",
+   "t": "The League said that they helped the Unionists in Punjab. Nehru said that they helped the League. An official of Lyallpur in Punjab reported that officials there interfered largely for the League, and Governor Glancy thought that the Unionists suffered “at least as much” as any other party.",
+   "s": [
+    "k-singh-1946",
+    "p-transfer6"
    ]
   }
  ],
  "people": [
   "muhammad-ali-jinnah",
   "jawaharlal-nehru",
+  "vallabhbhai-patel",
+  "lord-wavell",
+  "abul-kalam-azad",
   "khizar-tiwana",
   "khan-abdul-ghaffar-khan",
-  "syama-prasad-mookerjee",
+  "liaquat-ali-khan",
+  "fazlul-huq",
   "b-r-ambedkar",
+  "jyoti-basu",
+  "tara-singh",
+  "v-p-menon",
+  "vinayak-damodar-savarkar",
+  "syama-prasad-mookerjee",
   "pc-joshi",
   "jayaprakash-narayan",
   "e-m-s-namboodiripad",
-  "vinayak-damodar-savarkar",
   "h-v-seshadri"
- ]
+ ],
+ "long": "The vote settled who would bargain over India’s future, and the members it chose elected the body that wrote the Constitution and decided whether Bengal and Punjab would be divided."
 }
