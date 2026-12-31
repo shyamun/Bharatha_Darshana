@@ -1,5 +1,6 @@
 {
  "id": "assam-grouping",
+ "full": "2026-12-31",
  "chapter": 1,
  "n": 3,
  "state": "assam",
@@ -665,6 +666,13 @@
    "s": [
     "p-transfer12",
     "w-sylhet"
+   ]
+  },
+  {
+   "q": "Did Sylhet vote by religion alone?",
+   "t": "Not quite. The historian Ashfaque Hossain points to two groups that mattered in the vote: Dalits who were for Pakistan, and Muslim clerics from religious schools who were for India.",
+   "s": [
+    "k-hossain-sylhet"
    ]
   }
  ],
