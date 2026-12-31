@@ -35,19 +35,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** The life of *K. R. Narayanan*, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
+**Being worked on:** The life of *R. Venkataraman*, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts); the life of *V. V. Giri*, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
 
-**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, the life of *Mulayam Singh Yadav*, the life of *Mayawati* and 82 more, on 31 December 2026.
+**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, the life of *Mulayam Singh Yadav*, the life of *Mayawati* and 83 more, on 31 December 2026.
 
 **Next:**
 
-1. The life of *V. V. Giri*.
-2. The life of *R. Venkataraman*.
-3. The life of *Sitaram Yechury*.
-4. The life of *Harkishan Singh Surjeet*.
-5. The life of *Prakash Karat*.
+1. The life of *Sitaram Yechury*.
+2. The life of *Harkishan Singh Surjeet*.
+3. The life of *Prakash Karat*.
+4. The life of *B. T. Ranadive*.
+5. The life of *Indrajit Gupta*.
 
-**How far:** 133 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 64 of 64. Central ministers: 27 of 27. Presidents, and leaders of parties and movements: 2 of 29.
+**How far:** 134 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 64 of 64. Central ministers: 27 of 27. Presidents, and leaders of parties and movements: 3 of 29.
 
 ### Parties and groups
 
