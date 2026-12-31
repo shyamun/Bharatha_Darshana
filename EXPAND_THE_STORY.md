@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Periyar asks for a separate South* (Chapter 1, Tamil Nadu), on the branch `claude/blissful-mayer-udr1ch`, since 31 December 2026 (collecting the facts).
 
 **Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), the event *Calcutta, Noakhali, Bihar* (Chapter 1), the event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1), the event *The road to the 3 June plan* (Chapter 1) and 2 more, on 31 December 2026.
 
 **Next:**
 
-1. The event *Periyar asks for a separate South* (Chapter 1, Tamil Nadu).
-2. The event *Assam says no to the group* (Chapter 1, Assam).
-3. The event *Quit Kashmir* (Chapter 1, Jammu and Kashmir).
-4. The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab).
-5. The event *One Bengal or two?* (Chapter 1, West Bengal).
+1. The event *Assam says no to the group* (Chapter 1, Assam).
+2. The event *Quit Kashmir* (Chapter 1, Jammu and Kashmir).
+3. The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab).
+4. The event *One Bengal or two?* (Chapter 1, West Bengal).
+5. The event *Travancore declares itself a country* (Chapter 1, Kerala).
 
 **How far:** 13 of 355. Chapter 1: 13 of 19.
 
