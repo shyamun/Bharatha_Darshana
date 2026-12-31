@@ -35,19 +35,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The life of *Master Tara Singh*, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
 
-**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, the life of *Mulayam Singh Yadav*, the life of *Mayawati* and 99 more, on 31 December 2026.
+**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, the life of *Mulayam Singh Yadav*, the life of *Mayawati* and 100 more, on 31 December 2026.
 
 **Next:**
 
-1. The life of *N. G. Ranga*.
-2. The life of *Master Tara Singh*.
-3. The life of *Harchand Singh Longowal*.
-4. The life of *Jarnail Singh Bhindranwale*.
-5. The life of *Angami Zapu Phizo*.
+1. The life of *Harchand Singh Longowal*.
+2. The life of *Jarnail Singh Bhindranwale*.
+3. The life of *Angami Zapu Phizo*.
+4. The life of *Charu Majumdar*.
+5. The life of *Raj Narain*.
 
-**How far:** 150 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 64 of 64. Central ministers: 27 of 27. Presidents, and leaders of parties and movements: 19 of 29.
+**How far:** 151 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 64 of 64. Central ministers: 27 of 27. Presidents, and leaders of parties and movements: 20 of 29.
 
 ### Parties and groups
 
