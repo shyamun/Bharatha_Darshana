@@ -410,7 +410,7 @@
 "dhananjay-keer": {"name": "Dhananjay Keer", "role": "Biographer of Savarkar and Ambedkar", "camp": "right"},
 "narendra-modi": {"name": "Narendra Modi", "role": "Prime Minister since 2014", "camp": "right", "img": {"src": "assets/img/people/narendra-modi.webp"}, "first": 5, "places": ["gujarat"], "life": 1},
 "l-k-advani": {"name": "L. K. Advani", "role": "BJP leader, born in Karachi", "camp": "right", "img": {"src": "assets/img/people/l-k-advani.webp"}, "first": 5, "life": 1},
-"jaswant-singh": {"name": "Jaswant Singh", "role": "BJP minister, author of a book on Jinnah", "camp": "right", "img": {"src": "assets/img/people/jaswant-singh.webp"}, "first": 9},
+"jaswant-singh": {"name": "Jaswant Singh", "role": "BJP minister, author of a book on Jinnah", "camp": "right", "img": {"src": "assets/img/people/jaswant-singh.webp"}, "first": 9, "life": 1},
 "ram-madhav": {"name": "Ram Madhav", "role": "RSS and BJP leader, writer", "camp": "right", "img": {"src": "assets/img/people/ram-madhav.webp"}, "first": 11, "places": ["jammu-and-kashmir"]},
 "purushottam-das-tandon": {"name": "Purushottam Das Tandon", "role": "Congress leader from Allahabad", "camp": "centre", "img": {"src": "assets/img/people/purushottam-das-tandon.webp"}, "first": 1, "places": ["uttar-pradesh"]},
 "a-k-gopalan": {"name": "A. K. Gopalan", "role": "Communist leader from Malabar", "camp": "left", "first": 1, "places": ["kerala"], "life": 1},
