@@ -4,11 +4,12 @@
  "n": 9,
  "when": "August – November 1946",
  "start": "1946-08-16",
- "place": "Calcutta, Noakhali, Bihar",
+ "place": "Calcutta, Noakhali, Bihar and Garhmukteshwar",
  "touches": [
   "west-bengal",
   "bihar",
-  "tripura"
+  "tripura",
+  "uttar-pradesh"
  ],
  "pins": [
   {
@@ -25,6 +26,11 @@
    "n": "Patna",
    "lon": 85.14,
    "lat": 25.6
+  },
+  {
+   "n": "Garhmukteshwar",
+   "lon": 78.1,
+   "lat": 28.79
   }
  ],
  "title": "Calcutta, Noakhali, Bihar",
@@ -32,65 +38,360 @@
  "care": "This page describes communal killing. It names leaders and organisations, never a whole community, and it gives the victims of each place in the same way.",
  "story": [
   {
-   "h": "A call for action",
-   "d": "Summer 1946",
+   "h": "“A hundred and one ways”",
+   "d": "29 July – 15 August 1946",
    "p": [
     {
-     "t": "After the {#1-cabinet-mission|Cabinet Mission}’s plan had collapsed, the Muslim League called for a day of “direct action” for Pakistan on 16 August 1946. {muhammad-ali-jinnah|Jinnah} asked for peaceful meetings. In Bengal the League governed. Its premier, {hs-suhrawardy|H. S. Suhrawardy}, had the day declared a public holiday. The Congress in Bengal protested. It feared that its own people would be forced to close their shops. Calcutta was the capital of a province with a Muslim majority, but in the city itself about three people in four were Hindus.",
+     "t": "On 29 July 1946 the Muslim League took back its yes to the {#1-cabinet-mission|plan of the Cabinet Mission} and decided on “direct action” for Pakistan. Would it be violent? “I am not going to discuss ethics,” answered {muhammad-ali-jinnah|Muhammad Ali Jinnah}. Khwaja Nazimuddin, once premier of Bengal, spoke of “a hundred and one ways in which we can create difficulties, especially when we are not restricted to non-violence”. The Muslims of Bengal knew very well what it meant, he said. The League fixed 16 August as the day. Its followers had strict orders to be peaceful, Jinnah said later.",
      "s": [
-      "w-mission",
-      "w-calcutta",
-      "k-calcutta"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Four days in Calcutta",
-   "d": "16 to 19 August 1946",
-   "p": [
-    {
-     "t": "Trouble began in the morning, with stones, stabbings and shops forced to close. In the afternoon at least 100,000 people came to the rally on the Maidan. Suhrawardy told them, several witnesses said, that he had seen to it that the police would not interfere. Then the killing started. Muslim mobs attacked Hindus. Hindu and Sikh armed groups attacked Muslims. Gangsters who knew each street led many of them. The police were not enough, and the Governor called the army in late. When it was over, thousands of people were dead, by the first count more than 4,000, and 100,000 had lost their homes.",
-     "s": [
-      "w-calcutta",
-      "k-calcutta"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Noakhali and Bihar",
-   "d": "October and November 1946",
-   "p": [
-    {
-     "t": "On 10 October, a Hindu festival day, it began in the villages of Noakhali and Tipperah in eastern Bengal. Muslim mobs led by Ghulam Sarwar Hussaini killed Hindus, burned houses, abducted women and forced thousands to change their religion. It went on for about a week.",
-     "s": [
-      "w-noakhali"
+      "p-pyarelal1",
+      "n-bc-1946-07-30",
+      "n-bc-1946-08-18"
      ]
     },
     {
-     "t": "Then Hindu mobs in Bihar took “revenge” on Muslim villagers who had nothing to do with Noakhali. Thousands were killed, and tens of thousands fled. {jawaharlal-nehru|Nehru}, now the head of the interim government, went there and threatened to have the rioters bombed from the air. “We must put an end to this madness,” he said. {mahatma-gandhi|Gandhi} said that he would fast to death if it did not stop.",
+     "t": "After the {#1-elections-1945-46|elections} the League governed only in Bengal and Sindh. In Sindh the Governor allowed no holiday, and the day passed quietly. In Bengal the premier, {hs-suhrawardy|H. S. Suhrawardy}, made it a public holiday, and the British Governor, Sir Frederick Burrows, agreed. The Congress had often closed shops by force, he told the Assembly, and now Muslims might be tempted to do the same. More than half of the people of Bengal were Muslims. But in Calcutta, its capital, nearly three in four were Hindus, and most of the Muslims there were poor. In February people of both religions had still marched through the city together for a prisoner of {#1-ina-red-fort|Bose’s army}.",
      "s": [
-      "w-bihar"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "An old man walks",
-   "d": "November 1946 and after",
-   "p": [
-    {
-     "t": "Gandhi was 77. In November he went to Noakhali and walked barefoot from village to village, 116 miles through 47 villages. He lived in a half-burnt house and held prayer meetings. Some people came to trust him. Others did not, and attacks went on even while he was there. Most of the Hindu survivors later left for India.",
-     "s": [
-      "w-noakhali"
-     ]
-    },
-    {
-     "t": "In these months many who had never wanted {#1-road-to-partition|Partition} began to think that it could not be avoided.",
-     "s": [
+      "k-das-riots",
+      "p-transfer8",
       "k-calcutta",
-      "r-patel"
+      "p-transfer6"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What was prepared",
+   "d": "Early August 1946",
+   "p": [
+    {
+     "t": "The League’s programme for Calcutta invited all whom the British had passed over, Hindus too. But it also called the month of fasting “a month of real Jehad of God’s grace and blessings, spiritual armament, and the moral and physical purge of the nation”. A leaflet with a picture of Jinnah, sword in hand, was blunter: “Oh! Kafir your doom is not far and the general massacre will come.” Kafir means unbeliever. A week before the day, people in Muslim slums were seen sharpening daggers and making weapons out of the railings of the parks.",
+     "s": [
+      "p-transfer8",
+      "k-das-riots"
+     ]
+    },
+    {
+     "t": "The Hindu Mahasabha printed a leaflet too, “16th August Beware”. Every Hindu was to work as usual and to see that nobody was forced to close. K. S. Roy, a leader of the Congress, gave the same advice on 14 August. At his meeting a Sikh speaker recalled how the Muslims had been beaten in the riots of 1926, and announced that it would happen again. In Hindu slums men polished their knives and collected bricks and iron rods. Acid bombs lay ready in some factories, and rich merchants are said to have bought weapons from American soldiers.",
+     "s": [
+      "k-das-riots",
+      "p-tuker"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seven lorries in Harrison Road",
+   "d": "16 August 1946, the morning",
+   "p": [
+    {
+     "t": "The trouble began about seven in the morning in Manicktala. At half past seven Hindus were putting barricades on two bridges, so that the processions of the League could not come in. Shops that had opened were forced to close. Before ten o’clock there were stones and stabbings. Many who marched carried iron rods or lathis, long sticks. They were “greeted with showers of brickbats from the roofs above”, Governor Burrows wrote to the Viceroy, {lord-wavell|Lord Wavell}. That showed him that the Hindus were not unprepared either.",
+     "s": [
+      "n-bc-1946-08-18",
+      "p-tuker",
+      "p-transfer8"
+     ]
+    },
+    {
+     "t": "Nanda Lal, a Hindu, kept a small tea shop at 36 Harrison Road. He had put out his sweets as usual, he later told the American photographer Margaret Bourke-White, when seven lorries came down the street. Men with bricks and bottles jumped off and tore the Hindu shops apart. He was bleeding when he barred his door. Others climbed over the wall of the yard, until his relatives drove them back with flower pots from the terrace. From the roof he saw boys on top of Ripon College fight over the flagpole, the flag of the Congress against the green one of the League. Then bullets came from a window, and the fighting spread.",
+     "s": [
+      "p-bourke-halfway"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The meeting at the monument",
+   "d": "16 August 1946, afternoon and night",
+   "p": [
+    {
+     "t": "At about four the League’s great meeting began on the Maidan, at the foot of the Ochterlony Monument. A Hindu reporter counted 30,000 people, a paper of the League 100,000, a Muslim police inspector 500,000. Nazimuddin preached peace, but added that until eleven o’clock all the injured had been Muslims. Of Suhrawardy’s speech no full record exists. Two men who listened for the authorities noted one sentence. He had “seen to police and military arrangements who would not interfere”, wrote one. He had “been able to restrain the military and police”, wrote the other.",
+     "s": [
+      "p-transfer8"
+     ]
+    },
+    {
+     "t": "The police had no order to hold back, Burrows wrote. But simple people had to hear in it “an open invitation to disorder”, and many began to attack Hindus and to loot their shops as soon as they left the meeting. Before three o’clock Burrows and Suhrawardy had both agreed that the army should be called. The Governor then drove through the city and found it “not as bad as I had expected”. The soldiers reached Sealdah station at about five and were sent on patrol only around midnight. Suhrawardy sat for hours in the control room of the police, often with some of his followers.",
+     "s": [
+      "p-transfer8"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The worst day",
+   "d": "17 – 20 August 1946",
+   "p": [
+    {
+     "t": "On Saturday, 17 August, Burrows drove out again. He saw “streets littered with corpses”. Parts of the city “were as bad as anything I saw when I was with the Guards on the Somme”, he wrote, the great battle of the First World War. From a distance he watched a crowd club three people to death, one after the other. When a police lorry came near, the crowds disappeared into the side alleys, and then they were back. On the next day buses and taxis drove around, full of Sikhs and Hindus with swords, iron bars and guns.",
+     "s": [
+      "p-transfer8",
+      "p-tuker"
+     ]
+    },
+    {
+     "t": "Among the killers were many criminals who had been set free the year before. But butchers, doorkeepers and rickshaw pullers killed too, and former soldiers of Bose’s army. For the first time many Bengali Hindus of the middle class took part, the historian Suranjan Das found. Educated young men were in the crowd that murdered the eye doctor Jamal Mohammed. In the market of Sobhabazar soldiers found fifteen dead in one room and twelve in another. Two wounded children were still alive. Most of these dead “had not had the remotest idea what was happening or why”, wrote General Tuker, who commanded the army in the east.",
+     "s": [
+      "p-transfer8",
+      "k-das-riots",
+      "p-tuker"
+     ]
+    },
+    {
+     "t": "On the afternoon of the 17th three British battalions cleared the middle of the city and fired 818 rounds. In the next two days soldiers took hold of the rest. By the 20th it was quiet. The army paid volunteers five rupees for every body that they took away.",
+     "s": [
+      "p-transfer8",
+      "p-tuker"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“You must kill us first”",
+   "d": "16 – 20 August 1946",
+   "p": [
+    {
+     "t": "In the same streets neighbours hid one another. Nearly a hundred Hindus found shelter in a Muslim slum. A Muslim thanked his Sikh and Hindu neighbours in The Statesman for their “boundless human sympathy”. Muslim women stepped without a veil in front of a crowd that was after Hindus. “If you mean to touch them you must kill us first,” they said. In some mixed streets people of both religions stood guard together against gangs from outside.",
+     "s": [
+      "k-das-riots"
+     ]
+    },
+    {
+     "t": "One night a Muslim neighbour came to Nanda Lal, the owner of the Gulzar Shawl Repair Company. He had a plan to save nine Hindu college girls. His firm gave the burkas, the long veils of Muslim women, and in them the girls were brought through the Muslim quarter to a Hindu one. They changed in Nanda Lal’s yard, which had a door to each. He had completely forgotten that Muslims could be kind, he said. The tram workers, whose union was led by communists, sent out “peace squads”.",
+     "s": [
+      "p-bourke-halfway",
+      "k-das-riots",
+      "l-basu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How many, and whose fault?",
+   "d": "August 1946 – summer 1947",
+   "p": [
+    {
+     "t": "Nobody knows how many died. The House of Commons was told of 4,000 dead and 10,000 injured. The historian Claude Markovits writes of 5,000 to 10,000 dead and about 15,000 wounded, nearly all of them poor. By most accounts more Muslims than Hindus were killed, he adds, but that can never be proved. Wavell thought that it was about half and half. Of the property that was destroyed, 65 per cent had belonged to Hindus and 20 per cent to Muslims, the police estimated. About 100,000 people lost their homes.",
+     "s": [
+      "p-transfer8",
+      "k-calcutta",
+      "p-transfer9",
+      "k-das-riots",
+      "w-calcutta"
+     ]
+    },
+    {
+     "t": "“I unreservedly condemn the acts of violence and deeply sympathise with those who have suffered,” said Jinnah on 17 August. He could not believe that League men had taken part. In a city where only one in four was a Muslim they would never have begun it, the League argued, and the Congress wanted to bring down its ministry. The Congress and the Mahasabha put the whole blame on Suhrawardy’s government: its holiday had been a licence for violence. Burrows called it “a pogrom between two rival armies of the Calcutta underworld”.",
+     "s": [
+      "n-bc-1946-08-18",
+      "k-das-riots",
+      "p-transfer8"
+     ]
+    },
+    {
+     "t": "Wavell came on 25 August. In two colleges he visited more than a thousand homeless people each, Muslims in one, Hindus in the other, and in both he was shown “the results of the evil handiwork of the ‘other party’”. An inquiry under Sir Patrick Spens, the Chief Justice of India, began in September. In 1947 the government of the League dissolved it before it had reported.",
+     "s": [
+      "p-wavell-journal",
+      "p-transfer8",
+      "k-das-riots",
+      "k-calcutta"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The day of Lakshmi",
+   "d": "10 – 20 October 1946",
+   "p": [
+    {
+     "t": "Two months later it began again, far away from any city. In Noakhali, a district of rivers and canals in the south-east of Bengal, four people in five were Muslims. The Hindus, less than a fifth, owned nearly two thirds of the estates. Rumours went round that Sikhs were being brought to kill Muslims. Ghulam Sarwar, from a family of holy men, had lost his seat in the Assembly to the League that year. Now he called large crowds to take revenge for Calcutta. Muslims who bought from Hindus were beaten.",
+     "s": [
+      "p-pyarelal1",
+      "k-das-riots",
+      "w-noakhali"
+     ]
+    },
+    {
+     "t": "On 10 October, when the Hindus were praying to Lakshmi, the goddess of wealth, he spoke at Shahpur before some 15,000 people. The crowd looted the bazaar and marched on. A police officer had warned the landowner Surendra Bose. “I do not want to leave my brethren behind,” he had answered, and he was killed that day. On the next day thousands attacked the house of the lawyer Rajendralal Roychowdhury, who led the Hindu Mahasabha in the district. A man with an old muzzle-loader held them off from the roof for hours. When his powder was gone, they set fire to the house. They killed Roychowdhury and many other men in front of the women.",
+     "s": [
+      "k-das-riots",
+      "p-pyarelal1",
+      "w-noakhali"
+     ]
+    },
+    {
+     "t": "For ten days gangs went from village to village, there and in the next district, Tipperah. Roads were cut, landing places blocked and telegrams held back. Hindus had to say the Muslim creed and to eat beef, and in Tipperah to wear caps with the word Pakistan. The bracelets of married women were broken. Women were abducted, raped, or married by force, most of all in Noakhali. Officials believed that there were few such cases, relief workers that there were far more.",
+     "s": [
+      "k-das-riots",
+      "p-transfer9",
+      "p-pyarelal1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five thousand, or two hundred",
+   "d": "October – November 1946",
+   "p": [
+    {
+     "t": "Calcutta heard of it only after three days or more. On 16 October Suhrawardy went to Darjeeling in the hills, where the Governor was. The Statesman found it odd that neither of them had moved “to the point of catastrophe”. Surendra Mohan Ghosh, the president of the Congress in Bengal, feared that over 5,000 people had been killed, and that number went through the whole country. A month later the government had 131 certain dead and did not expect more than 200. A helper of Gandhi was told of about 300. The first number was “altogether panic-based” and “did infinite harm”, Gandhi’s secretary Pyarelal wrote later.",
+     "s": [
+      "k-das-riots",
+      "p-pyarelal1",
+      "n-bc-1946-10-18",
+      "p-transfer9",
+      "p-nkbose-days"
+     ]
+    },
+    {
+     "t": "But the dead were not the whole of it. At least 350 villages had been attacked, and 2,053 homesteads and shops looted or burnt. At the end of October 50,000 people were in relief camps. In Tipperah alone 9,895 had been converted by force, Suhrawardy himself told the Assembly. The English pacifist Muriel Lester met women who had watched their husbands being murdered and had then been married to some of the killers. “These women had a dead look,” she wrote. “It was not despair, nothing so active as that. It was utter blankness.”",
+     "s": [
+      "p-transfer9",
+      "k-das-riots",
+      "w-noakhali",
+      "p-pyarelal1"
+     ]
+    },
+    {
+     "t": "But there were others. In the village of Bhatialpur a Muslim caught with his own hand the knife that was meant for the Hindu doctor Chandra Shekhar Bhowmik. Four Muslims offered their own lives as a pledge for their Hindu neighbours. The government knew of “numerous instances where Muslims gave shelter to Hindus”. The League’s secretary in the district and the local Congress joined the magistrate in declaring that Islam knows no forced conversion, and the League in Bengal condemned the attacks. Of the rioters 65 were killed and more than 1,100 arrested. Later its government had many of the cases dropped.",
+     "s": [
+      "p-pyarelal1",
+      "p-transfer9",
+      "k-das-riots"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“If there must be a civil war”",
+   "d": "25 October – 8 November 1946",
+   "p": [
+    {
+     "t": "In Bihar the Congress governed. Day after day the newspapers of Patna wrote about Noakhali and made it worse than it was, the Governor, Sir Hugh Dow, complained. “If there must be a civil war, let there be one,” wrote The Searchlight on 23 October. For the 25th a “Noakhali Day” was called, with meetings all over the province. The officials of Patna wanted to forbid theirs, but the ministers insisted on it. The slogans there called openly for violence, Dow reported.",
+     "s": [
+      "p-transfer9"
+     ]
+    },
+    {
+     "t": "It began in Chapra, north of the Ganges, and crossed the river into the districts of Patna, Monghyr and Gaya. In the villages of Bihar the Muslims were few and lived far apart. Thousands of peasants came together, attacked one place after another and killed. “Roving Hindu mobs have sought to exterminate the Moslem population wherever they could find them,” Dow telegraphed on 9 November. By one estimate three quarters of the dead were women and children. Some places lay within a few hundred yards of a police station, a leader of the League noted, and yet for days nobody came.",
+     "s": [
+      "p-transfer9",
+      "p-pyarelal1b"
+     ]
+    },
+    {
+     "t": "Few Hindus helped, wrote the Governor. Some did. The cowherds of Ganj saved the lives of 600 Muslims. A man in Kansari hid 38 in his house for fourteen days, and with his village he turned the mob away twice. In Sarai the Hindus drove off the attackers and did not let their Muslim neighbours come to the front. In Maharajganj a Rajput girl threatened to jump into a burning Muslim house, and the crowd went home.",
+     "s": [
+      "p-transfer9",
+      "p-pyarelal1b",
+      "n-bc-1946-11-06"
+     ]
+    },
+    {
+     "t": "The government of Bihar finally counted about 5,400 Muslims killed. Quaker relief workers thought that it could not be more than 10,000. Jinnah spoke of 30,000, and the League in Bihar of over 50,000. Police and soldiers shot more than 390 people dead. About 120,000 Muslims had fled from their villages.",
+     "s": [
+      "p-pyarelal1b",
+      "w-bihar",
+      "p-transfer9"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nehru among the crowds",
+   "d": "3 – 9 November 1946",
+   "p": [
+    {
+     "t": "On 3 November four members of the new government in Delhi landed in Patna together: {jawaharlal-nehru|Jawaharlal Nehru} and {vallabhbhai-patel|Vallabhbhai Patel} of the Congress, {liaquat-ali-khan|Liaquat Ali Khan} and Abdur Rab Nishtar of the League. Nehru stayed and drove through the villages, with Nishtar beside him. He spoke to crowds in which many had taken part. “Members of both the communities will have to tread over my dead body before they can strike at each other,” he said in Biharsharif. In Poonpoon he warned that rioters would be “fired upon and bombed from the air if necessary”. No bomb ever fell, and later he denied that he had threatened villages with bombs.",
+     "s": [
+      "n-bc-1946-11-04",
+      "p-nehru2-1"
+     ]
+    },
+    {
+     "t": "There had been “a definite attempt on the part of Hindu mobs to exterminate the Muslims”, Nehru wrote to Patel on 5 November. That evening he heard that soldiers had shot about 400 of a mob. “Normally such a thing would have horrified me,” he wrote to a friend. “But would you believe it? I was greatly relieved to hear it!” That the simple, likable peasant of Bihar could go mad like this “upsets all my sense of values”. {syama-prasad-mookerjee|Syama Prasad Mookerjee} of the Hindu Mahasabha accused the government of threatening Hindus with bombs, and in Patna students demonstrated against Nehru.",
+     "s": [
+      "p-nehru2-1"
+     ]
+    },
+    {
+     "t": "{mahatma-gandhi|Gandhi} was in Calcutta. If the riots in Bihar did not stop within 24 hours, he would fast unto death, it was announced on 5 November. Planes dropped hundreds of thousands of leaflets with the news. Soldiers moved in, and leaders went from village to village. By 8 November the great attacks were over.",
+     "s": [
+      "n-bc-1946-11-06",
+      "n-bc-1946-11-07",
+      "p-pyarelal1b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A fair on the Ganges",
+   "d": "6 – 10 November 1946",
+   "p": [
+    {
+     "t": "In the same week it broke out in the United Provinces. Two to three hundred thousand Hindus had come to Garhmukteshwar to bathe in the Ganges. On the evening of 6 November a Muslim performer at a motorcycle show made a joke to a woman, wrote General Tuker. That was enough. The Muslim traders of the fair were killed with their wives and children. On the next day the mobs, most of them from the Punjab, went to the town three miles away and burnt the houses of its Muslims. A policeman lost his wife and eight children while he was on duty half a mile away.",
+     "s": [
+      "p-transfer9",
+      "p-tuker"
+     ]
+    },
+    {
+     "t": "The Congress ruled here too. The Governor reported 46 dead at the fair and some 250 in the town. Tuker wrote of a thousand and perhaps two thousand. Muslims killed thirty pilgrims on their way home. What had been done to the Muslims in Bihar and here, wrote Wavell, was in numbers and cruelty “far beyond anything that I think has yet happened in India since British rule began”. He believed that followers of the League had probably started Noakhali and followers of the Congress had organised this, but not their leaders.",
+     "s": [
+      "p-transfer9",
+      "p-tuker"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An old man on foot",
+   "d": "6 November 1946 – 2 March 1947",
+   "p": [
+    {
+     "t": "On 6 November Gandhi, 77 years old, left for Noakhali. Men of the League told him on the way that the reports were false propaganda. “It is far better to magnify your mistake and proclaim it to the whole world than leave it to the world to point the accusing finger at you,” he answered. He wanted to live with a Muslim family, but none would take him, a minister said with a laugh. On 20 November he went by boat to the village of Srirampur and sent his companions away, each to another place. “I find myself in the midst of exaggeration and falsity,” he told the press.",
+     "s": [
+      "p-pyarelal1b",
+      "p-nkbose-days",
+      "n-bc-1946-11-22"
+     ]
+    },
+    {
+     "t": "There he learned to write Bengali, practised walking over bridges of palm trunks and looked after the sick child of a Muslim farmer, Ismail Khondkar. On 2 January 1947 he set out on foot. From Chandipur on he went without sandals, because innocent people had suffered on this ground. He came through 56 villages and walked 116 miles. In Jagatpur a woman carried a bone of her murdered husband to the meeting. He asked the Hindus to be without fear and to give up untouchability. A few Muslims took him under their roof. But more and more stayed away from his prayers, and at the end of February the paths before him were dirtied on purpose every day.",
+     "s": [
+      "p-nkbose-days",
+      "p-pyarelal1b"
+     ]
+    },
+    {
+     "t": "Then Syed Mahmud, a Muslim minister in Bihar, wrote that he was needed there. On 2 March Gandhi left. What the Hindus of Bihar had done was far worse than Noakhali, he told them in Patna, and they should bring back what they had looted and the women whom they had carried off.",
+     "s": [
+      "p-nkbose-days"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What was broken",
+   "d": "1947 and after",
+   "p": [
+    {
+     "t": "Neighbours now lived apart. Calcutta had become a city of Hindu and Muslim quarters. Private armies grew. Jinnah called for an exchange of populations, and in December Mookerjee asked for the same. In Bengal many Hindus demanded that {#1-one-bengal-or-two|their province be divided}, and people who had never wanted {#1-road-to-partition|Partition} began to think that it could not be avoided. Yet in that same winter Hindu and Muslim sharecroppers in Bengal {#1-peasant-risings|fought side by side} for a larger part of the harvest.",
+     "s": [
+      "p-nkbose-days",
+      "k-das-riots",
+      "p-pyarelal1b",
+      "k-chatterji-bengal",
+      "w-tebhaga"
+     ]
+    },
+    {
+     "t": "On 14 August 1947, the evening before independence, Hindus and Muslims embraced in the streets of Calcutta. Gandhi was there, in the empty house of a Muslim woman, where Suhrawardy had agreed to live with him. To his companion Nirmal Kumar Bose the joy “somehow rang untrue”. No inquiry ever said who was guilty of Calcutta, and in Bihar the ringleaders were not punished, wrote Pyarelal. Most of the Hindus who had survived in Noakhali later went to India. In Calcutta’s families the story is still told. But over the city’s public memory, writes Markovits, “a heavy silence descended”.",
+     "s": [
+      "p-nkbose-days",
+      "k-calcutta",
+      "p-pyarelal1b",
+      "w-noakhali"
      ]
     }
    ]
@@ -98,7 +399,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-bc-1946-08-19"
    ],
@@ -110,16 +411,28 @@
     "Taking into account both the conservative and the liberal accounts the figures of the dead and wounded can be put approximately at 450 and 3,000 respectively."
    ],
    "note": {
-    "t": "Nobody had counted the dead yet. The official number was later about 4,000, and other counts go up to 10,000.",
+    "t": "Nobody had counted the dead yet. The government later spoke of 4,000, and other counts go up to 10,000.",
     "s": [
-     "k-calcutta",
-     "w-calcutta"
+     "p-transfer8",
+     "k-calcutta"
     ]
    },
    "front": 1
   },
   {
-   "at": 3,
+   "at": 7,
+   "s": [
+    "n-bc-1946-08-18"
+   ],
+   "from": "Bombay, August 17",
+   "h": "Jinnah Condemns Calcutta Hooliganism",
+   "sub": "But Says At Present He Does Not Know Who Is Responsible For Loss Of Life And Property",
+   "t": [
+    "“It may be the action of ‘agents provocateur.’ I cannot believe that any Muslim Leaguer would have taken part in using any violence, but if any have broken the strict and solemn instructions to conduct themselves peacefully, I have no doubt in my mind that the Provincial Muslim League will not fail to take immediate action against them.”"
+   ]
+  },
+  {
+   "at": 9,
    "s": [
     "n-bc-1946-10-18"
    ],
@@ -129,14 +442,14 @@
     "At least over 5,000 persons have been killed in the lawlessness in certain areas of Noakhali and Tipperah districts since October 10, according to the President of the Bengal Provincial Congress Committee, Mr. Surendra Mohan Ghosh."
    ],
    "note": {
-    "t": "This is the number of a Congress leader. The official one was later 200 to 300.",
+    "t": "This is the number of a Congress leader. A month later the government had 131 certain dead.",
     "s": [
-     "w-noakhali"
+     "p-transfer9"
     ]
    }
   },
   {
-   "at": 3,
+   "at": 10,
    "s": [
     "n-bc-1946-11-04"
    ],
@@ -147,9 +460,51 @@
     "Between 300 to 400 persons have been killed in the communal disturbances throughout the province, so far, according to Mr. Anugrah Narain Sinha, Finance Minister, Bihar."
    ],
    "note": {
-    "t": "This is the number of a Congress minister, and the killing was not over. The British Parliament was later told 5,000.",
+    "t": "This is the number of a Congress minister, and the killing was not over. The government of Bihar later counted about 5,400 dead.",
     "s": [
-     "w-bihar"
+     "p-pyarelal1b"
+    ]
+   }
+  },
+  {
+   "at": 11,
+   "s": [
+    "n-bc-1946-11-06"
+   ],
+   "from": "Patna, Nov. 5",
+   "h": "Gandhiji Resolves To ‘Fast Unto Death’",
+   "sub": "24-Hour Ultimatum To Bihar Hooligans",
+   "t": [
+    "Mahatma Gandhi had resolved to undertake a fast unto death if the communal riots did not stop in Bihar within 24 hours. This announcement was made here by Dr. Rajendra Prasad, Food Member, Interim Government, who arrived in Patna this evening accompanied by the Congress President, Acharya Kripalani."
+   ]
+  },
+  {
+   "at": 13,
+   "s": [
+    "n-bc-1946-11-22"
+   ],
+   "from": "Srirampur (East Bengal), Nov. 20",
+   "h": "Gandhiji To Live Alone At Srirampur",
+   "sub": "Mahatma Determined To See Light Out Of Impenetrable Darkness",
+   "t": [
+    "There’s terrible mutual distrust. Oldest friendships have snapped. Truth and Ahimsa by which I swear and which have to my knowledge sustained me for sixty years seem to fail to show the attributes I have ascribed to them."
+   ]
+  },
+  {
+   "at": 13,
+   "s": [
+    "n-bc-1947-01-03"
+   ],
+   "from": "Chandpur, January 2",
+   "h": "Mahatma’s March In Quest Of Communal Peace",
+   "sub": "To Contact Ind That Lives In Villages",
+   "t": [
+    "Mahatma Gandhi started on his village-to-village walking tour in Noakhali District at 7.35 this morning. He arrived at Chandpur, the first village on the chart of his tour programme, at 9 a.m., thus covering a distance of a little over 2½ miles in one hour and 25 minutes. Eight armed police guards accompanied Mahatma Gandhi who, however, disapproved of being provided with such escorts."
+   ],
+   "note": {
+    "t": "The paper means the village of Chandipur, not the town of Chandpur.",
+    "s": [
+     "p-pyarelal1b"
     ]
    }
   }
@@ -158,46 +513,74 @@
   "steps": [
    {
     "d": "16 August 1946",
-    "t": "The League calls Direct Action Day for Pakistan. Bengal’s premier, H. S. Suhrawardy, declares a public holiday. After a large rally in Calcutta, killing begins.",
+    "t": "The Muslim League holds a day of direct action for Pakistan. In Bengal its premier, H. S. Suhrawardy, has made it a public holiday. From the morning on people are killed in Calcutta.",
     "s": [
-     "w-calcutta",
+     "p-transfer8",
+     "n-bc-1946-08-18"
+    ]
+   },
+   {
+    "d": "17–20 August",
+    "t": "Muslim crowds kill Hindus, Hindu and Sikh crowds kill Muslims. The army takes back the city part by part.",
+    "s": [
+     "p-transfer8",
+     "p-tuker",
      "k-calcutta"
     ]
    },
    {
-    "d": "16–19 August",
-    "t": "Muslim mobs attack Hindus, and Hindu and Sikh armed groups attack Muslims. The army is called in late. Thousands are dead.",
+    "d": "10–20 October",
+    "t": "In Noakhali and Tipperah, in eastern Bengal, Muslim gangs led by Ghulam Sarwar kill Hindus, burn homes, abduct women and force thousands to change their religion.",
     "s": [
-     "k-calcutta",
-     "w-calcutta"
-    ]
-   },
-   {
-    "d": "From 10 October",
-    "t": "In Noakhali and Tipperah, in eastern Bengal, Muslim mobs led by Ghulam Sarwar Hussaini kill Hindus, burn homes, abduct women and force thousands to convert. The first troops come on 14 October.",
-    "s": [
+     "k-das-riots",
+     "p-pyarelal1",
      "w-noakhali"
     ]
    },
    {
-    "d": "Late October – early November",
-    "t": "In Bihar, Hindu mobs kill Muslim villagers in the name of revenge for Noakhali.",
+    "d": "25 October – 8 November",
+    "t": "After a “Noakhali Day” Hindu mobs in Bihar kill thousands of Muslim villagers.",
     "s": [
-     "w-bihar"
+     "p-transfer9",
+     "p-pyarelal1b"
     ]
    },
    {
-    "d": "November",
-    "t": "Nehru goes to Bihar and threatens to bomb the rioters. Gandhi says he will fast to death if it does not stop.",
+    "d": "3 November",
+    "t": "Nehru and Patel of the Congress, Liaquat Ali Khan and Nishtar of the League fly to Patna together.",
     "s": [
-     "w-bihar"
+     "n-bc-1946-11-04"
     ]
    },
    {
-    "d": "7 November onwards",
-    "t": "Gandhi goes to Noakhali. He walks 116 miles through 47 villages.",
+    "d": "5 November",
+    "t": "Gandhi announces that he will fast to death if Bihar does not stop within 24 hours.",
     "s": [
-     "w-noakhali"
+     "n-bc-1946-11-06"
+    ]
+   },
+   {
+    "d": "6–7 November",
+    "t": "In Garhmukteshwar in the United Provinces mobs from a Hindu bathing fair kill the Muslim traders and then attack the Muslims of the town.",
+    "s": [
+     "p-transfer9",
+     "p-tuker"
+    ]
+   },
+   {
+    "d": "20 November",
+    "t": "Gandhi goes to live in the village of Srirampur in Noakhali, without his old companions.",
+    "s": [
+     "n-bc-1946-11-22",
+     "p-nkbose-days"
+    ]
+   },
+   {
+    "d": "2 January – 2 March 1947",
+    "t": "He walks 116 miles from village to village. Then he leaves for Bihar.",
+    "s": [
+     "p-pyarelal1b",
+     "p-nkbose-days"
     ]
    }
   ],
@@ -205,34 +588,44 @@
    {
     "k": "Killed in Calcutta",
     "v": "4,000 to 10,000",
-    "note": "Official count about 4,000",
+    "note": "The House of Commons was told of 4,000",
     "s": [
-     "k-calcutta",
-     "w-calcutta"
+     "p-transfer8",
+     "k-calcutta"
     ]
    },
    {
     "k": "Killed in Noakhali and Tipperah",
-    "v": "200–300 to 5,000",
-    "note": "First figure official",
+    "v": "200 to 5,000",
+    "note": "The government did not expect more than 200, a Congress leader feared 5,000",
     "s": [
-     "w-noakhali"
+     "p-transfer9",
+     "n-bc-1946-10-18"
     ]
    },
    {
     "k": "Forced conversions in Tipperah alone",
     "v": "9,895",
-    "note": "Admitted by the Bengal government; other counts are far higher",
+    "note": "Admitted by the premier in the Assembly; other counts are far higher",
     "s": [
      "w-noakhali"
     ]
    },
    {
     "k": "Killed in Bihar",
-    "v": "2,000 to 30,000",
-    "note": "Congress and League figures; the British Parliament was told 5,000",
+    "v": "5,400 to 50,000",
+    "note": "The government’s last count and the League’s number; Quaker relief workers thought of 10,000 at most",
     "s": [
-     "w-bihar"
+     "p-pyarelal1b"
+    ]
+   },
+   {
+    "k": "Killed at Garhmukteshwar",
+    "v": "300 to 2,000",
+    "note": "The Governor’s first numbers and General Tuker’s estimate",
+    "s": [
+     "p-transfer9",
+     "p-tuker"
     ]
    }
   ]
@@ -499,18 +892,36 @@
  "disputed": [
   {
    "q": "What did Suhrawardy say at the rally?",
-   "t": "Several people reported that he said the police and army would not interfere. No transcript exists, and he denied planning any violence.",
+   "t": "Two listeners reported in different words that the police and the army would not interfere. No full record exists. The Governor wrote that no such order had been given. Suhrawardy denied that he had planned any violence.",
    "s": [
+    "p-transfer8",
     "w-calcutta"
    ]
   },
   {
+   "q": "Who began in Calcutta?",
+   "t": "It generally seems to have started when Hindu shopkeepers refused to close, the Governor reported. He also reported stones from the roofs on the League’s processions. The League blamed the Congress. The inquiry that should have answered the question was dissolved.",
+   "s": [
+    "p-transfer8",
+    "k-das-riots"
+   ]
+  },
+  {
    "q": "How many were killed?",
-   "t": "Every number on this page is an estimate, and each party gave its own. We print the range and say whose figure it is.",
+   "t": "Every number on this page is an estimate or an incomplete count, and each party gave its own. We print them and say whose they are.",
    "s": [
     "k-calcutta",
-    "w-noakhali",
-    "w-bihar"
+    "p-transfer9",
+    "p-pyarelal1b"
+   ]
+  },
+  {
+   "q": "Were Noakhali and Bihar planned?",
+   "t": "Helpers and historians saw an organised plan in Noakhali. The League in Bengal said that it had nothing to do with it. For Bihar Nehru blamed followers of the Hindu Mahasabha, landowners and some men of the Congress. The Viceroy believed that supporters of the League and of the Congress had organised these attacks, but not their leaders. No court ever decided it.",
+   "s": [
+    "k-das-riots",
+    "p-nehru2-1",
+    "p-transfer9"
    ]
   }
  ],
@@ -526,6 +937,10 @@
   "h-v-seshadri",
   "m-s-golwalkar",
   "vinayak-damodar-savarkar",
-  "dhananjay-keer"
- ]
+  "dhananjay-keer",
+  "lord-wavell",
+  "vallabhbhai-patel",
+  "liaquat-ali-khan"
+ ],
+ "long": "After these killings many people no longer believed that Hindus and Muslims could live in one state, and that turned the way of the whole country."
 }

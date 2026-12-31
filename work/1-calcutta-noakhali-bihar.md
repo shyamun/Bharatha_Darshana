@@ -1,5 +1,5 @@
 # 1/calcutta-noakhali-bihar
-2026-12-31 claude/blissful-mayer-udr1ch english
+2026-12-31 claude/blissful-mayer-udr1ch kannada
 
 Aim: about 13 parts, up to 3,000 words (`long`): the killings of 1946 are the turn towards Partition. Each place, each group of victims and those who saved neighbours get their place; whose number every number is.
 
