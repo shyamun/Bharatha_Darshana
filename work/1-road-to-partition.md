@@ -1,5 +1,5 @@
 # 1/road-to-partition
-2026-12-31 claude/blissful-mayer-udr1ch facts
+2026-12-31 claude/blissful-mayer-udr1ch english
 
 Two blocs in one government
 1. 2 September 1946: Wavell swears in seven members; Nehru adds "a soft 'Jai Hind'" at the end of his oaths [p-wavell-journal p. 346]
