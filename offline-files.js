@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = 'fb1d3c67c601';
+self.VERSION = 'cee68d60c91b';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -484,6 +484,7 @@ self.FILES = [
  "content/groups/congress.json",
  "content/groups/cpi.json",
  "content/groups/cpim.json",
+ "content/groups/hindu-mahasabha.json",
  "content/groups/jana-sangh.json",
  "content/groups/janata-party.json",
  "content/groups/muslim-league.json",
@@ -1187,6 +1188,7 @@ self.TONGUES = {
   "content/groups/congress.kn.json",
   "content/groups/cpi.kn.json",
   "content/groups/cpim.kn.json",
+  "content/groups/hindu-mahasabha.kn.json",
   "content/groups/jana-sangh.kn.json",
   "content/groups/janata-party.kn.json",
   "content/groups/muslim-league.kn.json",
