@@ -37,17 +37,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, the life of *Mulayam Singh Yadav*, the life of *Mayawati* and 93 more, on 31 December 2026.
+**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, the life of *Mulayam Singh Yadav*, the life of *Mayawati* and 94 more, on 31 December 2026.
 
 **Next:**
 
-1. The life of *Mohan Bhagwat*.
-2. The life of *Balraj Madhok*.
-3. The life of *Ashok Singhal*.
-4. The life of *Vijaya Raje Scindia*.
-5. The life of *J. B. Kripalani*.
+1. The life of *Balraj Madhok*.
+2. The life of *Ashok Singhal*.
+3. The life of *Vijaya Raje Scindia*.
+4. The life of *J. B. Kripalani*.
+5. The life of *Minoo Masani*.
 
-**How far:** 144 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 64 of 64. Central ministers: 27 of 27. Presidents, and leaders of parties and movements: 13 of 29.
+**How far:** 145 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 64 of 64. Central ministers: 27 of 27. Presidents, and leaders of parties and movements: 14 of 29.
 
 ### Parties and groups
 

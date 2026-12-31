@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '77e3c56cba8a';
+self.VERSION = '1b16ffec7c45';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -584,6 +584,7 @@ self.FILES = [
  "content/lives/mayawati.json",
  "content/lives/mehbooba-mufti.json",
  "content/lives/mir-osman-ali-khan.json",
+ "content/lives/mohan-bhagwat.json",
  "content/lives/morarji-desai.json",
  "content/lives/mufti-mohammad-sayeed.json",
  "content/lives/muhammad-ali-jinnah.json",
@@ -1273,6 +1274,7 @@ self.TONGUES = {
   "content/lives/mayawati.kn.json",
   "content/lives/mehbooba-mufti.kn.json",
   "content/lives/mir-osman-ali-khan.kn.json",
+  "content/lives/mohan-bhagwat.kn.json",
   "content/lives/morarji-desai.kn.json",
   "content/lives/mufti-mohammad-sayeed.kn.json",
   "content/lives/muhammad-ali-jinnah.kn.json",
