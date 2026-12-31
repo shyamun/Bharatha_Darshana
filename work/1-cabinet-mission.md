@@ -1,5 +1,5 @@
 # 1/cabinet-mission
-2026-12-31 claude/blissful-mayer-udr1ch facts
+2026-12-31 claude/blissful-mayer-udr1ch english
 
 Before
 1. 19 February 1946 Attlee announces the Mission [p-commons-mission]. 15 March, Commons: “The temperature of 1946 is not the temperature of 1920 or of 1930 or even of 1942”; “we cannot allow a minority to place a veto on the advance of the majority” [p-commons-mission15].

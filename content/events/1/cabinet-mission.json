@@ -4,7 +4,7 @@
  "n": 8,
  "when": "March – July 1946",
  "start": "1946-03-24",
- "place": "Delhi and Bombay",
+ "place": "Delhi, Simla and Bombay",
  "touches": [
   "delhi",
   "assam",
@@ -17,6 +17,11 @@
    "lat": 28.61
   },
   {
+   "n": "Simla",
+   "lon": 77.17,
+   "lat": 31.1
+  },
+  {
    "n": "Bombay",
    "lon": 72.83,
    "lat": 18.96
@@ -26,64 +31,280 @@
  "oneLine": "One last plan for a single, loose India. Congress and League both say yes, and within weeks it is dead.",
  "story": [
   {
-   "h": "Three ministers in Delhi",
-   "d": "March 1946",
+   "h": "“The three Magi have arrived”",
+   "d": "24 March 1946",
    "p": [
     {
-     "t": "On 24 March 1946 three members of the British cabinet arrived in Delhi: Lord Pethick-Lawrence, {stafford-cripps|Sir Stafford Cripps} and A. V. Alexander. Prime Minister Attlee wanted to hand over power, if possible to one India. But the {#1-elections-1945-46|elections} had just shown how far apart the two big parties stood. The Congress wanted one undivided India. The League wanted Pakistan. The ministers looked for something in between.",
+     "t": "On 24 March 1946, half an hour after noon, a plane landed at Palam near Delhi with three ministers of the British cabinet on board. Lord Pethick-Lawrence, the Secretary of State for India, looked tired but happy. A. V. Alexander, the minister for the navy, heard that beer was being served and pulled {stafford-cripps|Sir Stafford Cripps} by the sleeve. “Not for me,” said Cripps. “The three Magi have arrived,” {lord-wavell|Lord Wavell}, the Viceroy, wrote in his diary. Those are the wise men of the Bible, who come with gifts. He was “still doubtful whether they have got any definite plan in their heads”.",
      "s": [
-      "w-mission",
-      "p-commons-mission",
+      "n-bc-1946-03-25",
+      "p-wavell-journal"
+     ]
+    },
+    {
+     "t": "Cripps had failed in Delhi {#1-cripps-mission|four years before}, in the middle of the war. Now London wanted to go. “The temperature of 1946 is not the temperature of 1920 or of 1930 or even of 1942,” Prime Minister Attlee had told the Commons. Minorities should live free from fear, but “we cannot allow a minority to place a veto on the advance of the majority”. The {#1-elections-1945-46|elections} had left two great parties facing each other: the Congress wanted one India, the Muslim League wanted Pakistan. Wavell was afraid that the Congress could begin a revolt which he might not be able to control. “We are going into these negotiations with an extremely difficult hand to play,” he noted.",
+     "s": [
+      "p-commons-mission15",
+      "p-wavell-journal",
       "w-1946"
      ]
     }
    ]
   },
   {
-   "h": "One India, very loose",
-   "d": "16 May 1946",
+   "h": "A glass of water",
+   "d": "April 1946",
    "p": [
     {
-     "t": "The ministers’ plan said no to a separate Pakistan. There would be one India, but its centre would hold only three things: defence, foreign affairs and communications. Everything else would belong to the provinces, and these would stand in three groups. In two of the groups Muslims would be in the majority.",
+     "t": "First the ministers listened. {abul-kalam-azad|Abul Kalam Azad}, the president of the Congress, walked up and down the room as he spoke. He proposed a federation in which every province would hand over a few subjects to the centre, and more only if it wished. {mahatma-gandhi|Gandhi} asked for the end of the salt tax, and proposed that {muhammad-ali-jinnah|Muhammad Ali Jinnah}, the president of the League, should form a government. When Gandhi wished for a glass of water, the secretary was sent for it and not a servant. It did not come at once, and Cripps hurried off himself. Wavell, who did not trust Gandhi, was horrified. He was “a very tough politician and not a saint”, the Viceroy wrote.",
      "s": [
-      "w-mission"
+      "p-wavell-journal"
      ]
     },
     {
-     "t": "On 6 June the League accepted. {muhammad-ali-jinnah|Jinnah} called it, in a letter, only a first step. The Congress accepted too, but it said that no province could be forced into a group. Assam above all did not want to be {#1-assam-grouping|tied to Bengal}. So both had said yes, but not to the same thing.",
+     "t": "Jinnah spoke for three hours, one of them on the history of India. Pakistan was absurd, said {tara-singh|Master Tara Singh} and other Sikhs, but if India was to be divided, they would want a large share of the Punjab. {b-r-ambedkar|B. R. Ambedkar} described with passion the wrongs that his people, the untouchables, suffered. {khizar-tiwana|Khizar Hayat Tiwana}, the premier of the Punjab and a Muslim himself, did not believe in Pakistan. The premiers of five Congress provinces mostly wanted a strong centre. {gopinath-bordoloi|Gopinath Bordoloi} of Assam said that Jinnah must not be allowed to stand in the way.",
      "s": [
-      "w-mission",
-      "r-keer"
+      "p-wavell-journal"
      ]
     }
    ]
   },
   {
-   "h": "A press conference in Bombay",
-   "d": "10 July 1946",
+   "h": "An oath in Delhi",
+   "d": "7 – 9 April 1946",
    "p": [
     {
-     "t": "{jawaharlal-nehru|Nehru} had just taken over the presidency of the Congress from {abul-kalam-azad|Azad}. On 10 July he told reporters that the Congress had agreed to nothing except to enter the Constituent Assembly, and that there would probably be no grouping at all. Azad later wrote that this was “one of those unfortunate events which change the course of history”. Jinnah said that the bargain was broken. On 29 July the League took back its yes and called for direct action.",
+     "t": "In those days about 450 members of the League from the legislatures of India met in the courtyard of the Anglo-Arabic College in Delhi. To accept a single assembly for the constitution would mean “signing our death warrant”, said Jinnah. The meeting demanded one sovereign state, made of Bengal and Assam in the east and of the Punjab, the Frontier Province, Sindh and Baluchistan in the west.",
      "s": [
-      "p-nehru-1946",
-      "p-azad",
+      "p-iar1946-1"
+     ]
+    },
+    {
+     "t": "{hs-suhrawardy|H. S. Suhrawardy} of Bengal moved the resolution. “Is Pakistan our last demand?” he asked. “I will not attempt to give an answer. But this is our latest demand.” Sir Firoz Khan Noon threatened havoc worse than that of Genghis Khan if Britain put the Muslims under one central government. In the end all swore to undergo “any danger, trial or sacrifice which may be demanded”.",
+     "s": [
+      "p-iar1946-1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two offers",
+   "d": "16 April 1946",
+   "p": [
+    {
+     "t": "On 16 April the ministers put two ways before Jinnah. He could have a small Pakistan as a state of its own, but without Calcutta and without the districts of Bengal, Assam and the Punjab in which most people were not Muslims. Or he could have these provinces whole, but then inside a Union with the rest of India. This Union would deal only with defence, foreign affairs and communications, and the two halves would have equal weight in it. He could not reasonably hope to get both, they told him: all the land and full sovereignty.",
+     "s": [
+      "p-transfer7",
+      "p-vpmenon-power"
+     ]
+    },
+    {
+     "t": "Jinnah said no to both. Between a majority and a minority no equality on paper would work, he answered. If the Congress first accepted the principle of Pakistan, he would talk about its borders. “At the end of nearly two hours we had made no progress whatever,” wrote Wavell. The historian Ayesha Jalal thinks that the second offer was “the substance of what he was really after”, and that he asked for more so that the Congress would take the Union as the lesser evil. The heads of the British forces wanted no division. They would accept it only if there was nothing else left but chaos.",
+     "s": [
+      "p-transfer7",
+      "p-wavell-journal",
+      "k-jalal-mission"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On the lawn in Simla",
+   "d": "5 – 12 May 1946",
+   "p": [
+    {
+     "t": "In May the ministers invited four men from each party to the cool of Simla. {jawaharlal-nehru|Jawaharlal Nehru} rode to the Viceroy’s house on a white spotted horse. Jinnah had forgotten his cigarettes and {liaquat-ali-khan|Liaquat Ali Khan} his lighter, and both had to borrow. On the first day Jinnah refused to shake hands with Azad. When Nehru came close to accepting Jinnah’s groups of provinces, the face of {vallabhbhai-patel|Vallabhbhai Patel}, full of “cold angry disapproval”, was a study, wrote Wavell. When Jinnah seemed to want a right to leave the Union after five years, Patel cried out: “there we have it now, what he has been after all the time”.",
+     "s": [
+      "n-bc-1946-05-12",
+      "p-wavell-journal"
+     ]
+    },
+    {
+     "t": "Nehru proposed that an umpire should decide. Jinnah answered that he would gladly meet any Hindu from the Congress. For a minute there was silence: two of its four men, Azad and {khan-abdul-ghaffar-khan|Abdul Ghaffar Khan}, were Muslims. Then Nehru and Jinnah talked alone, while the others strolled about the lawns. The next morning Nehru walked to Jinnah’s house. After 75 minutes the two posed for the photographers. But they did not agree on an umpire. Gandhi, who was in Simla too, called a plan with such groups “worse than Pakistan”. On 12 May “it was obvious in ten minutes that life was extinct”, wrote Wavell about the conference.",
+     "s": [
+      "p-wavell-journal",
+      "n-bc-1946-05-12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A house with three floors",
+   "d": "16 May 1946",
+   "p": [
+    {
+     "t": "Four days later the ministers published a plan of their own. They refused a separate Pakistan. In the north-west 38 of 100 people were not Muslims, in the north-east 48, and 20 million Muslims would be left outside. A smaller Pakistan would cut Bengal and the Punjab in two, and the Sikhs with them. Seven hundred miles would lie between its halves. Railways, posts and the army would be torn apart. But the ministers took seriously the fear of many Muslims that their culture and their life might be “submerged” in an India in which the Hindus were by far the greater number.",
+     "s": [
+      "p-transfer7"
+     ]
+    },
+    {
+     "t": "So they drew a house with three floors. On top was a Union for foreign affairs, defence and communications, with the power to raise the money for them. At the bottom were the provinces, with all the rest. In between, provinces could form groups with governments of their own. The princely states would join the Union, but on what terms was left open. The Crown’s power over them would end, and nobody would inherit it.",
+     "s": [
+      "p-transfer7"
+     ]
+    },
+    {
+     "t": "An assembly of Indians would write the constitution, with one member for about a million people. For a part of the work it would split into three sections: A for the six provinces with a Hindu majority, B for the Punjab, the Frontier, Sindh and Baluchistan, C for Bengal and Assam. After the first elections a province could leave its group. After ten years it could ask for the whole constitution to be looked at again.",
+     "s": [
+      "p-transfer7"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One text, two readings",
+   "d": "17 May – 6 June 1946",
+   "p": [
+    {
+     "t": "Gandhi saw in the plan “the seed to convert this land of sorrow into one without sorrow and suffering”. The next day he compared it to a promissory note, which is worth nothing if it is not honoured. Everything hung on one question: did a province have to go into its section? The Frontier had a Congress government, and Assam was {#1-assam-grouping|mostly not Muslim}. In their sections the Punjab and Bengal could outvote them. One paragraph said that provinces “should be free to form Groups”. Another said that the sections “shall” settle the constitutions of the provinces and decide on a group. Gandhi and the Congress built on the first, the League on the second.",
+     "s": [
+      "p-gandhi-84",
+      "p-transfer7"
+     ]
+    },
+    {
+     "t": "The ministers answered on 25 May that the grouping was “an essential feature of the scheme”. It could be changed only if both parties agreed. The Congress kept to its reading. On 6 June the Council of the League accepted the plan. It saw the foundation of Pakistan in the compulsory groups, and a complete sovereign Pakistan “still remains the unalterable objective”, it declared. Four days later Jinnah wrote to the mayor of Karachi that this was only a first step. Once the groups stood, one could “blow up the topmast” at any time.",
+     "s": [
+      "p-transfer7",
       "w-mission"
      ]
     }
    ]
   },
   {
-   "h": "The plan dies, the killing begins",
-   "d": "Afterwards",
+   "h": "Fourteen names",
+   "d": "3 – 23 June 1946",
    "p": [
     {
-     "t": "Eighteen days later the {#1-calcutta-noakhali-bihar|killing began in Calcutta}. In September Nehru formed an interim government, and in October the League joined it. On 9 December the Constituent Assembly met in Delhi for the first time, but the League stayed away. This was the last British plan for one undivided India. The next one was {#1-road-to-partition|Partition}.",
+     "t": "At the same time they were quarrelling over a government for the time until then. Jinnah wanted as many seats as the Congress. Patel answered that such parity would be taken as a precedent “even in villages and on municipal committees”. “You must make your choice of one horse or the other,” Gandhi wrote to Wavell. “So far as I can see you will never succeed in riding two at the same time.” On 16 June the Viceroy named fourteen people himself: six from the Congress, five from the League, a Sikh, a Christian and a Parsi. If one of the two parties refused, his statement said, he would go on with those who accepted the plan of 16 May.",
      "s": [
-      "w-calcutta",
-      "w-interim",
-      "w-assembly",
+      "p-wavell-journal",
+      "p-transfer7"
+     ]
+    },
+    {
+     "t": "The Congress wanted to give one of its seats to a Muslim. The talk was of Zakir Husain, an educator from Delhi. For Jinnah that was “utterly and entirely unacceptable”. He called Husain a Quisling, a traitor, for only the League was to name Muslims. In the middle of this quarrel soldiers of the Maharaja of Kashmir held Nehru at Uri, because he wanted to go to {#1-quit-kashmir|Srinagar} against a ban. Azad called him back, and Wavell sent a plane. At 1.40 in the night of 23 June he was in Delhi again, for the Congress had to decide. The Sikhs had just refused: for them the whole plan was unjust.",
+     "s": [
+      "p-wavell-journal",
+      "p-transfer7",
+      "n-bc-1946-06-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“The worst day yet”",
+   "d": "23 – 29 June 1946",
+   "p": [
+    {
+     "t": "On the evening of 23 June visitors came and went at the ministers’ rooms as in “a French farce”, wrote Wavell. Some knew nothing of each other and had to be put into separate rooms. At six in the morning Gandhi and Patel came. If the Congress accepted the plan of 16 May, Pethick-Lawrence pointed out to them, it would stand on a level with the League when a government was formed. In the evening Gandhi complained that candidates for the assembly had to sign for the grouping. The ministers told him that this was not so. Wavell found this assurance “dishonest”. Gandhi wrote to Cripps that he could not advise “the leap in the dark”.",
+     "s": [
+      "p-wavell-journal",
+      "p-transfer7",
+      "p-gandhi-84"
+     ]
+    },
+    {
+     "t": "But he left the decision to the leaders of the Congress. On 25 June they refused the government of the fourteen names. To the plan they said: “While adhering to our views, we accept your proposals and are prepared to work them”. That evening the ministers told Jinnah that there would be no such government for the time being. The League had been ready to enter it without the Congress. He spoke of bad faith. “I think we deserve some at least of J.’s strictures,” wrote the Viceroy, for whom it was “the worst day yet”. For the time being officials took over the ministries. On 29 June the three ministers flew home.",
+     "s": [
+      "p-gandhi-84",
+      "p-transfer7",
+      "p-wavell-journal",
+      "p-vpmenon-power"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Not bound by a single thing”",
+   "d": "6 – 10 July 1946",
+   "p": [
+    {
+     "t": "In Bombay the All-India Congress Committee voted for the plan by 204 to 51. The socialists were against it. {aruna-asaf-ali|Aruna Asaf Ali} warned of a trap and said about Gandhi amid laughter: “So long we have followed your advice, now you follow ours”. He himself had said that he saw darkness, and they saw light. The assembly was no bed of roses but a bed of thorns, said Gandhi, and yet one should go in. Nehru, who had just taken over the presidency from Azad, spoke last: “We are not bound by a single thing except that we have decided for the moment to go to the constituent assembly.”",
+     "s": [
+      "n-bc-1946-07-08",
+      "p-nehru1-15",
+      "p-azad"
+     ]
+    },
+    {
+     "t": "On 10 July the reporters asked him what he had meant. What the Congress did in the assembly it was “entirely and absolutely free to determine”, said Nehru. Would there be groups? “The big probability is” that there would be none. The chances were four to one that the Frontier would decide against them, and Assam would not tolerate them “under any circumstances whatever”. That no province could be forced into a group the Congress had said since May. Now its president spoke as if there would be no groups at all.",
+     "s": [
+      "p-nehru1-15",
+      "n-bc-1946-07-11",
+      "p-transfer7"
+     ]
+    },
+    {
+     "t": "Azad later called it “one of those unfortunate events which change the course of history”. Patel wrote to a colleague that Nehru often acted “with childlike innocence”, and counted the press conference among “acts of emotional insanity”. But his “burning passion for freedom” drove him, Patel added, and he felt lonely.",
+     "s": [
+      "p-azad",
+      "p-patel3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Good-bye to constitutional methods”",
+   "d": "18 – 31 July 1946",
+   "p": [
+    {
+     "t": "In the House of Commons Cripps said once more that the provinces had to go into their sections first. That did not calm the League. For three days its Council met in the Kaiser Bagh in Bombay. On 29 July it took back its yes, without one dissenting vote, and decided on “direct action”. About a dozen men gave up their British titles amid cheers, among them the premier of Sindh. “To-day, we bid good-bye to constitutional methods,” said Jinnah. The British had always held a pistol in the hand, that of power and arms, and the Congress the pistol of mass struggle. Now the League had one too.",
+     "s": [
+      "p-vpmenon-power",
+      "n-bc-1946-07-30"
+     ]
+    },
+    {
+     "t": "Two days later a reporter asked whether the action would be violent or non-violent. “I am not going to discuss ethics,” said Jinnah. Khwaja Nazimuddin, the former premier of Bengal, spoke of a hundred and one ways to make difficulties, “especially when we are not restricted to non-violence”. The League fixed 16 August as the day. On that day the {#1-calcutta-noakhali-bihar|killing in Calcutta} began.",
+     "s": [
+      "p-pyarelal1",
+      "p-vpmenon-power",
+      "w-calcutta"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The empty places",
+   "d": "September – December 1946",
+   "p": [
+    {
+     "t": "On 2 September an interim government took office under Nehru, without the League. On the radio Nehru now said that the Congress would sit in the sections. “I have been stabbed and kind words will not stop the bleeding,” Jinnah answered. In October the League did enter the government, but it did not take back its no to the assembly. In December Attlee invited both parties to London. There his government declared that the League had read the plan correctly: a section decided by the simple majority of its members. It added that no constitution would be forced on unwilling parts of the country.",
+     "s": [
+      "p-vpmenon-power",
+      "w-interim"
+     ]
+    },
+    {
+     "t": "On 9 December the Constituent Assembly met in Delhi, in the old library under the dome of the Council House. At eleven, a reporter wrote, the clouds of two days cleared away and the sun shone brightly. In the front row sat Nehru, Azad, Patel, {rajendra-prasad|Rajendra Prasad} and Ambedkar. There were nine women. The members of the League were absent. In January 1947 the Congress accepted the London reading, but no province was to be forced. The League called that no acceptance and demanded that the assembly be dissolved.",
+     "s": [
+      "n-bc-1946-12-10",
+      "p-vpmenon-power"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What remained of the plan",
+   "d": "Since then",
+   "p": [
+    {
+     "t": "Azad blamed Nehru’s words, and himself too, because he had proposed Nehru as president. Others blame Jinnah, for whom the yes was only a first step, or the ministers. Wavell had already told them that they were not speaking openly to Gandhi. The historian Faisal Devji calls it “quite a good plan”. It did not fail because of the ill intention of leaders, says the historian Shruti Kapila: the country was too stirred up, and Jinnah, Nehru and Patel each had a different future in mind.",
+     "s": [
+      "p-azad",
       "w-mission",
-      "w-partition"
+      "p-wavell-journal",
+      "k-maryam-azad21"
+     ]
+    },
+    {
+     "t": "Two things remained. The assembly that the ministers had designed later wrote the Constitution of India. And the small Pakistan which they had described to Jinnah in April, with Bengal and the Punjab cut in two, came into being {#1-partition-independence|in August 1947}. In May 1946 the ministers had written that the League thought such a Pakistan quite impracticable, and that it would be against the wishes of very many people there.",
+     "s": [
+      "w-assembly",
+      "p-transfer7",
+      "k-jalal-mission"
      ]
     }
    ]
@@ -91,7 +312,45 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 1,
+   "s": [
+    "n-bc-1946-03-25"
+   ],
+   "from": "New Delhi, March 24",
+   "h": "Br. Cabinet Mission In Delhi",
+   "sub": "All Eyes On Press Conference To-day",
+   "t": [
+    "The pink-faced Alexander broke away from the official reception crowd almost at once when he heard beer was being served in an air station. “Come on, Cripps, let us go get beer”, Mr. Alexander said, tugging at Sir Stafford’s sleeve. “Not for me”, Sir Stafford replied."
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-bc-1946-05-12"
+   ],
+   "from": "Simla, May 10",
+   "h": "Jawaharlal Meets Jinnah",
+   "sub": "They Pose For Photographers After 75 Minutes’ Talk",
+   "t": [
+    "As soon as Pandit Nehru arrived, Mr. Jinnah came out and received Pandit Nehru with a warm handshake both leaders smiling.",
+    "As Pandit Nehru and Mr. Jinnah came out of the house, the waiting press photographers requested them to come out into the lawn and pose for picture. Pandit Nehru looked suggestively at Mr. Jinnah who immediately said, “All right”. Both of them then walked on the lawn for a few minutes while scores of cameras clicked."
+   ]
+  },
+  {
+   "at": 10,
+   "s": [
+    "n-bc-1946-07-08"
+   ],
+   "from": "Bombay, Sunday",
+   "h": "Nehru’s Call For Revolutionary Statesmanship",
+   "sub": "Promises To Take Fresh Blood In New Executive",
+   "t": [
+    "[Gandhi] said that the Constituent Assembly was certainly not the one of Jai Prakash’s dream. Nor was it a bed of roses. On the other hand it was a bed of thorns. Still he felt that it was constructive Satyagraha to enter it.",
+    "Still he wanted them to go in, remove its defects and assimilate it to their own purposes. After all none could cheat a Satyagrahi."
+   ]
+  },
+  {
+   "at": 10,
    "s": [
     "n-bc-1946-07-11"
    ],
@@ -103,7 +362,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 11,
    "s": [
     "n-bc-1946-07-30"
    ],
@@ -112,63 +371,126 @@
    "t": [
     "The Council of the All-India Muslim League rejected the long-term scheme of the British Cabinet Mission and declared direct action against the British Government “as and when necessary”, at its third-day’s session this afternoon."
    ]
+  },
+  {
+   "at": 12,
+   "s": [
+    "n-bc-1946-12-10"
+   ],
+   "from": "New Delhi, December 9",
+   "h": "Constituent Assembly Session Opens",
+   "sub": "Members Present Credentials And Sign Register",
+   "t": [
+    "At 11 a.m., exactly the hour of the Constituent Assembly’s convening, the clouds which had darkened Delhi for the last two days cleared away and the sun shone brightly.",
+    "The chosen representatives including nine women from all the provinces were present. They sat in semicircular rows facing the presidential dais. Seated in separate provincial blocs they were a variegated gathering, dressed in the many different garbs of the provinces they came from.",
+    "Muslim League members were absent."
+   ]
   }
  ],
  "facts": {
   "steps": [
    {
     "d": "24 March 1946",
-    "t": "Three British ministers reach Delhi: Pethick-Lawrence, Cripps and Alexander.",
+    "t": "Three British ministers reach Delhi: Lord Pethick-Lawrence, Sir Stafford Cripps and A. V. Alexander.",
     "s": [
-     "w-mission",
+     "n-bc-1946-03-25",
      "p-commons-mission"
     ]
    },
    {
-    "d": "16 May",
-    "t": "Their plan rejects a separate Pakistan. The centre will hold only defence, foreign affairs and communications. Provinces form three groups, two of them with Muslim majorities.",
+    "d": "9 April",
+    "t": "About 450 legislators of the Muslim League meet in Delhi and swear to make any sacrifice for Pakistan.",
     "s": [
-     "w-mission"
+     "p-iar1946-1"
+    ]
+   },
+   {
+    "d": "16 April",
+    "t": "The ministers offer Jinnah a small sovereign Pakistan or a large one inside a Union. Jinnah refuses both.",
+    "s": [
+     "p-transfer7",
+     "p-vpmenon-power"
+    ]
+   },
+   {
+    "d": "5 – 12 May",
+    "t": "Congress and League meet with the ministers in Simla and do not agree.",
+    "s": [
+     "p-wavell-journal",
+     "n-bc-1946-05-12"
+    ]
+   },
+   {
+    "d": "16 May",
+    "t": "The ministers publish their plan. It refuses a separate Pakistan. The Union deals with defence, foreign affairs and communications, and the assembly splits into three sections, two of them with a Muslim majority.",
+    "s": [
+     "p-transfer7"
     ]
    },
    {
     "d": "6 June",
-    "t": "The Muslim League accepts the plan. Congress later accepts it too, but reads the grouping as optional.",
+    "t": "The Muslim League accepts the plan.",
     "s": [
-     "w-mission",
-     "r-keer"
+     "p-transfer7"
+    ]
+   },
+   {
+    "d": "25 June",
+    "t": "The Congress refuses the interim government but accepts the plan with its own reading: no province has to join a group.",
+    "s": [
+     "p-transfer7",
+     "p-wavell-journal"
     ]
    },
    {
     "d": "10 July",
-    "t": "Nehru, the new Congress president, tells the press in Bombay that Congress has agreed only to enter the Constituent Assembly, and that there will probably be no grouping.",
+    "t": "Nehru, the new president of the Congress, tells the press in Bombay that the Congress is bound to nothing and that there will probably be no grouping.",
     "s": [
+     "p-nehru1-15",
      "p-nehru-1946"
     ]
    },
    {
     "d": "29 July",
-    "t": "The League withdraws its acceptance and calls for direct action.",
+    "t": "The League takes back its yes and decides on direct action.",
     "s": [
-     "w-mission"
+     "n-bc-1946-07-30",
+     "p-vpmenon-power"
     ]
    },
    {
     "d": "9 December",
     "t": "The Constituent Assembly meets for the first time. The League stays away.",
     "s": [
-     "w-assembly",
-     "w-interim"
+     "n-bc-1946-12-10",
+     "w-assembly"
     ]
    }
   ],
   "numbers": [
    {
-    "k": "Subjects left to the centre",
+    "k": "Subjects left to the Union",
     "v": "3",
-    "note": "Defence, foreign affairs, communications",
+    "note": "Defence, foreign affairs and communications",
     "s": [
-     "w-mission"
+     "p-transfer7"
+    ]
+   },
+   {
+    "k": "Seats planned in the Constituent Assembly",
+    "v": "389",
+    "note": "296 for the provinces and up to 93 for the princely states",
+    "s": [
+     "w-assembly",
+     "p-vpmenon-power"
+    ]
+   },
+   {
+    "k": "Muslim seats won by the League in July",
+    "v": "73 of 78",
+    "note": "The Congress won all the general seats except nine",
+    "s": [
+     "p-vpmenon-power"
     ]
    },
    {
@@ -176,15 +498,16 @@
     "v": "53 days",
     "note": "6 June to 29 July 1946",
     "s": [
-     "w-mission"
+     "p-transfer7",
+     "n-bc-1946-07-30"
     ]
    },
    {
-    "k": "Seats planned in the Constituent Assembly",
-    "v": "389",
-    "note": "93 of them for the princely states",
+    "k": "Vote of the Congress on the plan",
+    "v": "204 to 51",
+    "note": "All-India Congress Committee, 7 July 1946",
     "s": [
-     "w-assembly"
+     "p-nehru1-15"
     ]
    }
   ]
@@ -456,7 +779,7 @@
  "disputed": [
   {
    "q": "Would the plan have worked?",
-   "t": "Some think a loose union would have held and grown. Others think it would have ended in civil war between armed groups of provinces. Nobody can know.",
+   "t": "Some think that a loose Union would have held and grown. Others think that it would have ended in a civil war between armed groups of provinces. Nobody can know.",
    "s": [
     "w-mission",
     "k-lost-dominion",
@@ -464,10 +787,37 @@
    ]
   },
   {
-   "q": "Did the League ever mean its yes?",
-   "t": "Jinnah’s letter of June 1946 calls it only a first step, which looks like bad faith. Others say that Congress never meant its yes either, since it rejected the grouping at the heart of the plan.",
+   "q": "Did a province have to join its group?",
+   "t": "The ministers said on 25 May, and again in December, that the sections decided by majority and that a province could leave only later. The Congress built on the sentence that provinces should be free to form groups. A court was never asked.",
    "s": [
-    "w-mission"
+    "p-transfer7",
+    "p-vpmenon-power",
+    "p-gandhi-84"
+   ]
+  },
+  {
+   "q": "Did the League ever mean its yes?",
+   "t": "Jinnah’s letter of June 1946 calls it only a first step, and the League’s resolution kept a sovereign Pakistan as its goal. Ayesha Jalal thinks that the plan offered Jinnah the substance of what he wanted. Others say that the Congress never meant its yes either, since it rejected the grouping at the heart of the plan.",
+   "s": [
+    "w-mission",
+    "p-transfer7",
+    "k-jalal-mission"
+   ]
+  },
+  {
+   "q": "Was Nehru’s press conference the cause?",
+   "t": "Azad thought so, and Patel was angry about it. V. P. Menon points out that the League’s resolution also named the interim government, which the ministers had not let it form in June.",
+   "s": [
+    "p-azad",
+    "p-patel3",
+    "p-vpmenon-power"
+   ]
+  },
+  {
+   "q": "Did the ministers deal openly with the parties?",
+   "t": "Not always. They gave Jinnah a secret promise about the interim government on 3 June. Wavell noted that Gandhi received a “dishonest” assurance about the grouping on 24 June.",
+   "s": [
+    "p-wavell-journal"
    ]
   }
  ],
@@ -484,6 +834,15 @@
   "e-m-s-namboodiripad",
   "syama-prasad-mookerjee",
   "h-v-seshadri",
-  "jaswant-singh"
- ]
+  "jaswant-singh",
+  "tara-singh",
+  "b-r-ambedkar",
+  "khizar-tiwana",
+  "gopinath-bordoloi",
+  "hs-suhrawardy",
+  "liaquat-ali-khan",
+  "aruna-asaf-ali",
+  "rajendra-prasad"
+ ],
+ "long": "It was the last plan for one India, and who let it fail is argued over to this day."
 }
