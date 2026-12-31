@@ -1,3 +1,3 @@
-# yogi-adityanath
+# arvind-kejriwal
 2026-12-31 claude/expand-people facts
 

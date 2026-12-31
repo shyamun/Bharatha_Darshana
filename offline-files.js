@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '6d907508892c';
+self.VERSION = '0c350190f844';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -599,6 +599,7 @@ self.FILES = [
  "content/lives/vijay.json",
  "content/lives/vinayak-damodar-savarkar.json",
  "content/lives/vinoba-bhave.json",
+ "content/lives/yogi-adityanath.json",
  "content/named.json",
  "content/parties.json",
  "content/people.json",
@@ -1221,6 +1222,7 @@ self.TONGUES = {
   "content/lives/vijay.kn.json",
   "content/lives/vinayak-damodar-savarkar.kn.json",
   "content/lives/vinoba-bhave.kn.json",
+  "content/lives/yogi-adityanath.kn.json",
   "content/parties.kn.json",
   "content/people.kn.json",
   "content/search/kn/0.json",
