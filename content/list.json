@@ -691,5 +691,6 @@
 "socialists": {"name": "The Socialists", "role": "Between the Congress and the communists", "camp": "left"},
 "janata-dal": {"name": "The Janata Dal and its heirs", "role": "Farmers, backward castes and many families", "camp": "centre"},
 "vhp": {"name": "The VHP and the Bajrang Dal", "role": "The Hindu council of the RSS family, and its youth", "camp": "right"},
-"swatantra": {"name": "The Swatantra Party", "role": "The party of the free market", "camp": "right"}
+"swatantra": {"name": "The Swatantra Party", "role": "The party of the free market", "camp": "right"},
+"ambedkar-parties": {"name": "The parties of Ambedkar and the BSP", "role": "Parties of the Dalits", "camp": "outside"}
 }}

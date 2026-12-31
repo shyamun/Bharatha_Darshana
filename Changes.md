@@ -3,6 +3,7 @@
 ## 0.31: The rest of the main parties (begun on 31 December 2026)
 
 - Corrected: the pages of the Jana Sangh, the Janata Party, the Swatantra Party and the Hindu Mahasabha said “Still being written”, although they are told to their end. The sentence stands now only where a chapter is really missing.
+- **The parties of Ambedkar and the BSP are told in full**, from the lost vote of 1932 to the end of 2026: about 2,700 words of English in 12 chapters, and in Kannada.
 
 ## 0.30: The tab Parties (31 December 2026)
 
