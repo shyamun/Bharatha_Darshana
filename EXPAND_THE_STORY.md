@@ -43,19 +43,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### Parties and groups
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The part of *The Janata Party* for 1964–1975, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
 
-**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 64 more, on 31 December 2026.
+**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 67 more, on 31 December 2026.
 
 **Next:**
 
-1. The part of *The Janata Party* for 1964–1975.
-2. The part of *The Janata Party* for 1975–1977.
-3. The part of *The Janata Party* for 1977–1984.
-4. The part of *The Janata Party* for 1984–1989.
-5. The part of *The Hindu Mahasabha* for 1942–1947.
+1. The part of *The Hindu Mahasabha* for 1942–1947.
+2. The part of *The Hindu Mahasabha* for 1947–1950.
+3. The part of *The Hindu Mahasabha* for 1950–1964.
+4. The part of *The Hindu Mahasabha* for 1964–1975.
+5. The part of *The Hindu Mahasabha* for 1984–1989.
 
-**How far:** 70 of 138. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 7 of 7.
+**How far:** 73 of 138. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 7 of 7. The Janata Party: 3 of 4.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
