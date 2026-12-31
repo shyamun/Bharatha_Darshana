@@ -1,3 +1,3 @@
-# k-chandrashekar-rao
+# hemant-soren
 2026-12-31 claude/expand-people facts
 
