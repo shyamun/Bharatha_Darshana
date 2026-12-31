@@ -521,7 +521,7 @@
 "piloo-mody": {"name": "ಪೀಲೂ ಮೋದಿ", "role": "ವಾಸ್ತುಶಿಲ್ಪಿ, ಲೋಕಸಭೆಯಲ್ಲಿ ಸ್ವತಂತ್ರ ಪಕ್ಷದ ನಾಯಕ", "camp": "right", "first": 4},
 "swaran-singh": {"name": "ಸ್ವರಣ್ ಸಿಂಗ್", "role": "ಕಾಂಗ್ರೆಸ್ ಸಚಿವ, ಎರಡು ಬಾರಿ ಭಾರತದ ವಿದೇಶಾಂಗ ಸಚಿವ", "camp": "centre", "first": 4, "places": ["punjab"], "life": 1},
 "ayub-khan": {"name": "ಅಯೂಬ್ ಖಾನ್", "role": "ಜನರಲ್, ಪಾಕಿಸ್ತಾನದ ಅಧ್ಯಕ್ಷ 1958–1969", "camp": "outside", "first": 4},
-"indrajit-gupta": {"name": "ಇಂದ್ರಜಿತ್ ಗುಪ್ತಾ", "role": "ಕಮ್ಯುನಿಸ್ಟ್, ಹನ್ನೊಂದು ಬಾರಿ ಲೋಕಸಭೆಗೆ ಆಯ್ಕೆ", "camp": "left", "first": 4},
+"indrajit-gupta": {"name": "ಇಂದ್ರಜಿತ್ ಗುಪ್ತಾ", "role": "ಕಮ್ಯುನಿಸ್ಟ್, ಹನ್ನೊಂದು ಬಾರಿ ಲೋಕಸಭೆಗೆ ಆಯ್ಕೆ", "camp": "left", "first": 4, "life": 1},
 "prabhudutt-brahmachari": {"name": "ಪ್ರಭುದತ್ತ ಬ್ರಹ್ಮಚಾರಿ", "role": "ಝೂಸಿಯ ಸಂತ, ನೆಹರೂ ವಿರುದ್ಧದ ಅಭ್ಯರ್ಥಿ", "camp": "right", "first": 4, "places": ["uttar-pradesh"]},
 "george-fernandes": {"name": "ಜಾರ್ಜ್ ಫರ್ನಾಂಡಿಸ್", "role": "ಸಮಾಜವಾದಿ, ಕಾರ್ಮಿಕ ನಾಯಕ, ನಂತರ ರಕ್ಷಣಾ ಸಚಿವ", "camp": "left", "first": 4, "life": 1},
 "vijaya-raje-scindia": {"name": "ವಿಜಯರಾಜೇ ಸಿಂಧಿಯಾ", "role": "ಗ್ವಾಲಿಯರ್‌ನ ರಾಜಮಾತಾ, ಬಿಜೆಪಿ ಸ್ಥಾಪಕರಲ್ಲಿ ಒಬ್ಬರು", "camp": "right", "first": 4, "places": ["madhya-pradesh"]},
