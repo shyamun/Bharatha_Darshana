@@ -1,5 +1,5 @@
 # 1/assam-grouping
-2026-12-31 claude/blissful-mayer-udr1ch english
+2026-12-31 claude/blissful-mayer-udr1ch kannada
 
 ## Land and settlers
 1. 1874: Sylhet, Bengali-speaking and crowded, is put into the new province of Assam (k-baruah-assam; p-transfer7 pp. 77–78, Bordoloi).
