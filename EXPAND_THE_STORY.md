@@ -43,7 +43,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### Parties and groups
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The part of *The BJP* for 1977–1984, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
 
 **Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 8 more, on 31 December 2026.
 
@@ -52,8 +52,8 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 1. The part of *The BJP* for 1950–1964.
 2. The part of *The BJP* for 1964–1975.
 3. The part of *The BJP* for 1975–1977.
-4. The part of *The BJP* for 1977–1984.
-5. The part of *The BJP* for 1984–1989.
+4. The part of *The BJP* for 1984–1989.
+5. The part of *The BJP* for 1989–1998.
 
 **How far:** 15 of 138. The Congress: 13 of 13. The Muslim League: 2 of 7.
 <!-- end of progress -->
