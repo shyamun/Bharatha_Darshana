@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Calcutta, Noakhali, Bihar* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 31 December 2026 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), on 31 December 2026.
+**Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), the event *Calcutta, Noakhali, Bihar* (Chapter 1), on 31 December 2026.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *The parallel government of Satara* (Chapter 1, Maharashtra).
 5. The event *Periyar asks for a separate South* (Chapter 1, Tamil Nadu).
 
-**How far:** 8 of 355. Chapter 1: 8 of 19.
+**How far:** 9 of 355. Chapter 1: 9 of 19.
 
 ### People
 
@@ -34,8 +34,8 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 1. The life of *Jawaharlal Nehru*.
 2. The life of *M. S. Golwalkar*.
 3. The life of *E. M. S. Namboodiripad*.
-4. The life of *Jyoti Basu*.
-5. The life of *Vallabhbhai Patel*.
+4. The life of *Vallabhbhai Patel*.
+5. The life of *Jyoti Basu*.
 
 **How far:** 1 of 308. Chapter 1: 1 of 53.
 
