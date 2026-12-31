@@ -1,3 +1,3 @@
-# govind-ballabh-pant
+# karpoori-thakur
 2026-12-31 claude/expand-people facts
 
