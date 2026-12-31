@@ -35,19 +35,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The life of *Kalyan Singh*, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
 
-**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, the life of *Mulayam Singh Yadav*, the life of *Mayawati* and 13 more, on 31 December 2026.
+**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, the life of *Mulayam Singh Yadav*, the life of *Mayawati* and 14 more, on 31 December 2026.
 
 **Next:**
 
-1. The life of *Parkash Singh Badal*.
-2. The life of *Kalyan Singh*.
-3. The life of *Akhilesh Yadav*.
-4. The life of *Buddhadeb Bhattacharjee*.
-5. The life of *K. Chandrashekar Rao*.
+1. The life of *Akhilesh Yadav*.
+2. The life of *Buddhadeb Bhattacharjee*.
+3. The life of *K. Chandrashekar Rao*.
+4. The life of *Shibu Soren*.
+5. The life of *Hemant Soren*.
 
-**How far:** 64 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 24 of 64.
+**How far:** 65 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 25 of 64.
 
 ### Parties and groups
 
