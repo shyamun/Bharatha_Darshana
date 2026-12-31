@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Calcutta, Noakhali, Bihar* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 31 December 2026 (collecting the facts).
 
 **Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), on 31 December 2026.
 
 **Next:**
 
-1. The event *Calcutta, Noakhali, Bihar* (Chapter 1).
-2. The event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1).
-3. The event *The road to the 3 June plan* (Chapter 1).
-4. The event *Partition and Independence* (Chapter 1).
-5. The event *The parallel government of Satara* (Chapter 1, Maharashtra).
+1. The event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1).
+2. The event *The road to the 3 June plan* (Chapter 1).
+3. The event *Partition and Independence* (Chapter 1).
+4. The event *The parallel government of Satara* (Chapter 1, Maharashtra).
+5. The event *Periyar asks for a separate South* (Chapter 1, Tamil Nadu).
 
 **How far:** 8 of 355. Chapter 1: 8 of 19.
 
