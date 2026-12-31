@@ -234,7 +234,7 @@ Still open:
 
 ### The whole lives of the people
 
-160 of the 308 people have their whole life on their page. The names of the other 148 are in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md). Also open:
+161 of the 308 people have their whole life on their page. The names of the other 147 are in [docs/LIFE_STORIES.md](docs/LIFE_STORIES.md). Also open:
 
 - The lives lean on one Wikipedia article each. What that article does not mention rests on Itihāsa alone. The books and pages under “More to read” have not been opened for this site. They could become sources of single paragraphs.
 - Seven facts on which the sources differ were left as they are. They are listed at the end of the same document.
