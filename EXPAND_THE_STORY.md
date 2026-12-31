@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Partition and Independence* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 31 December 2026 (collecting the facts).
+**Being worked on:** The event *Partition and Independence* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 31 December 2026 (writing the English).
 
 **Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), the event *Calcutta, Noakhali, Bihar* (Chapter 1), the event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1), the event *The road to the 3 June plan* (Chapter 1), on 31 December 2026.
 
