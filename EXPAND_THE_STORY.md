@@ -35,19 +35,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** The life of *N. T. Rama Rao*, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
+**Being worked on:** The life of *Sheikh Abdullah*, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
 
-**Finished last:** The life of *J. Jayalalithaa*, on 31 December 2026.
+**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, on 31 December 2026.
 
 **Next:**
 
-1. The life of *Sheikh Abdullah*.
-2. The life of *Mulayam Singh Yadav*.
-3. The life of *Mayawati*.
-4. The life of *Lalu Prasad*.
-5. The life of *Nitish Kumar*.
+1. The life of *Mulayam Singh Yadav*.
+2. The life of *Mayawati*.
+3. The life of *Lalu Prasad*.
+4. The life of *Nitish Kumar*.
+5. The life of *Mamata Banerjee*.
 
-**How far:** 47 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 7 of 64.
+**How far:** 48 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 8 of 64.
 
 ### Parties and groups
 
