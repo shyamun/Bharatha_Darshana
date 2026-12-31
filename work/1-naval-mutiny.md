@@ -1,5 +1,5 @@
 # 1/naval-mutiny
-2026-12-30 claude/blissful-mayer-udr1ch facts
+2026-12-30 claude/blissful-mayer-udr1ch kannada
 
 Before
 1. The navy grew from 1,722 (September 1939) to 27,933 (September 1945) [k-asghar-dawn23]. Masani in the Assembly: 3,500 officers and 28,000 ratings; under the third plan only 11,000 were to be kept [n-bcw-1946-02-24].

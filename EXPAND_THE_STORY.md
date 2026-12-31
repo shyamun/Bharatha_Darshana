@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The naval mutiny* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (collecting the facts).
+**Being worked on:** The event *The naval mutiny* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 30 December 2026 (writing the Kannada).
 
 **Finished last:** The event *The Cripps Mission* (Chapter 1), the event *Quit India* (Chapter 1), the event *The Bengal famine* (Chapter 1), the event *Bose’s army and the Red Fort trials* (Chapter 1), the event *Rajaji’s formula, Gandhi and Jinnah, Simla* (Chapter 1) and 1 more, on 30 December 2026.
 
