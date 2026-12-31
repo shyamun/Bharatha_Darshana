@@ -404,7 +404,7 @@
 "utsa-patnaik": {"name": "Utsa Patnaik", "role": "Marxist economist", "camp": "left", "img": {"src": "assets/img/people/utsa-patnaik.webp"}},
 "sarat-chandra-bose": {"name": "Sarat Chandra Bose", "role": "Bengal leader, brother of Subhas", "camp": "left", "img": {"src": "assets/img/people/sarat-chandra-bose.webp"}, "first": 1, "places": ["west-bengal"]},
 "dhanwantri": {"name": "Dhanwantri", "role": "Punjab communist, comrade of Bhagat Singh", "camp": "left", "first": 1, "places": ["jammu-and-kashmir", "punjab"]},
-"sitaram-yechury": {"name": "Sitaram Yechury", "role": "General secretary, CPI(M), 2015–24", "camp": "left", "img": {"src": "assets/img/people/sitaram-yechury.webp"}, "first": 5},
+"sitaram-yechury": {"name": "Sitaram Yechury", "role": "General secretary, CPI(M), 2015–24", "camp": "left", "img": {"src": "assets/img/people/sitaram-yechury.webp"}, "first": 5, "life": 1},
 "h-v-seshadri": {"name": "H. V. Seshadri", "role": "RSS general secretary and writer", "camp": "right"},
 "k-m-munshi": {"name": "K. M. Munshi", "role": "Lawyer, writer, India’s agent in Hyderabad", "camp": "right", "img": {"src": "assets/img/people/k-m-munshi.webp"}, "first": 1, "places": ["gujarat", "telangana"], "life": 1},
 "dhananjay-keer": {"name": "Dhananjay Keer", "role": "Biographer of Savarkar and Ambedkar", "camp": "right"},
