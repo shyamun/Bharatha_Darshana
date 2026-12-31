@@ -443,7 +443,7 @@
 "jaipal-singh-munda": {"name": "ಜೈಪಾಲ್ ಸಿಂಗ್ ಮುಂಡಾ", "role": "ಸಂವಿಧಾನ ರಚನಾ ಸಭೆಯಲ್ಲಿ ಆದಿವಾಸಿಗಳ ದನಿ", "camp": "outside", "first": 2, "places": ["jharkhand", "nagaland"], "life": 1},
 "kasim-razvi": {"name": "ಖಾಸಿಂ ರಜ್ವಿ", "role": "ಹೈದರಾಬಾದಿನ ರಜಾಕಾರರ ನಾಯಕ", "camp": "outside", "img": {"src": "assets/img/people/kasim-razvi.webp"}, "first": 2, "places": ["telangana"]},
 "angami-zapu-phizo": {"name": "ಅಂಗಾಮಿ ಜಾಪು ಫಿಜೋ", "role": "ನಾಗಾ ನ್ಯಾಷನಲ್ ಕೌನ್ಸಿಲ್ ನಾಯಕ", "camp": "outside", "first": 3, "places": ["nagaland"]},
-"b-t-ranadive": {"name": "ಬಿ.ಟಿ. ರಣದಿವೆ", "role": "ಕಮ್ಯುನಿಸ್ಟ್ ಪಕ್ಷದ ಪ್ರಧಾನ ಕಾರ್ಯದರ್ಶಿ, 1948–50", "camp": "left", "img": {"src": "assets/img/people/b-t-ranadive.webp"}, "first": 2},
+"b-t-ranadive": {"name": "ಬಿ.ಟಿ. ರಣದಿವೆ", "role": "ಕಮ್ಯುನಿಸ್ಟ್ ಪಕ್ಷದ ಪ್ರಧಾನ ಕಾರ್ಯದರ್ಶಿ, 1948–50", "camp": "left", "img": {"src": "assets/img/people/b-t-ranadive.webp"}, "first": 2, "life": 1},
 "k-m-ashraf": {"name": "ಕೆ.ಎಂ. ಅಶ್ರಫ್", "role": "ಇತಿಹಾಸಕಾರ, ಕಮ್ಯುನಿಸ್ಟ್ ನಾಯಕ", "camp": "left", "first": 2, "places": ["rajasthan"]},
 "p-ramamurti": {"name": "ಪಿ. ರಾಮಮೂರ್ತಿ", "role": "ಮದ್ರಾಸ್‌ನ ಕಮ್ಯುನಿಸ್ಟ್ ಮತ್ತು ಕಾರ್ಮಿಕ ಸಂಘದ ನಾಯಕ", "camp": "left", "img": {"src": "assets/img/people/p-ramamurti.webp"}, "first": 2, "places": ["tamil-nadu"]},
 "s-a-dange": {"name": "ಎಸ್.ಎ. ಡಾಂಗೆ", "role": "ಕಮ್ಯುನಿಸ್ಟ್ ಪಕ್ಷದ ಸ್ಥಾಪಕರಲ್ಲಿ ಒಬ್ಬರು, ಬಾಂಬೆಯ ಕಾರ್ಮಿಕ ನಾಯಕ", "camp": "left", "img": {"src": "assets/img/people/s-a-dange.webp"}, "first": 2, "places": ["maharashtra"], "life": 1},

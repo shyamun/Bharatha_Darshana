@@ -443,7 +443,7 @@
 "jaipal-singh-munda": {"name": "Jaipal Singh Munda", "role": "Voice of the Adivasis in the Constituent Assembly", "camp": "outside", "first": 2, "places": ["jharkhand", "nagaland"], "life": 1},
 "kasim-razvi": {"name": "Kasim Razvi", "role": "Leader of the Razakars in Hyderabad", "camp": "outside", "img": {"src": "assets/img/people/kasim-razvi.webp"}, "first": 2, "places": ["telangana"]},
 "angami-zapu-phizo": {"name": "Angami Zapu Phizo", "role": "Leader of the Naga National Council", "camp": "outside", "first": 3, "places": ["nagaland"]},
-"b-t-ranadive": {"name": "B. T. Ranadive", "role": "General secretary of the Communist Party, 1948–50", "camp": "left", "img": {"src": "assets/img/people/b-t-ranadive.webp"}, "first": 2},
+"b-t-ranadive": {"name": "B. T. Ranadive", "role": "General secretary of the Communist Party, 1948–50", "camp": "left", "img": {"src": "assets/img/people/b-t-ranadive.webp"}, "first": 2, "life": 1},
 "k-m-ashraf": {"name": "K. M. Ashraf", "role": "Historian and communist leader", "camp": "left", "first": 2, "places": ["rajasthan"]},
 "p-ramamurti": {"name": "P. Ramamurti", "role": "Communist and trade union leader from Madras", "camp": "left", "img": {"src": "assets/img/people/p-ramamurti.webp"}, "first": 2, "places": ["tamil-nadu"]},
 "s-a-dange": {"name": "S. A. Dange", "role": "A founder of the Communist Party, union leader in Bombay", "camp": "left", "img": {"src": "assets/img/people/s-a-dange.webp"}, "first": 2, "places": ["maharashtra"], "life": 1},
