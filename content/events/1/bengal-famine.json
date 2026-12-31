@@ -1,5 +1,6 @@
 {
  "id": "bengal-famine",
+ "full": "2026-12-30",
  "chapter": 1,
  "n": 3,
  "when": "1943",
@@ -24,65 +25,294 @@
  "oneLine": "Up to 3.8 million people die while a war is being won in their name.",
  "story": [
   {
-   "h": "The rice stops coming",
-   "d": "Spring 1942",
+   "h": "Sixty million people and one grain",
+   "d": "Before the summer of 1942",
    "p": [
     {
-     "t": "Bengal lived on rice. When Japan took Burma, the rice from there stopped coming, and hundreds of thousands of refugees came instead. The British feared that the Japanese would land next. So that an enemy would find nothing to use, they removed rice from the coast and took away about 45,000 boats. Fishermen could no longer fish, and nobody could easily carry food from village to village. The army and the war factories bought what they needed, and prices began to climb.",
+     "t": "Sixty million people lived in Bengal, and rice was their food. Most of them worked on the land, but the land was not shared out evenly. About half of the village families held less than two acres or none. About ten million people lived mainly on wages, which they earned in the fields of others. The rice they cut was not theirs. They had to buy it in the market. In January 1942 a maund of coarse rice, which is 37 kilos, cost less than six rupees in Calcutta.",
      "s": [
+      "p-fic1945",
+      "w-famine"
+     ]
+    },
+    {
+     "t": "Then the war reached the border of Bengal. Singapore fell on 15 February 1942, Rangoon in March. No more rice came from Burma, and about half a million refugees came instead. Everybody expected the Japanese next. Calcutta “was largely empty”, a witness told the official inquiry later, and nobody knew “whether by the next cold weather Calcutta would be in the possession of the Japanese”. From January to July 1941 Bengal had brought in almost 300,000 tons more rice than it sent out. In the same months of 1942 it was the other way round, by 185,000 tons.",
+     "s": [
+      "p-fic1945",
       "w-famine"
      ]
     }
    ]
   },
   {
-   "h": "Storm and prices",
-   "d": "October 1942 to March 1943",
+   "h": "Rice and boats are taken away",
+   "d": "April – November 1942",
    "p": [
     {
-     "t": "In October 1942 a cyclone struck the coast and killed about 14,500 people. Then a disease ate into the rice crop. Other provinces kept their grain behind trade barriers. In March 1943 Bengal gave up its price controls. A maund of rice had cost about 6 rupees in Calcutta in January 1942. By October 1943 it cost 40. A farm worker’s wage did not rise with it.",
+     "t": "If the Japanese landed on the coast, they should find no food there and nothing to travel with. The British called this “denial”. From the middle of April agents bought up rice in three coastal districts, Midnapore, Bakarganj and Khulna, in all not more than 40,000 tons. {fazlul-huq|A. K. Fazlul Huq}, the premier of Bengal, was in Delhi at the time. The Governor, Sir John Herbert, had given the order without asking him, he said a year later. The inquiry thought the amount too small to drive up the price by much. But people grew nervous, and those who had rice held on to it.",
      "s": [
-      "w-famine",
-      "l-patnaik"
+      "p-fic1945",
+      "p-narayan-famine"
      ]
     },
     {
-     "t": "The Viceroy, the commander-in-chief and others asked London for ships with food. For months Churchill’s War Cabinet refused or sent only a small part. India was not even allowed to use its own ships and its own savings in London to buy food.",
+     "t": "On 1 May came the order about the boats. In the delta of the great rivers people went by water to the field, to the market and to the fishing grounds. Every boat that could carry ten people had to be registered, and there were 66,563 of them. By the end of November only 20,417 were still in the area. The others had been taken for the army, destroyed, sunk or collected at special places, or their owners had gone away with them. The government paid for the boats it took. But the fishermen had lost their living, and thousands of them starved.",
      "s": [
+      "p-fic1945",
+      "p-narayan-famine"
+     ]
+    },
+    {
+     "t": "Thirty thousand families had to leave their houses and fields, because the army needed the ground. Near Contai the reporter T. G. Narayan of The Hindu later travelled seven miles along a canal on which at least a hundred boats had once gone up and down. He met three.",
+     "s": [
+      "p-fic1945",
+      "p-narayan-famine"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The storm",
+   "d": "16 October – December 1942",
+   "p": [
+    {
+     "t": "On the morning of 16 October 1942 a cyclone struck the coast with heavy rain. Later that day three great waves rolled over the land, seven miles deep in the districts of Midnapore and 24-Parganas. About 14,500 people and 190,000 cattle died. The sea left its salt in the fields, and nothing would grow there until the rains of some years had washed it out. “Many people just got drowned,” Narayan wrote. Others could have been saved, but there were not enough boats to bring them help.",
+     "s": [
+      "p-fic1945",
+      "p-narayan-famine"
+     ]
+    },
+    {
+     "t": "Midnapore was also a centre of {#1-quit-india|the Quit India revolt}, and the government was still putting it down. It held back the full news of the disaster until January, so that the Japanese would not learn of it. {syama-prasad-mookerjee|Syama Prasad Mookerjee}, the minister of finance, resigned on 20 November. “It is inhuman,” he wrote, “that so-called relief and repression should go hand in hand in spite of our protests.” Then a fungus spread through the rice that the storm had spared. The winter harvest, the main one of the year, could feed Bengal for only 29 weeks. In the years before it had lasted for 38.",
+     "s": [
+      "k-ograda-famine",
+      "p-narayan-famine",
+      "p-fic1945",
+      "w-mookerjee"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Calcutta first",
+   "d": "December 1942 – May 1943",
+   "p": [
+    {
+     "t": "On 20 December Japanese bombs fell on Calcutta, and on four more days before the end of the month. Many food shops closed. The factories of the city worked for the war, and food for their workers had “a very high priority”. On 27 December the government seized the rice of the wholesale dealers. “The crisis had begun,” says the report of the inquiry. The firms of the Bengal Chamber of Commerce were already giving cheap food to about a million people, their workers and the families. In the villages everyone paid what the market asked.",
+     "s": [
+      "p-fic1945"
+     ]
+    },
+    {
+     "t": "The market asked more every week. On 3 March 1943 a maund cost 15 rupees in Calcutta. The government had fixed a highest price the summer before, and the rice had vanished from the shops. Now it let go. “There is and will be no statutory maximum price for wholesale transactions in paddy and rice,” it declared on 11 March, and Delhi agreed. The hope was that hidden rice would come out. Instead the price doubled in ten weeks. On 17 May it stood above 30 rupees in Calcutta. In Noakhali in the east it had already reached 48. The wages of farm workers did not follow.",
+     "s": [
+      "p-fic1945",
       "w-famine"
      ]
+    }
+   ]
+  },
+  {
+   "h": "A government falls",
+   "d": "28 March – September 1943",
+   "p": [
+    {
+     "t": "In the middle of this Bengal lost its government. On the evening of 28 March Fazlul Huq sat with Governor Herbert for about two hours. When he left he was no longer premier. The next day he told the Assembly that he had been forced: the letter of resignation had lain before him, ready typed. The Governor denied that he had used force. The Viceroy, Lord Linlithgow, was angry with him. “I cannot imagine greater folly,” he wrote, “than to present someone of the type of Huq with a draft letter of resignation.” For almost a month the Governor ruled alone.",
+     "s": [
+      "p-transfer3",
+      "p-narayan-famine",
+      "p-fic1945"
+     ]
     },
     {
-     "t": "In the middle of this the government of the province changed. The Governor made {fazlul-huq|Fazlul Huq} sign a letter of resignation, and in April 1943 a Muslim League ministry took over. {hs-suhrawardy|H. S. Suhrawardy} was put in charge of civil supplies.",
+     "t": "A government of all parties was tried and failed. The Hindu Mahasabha would only join if Muslims outside the Muslim League had a share too, and the League did not accept that. On 23 April a coalition led by the League took over. Khwaja Nazimuddin became premier, {hs-suhrawardy|H. S. Suhrawardy} minister of civil supplies. Until June Calcutta and Delhi told the people that there was no shortage. The inquiry called this “unjustified”. In September, when thousands had died, Suhrawardy told the Assembly: “We have had a terrible legacy to cope with.”",
      "s": [
-      "w-huq",
-      "r-mookerjee",
+      "p-fic1945",
+      "p-narayan-famine",
       "w-suhrawardy"
      ]
     }
    ]
   },
   {
-   "h": "Dying on the streets of Calcutta",
-   "d": "Summer and autumn 1943",
+   "h": "“Rice out of reach of the poor”",
+   "d": "May – August 1943",
    "p": [
     {
-     "t": "Poor families from the villages walked to Calcutta and died on its streets. The censors did not even allow the word “famine”. On 22 August 1943 The Statesman printed photographs of the starving, and the news went round the world. Gruel kitchens had just opened, but the food was thin and sometimes rotten. In October a new Viceroy, {lord-wavell|Lord Wavell}, sent the army to move food and relief. In December the rice harvest was the largest ever seen, and people stopped starving.",
+     "t": "The warnings came by telegraph from the districts. “Economic conditions approaching a crisis. Rice out of reach of the poor,” the Commissioner of Burdwan reported on 18 May. On 11 June people were dying of hunger all over the district of Chittagong, and the “number of living skeletons” was “increasing”. On 28 June: “Eleven deaths in streets.” That month officials searched the villages for hidden rice, in the homes of ten million families. Calcutta, with its big stores, was at first left out.",
      "s": [
-      "w-famine",
-      "w-wavell"
+      "p-fic1945"
+     ]
+    },
+    {
+     "t": "It went the same way in countless homes. First the family sold the ornaments and the brass pots, then the goats and the cow, then the iron sheets, the doors and the tools, and at last the land. Then they boiled leaves, wild roots and water plants, and snails from the ponds. Parents “tried their utmost” to save the children. In the end families broke apart. “Husbands deserted wives and wives husbands,” the inquiry wrote, and old people were left behind. Those who could still walk set out for the nearest town.",
+     "s": [
+      "k-das-famine",
+      "p-fic1945"
+     ]
+    },
+    {
+     "t": "Not everyone suffered that year. The greater part of the people of Bengal had enough to eat, the inquiry found. Those with rice to sell grew rich, and those with money bought the land of the hungry. In 1943 small plots were sold for Rs 10 crore, a hundred million rupees, says a communist report that quotes the registry offices.",
+     "s": [
+      "p-fic1945",
+      "l-bhowani"
      ]
     }
    ]
   },
   {
-   "h": "The dead and the question",
-   "d": "Afterwards",
+   "h": "The ships that did not come",
+   "d": "July – September 1943",
    "p": [
     {
-     "t": "Farm workers, fishermen and boatmen suffered most. More than half of the deaths came only in 1944, when there was food again. Malaria and other diseases killed people whom hunger had left weak. The official inquiry spoke of about 1.5 million dead. Today the estimates run from 0.8 to 3.8 million. The government never officially declared a famine. Who was to blame is still argued over: the war, the weather, the traders, the ministry in Calcutta or the cabinet in London.",
+     "t": "“I must invoke all my powers of description and persuasion to convey to you the seriousness of the food situation in Bengal,” Governor Herbert wrote to the Viceroy on 2 July. Other provinces had promised rice and sent little. Bihar had promised 185,000 tons and sent about a thousand. Delhi asked London for half a million tons of wheat. On 4 August Churchill’s War Cabinet discussed it. The shortage, it held, was “not the result of physical deficiency but of hoarding”. It offered 100,000 tons of barley from Iraq and a little wheat.",
      "s": [
+      "p-transfer4"
+     ]
+    },
+    {
+     "t": "The cabinet took the request for “an anti-hoarder bluff”, the minister for India, Leopold Amery, admitted to the Viceroy. Linlithgow warned that he could not answer for “the continuing stability of India now”. On 24 September, with Churchill in the chair, the promise rose to 200,000 tons by the end of the year. Ships were scarce: 230 had been sunk in the Indian Ocean since the beginning of 1942. But Amery wrote something else in his diary. Churchill might be right, he noted, that “the starvation of anyhow under-fed Bengalis is less serious than sturdy Greeks, at any rate from the war point of view”.",
+     "s": [
+      "p-transfer4",
+      "w-famine",
+      "k-ograda-famine"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The streets of Calcutta",
+   "d": "July – October 1943",
+   "p": [
+    {
+     "t": "In the middle of July, wrote Tarakchandra Das of Calcutta University, the streets of the city began to ring “with the piteous cry of the people who had come to the Second City of the British Empire for a morsel of food”. They came on foot and on the roofs of trains. At night they lay side by side on the pavements, under railway sheds and in air-raid shelters. Two in five of the families that his students asked had lived by daily labour, one in five by farming. Only six in a hundred of the hungry had been beggars before.",
+     "s": [
+      "k-das-famine",
+      "p-narayan-famine"
+     ]
+    },
+    {
+     "t": "The censor did not even allow the word “famine”. For months The Statesman, a British paper in Calcutta, had printed what the government wanted. Then its editor, Ian Stephens, sent photographers into the streets. On 22 August he showed his readers the starving, and the pictures went round the world. The inquiry later praised him for “a valuable public service”. On 23 August the mayor of Calcutta cabled to Churchill and President Roosevelt, who were meeting in Quebec, and asked for ships with grain.",
+     "s": [
+      "w-famedia",
+      "p-fic1945",
+      "n-bc-1943-08-24"
+     ]
+    },
+    {
+     "t": "“I have wandered round Calcutta after nightfall and scenes are pretty ghastly,” the new Governor, Sir Thomas Rutherford, reported on 19 September. From August to the middle of October 5,003 bodies were taken from the streets of the city. On 14 October Amery told the House of Commons that about a thousand people a week were dying in Bengal, perhaps more. The Governor corrected him: it was at least two thousand. The paper from his own office, which he sent along, reckoned with nine thousand a day.",
+     "s": [
+      "p-transfer4"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A ladle of gruel",
+   "d": "August – November 1943",
+   "p": [
+    {
+     "t": "On 20 August the government ordered its officers to open kitchens. They had too little food and too little money. In November there were 6,625 kitchens in Bengal. A meal of gruel had 750 calories. In Calcutta volunteers carried the main burden: the Bengal Relief Committee, the Marwari Relief Society, the Ramakrishna Mission, the All-India Women’s Conference, the Hindu Mahasabha and a British ambulance unit. Mookerjee, now out of office, brought money and helpers together and attacked the ministry in the Assembly.",
+     "s": [
+      "p-fic1945",
+      "p-narayan-famine",
+      "w-mookerjee"
+     ]
+    },
+    {
+     "t": "In Dacca Hindus and Muslims had fought each other in the streets for three years. Now Narayan saw them “working shoulder to shoulder” there. In the poor quarter of Dayaganj five young communist women from Brahmin families cooked for their neighbours, most of them Muslims, and sang at the stove. In the villages communists kept watch over kitchens and rice stores. {pc-joshi|P. C. Joshi}, their leader, printed the photographs of Sunil Janah in the party paper, and postcards of them were sold for the relief funds.",
+     "s": [
+      "p-narayan-famine",
+      "w-famine",
+      "k-siegel-famine"
+     ]
+    },
+    {
+     "t": "Help came from far away. Women walked through Lahore with tins and collected rings and bangles. Merchants in Karachi sent thousands of bags of rice, wheat and cloth. Indians in East Africa gave half a million shillings. Their treasurer hoped to show “that we Indians, who have adopted this part of the world as our home, have not forgotten the mother country”.",
+     "s": [
+      "k-siegel-famine"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A new Viceroy goes to look",
+   "d": "20 October – December 1943",
+   "p": [
+    {
+     "t": "On 20 October a soldier became Viceroy, Field Marshal {lord-wavell|Lord Wavell}. Six days later he was in Calcutta. After dinner he and his wife walked among the sleeping people in the dark, with an electric torch. “My wife and I were shocked at what we saw,” he wrote to London. The next day he went to Contai. On 28 October he sat down with the ministers, and in the evening the press was told what would happen. The starving would leave the pavements for camps. The army would carry the rice, put up shelters and bring doctors.",
+     "s": [
+      "p-transfer4",
+      "n-bc-1943-10-29"
+     ]
+    },
+    {
+     "t": "Food had been there, but it lay in the wrong place. Of 206,000 tons that the government brought to Calcutta in 1943, only 65,000 went on to the districts. Now soldiers took it to the villages. After Wavell’s visit “the whole situation took an immediate turn for the better”, the inquiry wrote. Had the army been called two months earlier, it added, many deaths could have been avoided. In December a very large rice harvest came in, and the price began to fall.",
+     "s": [
+      "p-fic1945",
       "w-famine"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Death comes a second time",
+   "d": "Winter 1943 – summer 1944",
+   "p": [
+    {
+     "t": "There was rice again, and people went on dying. Hunger had left them no strength against disease. Cholera was at its worst in October and November, malaria in December, and then came smallpox. More than half of all the deaths of the famine fell in 1944. Seven in ten of them were put down to malaria.",
+     "s": [
+      "w-famine",
+      "p-fic1945"
+     ]
+    },
+    {
+     "t": "Wavell asked London for grain again and again, so that it would not happen a second time. “They must either trust the opinion of the man they have appointed to advise them on Indian affairs or replace him,” he cabled on 9 February 1944. At the end of April Churchill turned to Roosevelt for ships. “Last year we had a grievous famine in Bengal through which at least 700,000 people died,” he wrote. Roosevelt refused: his generals needed every ship. In June London promised 200,000 tons more from Australia.",
+     "s": [
+      "p-transfer4"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The poor of Bengal",
+   "d": "1944 – 1945",
+   "p": [
+    {
+     "t": "In 1944 a commission under Sir John Woodhead travelled through Bengal and asked witnesses. A million and a half of the poor had died, it reported in 1945, through “circumstances for which they themselves were not responsible”. The rice of 1943 had been short by about three weeks’ food. The Government of Bengal could have “largely prevented the tragedy” with bold steps at the right time. Delhi shared the blame. So did those who grew rich: “profits for some meant death for others”. “Society, together with its organs, failed to protect its weaker members.” It put no great blame on London. Famine had never been declared.",
+     "s": [
+      "p-fic1945",
+      "w-famine"
+     ]
+    },
+    {
+     "t": "How many died will never be known. In the villages watchmen had to report the dead, and some of them had starved or gone away themselves. The estimates run from 0.8 to 3.8 million, and many scholars today speak of about 2.1 million. The causes are argued over too. Amartya Sen found only 5 per cent less rice than in the years before: the poor could no longer pay for it. Others hold that the harvest was far worse than the figures say. Madhusree Mukerjee accuses Churchill. Tirthankar Roy looks to the government in Calcutta.",
+     "s": [
+      "p-fic1945",
+      "w-famine",
+      "w-famedia"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What it changed",
+   "d": "After 1943",
+   "p": [
+    {
+     "t": "Leaders who agreed on little else now judged the rulers by this famine. {jawaharlal-nehru|Jawaharlal Nehru} called the famine “the final judgment on British rule in India”. For Mookerjee it was “the greatest blot on British rule in India”. {muhammad-ali-jinnah|Muhammad Ali Jinnah} said that the British alone were to blame. {bhowani-sen|Bhowani Sen}, the head of Bengal’s communists, accused foreign rule together with the landlords, and scolded the parties for their quarrels. Food for everyone became a promise of the free India to come.",
+     "s": [
+      "k-siegel-famine",
+      "r-awake",
+      "l-bhowani"
+     ]
+    },
+    {
+     "t": "In Calcutta food was rationed from 31 January 1944. In the villages the famine did not end so soon. Many small farmers had sold their fields and now worked them for others. A new law let them ask for the land back, but in September 1944 nearly 6,500 cases were still waiting. Orphans and widows filled the homes and workhouses. Two years later {#1-peasant-risings|the sharecroppers rose} and demanded two thirds of the harvest that they brought in.",
+     "s": [
+      "p-fic1945",
+      "l-bhowani",
+      "w-tebhaga"
      ]
     }
    ]
@@ -90,7 +320,19 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 8,
+   "s": [
+    "n-bc-1943-08-24"
+   ],
+   "from": "Calcutta, Aug. 23",
+   "h": "Calcutta Mayor’s S. O. S. To Quebec",
+   "t": [
+    "The Mayor of Calcutta Mr. Syed Badruddoja has sent the following cable to-day to Mr. Winston Churchill and President Roosevelt at Quebec:—",
+    "“Acute distress prevails in the city of Calcutta and Province of Bengal due to shortage of foodstuffs. The entire population is being devitalised and people are dying of starvation. Appeal in the name of starving humanity to arrange for immediate shipment of foodgrains from America, Australia and other countries of the world.”"
+   ]
+  },
+  {
+   "at": 9,
    "s": [
     "n-bc-1943-10-05"
    ],
@@ -102,60 +344,81 @@
     "Manikganj: The number of deaths due to starvation in the Manikganj town has now exceeded 40, most of the victims being young children and old people."
    ],
    "front": 2
+  },
+  {
+   "at": 10,
+   "s": [
+    "n-bc-1943-10-29"
+   ],
+   "from": "Calcutta, October 28",
+   "h": "Army Resources For Bengal Relief",
+   "sub": "Wavell Confers With Officials: Removal Of Destitutes From Calcutta To Rest Camps",
+   "t": [
+    "The Bengal Government will arrange forthwith for the removal of the destitute people who have thronged into Calcutta to properly manage[d] rest camps where they can receive food, clothing and medical attention and from where they can be despatched to their homes as soon as they are sufficiently restored.",
+    "It was emphasised at the press conference that the Viceroy did not undertake his tour to Bengal in a spirit of criticism or to try to find out who was responsible for the position, but to produce immediate results to help."
+   ]
   }
  ],
  "facts": {
   "steps": [
    {
-    "d": "March – May 1942",
-    "t": "Burma falls and its rice stops coming. Fearing a Japanese landing, the government removes rice from coastal Bengal and takes away about 45,000 boats. This is called the denial policy.",
+    "d": "April – July 1942",
+    "t": "Fearing a Japanese landing, the government buys up rice in three coastal districts and from 1 May removes or destroys boats. This is called the denial policy.",
     "s": [
-     "w-famine"
+     "p-fic1945"
     ]
    },
    {
-    "d": "16–17 October 1942",
-    "t": "A cyclone strikes the coast and kills about 14,500 people. Crop disease follows.",
+    "d": "16 October 1942",
+    "t": "A cyclone and three great waves strike the coast and kill about 14,500 people. A crop disease follows.",
     "s": [
-     "w-famine"
+     "p-fic1945"
     ]
    },
    {
-    "d": "From December 1942",
-    "t": "The War Cabinet in London refuses or cuts repeated requests to ship food grain to India.",
+    "d": "December 1942",
+    "t": "Bombs fall on Calcutta. The government seizes the stocks of the rice dealers.",
     "s": [
-     "w-famine"
+     "p-fic1945"
     ]
    },
    {
     "d": "11 March 1943",
-    "t": "Bengal gives up its price controls. Rice runs out of reach of the poor.",
+    "t": "Bengal gives up its price controls. Within ten weeks rice costs twice as much.",
     "s": [
-     "w-famine"
+     "p-fic1945"
     ]
    },
    {
-    "d": "March – April 1943",
-    "t": "The Governor makes Fazlul Huq, the premier, sign a letter of resignation. A month later a Muslim League ministry led by Khawaja Nazimuddin takes over, with H. S. Suhrawardy in charge of civil supplies.",
+    "d": "28 March – 23 April 1943",
+    "t": "Fazlul Huq, the premier, resigns after a talk with Governor Herbert and says that he was forced. A ministry led by the Muslim League takes over, with H. S. Suhrawardy in charge of civil supplies.",
     "s": [
-     "w-huq",
-     "r-mookerjee",
+     "p-transfer3",
+     "p-fic1945",
      "w-suhrawardy"
+    ]
+   },
+   {
+    "d": "4 August 1943",
+    "t": "Delhi asks for half a million tons of wheat. The War Cabinet in London offers barley and a little wheat.",
+    "s": [
+     "p-transfer4"
     ]
    },
    {
     "d": "22 August 1943",
     "t": "The Statesman prints photographs of people starving in Calcutta. The government never officially declares a famine.",
     "s": [
-     "w-famine"
+     "w-famedia",
+     "p-fic1945"
     ]
    },
    {
-    "d": "October 1943",
-    "t": "The new Viceroy, Lord Wavell, uses the army to move food and relief.",
+    "d": "26 – 28 October 1943",
+    "t": "The new Viceroy, Lord Wavell, visits Calcutta and Contai and sends the army to move food and relief.",
     "s": [
-     "w-famine",
-     "w-wavell"
+     "p-transfer4",
+     "n-bc-1943-10-29"
     ]
    }
   ],
@@ -163,34 +426,45 @@
    {
     "k": "Deaths",
     "v": "0.8 to 3.8 million",
-    "note": "The official inquiry said about 1.5 million",
+    "note": "The official inquiry said about 1.5 million, many scholars today say about 2.1",
     "s": [
-     "w-famine"
+     "w-famine",
+     "w-famedia"
     ]
    },
    {
-    "k": "Boats taken from the coast",
-    "v": "About 45,000",
-    "note": "Another account counts 8,000 destroyed fishing boats",
+    "k": "Boats left in the coastal area",
+    "v": "20,417 of 66,563",
+    "note": "Boats for ten or more people, November 1942. Another account counts 8,000 destroyed fishing boats",
     "s": [
-     "w-famine",
+     "p-fic1945",
      "l-patnaik"
     ]
    },
    {
     "k": "Price of rice in Calcutta, per maund",
     "v": "Rs 6 to Rs 40",
-    "note": "January 1942 to October 1943",
+    "note": "January 1942 to October 1943. Official price of coarse rice in May 1943: 30 rupees 10 annas",
     "s": [
-     "l-patnaik"
+     "l-patnaik",
+     "p-fic1945"
     ]
    },
    {
     "k": "Food supply in 1943",
     "v": "13% more than in 1941",
-    "note": "Amartya Sen’s estimate, questioned by others",
+    "note": "Amartya Sen’s estimate, questioned by others. The inquiry found three weeks’ food missing",
     "s": [
-     "w-famine"
+     "w-famine",
+     "p-fic1945"
+    ]
+   },
+   {
+    "k": "Relief kitchens",
+    "v": "6,625",
+    "note": "November 1943",
+    "s": [
+     "p-fic1945"
     ]
    }
   ]
@@ -452,17 +726,26 @@
  "disputed": [
   {
    "q": "How far was Churchill to blame?",
-   "t": "Mukerjee sees deliberate cruelty. Zareer Masani and others point to a real lack of ships in the middle of a world war. Tirthankar Roy calls the Churchill explanation naive and looks to the government in Bengal.",
+   "t": "Mukerjee sees deliberate cruelty. Zareer Masani and others point to a real lack of ships in the middle of a world war. Tirthankar Roy calls the Churchill explanation naive and looks to the government in Bengal. The cabinet papers, printed in 1973, show that London spoke of hoarding and gave less than the Viceroy asked for.",
    "s": [
-    "w-famine"
+    "w-famine",
+    "p-transfer4"
    ]
   },
   {
    "q": "How many died?",
-   "t": "The official inquiry said 1.5 million. Most later work goes higher, between two and three million or more.",
+   "t": "The official inquiry said 1.5 million. Later estimates run from 0.8 to 3.8 million, and many scholars today speak of about 2.1 million.",
    "s": [
     "w-famine",
-    "l-patnaik"
+    "w-famedia"
+   ]
+  },
+  {
+   "q": "Was Fazlul Huq forced to resign?",
+   "t": "He said so: the letter lay before him, ready typed, and he had no choice. Governor Herbert told the Viceroy that he had used no force. The Viceroy thought it a great folly to have such a letter ready at all.",
+   "s": [
+    "p-transfer3",
+    "p-narayan-famine"
    ]
   }
  ],
@@ -475,6 +758,9 @@
   "bhowani-sen",
   "jyoti-basu",
   "utsa-patnaik",
-  "vinayak-damodar-savarkar"
- ]
+  "vinayak-damodar-savarkar",
+  "jawaharlal-nehru",
+  "muhammad-ali-jinnah"
+ ],
+ "long": "Between 0.8 and 3.8 million people died, and every party later judged its rulers by this famine."
 }

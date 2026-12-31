@@ -1,5 +1,6 @@
 {
  "id": "cripps-mission",
+ "full": "2026-12-30",
  "chapter": 1,
  "n": 1,
  "when": "March – April 1942",
@@ -17,77 +18,230 @@
  ],
  "title": "The Cripps Mission",
  "oneLine": "With Japan at the door, a British minister offers freedom after the war, and lets any province stay out.",
+ "long": "Every later plan for freedom and for Partition goes back to this paper, and every group answered it with a fear of its own.",
  "story": [
   {
    "h": "War at the door",
-   "d": "Before March 1942",
+   "d": "1939 – February 1942",
    "p": [
     {
-     "t": "When Britain went to war in September 1939, the Viceroy took India in without asking any Indian leader. The Congress governments in the provinces resigned in protest, and for two years nothing moved. Then Japan entered the war. On 15 February 1942 Singapore fell, the worst British defeat of the war. Rangoon came next. At least half a million refugees from Burma reached India, and Japanese bombs fell on Indian coastal cities.",
+     "t": "In 1939 the Viceroy, Lord Linlithgow, took India into the war without asking its leaders. The ministers of the Congress, who governed eight provinces, resigned. Then Japan entered the war. On 15 February 1942 Singapore fell, the great British fortress in the East, and nearly 45,000 Indian soldiers there became prisoners. On 8 March the Japanese took Rangoon, the capital of Burma. Beyond Burma lay India.",
      "s": [
       "w-quit",
-      "w-deliverance",
-      "w-cripps",
-      "w-famine",
-      "r-mookerjee"
+      "w-ina",
+      "k-wolpert-flight",
+      "k-banglapedia-cripps"
      ]
     },
     {
-     "t": "Britain now needed Indian soldiers and a quiet India behind the front. Its ally, President Roosevelt, pressed it to offer something. On 9 March Churchill’s War Cabinet agreed to send a minister.",
+     "t": "What should Britain offer India now? Sir Tej Bahadur Sapru and other moderate leaders had cabled Winston Churchill on 2 January: could he not declare that India should “no longer be treated as dependency to be ruled from Whitehall”? Churchill warned his cabinet against any change “at a moment when enemy is upon the frontier”. His deputy, the Labour leader Clement Attlee, thought the opposite. “Lord Durham saved Canada to the British Empire,” he wrote on 2 February. “We need a man to do in India what Durham did in Canada.”",
      "s": [
-      "w-cripps"
+      "p-transfer1"
      ]
     }
    ]
   },
   {
-   "h": "The man with the offer",
-   "d": "22 March 1942",
+   "h": "Why London sent a minister",
+   "d": "February – March 1942",
    "p": [
     {
-     "t": "{stafford-cripps|Sir Stafford Cripps} was a Labour politician and a friend of {jawaharlal-nehru|Nehru}. He landed in Delhi on 22 March and tried to talk with everyone. Among his visitors was a party from Madras with {e-v-ramasamy|Periyar}, who asked for a separate Dravidian country. Cripps told them that only a vote in Madras could decide that.",
+     "t": "The man was {stafford-cripps|Sir Stafford Cripps}, a socialist who ate no meat and had visited Gandhi and {jawaharlal-nehru|Jawaharlal Nehru} in India before. He had just come home from Moscow, where he had been ambassador. Four days after the fall of Singapore Churchill took him into the War Cabinet, the small circle that directed the war. Some already saw in him the next prime minister. A committee under Attlee wrote a declaration on the future of India, and Cripps offered to carry it to Delhi himself.",
      "s": [
-      "w-cripps",
-      "w-dravida"
+      "k-wolpert-flight",
+      "k-open-cripps",
+      "p-transfer1"
      ]
     },
     {
-     "t": "His offer had a tomorrow and a today. Tomorrow, after the war, India would be a dominion, free even to leave the Commonwealth. Indians would write their own constitution, and any province that did not like it could stay out. Today, while the war lasted, Britain would keep control of defence.",
+     "t": "There was a fight about it behind closed doors. On 9 March Linlithgow cabled that he would have to resign if the declaration went out as it stood. It would be impossible, Churchill answered the next day, “owing to unfortunate rumours and publicity, and the general American outlook to stand on a purely negative attitude”. The mission was “indispensable to prove our honesty of purpose and to gain time for the necessary consultations”. If the Indian parties refused, “our sincerity will be proved to the world”. These cables were secret. They were printed in 1970.",
      "s": [
-      "w-cripps"
+      "p-transfer1"
+     ]
+    },
+    {
+     "t": "America was watching. On 11 March a message from President Franklin Roosevelt reached Churchill. India, he suggested, could have a temporary government of its own and take five or six years to find its constitution, as the young United States had done. On the same day Churchill told the House of Commons that Cripps would go. He did not say what Cripps carried with him. To announce it now, he said, “might do more harm than good”.",
+     "s": [
+      "p-transfer1",
+      "p-commons-cripps"
      ]
     }
    ]
   },
   {
-   "h": "Everyone says no",
-   "d": "April 1942",
+   "h": "The paper in his pocket",
+   "d": "22 – 30 March 1942",
    "p": [
     {
-     "t": "The Congress wanted a real government at once and a real say in defence. {muhammad-ali-jinnah|Jinnah} of the Muslim League liked the door that was left open for provinces to leave. But the offer did not clearly promise Pakistan, so he refused as well. The Hindu Mahasabha of {vinayak-damodar-savarkar|Savarkar} condemned that same door, because it could cut up the country.",
+     "t": "Cripps landed in Karachi on 22 March. A health rule for travellers from Africa kept him there for the night. When he reached Delhi on 23 March, the Muslim League was marching with green flags. It was two years since it had demanded separate states for the Muslims, at Lahore. On the same day Japanese soldiers landed at Port Blair in the Andaman Islands. “There is no time to lose and no time for long discussions,” Cripps told the press. He meant to stay for two weeks.",
      "s": [
-      "w-cripps",
-      "r-keer"
+      "k-wolpert-flight",
+      "w-lahore",
+      "w-andaman-war",
+      "p-transfer1"
      ]
     },
     {
-     "t": "Cripps had also said more than London had agreed to. He had spoken of a government that would work like a cabinet. The Viceroy, Lord Linlithgow, and Churchill did not stand behind him. On 11 April 1942 {abul-kalam-azad|Abul Kalam Azad}, the president of the Congress, told the press why his party had said no. The talks were over.",
+     "t": "On Sunday, 29 March, he made the paper public. After the war India would become a Dominion, a country that governs itself and shares the king with Britain, “equal to them in every respect”. It could even leave the Commonwealth. Indians would write the constitution, in an assembly chosen by the parliaments of the provinces, with members sent by the princes. A treaty would protect the minorities. And a province that did not like the new constitution could stay out. If it wished, it could get a constitution of its own, with “the same full status”.",
      "s": [
-      "w-cripps",
+      "n-bc-1942-03-30",
+      "p-transfer1"
+     ]
+    },
+    {
+     "t": "That was the future. For the present there was one long sentence. Until the new constitution was ready, Britain “must inevitably bear the responsibility for and retain control and direction of the defence of India”. The leaders were invited to take part “in the counsels of their country”. What power they would have, the paper did not say. A journalist called the history of Britain a history of broken pledges. Could President Roosevelt not guarantee this one? “If you do not trust me there is no guarantee of anything,” Cripps answered. The scheme, he said, “goes through as a whole or is rejected as a whole”.",
+     "s": [
+      "p-transfer1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Everyone brought a fear",
+   "d": "25 – 31 March 1942",
+   "p": [
+    {
+     "t": "One after the other the leaders came to him. {muhammad-ali-jinnah|Muhammad Ali Jinnah} read the paper on 25 March, and Cripps noted that it “rather surprised him in the distance it went to meet the Pakistan case”. {mahatma-gandhi|Gandhi} came two days later and spoke only for himself. He called the paper an invitation to the Muslims to create a Pakistan. In the princely states, he said, it would keep the arbitrary power of the rulers alive. He asked many times that it should not be published. “If this is your entire proposal to India,” he told Cripps, as he remembered it later, “I would advise you to take the next plane home.”",
+     "s": [
+      "p-transfer1",
+      "k-open-cripps"
+     ]
+    },
+    {
+     "t": "{vinayak-damodar-savarkar|V. D. Savarkar} came for the Hindu Mahasabha, with {b-s-moonje|B. S. Moonje} and {syama-prasad-mookerjee|Syama Prasad Mookerjee}. They wanted the promise of freedom at once, and no way out for any province. Savarkar, Cripps wrote, “spent most of his time lecturing me upon the principles of majority determination”. Then came the Sikhs, among them {tara-singh|Master Tara Singh}. Their home was the Punjab, where most people were Muslims. What would become of them if the Punjab stayed out of India? They asked for a division of the province, so that they would have the decisive voice in one part of it. On 31 March they refused the offer.",
+     "s": [
+      "p-transfer1",
+      "r-keer",
+      "k-akali"
+     ]
+    },
+    {
+     "t": "{b-r-ambedkar|B. R. Ambedkar} spoke for the Depressed Classes, as the government called the Dalits. Most of those who were chosen for them, he feared, would be people of the Congress. “Naturally they were not very happy about the whole situation,” Cripps wrote. {e-v-ramasamy|Periyar} and the Justice Party of Madras did not want to join at all, but to have {#1-dravida-nadu|a union of their own} in the south. Cripps told them that they would first have to win the people of Madras for it. The princes asked whether Britain would keep its treaties with them. It would, he said, as long as they themselves wished it.",
+     "s": [
+      "p-transfer1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“It is the present that counts”",
+   "d": "25 March – 3 April 1942",
+   "p": [
+    {
+     "t": "Everything hung on the Congress. In the first talk its president, {abul-kalam-azad|Abul Kalam Azad}, had cared only about the next steps, above all about defence. On the evening of 30 March Nehru sat with Cripps for more than two hours. He spoke of the refugees from the east, and how differently Indians and Europeans among them were treated. He spoke of weavers in Benares without work, and of the lack of wheat. After Malaya and Singapore, he said, people no longer believed that Britain could defend anything. “I have never known him more serious and more worried,” Cripps noted.",
+     "s": [
+      "p-transfer1"
+     ]
+    },
+    {
+     "t": "On 2 April the Congress gave him its answer. The right of a province to stay out, it said, was a severe blow to the idea of Indian unity. And yet it “cannot think in terms of compelling the people of any territorial unit to remain in an Indian Union against their declared and established will”. It also said that the offer ignored ninety million people in the princely states. But all this lay ahead, and “it is the present that counts”. The people would only rise to defend their freedom if they had it. So the defence of India had to be in Indian hands now.",
+     "s": [
+      "p-transfer1"
+     ]
+    },
+    {
+     "t": "The next day the Mahasabha refused too: “India is one and indivisible.” Cripps did not give up. On 1 April he had already told Churchill that the Congress would turn the offer down, and had asked for more room on the question of defence.",
+     "s": [
+      "p-transfer1",
+      "k-wolpert-flight"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bombs on the coast",
+   "d": "6 – 18 April 1942",
+   "p": [
+    {
+     "t": "While they argued about defence, the war reached India. On the morning of 6 April a Japanese fleet with an aircraft carrier was in the Bay of Bengal. Twice on that day its planes bombed the harbour of Vizagapatam, today Visakhapatnam. Cocanada, today Kakinada, was bombed as well. Six people were killed. The government called it the first Japanese attack from the air on India. In three days the same ships sank twenty merchant ships. “These raids completely emptied both towns,” wrote the governor of Madras, Sir Arthur Hope. The people of Vizagapatam were bitter: guns against aircraft had come to their port and had been taken away again.",
+     "s": [
+      "n-bc-1942-04-07",
+      "n-bc-1942-04-09",
+      "p-transfer1",
+      "w-raid42"
+     ]
+    },
+    {
+     "t": "On 7 April the sirens sounded in Madras, and extra trains had to carry those who wanted to leave. Three days later the army told Hope that a large Japanese force was on its way. It might land any day after the 15th. Hope warned the public and sent the government offices inland. Half of his secretariat went up to Ootacamund. By one estimate three of four people left the city. The landing never came.",
+     "s": [
+      "p-transfer1",
+      "n-bc-1942-04-09",
+      "k-flap"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An American in Delhi",
+   "d": "3 – 10 April 1942",
+   "p": [
+    {
+     "t": "Help came from Colonel Louis Johnson, the personal representative of President Roosevelt. He spoke with Cripps, with Nehru and with the Commander-in-Chief, General {lord-wavell|Archibald Wavell}, and looked for words that all could accept. An Indian should become minister of defence, while Wavell kept the command of the war. At one in the morning of 9 April Cripps cabled to Churchill: “Largely owing to very efficient and wholehearted help of Col. Johnson, President Roosevelt’s personal representative, I have hopes scheme may now succeed.”",
+     "s": [
+      "p-transfer1",
+      "k-open-cripps"
+     ]
+    },
+    {
+     "t": "Others had had enough. The Viceroy had complained the evening before that the Congress knew Johnson’s draft before he did. In London the War Cabinet did not like it that an American had joined the talks. “It is essential to bring the whole matter back to Cabinet’s plan which you went out to urge,” it cabled on 9 April. “Unless I am trusted I cannot carry on with the task,” Cripps answered. The next cable told him that he had not been sent to negotiate. And London would not hear of any understanding that limited the powers of the Viceroy.",
+     "s": [
+      "p-transfer1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The king and his cabinet",
+   "d": "9 – 12 April 1942",
+   "p": [
+    {
+     "t": "On 9 April Azad and Nehru asked what everything depended on. Would the new government be a real cabinet, whose decisions the Viceroy had to accept? In their first talk, Azad wrote, Cripps had said that the Viceroy would be to it what the king in England is to his cabinet. Now he could promise nothing of the kind. On 10 April the Congress refused. “It would just be the Viceroy and his Executive Council with the Viceroy having all his old powers,” it wrote. It was ready to leave every question of the future for later, if there was a free national government now.",
+     "s": [
+      "p-transfer1",
       "p-azad"
+     ]
+    },
+    {
+     "t": "A cabinet that nobody could remove, Cripps replied, would be “an absolute dictatorship of the majority”. Azad wrote back: “What we were told in our very first talk with you is now denied or explained away.” Linlithgow, too, noted that Cripps never denied the words about the king. On 11 April the Muslim League refused as well. It was glad that “the possibility of Pakistan is recognised by implication”, but the paper still put one Indian Union first.",
+     "s": [
+      "p-transfer1"
+     ]
+    },
+    {
+     "t": "That evening Cripps spoke on the radio: “I alone in India carry responsibility for what has been done.” The offer was withdrawn, and on 12 April he left. At three in the morning of that day a message from Roosevelt reached Churchill. Cripps should stay and try once more. In America, he wrote, almost everybody believed that the talks had failed because Britain would not give the Indians the right to govern themselves. Cripps had already gone, Churchill replied. “What a relief now that it is over!” wrote Leopold Amery, the minister for India, to the Viceroy.",
+     "s": [
+      "p-transfer1",
+      "n-bc-1942-04-11",
+      "k-wolpert-flight"
      ]
     }
    ]
   },
   {
    "h": "What stayed",
-   "d": "Afterwards",
+   "d": "After April 1942",
    "p": [
     {
-     "t": "Nothing was signed, but two ideas stayed. Britain had said aloud that Indians would decide their own future after the war. And a province might go its own way. Four months later Gandhi asked the British to {#1-quit-india|quit India}.",
+     "t": "{c-rajagopalachari|C. Rajagopalachari} drew a conclusion of his own. The Congress should accept the League’s claim to separate, as the lesser evil, and form a government together with it. In April the Congress members of the Madras legislature followed him. On 2 May the All-India Congress Committee threw the idea out at Allahabad, by 120 votes to 15. He had already left the Working Committee, the inner circle of the party.",
+     "s": [
+      "p-transfer1",
+      "n-bc-1942-05-03"
+     ]
+    },
+    {
+     "t": "Gandhi went the other way. The British should leave at once, he now said, in the middle of the war. Even Nehru, who had wanted a settlement, wrote at the end of April: “Gulf is greater today than before Cripps’ visit.” Four months after the talks the Congress called on Britain to {#1-quit-india|quit India}.",
+     "s": [
+      "w-quit",
+      "k-banglapedia-cripps",
+      "p-transfer1"
+     ]
+    },
+    {
+     "t": "The offer was withdrawn, but it was not forgotten. Even Churchill saw that the promise of freedom could not be taken back. And the other promise stayed too, that a part of India might go its own way. When Cripps came again in 1946, with the {#1-cabinet-mission|Cabinet Mission}, both questions were waiting for him.",
      "s": [
       "w-cripps",
-      "w-quit"
+      "w-mission",
+      "r-seshadri"
      ]
     }
    ]
@@ -95,7 +249,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-bc-1942-03-30"
    ],
@@ -107,7 +261,20 @@
    "front": 1
   },
   {
-   "at": 3,
+   "at": 6,
+   "s": [
+    "n-bc-1942-04-09"
+   ],
+   "from": "Madras, April 8",
+   "h": "Heavy Exodus From Madras",
+   "sub": "Rush Of Passengers At Egmore And Central Stations",
+   "t": [
+    "There has been heavy exodus of people from the City of Madras yesterday and to-day. All the out-going trains are strengthened with extra-carriages and the Malabar Express was run yesterday with two engines.",
+    "The rush of passengers at Egmore bound to the Tamil districts is still greater. Besides the usual trains, the South Indian Railway authorities have so far run seven special, four yesterday and three to-day."
+   ]
+  },
+  {
+   "at": 8,
    "s": [
     "n-bc-1942-04-11"
    ],
@@ -116,6 +283,18 @@
    "sub": "Congress-Cripps Talks Yield No Result",
    "t": [
     "After over a fortnight of fluctuating hope and anxiety, the Congress-Cripps negotiations are understood to have failed to yield a settlement, mainly owing to differences, on the transfer of defence to Indian control …"
+   ]
+  },
+  {
+   "at": 9,
+   "s": [
+    "n-bc-1942-05-03"
+   ],
+   "from": "Allahabad, May 2",
+   "h": "Rajaji’s Resolution Rejected",
+   "sub": "Congress Willing To Negotiate With League, Says Azad",
+   "t": [
+    "The A.I.C.C. to-day concluded its session after rejecting by 120 votes against 15 Mr. C. Rajagopalachariar’s resolution acknowledging the Muslim League’s claim for separation and passing by 92 votes to 17 Mr. Jagatnarain Lal’s counter-resolution opposing any proposal to disintegrate India."
    ]
   }
  ],
@@ -138,8 +317,9 @@
    },
    {
     "d": "22 March",
-    "t": "Cripps lands in Delhi. He is a Labour politician and a friend of Nehru.",
+    "t": "Cripps lands in Karachi and reaches Delhi the next day. He is a Labour politician and a friend of Nehru.",
     "s": [
+     "k-wolpert-flight",
      "w-cripps"
     ]
    },
@@ -158,7 +338,7 @@
     ]
    },
    {
-    "d": "Early April",
+    "d": "10 and 11 April",
     "t": "The talks collapse. Congress and the Muslim League both turn the offer down. The Hindu Mahasabha condemns the clause that lets provinces stay out.",
     "s": [
      "w-cripps",
@@ -467,16 +647,19 @@
  "disputed": [
   {
    "q": "Did Cripps go beyond his orders, or was he let down?",
-   "t": "He promised a cabinet-style government that London had not approved. Some historians stress his mistake. Others stress that Linlithgow and Churchill wanted him to fail.",
+   "t": "He spoke of a cabinet, and London never allowed that. Some historians stress his mistake. Others stress that Linlithgow and Churchill wanted him to fail. The documents printed in 1970 show both: he told Azad more than he could keep, and London told him in the middle of the talks to go back to the plan.",
    "s": [
-    "w-cripps"
+    "w-cripps",
+    "p-transfer1"
    ]
   },
   {
    "q": "What did Gandhi actually say about the cheque?",
-   "t": "The famous line appears in several versions, with the bank “crashing” or “failing”. Treat it as a paraphrase.",
+   "t": "On 30 March a report reached the Viceroy’s office that Gandhi had called the offer a “blank cheque on a crashing bank”. Others heard of a “post-dated” cheque, and the newspapers added the failing bank. Nobody has shown when and to whom Gandhi said it. Treat it as a paraphrase.",
    "s": [
-    "w-cripps"
+    "p-transfer1",
+    "l-lohia-cripps",
+    "k-open-cripps"
    ]
   }
  ],
@@ -492,6 +675,11 @@
   "jayaprakash-narayan",
   "pc-joshi",
   "syama-prasad-mookerjee",
-  "h-v-seshadri"
+  "h-v-seshadri",
+  "abul-kalam-azad",
+  "c-rajagopalachari",
+  "b-r-ambedkar",
+  "tara-singh",
+  "lord-wavell"
  ]
 }

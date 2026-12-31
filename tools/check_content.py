@@ -29,6 +29,7 @@ MIN_NEWS, MAX_NEWS = 10, 100      # words quoted from one newspaper report
 MIN_LIFE, MAX_LIFE = 200, 550     # words of a whole life, and it has three to six parts
 # A page that is told in full has "full" with the day on which it was finished. Its lengths stand in tools/next_story.py, the
 # rules in EXPAND_THE_STORY.md. "thin" says what was looked for and not found, and allows a shorter story with fewer sources.
+# "long" says why an event or a person matters so much that the story may be longer.
 SPARE = 0.1                       # a tenth more or less is fine
 THIN = {"event": 500, "life": 300}
 MAX_PARAGRAPH = 130
@@ -51,9 +52,17 @@ def warn(where, msg):
     warnings.append(f"{where}: {msg}")
 
 
+def once(pairs):
+    """An object of a file as a dictionary. A name that stands in it twice would hide what stands under the first."""
+    keys = [k for k, _ in pairs]
+    if len(set(keys)) < len(keys):
+        err("a file", f"has these names twice in one object: {', '.join(sorted({k for k in keys if keys.count(k) > 1}))}")
+    return dict(pairs)
+
+
 def load(path):
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=once)
     except FileNotFoundError:
         err(path.relative_to(ROOT), "file is missing")
     except json.JSONDecodeError as e:
@@ -160,12 +169,17 @@ def check_full(where, data, story, size, kind):
         if kind not in THIN:
             err(where, "only an event or a person can be thin")
     low, high, least, most = size
+    if data.get("long") is not None:
+        check_text(f"{where}.long", data["long"])
+        if kind not in THIN or thin:
+            err(where, "only an event or a person can be long, and nothing that is thin")
+        high, most = next_story.LONG
     if thin:
         low, least = THIN.get(kind, low), 3
     blocks = [b for part in story for b in part.get("p", [])]
     n = sum(words(LINK.sub(r"\3", b.get("t") or "")) for b in blocks)
     if not low * (1 - SPARE) <= n <= high * (1 + SPARE):
-        err(where, f"{n} words, should be {low} to {high}" + ("" if thin or kind not in THIN else ". If nothing more can be found, say so in thin"))
+        err(where, f"{n} words, should be {low} to {high}" + ("" if thin or kind not in THIN else ". If nothing more can be found, say so in thin" if n < low else ". If it matters so much, say why in long" if high < next_story.LONG[0] else ""))
     if not least <= len(story) <= most:
         err(where, f"needs {least} to {most} parts, has {len(story)}")
     for i, part in enumerate(story):

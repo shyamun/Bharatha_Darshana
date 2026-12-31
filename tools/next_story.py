@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Which story is told in full next, and what is needed to write it. The rules are in EXPAND_THE_STORY.md.
 
-    python3 tools/next_story.py                  how much is done, who works on what, and the next five pieces
+    python3 tools/next_story.py                  how much is done, who works on what, and the next events and people
     python3 tools/next_story.py claim PIECE      takes a piece: makes its work file and says so at the top of the guide
     python3 tools/next_story.py show PIECE       its story of today, its sources, and what the other pages say about it
     python3 tools/next_story.py done PIECE       marks it as finished in both languages and takes its work file away
     python3 tools/next_story.py read PIECE       the story as plain text with its links and sources, to read it outside the site
 
 A PIECE is an event (1/quit-india), a person (pc-joshi), the part of a group in one chapter (group-muslim-league/1; its
-beginning and its end belong to its first part) or the page of a chapter (chapter-1).
+beginning and its end belong to its first part) or the page of a chapter (chapter-1). Events and people are written side by
+side by two sessions, so each kind has its own order and its own part in the guide.
 
 What is finished stands in the files themselves: "full" with the day. What is being worked on stands in work/, one file for
 each piece. Its first line is the piece, the second the day, the branch and the word that says how far it is. Everything
@@ -26,13 +27,13 @@ from make_lists import CONTENT, ROOT, read
 
 GUIDE = ROOT / "EXPAND_THE_STORY.md"
 WORK = ROOT / "work"
-SAMPLES = ["1/quit-india", "pc-joshi", "group-muslim-league/1", "group-muslim-league/2"]
 GROUPS = json.loads((ROOT / "tools" / "groups.json").read_text(encoding="utf-8"))["groups"]
 LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")
 STEPS = {"facts": "collecting the facts", "english": "writing the English", "kannada": "writing the Kannada"}
 
 # words of the whole story, from and to, and its parts, from and to
 CENTRE, STATE, CHAPTER = (1200, 1800, 6, 10), (900, 1500, 5, 8), (2500, 3500, 8, 12)
+LONG = (3000, 14)                                         # an event or a person may go up to here when the file says in "long" why they matter so much
 LIVES = [(10, (1500, 2200, 6, 10)), (4, (900, 1400, 5, 8)), (0, (500, 900, 3, 6))]      # by the number of event pages of a person
 GROUP, GROUP_EVENT = (800, 1500, 3, 12), (40, 100)        # a group itself, without its events, and what it says about each of them
 
@@ -117,11 +118,17 @@ def title(piece, chapter=True):
 
 
 # ---- where it stands ----
-def steps():
-    """The lines of section 8 of the guide: (name, is it ticked, the rest of the line)."""
-    text = GUIDE.read_text(encoding="utf-8")
-    lines = text.split("## 8.")[1].split("\n## ")[0]
-    return [(m[2].strip("*: "), m[1] == "x", m[3].strip()) for m in re.finditer(r"^- \[([ x])\] (\*\*[^*]+\*\*|Chapter \d+)(.*)$", lines, re.M)]
+KINDS = {"events": "Events", "people": "People", "rest": "Groups and chapter pages"}
+
+
+def kind_of(piece):
+    return "rest" if piece.startswith(("group-", "chapter-")) else "events" if "/" in piece else "people"
+
+
+@lru_cache(maxsize=None)
+def pieces(kind):
+    """All pieces of a kind, chapter by chapter: {number of the chapter: its pieces}."""
+    return {c["n"]: [x for x in of_chapter(c["n"]) if kind_of(x) == kind] for c in ready()}
 
 
 def claims():
@@ -134,14 +141,11 @@ def claims():
     return found
 
 
-def order():
-    """Everything that is not finished, in the order of section 8. A sentence stands for something that no program can do."""
-    todo, line = [], {name: done for name, done, _ in steps()}
-    if not line.get("Preparation", True):
-        todo.append("The preparation of the site and its checks (section 7)")
-    if not line.get("Three samples", True):
-        todo += [x for x in SAMPLES if not full(x)] + ["The owner reads the three samples and says whether the length and the tone are right. No chapter begins before that."]
-    return todo + [x for c in ready() for x in of_chapter(c["n"]) if not full(x) and x not in todo]
+def order(kind):
+    """What is not finished and not taken, in its order. A group or the page of a chapter waits for the events of that chapter."""
+    held = {piece for piece, *_ in claims()}
+    waits = {n for n, evs in pieces("events").items() if kind == "rest" and not all(map(full, evs))}
+    return [x for n, some in pieces(kind).items() if n not in waits for x in some if x not in held and not full(x)]
 
 
 def day(iso):
@@ -151,29 +155,26 @@ def day(iso):
 upper = lambda text: text[0].upper() + text[1:]
 
 
-def finished():
-    every = [x for c in ready() for x in of_chapter(c["n"])]
-    return sorted(((full(x), x) for x in every if full(x)), key=lambda x: x[0], reverse=True)
+def progress_of(kind):
+    """How far the pieces of one kind are. Each has its own lines, so that two branches never change the same ones."""
+    now = [f"{title(piece)}, on the branch `{branch}`, since {day(since)}{f' ({STEPS[how]})' if how in STEPS else ''}"
+           for piece, since, branch, how in claims() if kind_of(piece) == kind]
+    done = sorted(((full(x), x) for some in pieces(kind).values() for x in some if full(x)), key=lambda x: x[0], reverse=True)
+    new = [x for d, x in done if d == done[0][0]]
+    last = f"{', '.join(title(x) for x in new[:5])}{f' and {len(new) - 5} more' if len(new) > 5 else ''}, on {day(done[0][0])}" if done else "none yet"
+    todo = order(kind)
+    counts = [f"Chapter {n}: {sum(1 for x in some if full(x))} of {len(some)}." for n, some in pieces(kind).items() if any(map(full, some))]
+    lines = [f"**Being worked on:** {upper('; '.join(now) or 'nothing at the moment')}.", f"**Finished last:** {upper(last)}."]
+    if todo:
+        lines += ["**Next:**", "\n".join(f"{i}. {upper(title(x))}." for i, x in enumerate(todo[:5], 1))]
+    elif len(done) < sum(map(len, pieces(kind).values())):
+        lines.append("**Next:** They wait until the events of a chapter are told in full.")
+    return "\n\n".join([f"### {KINDS[kind]}", *lines, " ".join([f"**How far:** {len(done)} of {sum(map(len, pieces(kind).values()))}.", *counts])])
 
 
 def progress():
     """The part "Where it stands now" of the guide."""
-    now = [f"{title(piece) if exists(piece) else piece[0].lower() + piece[1:]}, on the branch `{branch}`, since {day(since)}{f' ({STEPS[how]})' if how in STEPS else ''}."
-           for piece, since, branch, how in claims()]
-    last, ticked = finished(), [f"the step “{name}”" + (rest if rest.startswith((",", ".", " ")) else f" {rest}") for name, done, rest in steps() if done]
-    if last:
-        new = [x for d, x in last if d == last[0][0]]
-        done = f"{', '.join(title(x) for x in new[:5])}{f' and {len(new) - 5} more' if len(new) > 5 else ''}, on {day(last[0][0])}."
-    else:
-        done = f"{ticked[-1]}." if ticked else "nothing yet. Every page still has its short story."
-    held = {piece for piece, *_ in claims()}
-    todo = [x for x in order() if x not in held and not (x.startswith("The preparation") and any(p.lower().startswith("the preparation") for p in held))]
-    coming = "\n".join(f"{i}. {upper(title(x)) + '.' if exists(x) else x}" for i, x in enumerate(todo[:5], 1))
-    counts = {c["n"]: (sum(1 for x in of_chapter(c["n"]) if full(x)), len(of_chapter(c["n"]))) for c in ready()}
-    begun = [f"Chapter {n}: {a} of {b} pieces." for n, (a, b) in counts.items() if a]
-    whole = f"{sum(a for a, _ in counts.values())} of {sum(b for _, b in counts.values())} pieces are told in full."
-    return (f"**Being worked on:** {' Also '.join(now) if now else 'nothing at the moment. The next session takes the first line under “Next”.'}\n\n"
-            f"**Finished last:** {done}\n\n**Next:**\n\n{coming}\n\n**How far:** {' '.join([whole, *begun])}")
+    return "\n\n".join(map(progress_of, KINDS))
 
 
 MARKS = re.compile(r"(<!-- progress[^>]*-->\n).*?(\n<!-- end of progress -->)", re.S)
@@ -190,8 +191,10 @@ def write_guide():
 
 # ---- what the commands print ----
 def overview():
-    print(re.sub(r"[*`]", "", progress()))
-    print("\nNext, by the names for the other commands:", ", ".join(x for x in order() if exists(x) and x not in {p for p, *_ in claims()})[:300].rsplit(", ", 1)[0])
+    print(re.sub(r"[*`]|^#+ ", "", progress(), flags=re.M))
+    print("\nNext, by the names for the other commands")
+    for kind, name in KINDS.items():
+        print(f"{name}: {', '.join(order(kind)[:8]) or 'none'}")
 
 
 def claim(piece):
