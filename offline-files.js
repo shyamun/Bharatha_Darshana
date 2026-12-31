@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '0c350190f844';
+self.VERSION = 'bde8f7506b88';
 self.FILES = [
  "./",
  "assets/css/app.css",
