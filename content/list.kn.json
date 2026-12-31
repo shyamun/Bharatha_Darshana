@@ -556,7 +556,7 @@
 "jagjivan-ram": {"name": "ಜಗಜೀವನ್ ರಾಮ್", "role": "ಅತಿ ದೀರ್ಘಕಾಲ ಕೇಂದ್ರ ಸಚಿವರಾಗಿದ್ದವರು, ಕಾಂಗ್ರೆಸ್‌ನ ದಲಿತ ನಾಯಕ", "camp": "centre", "first": 5, "places": ["bihar"], "life": 1},
 "nandini-satpathy": {"name": "ನಂದಿನಿ ಸತ್ಪತಿ", "role": "ಸಂಜಯ್ ಗಾಂಧಿ ಜೊತೆ ಮನಸ್ತಾಪ ಮಾಡಿಕೊಂಡ ಒಡಿಶಾ ಮುಖ್ಯಮಂತ್ರಿ", "camp": "centre", "first": 5, "places": ["odisha"], "life": 1},
 "somnath-chatterjee": {"name": "ಸೋಮನಾಥ್ ಚಟರ್ಜಿ", "role": "ಸಿಪಿಐ(ಎಂ) ವಕೀಲ, ಲೋಕಸಭಾ ಸ್ಪೀಕರ್", "camp": "left", "first": 5, "places": ["west-bengal"]},
-"shanti-bhushan": {"name": "ಶಾಂತಿ ಭೂಷಣ್", "role": "ಇಂದಿರಾ ಗಾಂಧಿ ವಿರುದ್ಧ ಗೆದ್ದ ವಕೀಲ, ಕಾನೂನು ಸಚಿವ 1977–1979", "camp": "centre", "first": 5},
+"shanti-bhushan": {"name": "ಶಾಂತಿ ಭೂಷಣ್", "role": "ಇಂದಿರಾ ಗಾಂಧಿ ವಿರುದ್ಧ ಗೆದ್ದ ವಕೀಲ, ಕಾನೂನು ಸಚಿವ 1977–1979", "camp": "centre", "first": 5, "life": 1},
 "karan-singh": {"name": "ಕರಣ್ ಸಿಂಗ್", "role": "ಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರದ ಕೊನೆಯ ಮಹಾರಾಜರ ಮಗ, ತುರ್ತು ಪರಿಸ್ಥಿತಿಯ ಆರೋಗ್ಯ ಸಚಿವ", "camp": "centre", "first": 5, "places": ["jammu-and-kashmir"]},
 "samar-mukherjee": {"name": "ಸಮರ್ ಮುಖರ್ಜಿ", "role": "ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಲೋಕಸಭೆಯ ಸಿಪಿಐ(ಎಂ) ನಾಯಕ", "camp": "left", "first": 5, "places": ["west-bengal"]},
 "n-d-tiwari": {"name": "ಎನ್.ಡಿ. ತಿವಾರಿ", "role": "ತುರ್ತು ಪರಿಸ್ಥಿತಿಯ ದ್ವಿತೀಯಾರ್ಧದ ಉತ್ತರ ಪ್ರದೇಶ ಮುಖ್ಯಮಂತ್ರಿ", "camp": "centre", "first": 5, "places": ["uttar-pradesh"], "life": 1},
