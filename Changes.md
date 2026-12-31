@@ -5,6 +5,7 @@
 - Corrected: the pages of the Jana Sangh, the Janata Party, the Swatantra Party and the Hindu Mahasabha said “Still being written”, although they are told to their end. The sentence stands now only where a chapter is really missing.
 - **The parties of Ambedkar and the BSP are told in full**, from the lost vote of 1932 to the end of 2026: about 2,700 words of English in 12 chapters, and in Kannada.
 - **The Dravidian movement is told in full**, with the Justice Party, Periyar’s Dravidar Kazhagam, the DMK and the AIADMK, from 1912 to the end of 2026: about 3,600 words of English in all 13 chapters, and in Kannada. Corrected on the way: the 184 seats of 1971 were won by Karunanidhi’s party alone, not together with its allies.
+- **The Akali Dal is told in full**, from the keepers of the shrines in 1920 to the last days of 2026: about 2,800 words of English in all 13 chapters, and in Kannada.
 
 ## 0.30: The tab Parties (31 December 2026)
 
