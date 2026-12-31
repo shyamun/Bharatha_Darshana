@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The Cabinet Mission* (Chapter 1), on the branch `claude/blissful-mayer-udr1ch`, since 31 December 2026 (writing the English).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The naval mutiny* (Chapter 1), on 31 December 2026.
+**Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), on 31 December 2026.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Partition and Independence* (Chapter 1).
 5. The event *The parallel government of Satara* (Chapter 1, Maharashtra).
 
-**How far:** 7 of 355. Chapter 1: 7 of 19.
+**How far:** 8 of 355. Chapter 1: 8 of 19.
 
 ### People
 
