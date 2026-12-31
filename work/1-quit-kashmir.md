@@ -1,5 +1,5 @@
 # 1/quit-kashmir
-2026-12-31 claude/blissful-mayer-udr1ch facts
+2026-12-31 claude/blissful-mayer-udr1ch english
 
 Every fact with the page where it was read. K = Kashmir on Trial (p-kashmir-trial), N = Nehru, volume 15 (p-nehru1-15), B = Bazaz (k-bazaz), A = Abdullah’s memoir (k-abdullah), P = Patel, volume 1 (p-patel1), T7/T11/T12 = Transfer of Power (p-transfer7/11/12), G = Gandhi, volume 89 (p-gandhi-89), M = Madhok (r-madhok-kashmir), KO = Korbel (k-korbel-kashmir).
 

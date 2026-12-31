@@ -33,8 +33,8 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 1. The life of *Jawaharlal Nehru*.
 2. The life of *M. S. Golwalkar*.
-3. The life of *E. M. S. Namboodiripad*.
-4. The life of *Vallabhbhai Patel*.
+3. The life of *Vallabhbhai Patel*.
+4. The life of *E. M. S. Namboodiripad*.
 5. The life of *Jyoti Basu*.
 
 **How far:** 1 of 308. Chapter 1: 1 of 53.
