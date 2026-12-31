@@ -45,17 +45,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 15 more, on 31 December 2026.
+**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 16 more, on 31 December 2026.
 
 **Next:**
 
-1. The part of *The BJP* for 2004–2014.
-2. The part of *The BJP* for 2014–2019.
-3. The part of *The BJP* for 2019–2024.
-4. The part of *The BJP* for 2024–2026.
-5. The part of *The CPI(M)* for 1950–1964.
+1. The part of *The BJP* for 2014–2019.
+2. The part of *The BJP* for 2019–2024.
+3. The part of *The BJP* for 2024–2026.
+4. The part of *The CPI(M)* for 1950–1964.
+5. The part of *The CPI(M)* for 1964–1975.
 
-**How far:** 22 of 138. The Congress: 13 of 13. The BJP: 7 of 11. The Muslim League: 2 of 7.
+**How far:** 23 of 138. The Congress: 13 of 13. The BJP: 8 of 11. The Muslim League: 2 of 7.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
