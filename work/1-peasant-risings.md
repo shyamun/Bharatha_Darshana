@@ -1,0 +1,60 @@
+# 1/peasant-risings
+2026-12-31 claude/blissful-mayer-udr1ch facts
+
+Telangana (the Nizam's Hyderabad)
+1. The landlord was called dora (durra), master: landowner, moneylender and official of the village in one [k-dhanagare-telangana p. 111-112]
+2. Vetti: he could make a whole family work for nothing in the fields, the house or for officials; it fell mostly on Malas and Madigas, castes treated as untouchable [k-dhanagare-telangana p. 112]
+3. Bhagelas: tied by debt to a master, from generation to generation; the law of 1936 against it had no effect [k-dhanagare-telangana p. 112]
+4. The deshmukh of Visnur (Visunur), Ramachandra Reddy: 40,000 acres, about 40 villages in Jangaon taluka [l-telangana p. 16]
+5. 82 kinds of illegal dues were forbidden by the Nizam on paper [l-telangana p. 17]; a mother had to work three days after a birth, the baby died [l-telangana p. 17]
+6. War: compulsory grain levy hit rich and middle peasants too, landlords evaded it [k-dhanagare-telangana p. 119]
+7. Andhra Mahasabha (Andhra Conference), founded for the Telugu language, split at Bhongir in 1944; communists Ravi Narayan Reddy and Badam Yella Reddy, landowners themselves, elected; villagers called it the Sangham [l-telangana p. 19-28; k-dhanagare-telangana p. 118; k-sf-ailamma]
+8. Ailamma, washerwoman of Palakurthi, had given up unpaid work and leased four acres; April 1944 opening of a library disturbed by the deshmukh's men; 12 villagers, her husband and two sons among them, accused and jailed [k-sf-ailamma]
+9. The deshmukh sent 100 hired men and 100 farm servants for her harvest; 28 volunteers with sticks drove them off; the crop was taken to her house; the police came at night and did not touch it; six leaders arrested next morning, chained and tortured at Visnur; songs about her [l-telangana p. 30]. (Dates differ: 1944 [k-sf-ailamma]; other pages say 1945 or 1946)
+10. Kadavendi, 4 July 1946: drunken men throw stones at the leaders' houses; procession with sticks and slings; shots from a shed beside the landlord's house; Doddi Komarayya at the head hit in the stomach, dead on the spot; brother Mallayya hit in the leg; nearly 2,000 people surround the house, bring dry grass to burn it; the son Baburao comes with 200 armed men and is chased three miles; 60 policemen send the people home with a promise and hand the gunmen to the landlord; six cases, all against the Sangham; thousands at the funeral procession [l-telangana p. 30-32; k-dhanagare-telangana p. 120]
+11. Marches from village to village: "Sangham is organised here. No more vetti, no more illegal exactions, no evictions."; boycott of landlords; food for the marchers without distinction of caste [l-telangana p. 32]
+12. 300 to 400 villages by the end of July 1946, by the communists' own count [k-dhanagare-telangana p. 120]
+13. "In almost every village, begar has gone" etc., big drum in the middle of each village; 29 October 1946: 52 constables and a sub-inspector surrounded at Pata Suryapet, had to put down their rifles and send two men to search; Garlapati Ananta Reddi killed at Balemula on 25 October [n-pa-1946-11-17]
+14. Belief that wet cloth would turn bullets; heaps of stones; asked for the nayakulu (leaders) people said they knew only the Lambadi nayaks [l-telangana p. 34-36]
+15. A forty-year-old shepherd learns to write on a slate: "What if I am old? How else can I read the handbills distributed by the Sangham (Andhra Conference)?"; the Sangham has 100,000 members [n-pa-1946-12-22 p. 7]
+16. Soldiers arrive in Nalgonda on 11 November; communique denies martial law, soldiers sent against "subversive actions of Communists"; 19 raids in 26 days, 13 dead (and two before), 900 arrested by 12 December, says the Andhra Conference; Swami Ramanand Tirtha, president of the Hyderabad State Congress: excesses "quite out of proportion", "simply to terrorise and crush the spirit of the people"; Sangham and Communist Party declared illegal [n-pa-1946-12-15]
+17. Devaruppula, 17 November, 3 a.m.: 500 soldiers, 36 hours, Mandadi Somireddi killed, 400 people taken away [n-pa-1946-12-08; l-telangana p. 37]
+18. About ten rebels killed in four clashes by the end of 1946, 156 cases against peasants [k-dhanagare-telangana p. 120]
+19. Ramullamma of Singaram, a widow of a trader caste, told Hajrah Begum in the hospital at Bezwada of the great firing at Suryapet: "They just shot our people like you shoot birds"; women fought with bare fists; "Let us collect these broken bangles so that when some one comes, it may be a witness of what happened on this day." [n-pa-1947-03-09 p. 4]
+
+Travancore
+20. Over 20,000 dead of hunger in Cherthala (Shertallai) taluk in 1942-43, report of the Servants of India Society [k-mano-vayalar]
+21. Farm workers treated as untouchables, lowly words for their own rice and cloth; who asked for wages lost work and hut; the coir workers of Alleppey helped them to organise [l-achuthanandan-pv p. 4-5]
+22. "American model": the Dewan would remain "the permanent, irremovable, sole Executive of the State" (P. C. Joshi) [n-pa-1946-11-10]; the slogan "into the Arabian sea with the American model" [l-vayalar]; offer of reserved seats for workers [l-achuthanandan-pv p. 2]
+23. Police camps beside the villages, workers went into camps of their own, trained by former soldiers, spears of areca palm [l-achuthanandan-pv p. 5; w-vayalar; l-desh-kolappan]
+24. General strike from 22 October 1946, called by the All Travancore Trade Union Congress, president T. V. Thomas [l-vayalar; k-sf-vayalar]; 130,000 workers on strike [n-pa-1946-11-10]
+25. Punnapra: 24 October (Deshabhimani, Onmanorama) or 23 October (Achuthanandan 1986): workers from three camps march on the police camp; officer Velayudhan Nadar killed; 28 dead, four of them policemen [k-mano-vayalar; l-desh-kolappan; l-achuthanandan-pv]
+26. Martial law 25 October [w-vayalar]; Mararikulam 25 October six shot dead [l-achuthanandan-pv]; the Dewan on 26 October: "on the side of peace and progress or on the side of anarchy" [n-bc-1946-10-28]
+27. Achuthanandan (in charge of the three camps) caught, tortured at Pala, thought dead; the thief Kolappan noticed his breathing; later chief minister, died at 101 [l-desh-kolappan; k-dh-kolappan]
+28. After Punnapra the party called for the camps to be given up; Vayalar did not hear of it [k-mano-vayalar]
+29. Vayalar, 27 October (28 October in People's Age): surrounded by soldiers in boats, machine guns, midday meal [l-vayalar; l-achuthanandan-pv]
+30. The reporter of the Cochin paper Deepam: 74 soldiers, 1,700 bullets; people with spears and stones; women with sickles, shot too; nobody removes the dead [n-pa-1946-11-17]
+31. Report of the news agency, "Violent Armed Mob", three soldiers hurt [n-bc-1946-10-30]
+32. Numbers: less than 200 (state's press note of 2 December 1946, in E. M. S.'s article [n-pa-1946-12-22]); 103 at Vayalar (D. Sugathan), thousands (A. Sreedhara Menon) [k-mano-vayalar]; 470 at Vayalar and 130 elsewhere [w-vayalar]
+33. State Congress leaders blamed the communists; 24 unions with 50,000 members banned [n-pa-1946-12-22; n-pa-1946-11-17]
+34. P. S. Sreedharan Pillai (BJP): not part of the freedom struggle; but the workers were crushed by falling wages and hunger [k-mano-vayalar]; 1,800 names in the memorial book, quarrel of the two communist parties [k-sf-vayalar]
+
+Bengal
+35. 41 per cent of the peasants were sharecroppers with about half of the land; crop taken to the landlord's barn, half as rent, then interest, then about eleven illegal dues (P. C. Joshi) [n-pa-1947-01-12 p. 5]; no contract, eviction at will [l-rasul-tebhaga p. 2]
+36. Loans of rice at 50 per cent or more for a few months [l-rasul-tebhaga p. 5]
+37. The Land Revenue Commission recommended two-thirds in 1940 [l-rasul-tebhaga p. 3]
+38. September 1946: the Bengal Provincial Kisan Council decides to begin with the harvest of November [l-rasul-tebhaga p. 6]; doubts because of the riots [p. 5]
+39. Hasnabad: about a dozen villages sheltered about 3,000 Hindus from Noakhali [l-rasul-tebhaga p. 4]; 2,500 Hindu and Muslim volunteers guard the road [n-pa-1946-12-01]
+40. Three demands: rice to one's own yard, two-thirds, no interest [k-pain-dinajpur p. 98]; began in the north-west of Dinajpur, eleven districts within weeks; "from the children of four to old people of 70" (Somnath Hore, December 1946) [k-caravan-hore]; 13 districts [l-rasul-tebhaga], 19 [k-banglapedia-tebhaga]
+41. The women of Muhammadpur: "the broomstick and the cooking knife can instill enough courage in us" [n-pa-1947-01-12 p. 3]
+42. 4 January 1947, Chirirbandar: Samiruddin, farm labourer, and Shibram, a young Santhal with bow and arrow [l-rasul-tebhaga p. 9-10; k-pain-dinajpur]; the weekly of 12 January names Samir Das and Sibram and one policeman hurt [n-pa-1947-01-12 p. 3]
+43. Bill in the Gazette of 22 January 1947; Suhrawardy to Jyoti Basu: he had not known that the jotedars were so powerful [l-rasul-tebhaga p. 7-8]; 96 amendments of Congress and League members [n-pa-1947-03-09 p. 6]
+44. Khapur (Khanpur), 20 February 1947: three (or four) lorries of armed police, leaders to be arrested, trench and tree trunk; 15 dead on the spot, 20 on 23 February, 22 in the end; police say they were attacked with arrows, spears and stones; 121 rounds [n-bc-1947-02-21; n-bc-1947-02-24; l-rasul-tebhaga p. 10-13; k-nbu-tebhaga]; Jashoda Rani Sarkar shot in the chest [k-khapur; k-khapur-mp]; Chiarsai Shaikh [l-rasul-tebhaga]
+45. "Tebhaga chai", said a dying man in the hospital [l-rasul-tebhaga p. 14]
+46. Suhrawardy on 28 February: "lawlessness and defiance of authority"; Rupnarain Roy, back from Khapur, not allowed to speak; the League's daily Azad against bullets for "innocent kisans" [n-pa-1947-03-09 p. 6]
+47. Totals of the Kisan Sabha: 73 killed, 72 of them by the police, 3,119 arrested [l-rasul-tebhaga p. 13]; about 40 per cent of the sharecroppers got two-thirds of their own accord from the landowners [k-banglapedia-tebhaga]
+48. Ordinance 1949, Act 1950: two-thirds in West Bengal, protection against eviction conditional [l-rasul-tebhaga p. 15; w-tebhaga]
+49. A grandson of Kaushalya Kamarni works as a day labourer [k-khapur-mp]
+50. Telangana goes on as an armed struggle until October 1951; 4,000 dead, party figure [w-telangana; l-basu]
+
+News: People's Age 17 November 1946 (Suryapet; Vayalar), The Bombay Chronicle 30 October 1946, 21 and 24 February 1947, People's Age 12 January and 9 March 1947
