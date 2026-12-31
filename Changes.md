@@ -7,6 +7,7 @@
 - **The Dravidian movement is told in full**, with the Justice Party, Periyar’s Dravidar Kazhagam, the DMK and the AIADMK, from 1912 to the end of 2026: about 3,600 words of English in all 13 chapters, and in Kannada. Corrected on the way: the 184 seats of 1971 were won by Karunanidhi’s party alone, not together with its allies.
 - **The Akali Dal is told in full**, from the keepers of the shrines in 1920 to the last days of 2026: about 2,800 words of English in all 13 chapters, and in Kannada.
 - **The Shiv Sena is told in full**, from the lists of names of 1960 to the two parties of 2026: about 2,700 words of English in chapters 4 to 13, and in Kannada.
+- **The National Conference of Kashmir is told in full**, from the sale of 1846 and the shots of 1931 to the end of 2026: about 2,700 words of English in all 13 chapters, and in Kannada.
 
 ## 0.30: The tab Parties (31 December 2026)
 
