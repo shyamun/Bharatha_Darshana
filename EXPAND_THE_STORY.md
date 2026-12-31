@@ -35,9 +35,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 ### People
 
-**Being worked on:** The life of *Sheikh Abdullah*, on the branch `claude/expand-people`, since 31 December 2026 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, on 31 December 2026.
+**Finished last:** The life of *J. Jayalalithaa*, the life of *N. T. Rama Rao*, the life of *Sheikh Abdullah*, on 31 December 2026.
 
 **Next:**
 
@@ -47,7 +47,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The life of *Nitish Kumar*.
 5. The life of *Mamata Banerjee*.
 
-**How far:** 48 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 8 of 64.
+**How far:** 49 of 160. Prime ministers: 15 of 15. Those who shaped the country beside them: 25 of 25. Chief ministers: 9 of 64.
 
 ### Parties and groups
 
