@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *The first war over Kashmir* (Chapter 2), on the branch `claude/events-in-full`, since 1 January 2027 (writing the Kannada).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), on 1 January 2027.
 
 **Next:**
 
 1. The event *Travancore declares itself a country* (Chapter 1, Kerala).
-2. The event *The first war over Kashmir* (Chapter 2).
-3. The event *The last fast and three shots* (Chapter 2).
-4. The event *The ban on the RSS* (Chapter 2).
-5. The event *The party that declared war on Nehru* (Chapter 2).
+2. The event *The last fast and three shots* (Chapter 2).
+3. The event *The ban on the RSS* (Chapter 2).
+4. The event *The party that declared war on Nehru* (Chapter 2).
+5. The event *The socialists walk out* (Chapter 2).
 
 **How far:** 20 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 2 of 23, and 21 told that will be made longer. Chapter 3: 0 of 24, and 24 told that will be made longer.
 

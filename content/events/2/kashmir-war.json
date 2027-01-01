@@ -2,6 +2,7 @@
  "id": "kashmir-war",
  "full": "2027-01-01",
  "again": "2027-01-01",
+ "long": "The war divided Kashmir, and the quarrel between India and Pakistan over it has never ended.",
  "chapter": 2,
  "n": 3,
  "when": "October 1947 – July 1949",
@@ -41,7 +42,6 @@
  "title": "The first war over Kashmir",
  "oneLine": "A maharaja hopes to join neither India nor Pakistan. Raiders come over the hills, soldiers fly in, and the line where they stopped still divides his land.",
  "care": "This page speaks of massacres and of the abduction of women.",
- "long": "The war divided Kashmir, and the quarrel between India and Pakistan over it has never ended.",
  "story": [
   {
    "h": "The maharaja who could not decide",
@@ -68,7 +68,14 @@
    "d": "August to October 1947",
    "p": [
     {
-     "t": "In Poonch, in the west, tens of thousands of Muslims had been soldiers in the world war and had come home without work. The maharaja put new taxes on them and ordered them to hand in their weapons. At the beginning of October they rose against him. They wanted to join Pakistan and set up a government of their own. At the same time petrol, salt and sugar no longer came through from Pakistan, and the trains to Jammu stopped.",
+     "t": "In Poonch, in the west, tens of thousands of Muslims had been soldiers in the world wars. Many had kept their weapons and come home without work. The maharaja had taken the district under his own rule and put new taxes on it. From February 1947 a young man, Abdul Qayyum Khan, called on people not to pay. In July they were ordered to hand in their arms. At the end of August soldiers of the state shot at a crowd in Bagh. How many died there was disputed at once: hundreds, said the Muslim Conference, about thirty, said the British chief of the maharaja’s army.",
+     "s": [
+      "w-poonch47",
+      "w-war47"
+     ]
+    },
+    {
+     "t": "The lawyer Sardar Ibrahim escaped to Pakistan with some dozens of men and looked for help. On 3 October his party announced a government of its own, Azad Kashmir, free Kashmir. A few days later nearly all of Poonch was in revolt, and the soldiers of the maharaja held only the town. Villages were burnt, and Hindus and Sikhs fled from them. At the same time petrol, salt and sugar no longer came through from Pakistan, and the trains to Jammu stopped.",
      "s": [
       "w-poonch47",
       "w-war47"
@@ -81,10 +88,12 @@
    "d": "22 to 25 October 1947",
    "p": [
     {
-     "t": "On 22 October thousands of armed tribesmen from the north-west of Pakistan drove across the border. Pakistan’s prime minister Liaquat Ali Khan had approved plans for this in September. Muslim soldiers of the maharaja went over to them. Brigadier Rajinder Singh, the chief of his army, gathered about 150 men, blew up the bridge at Uri and held the road for two days. Then he and nearly all his men were dead. On the 24th the raiders took the power station, and Srinagar went dark. They would celebrate the feast of Id in its mosque, they said.",
+     "t": "On 22 October about 4,000 armed tribesmen from the north-west of Pakistan drove across the border at Muzaffarabad. Soon there were 12,000. An officer of Pakistan’s army led them, and its prime minister Liaquat Ali Khan had approved plans for this in September. Muslim soldiers of the maharaja went over to them. The head of the district, Duni Chand Mehta, was shot on his post. Brigadier Rajinder Singh, the chief of the maharaja’s army, gathered about 150 men, blew up the bridge at Uri and held the road for two days. Then he and nearly all his men were dead. On the 24th the raiders took the power station, and Srinagar went dark. They would celebrate the feast of Id in its mosque, they said.",
      "s": [
       "w-war47",
-      "p-menon"
+      "p-menon",
+      "w-poonch47",
+      "p-misri-1947"
      ]
     },
     {
@@ -92,6 +101,25 @@
      "s": [
       "p-menon",
       "k-abdullah"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The city defends itself",
+   "d": "26 October to November 1947",
+   "p": [
+    {
+     "t": "When the maharaja had gone, his officials and his police were gone too. For some days Srinagar had no government but Abdullah’s party, the National Conference. Its volunteers kept order, and it called on Hindus, Muslims and Sikhs to stand together. Krishna Misri, a Hindu schoolgirl of fourteen, joined the volunteers with her sisters and her brother. In a park of the city women learnt to shoot with rifles and sten guns, in case the raiders came in.",
+     "s": [
+      "p-misri-1947",
+      "k-abdullah"
+     ]
+    },
+    {
+     "t": "The face of the women’s corps was Zoon Gujjari, a milkwoman. Soldiers of the maharaja had killed her little son. Teachers, painters and poets made plays and posters against the raiders. Misri’s brother Pushkar fell in the fighting. Later Nehru came and walked past the line of women with their rifles. For her it was the great hour of that year, Misri wrote when she was old. In December Abdullah’s wife asked the women of India for blankets and warm clothes for the refugees.",
+     "s": [
+      "p-misri-1947"
      ]
     }
    ]
@@ -161,14 +189,30 @@
    "d": "October and November 1947",
    "p": [
     {
-     "t": "Farther south it was the killing of {#1-partition-independence|Partition} over again. In Jammu soldiers of the maharaja and armed bands, among them men of the RSS and Sikhs, attacked Muslims. In the first days of November thousands were put on lorries that were to take them to Pakistan. Outside the city they were pulled out and killed, and women were carried off. The lowest count of the dead is 20,000, the highest 100,000. Gandhi said at Christmas that the maharaja was responsible.",
+     "t": "Farther south it was the killing of {#1-partition-independence|Partition} over again. In Jammu soldiers of the maharaja and armed bands, among them men of the RSS and Sikhs, attacked Muslims, and villages burned. Muslims in the city were besieged in their quarters for days. Then the governor invited them to come to the police ground: lorries would take them to Pakistan. On 5 November some 40 to 60 lorries left. They did not go to the border. Armed bands waited on the way, pulled the people out and killed them, and women were carried off. The next day a second column met the same end. The lowest count of the dead in the province is 20,000, the highest 100,000.",
      "s": [
+      "w-jammu47",
+      "k-kl-circa47"
+     ]
+    },
+    {
+     "t": "Some tried to stop it. Ved Bhasin, a Hindu student, wrote calls for peace until the governor threatened to arrest him. In one quarter a Hindu, Bakhshi Hardat, put armed men into the lanes, and nobody touched the Muslims who lived there. A boy of six whose parents had been killed was hidden in a Hindu house. Gandhi said at Christmas that the maharaja was responsible.",
+     "s": [
+      "k-kl-circa47",
       "w-jammu47"
      ]
     },
     {
-     "t": "On the other side, Hindus and Sikhs had fled to the town of Mirpur. It fell on 25 November. Thousands were killed there, and women were sold. In Rajouri it was the same. In the districts that Pakistan’s side held, some 114,000 people had not been Muslims before the war. In 1951 there were 790.",
+     "t": "On the other side, Hindus and Sikhs had fled to the town of Mirpur. There had been warnings. Two Muslim neighbours told their Hindu friends to leave for Jammu in good time, a survivor remembered, but hardly anybody listened. On 25 November the town fell, and up to 20,000 people set out on foot. In the night they were shot at, and in the morning they gave themselves up. Thousands were killed on the road, and women were sold. The rest were locked up in a Sikh temple at Alibeg. Every night men were taken out of it and killed, and hunger and disease did the rest.",
      "s": [
+      "p-gupta-mirpur",
+      "w-jammu47"
+     ]
+    },
+    {
+     "t": "In January 1948 the Red Cross found the camp, and the killing stopped. On 16 March about 1,600 people walked out of it alive. In Rajouri it had been the same as in Mirpur. In the districts that Pakistan’s side held, some 114,000 people had not been Muslims before the war. In 1951 there were 790. ",
+     "s": [
+      "p-gupta-mirpur",
       "w-jammu47",
       "r-madhok-kashmir"
      ]
@@ -198,28 +242,65 @@
    "d": "1 January to April 1948",
    "p": [
     {
-     "t": "On 1 January 1948 India took its case to the United Nations. It complained that Pakistan was helping the invaders. But the Security Council wanted to hear both, and it spoke of the whole quarrel. In April it asked Pakistan to get the tribesmen and its own people out, and India then to cut down its troops. After that the people should vote, under a man named by the United Nations. Neither government was content.",
+     "t": "On 1 January 1948 India took its case to the United Nations. It complained that Pakistan was helping the invaders. But the Security Council wanted to hear both, and it spoke of the whole quarrel. In April it asked Pakistan to get the tribesmen and its own people out, and India then to cut down its troops. After that the people should vote, under a man named by the United Nations. Nine members voted for it, the Soviet Union and Ukraine kept out. Neither India nor Pakistan was content.",
      "s": [
       "w-unsc47",
       "w-war47"
+     ]
+    },
+    {
+     "t": "In July a commission of five nations came to Karachi. There Pakistan’s foreign minister told it something new: since May three brigades of his country’s own army had been fighting in Kashmir. It was a “bombshell”, wrote Josef Korbel, the Czech in the commission. On 13 August it proposed three steps: the guns fall silent, Pakistan’s men go and after them most of India’s, and then the two talk about a vote. India agreed. Pakistan had so many questions that the commission took them for a no.",
+     "s": [
+      "w-unsc47"
      ]
     }
    ]
   },
   {
-   "h": "A year in the mountains",
-   "d": "1948",
+   "h": "The town that lived from the air",
+   "d": "November 1947 to November 1948",
    "p": [
     {
-     "t": "The war went on all year. In the far north the Gilgit Scouts had already locked up the maharaja’s governor and raised the flag of Pakistan. In May 1948 Pakistan’s own army openly joined in. The town of Poonch was surrounded for about a year and lived from what planes brought. Brigadier Mohammad Usman was a Muslim, and when the army was divided he had chosen India. He slept on the floor until he had taken back the village of Jhangar. In July a shell killed him there. Nehru and his ministers came to the funeral.",
+     "t": "In the town of Poonch the soldiers of the maharaja were about to give up. On the night of 21 November 1947 Lieutenant Colonel Pritam Singh marched in with some 400 paratroopers, all who had got through from Uri. The garrison would fight to the last man, he told them. About 40,000 refugees from the villages and from Mirpur filled the streets, and there was food for ten days. So he had them build. Old and young levelled a field under fire, and in the first half of December it was long enough for a plane.",
      "s": [
-      "p-menon",
-      "w-war47",
-      "w-usman"
+      "k-idr-poonch",
+      "w-war47"
      ]
     },
     {
-     "t": "The road to Ladakh crosses the pass of Zoji La, more than 11,000 feet high, and the other side held it. Two attacks on foot had failed. So General K. S. Thimayya had tanks brought up, with their turrets taken off and only by night. On 1 November 1948 they rolled through the snow into the pass, and nobody there had expected tanks. Three weeks later the road to Leh was open again.",
+     "t": "Mehar Singh of the air force was the first to land there. After that the big Dakotas came every day, with rice, salt and guns, and took the sick and the refugees away. In March 1948 shells from Pakistan’s heavy guns hit the field. Pritam Singh was badly wounded, and headquarters wanted to give the town up. He refused. People in Poonch called him Sher Bacha, the lion’s cub. Only in November 1948, after a year, did soldiers reach the town by land.",
+     "s": [
+      "k-idr-poonch"
+     ]
+    },
+    {
+     "t": "In the hills farther south fought Brigadier Mohammad Usman. He was a Muslim, and when the army was divided he had chosen India. On Christmas Eve 1947 his side had lost the village of Jhangar. He slept on the floor until he had taken it back in March. In July a shell killed him there. Nehru and his ministers came to the funeral.",
+     "s": [
+      "w-war47",
+      "w-usman"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Gilgit, Skardu and Leh",
+   "d": "November 1947 to August 1948",
+   "p": [
+    {
+     "t": "In the far north the maharaja’s rule had ended without tribesmen. On 1 November 1947 the Gilgit Scouts locked up his governor. Their commander was a young British major, William Brown, and the next day he had the flag of Pakistan raised. For two weeks local chiefs tried a government of their own, then an official came from Pakistan. In February 1948 the Scouts stood before the fort of Skardu. Colonel Sher Jung Thapa held it with 285 men for six months. Three columns set out to relieve him and none got through. On 14 August the last bullets were gone and he surrendered. Nearly all his men were killed, it is reported.",
+     "s": [
+      "w-gilgit47",
+      "w-skardu"
+     ]
+    },
+    {
+     "t": "Leh, the capital of Ladakh, had 33 soldiers and no road. In the winter Major Prithi Chand walked there through the snow with forty volunteers in nine days. An engineer from Ladakh, Sonam Norbu, got the people to clear a strip beside the Indus, and it was ready on 6 April. On 24 May Mehar Singh flew a Dakota over mountains nearly twice as high as it was built for and set it down on the sand, with General K. S. Thimayya on board. A week later six planes brought soldiers. Leh stayed with India.",
+     "s": [
+      "k-bs-leh25"
+     ]
+    },
+    {
+     "t": "The road to Ladakh crosses the pass of Zoji La, more than 11,000 feet high, and the other side held it. Two attacks on foot had failed. So Thimayya had tanks brought up, with their turrets taken off and only by night. On 1 November 1948 they rolled through the snow into the pass, and nobody there had expected tanks. Three weeks later the road to Leh was open again.",
      "s": [
       "k-print-zojila"
      ]
@@ -231,7 +312,7 @@
    "d": "1949",
    "p": [
     {
-     "t": "On 1 January 1949, one minute before midnight, the guns stopped. In July officers of both armies drew the line on the map. India had lost about 1,100 soldiers, and some 6,000 had died on the other side. About two thirds of the state lay on India’s side, with the valley, Jammu and Ladakh. Pakistan kept the west and the far north.",
+     "t": "On 1 January 1949, one minute before midnight, the guns stopped. In July officers of both armies drew the line on the map. India’s army had lost about 1,100 soldiers, the army of the maharaja nearly 2,000, and some 6,000 had died on the other side. About two thirds of the state lay on India’s side, with the valley, Jammu and Ladakh. Pakistan kept the west and the far north.",
      "s": [
       "w-war47",
       "w-karachi"
@@ -249,7 +330,7 @@
  ],
  "news": [
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-bc-1947-10-28"
    ],
@@ -262,7 +343,7 @@
    "front": 1
   },
   {
-   "at": 11,
+   "at": 13,
    "s": [
     "n-bc-1949-01-03"
    ],
