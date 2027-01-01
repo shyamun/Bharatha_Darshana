@@ -1,5 +1,6 @@
 {
  "id": "three-annas",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 11,
  "when": "Summer of 1963",
@@ -55,11 +56,21 @@
    "d": "Early 1963",
    "p": [
     {
-     "t": "After {#3-china-war|the defeat in the mountains} India had to pay for a bigger army. The finance minister, {morarji-desai|Morarji Desai}, raised the taxes. Even people with very small wages had to put money into a state deposit. Gold was bought abroad, and India needed its foreign money for other things. So new ornaments could now have only 14 carats. Goldsmiths by the lakh lost their living, and prices went up.",
+     "t": "After {#3-china-war|the defeat in the mountains} India had to pay for a bigger army. The finance minister, {morarji-desai|Morarji Desai}, raised the taxes. Even people with very small wages had to put money into a state deposit. And on 9 January he spoke on the radio about gold. It was smuggled into the country for 50 to 60 crore rupees a year, and India needed that foreign money for other things. From now on new ornaments could have only 14 carats, not 22.",
      "s": [
+      "k-ht-gold16",
       "w-goldcontrol",
+      "p-ls-1963-03-06",
       "p-ls-1963-08-19",
       "p-ls-1963-08-20"
+     ]
+    },
+    {
+     "t": "Gold of 14 carats is hard. A village goldsmith had neither the tools nor the acids for it, and hardly anyone wanted to wear it. One member told the Lok Sabha that five lakh men had lost their work, and with their families 25 lakh people their bread. In April others asked the government how many goldsmiths had killed themselves. It had no number. It promised loans and school money for the children. Goldsmiths marched in many towns, and prices went up.",
+     "s": [
+      "k-ht-gold16",
+      "p-ls-1963-03-06",
+      "p-ls-1963-04-11"
      ]
     }
    ]
@@ -69,12 +80,18 @@
    "d": "May 1963",
    "p": [
     {
-     "t": "Some seats in the Lok Sabha had fallen vacant, and three sharp critics of {jawaharlal-nehru|Nehru} stood for them. {j-b-kripalani|J. B. Kripalani}, once president of the Congress, beat one of his ministers in Amroha. {ram-manohar-lohia|Ram Manohar Lohia} won in Farrukhabad, and {minoo-masani|Minoo Masani} of the Swatantra Party in Rajkot. The other opposition parties had helped them. A fourth critic lost: {deendayal-upadhyaya|Deendayal Upadhyaya} of the Jana Sangh, in Jaunpur. People there wanted him to ask for votes as a Brahmin. Then he would rather not stand at all, he answered.",
+     "t": "Some seats in the Lok Sabha had fallen vacant, and three sharp critics of {jawaharlal-nehru|Nehru} stood for them. {j-b-kripalani|J. B. Kripalani}, once president of the Congress, beat one of his ministers in Amroha. {ram-manohar-lohia|Ram Manohar Lohia} won in Farrukhabad, and {minoo-masani|Minoo Masani} of the Swatantra Party in Rajkot. The other opposition parties had helped them. Usually these parties stood against one another and took votes from each other. This time each stepped aside for the others.",
      "s": [
       "n-tm-1963-06-07",
       "r-swat-nl35",
-      "r-ddu-sarma",
       "w-kripalani"
+     ]
+    },
+    {
+     "t": "A fourth critic lost: {deendayal-upadhyaya|Deendayal Upadhyaya} of the Jana Sangh, in Jaunpur. People there wanted him to ask for votes as a Brahmin. Then he would rather not stand at all, he answered. He had talked about China, the taxes and the language, he wrote afterwards in his paper. The Congress had talked about its own man, a son of the soil of Jaunpur, and had called him a stranger.",
+     "s": [
+      "r-ddu-sarma",
+      "r-ddu-jaunpur"
      ]
     }
    ]
@@ -84,11 +101,25 @@
    "d": "13 to 20 August 1963",
    "p": [
     {
-     "t": "The Lok Sabha had never debated a motion of no confidence. The communist {renu-chakravartty|Renu Chakravartty} asked for one, but only 36 members stood up for it, and 50 were needed. Then Kripalani asked, and 72 stood up. The debate began on 19 August. This government has failed at home and abroad, said Kripalani. His friends did not all want the same thing, and Ravindra Varma of the Congress laughed at them for it. Some wanted Nehru to go because he had nationalised, he said, and others because he had not nationalised enough.",
+     "t": "The Lok Sabha had never debated a motion of no confidence. The communist {renu-chakravartty|Renu Chakravartty} asked for one, but only 36 members stood up for it, and 50 were needed. Then Kripalani asked, and 72 stood up. Outside, two thousand people marched past Parliament and shouted: “Leave the throne, Jawaharlal.” Nobody believed that the government would fall. The Congress had more than two thirds of the seats.",
      "s": [
       "k-prs-noconf",
       "p-ls-1963-08-13",
+      "n-tm-1963-08-23",
+      "n-tm-1963-06-07"
+     ]
+    },
+    {
+     "t": "The debate began on 19 August and took 21 hours. Forty members spoke. This government has failed at home and abroad, said Kripalani. He and Nehru had been friends since the days of Gandhi. Villagers had told him that they had lived better under the British, and he had been ashamed to hear it. His new friends did not all want the same thing, and Ravindra Varma of the Congress laughed at them for it. Some wanted Nehru to go because he had nationalised, he said, and others because he had not nationalised enough.",
+     "s": [
+      "k-prs-noconf",
       "p-ls-1963-08-19",
+      "n-tm-1963-08-30"
+     ]
+    },
+    {
+     "t": "Food was the sorest point. The communists jeered at the food minister, S. K. Patil, for his many journeys to America, where the wheat came from. “Moscow is a delightful city. I wish I could go there all the time”, he called back. {indira-gandhi|Indira Gandhi} told a reporter that all this anger was a sign of progress. “When your children reach their teens, they suddenly feel their parents are all wrong.”",
+     "s": [
       "n-tm-1963-08-30"
      ]
     }
@@ -96,14 +127,40 @@
   },
   {
    "h": "Three annas a day",
-   "d": "21 and 22 August 1963",
+   "d": "21 August 1963",
    "p": [
     {
-     "t": "On the third day Lohia made his first speech in the House, in Hindi. An anna was the sixteenth part of a rupee. 27 crore Indians lived on three annas a day, he said, and the Prime Minister’s dog cost three rupees. It is at least five times as much, answered Nehru, for Lohia had mixed up a family with one person. Nehru won by 346 votes to 61, and the communists did not vote. But the annas stayed. In September the House spoke about them once more, and every side brought another number.",
+     "t": "On the third day Lohia made his first speech in the House, in Hindi. He was 53, he had been in prison under the British and under Nehru. An anna was the sixteenth part of a rupee. 27 crore Indians lived on three annas a day, he said, and the Prime Minister’s dog cost three rupees.",
      "s": [
       "p-ls-1963-08-21",
-      "p-ls-1963-08-22",
       "n-tm-1963-08-30",
+      "w-lohia"
+     ]
+    },
+    {
+     "t": "He had not pulled the number out of the air. He had taken it from the government’s own papers: what the fields bring in, and how many people live from them. Then he had asked what is left for the others when one in ten takes half of it. Landless labourers, farmers with an acre or two, craftsmen, the poor of the towns: he added them up and came to 27 crore. That was six Indians in ten.",
+     "s": [
+      "p-ls-1963-08-21",
+      "p-ls-1963-09-06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nehru answers",
+   "d": "22 August 1963",
+   "p": [
+    {
+     "t": "“I confess that I cannot make out how he arrived at this remarkable figure”, said the Prime Minister. Lohia had mixed up a family with one person. It is at least five times as much. He had not worked it out, he added. He found the debate at times as low as in a market place, and still he was glad of it: a government should be tested like this every now and then. Income had grown by sixteen per cent for each person, and that was “not enough”. At least two members of his own party fell asleep while he spoke. He won by 346 votes to 61, and the communists did not vote.",
+     "s": [
+      "p-nehru-1963",
+      "p-ls-1963-08-22",
+      "n-tm-1963-08-30"
+     ]
+    },
+    {
+     "t": "But the annas stayed. On 6 September the House spoke about them once more, now with tables and surveys. The planning minister had counted seven and a half annas, and a survey of the Congress a little over seven. Lohia went through his sum again, step by step. Cattle bring in something too, a minister said. Those he spoke of could not keep any, he answered. “The dispute is not between three annas and seven annas”, said {n-g-ranga|N. G. Ranga}.",
+     "s": [
       "p-ls-1963-09-06"
      ]
     }
@@ -111,15 +168,47 @@
   },
   {
    "h": "The Kamaraj Plan",
+   "d": "24 August 1963",
+   "p": [
+    {
+     "t": "{k-kamaraj|K. Kamaraj}, the chief minister of Madras, had a cure for his tired party. Its leaders should give up their offices and go back to party work. “Why don’t you take up this job yourself?”, Nehru is said to have asked him. He did, and offered his own office first. Then all the others had to offer theirs, and Nehru could choose. On 24 August, two days after the vote, he read out the names. Six ministers went, among them Morarji Desai, S. K. Patil, Jagjivan Ram and {lal-bahadur-shastri|Lal Bahadur Shastri}, and six chief ministers.",
+     "s": [
+      "k-nayar-between",
+      "w-kamaraj",
+      "k-mankekar-lbs",
+      "k-kt-kamaraj"
+     ]
+    },
+    {
+     "t": "Was it a sacrifice or a purge? Morarji Desai never doubted it. Nehru, he said later, had cleared every possible successor out of his daughter’s way. Shastri’s biographer tells it another way: Nehru wanted to keep Shastri and let him go only because he insisted. In Kashmir the strong man Bakshi Ghulam Mohammad lost his office by the same plan, and a few months later the valley was in uproar. Desai and Jagjivan Ram asked the party for the work they had been sent to do. They never got any.",
+     "s": [
+      "k-nayar-between",
+      "k-kt-kamaraj",
+      "k-mankekar-lbs",
+      "n-tm-1963-11-15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A question that stayed",
    "d": "Afterwards",
    "p": [
     {
-     "t": "{k-kamaraj|K. Kamaraj}, the chief minister of Madras, had a cure for his tired party. Its leaders should give up their offices and go back to party work. All of them offered it, and Nehru could choose. On 24 August he named twelve, among them Morarji Desai and {lal-bahadur-shastri|Lal Bahadur Shastri}. In October Kamaraj became president of the Congress. In January 1964 Nehru fell ill, and he called Shastri back. By then the whole country was asking {#3-nehru-dies|who would come after him}.",
+     "t": "In October Kamaraj became president of the Congress. In January 1964 Nehru fell ill, and he called Shastri back. By then the whole country was asking {#3-nehru-dies|who would come after him}. Lohia went on. His next aim was to put one candidate against the Congress in every seat, and {#4-election-1967|in 1967} the Congress lost state after state. He died that autumn.",
      "s": [
       "w-kamaraj",
       "k-mankekar-lbs",
-      "k-kt-kamaraj",
-      "n-tm-1963-11-15"
+      "w-lohia",
+      "k-caravan-lohia"
+     ]
+    },
+    {
+     "t": "Goldsmiths were soon allowed to work old ornaments in the old way, and in 1990 the law on gold was done away with. The annas went out of use, but the quarrel about them did not. In 1962 the planners had for the first time written down what a person needs to live, twenty rupees a month in the village. Lines of this kind have been drawn ever since, and each time people argue who is below it, and by how much.",
+     "s": [
+      "k-ht-gold16",
+      "w-goldcontrol",
+      "k-niti-poverty"
      ]
     }
    ]
@@ -164,7 +253,7 @@
    }
   },
   {
-   "at": 5,
+   "at": 6,
    "s": [
     "n-tm-1963-11-15"
    ],
