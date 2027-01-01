@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *A handful of rice* (Chapter 3, West Bengal), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts); the event *Twenty-eight months* (Chapter 3, Kerala), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
+**Being worked on:** The event *A handful of rice* (Chapter 3, West Bengal), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 36 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 37 more, on 1 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *“Our health is not good”* (Chapter 3, Madhya Pradesh).
 5. The event *A vow at the Golden Temple* (Chapter 3, Punjab).
 
-**How far:** 57 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 23 of 23. Chapter 3: 16 of 24, and 8 told that will be made longer.
+**How far:** 58 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 23 of 23. Chapter 3: 17 of 24, and 7 told that will be made longer.
 
 ### Pages of the chapters
 
