@@ -1,5 +1,6 @@
 {
  "id": "kashmir-war",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 3,
  "when": "October 1947 – July 1949",
@@ -39,14 +40,22 @@
  "title": "The first war over Kashmir",
  "oneLine": "A maharaja hopes to join neither India nor Pakistan. Raiders come over the hills, soldiers fly in, and the line where they stopped still divides his land.",
  "care": "This page speaks of massacres and of the abduction of women.",
+ "long": "The war divided Kashmir, and the quarrel between India and Pakistan over it has never ended.",
  "story": [
   {
    "h": "The maharaja who could not decide",
-   "d": "August to October 1947",
+   "d": "Summer 1947",
    "p": [
     {
-     "t": "Kashmir touched both India and Pakistan. Its ruler, {hari-singh|Hari Singh}, was a Hindu, and most of his people were Muslims. He wanted to belong to neither country. The most popular leader of the valley, {sheikh-abdullah|Sheikh Abdullah}, had sat in prison for {#1-quit-kashmir|telling him to go} and was free only since the end of September. In Poonch in the west Muslims rose against the maharaja.",
+     "t": "Jammu and Kashmir was the largest of the {#2-joining-the-princes|princely states}, and it touched both India and Pakistan. Most of its people were Muslims. Its ruler, {hari-singh|Hari Singh}, was a Hindu. In June 1947 {lord-mountbatten|Mountbatten}, the Viceroy, argued with him for four days. He should join one country or the other before 15 August. Even if he chose Pakistan, India would not mind, and {vallabhbhai-patel|Patel} had promised so. On the last morning the maharaja sent word that he was ill in bed.",
      "s": [
+      "p-menon"
+     ]
+    },
+    {
+     "t": "He would have liked to belong to neither. Whichever side he chose, a part of his people would be against it. The most popular leader of the valley, {sheikh-abdullah|Sheikh Abdullah}, sat in prison, because he had {#1-quit-kashmir|told the maharaja to go}. He was freed at the end of September. 15 August had passed by then, and nothing had been signed.",
+     "s": [
+      "p-menon",
       "w-war47",
       "w-abdullah"
      ]
@@ -54,19 +63,31 @@
    ]
   },
   {
-   "h": "Five days",
-   "d": "22 to 27 October 1947",
+   "h": "Poonch rises",
+   "d": "August to October 1947",
    "p": [
     {
-     "t": "On 22 October thousands of armed tribesmen crossed into Kashmir from Pakistan. At Baramulla, on the road to the capital, they stopped to rob and kill, and Hindus, Sikhs, Muslims and Christians all suffered. That stop gave Srinagar time. The maharaja left the city at night and drove to Jammu. There {v-p-menon|V. P. Menon} woke him on 26 October, and he signed for India. {lord-mountbatten|Mountbatten} accepted and added that the people should decide once the raiders were gone.",
+     "t": "In Poonch, in the west, tens of thousands of Muslims had been soldiers in the world war and had come home without work. The maharaja put new taxes on them and ordered them to hand in their weapons. At the beginning of October they rose against him. They wanted to join Pakistan and set up a government of their own. At the same time petrol, salt and sugar no longer came through from Pakistan, and the trains to Jammu stopped.",
+     "s": [
+      "w-poonch47",
+      "w-war47"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The raiders come",
+   "d": "22 to 25 October 1947",
+   "p": [
+    {
+     "t": "On 22 October thousands of armed tribesmen from the north-west of Pakistan drove across the border. Pakistan’s prime minister Liaquat Ali Khan had approved plans for this in September. Muslim soldiers of the maharaja went over to them. Brigadier Rajinder Singh, the chief of his army, gathered about 150 men, blew up the bridge at Uri and held the road for two days. Then he and nearly all his men were dead. On the 24th the raiders took the power station, and Srinagar went dark. They would celebrate the feast of Id in its mosque, they said.",
      "s": [
       "w-war47",
-      "k-abdullah",
       "p-menon"
      ]
     },
     {
-     "t": "Early next morning more than a hundred aircraft, most of them from civil airlines, began to carry soldiers to Srinagar. The first landed at nine, with the raiders only a short drive away. Volunteers of Abdullah’s party kept order in the streets. The city was held.",
+     "t": "The next day {v-p-menon|V. P. Menon}, Patel’s right hand, flew in from Delhi. Over the airfield lay “the stillness as of a graveyard”. No policeman was to be seen, only volunteers of Abdullah’s party with sticks at the street corners. The maharaja was “completely unnerved”. Menon told him to get his family out. That night he drove away over the mountains to Jammu, and with him went all the cars. Menon himself got to the airfield at dawn in an old jeep.",
      "s": [
       "p-menon",
       "k-abdullah"
@@ -75,11 +96,77 @@
    ]
   },
   {
-   "h": "Jammu and Mirpur",
-   "d": "Autumn 1947",
+   "h": "The signature",
+   "d": "26 October 1947",
    "p": [
     {
-     "t": "Farther south it was the killing of Partition over again. In Jammu armed bands and state troops killed tens of thousands of Muslims. When Mirpur and Rajouri fell to the other side, Hindus and Sikhs were killed there in great numbers.",
+     "t": "In Delhi the ministers wanted to send soldiers at once. Mountbatten objected. Kashmir was still an independent country, he said, and first the maharaja had to join India. And because most of the people were Muslims, they should vote on it once the raiders were gone. {jawaharlal-nehru|Nehru} and the others agreed. Without soldiers there would be a massacre in Srinagar, Nehru said, and then one in all of India. {mahatma-gandhi|Gandhi} too agreed that they should go.",
+     "s": [
+      "p-menon",
+      "k-abdullah"
+     ]
+    },
+    {
+     "t": "Menon flew to Jammu. In the palace valuable things lay scattered about, and the maharaja was asleep after the long night. Menon woke him. He signed, and asked Sheikh Abdullah to help govern. As Menon was leaving, Hari Singh told him what he had ordered his aide before he lay down. If Menon came back, he should be left to sleep, for then help was coming. If not, the aide should shoot him in his sleep. So Menon tells it. The Indian government says that this was on 26 October. Some historians believe that it was a day later.",
+     "s": [
+      "p-menon",
+      "w-accession"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hundred planes",
+   "d": "27 October 1947",
+   "p": [
+    {
+     "t": "On 27 October the first three planes took off from Delhi at about half past six in the morning. They carried soldiers of a Sikh battalion under Colonel Dewan Ranjit Rai. Nobody knew whether the airfield was still free. If in doubt, they were to circle and turn back. At about twenty to ten the first one came down on the unpaved strip. In the next days more than a hundred planes flew, most of them belonging to airlines. Abdullah’s people found lorries and buses for the soldiers.",
+     "s": [
+      "k-br-airlift",
+      "p-menon"
+     ]
+    },
+    {
+     "t": "Rai drove straight on towards Baramulla, some 35 miles away, to stop the raiders in front of the valley. He met no wild crowd, but men with machine guns and mortars, and with officers who knew their trade. They were far too many for him. He was killed as he led his men back. But the city had won time.",
+     "s": [
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Baramulla",
+   "d": "26 October to 8 November 1947",
+   "p": [
+    {
+     "t": "The raiders had lost time too. In Baramulla they stopped to rob and kill, and it made no difference whether people were Hindus, Sikhs, Muslims or Christians. On the 27th they came into the convent and its hospital and shot six people. A young Spanish nun bled to death. “I offer myself for the people of Kashmir” were her last words. More than seventy people then sat in one room of the hospital for eleven days. Maqbool Sherwani, a young man of Abdullah’s party, was shot as well.",
+     "s": [
+      "k-whitehead-baramulla",
+      "w-war47",
+      "k-abdullah"
+     ]
+    },
+    {
+     "t": "On 3 November raiders nearly reached the airfield of Srinagar. A company under Major Somnath Sharma held them up at Badgam, and he died there. Four days later the Indians beat the main force at the edge of the city. On the 8th they were in Baramulla. Of 14,000 people a thousand were still there.",
+     "s": [
+      "w-war47",
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Jammu and Mirpur",
+   "d": "October and November 1947",
+   "p": [
+    {
+     "t": "Farther south it was the killing of {#1-partition-independence|Partition} over again. In Jammu soldiers of the maharaja and armed bands, among them men of the RSS and Sikhs, attacked Muslims. In the first days of November thousands were put on lorries that were to take them to Pakistan. Outside the city they were pulled out and killed, and women were carried off. The lowest count of the dead is 20,000, the highest 100,000. Gandhi said at Christmas that the maharaja was responsible.",
+     "s": [
+      "w-jammu47"
+     ]
+    },
+    {
+     "t": "On the other side, Hindus and Sikhs had fled to the town of Mirpur. It fell on 25 November. Thousands were killed there, and women were sold. In Rajouri it was the same. In the districts that Pakistan’s side held, some 114,000 people had not been Muslims before the war. In 1951 there were 790.",
      "s": [
       "w-jammu47",
       "r-madhok-kashmir"
@@ -88,15 +175,72 @@
    ]
   },
   {
-   "h": "A line, and a vote that never came",
-   "d": "1948 and 1949",
+   "h": "“I will call the whole thing off”",
+   "d": "27 October to December 1947",
    "p": [
     {
-     "t": "On 1 January 1948 India took its case to the United Nations. The Security Council asked Pakistan to pull its men out, India to cut its troops, and both to prepare a vote. The two countries never agreed on how to do it, and the vote was never held. The fighting went on all year. In 1948 Pakistan’s own army entered it. On 1 January 1949 the guns stopped, and in July officers drew a cease-fire line. About two thirds of the state lay on India’s side. It is divided to this day.",
+     "t": "When {muhammad-ali-jinnah|Jinnah} heard of the planes, he ordered his army into Kashmir. Its acting chief was a British general. If that happened, he was told, every British officer would have to leave Pakistan’s army. Jinnah took the order back. On 1 November Mountbatten sat with him in Lahore. Both sides should withdraw at once, said Jinnah. How could he make the tribesmen go, Mountbatten asked. “If you do this I will call the whole thing off.”",
+     "s": [
+      "p-menon"
+     ]
+    },
+    {
+     "t": "They spoke about a vote too. Jinnah did not want it while Indian soldiers stood in the land and Abdullah governed it, because people would be afraid to choose Pakistan. His government said that Kashmir’s joining rested on “fraud and violence”. Nehru offered a vote under the eyes of the United Nations, once there was peace. On 8 December he and Liaquat talked from three in the afternoon until almost midnight, and agreed on nothing.",
+     "s": [
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "To the United Nations",
+   "d": "1 January to April 1948",
+   "p": [
+    {
+     "t": "On 1 January 1948 India took its case to the United Nations. It complained that Pakistan was helping the invaders. But the Security Council wanted to hear both, and it spoke of the whole quarrel. In April it asked Pakistan to get the tribesmen and its own people out, and India then to cut down its troops. After that the people should vote, under a man named by the United Nations. Neither government was content.",
      "s": [
       "w-unsc47",
+      "w-war47"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A year in the mountains",
+   "d": "1948",
+   "p": [
+    {
+     "t": "The war went on all year. In the far north the Gilgit Scouts had already locked up the maharaja’s governor and raised the flag of Pakistan. In May 1948 Pakistan’s own army openly joined in. The town of Poonch was surrounded for about a year and lived from what planes brought. Brigadier Mohammad Usman was a Muslim, and when the army was divided he had chosen India. He slept on the floor until he had taken back the village of Jhangar. In July a shell killed him there. Nehru and his ministers came to the funeral.",
+     "s": [
+      "p-menon",
+      "w-war47",
+      "w-usman"
+     ]
+    },
+    {
+     "t": "The road to Ladakh crosses the pass of Zoji La, more than 11,000 feet high, and the other side held it. Two attacks on foot had failed. So General K. S. Thimayya had tanks brought up, with their turrets taken off and only by night. On 1 November 1948 they rolled through the snow into the pass, and nobody there had expected tanks. Three weeks later the road to Leh was open again.",
+     "s": [
+      "k-print-zojila"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A line, and a vote that never came",
+   "d": "1949",
+   "p": [
+    {
+     "t": "On 1 January 1949, one minute before midnight, the guns stopped. In July officers of both armies drew the line on the map. India had lost about 1,100 soldiers, and some 6,000 had died on the other side. About two thirds of the state lay on India’s side, with the valley, Jammu and Ladakh. Pakistan kept the west and the far north.",
+     "s": [
       "w-war47",
       "w-karachi"
+     ]
+    },
+    {
+     "t": "And the vote? First Pakistan had to withdraw, and then India most of its men. The two could not agree on how, or on who should govern until then. At the end of the year the commission of the United Nations gave up. Without the raid, Menon wrote later, India “would have left Kashmir alone”. The line is still there, and the two countries {#4-war-1965|went to war over it again}.",
+     "s": [
+      "w-unsc47",
+      "p-menon"
      ]
     }
    ]
@@ -104,7 +248,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 4,
    "s": [
     "n-bc-1947-10-28"
    ],
@@ -117,7 +261,7 @@
    "front": 1
   },
   {
-   "at": 4,
+   "at": 11,
    "s": [
     "n-bc-1949-01-03"
    ],
@@ -149,9 +293,9 @@
    },
    {
     "d": "27 October 1947",
-    "t": "The first Indian soldiers land at Srinagar at nine in the morning, with the raiders a short drive away.",
+    "t": "The first Indian soldiers land at Srinagar before ten in the morning. The raiders are at Baramulla, some 35 miles away.",
     "s": [
-     "k-abdullah",
+     "k-br-airlift",
      "p-menon"
     ]
    },
@@ -168,6 +312,13 @@
     "t": "India takes its case to the United Nations. On 21 April the Security Council asks Pakistan to pull its men out, India to cut its troops, and both to prepare a vote.",
     "s": [
      "w-unsc47"
+    ]
+   },
+   {
+    "d": "1 November 1948",
+    "t": "Indian tanks break through at the pass of Zoji La, more than 11,000 feet up. Three weeks later the road to Leh is open.",
+    "s": [
+     "k-print-zojila"
     ]
    },
    {
