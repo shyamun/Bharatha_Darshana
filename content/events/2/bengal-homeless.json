@@ -1,5 +1,6 @@
 {
  "id": "bengal-homeless",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 3,
  "state": "west-bengal",
@@ -20,31 +21,44 @@
  "oneLine": "Bengal has been cut in two, and people who have lost everything sleep on the station platforms of Calcutta. The new government passes a law to jail without a trial. The refugees take land by night.",
  "story": [
   {
-   "h": "A city full of strangers",
-   "d": "1947",
+   "h": "The last stop of the train",
+   "d": "1947 and 1948",
    "p": [
     {
-     "t": "Partition had cut Bengal in two, and Hindus from the east came to Calcutta. Delhi did far less for them than for the refugees of Punjab. By 1951 there were 433,000 in the city alone.",
+     "t": "Whoever fled from East Bengal to Calcutta got off at Sealdah station, and many got no further. {#1-partition-independence|Partition} had cut Bengal in two, and the trains brought Hindus who had left a house and fields behind. They lived on the platforms by the thousand. Cholera went round. “Imagine – a healthy baby, eating and playing by the side of a cholera patient,” wrote a Calcutta newspaper in October 1948.",
      "s": [
-      "k-refcol",
-      "l-basu-memoir",
-      "r-org-bengal08"
+      "k-vu-camps",
+      "k-nbu-rehab"
      ]
     },
     {
-     "t": "On 21 November 1947 the new Assembly of West Bengal met for the first time. A young communist, {jyoti-basu|Jyoti Basu}, sat in it. A few streets away the police drove off thousands of farmers with sticks and tear gas.",
+     "t": "The state took some of them to camps, often old barracks or storehouses for jute. A grown-up got fifteen rupees a month there, a child ten.",
      "s": [
-      "l-basu-memoir"
+      "k-nbu-rehab"
      ]
     }
    ]
   },
   {
-   "h": "A law to jail without a trial",
-   "d": "December 1947 to March 1948",
+   "h": "A new Assembly",
+   "d": "November 1947 to January 1948",
    "p": [
     {
-     "t": "In December the government asked for a law that let the police lock up people without a trial. {sarat-chandra-bose|Sarat Chandra Bose}, the communists and {n-c-chatterjee|N. C. Chatterjee} of the Hindu Mahasabha protested side by side. The police fired at a crowd, and a young ambulance worker died. In January the law was passed by 46 votes to 12. The famous doctor {b-c-roy|Bidhan Chandra Roy} became premier. In March he had the {#2-communist-revolt|Communist Party} banned, and Basu was arrested at dawn.",
+     "t": "West Bengal was a new state and less than half of the old province. On 21 November 1947 its Assembly met for the first time. A young communist, {jyoti-basu|Jyoti Basu}, sat in it. A few streets away the police drove off more than 20,000 farmers and students with sticks and tear gas.",
+     "s": [
+      "l-basu-memoir",
+      "k-nbu-roy"
+     ]
+    },
+    {
+     "t": "Six days later the government brought in a law that let the police lock up people without a trial. {sarat-chandra-bose|Sarat Chandra Bose}, the communists and {n-c-chatterjee|N. C. Chatterjee} of the Hindu Mahasabha protested side by side, and met at each other’s houses. On 10 December a crowd stood in front of the Assembly. The police fired. Sisir Mondal, a young ambulance worker, died. The premier called such crowds “intimidation pure and simple”. Basu held up the law for ten days. In January it was passed by 46 votes to 12.",
+     "s": [
+      "l-basu-memoir",
+      "n-bc-1947-12-11"
+     ]
+    },
+    {
+     "t": "Soon after, the famous doctor {b-c-roy|Bidhan Chandra Roy} became premier. In March he had the {#2-communist-revolt|Communist Party} banned. At dawn the police stood around Basu’s house. He was in jail for three months.",
      "s": [
       "l-basu-memoir",
       "w-bcroy",
@@ -54,28 +68,108 @@
    ]
   },
   {
-   "h": "Land by night",
-   "d": "1948 to 1950",
+   "h": "Twelve families",
+   "d": "November 1947 to 1949",
    "p": [
     {
-     "t": "The refugees began to help themselves. At Jadavpur they moved into empty army barracks and called the place Bijoygarh, the fort of victory. Others followed. They came at night, divided the land into small plots and put up huts as fast as they could. Landlords sent their men to drive them out, and there were real battles.",
+     "t": "Some did not want to wait for the state. In the same November twelve families rode without tickets from Sealdah to Jadavpur, at the southern edge of the city. An army camp from the war stood empty there, and they moved in. More came, and then many more. A committee gave out plots for two rupees each. In the middle of 1949 the landlord sent trucks full of hired men to throw them out. He chose the afternoon, when most of the men were at work. But students from the engineering college next door helped, and the refugees won. They now called the place Bijoygarh, the fort of victory. Three years later it had four schools, a college and a hospital.",
      "s": [
+      "k-sen-myths"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Land by night",
+   "d": "1949 and 1950",
+   "p": [
+    {
+     "t": "Others did as they had done, only without asking anyone. A small group looked for empty land. They came at night and divided it into small plots, and by morning every family had to live in a hut of its own. When the landlord’s men or the police came, the women blew conch shells and beat on pots, and everyone ran out with sticks and stones. At Dhakuria a pregnant woman, Binapani Mitra, was killed by a police bullet.",
+     "s": [
+      "k-refcol",
+      "k-sen-myths",
+      "k-nbu-ucrc"
+     ]
+    },
+    {
+     "t": "Not everyone was welcome. Bijoygarh was said to give plots only to people from good families. And many Muslims had lived on the southern edge of the city. They now gave way to the refugees and to fear. In 1951 Calcutta had 130,000 fewer of them than expected.",
+     "s": [
+      "k-sen-myths",
+      "k-refcol",
+      "k-azadgarh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty rupees a head",
+   "d": "1948 and 1949",
+   "p": [
+    {
+     "t": "Delhi looked at Bengal differently than at Punjab. There almost everybody had fled within a few months. In Bengal {jawaharlal-nehru|Nehru} hoped that the Hindus would stay in the east. “Running away is never solution to a problem,” he wrote to Roy in August 1948. Roy wrote back that the people were already there. In December 1949 he did the sum for him: the grants came to about twenty rupees a head, spread over two years. That was “insignificant”, he said. Nehru answered that nobody had wanted to treat Bengal worse. Up to 1952 Delhi spent three times as much on the refugees from the west of Pakistan as on those from the east.",
+     "s": [
+      "k-nbu-rehab",
+      "k-nbu-roy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The women of Bowbazar",
+   "d": "27 April 1949",
+   "p": [
+    {
+     "t": "In these years the communists were fighting the state, and the city saw one clash after another. Many of them sat in prison. On 27 April 1949 a women’s union close to the party held a meeting for their release. Afterwards the women marched towards Bowbazar Street. The police stopped them and opened fire. Latika Sen, Pratibha Ganguly, Amiya Dutta and Gita Sarkar died on the street, and a young man as well.",
+     "s": [
+      "l-tri-kanak",
+      "l-basu-memoir"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The great wave",
+   "d": "1950",
+   "p": [
+    {
+     "t": "After the {#2-bengal-1950|killings of 1950} in East Bengal the refugees came by the hundred thousand. In that summer 88 people, mostly children, died at Sealdah within two weeks. Many of the new ones were poor peasants and Dalits. They were kept in camps, and the camps were bad. In one of them 21 people died of malaria and dysentery in two months.",
+     "s": [
+      "w-riots50",
+      "n-bc-1950-08-09",
+      "k-vu-camps",
+      "k-sen-myths"
+     ]
+    },
+    {
+     "t": "Volunteers of the RSS collected grain and clothes all over India. The first colonies had mostly been built with the help of Congress people. Now the left parties took the lead. On 13 August 1950 about 50,000 refugees met on the Maidan, the great green of Calcutta, and founded a common council. At the end of the year there were 149 colonies in and around the city.",
+     "s": [
+      "r-eknath",
+      "k-nbu-roy",
+      "k-nbu-ucrc",
       "k-refcol"
      ]
     }
    ]
   },
   {
-   "h": "149 colonies",
-   "d": "1950 and after",
+   "h": "The law that had to be rewritten",
+   "d": "1951 and 1952",
    "p": [
     {
-     "t": "After the {#2-bengal-1950|killings of 1950} in East Bengal hundreds of thousands more came. By the end of the year there were 149 of these colonies, with committees and schools, and a council that spoke for them all. In 1952 the communists, who had taken up their cause, won 28 seats in the Assembly. Poorer refugees, many of them Dalits, stayed in camps for years.",
+     "t": "In the spring of 1951 the government prepared a law to clear land that had been taken without permission. Somebody got hold of the draft, and the council had it copied and handed round in every colony. On 28 March people marched against it. Three days later there was a compromise. Whoever had come before the end of 1950 was a refugee under the law, and a judge had to decide each case. Nobody could simply be thrown out any more.",
      "s": [
-      "w-riots50",
-      "k-refcol",
+      "k-nbu-ucrc",
+      "k-refcol"
+     ]
+    },
+    {
+     "t": "In January 1952 West Bengal voted. The Congress won, and Roy stayed premier. But the communists, who had been two in the old Assembly, now were 28, the largest opposition. {syama-prasad-mookerjee|Syama Prasad Mookerjee}, who had left Nehru’s cabinet over the Hindus of East Bengal, won a seat of the city in Parliament. Most of the colonies are ordinary quarters of Calcutta today. Many of those who sat in the camps waited years for a place to live.",
+     "s": [
       "l-basu-memoir",
-      "w-wb52"
+      "w-wb52",
+      "w-mookerjee",
+      "k-refcol",
+      "k-sen-myths"
      ]
     }
    ]
@@ -96,7 +190,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 7,
    "s": [
     "n-bc-1950-08-09"
    ],
@@ -115,6 +209,13 @@
     "t": "The Assembly of West Bengal meets for the first time. A few streets away the police drive off thousands of farmers with sticks and tear gas.",
     "s": [
      "l-basu-memoir"
+    ]
+   },
+   {
+    "d": "November 1947",
+    "t": "Twelve refugee families move into an empty army camp at Jadavpur. After a fight with the landlord’s men in 1949 the place is called Bijoygarh, the fort of victory.",
+    "s": [
+     "k-sen-myths"
     ]
    },
    {
@@ -141,17 +242,11 @@
     ]
    },
    {
-    "d": "1948",
-    "t": "Refugees occupy empty army barracks at Jadavpur. Bijoygarh becomes the first of the squatters’ colonies.",
-    "s": [
-     "k-refcol"
-    ]
-   },
-   {
-    "d": "1949",
+    "d": "27 April 1949",
     "t": "The police shoot at a march of women in Bowbazar. Four of their leaders and a young man die.",
     "s": [
-     "l-basu-memoir"
+     "l-basu-memoir",
+     "l-tri-kanak"
     ]
    },
    {
@@ -163,9 +258,17 @@
    },
    {
     "d": "End of 1950",
-    "t": "There are 149 squatters’ colonies in and around the city, and a council of refugees speaks for them.",
+    "t": "There are 149 squatters’ colonies in and around the city. Since August a council of refugees speaks for them.",
     "s": [
-     "k-refcol"
+     "k-refcol",
+     "k-nbu-ucrc"
+    ]
+   },
+   {
+    "d": "31 March 1951",
+    "t": "After marches the government changes its law against taken land. Whoever came before the end of 1950 counts as a refugee, and a judge decides each case.",
+    "s": [
+     "k-nbu-ucrc"
     ]
    }
   ],
@@ -193,6 +296,14 @@
     "s": [
      "l-basu-memoir",
      "w-wb52"
+    ]
+   },
+   {
+    "k": "Spent by Delhi on refugees up to 1952",
+    "v": "₹110 crore and ₹36 crore",
+    "note": "For those from the west of Pakistan, and for those from the east",
+    "s": [
+     "k-nbu-rehab"
     ]
    }
   ]
