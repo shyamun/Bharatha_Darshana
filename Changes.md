@@ -53,6 +53,8 @@
 - Corrected there: nothing was wrong. Unclear: the date of the speech at Bhakra is given only as July 1954. Left out is the much told story of the computers of Calcutta, because no page with the facts could be read.
 - **[Ambedkar becomes a Buddhist](https://shyamun.github.io/Bharatha_Darshana/#3-ambedkar-buddha)**: 1,208 words in eight parts, before that about 420. New are the temple in Nashik and the telegrams after Yeola, the book he could not pay for, the field and the borrowed Buddha in Nagpur, the man who sold his watch, what the vows say, the last evening, and the vows taken at his funeral as the Bombay police wrote them down.
 - Corrected there: the story had half a million people at his cremation, from Wikipedia. The police reports say about 400,000, a later writer a million; this now stands under what is disputed. Not found: an open page with Gandhi’s words of October 1935, and the letters with Nehru in an official print.
+- **[The Dalai Lama comes to India](https://shyamun.github.io/Bharatha_Darshana/#3-tibet-1959)**: 1,165 words in nine parts, before that about 420. New are his eleven weeks in India in 1956, the night flight and the border on a yak’s back, the soldier who was not allowed to speak to him, the four hours with Nehru, the protest in Bombay and the Chinese warning of two fronts, the vote of the United Nations, the refugees in the camps and on the roads, and how Dharamshala and Bylakuppe were found.
+- Corrected there: nothing was wrong. Not found: how many died in the first camps, and the Indian note of 30 April 1959 in full.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
