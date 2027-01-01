@@ -51,6 +51,8 @@
 - Corrected there: nothing was wrong. Unclear is how much land Ramachandra Reddy owned when he gave 100 acres: one account says 200 acres, another 3,500. Not found: a newspaper of 1951 on Kagodu, and the record of the session at Nagpur.
 - **[The plan and the permit](https://shyamun.github.io/Bharatha_Darshana/#3-plans-and-swatantra)**: 1,200 words in eight parts, before that about 430. New are Nehru at the Bhakra dam and the families who lost their homes there, the professor behind the second plan and the one economist who warned, the Russian engineers of Bhilai, how the licences worked with numbers, Feroze Gandhi’s own figures on the Mundhra shares, the foreign money crisis of 1958 and the day in Madras when Swatantra got its name.
 - Corrected there: nothing was wrong. Unclear: the date of the speech at Bhakra is given only as July 1954. Left out is the much told story of the computers of Calcutta, because no page with the facts could be read.
+- **[Ambedkar becomes a Buddhist](https://shyamun.github.io/Bharatha_Darshana/#3-ambedkar-buddha)**: 1,208 words in eight parts, before that about 420. New are the temple in Nashik and the telegrams after Yeola, the book he could not pay for, the field and the borrowed Buddha in Nagpur, the man who sold his watch, what the vows say, the last evening, and the vows taken at his funeral as the Bombay police wrote them down.
+- Corrected there: the story had half a million people at his cremation, from Wikipedia. The police reports say about 400,000, a later writer a million; this now stands under what is disputed. Not found: an open page with Gandhi’s words of October 1935, and the letters with Nehru in an official print.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
