@@ -1,5 +1,6 @@
 {
  "id": "constitution",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 11,
  "when": "November 1948 – January 1950",
@@ -19,66 +20,185 @@
  "oneLine": "India gives itself a Constitution and a vote for every adult. The communists call it a fraud. The weekly of the RSS finds nothing Indian in it. Today every party swears by it.",
  "story": [
   {
-   "h": "A house that writes a law for everyone",
-   "d": "December 1946 to November 1948",
+   "h": "Empty chairs",
+   "d": "December 1946 to August 1947",
    "p": [
     {
-     "t": "The Constituent Assembly had met since December 1946. The {#1-elections-1945-46|provincial assemblies} had chosen its members, so only a part of the people had had a say. It was meant for an undivided India, but the Muslim League stayed away, and then came Partition. {b-r-ambedkar|B. R. Ambedkar}, the law minister, led the committee that wrote the draft. B. N. Rau, a judge, had made the first version.",
+     "t": "On 9 December 1946 a little over two hundred men and a few women came together in a round hall in New Delhi. The British still ruled. The {#1-elections-1945-46|provincial assemblies} had chosen these people to write a constitution for an undivided India. But the chairs of the Muslim League stayed empty. It wanted a country of its own. Eight months later came {#1-partition-independence|Partition}, and the Assembly went on for the part that was left. The princes sent their men too, one after the other.",
      "s": [
       "w-assembly",
       "w-1946",
+      "p-cad"
+     ]
+    },
+    {
+     "t": "In the first week {jawaharlal-nehru|Jawaharlal Nehru} had told them what it should be about: an independent republic, in which power came from the people, with equal rights for all and protection for the weak. There were seventeen women by 1948. They wanted no seats reserved for them. Hansa Mehta from Bombay said that they had never asked for such a thing.",
+     "s": [
+      "w-assembly",
+      "p-cad",
+      "k-dh-quota"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man whom nobody had expected",
+   "d": "August 1947 to November 1948",
+   "p": [
+    {
+     "t": "B. N. Rau, a judge, wrote the first version. Then a committee of seven worked on it, and its chairman was {b-r-ambedkar|B. R. Ambedkar}. He was the best-known leader of the Dalits and had fought the Congress for twenty years. He had only come, he said later, to protect the interests of his own people. That the Congress made him chairman surprised him more than anybody.",
+     "s": [
+      "p-ambedkar13",
+      "w-constitution",
+      "p-amb-final",
+      "w-ambedkar"
+     ]
+    },
+    {
+     "t": "The committee was soon smaller than on paper. T. T. Krishnamachari, who belonged to it himself, told the house why. One member had resigned, one had died, one was in America and others were ill or far away. So the burden had fallen on Ambedkar. He was a sick man himself. On 4 November 1948 he laid the draft on the table, and the long debate began.",
+     "s": [
+      "p-cad-481105",
+      "w-ambedkar",
       "p-ambedkar13"
      ]
     }
    ]
   },
   {
-   "h": "A year of debate",
-   "d": "November 1948 to November 1949",
+   "h": "“Mahatma Gandhi ki Jai”",
+   "d": "29 November 1948",
    "p": [
     {
-     "t": "On 4 November 1948 Ambedkar laid the draft on the table. The members asked for 7,635 changes and dealt with 2,473 of them. They fought over language, over property, over the rights of minorities and of the states. K. T. Shah wanted the word “secular” and the word “socialist” in the text. Ambedkar was against it, and the Assembly said no. These two words came in only in 1976.",
+     "t": "Some days stood out. On 29 November 1948 it was the turn of a short sentence: untouchability is abolished. Dakshayani Velayudhan, the first Dalit woman in India with a university degree, said that punishing people was not what she wanted most. They had to change. Santanu Kumar Das asked the members to begin with themselves. Then the house said yes and broke out in cries of “Mahatma Gandhi ki Jai”.",
      "s": [
-      "p-cad",
+      "p-cad-481129",
+      "w-dakshayani"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What they fought about",
+   "d": "November 1948 to October 1949",
+   "p": [
+    {
+     "t": "The members asked for 7,635 changes and dealt with 2,473 of them. They fought for three days over {#2-languages|language}, and long over land and what the state had to pay for it. K. T. Shah wanted to write that India was secular and socialist. Ambedkar said that each generation must settle for itself how it wanted to live, and the house said no. Those two words came in only in 1976.",
+     "s": [
       "w-constitution",
+      "p-cad",
+      "p-cad-1949-11-26",
       "w-preamble"
      ]
     },
     {
-     "t": "In his last speech Ambedkar gave a warning. “We are going to enter into a life of contradictions,” he said. “In politics we will have equality and in social and economic life we will have inequality.”",
+     "t": "Some things were too hot even for a long debate. {k-m-munshi|K. M. Munshi} wanted one law on marriage and inheritance for all. B. Pocker Sahib, a Muslim from Madras, answered that in a democracy the majority must protect the sacred rights of every minority. In the end it became a wish for later. So did work for everybody, a wage to live on and free schooling. All this stands in a chapter of its own, the directive principles. They tell the state what it should aim at, but nobody can go to court for them.",
      "s": [
-      "p-ambedkar13"
+      "p-cad",
+      "w-constitution"
+     ]
+    },
+    {
+     "t": "In May 1949 {vallabhbhai-patel|Vallabhbhai Patel} proposed to end reserved seats for religious minorities. Muhammad Ismail of the Muslim League from Madras spoke against it. But in the committee, Patel said, there had been only one vote against. Only for Dalits and Adivasis were seats kept, for ten years at first. In October somebody wanted the book to begin “In the name of God”. Others said that faith could not be ordered. It came to a show of hands, which was rare in this house. God lost, 41 to 68.",
+     "s": [
+      "p-cad-490525",
+      "p-cad",
+      "k-coi-preamble"
      ]
     }
    ]
   },
   {
-   "h": "Every adult, one vote",
-   "d": "26 November 1949",
+   "h": "Jail without a court",
+   "d": "September 1949",
    "p": [
     {
-     "t": "On 26 November 1949 the Assembly accepted the text. In 1946 only about one Indian in ten had been allowed to vote. Now every adult would have a vote, women and men, rich and poor, with or without schooling. Untouchability was forbidden. Seats were kept for Dalits and Adivasis. Everyone got basic rights that a court could defend.",
+     "t": "Many in the hall had sat in British prisons, often without a trial. Now they were to allow the new state the same thing. A person could be locked up for three months before a board looked at the case. “I can never agree to the incorporation of this article,” said Mahavir Tyagi, a Congressman. Ambedkar defended it. One had to think of the worst, he said, not of the best. {#2-communist-revolt|The communists were fighting the state} at that time, and thousands of them were in jail. It was accepted, with a few safeguards.",
      "s": [
-      "w-constitution",
-      "w-1946",
-      "p-cad",
-      "w-ambedkar"
+      "p-cad-490916",
+      "w-gopalan",
+      "p-cad"
      ]
     }
    ]
   },
   {
-   "h": "A republic, and two angry voices",
+   "h": "A list of 173 million names",
+   "d": "from November 1947",
+   "p": [
+    {
+     "t": "While they talked, clerks all over the country were writing down names. In 1946 only about one Indian in ten had been allowed to vote. Now every adult should do so, women and men, rich and poor, with or without schooling. Most of the people on the list had never voted in their lives. The work began in November 1947, two years before the Constitution was ready, and in the middle of the flight of the refugees. In the end there were more than 173 million names on it.",
+     "s": [
+      "k-shani-tp",
+      "w-1946",
+      "w-constitution"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Life of contradictions”",
+   "d": "17 to 26 November 1949",
+   "p": [
+    {
+     "t": "In the last days every member could say what he thought. K. Hanumanthaiya from Mysore was disappointed. “We wanted the music of Veena or Sitar,” he said, “but here we have the music of an English band.” Others were sorry that it was written in English, or that the villages counted for so little in it.",
+     "s": [
+      "k-coi-nov49",
+      "p-amb-final"
+     ]
+    },
+    {
+     "t": "On 25 November Ambedkar answered for the last time. The credit was not his alone, he said. Then he warned. Whoever lays his freedom at the feet of a great man will end with a dictator. And the vote was only half. “We are going to enter into a life of contradictions. In politics we will have equality and in social and economic life we will have inequality.” If that lasted too long, those who suffered from it would “blow up the structure of political democracy” which the Assembly had built with so much labour.",
+     "s": [
+      "p-ambedkar13",
+      "p-amb-final"
+     ]
+    },
+    {
+     "t": "The next day {rajendra-prasad|Rajendra Prasad}, who had been in the chair for three years, put the question. The record says: “Prolonged Cheers”.",
+     "s": [
+      "p-cad-1949-11-26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three copies to sign",
+   "d": "24 January 1950",
+   "p": [
+    {
+     "t": "On 24 January 1950 they met once more. Nobody else had been proposed, so Prasad was the first President. He announced that “Jana Gana Mana” was the national anthem and that “Vande Mataram” would be honoured equally. Three copies lay on the table, one of them written by hand and decorated by artists from Santiniketan. Nehru signed first, because he had to go. Then the others came up, the men from Madras before the rest. At the end they sang both songs.",
+     "s": [
+      "p-cad-500124",
+      "w-constitution",
+      "w-pres1950"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty-one guns",
    "d": "26 January 1950",
    "p": [
     {
-     "t": "On 24 January {rajendra-prasad|Rajendra Prasad} was elected the first President. Nobody stood against him. Two days later India became a republic. Not everybody cheered. The communists called for strikes against a “slave Constitution”. The weekly Organiser, close to the RSS, wrote that there was nothing Indian in it. Among the first to test the new rights in court was a communist in prison, {a-k-gopalan|A. K. Gopalan}. Today every party swears by this book.",
+     "t": "The 26th of January was chosen with care. On that day in 1930 the Congress had first asked Indians to promise themselves complete freedom. At 10.18 in the morning {c-rajagopalachari|C. Rajagopalachari}, the last Governor-General, read out that India was a republic. Six minutes later Prasad took the oath. Cannons fired thirty-one times. In the afternoon he drove through the crowds in a carriage, and people sat on trees and roofs to see him.",
      "s": [
-      "w-pres1950",
-      "p-cad",
+      "w-purna",
       "w-constitution",
+      "k-tp-rday",
+      "k-quint-rday"
+     ]
+    },
+    {
+     "t": "Not everybody cheered. The Communist Party had called for strikes against a “slave Constitution”. At Naihati near Calcutta crackers flew at the police at such a meeting, and at Amritsar men tried to pull down the flag. Communists in prison refused food. And Organiser, the weekly close to the RSS, had written in November that there was nothing Indian in the new book.",
+     "s": [
       "p-cpi-const",
-      "k-org-1949",
+      "n-bc-1950-01-28",
+      "k-org-1949"
+     ]
+    },
+    {
+     "t": "Among the first who tested it in court was one of those prisoners, {a-k-gopalan|A. K. Gopalan}. He lost. But the new Supreme Court had to hear him. Today every party swears by this book.",
+     "s": [
       "w-gopalan"
      ]
     }
@@ -87,7 +207,7 @@
  ],
  "news": [
   {
-   "at": 4,
+   "at": 9,
    "s": [
     "n-bc-1950-01-26"
    ],
@@ -108,11 +228,25 @@
  "facts": {
   "steps": [
    {
+    "d": "9 December 1946",
+    "t": "The Constituent Assembly meets for the first time. The Muslim League stays away.",
+    "s": [
+     "w-assembly"
+    ]
+   },
+   {
     "d": "4 November 1948",
     "t": "B. R. Ambedkar brings the draft to the Constituent Assembly. The debate takes a year.",
     "s": [
      "p-cad",
      "p-ambedkar13"
+    ]
+   },
+   {
+    "d": "29 November 1948",
+    "t": "Untouchability is abolished. The house cries “Mahatma Gandhi ki Jai”.",
+    "s": [
+     "p-cad-481129"
     ]
    },
    {
@@ -169,6 +303,14 @@
     "note": "The Assembly dealt with 2,473 of them",
     "s": [
      "w-constitution"
+    ]
+   },
+   {
+    "k": "Names on the first list of all voters",
+    "v": "173 million",
+    "note": "The work on it began in November 1947",
+    "s": [
+     "k-shani-tp"
     ]
    },
    {
@@ -471,6 +613,7 @@
   "rajendra-prasad",
   "jawaharlal-nehru",
   "vallabhbhai-patel",
-  "a-k-gopalan"
+  "a-k-gopalan",
+  "c-rajagopalachari"
  ]
 }
