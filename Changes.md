@@ -43,6 +43,8 @@
 - Corrected there: the page said that fewer than half of the voters came. The 45.7 percent counts votes, and in 86 districts everybody had two. Counted in people it was a little more than half. Not found: volume I of the commission’s report, which tells the whole work in its own words.
 - **[A prisoner in Kashmir](https://shyamun.github.io/Bharatha_Darshana/#3-mookerjee-kashmir)**: 1,480 words in eight parts, before that about 430. New are the election of 1951 in Jammu, the flag on the college, the dead of Hiranagar and Jourian, the two papers on the bridge, the cottage above the lake, the last three days hour by hour, what the home minister told Parliament, and the night with two prime ministers.
 - Corrected there: nothing was wrong. Not found: the medical report of the government of Kashmir itself, and a count of the officials and policemen killed in Jammu. Left out is what a nurse is said to have told the family years later, because nobody could check it.
+- **[Ambedkar’s lost bill](https://shyamun.github.io/Bharatha_Darshana/#3-hindu-code)**: 1,431 words in nine parts, before that about 420. New are the Rau committee, what the bill of 1948 would have changed, the protests of 1949, the letters between President Prasad and Nehru of 15 September 1951, the days of talk from the record of the House itself, the full reasons of Ambedkar’s resignation, the last vote on the marriage bill and what daughters got and did not get in 1956.
+- Corrected there: nothing was wrong. Not found: the text of President Prasad’s own letter; it is told from Nehru’s answer and from an article.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
