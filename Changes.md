@@ -81,6 +81,8 @@
 - Corrected there: nothing was wrong. Not found: the judge’s report, and who was punished.
 - **[A vow at the Golden Temple](https://shyamun.github.io/Bharatha_Darshana/#3-punjab-1961)**: 959 words in six parts, before that about 425. New are the forbidden slogan of 1955 and the chief minister who said sorry, who Tara Singh was, the eleven who went to jail each day, why he had to fast himself, the two days in Parliament, the whole penance, and how a war brought what the fasts had not.
 - Corrected there: nothing was wrong. Not found: the inquiry into the shots in the jail of Bathinda.
+- **[Fourteen years, thirty-six hours](https://shyamun.github.io/Bharatha_Darshana/#3-goa-1961)**: 972 words in seven parts, before that about 450. New are the secret radio and the teacher who went to prison for 26 years, the American base that made Washington careful, the crowded ship, the two days as people on both sides remembered them, the surrender by the light of car headlamps, the prisoners whom Lisbon was slow to take back, and the vote of 1967 in numbers.
+- Corrected there: nothing was wrong. Unclear: the number of dead soldiers, which now stands among the disputed questions. Not found: a broad Goan report on how people felt that week.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
