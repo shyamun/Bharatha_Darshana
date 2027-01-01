@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Whose tongue in Assam?* (Chapter 3, Assam), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts); the event *Two brothers, one city* (Chapter 3, Maharashtra), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
+**Being worked on:** The event *Whose tongue in Assam?* (Chapter 3, Assam), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 38 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 39 more, on 1 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Fourteen years, thirty-six hours* (Chapter 3, Goa).
 5. The event *Sixteen points, the sixteenth state* (Chapter 3, Nagaland).
 
-**How far:** 59 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 23 of 23. Chapter 3: 18 of 24, and 6 told that will be made longer.
+**How far:** 60 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 23 of 23. Chapter 3: 19 of 24, and 5 told that will be made longer.
 
 ### Pages of the chapters
 
