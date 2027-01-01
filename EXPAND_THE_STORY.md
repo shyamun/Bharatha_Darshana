@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *One Bengal or two?* (Chapter 1, West Bengal), on the branch `claude/events-one-by-one`, since 1 January 2027 (collecting the facts).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), on 1 January 2027.
 
 **Next:**
 
-1. The event *One Bengal or two?* (Chapter 1, West Bengal).
-2. The event *Travancore declares itself a country* (Chapter 1, Kerala).
-3. The event *A cabinet of rivals, a city of refugees* (Chapter 2).
-4. The event *Five hundred kings and one country* (Chapter 2).
-5. The event *The first war over Kashmir* (Chapter 2).
+1. The event *Travancore declares itself a country* (Chapter 1, Kerala).
+2. The event *A cabinet of rivals, a city of refugees* (Chapter 2).
+3. The event *Five hundred kings and one country* (Chapter 2).
+4. The event *The first war over Kashmir* (Chapter 2).
+5. The event *The last fast and three shots* (Chapter 2).
 
 **How far:** 17 of 355. Chapter 1: 17 of 19.
 
@@ -192,7 +192,7 @@ The preparation (pull request 13) and three samples (pull request 14: Quit India
 
 | Part | Pieces | Order | Branch |
 |---|---|---|---|
-| **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/blissful-mayer-udr1ch` |
+| **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/events-one-by-one` |
 | **Pages of the chapters** | 13 | each when all its events are told in full | the same |
 | **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-parties` |
 | **Parties and groups** | 20 pages, in each one part for every chapter that names the group | the order of `tools/groups.json`, in each the chapters in their order | the same |
