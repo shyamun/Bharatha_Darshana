@@ -77,6 +77,8 @@
 - Corrected there: nothing was wrong. Unclear: the number of the dead; the memorial stands for 106, other lists have 112 or 117, and there was never an enquiry.
 - **[Whose tongue in Assam?](https://shyamun.github.io/Bharatha_Darshana/#3-assam-1960)**: 897 words in seven parts, before that about 410. New are the census behind the quarrel, what a judge counted at Goreswar, the camps at the stations of Calcutta, those who sheltered their neighbours, what Nehru said about guilt, and the last hours before the shots at Silchar.
 - Corrected there: nothing was wrong. Unclear: the day of the attack on Goreswar. Not found: the judge’s report on Silchar, which has never been published.
+- **[“Our health is not good”](https://shyamun.github.io/Bharatha_Darshana/#3-jabalpur-1961)**: 867 words in six parts, before that about 420. New are the officers who did not know the city, the three newspapers, the mayor’s committee that disappeared, the 20,000 workers who kept the peace, what Nehru wrote about his own Congress, and the student whom these nights made a worker for peace.
+- Corrected there: nothing was wrong. Not found: the judge’s report, and who was punished.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
