@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Travancore declares itself a country* (Chapter 1, Kerala), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 44 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 45 more, on 1 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *The cow at the gates of Parliament* (Chapter 4).
 5. The event *The giant falls in half of India* (Chapter 4).
 
-**How far:** 65 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 23 of 23. Chapter 3: 24 of 24.
+**How far:** 66 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24.
 
 ### Pages of the chapters
 
@@ -31,8 +31,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Next:**
 
-1. The page of Chapter 2, *Making the Union*.
-2. The page of Chapter 3, *Nehru’s India*.
+1. The page of Chapter 1, *Quit India to Partition*.
+2. The page of Chapter 2, *Making the Union*.
+3. The page of Chapter 3, *Nehru’s India*.
 
 **How far:** 0 of 13.
 
