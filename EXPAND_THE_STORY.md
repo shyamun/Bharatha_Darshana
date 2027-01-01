@@ -9,19 +9,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Aya Ram, Gaya Ram* (Chapter 4, Haryana), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
+**Being worked on:** The event *Two fronts and a fast* (Chapter 4, West Bengal), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 67 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 68 more, on 1 January 2027.
 
 **Next:**
 
-1. The event *Two fronts and a fast* (Chapter 4, West Bengal).
-2. The event *One language, two hearts* (Chapter 4, Telangana).
-3. The event *Ahmedabad burns, in Gandhi’s year* (Chapter 4, Gujarat).
-4. The event *A state without a shot* (Chapter 4, Meghalaya).
-5. The event *A new name and new owners* (Chapter 4, Karnataka).
+1. The event *One language, two hearts* (Chapter 4, Telangana).
+2. The event *Ahmedabad burns, in Gandhi’s year* (Chapter 4, Gujarat).
+3. The event *A state without a shot* (Chapter 4, Meghalaya).
+4. The event *A new name and new owners* (Chapter 4, Karnataka).
+5. The event *The kingdom that became a state* (Chapter 4, Sikkim).
 
-**How far:** 88 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 22 of 31.
+**How far:** 89 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 23 of 31.
 
 ### Pages of the chapters
 
