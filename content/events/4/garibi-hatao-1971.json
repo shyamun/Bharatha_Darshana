@@ -1,5 +1,6 @@
 {
  "id": "garibi-hatao-1971",
+ "full": "2027-01-01",
  "chapter": 4,
  "n": 9,
  "when": "December 1970 to March 1971",
@@ -42,27 +43,105 @@
  "oneLine": "Four parties join to remove Indira Gandhi. She answers with two words: Garibi hatao, remove poverty. In March 1971 she wins two seats out of three.",
  "story": [
   {
-   "h": "A year too early",
-   "d": "December 1970",
+   "h": "Living on the votes of others",
+   "d": "November 1969 to September 1970",
    "p": [
     {
-     "t": "Since {#4-fourteen-banks-1969|the split of 1969} {indira-gandhi|Indira Gandhi} has governed with the votes of others. She wants to end the money that the former princes still get. The upper house says no, and in December 1970 so does the Supreme Court. The next election is due in 1972. She does not wait. On 27 December President Giri dissolves the Lok Sabha.",
+     "t": "Since {#4-fourteen-banks-1969|the split of 1969} {indira-gandhi|Indira Gandhi} had no majority of her own. Some 220 of the 523 members of the Lok Sabha were hers. The DMK helped her, and so did the communists. But they helped only as long as they liked what she did. She had taken over fourteen banks, and crowds had cheered her for it. What should come next? The younger people in her party had long asked for two things. One was the banks. The other was the money of the princes.",
      "s": [
       "w-ge71",
+      "n-tm-1971-03-01",
+      "k-theprint-turks19"
+     ]
+    },
+    {
+     "t": "When India became one country, the former rulers had given up their states. In return the Constitution promised each of them a sum every year, and they kept their titles and many small rights. It was called the privy purse. The smallest was 5,000 rupees a year. A hundred and two of them got more than a lakh, and eleven got ten lakhs or more. Those who were for it said that the country had given its word. Her party said that such a thing had no place in a country of equals.",
+     "s": [
+      "w-privypurse",
+      "p-purse-sep70"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One vote short",
+   "d": "2 to 7 September 1970",
+   "p": [
+    {
+     "t": "{yashwantrao-chavan|Y. B. Chavan} spoke for the government when the bill came before the Lok Sabha on 2 September 1970. Such rights were “incongruous to the concept of democracy”, he said. {karan-singh|Karan Singh}, himself a former ruler, sat in her cabinet. He would have liked an agreement better, he said, but he would give up his own purse. “Time is a great changer.” {piloo-mody|Piloo Mody} of the Swatantra Party was against the bill. “Unjust law is a bad law”, he said. The House said yes by 332 votes to 154.",
+     "s": [
+      "p-purse-sep70",
+      "w-privypurse"
+     ]
+    },
+    {
+     "t": "Three days later the bill came to the Rajya Sabha. It changed the Constitution, and so two thirds had to say yes. 149 were for it and 75 against. One vote was missing. Indira Gandhi was on her way to a meeting in Africa at the time. But her cabinet had another idea. On 6 September the President signed an order, and from that moment there were no princes any more. Whoever is no prince needs no purse. Seven members of her own party were suspended.",
+     "s": [
+      "n-press-purse70",
       "w-privypurse"
      ]
     }
    ]
   },
   {
-   "h": "Four against one",
+   "h": "The judges say no",
+   "d": "15 December 1970",
+   "p": [
+    {
+     "t": "The princes went to the Supreme Court. On 15 December the judges read out what they thought, one after another. The Lok Sabha was sitting at the same hour, and slips of paper reached the Speaker: the order was void. “I congratulate the Supreme Court, and the Government should now resign”, said Ram Subhag Singh of the other Congress. {n-g-ranga|N. G. Ranga} of the Swatantra Party agreed with him.",
+     "s": [
+      "p-ls-1970-12-15"
+     ]
+    },
+    {
+     "t": "{a-k-gopalan|A. K. Gopalan} of the CPI(M) was angry with the court. Again and again it struck down laws that were meant to help the people, he said. So the Constitution had to change. {j-b-kripalani|J. B. Kripalani} told everybody to read the judgment first. {atal-bihari-vajpayee|Atal Bihari Vajpayee} thought that the government should go. Indira Gandhi answered shortly. Her government “remains committed” to its policy, she said. In February the same court had already overturned her law on the banks.",
+     "s": [
+      "p-ls-1970-12-15",
+      "k-orf-cooper19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "More than a year too early",
+   "d": "27 December 1970",
+   "p": [
+    {
+     "t": "The next election was due in 1972. She did not wait for it. On the night of 27 December President {v-v-giri|V. V. Giri} dissolved the Lok Sabha, because she had advised it. One man was ready. S. P. Sen-Varma, the Chief Election Commissioner, had “read the writings on the wall” when the Congress was breaking in two. Within two months his officers had made new lists of all voters. In other years that took six months or more.",
+     "s": [
+      "w-ge71",
+      "k-dh-cec19"
+     ]
+    },
+    {
+     "t": "Until then India had chosen Parliament and most of its states on the same days. Now Parliament stood nearly alone. Only Tamil Nadu, Orissa and West Bengal voted for their own houses as well. That was what she wanted, writes the historian Ramachandra Guha. People should think of the country, and not of the quarrels of their own state. “Strengthen my hand”, she asked them. Later a scholar from America, Myron Weiner, called it “the first election fought on national issues”.",
+     "s": [
+      "k-guha-1971",
+      "k-triveni-apr71",
+      "n-press-triumph71",
+      "k-print-chopra24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The uncle who squints",
    "d": "January 1971",
    "p": [
     {
-     "t": "The Congress of the old leaders, the Jana Sangh and two other parties make a front. {minoo-masani|Minoo Masani} of the Swatantra Party wants a common programme first. On 3 January he walks out, an angry man. Some days later his party joins after all, under protest. What holds the four together is a cry: Indira hatao, remove Indira!",
+     "t": "Four parties now sat down together: the Congress of the old leaders, the Jana Sangh, the Swatantra Party and the socialists of the SSP. Against each of her people only one of theirs should stand. {c-rajagopalachari|C. Rajagopalachari} of the Swatantra Party wanted to fight her like that in every corner of the country. But what would they do after they had won? {minoo-masani|Minoo Masani}, the head of his party, wanted a common programme first. On 3 January he walked out of the house of S. Nijalingappa, where they met, half an hour before the press was to come.",
      "s": [
+      "k-guha-1971",
       "n-nh-1971-01-04",
+      "n-tm-1971-03-01"
+     ]
+    },
+    {
+     "t": "Rajagopalachari pressed him, and some days later the party joined after all, under protest. Masani explained it with a proverb. “In a family a squint-eyed uncle is better than no uncle at all.” There still was no programme. What the four shared was the wish to be rid of her, wrote TIME, and they painted her as a dictator. So they had a cry instead: Indira hatao, remove Indira!",
+     "s": [
+      "k-swarajya-masani14",
       "r-swat-cpb71",
+      "n-tm-1971-03-01",
       "w-galliance71"
      ]
     }
@@ -70,14 +149,109 @@
   },
   {
    "h": "Garibi hatao!",
+   "d": "January and February 1971",
+   "p": [
+    {
+     "t": "She took the cry and turned it round. “I want to get rid of poverty. All they want to do is get rid of Indira.” Garibi hatao, remove poverty: everybody understood these two words. With them she spoke past the strong castes of the villages and the men who used to bring in the votes there. She spoke to those below them, to the landless, to Dalits and Adivasis, and to people without work. If India did not “move faster”, she warned, people would “try to take the solution into their own hands”.",
+     "s": [
+      "n-tm-1971-03-01",
+      "n-tm-1971-03-01b",
+      "w-garibi",
+      "k-open-slogans15",
+      "k-ig-garibi"
+     ]
+    },
+    {
+     "t": "The princes made it easy for her. For the first time they stood against the Congress openly and as a group. The Maharana of Mewar paid for newspaper notices that warned of too much power in one hand. She made the judgment of the court a great matter of her speeches. In Jaipur it did not help her. {gayatri-devi|Gayatri Devi}, the widow of the last Maharaja, won the seat for the Swatantra Party, as in 1962 and 1967.",
+     "s": [
+      "k-wire-khare21",
+      "k-ht-jaipur"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A cow and a calf",
    "d": "January to March 1971",
    "p": [
     {
-     "t": "She turns the cry around. They say: remove Indira. She says: remove poverty! With it she speaks past the big men of the villages and castes, straight to the poorest. The voting lasts from 1 to 10 March. More than half of all voters come. Her Congress wins 352 of 521 seats. The old leaders keep 16, the Jana Sangh 22, the Swatantra Party 8.",
+     "t": "She was 53 years old. In six weeks she wanted to see every state, mostly from a jeep, with up to forty speeches on some days. In the end she had travelled 36,000 miles, by the count that Guha gives, and had spoken at 300 meetings. About 20 million people saw or heard her. In Hyderabad some threw stones and shoes. “Has someone opened a new sandal shop in Hyderabad?”, she asked. “If so, he must be making a fortune.”",
      "s": [
-      "w-garibi",
-      "w-galliance71",
+      "n-tm-1971-03-01",
+      "n-tm-1971-03-01b",
+      "k-guha-1971"
+     ]
+    },
+    {
+     "t": "About two thirds of the voters could not read. So each party had a picture on the ballot paper. Since the time of {jawaharlal-nehru|Nehru} the Congress had been a pair of bullocks. After the split neither half could have them. Her party now had a cow with a calf. Was that not a way of asking for votes in the name of religion? One of her rivals took the question to court. Years later a judge said that it was not.",
+     "s": [
+      "n-press-cross71",
+      "n-tm-1971-03-01b",
+      "k-bb-allahabad21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Blood in Bengal",
+   "d": "February and March 1971",
+   "p": [
+    {
+     "t": "It was not a peaceful election. About a hundred people had died in one month, wrote TIME on 1 March. The worst place was West Bengal. {#4-naxalbari-1967|The Naxalites} told everybody to stay at home. On 20 February Hemanta Kumar Basu was murdered, the candidate of the Forward Bloc at Shyampukur in Calcutta. Two other candidates were killed as well. In their seats nobody could vote. In May the man who took Basu’s place was murdered too.",
+     "s": [
+      "n-tm-1971-03-01",
+      "w-wb71",
+      "k-dh-basu71"
+     ]
+    },
+    {
+     "t": "People went to vote all the same. In West Bengal it was 62 of every hundred, more than in the country as a whole. The CPI(M) of {jyoti-basu|Jyoti Basu} won 113 of the 280 seats in the state and became its largest party. But it did not come to power. Its rivals joined hands, and Ajoy Mukherjee became chief minister once more.",
+     "s": [
+      "w-wb71",
       "w-ge71"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rae Bareli",
+   "d": "February to April 1971",
+   "p": [
+    {
+     "t": "Her own seat was Rae Bareli in Uttar Pradesh. {raj-narain|Raj Narain} of the SSP stood against her. When she came to speak there in February, officials of the state had built the platforms, put up the loudspeakers and sent the police. Yashpal Kapoor, who ran her election, had been in the pay of the government until 25 January. The party of the district drove about in 23 jeeps.",
+     "s": [
+      "k-bb-allahabad21",
+      "k-nl-jeeps13"
+     ]
+    },
+    {
+     "t": "She won by 111,810 votes, and Raj Narain came close to losing the deposit that every candidate pays. But he did not go home. On 24 April he brought his complaint to the High Court in Allahabad. It was a long list, from the jeeps to blankets and liquor for the voters. The judge did not believe most of it. But two points were enough for him, and that was in {#5-emergency-1975|June 1975}.",
+     "s": [
+      "k-nl-jeeps13",
+      "k-bb-allahabad21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ten days in March",
+   "d": "1 to 11 March 1971",
+   "p": [
+    {
+     "t": "The voting lasted from 1 to 10 March. 274 million people were on the lists, some fifty million more than four years before. There were about 2,750 candidates. Most people who watched from Delhi thought that she would win, a visitor from New Zealand wrote. But hardly anyone saw what was coming. Most newspapers had been against her. Kumar Ketkar, a young reporter then, was surprised himself.",
+     "s": [
+      "w-ge71",
+      "n-press-cross71",
+      "n-press-triumph71",
+      "k-outlook-ketkar24"
+     ]
+    },
+    {
+     "t": "On 11 March the numbers came in. Her Congress had 352 of 521 seats. The Congress of the old leaders had 16, the Jana Sangh 22 and the Swatantra Party 8. Of every hundred votes she had 44, and turned them into two seats of every three. She had won in spite of a “widespread hate campaign”, she told the press that day. The people had voted for her programme. In Kasaragod in Kerala a law student of 26 beat E. K. Nayanar of the CPI(M) by 28,000 votes. Gopalan had held that seat since 1957. This time his party had sent him to Palakkad.",
+     "s": [
+      "w-ge71",
+      "n-dawn-mar71",
+      "k-onm-kasaragod24"
      ]
     }
    ]
@@ -87,26 +261,63 @@
    "d": "March 1971",
    "p": [
     {
-     "t": "Masani has lost his own seat at Rajkot. The Jana Sangh worked against him, he says, though it stood in the same front. In West Bengal the CPI(M) becomes the largest party. Some of the losers cannot believe the numbers. They say that the ballot papers were treated with chemicals. {balraj-madhok|Balraj Madhok} of the Jana Sangh takes it to court. The judges find nothing.",
+     "t": "Masani lost his seat at Rajkot. It was the only time in his life that he lost one. The Jana Sangh and the old Congress had worked against him, he told reporters, though they stood in the same front. In many places their friendship had been “the kiss of death”. He took the blame and gave up the leadership of his party. A few years later the party was gone. His wife and his son Zareer had gone out to win votes for Indira Gandhi.",
      "s": [
       "k-bjyoti-masani71",
-      "l-biswas-emer05",
-      "p-sc-madhok72",
-      "k-dh-ink24"
+      "n-toi-1971-03-31",
+      "k-swarajya-masani14"
+     ]
+    },
+    {
+     "t": "Then he counted. “Out of four people one had voted for the new Congress, one for other parties and two had not voted at all.” Was that enough to change the Constitution? Vajpayee, who had won at Gwalior, named three reasons for her victory: more money, the support of Muslims and, a little, her own name. And {indrajit-gupta|Indrajit Gupta} of the CPI had a word of warning. Now people wanted “no more promises or assurances but action”.",
+     "s": [
+      "n-toi-1971-03-31",
+      "n-hindu-1971-03-12",
+      "p-ls-1971-03-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The ink that nobody saw",
+   "d": "March 1971 to August 1972",
+   "p": [
+    {
+     "t": "Some of the losers could not believe it. Within days a story went round. In 200 or 250 seats the ballot papers had been treated with chemicals. Whatever mark a voter made, it would vanish, and after 72 hours another one would appear, beside the cow and the calf. {balraj-madhok|Balraj Madhok} of the Jana Sangh was sure of it and went to court. “Fantastic”, the law minister called the story in the House on 30 March.",
+     "s": [
+      "k-dh-chem19",
+      "k-dh-ink24",
+      "p-ls-ink71"
+     ]
+    },
+    {
+     "t": "Sen-Varma asked some simple questions. Who should have treated papers for twelve crore voters? Who had made the chemicals? And how could not one worker in the paper mills and printing houses have noticed? Several courts looked at it. Each of them said no, and those who had complained had to pay the costs. On 21 August 1972 the Supreme Court turned Madhok down as well.",
+     "s": [
+      "k-dh-chem19",
+      "p-sc-madhok72"
      ]
     }
    ]
   },
   {
    "h": "What became of the two words",
-   "d": "Afterwards",
+   "d": "1971 to today",
    "p": [
     {
-     "t": "With her majority she changes the Constitution and ends the money of the princes. Then come {#4-bangladesh-1971|a war}, failed rains and high prices. In 1973 and 1974 about 55 of every hundred Indians are poor, by the government’s own count. Twenty years later it is 36. In June 1975 a judge finds that she broke the rules at Rae Bareli in this very election. The two words are still thrown at each other in Parliament.",
+     "t": "On 23 March President Giri opened the new Parliament. The end of poverty had to be “the central objective of our policy”, he read out. Fifty crore rupees were set aside to give people in the villages work. “Our poverty is long standing”, said Indira Gandhi some days later. In December 1971 the princes lost their money and their titles after all. This time the Lok Sabha voted by 381 to 6, and it stood in the Constitution.",
      "s": [
-      "w-privypurse",
+      "p-giri-1971-03-23",
+      "p-pm-1971-04-02",
+      "k-guha-1971",
+      "w-privypurse"
+     ]
+    },
+    {
+     "t": "In the same month {#4-bangladesh-1971|a war} was won, and in March 1972 her party swept most of the states too. TIME called it a coronation. And poverty? In 1973 and 1974 about 55 of every hundred Indians were poor, by the government’s own count. Twenty years later it was 36. “There is only one magic which can remove poverty, and that is hard work”, she said on Independence Day 1975. In 2024 {narendra-modi|Narendra Modi} called them “the biggest ‘jumla’ in India”, an empty phrase. Her opponents and her party still argue over them today.",
+     "s": [
+      "n-tm-1972-03-27",
       "k-es99-poverty",
-      "w-rajnarain",
+      "k-ig-garibi",
       "r-modi-jumla24"
      ]
     }
@@ -115,7 +326,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-nh-1971-01-04"
    ],
@@ -126,7 +337,7 @@
    "front": 1
   },
   {
-   "at": 4,
+   "at": 11,
    "s": [
     "n-hindu-1971-03-12"
    ],
@@ -143,7 +354,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 11,
    "s": [
     "n-toi-1971-03-31"
    ],
@@ -581,6 +792,17 @@
   "atal-bihari-vajpayee",
   "minoo-masani",
   "balraj-madhok",
-  "v-v-giri"
+  "v-v-giri",
+  "yashwantrao-chavan",
+  "karan-singh",
+  "piloo-mody",
+  "n-g-ranga",
+  "j-b-kripalani",
+  "c-rajagopalachari",
+  "gayatri-devi",
+  "jawaharlal-nehru",
+  "jyoti-basu",
+  "raj-narain",
+  "narendra-modi"
  ]
 }

@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Two words against four parties* (Chapter 4), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 53 more, on 1 January 2027.
 
 **Next:**
 
-1. The event *Two words against four parties* (Chapter 4).
-2. The event *Ten million people and thirteen days* (Chapter 4).
-3. The event *The last money of the maharajas* (Chapter 4).
-4. The event *Simla, on the last evening* (Chapter 4).
-5. The event *Three judges passed over* (Chapter 4).
+1. The event *Ten million people and thirteen days* (Chapter 4).
+2. The event *The last money of the maharajas* (Chapter 4).
+3. The event *Simla, on the last evening* (Chapter 4).
+4. The event *Three judges passed over* (Chapter 4).
+5. The event *Twenty days without trains* (Chapter 4).
 
 **How far:** 74 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 8 of 31.
 
