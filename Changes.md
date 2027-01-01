@@ -6,6 +6,7 @@ The owner wants about 2,500 words for an event on average. The events of Chapter
 
 - The lengths in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md), `tools/next_story.py` and `tools/check_content.py` have changed. A page that still waits for its longer version carries `"again"` and counts as open.
 - **[A cabinet of rivals, a city of refugees](https://shyamun.github.io/Bharatha_Darshana/#2-cabinet-of-rivals)**: 2,586 words in twelve parts, before that 1,307. New are Zakir Husain at Jalandhar station, the night train from Simla, Nehru at Connaught Place, the streets in which neighbours stood by each other, the quarrel over the houses and mosques of those who had fled, the search for the abducted women, and how the refugees built Faridabad. Corrected: the line under the title said that every fourth person in Delhi was a refugee after three weeks. That was so only later (28 per cent in 1951).
+- **[Five hundred kings and one country](https://shyamun.github.io/Bharatha_Darshana/#2-joining-the-princes)**: 2,376 words in thirteen parts, before that 1,316. New are life under a prince, the split among the princes in April 1947, the destroyed papers, the movement “Mysore Chalo” and its dead, the little state of Nilgiri with which the mergers began, and what became of Bhopal and Baroda. The story now rests on thirteen sources other than Wikipedia instead of three.
 
 ## 0.34: The events of Chapter 2, told in full (begun on 1 January 2027)
 
