@@ -1,5 +1,6 @@
 {
  "id": "war-1965",
+ "full": "2027-01-01",
  "chapter": 4,
  "n": 2,
  "when": "April 1965 to February 1966",
@@ -46,14 +47,41 @@
  "story": [
   {
    "h": "A desert of salt",
-   "d": "April to June 1965",
+   "d": "January to June 1965",
    "p": [
     {
-     "t": "{lal-bahadur-shastri|Lal Bahadur Shastri} has been Prime Minister since {#3-nehru-dies|Nehru’s death}. In April 1965 Indian and Pakistani troops fight in the Rann of Kutch, a desert of salt in Gujarat. Britain brings them apart. On 30 June both sides sign: if they cannot agree on the border, a court of three will draw it. In Parliament many cry that Shastri has given in.",
+     "t": "{lal-bahadur-shastri|Lal Bahadur Shastri} had been Prime Minister since {#3-nehru-dies|Nehru’s death}. The first fighting of his time began where hardly anybody lives. The Rann of Kutch is a desert of salt between Gujarat and Pakistan. India said that all of it was hers. Pakistan wanted 3,500 square miles of it. In January 1965 Pakistani border guards took the ruined fort of Kanjarkot at its edge. On 9 April Pakistani soldiers attacked the Indian posts, and on 26 April they came with tanks.",
      "s": [
-      "w-war65",
-      "p-ls-1965-08-16",
+      "w-kutch65",
+      "w-war65"
+     ]
+    },
+    {
+     "t": "The British Prime Minister Harold Wilson asked both to stop. First everybody must go back to where he had stood before, said Shastri in the Lok Sabha, otherwise “there will be no cease-fire”. On 30 June both countries signed. Their soldiers would go back to the places of 1 January. If the two could not agree on the border, a court of three would draw it.",
+     "s": [
+      "w-kutch65",
+      "p-pms-kutch-may65",
+      "p-pms-kutch65",
       "n-tm-1965-07-09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“What other choice have we got?”",
+   "d": "16 August 1965",
+   "p": [
+    {
+     "t": "On 16 August the Lok Sabha argued about the agreement. “The authority of India is complete and extends to the whole of the Rann of Kutch”, said Shastri. The fort was empty again. Many cried all the same that he had given in. The agreement “barters away the honour and sovereignty of India”, said Yashpal Singh. The communist {renu-chakravartty|Renu Chakravartty} wanted no court from outside. {n-g-ranga|N. G. Ranga} of the Swatantra Party asked back: “What other choice have we got?” A bigger war would be worse, he thought.",
+     "s": [
+      "p-ls-1965-08-16",
+      "p-pms-kutch65"
+     ]
+    },
+    {
+     "t": "But the members already had other news in their heads. Armed men had come into Kashmir. They wore the clothes of ordinary people, Shastri told the House, and the people there were helping to find them. “Hard days lie ahead”, he said. “The price of freedom is paid not once but continuously.”",
+     "s": [
+      "p-pms-kutch65"
      ]
     }
    ]
@@ -63,41 +91,220 @@
    "d": "August 1965",
    "p": [
     {
-     "t": "On 5 August soldiers from Pakistan slip over {#2-kashmir-war|the cease-fire line} into Kashmir, dressed like the people there. President {ayub-khan|Ayub Khan} hopes for a rising in the Valley. It does not come. Villagers report the strangers to the police. On 28 August Indian troops take the pass of Haji Pir, eight kilometres beyond the line.",
+     "t": "Pakistan’s president was the general {ayub-khan|Ayub Khan}. He hoped that the Muslims of the Valley would rise against India. From 5 August his soldiers slipped over {#2-kashmir-war|the cease-fire line}, dressed like the people there. On the pastures above Tangmarg some of them stopped a young Gujjar herdsman, Mohammad Din. They wanted him to fetch Kashmiri clothes and caps. He went to the police instead. Three days later two Pakistani captains were caught, and they told the whole plan.",
      "s": [
       "w-gibraltar",
-      "w-war65",
-      "p-ls-1965-09-24",
-      "n-ew-1965-08-21"
+      "k-fayyaz-din10",
+      "k-kl-gibraltar15",
+      "k-quint-hajipir15"
+     ]
+    },
+    {
+     "t": "The rising did not come. But the hunt for the strangers fell on the people too. In the middle of August Batamaloo, a part of Srinagar, burned down, some 300 houses or more. Officials said that the men from Pakistan had lit the fire. People who had lived there said that it was the army. “There was not a house left standing”, Sheikh Mohammad Ismail remembered. In the hills of Poonch and Rajouri some had helped the strangers. Later “no less than 2000 people were killed” there, says a book by Zafar Choudhary.",
+     "s": [
+      "k-tri-batamaloo15",
+      "k-kl-batamaloo15",
+      "k-kl-gibraltar15"
      ]
     }
    ]
   },
   {
-   "h": "Three weeks of war",
+   "h": "The pass of Haji Pir",
+   "d": "26 to 30 August 1965",
+   "p": [
+    {
+     "t": "The strangers came over the mountain passes. The biggest of them was Haji Pir, 2,637 metres high, eight kilometres beyond the line. Indian troops went to take it. Their first attack on a hill below it failed, and they had to go back in the morning light. In the second night they took the hill. Then Major Ranjit Singh Dyal led two companies down into a stream bed and up the other side. In the morning of 28 August his message came by radio: the pass was Indian.",
+     "s": [
+      "k-tri-hajipir15",
+      "k-quint-hajipir15",
+      "w-war65"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Tanks at Chhamb",
+   "d": "1 to 5 September 1965",
+   "p": [
+    {
+     "t": "Pakistan struck back farther south. On 1 September, at half past three in the morning, its guns opened fire at Chhamb. Then the tanks came. They wanted the bridge of Akhnoor, because over it ran the road that fed the Indian army in Kashmir. Whole villages fled. “We abandoned our houses”, remembered Neku Ram Sharma. Next morning shells fell on Jaurian, where the families had gone. Kripa Ram Sharma, his father, was never found. The grandmother died waiting for him.",
+     "s": [
+      "w-war65",
+      "k-tri-chhamb15"
+     ]
+    },
+    {
+     "t": "India was not ready for it here. In Delhi they feared for Jammu. So Shastri, his defence minister {yashwantrao-chavan|Yashwantrao Chavan} and the generals decided on a bigger step. India would attack too, and not in Kashmir but in Punjab. “Force will be met with force”, Shastri had told the country in August.",
+     "s": [
+      "w-war65",
+      "n-tm-suspense65",
+      "k-idsa-recount15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Towards Lahore",
+   "d": "6 to 10 September 1965",
+   "p": [
+    {
+     "t": "Before sunrise on 6 September Indian soldiers crossed the border of Punjab. The big city of Lahore lies close behind it. In the Pakistani village of Bhawan Chak gunfire woke the people at midnight, and most ran over the bridge of the canal. Those who stayed were pulled out of their houses by Indian soldiers next morning. Their officer was angry. “We are here to fight with Pakistani soldiers and not with these unarmed villagers. Let them go”, he said, as one of them remembered. At the canal before Lahore the Indian advance stopped.",
+     "s": [
+      "w-war65",
+      "k-dawn-bhawan07",
+      "k-outlook-gnats15"
+     ]
+    },
+    {
+     "t": "That morning planes fired rockets at a train in the Pakistani village of Dhankeal, and three people died. At night the soldiers fought for the concrete posts of Burki, ten kilometres from Lahore, and took the village on the 10th. Nobody had declared war. India was not at war with the people of Pakistan, said Delhi. Ayub Khan answered on the radio that the rulers of India “were never reconciled to the establishment of an independent Pakistan”.",
+     "s": [
+      "n-tm-suspense65",
+      "k-bs-sainik15",
+      "w-burki"
+     ]
+    },
+    {
+     "t": "Behind the front everything had to move at once. In Ambala the young official Manohar Singh Gill had to bring a whole division to the border. He had every truck on the Grand Trunk Road stopped and made a column of about 200. “Act first and find the authority and rules later” was his way. Ambala was bombed twice. Bombs fell on houses and on the military hospital, and patients died.",
+     "s": [
+      "k-tri-gill15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The sugar-cane fields of Asal Uttar",
+   "d": "8 to 10 September 1965",
+   "p": [
+    {
+     "t": "South of Amritsar many of Pakistan’s best tanks broke through. They took the small town of Khem Karan and wanted to go on to the bridge over the Beas. At the village of Asal Uttar the Indians let water into the fields by night. In the morning the heavy tanks rolled into the wet sugar cane and got stuck. The soldier Abdul Hamid knocked out seven with a single gun. He was killed, and got the highest medal, the Param Vir Chakra. Pakistan lost 97 tanks here. India lost ten, by its own count.",
+     "s": [
+      "w-asal",
+      "w-war65",
+      "k-tri-patton15"
+     ]
+    },
+    {
+     "t": "The farmers had fled with their cattle. Avtar Singh of Asal Uttar was a boy of fifteen. His family had taken 50 other families into their big house before they all had to go. After a month they came back, and the houses were gone. Khem Karan itself stayed in Pakistani hands for more than five months. “Our houses burnt down, we stayed in tents”, said the farmer Bachaan Kaur.",
+     "s": [
+      "k-tri-asal25",
+      "k-outlook-gnats15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Dark windows",
    "d": "September 1965",
    "p": [
     {
-     "t": "On 1 September Pakistani tanks attack at Chhamb, to cut the road to Kashmir. On 6 September the Indian army crosses the border in Punjab, towards Lahore. {yashwantrao-chavan|Yashwantrao Chavan} is the minister of defence. In the fields of Asal Uttar 97 Pakistani tanks are lost. The soldier Abdul Hamid knocks out seven with a single gun. He is killed, and gets the highest medal, the Param Vir Chakra. On 19 September a Pakistani plane shoots down the aircraft of Balwantrai Mehta, the chief minister of Gujarat, and he dies. The United Nations demand an end. On 23 September the guns fall silent. About 6,800 soldiers are dead. “Peace is good”, Shastri tells the Lok Sabha.",
+     "t": "Far from the front people painted their window panes black. Every evening the big cities went dark, Delhi and Bombay too. The capital called off its Ram Leela, the great play of Lord Rama. Nobody was to be cremated after dusk, because a fire could show planes the way. The men of Delhi’s city press had planned a strike. Now they gave up a day’s pay for the army instead. Families brought their jewellery. Near Ludhiana neighbours of every faith crouched in the same trench when the siren went, Babu Khan remembered.",
      "s": [
-      "w-war65",
-      "w-asal",
+      "k-strat-home25",
+      "k-tri-halwara25"
+     ]
+    },
+    {
+     "t": "In Chandigarh the schoolboy K. K. Paul wanted to give blood. He was too young, the doctor told him. So he collected a few hundred others. Around the only radio of a tea stall the students heard that the army stood before Lahore. Shastri’s own face was hardly seen in these days. War was a matter for professionals, said one of his men. He himself asked the country for harmony at home. He gave it a call that India still uses: “Jai Jawan, Jai Kisan”, long live the soldier, long live the farmer.",
+     "s": [
+      "k-tri-paul22",
+      "n-tm-suspense65",
+      "w-shastri"
+     ]
+    },
+    {
+     "t": "Nobody could be sure what was true. Pakistan said that it had shot down 108 Indian planes. Indian papers counted 284 Pakistani tanks destroyed. The numbers “just don’t match”, a foreign expert told TIME. In the Pakistani town of Kasur, where 100,000 people had lived, its reporter found empty streets. Indian bombs had fallen there on 14 September. Farther north, before Sialkot, hundreds of tanks fought for days over a few villages.",
+     "s": [
+      "n-tm-kasur65",
+      "n-tm-suspense65",
+      "w-war65"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two kidnapped Tibetans, 800 sheep and 59 yaks",
+   "d": "12 to 20 September 1965",
+   "p": [
+    {
+     "t": "The world wanted the war to end, and fast. The secretary-general of the United Nations, U Thant, came to Delhi on 12 September. Shastri was ready to stop. Pakistan asked first for a vote in Kashmir within three months. “Not one of these conditions is acceptable to India”, Shastri told the Lok Sabha.",
+     "s": [
+      "p-pms-uthant65",
+      "k-idsa65"
+     ]
+    },
+    {
+     "t": "Then China, {#3-china-war|the victor of 1962}, sent an ultimatum. India must pull down 56 posts on the border of Sikkim. It must also give back two kidnapped Tibetans, 800 sheep and 59 yaks. Chinese soldiers came closer and fired. All that was only “a device to gain time”, said Shastri, while the United Nations were talking. Against an attack India would defend itself “by all means at our disposal”. China did not attack.",
+     "s": [
+      "n-tm-1965-10-01",
+      "k-idsa65",
+      "p-pms-china65"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A small plane over Kutch",
+   "d": "19 September 1965",
+   "p": [
+    {
+     "t": "On 19 September a small plane was flying over the west of Gujarat. In it sat the chief minister, Balwantrai Mehta, with his wife, his staff and a newspaperman. He was on his way to a public meeting. A Pakistani fighter shot the plane down. All eight people in it died.",
+     "s": [
       "w-balwantrai",
-      "p-ls-1965-09-22"
+      "k-star-letter11",
+      "w-war65"
+     ]
+    },
+    {
+     "t": "The fighter pilot, Qais Hussain, was young and fresh from his training. He had been ordered to fire. In 2011, after 46 years, he wrote a letter to Farida Singh, the daughter of the Indian pilot Jahangir Engineer, and told her how much he regretted the eight deaths. She wrote back. Her family had never hated him. “The fact that this all happened in the confusion of a tragic war was never lost to us.”",
+     "s": [
+      "k-star-letter11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Peace is good”",
+   "d": "20 to 23 September 1965",
+   "p": [
+    {
+     "t": "On 20 September the Security Council demanded a cease-fire. Could India still win something big in a few more days?, Shastri is said to have asked his army chief. Most of the ammunition for the front was used up, answered General Chaudhuri. He was wrong, it came out later: it was about 14 per cent. That evening Shastri decided to stop if Pakistan stopped too.",
+     "s": [
+      "k-idsa65",
+      "w-war65"
+     ]
+    },
+    {
+     "t": "On 22 September Ayub Khan told his people on the radio that the war was over. About that time Pakistani planes dropped bombs on the bazaar of Chheharta, near Amritsar. At least 55 people died. At half past three next morning the guns fell silent. In three weeks some 6,800 soldiers had been killed, about 3,000 Indians and 3,800 Pakistanis. “Peace is good”, Shastri told the Lok Sabha. Two days later the whole House stood silent for a minute, for the dead.",
+     "s": [
+      "k-tri-chheharta22",
+      "w-war65",
+      "p-ls-1965-09-22",
+      "p-pms-cease65"
      ]
     }
    ]
   },
   {
    "h": "One night in Tashkent",
-   "d": "10 and 11 January 1966",
+   "d": "3 to 11 January 1966",
    "p": [
     {
-     "t": "The Soviet Prime Minister Alexei Kosygin has invited both men to Tashkent. The foreign minister {swaran-singh|Swaran Singh} comes with Shastri. After a week of talks they sign: no more force, and both armies go back to where they stood on 5 August. So India will leave Haji Pir. Late in the evening Shastri speaks with his family on the telephone. At 1.20 he stands at the door of his staff and asks for the doctor. Twelve minutes later his heart has stopped. He is 61. Kosygin and Ayub Khan carry his coffin to the plane.",
+     "t": "The Soviet Prime Minister Alexei Kosygin invited both men to Tashkent, a city in Central Asia. {swaran-singh|Swaran Singh}, the foreign minister, came with Shastri. They talked for a week, and on 9 January it looked as if they would fail. On the 10th they signed after all. India and Pakistan would settle their quarrels without force. Both armies would go back to where they had stood before 5 August. So India had to leave Haji Pir, and Pakistan Chhamb and Khem Karan. “Khuda Hafiz”, God protect you, Ayub Khan said when they parted. “It was all to the good”, answered Shastri.",
      "s": [
       "w-tashkent",
+      "k-print-lbs25",
+      "k-age-tashkent18",
+      "p-ls-1966-02-16"
+     ]
+    },
+    {
+     "t": "Towards eleven at night Shastri telephoned with his family in Delhi. “Babuji, we did not like it”, said his daughter Kusum. If his own people did not like it, he answered, what would others say? In the morning he was to fly to Kabul. At 1.20 he stood at the door of his staff and asked for the doctor. Twelve minutes later his heart had stopped. He was 61 years old. Kosygin and Ayub Khan helped to carry his coffin to the plane.",
+     "s": [
+      "k-print-lbs25",
       "p-ls-1966-02-16",
-      "n-tm-1966-01-21"
+      "n-tm-1966-01-21",
+      "k-dawn-funeral16"
      ]
     }
    ]
@@ -107,25 +314,42 @@
    "d": "January and February 1966",
    "p": [
     {
-     "t": "{gulzarilal-nanda|Gulzarilal Nanda} stands in, for the second time. {k-kamaraj|K. Kamaraj}, the president of the Congress, wants Nehru’s daughter to follow. {morarji-desai|Morarji Desai} asks for a vote and loses, 169 to 355. On 24 January {indira-gandhi|Indira Gandhi} is Prime Minister. On 21 February the Lok Sabha votes for Tashkent, and the Jana Sangh walks out.",
+     "t": "Huge crowds with flowers waited at the airport of Delhi. {gulzarilal-nanda|Gulzarilal Nanda} stood in as Prime Minister, for the second time. {k-kamaraj|K. Kamaraj}, the president of the Congress, wanted Nehru’s daughter to follow. {morarji-desai|Morarji Desai} asked for a vote and lost, 169 to 355. On 24 January {indira-gandhi|Indira Gandhi} became Prime Minister. So a question came to her that Shastri had left behind: what would Parliament say to Tashkent?",
      "s": [
+      "k-dawn-funeral16",
       "k-time-jan66",
-      "w-indira",
-      "p-ls-1966-02-21"
+      "w-indira"
+     ]
+    },
+    {
+     "t": "In February the Lok Sabha debated it for days. If Kashmir was a part of India, asked the socialist {hem-barua|Hem Barua}, why had they talked about it at all? “If it is an integral part, we do not discuss it with anybody, anywhere.” Nath Pai wanted to know what protected India if Pakistan broke its word. Its own strength, answered Swaran Singh. On 21 February the House voted for Tashkent, and the Jana Sangh walked out. By 25 February both armies were to be back in their old places.",
+     "s": [
+      "p-ls-1966-02-21",
+      "w-tashkent"
      ]
     }
    ]
   },
   {
-   "h": "A border and a file",
+   "h": "What was left",
    "d": "Afterwards",
    "p": [
     {
-     "t": "In 1968 the court of three gives Pakistan 301 of the 3,500 square miles in Kutch that it had asked for. The peace of Tashkent lasts not quite six years. Haji Pir is on the Pakistani side again. On Shastri’s death the Prime Minister’s Office has one paper, it said in 2009. It would not show it.",
+     "t": "The people of Khem Karan came home in April 1966. In 1968 the court of three gave Pakistan 301 square miles in Kutch. “I cannot say that I am satisfied with the Award”, said Indira Gandhi, but India had given its word and kept it. Ranjit Singh Dyal, who had taken Haji Pir, became a general. “It was a mistake to hand it back”, he said. The Modern Review had called Shastri “the hero of Tashkent”. The peace lasted not quite six years.",
      "s": [
+      "k-outlook-gnats15",
       "w-war65",
+      "p-pms-kutch68",
+      "k-quint-hajipir15",
+      "n-mr-1966-02-01"
+     ]
+    },
+    {
+     "t": "About Shastri’s last night people still argue. His family has doubts. The diplomat Moni Chadha, who was in Tashkent, calls the talk of a murder “rubbish”. The Prime Minister’s Office has one paper on his death, it said in 2009. It would not show it.",
+     "s": [
       "k-dh-pmo09",
-      "r-modi-sindoor25"
+      "k-bs-chadha19",
+      "k-outlook-lbs12"
      ]
     }
    ]
@@ -144,7 +368,7 @@
    ]
   },
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-ew-1965-08-21"
    ],
@@ -156,7 +380,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 11,
    "s": [
     "n-ew-1965-09-25"
    ],
@@ -168,7 +392,7 @@
    "front": 1
   },
   {
-   "at": 3,
+   "at": 11,
    "s": [
     "n-tm-1965-10-01"
    ],
@@ -178,7 +402,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 12,
    "s": [
     "n-tm-1966-01-21"
    ],
@@ -195,7 +419,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 12,
    "s": [
     "n-mr-1966-02-01"
    ],
@@ -734,6 +958,8 @@
   "morarji-desai",
   "sheikh-abdullah",
   "l-k-advani",
-  "narendra-modi"
+  "narendra-modi",
+  "renu-chakravartty",
+  "hem-barua"
  ]
 }
