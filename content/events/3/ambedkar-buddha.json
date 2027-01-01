@@ -1,5 +1,6 @@
 {
  "id": "ambedkar-buddha",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 8,
  "when": "14 October 1956",
@@ -41,12 +42,21 @@
    "d": "1935",
    "p": [
     {
-     "t": "{b-r-ambedkar|B. R. Ambedkar} was born among the Mahars, whom other Hindus would not touch. He became a lawyer and their leader. For five years his people had stood before a temple in Nashik and asked in vain to be let in. In 1935, at Yeola, he made a promise: he had been born a Hindu, but he would not die one. He looked at Islam, at Christianity and at the faith of the Sikhs.",
+     "t": "{b-r-ambedkar|B. R. Ambedkar} was born among the Mahars, whom other Hindus would not touch. He became a lawyer with degrees from New York and London, and the leader of his people. On 3 March 1930 they stood before the Kalaram temple in Nashik and asked to be let in. They asked for five years. The doors stayed shut. In October 1935 he came to Yeola, a small town nearby, and told them to stop asking. He had been born a Hindu, he said, but he would not die one.",
      "s": [
+      "k-week-ambplaces23",
       "w-ambedkar",
+      "k-cu-amb1930"
+     ]
+    },
+    {
+     "t": "Telegrams arrived. An officer of the Golden Temple invited him to become a Sikh. A Muslim politician promised his people “full rights”. Christians called on him too. In Banaras the Buddhists of the Mahabodhi Society wrote that in their faith there was no caste anywhere in Asia. Ambedkar looked at each of them and took his time. In 1936 a society of Hindu reformers in Lahore invited him to speak, read his text beforehand and took the invitation back. He printed it himself: caste could not be mended, it had to go. People still read that little book. But the step he had promised at Yeola took him twenty-one years.",
+     "s": [
+      "k-mook-yeola25",
       "k-telt-islam",
       "k-dh-conv",
-      "w-dalitbud"
+      "k-cu-amb1930",
+      "p-amb-prologue36"
      ]
     }
    ]
@@ -56,11 +66,48 @@
    "d": "1951 to 1956",
    "p": [
     {
-     "t": "He had drafted {#2-constitution|the Constitution}, but {#3-hindu-code|his law for Hindu women failed} and he left the cabinet. He lost {#3-first-election|the first election} and tried once more in 1954, again in vain. By now he was a sick man. In these years he wrote his last book, on the Buddha and his teaching.",
+     "t": "He had drafted {#2-constitution|the Constitution}, but {#3-hindu-code|his law for Hindu women failed} and he left the cabinet. He lost {#3-first-election|the first election}, and lost again in 1954. By now he was ill. Diabetes had weakened his eyes and his legs, and for months he could not leave his bed in Delhi.",
      "s": [
       "w-ambedkar",
       "w-election51",
-      "p-ambedkar14"
+      "p-ambedkar14",
+      "k-cu-amb1950"
+     ]
+    },
+    {
+     "t": "He wrote all the same. His last big book was on the Buddha, and it took him five years. Printing it would cost 20,000 rupees, which he did not have. A Tata trust gave 3,000. That year the government was celebrating 2,500 years of the Buddha, so in September 1956 he asked {jawaharlal-nehru|Nehru} to buy 500 copies for libraries and guests. The Prime Minister answered that the money for such books was already used up. The book came out in 1957, when its writer was dead.",
+     "s": [
+      "k-newsgram-amb26",
+      "k-caravan-amb21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A watch for a white sari",
+   "d": "September and October 1956",
+   "p": [
+    {
+     "t": "On 23 September Ambedkar made the day known: 14 October, when Hindus celebrate Dussehra. The place would be Nagpur. Some thought he had picked it because the RSS has its head office there. He said no. Long ago, he told them, the Nag people had lived around Nagpur, and they had carried the Buddha’s teaching through India.",
+     "s": [
+      "k-print-gopal23",
+      "k-caravan-conv22",
+      "p-amb-conv"
+     ]
+    },
+    {
+     "t": "A few men of his party in Nagpur did the work. They chose a field of fourteen acres beside the Vaccine Institute, because it sloped and rain would run off. They printed a leaflet: come in white. Krishna Sonare, who rolled beedis in a factory, had no money for new clothes. He sold his watch and bought his wife a white sari. In Bombay so many people crowded the station that the railway put on an extra train.",
+     "s": [
+      "k-wire-fulzele17",
+      "k-print-gopal23",
+      "k-mook-sari25"
+     ]
+    },
+    {
+     "t": "On the evening before, Ambedkar spoke to reporters in his hotel. He was going, he told the caste Hindus, “because of your misbehaviour with us for thousands of years”. But he was choosing “only the least harmful way for the country”. One thing was still missing, a statue. He telephoned the Chief Minister, the museum was opened at night, and a bronze Buddha arrived around midnight.",
+     "s": [
+      "n-bc-1956-10-14-p5",
+      "k-print-gopal23"
      ]
     }
    ]
@@ -70,26 +117,71 @@
    "d": "14 October 1956",
    "p": [
     {
-     "t": "On the day when Hindus celebrate Dussehra, hundreds of thousands of his people came to an open field in Nagpur. An old monk from Burma gave the vows of a Buddhist to Ambedkar and his wife. Then Ambedkar turned to the crowd and gave the vows to them, and with them twenty-two of his own. In one of them they gave up the religion they were born in. Two days later some 300,000 more people followed at Chandrapur.",
+     "t": "Before sunrise thousands were walking to the field, dressed in white. On the stage stood a copy of the great dome at Sanchi. Ambedkar came at a quarter past nine with his wife Savita, a doctor who had been born a Brahmin. Chandramani, an old monk from Burma, spoke the vows, and the two repeated them. They took refuge in the Buddha, in his teaching and in the community of his monks. They promised not to kill, steal or lie.",
      "s": [
+      "k-print-gopal23",
       "w-deeksha",
-      "w-dalitbud",
+      "w-vows"
+     ]
+    },
+    {
+     "t": "Then Ambedkar did something new. Usually monks give these vows. He turned round and gave them himself, to nearly 400,000 people at once, and added twenty-two of his own in Marathi. They would not worship Rama, Krishna or Ganesha. They would not call a Brahmin for any ceremony. They would treat all human beings as equal. And then the words: “I renounce Hinduism”.",
+     "s": [
       "w-vows",
-      "p-amb-conv"
+      "w-dalitbud",
+      "k-print-gopal23",
+      "k-tricycle07"
      ]
     }
    ]
   },
   {
-   "h": "Fifty-three days",
-   "d": "6 December 1956",
+   "h": "“I have left hell”",
+   "d": "15 and 16 October 1956",
    "p": [
     {
-     "t": "In November he spoke in Kathmandu on the Buddha and Karl Marx. In the early hours of 6 December he died in his sleep in Delhi. The Lok Sabha closed for the day. {jawaharlal-nehru|Nehru}, communists and men of the Hindu Mahasabha all honoured him there. In Bombay half a million people came to his cremation by the sea.",
+     "t": "The next day he spoke for about two hours. “I am happy; I am ecstatic! I have left hell”, he said. He did not want blind followers. Many asked why poor people needed a religion and not simply bread. A buffalo needs fodder, he answered, but a man has a mind as well. Any Buddhist could pass the vows on, he told them, and he asked each one to give a twentieth of what they earned. On 16 October some 300,000 more took the vows at Chandrapur.",
+     "s": [
+      "p-amb-conv",
+      "w-dalitbud",
+      "k-caravan-conv22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The last evening",
+   "d": "5 and 6 December 1956",
+   "p": [
+    {
+     "t": "In November he flew to Kathmandu and spoke on the Buddha and Karl Marx. A great ceremony in Bombay was planned for 16 December. On the evening of the 5th his helper Nanak Chand Rattu was with him in Delhi. Ambedkar chanted to himself: I take refuge in the Buddha. He ate a little rice. He asked for the first pages of his book, because he wanted to go through them once more, and told Rattu to come early and send them off. In the morning he did not wake up. He was 65.",
      "s": [
       "p-amb-bkm",
-      "w-ambedkar",
-      "p-ls-1956-12-06"
+      "k-caravan-amb21",
+      "k-newsgram-amb26",
+      "p-cid-amb56",
+      "k-wire-funeral24"
+     ]
+    },
+    {
+     "t": "The Lok Sabha closed for the day. Nehru, communists and men of the Hindu Mahasabha all honoured him there. A plane took him to Bombay. In twelve cotton mills there the evening shift did not come to work. By the time the plane landed, some 50,000 people stood at the airport.",
+     "s": [
+      "p-ls-1956-12-06",
+      "p-cid-amb56"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Hands raised by the sea",
+   "d": "7 December 1956",
+   "p": [
+    {
+     "t": "The lorry with his body needed about four hours for the few miles to the sea at Dadar. The police wrote down what they saw, and put the crowd at about 400,000. At the pyre Dadasaheb Gaikwad stepped forward, who had stood with him before the temple in Nashik. Ambedkar had wanted to come here in nine days and give them the vows, he said. Whoever wanted could take them now, in front of him. Hands went up everywhere. A monk spoke the words, and the crowd spoke them after him. Around half past seven his son Yashwant lit the fire. Two days later those who had come too late took the vows at the same place.",
+     "s": [
+      "p-cid-amb56",
+      "k-week-ambplaces23",
+      "k-wire-funeral24"
      ]
     }
    ]
@@ -99,11 +191,22 @@
    "d": "Afterwards",
    "p": [
     {
-     "t": "In 1957 his followers founded the Republican Party, as he had planned. By 1961 India had almost eighteen times as many Buddhists as ten years before. At first Dalits who became Buddhists lost their claim to reserved seats and jobs. Since 1990 they keep it. Great crowds come to the field in Nagpur every year.",
+     "t": "In 1957 his followers founded the Republican Party, as he had planned. By 1961 India had almost eighteen times as many Buddhists as ten years before. In Maharashtra four out of five Mahars now wrote “Buddhist” on the form. In their homes his picture hung next to the Buddha’s, and they made new songs about both.",
      "s": [
       "w-rpi",
       "w-dalitbud",
-      "w-deeksha"
+      "k-junghare88"
+     ]
+    },
+    {
+     "t": "It had a price. On paper they were no longer untouchable Hindus, so they lost their claim to reserved seats and jobs, until Parliament gave it back in 1990. In the villages much stayed as it was. Ambedkar had wanted to carry the vows to the rest of India and had no time left. About nine in ten of India’s new Buddhists still live in Maharashtra. Every year great crowds come to the field in Nagpur and to the sea at Dadar. And Krishna Sonare, who had sold his watch? The city offered him a job as a sweeper. He said no, for the sake of his children. One of his sons rose to be a senior manager in the state oil company.",
+     "s": [
+      "w-dalitbud",
+      "k-quint-bud17",
+      "k-junghare88",
+      "k-tricycle07",
+      "w-deeksha",
+      "k-mook-sari25"
      ]
     }
    ]
@@ -134,7 +237,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 7,
    "s": [
     "n-bc-1956-12-09-p5"
    ],
@@ -531,10 +634,20 @@
  "disputed": [
   {
    "q": "How many people became Buddhists that day?",
-   "t": "The number given most often is 365,000. Annadurai wrote of three hundred thousand in the same month. Others say nearly half a million. All of them are estimates of a crowd. What came after is clear from the census: in 1961 India had almost eighteen times as many Buddhists as in 1951.",
+   "t": "The number given most often is 365,000. Annadurai wrote of three hundred thousand in the same month. Others say nearly 400,000, or half a million. All of them are estimates of a crowd. What came after is clear from the census: in 1961 India had almost eighteen times as many Buddhists as in 1951.",
    "s": [
     "w-dalitbud",
-    "p-anna-conv"
+    "p-anna-conv",
+    "k-print-gopal23",
+    "k-caravan-conv22"
+   ]
+  },
+  {
+   "q": "How many took the vows at his funeral?",
+   "t": "The police of Bombay wrote of about 400,000 people at the cremation, and of a monk who declared that those who had repeated his words were now Buddhists. J. V. Pawar, a leader of the Dalit Panthers, later wrote of about a million. Nobody made a list.",
+   "s": [
+    "p-cid-amb56",
+    "k-wire-funeral24"
    ]
   },
   {
