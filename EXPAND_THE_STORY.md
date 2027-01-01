@@ -9,19 +9,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The burning houses* (Chapter 2, Maharashtra), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
+**Being worked on:** The event *New Year’s Day at Kharsawan* (Chapter 2, Jharkhand), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 16 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 17 more, on 1 January 2027.
 
 **Next:**
 
 1. The event *Travancore declares itself a country* (Chapter 1, Kerala).
-2. The event *New Year’s Day at Kharsawan* (Chapter 2, Jharkhand).
-3. The event *A party born in the rain* (Chapter 2, Tamil Nadu).
-4. The event *Signed in Shillong* (Chapter 2, Manipur).
-5. The event *Two weeklies against the government* (Chapter 3).
+2. The event *A party born in the rain* (Chapter 2, Tamil Nadu).
+3. The event *Signed in Shillong* (Chapter 2, Manipur).
+4. The event *Two weeklies against the government* (Chapter 3).
+5. The event *The first vote of a free people* (Chapter 3).
 
-**How far:** 37 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 19 of 23, and 4 told that will be made longer. Chapter 3: 0 of 24, and 24 told that will be made longer.
+**How far:** 38 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 20 of 23, and 3 told that will be made longer. Chapter 3: 0 of 24, and 24 told that will be made longer.
 
 ### Pages of the chapters
 
