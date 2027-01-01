@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *A number for every village* (Chapter 5), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 85 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 86 more, on 1 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *The tailor and the farmer* (Chapter 5, Telangana).
 5. The event *The minister in the front row* (Chapter 5, Maharashtra).
 
-**How far:** 106 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 9 of 22.
+**How far:** 107 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 10 of 22.
 
 ### Pages of the chapters
 
@@ -50,7 +50,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 137 more, on 31 December 2026.
+**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 138 more, on 31 December 2026.
 
 **Next:**
 
@@ -58,7 +58,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 2. The part of *The VHP and the Bajrang Dal* for 1950–1964.
 3. The part of *The Shiv Sena* for 1950–1964.
 
-**How far:** 143 of 146. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 7 of 7. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 3. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 9 of 9. The Shiv Sena: 5 of 6. The National Conference: 6 of 6. The Trinamool Congress: 4 of 4.
+**How far:** 144 of 147. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 8 of 8. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 3. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 9 of 9. The Shiv Sena: 5 of 6. The National Conference: 6 of 6. The Trinamool Congress: 4 of 4.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
