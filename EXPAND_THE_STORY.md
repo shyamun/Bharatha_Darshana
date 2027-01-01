@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Signed in Shillong* (Chapter 2, Manipur), on the branch `claude/events-one-by-one`, since 1 January 2027 (collecting the facts).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 20 more, on 1 January 2027.
 
 **Next:**
 
-1. The event *Signed in Shillong* (Chapter 2, Manipur).
-2. The event *Two weeklies against the government* (Chapter 3).
-3. The event *The first vote of a free people* (Chapter 3).
-4. The event *A prisoner in Kashmir* (Chapter 3).
-5. The event *Ambedkar’s lost bill* (Chapter 3).
+1. The event *Two weeklies against the government* (Chapter 3).
+2. The event *The first vote of a free people* (Chapter 3).
+3. The event *A prisoner in Kashmir* (Chapter 3).
+4. The event *Ambedkar’s lost bill* (Chapter 3).
+5. The event *The new map* (Chapter 3).
 
 **How far:** 41 of 355. Chapter 1: 19 of 19. Chapter 2: 22 of 23.
 
