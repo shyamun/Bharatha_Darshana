@@ -39,6 +39,8 @@
 - Corrected there: five people died at Mao, three on the spot and two of their wounds (the page said three). Not found: the telegram in its first printing, because that volume of Patel’s letters cannot be opened, and any count or report made at Mao at the time. Two newspapers from New Zealand of October 1949 could not be read.
 - **Chapter 3, [Two weeklies against the government](https://shyamun.github.io/Bharatha_Darshana/#3-two-weeklies)**: 1,601 words in ten parts, before that about 420. New are the empty page of Organiser, the letters of Nehru and Patel, the student Champakam Dorairajan and the maharaja of Darbhanga, the quarrel over the one word “reasonable”, and the last debate about ghosts.
 - Corrected there: nothing was wrong, the days of the judgments and of the vote are now named. Not clear: whether the newspapers stopped for a day in July 1951. One source says that the editors asked for it, another that they put it off.
+- **[The first vote of a free people](https://shyamun.github.io/Bharatha_Darshana/#3-first-election)**: 1,518 words in nine parts, before that about 440. New are how the list of voters was made from 1947 on, the man who asked Nehru for time, the signs and the boxes, Nehru’s 25,000 miles, Shyam Saran Negi, the days of January 1952 in a newspaper of the week, and who won and lost.
+- Corrected there: the page said that fewer than half of the voters came. The 45.7 percent counts votes, and in 86 districts everybody had two. Counted in people it was a little more than half. Not found: volume I of the commission’s report, which tells the whole work in its own words.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
