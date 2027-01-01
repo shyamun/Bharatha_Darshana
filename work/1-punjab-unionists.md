@@ -1,5 +1,5 @@
 # 1/punjab-unionists
-2027-01-01 claude/blissful-mayer-udr1ch facts
+2027-01-01 claude/blissful-mayer-udr1ch english
 
 Sources: [K] Tahir Kamran, Journal of Punjab Studies 14:2 · [A] Maqbool Ahmad Awan, JRSP 54:2 (2017) · [S] Syed/Baraich/Khan, Jinnah-Sikandar Pact, Pakistan Vision 16:1 · [C] Iqbal Chawla, Pakistan Vision 19:1 · [SH] Landed elite of Shahpur, JPUHS 34:1 (2021) · [VM] V. P. Menon, Transfer of Power in India · [M] Moon, Divide and Quit · [TP4, 5, 6, 7, 9] Transfer of Power · [WJ] Wavell’s journal · BC = The Bombay Chronicle (archive.org india.history.resource.N) · W = Wikipedia.
 
