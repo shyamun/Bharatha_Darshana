@@ -49,6 +49,8 @@
 - Corrected there: nothing was wrong. Unclear is how many people died in the firing in Travancore in August 1954: the accounts give four, seven, nine and ten. Not found: a newspaper of 1 November 1956 from Bangalore.
 - **[Land for the tiller](https://shyamun.github.io/Bharatha_Darshana/#3-land-for-the-tiller)**: 1,237 words in nine parts, before that about 430. New are how the old rents worked, Nehru’s words of 1 July 1952, how landlords kept their fields, the walkout over the jagirs in Rajasthan, the morning in Pochampally, the tenants of Kagodu in Karnataka, the first whole village that gave its land, the two days at Yelwal and the speech of Charan Singh at Nagpur.
 - Corrected there: nothing was wrong. Unclear is how much land Ramachandra Reddy owned when he gave 100 acres: one account says 200 acres, another 3,500. Not found: a newspaper of 1951 on Kagodu, and the record of the session at Nagpur.
+- **[The plan and the permit](https://shyamun.github.io/Bharatha_Darshana/#3-plans-and-swatantra)**: 1,200 words in eight parts, before that about 430. New are Nehru at the Bhakra dam and the families who lost their homes there, the professor behind the second plan and the one economist who warned, the Russian engineers of Bhilai, how the licences worked with numbers, Feroze Gandhi’s own figures on the Mundhra shares, the foreign money crisis of 1958 and the day in Madras when Swatantra got its name.
+- Corrected there: nothing was wrong. Unclear: the date of the speech at Bhakra is given only as July 1954. Left out is the much told story of the computers of Calcutta, because no page with the facts could be read.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
