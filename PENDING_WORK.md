@@ -24,7 +24,7 @@ Last updated: 1 January 2027.
 
 ## 2. Where things stand
 
-Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth. Seventeen of the nineteen are told in full by now. The two others, *One Bengal or two?* and *Travancore declares itself a country*, come next, and after them the page of the chapter.
+Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth. All nineteen are told in full by now. The page of the chapter itself is still to come.
 
 Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states.
 
