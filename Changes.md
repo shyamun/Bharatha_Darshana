@@ -57,6 +57,8 @@
 - Corrected there: nothing was wrong. Not found: how many died in the first camps, and the Indian note of 30 April 1959 in full.
 - **[The war with China](https://shyamun.github.io/Bharatha_Darshana/#3-china-war)**: 1,629 words in twelve parts, before that about 430. New are the surrounded Gurkhas at Galwan, Nehru’s words at the airport, the dark morning at the Namka Chu, Tawang under the Chinese, the gold of Punjab, the camp at Deoli, Walong and Se La, the company of Rezang La, the two letters to Kennedy, the last night of Tezpur, the prisoners in Tibet and the song that made Nehru weep.
 - Corrected there: nothing was wrong. Unclear: how many were held at Deoli, 3,000 or more than 7,000, and how many fell at Rezang La, 110 or 114. Not found: Nehru’s two letters themselves, and the whole of the secret report.
+- **[Three annas a day](https://shyamun.github.io/Bharatha_Darshana/#3-three-annas)**: 1,199 words in seven parts, before that about 430. New are the goldsmiths who lost their work, why Upadhyaya lost in Jaunpur, the march past Parliament, how Lohia worked out his number step by step, Nehru’s own words in answer, the sleepers on his benches, how Kamaraj came to his plan and what became of those who had to go, and the first line of poverty of 1962.
+- Corrected there: nothing was wrong. Not found: how many goldsmiths took their own lives, which the government itself did not know.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
