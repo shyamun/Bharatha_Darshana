@@ -449,7 +449,10 @@ def check_event(path, chapter, local=False):
         err(w, "start must look like 1942-08-08")
 
     check_neutral(f"{w}.oneLine", ev.get("oneLine"))
-    size = next_story.BEFORE["state" if local else "centre"] if "again" in ev else next_story.STATE if local else next_story.CENTRE
+    size = next_story.STATE if local else next_story.CENTRE
+    if "again" in ev:
+        before = next_story.BEFORE["state" if local else "centre"]
+        size = (before[0], size[1], before[2], size[3])
     told = check_story(f"{w}.story", ev, size, "event")
     check_news(ev)
     for i, step in enumerate(ev["facts"]["steps"]):
