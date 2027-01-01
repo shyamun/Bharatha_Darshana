@@ -8,6 +8,7 @@
 - Corrected there: the page said that with the opening of Rajasthan in March 1949 no kingdom was left. Some were still there. Now it names January 1950, when the constitution began. New under “What is disputed”: did Jinnah really hand over a blank sheet?
 - **[The first war over Kashmir](https://shyamun.github.io/Bharatha_Darshana/#2-kashmir-war)**: 1,529 words in eleven parts, before that about 400. New are Mountbatten’s four days with the maharaja in June, the rising in Poonch, Brigadier Rajinder Singh, V. P. Menon’s night in Srinagar and what Hari Singh had ordered his aide, the convent of Baramulla, Jinnah’s order that was taken back, the talks of Lahore, Brigadier Usman, and the tanks on Zoji La.
 - Corrected there: the first soldiers landed at Srinagar at about twenty to ten, not at nine, and the raiders were then at Baramulla, some 35 miles away.
+- **[The last fast and three shots](https://shyamun.github.io/Bharatha_Darshana/#2-gandhis-last-fast)**: 1,592 words in ten parts, before that about 400. Nearly all of it was read anew in the second volume of Pyarelal, Gandhi’s secretary: why he began, the ministers around his bed, “Let Gandhi die”, the missing signatures, Nehru’s secret fast, the professor’s warning, the last walk, and Mountbatten’s quick answer to the crowd. New under “What is disputed”: was Godse still a member of the RSS?
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
