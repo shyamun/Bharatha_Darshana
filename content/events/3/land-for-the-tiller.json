@@ -1,5 +1,6 @@
 {
  "id": "land-for-the-tiller",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 6,
  "when": "1950 – 1959",
@@ -41,16 +42,45 @@
  "oneLine": "The old landlords lose their rents. A disciple of Gandhi walks from village to village and asks the rich for land. Then Nehru wants farmers to plough together, and his own party will not follow him.",
  "story": [
   {
+   "h": "The men in between",
+   "d": "Before 1950",
+   "p": [
+    {
+     "t": "On more than half of the farmland of British India the farmer did not pay his tax to the government. He paid rent to a landlord, the zamindar, and the landlord passed a share of it on. The British had set it up like that some 150 years before. Often others stood in between, each of whom took something. There were places with dozens of such layers. The Congress had promised the farmers that all this would end with freedom. Now it governed, and they waited.",
+     "s": [
+      "k-ignou-land",
+      "p-nehru-520701",
+      "w-landreform"
+     ]
+    }
+   ]
+  },
+  {
    "h": "The end of the zamindars",
    "d": "1950 to 1952",
    "p": [
     {
-     "t": "In many parts of India the farmer paid his rent to a landlord, who passed a share of it on to the government. In the first years of the republic state after state did away with these middlemen. When a court {#3-two-weeklies|struck down such a law in Bihar}, {jawaharlal-nehru|Nehru} changed the Constitution. The landlords were paid for the rents they lost, 414 crore rupees in seven states alone. And they could keep the fields that they called their own farm.",
+     "t": "In the first years of the republic state after state passed a law against the middlemen. The landlords went to court. In Bihar the judges {#3-two-weeklies|struck the law down}. Then {jawaharlal-nehru|Nehru} changed the Constitution, and in May 1952 the Supreme Court let the law of Uttar Pradesh stand too. On 1 July 1952 it came into force. Nehru spoke to farmers in Modinagar that day. He called it a “great peaceful revolution”. It reminded him of the day when India became free. Some two crore farmers in the whole country no longer had a lord above them, only the state.",
      "s": [
-      "w-landreform",
       "w-first-am",
       "k-first75",
-      "l-ems-peas3"
+      "p-nehru-520701",
+      "k-ignou-land"
+     ]
+    },
+    {
+     "t": "The landlords were paid for the rents they lost, 414 crore rupees in seven states alone. And they could keep the fields that they called their own farm. That was the loophole. Many threw out the people who had ploughed those fields for years and had nothing in writing. Others put land in the names of sons, cousins or people who did not exist. In Bihar landlords kept back their papers, and it took about seven years until the law was carried out.",
+     "s": [
+      "l-ems-peas3",
+      "k-ignou-land"
+     ]
+    },
+    {
+     "t": "It was hardest in Rajasthan, where Rajput lords, the jagirdars, had ruled over villages for centuries. The Jana Sangh had won eight seats in the assembly there, most of them with such men. In 1952 the law against the jagirs came up. The party told its members to vote for it. Six of the eight walked out of the party instead. {bhairon-singh-shekhawat|Bhairon Singh Shekhawat}, a Rajput himself, stayed. Later he was three times chief minister.",
+     "s": [
+      "k-rawal",
+      "r-gupta-shekh",
+      "r-ddu-sarma"
      ]
     }
    ]
@@ -60,20 +90,49 @@
    "d": "18 April 1951",
    "p": [
     {
-     "t": "{vinoba-bhave|Vinoba Bhave}, a disciple of {mahatma-gandhi|Gandhi}, was walking through Telangana, where {#2-communist-revolt|communists had fought the landlords} for years. In the village of Pochampally forty Dalit families told him that they needed land. He asked the villagers if they could not help. A landowner, Ramachandra Reddy, stood up and offered 100 acres. Vinoba saw a sign in it. He walked on, from village to village, for thirteen years, and asked the rich to give.",
+     "t": "The poorest gained nothing by these laws. They had no field at all and lived by working for others. In April 1951 {vinoba-bhave|Vinoba Bhave}, 55, a disciple of {mahatma-gandhi|Gandhi}, was walking through Telangana, where {#2-communist-revolt|communists had fought the landlords} for years. On the 18th he came to the village of Pochampally. He went first to the huts of the Dalits. What did they need? Land, said the forty families. Eighty acres would do.",
      "s": [
-      "w-bhoodan",
-      "k-cholkar"
+      "k-mkg-pochampally",
+      "k-dc-vrr",
+      "k-cholkar",
+      "n-bc-1951-06-10"
+     ]
+    },
+    {
+     "t": "He had no land. So he put the question to the village that had gathered around him: could nobody help? A landowner named Ramachandra Reddy stood up and offered 100 acres. It was his father’s wish to give something away, he said. How much he owned himself is told differently: 200 acres, says one account, 3,500, says another. Vinoba had found his work. He walked on through Telangana, and in 58 days 200 villages gave him more than 12,000 acres.",
+     "s": [
+      "k-mkg-pochampally",
+      "k-cholkar",
+      "w-bhoodan"
      ]
     }
    ]
   },
   {
-   "h": "A country promises",
-   "d": "1954 to 1957",
+   "h": "A measure for grain",
+   "d": "Kagodu, 1951",
    "p": [
     {
-     "t": "In 1954 the socialist {jayaprakash-narayan|Jayaprakash Narayan} gave his life to the movement. By then 28 lakh acres had been promised, but only 56,000 handed out. In 1957 the President, Nehru and nearly all the top leaders of the country met Vinoba in Karnataka and praised his newest idea: villages that own all their land together.",
+     "t": "In the same weeks other farmers did not wait for gifts. In Kagodu, a hamlet near Sagara in today’s Karnataka, tenants quarrelled with their landlords over a grain measure. They said that the landlords lent with a small one and took back with a large one. In April 1951 the tenants were kept from the fields, and their ploughs were taken away. Day after day they walked onto the land and were arrested. H. Ganapathiyappa led them, a man who had sat in British jails. In June the socialist {ram-manohar-lohia|Ram Manohar Lohia} came and was arrested too. It ended with a compromise. What stayed was a cry: the tiller is the owner.",
+     "s": [
+      "k-week-kagodu21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The walker",
+   "d": "1951 to 1954",
+   "p": [
+    {
+     "t": "Vinoba walked to Delhi, and then for thirteen years from village to village. Princes gave too, the raja of Ramgarh alone two lakh acres. In May 1952 all the landowners of Mangroth in Uttar Pradesh gave everything they had. From then on he asked for whole villages too, which would own their land in common. He called that gramdan, the gift of a village. In Bihar he asked for a sixth of the farmland. He was promised 22 lakh acres there, more than anywhere else.",
+     "s": [
+      "k-cholkar",
+      "w-bhoodan"
+     ]
+    },
+    {
+     "t": "In April 1954 the movement met at Bodh Gaya. {jayaprakash-narayan|Jayaprakash Narayan}, a leader of the socialists, stood up and gave his life to the movement. He was through with party politics. Some 700 others did the same. By then 28 lakh acres had been promised, and 56,000 handed out.",
      "s": [
       "k-cholkar",
       "l-jp-ssd"
@@ -82,18 +141,54 @@
    ]
   },
   {
-   "h": "Should farmers plough together?",
-   "d": "January to March 1959",
+   "h": "The meeting at Yelwal",
+   "d": "September 1957",
    "p": [
     {
-     "t": "At Nagpur the Congress asked for a limit on the land of one family, and for joint farms: the fields of a village pooled and worked together. Nehru’s own party was split over it. {charan-singh|Charan Singh}, who had ended the landlords of Uttar Pradesh, was against it. {n-g-ranga|N. G. Ranga} left the party. {minoo-masani|Minoo Masani} warned the Lok Sabha of civil war. Nobody will be forced, said Nehru. In March the House agreed to joint farms for those who wanted them. No law ever followed.",
+     "t": "In September 1957 President {rajendra-prasad|Rajendra Prasad}, Nehru and nearly all the top leaders of the country came to a village near Mysore to sit with the old man. For two days they talked behind closed doors about villages that own their land together. Then they praised the idea and promised help. But gifts were slow to become fields. Papers were missing, and some of the land lay in rivers, on hills or in court. By 1962 some 42 lakh acres had been promised, and 11 lakh of them had reached a landless family.",
+     "s": [
+      "k-cholkar",
+      "n-bc-1957-09-22",
+      "k-print-bhoodan22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nagpur",
+   "d": "January 1959",
+   "p": [
+    {
+     "t": "Nehru was thinking of something larger. Most farms were tiny. “A one-acre land will always keep its owner in semi-starvation,” he said. In January 1959 the Congress met at Nagpur. It asked for a limit on the land of one family. And it named a goal: the fields of a village pooled and worked together, with everybody paid for his work and for his land. The limit had been talked about for years. Fewer than five in a hundred farmers held more than a third of all land, Parliament heard that spring, and two thirds of them shared less than 15 per cent.",
+     "s": [
+      "p-ls-1959-02-19",
+      "p-ls-1959-02-16",
+      "p-ls-1959-03-28"
+     ]
+    },
+    {
+     "t": "A minister from Uttar Pradesh got up against it: {charan-singh|Charan Singh}, who had carried through the law that ended the landlords there. A farmer works hard because the field is his, he said. He spoke for an hour. A young delegate, Zail Singh, later India’s president, remembered that the mood in the hall turned. Nehru listened and smiled. Then he answered, and the delegates voted for him. In April Charan Singh left his ministry.",
+     "s": [
+      "k-print-chopra25",
+      "k-jaff-silent",
+      "w-charan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nobody will be forced",
+   "d": "February to March 1959",
+   "p": [
+    {
+     "t": "{n-g-ranga|N. G. Ranga} left the Congress over it. In the Lok Sabha {minoo-masani|Minoo Masani} warned of civil war and bloodshed. Poland and Yugoslavia had tried such farms, he said, and given the land back. Nehru was hurt. He firmly believed in joint farming, he said, but only “by consent, not otherwise”. He would go from field to field and beg. On 28 March the House agreed to joint farms for those who wanted them. No law ever followed. A limit on the land of one family was made by one state that summer, {#3-kerala-1959|communist Kerala}. Seven weeks later its government was dismissed. Before the year was out Ranga, Masani and {c-rajagopalachari|Rajagopalachari} had {#3-plans-and-swatantra|a party of their own}.",
      "s": [
       "p-ls-1959-02-16",
       "p-ls-1959-02-19",
       "p-ls-1959-03-28",
-      "k-jaff-silent",
-      "w-charan",
-      "w-ranga"
+      "w-ranga",
+      "r-masani-raju",
+      "l-ems-28"
      ]
     }
    ]
@@ -103,12 +198,15 @@
    "d": "Afterwards",
    "p": [
     {
-     "t": "The anger over Nagpur helped to give birth to {#3-plans-and-swatantra|a new party}. About 25 lakh acres of the land promised to Vinoba were really given out. The laws that set a limit moved some 50 lakh acres more. Many owners had written their fields in the names of children and relatives.",
+     "t": "About 25 lakh acres of the land promised to Vinoba were really given out. In Bihar officials were still looking for usable fields in 2022. Some of the villages that gave everything still own their land together, and in Rajasthan people complain that no bank will lend them money on it. The laws that set a limit for one family moved some 50 lakh acres more, in all of India, in half a century. Many owners had written their fields in the names of children and relatives. In a few states the cry of Kagodu became law all the same, in Kerala and, in 1974, {#4-karnataka-1973|in Karnataka}.",
      "s": [
       "k-cholkar",
+      "k-print-bhoodan22",
+      "k-print-gramdan",
       "w-landreform",
       "p-cpi-vol7",
-      "r-masani-raju"
+      "k-ignou-land",
+      "k-week-kagodu21"
      ]
     }
    ]
@@ -128,7 +226,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-bc-1957-09-22"
    ],
@@ -139,7 +237,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 7,
    "s": [
     "n-ew-1959-05-02"
    ],
@@ -557,6 +655,7 @@
   "c-rajagopalachari",
   "n-g-ranga",
   "charan-singh",
-  "jawaharlal-nehru"
+  "jawaharlal-nehru",
+  "rajendra-prasad"
  ]
 }
