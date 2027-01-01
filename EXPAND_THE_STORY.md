@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *The night of 22 December* (Chapter 2, Uttar Pradesh), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 14 more, on 1 January 2027.
 
 **Next:**
 
 1. The event *Travancore declares itself a country* (Chapter 1, Kerala).
-2. The event *The night of 22 December* (Chapter 2, Uttar Pradesh).
-3. The event *Driven out of Alwar* (Chapter 2, Rajasthan).
-4. The event *The burning houses* (Chapter 2, Maharashtra).
-5. The event *New Year’s Day at Kharsawan* (Chapter 2, Jharkhand).
+2. The event *Driven out of Alwar* (Chapter 2, Rajasthan).
+3. The event *The burning houses* (Chapter 2, Maharashtra).
+4. The event *New Year’s Day at Kharsawan* (Chapter 2, Jharkhand).
+5. The event *A party born in the rain* (Chapter 2, Tamil Nadu).
 
 **How far:** 35 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 17 of 23, and 6 told that will be made longer. Chapter 3: 0 of 24, and 24 told that will be made longer.
 
