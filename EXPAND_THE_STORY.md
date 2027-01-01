@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *A handful of rice* (Chapter 3, West Bengal), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
+**Being worked on:** The event *A handful of rice* (Chapter 3, West Bengal), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts); the event *Two brothers, one city* (Chapter 3, Maharashtra), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 37 more, on 1 January 2027.
 
 **Next:**
 
 1. The event *Travancore declares itself a country* (Chapter 1, Kerala).
-2. The event *Two brothers, one city* (Chapter 3, Maharashtra).
-3. The event *Whose tongue in Assam?* (Chapter 3, Assam).
-4. The event *“Our health is not good”* (Chapter 3, Madhya Pradesh).
-5. The event *A vow at the Golden Temple* (Chapter 3, Punjab).
+2. The event *Whose tongue in Assam?* (Chapter 3, Assam).
+3. The event *“Our health is not good”* (Chapter 3, Madhya Pradesh).
+4. The event *A vow at the Golden Temple* (Chapter 3, Punjab).
+5. The event *Fourteen years, thirty-six hours* (Chapter 3, Goa).
 
 **How far:** 58 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 23 of 23. Chapter 3: 17 of 24, and 7 told that will be made longer.
 
