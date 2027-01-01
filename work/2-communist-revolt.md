@@ -1,9 +1,0 @@
-# 2/communist-revolt
-2027-01-01 claude/events-one-by-one english
-
-- Overstreet/Windmiller pp. 270-308 (pictures n280-n318): congress 28 Feb - 6 March 1948, 632 of 919 delegates, 565 whole-timers, 4 or 5 of 75 from Telangana; Yugoslavs Dedijer and Zogovic active, no Soviet guest; Joshi's hour of self-criticism ("betrayer", "coward"), the only official nominee not elected; thesis of 95 pages; 26 March West Bengal ban, then Mysore, Indore, Bhopal, Chandernagore, later Madras, Hyderabad, Travancore-Cochin; Dange, Basu, Muzaffar Ahmed arrested; top leaders first left free, then hiding; August 1948 secret letter: general strike within six months; AIRF settled; home ministry's booklet 1949 (manual for shock brigades, bank and train robbery, acid bulbs, murder of police and rival union men); party's own admission of Sept 1950 (p. 280); Andhra membership 21,000 to 7,000; Cominform article 27 Jan 1950; May 1950 Ranadive removed, Rao; party from nearly 100,000 to 20,000 (Ghosh, Dange, Ghate, Sept 1950); British letter; April/May 1951 draft programme, Ajoy Ghosh; October 1951 conference.
-- Railway strike: Documents vol. VI (p-cpi-vol6): planned 1 January 1949, put off; more than 2,000 railwaymen arrested says the party; Times of India 800 in 48 hours.
-- 27 April 1949 Calcutta: police fired on a march for the release of prisoners, Amiya Dutta of the women's organisation killed (AIDWA page; no total there).
-- Salem jail 11 February 1950: 22 prisoners killed, about 19 from Malabar (Wikipedia citing The Hindu 25 Aug 2025; People's Democracy 3 May 2020); government says rioting prisoners, committee of enquiry, findings accepted in May (Indian Daily Mail 22 May 1950, only the beginning of the report readable).
-- Basu: quote "We felt this would harm the party".
-- Could not open: Papers Past (security check), Gopalan's chapter in full, findings of the Salem committee.
