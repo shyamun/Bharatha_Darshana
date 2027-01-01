@@ -69,6 +69,8 @@
 - Corrected there: nothing was wrong. Not found: the communists’ own account of the beatings that TIME wrote about, and the text of the article in Pravda.
 - **[Ninety-nine questions](https://shyamun.github.io/Bharatha_Darshana/#3-niyogi-1956)**: 923 words in seven parts, before that about 415. New are the kings’ own laws against conversion, the black flags at Jashpur and the schools set up against the schools of the priests, what Katju said in Delhi, how the six men worked, the nine Hindus of Madras who defended the missionaries, and what became of the report.
 - Corrected there: nothing was wrong. Wikipedia says that the report was finished in 1954; it is signed on 18 April 1956, and that stays. Not found: the full answer of the National Christian Council to the report.
+- **[Twenty-eight months](https://shyamun.github.io/Bharatha_Darshana/#3-kerala-1959)**: 1,248 words in eight parts, before that about 410. New are the first order and the 14,000 evictions it stopped, what teachers in private schools were really paid, the quarrel about the new history books, the killings of 1958, the first days of the struggle in Trivandrum and Cochin, the common grave at Angamaly, Nehru between his party and his own words, the white horse, and what is known about foreign money.
+- Corrected there: nothing was wrong. Unclear: where the fisherwoman Flory was shot. Not found: the whole report of the governor.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
