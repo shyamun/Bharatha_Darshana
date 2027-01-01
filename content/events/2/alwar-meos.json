@@ -1,5 +1,6 @@
 {
  "id": "alwar-meos",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 6,
  "state": "rajasthan",
@@ -33,29 +34,71 @@
  "story": [
   {
    "h": "Farmers between two faiths",
-   "d": "1932 to 1947",
+   "d": "Before 1947",
    "p": [
     {
-     "t": "South of Delhi live the Meos, farmers and herders. They are Muslims, and they kept many Hindu customs. Many of them were subjects of two princes, in Alwar and in Bharatpur. In 1932 and 1933 they had risen against heavy taxes. Soldiers shot more than thirty of them, and the British took Alwar away from its ruler for a time.",
+     "t": "South of Delhi, where the hills of the Aravalli begin, live the Meos, farmers and herders. They are Muslims, but a wedding used to need both the Muslim contract and the seven steps of the Hindus. Some of their clans say that they descend from Ram or from Krishna. Many of them were subjects of two princes, in Alwar and in Bharatpur. In January 1933 they rose against heavy taxes in Alwar. Soldiers shot more than thirty of them, and the British took the state away from its ruler for a time.",
      "s": [
+      "w-meo",
       "k-ashraf-wire",
       "r-org-mewat",
-      "k-alwar-wire",
-      "w-meo"
+      "k-alwar-wire"
      ]
     }
    ]
   },
   {
    "h": "The villages burn",
-   "d": "Summer 1947",
+   "d": "Spring to August 1947",
    "p": [
     {
-     "t": "In April 1947 {n-b-khare|N. B. Khare}, once a premier of the Congress and now its enemy, became premier of Alwar. In the next district Meos and Hindus were already fighting. In July and August villages burned on both sides. Then the soldiers of the princes and armed bands drove the Meos out. Tens of thousands stayed alive only by becoming Hindus. Khare himself reckoned them at 40,000 to 45,000 in Alwar.",
+     "t": "In the last months before {#1-partition-independence|Partition} everybody was afraid of everybody. Some Meos and men of the Muslim League wanted a land of their own, “Meostan”. In April 1947 {n-b-khare|N. B. Khare}, once a premier of the Congress and now its enemy, became premier of Alwar. In the next district Meos and Hindus were already fighting. In July and August villages burned on both sides. On 29 July three Hindus on their way to Alwar were shot dead. Meos looted the small town of Tijara and the village of Bahadurpur, and some who were in the army and the police of Alwar went over to them.",
      "s": [
       "r-khare",
-      "k-alwar-wire",
-      "k-mewat-scroll"
+      "r-org-mewat",
+      "k-alwar-wire"
+     ]
+    },
+    {
+     "t": "Then the two princely states struck with all their power. Alwar was divided into four parts, each under an army officer. Soldiers went from village to village, and armed bands went with them. Among them were neighbours of the Meos. At Tijara the army stood on a hill above the villages in the valley. Afterwards men dug graves for four days. Thousands fled to the Kala Pahar, the black mountain. An aeroplane from Bharatpur found them there and fired at them.",
+     "s": [
+      "k-mewat-scroll",
+      "k-oup-mewat"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A tuft of hair",
+   "d": "August 1947",
+   "p": [
+    {
+     "t": "Whoever wanted to stay had to become a Hindu. An officer told a historian later how it went: a village could show a white flag or be killed. The heads of the men were shaved except for a tuft of hair. They had to eat pork and swear on water of the Ganges. Khare himself reckoned the converted at 40,000 to 45,000 in Alwar.",
+     "s": [
+      "k-mewat-scroll",
+      "r-khare"
+     ]
+    },
+    {
+     "t": "Nobody counted the dead. The Meos have two words for that summer, “the running” and “the killing”. The rest fled, most of them over the border of the states into the district of Gurgaon.",
+     "s": [
+      "k-oup-mewat",
+      "k-mewat-scroll",
+      "k-ankit-meos"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The long column",
+   "d": "September to November 1947",
+   "p": [
+    {
+     "t": "There they sat in camps and were to go on to Pakistan. On 20 September their leader, Yasin Khan, led a delegation to {mahatma-gandhi|Gandhi} in Delhi. They would rather die than go to Pakistan, the Meos said. Many others saw no choice. On 17 November an Englishman met a column of about 80,000 people on the road to the border. A day later he saw some 10,000 of them coming back.",
+     "s": [
+      "k-mewat-gandhi",
+      "k-ankit-meos",
+      "p-pyarelal"
      ]
     }
    ]
@@ -65,10 +108,11 @@
    "d": "19 December 1947",
    "p": [
     {
-     "t": "Many Meos were on their way to Pakistan. {mahatma-gandhi|Gandhi} had met them in a camp in Delhi. In December he drove to their village Ghasera, south of the capital, and asked them to stay. They were the backbone of the country, he said. Many stayed. The village keeps the day every year.",
+     "t": "On 19 December Gandhi drove to Ghasera, a Meo village south of Delhi. His voice did not count as much as it once had, he told the crowd. Otherwise not one Muslim would have had to leave India, and not one Hindu or Sikh his home in Pakistan. He asked them to stay. They were the backbone of the country, he said. Many stayed. The Meos still keep the day every year.",
      "s": [
-      "p-pyarelal",
+      "n-bc-1947-12-21",
       "k-mewat-gandhi",
+      "p-pyarelal",
       "w-meo"
      ]
     }
@@ -76,17 +120,49 @@
   },
   {
    "h": "A kingdom ends",
-   "d": "1948 and 1949",
+   "d": "Winter 1947 to 1949",
    "p": [
     {
-     "t": "Six weeks later {#2-gandhis-last-fast|Gandhi was dead}. Rumours said that some of the plotters had hidden in Alwar. On 7 February Delhi took over the state and kept its ruler and Khare in the capital. An inquiry cleared them both. In summer Vinoba Bhave asked for land for the Meos before the rains came. Alwar and Bharatpur went into Rajasthan. The census of 1951 showed what had happened: in Alwar Muslims had been 26 of 100 people, and now they were 6.",
+     "t": "{vallabhbhai-patel|Patel} had warned both princes and Khare in October to keep the peace. Then English friends told his official V. P. Menon that the Muslims there would be wiped out or driven away. Menon went to Alwar in secret. He came back convinced that Khare had to go. But it took {#2-gandhis-last-fast|the murder of Gandhi} to make Delhi act. Rumours said that some of the plotters had hidden in Alwar. On 7 February 1948 Menon took over the state. Its ruler and Khare had to stay in the capital. An inquiry cleared them both, and later also the ruler of Bharatpur.",
      "s": [
       "p-menon",
       "r-khare",
+      "n-bc-1948-02-08"
+     ]
+    },
+    {
+     "t": "It had been about the murder, not about the villages. For those nobody ever stood before a judge. In March 1948 both states went into a new union and a year later into Rajasthan.",
+     "s": [
       "k-mewat-scroll",
-      "p-patel6",
-      "k-alwar-wire",
-      "w-matsya"
+      "w-matsya",
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Home without land",
+   "d": "1948 to 1950",
+   "p": [
+    {
+     "t": "In the meantime Hindus and Sikhs who had lost everything in Pakistan lived on the fields of the Meos. Who had the better right? People who had only gone away for a time were “entitled to have their property restored”, {jawaharlal-nehru|Nehru} let it be known in May 1948. Patel thought it had been a mistake to keep the Meos in Gurgaon at all. Vinoba Bhave, a follower of Gandhi, went from camp to camp. He asked for land before the rains came. A committee was set up and counted 19,525 families in need.",
+     "s": [
+      "k-ankit-meos",
+      "p-patel6"
+     ]
+    },
+    {
+     "t": "It did not get easier. In April 1948 Yasin Khan was arrested in Delhi and held for a month without a charge. “I am not a Communist,” he wrote. In August Patel warned that the return was a “serious risk”. About 6,500 Meos had fled as far as Hyderabad and did not dare to come back. Others did not wait for any committee. By the spring of 1949 some 27,000 had gone home to Bharatpur without papers. Many worked as labourers on what had been their own fields.",
+     "s": [
+      "k-ankit-meos"
+     ]
+    },
+    {
+     "t": " In 1949 the officials had looked through claims for 70,000 acres and given back 14,000. The census of 1951 showed what had happened. In Alwar, Muslims had been 26 of every 100 people ten years before. Now they were 6. In June 1949 Nehru wrote that there was “a great deal of loose talk about a secular state”.",
+     "s": [
+      "k-ankit-meos",
+      "k-mewat-scroll",
+      "k-alwar-wire"
      ]
     }
    ]
@@ -94,7 +170,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-bc-1947-12-21"
    ],
@@ -106,7 +182,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 6,
    "s": [
     "n-bc-1948-02-08"
    ],
@@ -151,6 +227,13 @@
     ]
    },
    {
+    "d": "17 November 1947",
+    "t": "About 80,000 Meos are on the road to Pakistan. A day later some 10,000 of them turn back.",
+    "s": [
+     "k-ankit-meos"
+    ]
+   },
+   {
     "d": "19 December 1947",
     "t": "Gandhi comes to the village of Ghasera and asks the Meos to stay in India.",
     "s": [
@@ -167,9 +250,10 @@
    },
    {
     "d": "June 1948",
-    "t": "Vinoba Bhave asks for land for the Meos before the rains come. A committee is set up.",
+    "t": "Vinoba Bhave asks for land for the Meos before the rains come. A committee is set up. In September it counts 19,525 families in need.",
     "s": [
-     "p-patel6"
+     "p-patel6",
+     "k-ankit-meos"
     ]
    },
    {
@@ -428,9 +512,10 @@
  "disputed": [
   {
    "q": "How many died?",
-   "t": "Nobody counted. One historian names 30,000 dead in Bharatpur alone, another estimate is 82,000 for both states. Khare says that both sides lost people and gives no number.",
+   "t": "Nobody counted. One historian names 30,000 dead in Bharatpur alone, another 50,000 for both states, and there is an estimate of 82,000. In his memoirs Khare gives no number. Before an inquiry, it is said, he spoke of 15,000 in Alwar.",
    "s": [
     "k-mewat-gandhi",
+    "k-mewat-scroll",
     "k-alwar-wire",
     "r-khare"
    ]
@@ -452,6 +537,7 @@
   "m-s-golwalkar",
   "vinayak-damodar-savarkar",
   "mahatma-gandhi",
-  "vallabhbhai-patel"
+  "vallabhbhai-patel",
+  "jawaharlal-nehru"
  ]
 }
