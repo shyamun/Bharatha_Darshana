@@ -55,6 +55,8 @@
 - Corrected there: the story had half a million people at his cremation, from Wikipedia. The police reports say about 400,000, a later writer a million; this now stands under what is disputed. Not found: an open page with Gandhi’s words of October 1935, and the letters with Nehru in an official print.
 - **[The Dalai Lama comes to India](https://shyamun.github.io/Bharatha_Darshana/#3-tibet-1959)**: 1,165 words in nine parts, before that about 420. New are his eleven weeks in India in 1956, the night flight and the border on a yak’s back, the soldier who was not allowed to speak to him, the four hours with Nehru, the protest in Bombay and the Chinese warning of two fronts, the vote of the United Nations, the refugees in the camps and on the roads, and how Dharamshala and Bylakuppe were found.
 - Corrected there: nothing was wrong. Not found: how many died in the first camps, and the Indian note of 30 April 1959 in full.
+- **[The war with China](https://shyamun.github.io/Bharatha_Darshana/#3-china-war)**: 1,629 words in twelve parts, before that about 430. New are the surrounded Gurkhas at Galwan, Nehru’s words at the airport, the dark morning at the Namka Chu, Tawang under the Chinese, the gold of Punjab, the camp at Deoli, Walong and Se La, the company of Rezang La, the two letters to Kennedy, the last night of Tezpur, the prisoners in Tibet and the song that made Nehru weep.
+- Corrected there: nothing was wrong. Unclear: how many were held at Deoli, 3,000 or more than 7,000, and how many fell at Rezang La, 110 or 114. Not found: Nehru’s two letters themselves, and the whole of the secret report.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
