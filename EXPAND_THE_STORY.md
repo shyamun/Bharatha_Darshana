@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *So let us go to the polls* (Chapter 5), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 84 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 85 more, on 1 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Peace, signed by the brother* (Chapter 5, Nagaland).
 5. The event *The tailor and the farmer* (Chapter 5, Telangana).
 
-**How far:** 105 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 8 of 22.
+**How far:** 106 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 9 of 22.
 
 ### Pages of the chapters
 
