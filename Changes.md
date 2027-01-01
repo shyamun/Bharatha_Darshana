@@ -1,5 +1,10 @@
 # Changes
 
+## 0.34: The events of Chapter 2, told in full (begun on 1 January 2027)
+
+- **[A cabinet of rivals, a city of refugees](https://shyamun.github.io/Bharatha_Darshana/#2-cabinet-of-rivals)**: 1,307 words in eight parts, before that about 420. New are how the list of ministers was made, the empty envelope of the first night, Ambedkar’s surprise, the secret committee that governed Delhi in September 1947, Nehru among the looters, the guns and the rumours about guns, the camps of the Muslims and those of the Hindus and Sikhs, and the flight over the roads of Punjab. The main sources are volume 12 of *The Transfer of Power*, the diary of Mountbatten’s press man, Pyarelal, studies of Gyanendra Pandey and Pippa Virdee, and *The Bombay Chronicle*. Two more of its reports stand in the story.
+- Corrected there: on the first day the cabinet had thirteen ministers beside Nehru (the page said fifteen). New under “What is disputed”: did Nehru leave Patel out of his first list?
+
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
 - **[One Bengal or two?](https://shyamun.github.io/Bharatha_Darshana/#1-one-bengal-or-two)**: 2,236 words in twelve parts, before that about 280. New are the first cut of 1905, the petitions with their thumb-prints and the poll of a newspaper, the meeting at Tarakeswar, Suhrawardy’s “I speak for Bengal” and the questions that he left open, Gandhi’s offer to serve him as his secretary, the evening at Sarat Bose’s house, those who were against it in every camp, the two radio speeches that Mountbatten had recorded, the last letters, and 20 June from the official record with the names of all who voted. The main sources are that record, volumes 10 and 11 of *The Transfer of Power*, Pyarelal, the two books of Joya Chatterji, and *The Bombay Chronicle* of April to June 1947. Two more of its reports stand in the story, 14 new sources.
