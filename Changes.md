@@ -27,6 +27,8 @@
 - Corrected there: Kishangarh has its days now, 16 to 19 March 1949. The sources do not agree on who came with the cannon, the army or the forces of the state.
 - **[The night of 22 December](https://shyamun.github.io/Bharatha_Darshana/#2-ayodhya-1949)**: 906 words in eight parts, before that about 305. New are the two prayers in one yard before 1949, the graves of November and the beating of Akshay Brahmachari, what old witnesses told about the night, Nayar’s message and his two letters, the letters of Nehru and Patel, and the court’s first order of January 1950.
 - New under “What is disputed”: who wrote the police report and when. Not found: a newspaper of those weeks that reports the night.
+- **[Driven out of Alwar](https://shyamun.github.io/Bharatha_Darshana/#2-alwar-meos)**: 894 words in seven parts, before that about 315. New are how the two states did it in August 1947, the column of 80,000 people on the road to Pakistan, Menon’s secret journey to Alwar, and the long quarrel about the fields from 1948 to 1949.
+- Corrected there: under “What is disputed” the number that Khare is said to have given to an inquiry, 15,000 dead in Alwar, now stands beside the three estimates. Not found: a count made at the time.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
