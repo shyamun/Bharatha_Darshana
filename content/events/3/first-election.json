@@ -1,5 +1,6 @@
 {
  "id": "first-election",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 2,
  "when": "October 1951 – February 1952",
@@ -39,14 +40,61 @@
  "oneLine": "Seventeen crore people, most of whom cannot read, may choose their rulers for the first time. A new party is born for the occasion, and another comes out of jail and hiding.",
  "story": [
   {
-   "h": "A list of seventeen crore names",
+   "h": "A list that did not exist",
+   "d": "November 1947 to 1951",
+   "p": [
+    {
+     "t": "Under the British only people with property or a taxable income could vote, about three crore. The makers of {#2-constitution|the Constitution} wanted a vote for every man and woman of 21, rich or poor, whether they could read or not. Only about 18 in 100 could. And nobody had a list of who they all were. The work on it began in November 1947, while refugees were still crossing the new borders and hundreds of princely states had yet to join. Who was a citizen of India at all? No law said it yet. Officials went from house to house all the same.",
+     "s": [
+      "k-shani-intro",
+      "k-lhi-election",
+      "k-hindu-1951"
+     ]
+    },
+    {
+     "t": "A refugee had only to declare that he meant to stay, and was written down. By the end the list had more than 17 crore names, almost half of all the people of India. Typists made clean copies, 16,500 of them, hired for six months. They used 380,000 reams of paper. Most people on the list had never voted for anything in their lives.",
+     "s": [
+      "k-hindu-1951",
+      "w-election51",
+      "k-shani-intro",
+      "p-eci-leap"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man who asked for time",
    "d": "1950 and 1951",
    "p": [
     {
-     "t": "Under the British only people with property or a taxable income could vote. Now every man and woman of 21 had a vote, though only about 18 in 100 Indians could read. Nobody even had a list of who they all were. Sukumar Sen, the first election commissioner, sent people from door to door, and 16,500 clerks typed the names. Some 28 lakh women were left off, because they would only say whose wife or mother they were.",
+     "t": "In March 1950 Sukumar Sen became the first chief election commissioner. {jawaharlal-nehru|Nehru} hoped for an election in the spring of 1951. Sen asked him to wait. He had to fill some 4,500 seats at one stroke, 489 in the Lok Sabha in Delhi and the rest in the states. And he had a trouble of his own with the list. In the north many women would not tell a stranger their name. They were written down as A’s mother or B’s wife. Without a name there is no vote, Sen decided. He gave Bihar an extra month, and appeals went out. Still 28 lakh women were struck off. He was not sorry for the outcry. It was a good thing, he found, if it broke the old custom.",
+     "s": [
+      "k-guha-extracts",
+      "k-hindu-1951",
+      "k-dh-names"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two oxen and a lamp",
+   "d": "Summer and autumn 1951",
+   "p": [
+    {
+     "t": "How does a person vote who cannot read? Sen’s answer was pictures. At the end of July 1951 the parties met him and chose their signs. They had to be things that everybody knows from daily life. The cow, the temple, the flag and the spinning wheel were forbidden. The Congress took two oxen under a yoke, the communists ears of corn and a sickle, the new Jana Sangh an oil lamp of clay. In each polling booth every candidate got a steel box of his own with his picture on it. The voter had only to drop his paper into the right one.",
+     "s": [
+      "k-aidem-symbols",
+      "k-guha-extracts",
+      "k-lhi-election"
+     ]
+    },
+    {
+     "t": "More than 24 lakh of these boxes were needed. A factory in Bombay made up to 22,000 on a single day, and special trains carried them off. In Madras a maker did not deliver in time, and more than a lakh of wooden ones had to help out. The navy carried the lists of voters to the islands. In the Himalayas boxes travelled on a ropeway over the river Spiti. So that nobody came twice, each voter got a mark of ink on the finger that stayed for about a week. One official walked for six days to a training course, another rode four days on a mule.",
      "s": [
       "k-lhi-election",
-      "w-election51"
+      "p-eci-leap",
+      "k-guha-extracts",
+      "k-curious-1951"
      ]
     }
    ]
@@ -56,26 +104,63 @@
    "d": "Autumn 1951",
    "p": [
     {
-     "t": "The Congress had led the country to freedom. Now men who had worked with it stood against it. {#2-socialists-leave|The socialists} had walked out in 1948. {j-b-kripalani|J. B. Kripalani}, its president in the year of independence, had a party of his own. {b-r-ambedkar|B. R. Ambedkar} had {#3-hindu-code|just left the cabinet}. On 21 October 1951 {syama-prasad-mookerjee|Syama Prasad Mookerjee}, a minister until the year before, founded the Jana Sangh in a girls’ school in Delhi. The RSS lent him workers like {deendayal-upadhyaya|Deendayal Upadhyaya}. The communists, who had {#2-communist-revolt|fought with guns} not long ago, stood for election too.",
+     "t": "The Congress had led the country to freedom. Now men who had worked with it stood against it. {#2-socialists-leave|The socialists} had walked out in 1948. {j-b-kripalani|J. B. Kripalani}, its president in the year of independence, had a party of his own. {b-r-ambedkar|B. R. Ambedkar} had {#3-hindu-code|just left the cabinet}. On 21 October 1951 {syama-prasad-mookerjee|Syama Prasad Mookerjee}, a minister until the year before, founded {#group-jana-sangh|the Jana Sangh} in a girls’ school in Delhi. The RSS lent him workers like {deendayal-upadhyaya|Deendayal Upadhyaya}. The communists, who had {#2-communist-revolt|fought with guns} not long ago, stood for election too, some of them from jail or from hiding. In all 53 parties and more than 500 people without any party wanted to get in.",
      "s": [
       "r-madhok-spm",
       "r-sarma",
       "w-kripalani",
       "k-overstreet",
+      "l-ghosh-el",
       "w-election51"
+     ]
+    },
+    {
+     "t": "Nehru was now president of the Congress himself, after {purushottam-das-tandon|P. D. Tandon} had given way to him. In nine weeks he travelled some 25,000 miles, by plane, car, train and boat. About three and a half crore people are said to have seen and heard him. When they shouted “Long live Pandit Nehru”, he asked them to shout for the new India instead. In Patiala a boy of ten gave him 21 rupees for the election, all his pocket money of a year. But in private he had doubts. The voter “reacts to sound and to the din”, he told a meeting of scholars in Delhi in December. Could the best people win in such a contest?",
+     "s": [
+      "w-election51",
+      "k-hindu-1951",
+      "k-wire-sen",
+      "n-bc-1952-01-06",
+      "k-guha-extracts"
      ]
     }
    ]
   },
   {
-   "h": "The first box",
+   "h": "Before the snow",
    "d": "25 October 1951",
    "p": [
     {
-     "t": "At Chini, high in the Himalayas, people voted first, before the winter snow could close the paths. Every candidate had a steel box of his own with a picture on it: two oxen for the Congress, a lamp for the Jana Sangh. So nobody had to read. One factory in Bombay made more than twelve lakh of these boxes.",
+     "t": "The first votes were cast in Chini and Pangi, high in the hills of Himachal Pradesh. The rest of the country would vote in winter, but by then the paths there would be closed. On 25 October 1951 Shyam Saran Negi, a school teacher of 34, put in his paper. He was himself one of the officials who ran the booth. India remembers him as its first voter. His team walked for ten days from village to village. Negi voted in every election after that, until he died in November 2022 at the age of 105. In the village of Bhuti, also in Himachal, officials turned a school window into a second door, with steps, so that old and sick people could get out again.",
      "s": [
+      "w-negi",
       "k-lhi-election",
+      "k-guha-extracts",
+      "k-hindu-1951"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "January 1952",
+   "d": "December 1951 to February 1952",
+   "p": [
+    {
+     "t": "In December Travancore-Cochin, Orissa, Hyderabad, Punjab and a few more began. Most states voted in January. Everybody chose twice, for Delhi and for the state, and the boxes had different colours so that nobody mixed them up. There were 196,000 booths, and every seventh was for women only. A villager in Ambala was told to put his paper “into the lamp”. He looked for the lamp, found one of glass on a table, and pushed the paper down its chimney. His vote did not count. Near Allahabad a dozen people were hurt in a fight between the supporters of two candidates. In a village in Bengal a box was found broken, and the vote had to be put off. But these were small things in so large a country.",
+     "s": [
+      "k-bs-1951",
+      "p-eci-leap",
+      "n-bc-1952-01-06",
       "w-election51"
+     ]
+    },
+    {
+     "t": "How many came? The commission counted about ten and a half crore votes. That was 45.7 percent of all that could have been cast, for in some places each person had two or even three. Counted in people, it was a little more than half. In Kottayam in the south eight of ten voted, in Shahdol in the middle of India not even two of ten. In the hills of Uttar Pradesh they had to wait until the snow melted. They voted last, in the second half of February.",
+     "s": [
+      "p-eci-1952",
+      "p-eci-leap",
+      "k-hindu-1951",
+      "k-bs-1951"
      ]
     }
    ]
@@ -85,26 +170,59 @@
    "d": "January and February 1952",
    "p": [
     {
-     "t": "Most of the country voted in the first weeks of 1952. The Congress of {jawaharlal-nehru|Nehru} won 364 of the 489 seats, though more than half of the votes had gone to others. The communists and their allies came second with 26 seats and did well in Madras, Hyderabad, West Bengal and Travancore-Cochin. The socialists of {jayaprakash-narayan|Jayaprakash Narayan} had far more votes than they, but only twelve seats. The Jana Sangh had three. In Bombay Ambedkar lost to a Congress man who had once been his assistant.",
+     "t": "In Allahabad the counting had to stop for a time, because rain had flooded the tent. Then it was clear. The Congress had won 364 of the 489 seats, though more than half of the votes had gone to others. Who came first in a district took the seat, and the votes of the many losers counted for nothing. The communists and their allies were second with 26 seats and did well in Madras, Hyderabad, West Bengal and Travancore-Cochin. The socialists of {jayaprakash-narayan|Jayaprakash Narayan} had three times as many votes as the Communist Party, but only twelve seats. The Jana Sangh had three. One of them was Mookerjee’s in Calcutta.",
      "s": [
+      "n-bc-1952-02-10",
+      "p-eci-1952",
       "w-election51",
       "k-overstreet",
       "w-jana-sangh",
-      "p-amb-petition"
+      "k-hindu-1951"
+     ]
+    },
+    {
+     "t": "In the states the Congress won 2,247 of some 3,280 seats, and it lost a good many well-known men. 28 ministers were beaten, among them {morarji-desai|Morarji Desai} in Bombay. Of the 1,874 people who had stood for the Lok Sabha, 748 got so few votes that they lost even the money that they had put down. In Nalgonda, where peasants and landlords had fought for years, {ravi-narayana-reddy|Ravi Narayana Reddy} got more votes than Nehru himself. He was a communist and stood under the name of a front, because his party was still banned in Hyderabad.",
+     "s": [
+      "k-hindu-1951",
+      "p-eci-1952",
+      "k-lhi-election",
+      "w-ravi-reddy"
      ]
     }
    ]
   },
   {
-   "h": "Five years later, again",
-   "d": "Afterwards",
+   "h": "The man who wrote the rules",
+   "d": "January 1952",
    "p": [
     {
-     "t": "In September 1952 the socialists and the party of Kripalani joined hands as the Praja Socialist Party. The first Lok Sabha sat for its full five years, and then India voted again. “My respect for him has gone up,” Nehru had written about the voter who could not read.",
+     "t": "Ambedkar, who had led the writing of the Constitution, stood in the north of Bombay. The district had two seats, and one of them was kept for the Scheduled Castes. The winner was Narayan Kajrolkar of the Congress, who had once been his assistant. He had some 138,000 votes, Ambedkar had 123,600. More than 74,000 papers had been thrown out. Ambedkar asked judges to cancel the vote. In spring he came into the upper house, which the people do not elect directly. Kripalani lost too, in Faizabad. His wife Sucheta Kripalani beat the Congress in Delhi.",
+     "s": [
+      "p-amb-petition",
+      "w-election51",
+      "k-lhi-election"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "1952 to today",
+   "p": [
+    {
+     "t": "A newspaper editor in Madras had called it “the biggest gamble in history”. Now delegations from Turkey and Indonesia came to ask Sen how he had done it. The American ambassador, Chester Bowles, had believed that poor countries needed a strong man first. He changed his mind. “The only way to learn to swim is to swim,” he wrote. Sudan borrowed Sen for 14 months to hold its first election. And Nehru wrote about the voter who could not read: “My respect for him has gone up.”",
+     "s": [
+      "k-guha-extracts",
+      "p-eci-leap",
+      "p-nehru-1952"
+     ]
+    },
+    {
+     "t": "In September 1952 the socialists and the party of Kripalani joined hands as the Praja Socialist Party. The first Lok Sabha sat for its full five years, and then India voted again. This time about 94 of every 100 grown women were on the list.",
      "s": [
       "w-psp",
       "w-election51",
-      "p-nehru-1952"
+      "k-dh-names"
      ]
     }
    ]
@@ -112,7 +230,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 7,
    "s": [
     "n-bc-1952-01-06"
    ],
@@ -131,7 +249,7 @@
    "front": 2
   },
   {
-   "at": 4,
+   "at": 8,
    "s": [
     "n-bc-1952-01-13"
    ],
@@ -143,7 +261,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 8,
    "s": [
     "n-bc-1952-02-10"
    ],
@@ -170,7 +288,8 @@
     "t": "The first votes are cast in Chini, high in the hills of Himachal, before the snow comes. Everybody aged 21 or more may vote. Each candidate has a box with a picture on it, for those who cannot read.",
     "s": [
      "w-election51",
-     "k-lhi-election"
+     "k-lhi-election",
+     "w-negi"
     ]
    },
    {
@@ -185,6 +304,7 @@
     "d": "February 1952",
     "t": "The count is over. Congress has 45 votes in every hundred and 364 of the 489 seats. Nehru is the first prime minister whom the people have elected.",
     "s": [
+     "p-eci-1952",
      "w-election51"
     ]
    },
@@ -210,10 +330,10 @@
    {
     "k": "People on the voters’ list",
     "v": "17.3 crore",
-    "note": "Without Jammu and Kashmir. Fewer than half came to vote",
+    "note": "Without Jammu and Kashmir. About half of them came to vote",
     "s": [
-     "w-election51",
-     "k-lhi-election"
+     "p-eci-1952",
+     "p-eci-leap"
     ]
    },
    {
@@ -221,6 +341,7 @@
     "v": "28 lakh",
     "note": "They would only say whose wife or mother they were",
     "s": [
+     "k-dh-names",
      "k-lhi-election"
     ]
    },
@@ -229,7 +350,7 @@
     "v": "364 of 489",
     "note": "With 45 of every 100 votes",
     "s": [
-     "w-election51"
+     "p-eci-1952"
     ]
    }
   ]
@@ -482,6 +603,15 @@
    "s": [
     "p-amb-petition"
    ]
+  },
+  {
+   "q": "How many people voted?",
+   "t": "Many books say 60 in 100, others 46. The commission itself printed 45.7, the share of all possible votes, and later 51.55, the share of the people. In 86 districts each voter had two votes, so votes and people are not the same.",
+   "s": [
+    "p-eci-1952",
+    "p-eci-leap",
+    "k-hindu-1951"
+   ]
   }
  ],
  "people": [
@@ -496,6 +626,9 @@
   "deendayal-upadhyaya",
   "j-b-kripalani",
   "ashok-mehta",
-  "sitaram-yechury"
+  "sitaram-yechury",
+  "morarji-desai",
+  "ravi-narayana-reddy",
+  "purushottam-das-tandon"
  ]
 }
