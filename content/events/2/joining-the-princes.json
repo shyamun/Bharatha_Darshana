@@ -1,5 +1,6 @@
 {
  "id": "joining-the-princes",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 2,
  "when": "July 1947 – 1949",
@@ -41,24 +42,42 @@
   }
  ],
  "title": "Five hundred kings and one country",
- "oneLine": "The British leave behind about 565 princely states, free on paper to go where they like. Two years later there is not one kingdom on the map.",
+ "oneLine": "The British leave behind about 565 princely states, free on paper to go where they like. When the constitution begins in January 1950, no prince rules any more.",
  "story": [
   {
    "h": "A country full of holes",
    "d": "Summer 1947",
    "p": [
     {
-     "t": "Two-fifths of India had never been ruled by the British directly. It belonged to about 565 princes, from the Nizam of Hyderabad, who had 16 million subjects, down to lords of a few villages. When the British left, their treaties with the princes ended. On paper every one of them could now go where he liked.",
+     "t": "Two-fifths of India had never been ruled by the British directly. It belonged to about 565 princes. The Nizam of Hyderabad had 16 million subjects. More than three hundred others ruled on average over twenty square miles and three thousand people, and could send nobody to prison for longer than three months. When the British left, their treaties with all of them ended. On paper every one could then go where he liked, and every small lord would be master over life and death.",
      "s": [
       "p-menon",
       "w-integration"
      ]
     },
     {
-     "t": "{vallabhbhai-patel|Patel} took charge, with an experienced civil servant, {v-p-menon|V. P. Menon}, at his side. They asked the princes for little: only defence, foreign affairs and communications. The Viceroy, {lord-mountbatten|Lord Mountbatten}, helped to persuade them. Their choice was free, he said, but they could not run away from their neighbour.",
+     "t": "{vallabhbhai-patel|Patel} took charge, and with him an experienced civil servant, {v-p-menon|V. P. Menon}. On 5 July 1947 they asked the princes for little: only defence, foreign affairs and communications. The Congress was no enemy of the princes, Patel said. It was better “to make laws sitting together as friends than to make treaties as aliens”.",
      "s": [
-      "p-menon",
-      "w-integration"
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The crystal",
+   "d": "25 July 1947",
+   "p": [
+    {
+     "t": "On 25 July {lord-mountbatten|Lord Mountbatten}, the Viceroy, spoke to the princes in their own chamber in Delhi. He came in full uniform with all his medals, and they knew that he was a cousin of the King. After 15 August he could not help them any more, he said. Patel would make this offer only if he got a full basket. “You cannot run away from the Dominion Government which is your neighbour any more than you can run away from the subjects for whose welfare you are responsible.”",
+     "s": [
+      "p-campbell-johnson",
+      "p-menon"
+     ]
+    },
+    {
+     "t": "One minister said that his maharaja was abroad and had sent no orders. Mountbatten picked up a round glass paperweight. “I will look into my crystal,” he said, and was silent for ten seconds. Then he announced: “His Highness asks you to sign the Instrument of Accession.” The whole chamber laughed. Instrument of Accession was the name of the paper by which a state joined. Afterwards Mountbatten said that very few of them seemed to understand what was going on around them.",
+     "s": [
+      "p-campbell-johnson"
      ]
     }
    ]
@@ -68,7 +87,34 @@
    "d": "August 1947",
    "p": [
     {
-     "t": "Some tried to bargain. {muhammad-ali-jinnah|Jinnah} gave the young maharaja of Jodhpur a blank sheet of paper and his own fountain pen. “You can fill in all your conditions,” he said. But another prince, from Jaisalmer, made it clear that he would not side with Muslims against Hindus. The maharaja began to doubt, went home to think, and signed for India. {#1-independent-travancore|Travancore} gave up its plan to stand alone. By 15 August nearly all states that bordered on India had joined. Three had not: Junagadh, {#2-hyderabad|Hyderabad} and {#2-kashmir-war|Kashmir}.",
+     "t": "{muhammad-ali-jinnah|Jinnah} was courting the princes too. Hanwant Singh, the young maharaja of Jodhpur, had a Hindu state on the border of Pakistan, and many of his people were hungry. Jinnah offered him grain, weapons and the use of the port of Karachi. He signed a blank sheet of paper, Menon was told, and gave it to the maharaja with his own fountain pen. “You can fill in all your conditions.” But the prince of Jaisalmer, who was with him, said that he would not side with Muslims against Hindus. At home the nobles were against it as well.",
+     "s": [
+      "p-menon",
+      "p-transfer12"
+     ]
+    },
+    {
+     "t": "Mountbatten sent for the maharaja. Patel promised food, a railway to the sea, and that his Rajputs could go on carrying and importing arms. The maharaja signed. When Mountbatten had left the room for a moment, he pulled out a revolver and pointed it at Menon. “I refuse to accept your dictation,” he said. He would shoot him down like a dog if he betrayed the starving people of Jodhpur. “Don’t indulge in juvenile theatricals,” answered Menon. Later the two laughed about it.",
+     "s": [
+      "p-menon",
+      "p-transfer12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nearly all sign",
+   "d": "August 1947",
+   "p": [
+    {
+     "t": "Others took their time. The ruler of Baroda waited until his astrologers had found a lucky day. The nawab of Bhopal had stayed away from the meeting in July. They were being invited, he said, like the oysters to tea with the walrus and the carpenter. In the poem the oysters are eaten. In the end he signed too, and asked that it be kept secret for ten days. “I have conceded defeat,” he wrote to Patel.",
+     "s": [
+      "p-transfer12",
+      "p-menon"
+     ]
+    },
+    {
+     "t": "{#1-independent-travancore|Travancore}, far in the south, gave up its plan to stand alone. By 15 August nearly all the states that bordered on India had joined. Three had not: Junagadh, {#2-hyderabad|Hyderabad} and {#2-kashmir-war|Kashmir}.",
      "s": [
       "p-menon",
       "w-integration"
@@ -77,27 +123,77 @@
    ]
   },
   {
-   "h": "From joining to vanishing",
-   "d": "Autumn 1947 to 1949",
+   "h": "The nawab and his dogs",
+   "d": "August 1947 to February 1948",
    "p": [
     {
-     "t": "Then Patel went further. In December he told the rulers of the small states of Orissa to give up their kingdoms altogether. If they did not listen, he said, their own people might drive them out. State after state was merged. Out of 222 states of Kathiawar came one, Saurashtra. In Junagadh the nawab had signed for Pakistan. {samaldas-gandhi|Samaldas Gandhi}, a nephew of the Mahatma, set up a government against him in Bombay, and the nawab fled. In February 1948 the people voted: of 190,870 ballots 91 were for Pakistan.",
+     "t": "Junagadh lay on the coast of Kathiawar, in the west. It had 670,000 people, and more than eighty of every hundred were Hindus. It had no border with Pakistan, only the sea. Its nawab loved dogs and owned hundreds. On 15 August his government declared that it was joining Pakistan, and a month later Pakistan accepted. India protested and sent troops to the states around it. In Bombay {samaldas-gandhi|Samaldas Gandhi}, a nephew of the Mahatma, set up a government against the nawab, and its volunteers took village after village. In one town they looted and burned houses.",
      "s": [
       "p-menon",
       "w-junagadh",
       "w-samaldas"
+     ]
+    },
+    {
+     "t": "At the end of October the nawab flew to Karachi with his family, his jewels, some of the dogs and all the money of the state. One of his wives had forgotten her child and went back for it. The plane did not wait. His minister wrote to Jinnah that even the Muslims there had “lost all enthusiasm for Pakistan”. On 9 November India took over. In February 1948 the people voted. Of 190,870 ballots 91 were for Pakistan. Pakistan never accepted the result.",
+     "s": [
+      "p-menon",
+      "w-junagadh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One night in Cuttack",
+   "d": "14 and 15 December 1947",
+   "p": [
+    {
+     "t": "So far the princes had given up three things and kept their thrones. But their people wanted to govern themselves, and in the small kingdoms of Orissa there was unrest. On 14 December Patel spoke to their rulers in Cuttack, with {harekrushna-mahatab|Harekrushna Mahatab}, the premier of the province. They should give up their power altogether and take a yearly payment. If not, their own people might drive them out. Could he then stand for election, a young raja asked. Certainly, said Patel: he could swim in an ocean and no longer in a narrow well. The twelve smallest signed that evening.",
+     "s": [
+      "p-menon"
+     ]
+    },
+    {
+     "t": "The larger ones did not want to. Their states were like ulcers on the body of the province, Patel told them. The maharaja of Patna asked for time, and Patel nearly lost his patience. Someone on his side suggested stirring up unrest in the states. Menon warned against it, and Patel agreed with him. Menon sat with the rulers through the night. If they did not sign, he said, the government would take over their administration. The maharaja wanted that in writing and got it. At about nine in the morning they signed, on papers so full of corrections that they looked like printer’s proofs.",
+     "s": [
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Kings no longer",
+   "d": "1948",
+   "p": [
+    {
+     "t": "So it went on, state after state. In Kathiawar 222 states became one, Saurashtra. The old maharaja of Morvi could not bear to sign away his kingdom. He asked to give up the throne first, so that his son would do it. The ruler of Nawanagar became the head of the new state. They were no “tired monarchs who were fanned to rest”, he said, and nobody had bullied them: “We have by our own free volition pooled our sovereignties.” The ruler of Porbandar handed over even the silver of his palace. Others quickly gave away to relatives and friends what they could.",
+     "s": [
+      "p-menon"
+     ]
+    },
+    {
+     "t": "The rulers kept their titles, their private houses and a yearly payment free of tax, the privy purse. Together it came to 5.8 crore rupees. The ruler of Katodia got 192 rupees a year. Wasn’t that too generous, {mahatma-gandhi|Gandhi} asked Menon about Kathiawar. Before, Menon reckoned, the princes had spent some 20 crore a year on themselves. If a small ruler wanted a car, he simply put a tax on his people.",
+     "s": [
+      "p-menon"
      ]
     }
    ]
   },
   {
    "h": "Patel’s plane",
-   "d": "30 March 1949",
+   "d": "29 March 1949 to January 1950",
    "p": [
     {
-     "t": "Patel flew to Jaipur to open the new state of Rajasthan. On the way the engine failed, and the pilot landed in the bed of a river. For hours nobody knew where he was. “Don’t you know that nothing will happen to me?” he said to Menon the next day. Not one kingdom was left on the map. In return the rulers kept their titles and got 5.8 crore rupees a year, free of tax.",
+     "t": "On 29 March 1949 Patel was to fly to Jaipur to open the new state of Rajasthan. His plane did not come. It grew dark, and nobody could find it. The engine had failed, and the pilot had landed in the bed of a river. “Why did you fly to Delhi?” Patel asked Menon the next morning. “Don’t you know that nothing will happen to me?” Then he embraced him. That day he opened Greater Rajasthan.",
      "s": [
       "p-menon"
+     ]
+    },
+    {
+     "t": "The rest followed: Baroda went to Bombay, Travancore and Cochin became one. Mysore stayed a state of its own, but elected ministers governed it. Some former rulers remained at the head of the new states, without power. When the new {#2-constitution|constitution} began in January 1950, no prince ruled any more. Were they persuaded or forced? Menon wrote that they had agreed freely. Some historians answer that the British had left them alone, and that they had little choice.",
+     "s": [
+      "p-menon",
+      "w-integration"
      ]
     }
    ]
@@ -105,7 +201,7 @@
  ],
  "news": [
   {
-   "at": 1,
+   "at": 2,
    "s": [
     "n-bc-1947-07-26"
    ],
@@ -117,7 +213,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-bc-1947-11-10"
    ],
@@ -136,6 +232,13 @@
     "t": "V. P. Menon takes charge of a new States Department under Patel. The rulers are asked to join for three matters only: defence, foreign affairs and communications.",
     "s": [
      "p-menon"
+    ]
+   },
+   {
+    "d": "25 July 1947",
+    "t": "Mountbatten tells the princes in Delhi that they cannot run away from their neighbour. For a maharaja who has sent no orders, he looks into a glass paperweight as into a crystal: “His Highness asks you to sign.”",
+    "s": [
+     "p-campbell-johnson"
     ]
    },
    {
@@ -469,6 +572,14 @@
    "s": [
     "w-integration",
     "p-menon"
+   ]
+  },
+  {
+   "q": "Did Jinnah really hand over a blank sheet?",
+   "t": "Menon tells it, but only as something he had heard. The nawab of Bhopal, who was in the room, said on his word of honour a few days later that they had talked about ports, railways, food and arms, and that joining Pakistan had never come up. The maharaja himself, says Menon, spoke of the blank paper to him and Mountbatten.",
+   "s": [
+    "p-menon",
+    "p-transfer12"
    ]
   }
  ],
