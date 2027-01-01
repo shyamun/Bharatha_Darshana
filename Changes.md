@@ -37,6 +37,8 @@
 - Corrected there: the wedding was on 9 July 1949, and the great meeting in the rain on 18 September. The government of Madras accepted the finding of the committee on Salem in May 1950. Not found: the committee’s report itself.
 - **[Signed in Shillong](https://shyamun.github.io/Bharatha_Darshana/#2-manipur-1949)**: 888 words in seven parts, before that about 310. New are the tax on potatoes at Mao, the governor’s written promise of March 1949 that there would be no merger, the king’s four days in the house Redlands, the secret telegram of 18 September that Manipuri writers quote, and the assembly that rejected the agreement a week after it was signed.
 - Corrected there: five people died at Mao, three on the spot and two of their wounds (the page said three). Not found: the telegram in its first printing, because that volume of Patel’s letters cannot be opened, and any count or report made at Mao at the time. Two newspapers from New Zealand of October 1949 could not be read.
+- **Chapter 3, [Two weeklies against the government](https://shyamun.github.io/Bharatha_Darshana/#3-two-weeklies)**: 1,601 words in ten parts, before that about 420. New are the empty page of Organiser, the letters of Nehru and Patel, the student Champakam Dorairajan and the maharaja of Darbhanga, the quarrel over the one word “reasonable”, and the last debate about ghosts.
+- Corrected there: nothing was wrong, the days of the judgments and of the vote are now named. Not clear: whether the newspapers stopped for a day in July 1951. One source says that the editors asked for it, another that they put it off.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
