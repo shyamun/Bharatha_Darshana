@@ -1,5 +1,6 @@
 {
  "id": "gujarat-1969",
+ "full": "2027-01-01",
  "chapter": 4,
  "n": 9,
  "state": "gujarat",
@@ -27,52 +28,62 @@
  "care": "This story tells of a great killing. It names no victims and does not describe the acts. How many died is not known for certain. A judge examined it for the state.",
  "story": [
   {
-   "h": "A city of mills",
-   "d": "1968 and 1969",
+   "h": "The city of the ashram",
+   "d": "Up to 1969",
    "p": [
     {
-     "t": "{mahatma-gandhi|Gandhi} had lived in Ahmedabad and settled quarrels between mill owners and workers. Now many mills close. Hindus and Muslims look for the same work. Speeches grow sharper. In March a policeman pushes a handcart, a Quran falls to the ground, and Muslims protest. In September a Ramayana is treated without respect, and Hindus fast and march. Fuel had been gathered, a judge says later, that “required only a match”.",
+     "t": "Ahmedabad was Gandhi’s city. Here {mahatma-gandhi|Gandhi} had built his ashram by the river Sabarmati. When mill owners and workers quarrelled, he had taught them to sit down together. On 2 October 1969 he would have been a hundred years old. All over the world people were getting ready for that day.",
      "s": [
       "w-guj69",
-      "s-caravan-guj69"
+      "k-time-oct69",
+      "k-spodek89"
+     ]
+    },
+    {
+     "t": "But the city had changed. It was growing fast, and people came to it from the villages and lived in narrow rows of huts. In the Nineteen-sixties seven large mills closed, and some 17,000 workers lost their bread. Hindu workers, many of them Dalits, and Muslim weavers now looked for the same work. Still, the city was thought to be quiet. In six years there had been 29 clashes between the two faiths in all Gujarat, its government said later, and some of them were small.",
+     "s": [
+      "w-guj69",
+      "s-caravan-guj69",
+      "p-ls-1969-12-08c"
      ]
     }
    ]
   },
   {
-   "h": "The match",
+   "h": "What required only a match",
+   "d": "June 1968 to September 1969",
+   "p": [
+    {
+     "t": "After {#4-war-1965|the war with Pakistan} some Hindus asked whether Muslims were loyal to India. In June 1968 a Muslim leader said in the city that the Jana Sangh and the RSS had a part in riots elsewhere. In December {m-s-golwalkar|M. S. Golwalkar} of the RSS spoke at a great rally there of a Hindu nation. In March 1969 a policeman pushed a handcart out of the way, and a Quran fell into the street. Stones flew, and a Muslim boy died in the clash with the police. An officer had to say twice that he was sorry.",
+     "s": [
+      "s-caravan-guj69",
+      "w-guj69"
+     ]
+    },
+    {
+     "t": "In September it was the other way round. The police broke up an evening with a holy play, and a Ramayana was treated without respect. The officer was suspended. But four thousand Hindus marched, and a committee for the defence of their religion was formed. {balraj-madhok|Balraj Madhok} of the Jana Sangh spoke in the city on two evenings about Pakistan. Fuel had been gathered, a judge said later, that “required only a match”.",
+     "s": [
+      "s-caravan-guj69",
+      "w-guj69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The cows come home",
    "d": "18 September 1969",
    "p": [
     {
-     "t": "In the evening the cows of the Jagannath temple come home. At the same time thousands of Muslims are on their way to a feast at a tomb near by. People are pushed, they quarrel, stones hit the temple. Some Muslims say publicly next day that they are sorry. But in the city the story runs that the temple is destroyed.",
+     "t": "It was a Thursday. In the late afternoon the cows of the Jagannath temple were driven home as on every day. In the same street there was a feast at the tomb of a Muslim saint, and more than a thousand people were on their way to it. In the crush there was a quarrel with the holy men of the temple. Some of them were beaten, and stones flew at the temple gate.",
      "s": [
       "s-caravan-guj69",
-      "w-guj69"
+      "k-time-oct69",
+      "n-chp-1969-09-22-p1"
      ]
-    }
-   ]
-  },
-  {
-   "h": "Five days",
-   "d": "19 to 23 September 1969",
-   "p": [
+    },
     {
-     "t": "Crowds go through the streets with fire and knives. They kill above all Muslims, at home and on the road. The state orders people to stay at home, but gives out many passes. The army comes after two days. When the order is lifted for three hours, the killing begins again.",
+     "t": "What exactly happened was told in many ways. One heard of hot oil and a burned child, another of a crowd that had shouted for blood. A judge found later that nobody had planned it and that nobody had brought weapons. The same evening Muslim leaders went to the temple to say that they were sorry. The holy men did not accept it. And through the city ran a story that was not true: the temple was destroyed, the cows had been slaughtered.",
      "s": [
-      "s-caravan-guj69",
-      "w-guj69"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "The dead",
-   "d": "Late September 1969",
-   "p": [
-    {
-     "t": "The official count is 660 dead, at least 430 of them Muslims. Others speak of 1,000 to 2,000. More than 48,000 people have lost what they owned. On 2 October the world celebrates Gandhi. An American magazine calls it a sad centennial.",
-     "s": [
-      "w-guj69",
       "s-caravan-guj69",
       "k-time-oct69"
      ]
@@ -80,14 +91,153 @@
    ]
   },
   {
+   "h": "From Friday to Tuesday",
+   "d": "19 to 23 September 1969",
+   "p": [
+    {
+     "t": "On Friday leaders of both faiths sat down to make peace, and it failed. Near the temple a second clash followed. In the evening crowds began to burn shops, and the old city had to stay at home. On Saturday it spread over the whole city. Crowds went from street to street with fire and knives, and it was above all Muslims whom they killed, at home and on the road. Trains were stopped, and 17 travellers were killed. In Vadodara and other towns it began too.",
+     "s": [
+      "s-caravan-guj69",
+      "w-guj69",
+      "n-chp-1969-09-22-p1"
+     ]
+    },
+    {
+     "t": "And the police? They had sticks, and they were accused of looking on, or of coming only when it was over. On the radio chief minister Hitendra Desai praised them for “acting with restraint”. Passes for the streets were given out so freely that the killers had them too. On Sunday the army was called. On Tuesday the order to stay at home was lifted for three hours, so that people could buy food. In those three hours forty more died. Only when more than four thousand soldiers could shoot without asking did it grow quiet.",
+     "s": [
+      "s-caravan-guj69",
+      "w-guj69",
+      "k-time-oct69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The house in the ashram",
+   "d": "September 1969",
+   "p": [
+    {
+     "t": "In Gandhi’s own ashram stood a house with the name Imam Manzil. Imam Bawazir had lived in the ashram, and Gandhi had called him his brother. Gandhi’s name had stood on the wedding invitations of his daughters. Now his son-in-law lived in the house with his family. One afternoon a crowd came with axes, broke the fence and threw stones at the roof. They went away, and half an hour later they were back. “We will set Imam Manzil ablaze at night, just you wait”, they called.",
+     "s": [
+      "k-scroll-kureshi18",
+      "k-dtn-bawazir26",
+      "s-caravan-guj69"
+     ]
+    },
+    {
+     "t": "But the people of the ashram had come running. They stood before the house in great numbers, old followers of Gandhi, and they begged and argued until the crowd went. Hindu friends drove up in a car and took the family into their home, and others offered to stand guard. Elsewhere too there were people who helped. Hindu neighbours fed the children of a woman who came back to her ruined house, and firemen took two men out of the hands of a crowd. One of the sons wrote a book about it later. He called it Agnipariksha, trial by fire.",
+     "s": [
+      "k-scroll-kureshi18",
+      "s-caravan-guj69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The boy and the caretaker",
+   "d": "September 1969",
+   "p": [
+    {
+     "t": "There was a boy of twelve in those days named Gaurang Jani. A mill owner called to him and his friends: “Go burn that miyan’s hut.” He meant the hut of a Muslim who looked after a place of prayer near by. The children did it. They knew that there were riots in the city, he says today. He told the story himself, fifty years later. The caretaker did not go away. A few weeks later Diwali was near, and as every year he whitewashed the houses of the neighbours, theirs too.",
+     "s": [
+      "s-caravan-guj69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two men stop eating",
+   "d": "20 to 26 September 1969",
+   "p": [
+    {
+     "t": "{morarji-desai|Morarji Desai} was the most famous man of Gujarat, and {#4-fourteen-banks-1969|until July} he had been Deputy Prime Minister. On the Saturday he stopped eating. “I saw no other way of checking it except by taking the extreme step of fasting”, he told the Lok Sabha later. {indulal-yagnik|Indulal Yagnik}, who sat for the city in Parliament, fasted too. He did not want to take sides, he told the chief minister at his bed. Later he spoke plainly. The policemen could not stop thousands “with little dandas and sticks”, and more could have been brought from all Gujarat within twelve hours.",
+     "s": [
+      "p-ls-1969-12-04c",
+      "s-caravan-guj69"
+     ]
+    },
+    {
+     "t": "In New Zealand people read of it for a reason of their own. Their cricket team was to play its first match against India in Ahmedabad on the Wednesday. An Indian official said that the trouble was small and only in a few streets. {indira-gandhi|Indira Gandhi} called on the people to stop, so near to Gandhi’s day. After a week she came herself and went through the burned streets.",
+     "s": [
+      "n-chp-1969-09-22-p1",
+      "k-time-oct69"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A sad centennial",
+   "d": "Late September and October 1969",
+   "p": [
+    {
+     "t": "The official count was 660 dead, and at least 430 of them were Muslims. Others speak of 1,000 to 2,000. More than a thousand people were hurt, and over 48,000 had lost what they owned. Thirty-seven mosques and three temples were damaged or destroyed, and nearly four thousand homes had burned. On 29 September the mills opened again. The workers had passes for the way, and mill life went on, wrote a reporter fifty years later, “as if nothing had happened”.",
+     "s": [
+      "w-guj69",
+      "s-caravan-guj69"
+     ]
+    },
+    {
+     "t": "On 2 October the world celebrated Gandhi. In and around Ahmedabad more than thirty thousand people had no home that day. An American magazine printed his own words of 1925, “Go throughout your districts, and spread the message of Hindu-Moslem unity”, and called it a sad centennial. What was new, writes the historian Howard Spodek, was something else. In 1919 Gandhi’s people had gone through the streets to stop the violence. In these days of blood, for the first time, they did not come.",
+     "s": [
+      "k-time-oct69",
+      "k-spodek89"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The guest from beyond the border",
+   "d": "October 1969 to January 1970",
+   "p": [
+    {
+     "t": "For the hundredth birthday an old friend of Gandhi’s had come from beyond the border, {khan-abdul-ghaffar-khan|Khan Abdul Ghaffar Khan}, the leader of the Pathans. When he heard of Ahmedabad he fasted for three days in Delhi. Then he went there himself. The camps of the state had been closed before he came, said Indulal Yagnik. He was disappointed, he said there, that “Hindus work only in Hindu areas”. In November he spoke before both houses of Parliament. “Your laws are only for show”, he told them. “You are forgetting Gandhi the way you forgot the Buddha.”",
+     "s": [
+      "k-nc-ghaffar22",
+      "s-caravan-guj69",
+      "p-ls-1969-12-04c"
+     ]
+    },
+    {
+     "t": "Two days after the killing began, peace workers had come after all, the Shanti Sena. With students from the ashrams they went from house to house, cleared away rubble and lent a little money to hawkers and small traders. {jayaprakash-narayan|Jayaprakash Narayan} came to help them. In December there were still 6,000 people without a roof, as a member told the Lok Sabha. On 30 January 1970, the day of Gandhi’s death, the workers ended with a prayer.",
+     "s": [
+      "k-nvdb-amd69",
+      "p-ls-1969-12-05c"
+     ]
+    }
+   ]
+  },
+  {
    "h": "What the judge found",
+   "d": "December 1969 to 1971",
+   "p": [
+    {
+     "t": "In December the Lok Sabha spoke about it for three days. {hiren-mukerjee|Hiren Mukerjee} called it “the fiercest communal massacre after Independence”. Indira Gandhi had said that Madhok had stirred it up. {atal-bihari-vajpayee|Atal Bihari Vajpayee} answered that the Congress wanted to cover “its own inability”. Gujarat was governed by the Congress, and its chief minister did not go. Politicians there had blamed agents of Pakistan, and then China. Morarji Desai asked everybody to wait for the judge.",
+     "s": [
+      "p-ls-1969-12-04c",
+      "p-ls-1969-12-05c",
+      "s-caravan-guj69"
+     ]
+    },
+    {
+     "t": "Justice Jaganmohan Reddy examined it for the state. The quarrel at the temple had not been planned, he found. The police had been “caught napping”, and the government had failed, though not on purpose. Some leaders of the Jana Sangh and the RSS had taken part. That these bodies as a whole had planned it was not proved for him. Near police stations several Muslim places of prayer had been attacked, and not one Hindu temple.",
+     "s": [
+      "s-caravan-guj69",
+      "w-guj69",
+      "l-cpim-rssbook15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Streets of their own",
    "d": "Afterwards",
    "p": [
     {
-     "t": "Justice Jaganmohan Reddy asked how it could happen. He found that the quarrel at the temple had not been planned. He found that the police had failed, and that some leaders of the Jana Sangh and the RSS had taken part. That these bodies as a whole had planned it was not proved for him. Many Muslims moved to streets of their own. Whoever tells of the riots of 2002 in this city has to begin here.",
+     "t": "After 1969 many Muslims did not go back to the old streets. They moved to where others of their faith lived. Achyut Yagnik, who has written about the history of Gujarat, sees a turning point in these days: afterwards people bore one another less than before. There were riots again {#7-gujarat-1985|in 1985} and in almost every ten years. Whoever tells of {#9-gujarat-2002|the riots of 2002} in this city has to begin here.",
      "s": [
       "s-caravan-guj69",
-      "l-cpim-rssbook15"
+      "w-guj69",
+      "k-spodek89"
      ]
     }
    ]
@@ -453,6 +603,24 @@
   "balraj-madhok",
   "m-s-golwalkar",
   "yashwantrao-chavan",
-  "morarji-desai"
+  "morarji-desai",
+  "indira-gandhi",
+  "khan-abdul-ghaffar-khan",
+  "jayaprakash-narayan",
+  "atal-bihari-vajpayee",
+  "mahatma-gandhi"
+ ],
+ "news": [
+  {
+   "at": 4,
+   "s": [
+    "n-chp-1969-09-22-p1"
+   ],
+   "h": "Riots At Cricket Test Venue",
+   "t": [
+    "Thirty-eight persons have died so far in the rioting, according to latest hospital figures.",
+    "Troops were ordered to move in today as looting, stabbings and arson continued."
+   ]
+  }
  ]
 }
