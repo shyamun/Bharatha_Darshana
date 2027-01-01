@@ -61,6 +61,8 @@
 - Corrected there: nothing was wrong. Not found: how many goldsmiths took their own lives, which the government itself did not know.
 - **[The comrades part ways](https://shyamun.github.io/Bharatha_Darshana/#3-communist-split)**: 1,158 words in eight parts, before that about 430. New are Moscow’s own quarrel with Peking, what happened in the party while half of its council sat in jail, the letters that vanished from the archive, the last talk of 4 July, the two congresses, the ministers K. R. Gouri and T. V. Thomas with the gate in their wall, the debate about the arrests, and the last of the thirty-two.
 - Corrected there: nothing was wrong. Not found: a copy of the statement of 9 April 1964 that can be read again.
+- **[The light is out](https://shyamun.github.io/Bharatha_Darshana/#3-nehru-dies)**: 1,183 words in nine parts, before that about 415. New are Abdullah in Rawalpindi, the last question of the reporters, the farewell in Dehra Dun, how the news went through the country, the six miles to the river with four dead in the crush, the rites he had not wanted, what his opponents said in Parliament, how Desai gave way, and the train with the urn.
+- Corrected there: nothing was wrong. Unclear: whether he died at 1.44 or at two o’clock, and whether 1.5 or nearly 2 million people came. Not found: a paper of Nehru’s on the plan for Kashmir.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
