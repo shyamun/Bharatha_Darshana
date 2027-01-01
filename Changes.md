@@ -67,6 +67,8 @@
 - Corrected there: nothing was wrong. Wikipedia gives the second vote as 138 to 137; the printed debate has 139 to 137, and that stays. Not found: whether the short day brought more children in.
 - **[By one vote](https://shyamun.github.io/Bharatha_Darshana/#3-andhra-1955)**: 1,033 words in seven parts, before that about 430. New are the capital in army tents and the post that went by bicycle, the four ministers who resigned over the capital, the two decisions that did not fit together, the quarrel in the Lok Sabha about why the communists were not asked to govern, Patil’s campaign, and the vote count by districts.
 - Corrected there: nothing was wrong. Not found: the communists’ own account of the beatings that TIME wrote about, and the text of the article in Pravda.
+- **[Ninety-nine questions](https://shyamun.github.io/Bharatha_Darshana/#3-niyogi-1956)**: 923 words in seven parts, before that about 415. New are the kings’ own laws against conversion, the black flags at Jashpur and the schools set up against the schools of the priests, what Katju said in Delhi, how the six men worked, the nine Hindus of Madras who defended the missionaries, and what became of the report.
+- Corrected there: nothing was wrong. Wikipedia says that the report was finished in 1954; it is signed on 18 April 1956, and that stays. Not found: the full answer of the National Christian Council to the report.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
