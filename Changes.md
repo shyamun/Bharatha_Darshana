@@ -1,5 +1,11 @@
 # Changes
 
+## 0.35: The events at the length they deserve (begun on 1 January 2027)
+
+The owner wants about 2,500 words for an event on average. The events of Chapters 2 and 3, told a few hours before with about 1,170 words each, are read anew and made longer first. Then the chapters from the fourth on follow.
+
+- The lengths in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md), `tools/next_story.py` and `tools/check_content.py` have changed. A page that still waits for its longer version carries `"again"` and counts as open.
+
 ## 0.34: The events of Chapter 2, told in full (begun on 1 January 2027)
 
 - **[A cabinet of rivals, a city of refugees](https://shyamun.github.io/Bharatha_Darshana/#2-cabinet-of-rivals)**: 1,307 words in eight parts, before that about 420. New are how the list of ministers was made, the empty envelope of the first night, Ambedkar’s surprise, the secret committee that governed Delhi in September 1947, Nehru among the looters, the guns and the rumours about guns, the camps of the Muslims and those of the Hindus and Sikhs, and the flight over the roads of Punjab. The main sources are volume 12 of *The Transfer of Power*, the diary of Mountbatten’s press man, Pyarelal, studies of Gyanendra Pandey and Pippa Virdee, and *The Bombay Chronicle*. Two more of its reports stand in the story.

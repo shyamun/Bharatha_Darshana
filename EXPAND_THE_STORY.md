@@ -11,17 +11,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 45 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), on 1 January 2027.
 
 **Next:**
 
-1. The event *The fifteen years are over* (Chapter 4).
-2. The event *Three weeks of war, one night in Tashkent* (Chapter 4).
-3. The event *From ship to mouth* (Chapter 4).
-4. The event *The cow at the gates of Parliament* (Chapter 4).
-5. The event *The giant falls in half of India* (Chapter 4).
+1. The event *Travancore declares itself a country* (Chapter 1, Kerala).
+2. The event *A cabinet of rivals, a city of refugees* (Chapter 2).
+3. The event *Five hundred kings and one country* (Chapter 2).
+4. The event *The first war over Kashmir* (Chapter 2).
+5. The event *The last fast and three shots* (Chapter 2).
 
-**How far:** 66 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24.
+**How far:** 18 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 0 of 23, and 23 told that will be made longer. Chapter 3: 0 of 24, and 24 told that will be made longer.
 
 ### Pages of the chapters
 
@@ -29,11 +29,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Finished last:** None yet.
 
-**Next:**
-
-1. The page of Chapter 1, *Quit India to Partition*.
-2. The page of Chapter 2, *Making the Union*.
-3. The page of Chapter 3, *Nehru’s India*.
+**Next:** They wait until the events of a chapter are told in full.
 
 **How far:** 0 of 13.
 
@@ -99,8 +95,8 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 | Piece | Today | Told in full | Parts | File |
 |---|---|---|---|---|
-| Event at the Centre (187) | about 320 words | 1,200 to 1,800 | 6 to 10 | `story` in `content/events/<n>/<id>.json` |
-| Story from a state (168) | about 300 | 900 to 1,500 | 5 to 8 | the same |
+| Event at the Centre (187) | about 320 words | 2,000 to 3,200 | 8 to 14 | `story` in `content/events/<n>/<id>.json` |
+| Story from a state (168) | about 300 | 1,600 to 2,800 | 7 to 13 | the same |
 | Person on 10 or more event pages (58) | a profile of about 75 words, 105 people also have a life of about 460 | 1,500 to 2,200 | 6 to 10 | `story` in `content/lives/<id>.json` |
 | Person on 4 to 9 (72) | the same | 900 to 1,400 | 5 to 8 | the same |
 | Person on 3 or fewer (178) | the same | 500 to 900 | 3 to 6 | the same |
@@ -109,7 +105,9 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full"` with the day in its file, like `"full": "2026-12-30"`. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
 
-**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. So the weight of an event decides where it lies in its range. One that turned the way of the whole country, or of a state for good, may have up to 3,000 words in 14 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. On 1 January 2027 he added that all events on the list are important and that an event should have **about 2,500 words on average**. So the weight of an event decides where it lies in its range: one that turned the way of the whole country, or of a state for good, goes above the average, a smaller one may stay below it. The heaviest may have up to 3,600 words in 16 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+
+**Told already, but too short.** The events of Chapters 2 and 3, and one of Chapter 1, were told in full on 1 January 2027 by the lengths of before, with about 1,170 words each. They carry `"again"` with that day in both languages. Such a piece counts as open: `next_story.py` offers it before the next chapter, `claim` and `done` work as always, and `done` takes the mark away. Making it longer means new reading and a second look at the facts that are there, not more words for the same facts. What stays word for word keeps its Kannada.
 
 **Is there too little to know?** Then the story stays shorter, down to 500 words for an event and 300 for a person, and the file gets `"thin": "what was looked for and not found"`. A short true story is finished work. A stretched one is not.
 
@@ -202,7 +200,7 @@ The preparation (pull request 13) and three samples (pull request 14: Quit India
 
 | Part | Pieces | Order | Branch |
 |---|---|---|---|
-| **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/events-one-by-one` |
+| **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/events-in-full` |
 | **Pages of the chapters** | 13 | each when all its events are told in full | the same |
 | **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-parties` |
 | **Parties and groups** | 20 pages, in each one part for every chapter that names the group | the order of `tools/groups.json`, in each the chapters in their order | the same |
@@ -261,3 +259,4 @@ What the owner decided:
 - 31 December 2026: another session has the chapters and all events. This part of the work is for the people, only the “famous and influential” ones, and for the political parties and groups: a new tab lists all of them with their names and symbols, and the important ones get their complete story.
 - 1 January 2027: the session that told the events so far ends with *The Punjab that was neither League nor Congress*. Another session goes on with the events, from *One Bengal or two?*.
 - 31 December 2026: “dont stop until you hit a limit and restart again when it get reset”. So the people’s session goes from one piece straight to the next. A question to him, an open pull request or a merge that waits for his word does not stop the writing.
+- 1 January 2027, about the length of the events: “those are very inportant events so based on the relevence and importance(i think all events what we have listed are important) make it longer as per the initial instruction like 2.5k words on avg continue dont stop after each chapter unless you have something to say or need any input”. So Chapters 2 and 3 are made longer first, then Chapters 4 to 13 follow, one piece straight after the other. Section 3 has the new lengths.

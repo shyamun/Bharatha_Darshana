@@ -22,7 +22,7 @@ Use curly quotes (“ ” ’) in the text. Read [docs/EDITORIAL_POLICY.md](docs
 |---|---|
 | `when`, `place`, `title`, `oneLine` | the head of the page |
 | `pins` | places for the map: name, longitude, latitude |
-| `story` | what happened, told once for everybody: four or five parts, 250 to 400 words. Told in full it has 6 to 10 parts and 1,200 to 1,800 words (a story from a state 5 to 8 parts and 900 to 1,500, an event that matters very much up to 14 parts and 3,000), see [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). Each part has a heading `h`, a date `d` and paragraphs `p`. Write `{person-id\|their name}` to link a person and `{#2-hyderabad\|some words}` to link another page |
+| `story` | what happened, told once for everybody: four or five parts, 250 to 400 words. Told in full it has 8 to 14 parts and 2,000 to 3,200 words (a story from a state 7 to 13 parts and 1,600 to 2,800, an event that matters very much up to 16 parts and 3,600), see [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). Each part has a heading `h`, a date `d` and paragraphs `p`. Write `{person-id\|their name}` to link a person and `{#2-hyderabad\|some words}` to link another page |
 | `news` | reports from newspapers of the time, see below |
 | `facts.steps`, `facts.numbers` | the days, in order, and the numbers. `facts.key` says which number stands beside the event in lists (0 is the first) |
 | `headline`, `speakers` | one line for each side, and who is speaking |
