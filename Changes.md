@@ -45,6 +45,8 @@
 - Corrected there: nothing was wrong. Not found: the medical report of the government of Kashmir itself, and a count of the officials and policemen killed in Jammu. Left out is what a nurse is said to have told the family years later, because nobody could check it.
 - **[Ambedkar’s lost bill](https://shyamun.github.io/Bharatha_Darshana/#3-hindu-code)**: 1,431 words in nine parts, before that about 420. New are the Rau committee, what the bill of 1948 would have changed, the protests of 1949, the letters between President Prasad and Nehru of 15 September 1951, the days of talk from the record of the House itself, the full reasons of Ambedkar’s resignation, the last vote on the marriage bill and what daughters got and did not get in 1956.
 - Corrected there: nothing was wrong. Not found: the text of President Prasad’s own letter; it is told from Nehru’s answer and from an article.
+- **[The new map](https://shyamun.github.io/Bharatha_Darshana/#3-new-map)**: 1,445 words in ten parts, before that about 410. New are Sriramulu’s 58 days with Nehru’s letter, the unrest in Hubli and the firing in Travancore, the work of the commission in its own numbers, its chapter on Karnataka with Kolar and Bellary, Panikkar’s note on Uttar Pradesh, the plan to make one state of Bengal and Bihar, the gentlemen’s agreement, and the first day of the new map.
+- Corrected there: nothing was wrong. Unclear is how many people died in the firing in Travancore in August 1954: the accounts give four, seven, nine and ten. Not found: a newspaper of 1 November 1956 from Bangalore.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
