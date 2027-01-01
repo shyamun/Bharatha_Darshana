@@ -1,5 +1,6 @@
 {
  "id": "press-1975",
+ "full": "2027-01-01",
  "chapter": 5,
  "n": 2,
  "when": "26 June 1975 to 1977",
@@ -33,29 +34,103 @@
  "oneLine": "A minister tells the newspapers what may not be printed. Some obey more than he asks. Some print nothing, and everybody understands.",
  "story": [
   {
-   "h": "No light in the printing house",
-   "d": "26 to 28 June 1975",
+   "h": "The lights go out",
+   "d": "Night of 25 June 1975",
    "p": [
     {
-     "t": "In the night of the arrests the electricity goes off in the street of newspapers in Delhi. Next day a censor sits over every page. On 28 June the Indian Express leaves the place of its editorial white. In Bombay The Times of India prints a small notice of a death. It mourns “D’Ocracy, D.E.M.”, husband of T. Ruth and father of L. I. Bertie. Read it aloud.",
+     "t": "Bahadur Shah Zafar Marg was the street of newspapers in Delhi. On {#5-emergency-1975|the night when the opposition was arrested}, the presses there stood still. There was no electricity. The Lieutenant Governor had given the order by word of mouth, and no law allowed it. Next morning most of the capital had no newspaper. But {k-r-malkani|K. R. Malkani}’s paper The Motherland printed the names of the arrested. So did a late edition of the Hindustan Times, whose presses stood in another part of the city. Then workers were sent to stop the machines. Only a couple of thousand copies got out.",
      "s": [
       "p-shah1",
-      "k-cause-press25",
-      "r-jaitley1"
+      "k-leaflet-press22",
+      "r-org-malkani25",
+      "k-cause-press25"
      ]
     }
    ]
   },
   {
-   "h": "I will fix them up",
-   "d": "28 June to July 1975",
+   "h": "If in doubt, ask",
+   "d": "26 and 27 June 1975",
    "p": [
     {
-     "t": "{kuldip-nayar|Kuldip Nayar} of the Indian Express calls his colleagues to the Press Club, and 103 of them sign a letter against censorship. The new minister of information, {vidya-charan-shukla|Vidya Charan Shukla}, telephones. Where is that “love letter”? “I will fix them up.” Soon Nayar is in jail. {k-r-malkani|K. R. Malkani}, whose paper The Motherland alone brought the news on 26 June, has been there since the first night.",
+     "t": "For the first time since independence the newspapers of India had a censor. He sat in Delhi, and every state got one too. The first rules were a riddle. “Where news is plainly dangerous, newspapers will assist the Chief Press Adviser by suppressing it themselves.” But what was dangerous? If in doubt, one should ask. Rumours were forbidden, and so was everything that had been printed abroad. That was hard, because only papers abroad could still write freely about India. Many people now listened to the BBC from London in the evening.",
+     "s": [
+      "k-sharma-blank24",
+      "k-scroll-himmat15",
+      "k-il-bobb18"
+     ]
+    },
+    {
+     "t": "In Bombay the young people at The Times of India wrote a protest. One of them sent it to an American reporter in Delhi, and it appeared in New York. Their editor Sham Lal was more careful. What would he write about tomorrow, somebody asked. “Potato cultivation in Lahaul”, he said. That is a valley high in the Himalayas.",
+     "s": [
+      "k-quint-dmonte15",
+      "k-rahman-crawl15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "White space",
+   "d": "28 June 1975",
+   "p": [
+    {
+     "t": "On 28 June the Indian Express came out again. Where its editorial should have been, there was nothing. Everybody understood. The Statesman did the same, and so did Himmat, a small weekly in Bombay, for two issues. People’s Democracy, the paper of the CPI(M), printed empty columns too. Then came a new rule. Empty space was forbidden as well.",
+     "s": [
+      "k-cause-press25",
+      "k-quint-dmonte15",
+      "k-scroll-himmat15",
+      "p-shah1",
+      "l-yechury-pd50"
+     ]
+    },
+    {
+     "t": "On the same day a small notice stood among the deaths in The Times of India. “D’Ocracy, D.E.M., beloved husband of T. Ruth, loving father of L. I. Bertie, brother of Faith, Hope and Justicia, expired on 26th June.” One has to read it aloud. It had been placed by Ashok Mahadevan, who worked for the Reader’s Digest. The police came to the newspaper and asked about the man. He shaved off his beard, and they never found him.",
+     "s": [
+      "n-toi-1975-06-28",
+      "k-rahman-crawl15",
+      "k-quint-dmonte15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two mangoes",
+   "d": "28 June to 25 July 1975",
+   "p": [
+    {
+     "t": "{kuldip-nayar|Kuldip Nayar} of the Indian Express called his colleagues to the Press Club in Delhi. 103 of them signed a letter against censorship, to the President, to {indira-gandhi|Indira Gandhi} and to the minister of information. That was now {vidya-charan-shukla|Vidya Charan Shukla}. The minister before him, {i-k-gujral|I. K. Gujral}, had refused to show the radio news to her son {sanjay-gandhi|Sanjay} before they were read out, and he had lost his post. Shukla sent for Nayar. Where was the letter with the names? “I have never been inside a jail”, Nayar told him, “but maybe I shall add to my experience.”",
      "s": [
       "k-quint-nayar17",
-      "r-org-malkani25",
-      "r-org-press23"
+      "k-scroll-sanghvi15"
+     ]
+    },
+    {
+     "t": "In July the police came to his door at night. He ate two mangoes, said goodbye to his family and went with them. On the way the battery of the police van died, and the prisoner helped to push. He was in jail for about three months. His wife was avoided, and relatives no longer came to the telephone when she called. When he was free again, he wanted to go on. Hardly anybody still dared to. “The media had caved in”, he said.",
+     "s": [
+      "k-quint-nayar17",
+      "k-scroll-sanghvi15",
+      "k-cause-press25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sign or go",
+   "d": "July 1975",
+   "p": [
+    {
+     "t": "The reporters from abroad were next. Lewis Simons of the Washington Post had written that officers of the army were annoyed with Indira Gandhi. Three armed policemen came to his office, and next morning he sat in an aeroplane to Thailand. In July all the others were given a paper to sign. They were to promise to obey the censor: no names of prisoners, no speeches of the opposition in Parliament, nothing about her own case in court. Whoever refused had 24 hours to leave the country.",
+     "s": [
+      "k-npr-simons23",
+      "n-chp-1975-07-25-p9"
+     ]
+    },
+    {
+     "t": "The men of The Times of London, the Daily Telegraph and Newsweek refused. At the airport the police went through every one of their papers. Mark Tully of the BBC had to go as well. Some of them were now welcomed in Pakistan, of all places. Only in September 1976 were the rules for foreigners made easier. Margaret Thatcher, the leader of the opposition in Britain, was about to visit Delhi.",
+     "s": [
+      "n-chp-1975-07-25-p9",
+      "k-netpaper20",
+      "k-carn-outside18"
      ]
     }
    ]
@@ -65,41 +140,159 @@
    "d": "From July 1975",
    "p": [
     {
-     "t": "Rules come on paper, and more come by telephone. No white spaces any more. No quotations from Tagore or Gandhi that could mean something. No word that benches in Parliament are empty. Of a protest abroad the papers may say “disappointed”, but not “shocked”. In Madras a birthday greeting to {morarji-desai|Morarji Desai} is cut. An office sorts the papers into friends and enemies, from A plus to B plus. The enemies get no advertisements from the state.",
+     "t": "Censorship was soon a daily routine. In the big papers a man with a blue pencil sat in the newsroom. Small ones had to carry their pages to his office every day and wait. Much was never written down, it came by telephone. That benches in Parliament were empty was not to be printed. Of a protest abroad the papers might say “disappointed”, but not “shocked”. In Madras a magazine was not allowed to wish {morarji-desai|Morarji Desai} a happy birthday.",
      "s": [
+      "k-il-bobb18",
+      "k-sharma-blank24",
+      "p-shah1",
+      "k-netpaper20"
+     ]
+    },
+    {
+     "t": "The cartoonist Abu Abraham drew a man with a sign that said “Save Democracy”. Somebody had squeezed one more letter into it, so that it read “Saved Democracy”. The censor got the drawing at ten to three. At three o’clock it came back: rejected. Another time the pencil struck out Mahatma Gandhi himself. He had written that a free press was “almost the whole of Swaraj”, of self-rule.",
+     "s": [
+      "k-dh-abu25",
+      "k-sharma-blank24",
+      "k-scroll-himmat15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No laughing matter",
+   "d": "31 August 1975",
+   "p": [
+    {
+     "t": "Shankar’s Weekly had made fun of everybody for 27 years, and {jawaharlal-nehru|Nehru}, who was often its victim, had opened it himself. On 31 August 1975 it came out for the last time. A weekly cost too much for his small purse, said Shankar, its founder. But his farewell told its readers more than that. “Dictatorships cannot afford laughter because people may laugh at the dictator and that wouldn’t do.”",
+     "s": [
+      "k-out-shankar12",
+      "k-tsf-shankar25"
+     ]
+    },
+    {
+     "t": "Others were silent on purpose. Romesh Thapar closed his magazine Seminar rather than show it to a censor. Nikhil Chakravartty of Mainstream wrote that he had lost his own notebook, and that the poet Tagore had lent him his. There followed a poem by Tagore about freedom from fear. A communist for most of his life, Chakravartty could not forgive the CPI that it stood by the government.",
+     "s": [
+      "k-leaflet-press22",
+      "k-dasgupta-nikhil15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Between the lines",
+   "d": "1975 and 1976",
+   "p": [
+    {
+     "t": "Some learned to write so that the censor understood nothing and the reader everything. A young magazine, India Today, could not say that {#5-turkman-gate-1976|houses were being pulled down in the old city of Delhi}. It hid hints of it on a page of light news. In Bombay Maseeh Rahman wrote about {#5-sterilisation-1976|men who had been operated on by force} in the town of Barsi. Two officers of the police came for the photographs. They were at the printer’s, he lied, and the officers went away again. The editor of the Patriot in Delhi simply refused to print the name of Sanjay Gandhi.",
+     "s": [
+      "k-il-bobb18",
+      "k-rahman-crawl15",
+      "k-dasgupta-nikhil15"
+     ]
+    },
+    {
+     "t": "The singer Kishore Kumar would not sing for the Congress. From that day on his songs, which all India knew, were no longer on the radio. A film that laughed at Sanjay’s car factory was banned. And in an office in Delhi somebody kept notes on editors and reporters, with the help of the intelligence bureau. More than 30 of them lost the pass that opened the doors of the ministries.",
+     "s": [
+      "k-bs-hatchet13",
+      "k-netpaper20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One voice for all",
+   "d": "July 1975 to February 1976",
+   "p": [
+    {
+     "t": "Most newspapers got their news from four agencies, which sent it out by teleprinter. Already in July 1975 the government decided to make them one. In February 1976 Samachar began to work, and from then on all of India read the same news. In the same month a new law forbade the printing of “objectionable matter”. The Press Council, which could hear complaints about newspapers, had been closed. Reporters could even be punished for what they wrote about a speech in Parliament.",
+     "s": [
+      "w-samachar",
+      "k-cause-press25",
+      "p-ls-1976-01-28",
       "p-shah1"
      ]
-    }
-   ]
-  },
-  {
-   "h": "Bread or freedom",
-   "d": "1976",
-   "p": [
+    },
     {
-     "t": "The four news agencies become one. Parliament makes a law against “objectionable matter” and abolishes the Press Council. The Indian Express and The Statesman hold out, though they lose money every day. In September 1976 the Express loses its electricity as well. The small magazine of {minoo-masani|Minoo Masani} goes to court. In Bombay two judges say that even in an emergency a censor must obey the law.",
+     "t": "In the Lok Sabha the law was debated on 28 January. “The press is largely controlled by big money interests”, said {hiren-mukerjee|Hiren Mukerjee} of the CPI, and yet he found this censorship “utterly ridiculous”. It was always the despot who feared public opinion, said Virendra Agarwal of the Jana Sangh. The papers were calling people like him traitors, and he could not answer them. The law was passed all the same.",
+     "s": [
+      "p-ls-1976-01-28"
+     ]
+    },
+    {
+     "t": "And there was money. An office in Shukla’s ministry sorted the papers into friends, neutrals and enemies, from A plus to B plus. Enemies got no more advertisements from the state and its companies. The paper of the Congress got more than ever. The owner of the Hindustan Times worked together with the government. In September 1975 he dismissed his editor B. G. Verghese, who had tried to print the news of the first night.",
      "s": [
       "p-shah1",
-      "p-ls-1976-01-28",
-      "k-cause-press25",
-      "k-irani-statesman79",
-      "p-binodrao76",
-      "r-masani-ff21"
+      "k-leaflet-press22",
+      "k-netpaper20"
      ]
     }
    ]
   },
   {
-   "h": "And then",
-   "d": "1977",
+   "h": "Two judges in Bombay",
+   "d": "February to December 1976",
    "p": [
     {
-     "t": "In March 1977 the voters send the government away. Shukla has to explain himself before the Shah Commission. The new minister of information is {l-k-advani|L. K. Advani}, himself just out of jail. “This Government’s position is that censorship no longer exists”, he tells Parliament. The law of 1976 goes, and the four agencies separate again. To the editors he says one sentence that nobody in the trade has forgotten. They had been asked to bend, and they had crawled.",
+     "t": "Freedom First was a small magazine, and {minoo-masani|Minoo Masani} had been a stubborn man all his life. The censor struck eleven pieces out of his issue for August 1975. Masani would not print what was left. He went to court. On 10 February 1976 two judges of the High Court in Bombay agreed with him. An emergency does not make a censor a king, they said in effect. He too stands under the law, and people may still criticise their government. From then on his magazine appeared again.",
      "s": [
-      "p-shah1",
+      "r-masani-ff21",
+      "p-binodrao76",
+      "k-scroll-himmat15"
+     ]
+    },
+    {
+     "t": "Himmat, the weekly of Rajmohan Gandhi, a grandson of the Mahatma, was to pay 20,000 rupees as a pledge of good behaviour. It went to court too. Its printer was warned and gave up, and no other dared to take the work. Then readers sent in money, more than 60,000 rupees. With it the young editors bought two small machines and printed a part of the paper themselves.",
+     "s": [
+      "k-scroll-himmat15",
+      "k-sharma-blank24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Heart or purse",
+   "d": "1975 to January 1977",
+   "p": [
+    {
+     "t": "{ramnath-goenka|Ramnath Goenka} owned the Indian Express and was an old friend of {jayaprakash-narayan|Jayaprakash Narayan}. A minister proposed that he should sell his papers. He refused. Then he was told that his son and his daughter-in-law could be arrested. So he let six men chosen by the government sit beside five of his own at the head of his company. K. K. Birla, the owner of the Hindustan Times, was to lead them. In March 1976 Goenka had a heart attack. Many thought that this was the end.",
+     "s": [
+      "k-out-darkch15",
+      "k-tbi-goenka18",
+      "k-dd-goenka19"
+     ]
+    },
+    {
+     "t": "He got up again. The six had never been properly elected by the shareholders. In autumn 1976 they were out. At the end of September the paper’s electricity was cut, and two days later its press was sealed. A court opened it again. Banks were told to lend him nothing. “I had two options”, he said later, “to listen to the dictates of my heart or my purse. I chose to listen to my heart.” In January 1977 his paper wrote that elections were coming, before anybody had announced them.",
+     "s": [
+      "k-dd-goenka19",
+      "k-cause-press25",
+      "k-tbi-goenka18",
+      "k-irani-statesman79"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "To bend and to crawl",
+   "d": "1977 and 1978",
+   "p": [
+    {
+     "t": "During the campaign the rules still existed on paper, but nobody obeyed them any more. Day after day the Express printed what had been done to people in the dark months. In March 1977 {#5-election-1977|the voters sent the government away}. The new minister of information was {l-k-advani|L. K. Advani}, himself just out of jail. “This Government’s position is that censorship no longer exists”, he told Parliament in April. The law of 1976 was abolished. In April 1978 the four agencies separated again.",
+     "s": [
+      "k-scroll-himmat15",
+      "k-tbi-goenka18",
       "p-ls-1977-04-06",
+      "k-irani-statesman79",
+      "w-samachar"
+     ]
+    },
+    {
+     "t": "A report of the government counted 253 journalists who had been arrested. Shukla had to explain himself before the Shah Commission. In practice, it wrote, censorship had been used “for suppressing news unfavourable to the government”. To the editors Advani said something that nobody in the trade has forgotten. They had been asked to bend, and they had crawled. Sham Lal, who had wanted to write about potatoes, found shorter words for those months. It “was hell”.",
+     "s": [
+      "k-cause-press25",
+      "p-shah1",
       "k-rahman-crawl15",
-      "k-cause-press25"
+      "k-quint-dmonte15"
      ]
     }
    ]
@@ -107,7 +300,7 @@
  ],
  "news": [
   {
-   "at": 1,
+   "at": 3,
    "s": [
     "n-toi-1975-06-28"
    ],
@@ -125,13 +318,23 @@
    "front": 1
   },
   {
-   "at": 3,
+   "at": 2,
    "s": [
     "n-tm-1975-07-14-p2"
    ],
    "h": "INDIA: Indira Gandhi’s Dictatorship Digs In",
    "t": [
     "Strict censorship has prevented the once lively Indian press [...] from printing anything other than official handouts about the crisis."
+   ]
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-chp-1975-07-25-p9"
+   ],
+   "h": "Correspondent describes his expulsion",
+   "t": [
+    "Our bags and papers were rifled and submitted to a minute and humiliating scrutiny by police and customs officers."
    ]
   }
  ],
@@ -542,6 +745,11 @@
   "minoo-masani",
   "sitaram-yechury",
   "arun-jaitley",
-  "indira-gandhi"
+  "indira-gandhi",
+  "sanjay-gandhi",
+  "jayaprakash-narayan",
+  "jawaharlal-nehru",
+  "morarji-desai",
+  "i-k-gujral"
  ]
 }
