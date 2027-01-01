@@ -71,6 +71,8 @@
 - Corrected there: nothing was wrong. Wikipedia says that the report was finished in 1954; it is signed on 18 April 1956, and that stays. Not found: the full answer of the National Christian Council to the report.
 - **[Twenty-eight months](https://shyamun.github.io/Bharatha_Darshana/#3-kerala-1959)**: 1,248 words in eight parts, before that about 410. New are the first order and the 14,000 evictions it stopped, what teachers in private schools were really paid, the quarrel about the new history books, the killings of 1958, the first days of the struggle in Trivandrum and Cochin, the common grave at Angamaly, Nehru between his party and his own words, the white horse, and what is known about foreign money.
 - Corrected there: nothing was wrong. Unclear: where the fisherwoman Flory was shot. Not found: the whole report of the governor.
+- **[A handful of rice](https://shyamun.github.io/Bharatha_Darshana/#3-bengal-food-1959)**: 912 words in seven parts, before that about 305. New are the sit-downs in Midnapore before the march, the evening of 31 August hour by hour, the barricades of the students, the official count of 41 dead beside the others, and how the movement ended.
+- Corrected there: nothing was wrong. Unclear: the number of the dead, from 27 to more than a hundred. Not found: a list of their names.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
