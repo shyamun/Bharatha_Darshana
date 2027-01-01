@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *“Our health is not good”* (Chapter 3, Madhya Pradesh), on the branch `claude/events-one-by-one`, since 1 January 2027 (collecting the facts).
+**Being worked on:** The event *“Our health is not good”* (Chapter 3, Madhya Pradesh), on the branch `claude/events-one-by-one`, since 1 January 2027 (writing the English).
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 41 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 42 more, on 1 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *The fifteen years are over* (Chapter 4).
 5. The event *Three weeks of war, one night in Tashkent* (Chapter 4).
 
-**How far:** 62 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 20 of 24.
+**How far:** 63 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 21 of 24.
 
 ### Pages of the chapters
 
