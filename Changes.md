@@ -31,6 +31,8 @@
 - Corrected there: under “What is disputed” the number that Khare is said to have given to an inquiry, 15,000 dead in Alwar, now stands beside the three estimates. Not found: a count made at the time.
 - **[The burning houses](https://shyamun.github.io/Bharatha_Darshana/#2-fires-of-1948)**: 894 words in seven parts, before that about 310. New are the old quarrel behind the fires, Narayanrao Savarkar, Patel’s words about Kolhapur in the Constituent Assembly, the letters of Kher and Patel, read again in full, and what became of the Kolhatkar family and their loan.
 - Corrected there: the house in Satara was set on fire, and neighbours put the fire out. Before, the list of days said that it had burned. Not found: a full count of the dead, and the judge’s report on Kolhapur itself.
+- **[New Year’s Day at Kharsawan](https://shyamun.github.io/Bharatha_Darshana/#2-kharsawan-1948)**: 883 words in seven parts, before that about 320. New are the morning in Cuttack, Jaipal Singh’s call, what the government of Orissa said the next day, read again in the newspaper of 3 January 1948, the 87 families who later got a pension, and how Menon decided the quarrel of the two provinces.
+- Corrected there: 50,000 people at the market is a later estimate, Orissa itself counted 30,000 in Kharsawan and 50,000 in Seraikela. New under “What is disputed”: whether the crowd attacked first. Not found: the report of the inquiry and the list of the 87 names.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
