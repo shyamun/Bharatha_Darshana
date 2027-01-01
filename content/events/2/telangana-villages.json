@@ -1,5 +1,6 @@
 {
  "id": "telangana-villages",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 2,
  "state": "telangana",
@@ -32,28 +33,62 @@
  "care": "Here armed men killed villagers, and soldiers killed villagers. Each camp counts mostly the dead of the other one’s making. This page tries to name both.",
  "story": [
   {
-   "h": "Three thousand villages",
-   "d": "1946 to 1948",
+   "h": "The girl from the landlord’s house",
+   "d": "Before 1948",
    "p": [
     {
-     "t": "In the east of the {#2-hyderabad|Nizam’s state} landlords had ruled over villages like small kings. People had to work for them without pay. {#1-peasant-risings|In 1946 the peasants rose}, and communists led them. By 1948 the lords and their officers had fled from about 3,000 villages. Village committees ran them. They shared out land and ended forced labour. They were also hard judges: people who were called informers or enemies were killed. {ravi-narayana-reddy|Ravi Narayana Reddy} and {p-sundarayya|P. Sundarayya} were the best-known leaders.",
+     "t": "Kamalamma was the daughter of a bonded servant. Her mother belonged to the house of a landlord and could not leave it, and he was also the father of her children. That was how it was in the east of the {#2-hyderabad|Nizam’s state}. The great landlords ruled over whole groups of villages like small kings, and people had to work for them without pay. {#1-peasant-risings|In 1946 the peasants rose}, and communists led them. The Nizam’s police and the Razakars burnt the village of Kamalamma’s mother. She was 16 and had a small baby. She went to the rebels.",
      "s": [
+      "p-kamalamma",
       "l-telangana",
-      "w-telangana",
-      "r-munshi"
+      "w-telangana"
      ]
     }
    ]
   },
   {
-   "h": "The army comes",
-   "d": "September 1948",
+   "h": "The washerwoman’s field",
+   "d": "Early 1940s",
    "p": [
     {
-     "t": "On 17 September the Nizam gave up. Many peasants were glad that the Razakars were gone. But the communists kept their guns, because they wanted the revolution in all of India. Now they stood against the army of free India. By August 1949 about 2,000 peasants had been killed and 25,000 arrested. In the same month the government ended the great estates by law.",
+     "t": "Others had begun before the great rising. Chakali Ilamma belonged to the caste of the washermen, who had to wash for the landlords without pay. She wanted to live from her own work, and rented some wet land for rice. The lord of Visnoor, the most powerful man of the district, wanted the field. He went to court against her and lost. Then he sent a hundred thugs and a hundred servants to cut her harvest. Volunteers of the peasants’ union drove them off and carried the grain to her house. Later his men came back. They set the house on fire and raped her daughter. “Only my name has remained,” she said as an old woman. It was told from village to village.",
      "s": [
-      "w-polo",
+      "w-ilamma",
+      "k-tbi-ilamma"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three thousand villages",
+   "d": "1947 and 1948",
+   "p": [
+    {
+     "t": "By 1948 the lords and their officers had fled from about 3,000 villages, as large as a province together. Each village chose a committee of five to seven people, and all grown-ups had a vote, women as well. The committees gave back fields that had been lost for old debts. They ended forced labour and raised the wages. At first nobody was to keep more than 500 acres. Then the limit fell to 200, and in the end to 100 dry acres or ten wet ones. About a million acres were shared out, by the party’s own count.",
+     "s": [
+      "l-telangana",
       "w-telangana",
+      "k-dhanagare-telangana"
+     ]
+    },
+    {
+     "t": "{p-sundarayya|P. Sundarayya} and {ravi-narayana-reddy|Ravi Narayana Reddy} were the best-known leaders. Squads of young people with old guns protected the villages. Others went from place to place and sang. Kamalamma was one of them, and she learned to give injections.",
+     "s": [
+      "l-telangana",
+      "w-ravi",
+      "p-kamalamma"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The other side of it",
+   "d": "1947 and 1948",
+   "p": [
+    {
+     "t": "The committees were also courts, and they were hard. Whoever was called an informer or an enemy could pay with his life. People who did not want to join were beaten, or could not let their cattle graze any more. A government report counted nearly 2,000 people murdered by the communists up to September 1948. At Peddavid ten villagers were killed, women and children among them, because one man had talked to the police. Near Warangal V. P. Menon, a high official from Delhi, saw the burnt house of a village officer whose wife had been murdered. The neighbours told him that they had seen nothing.",
+     "s": [
+      "r-munshi",
       "p-menon",
       "l-telangana"
      ]
@@ -61,14 +96,63 @@
    ]
   },
   {
-   "h": "In the forests",
-   "d": "1950 and 1951",
+   "h": "A second war",
+   "d": "September 1948 to 1949",
    "p": [
     {
-     "t": "The fighters went into the forests on the Godavari and the Krishna. To cut them off, tribal villages were emptied, and the people had to live in guarded camps. On 18 April 1951 a man of 55 came to Pochampally in Nalgonda on foot. It was Vinoba Bhave, a follower of {mahatma-gandhi|Gandhi}. He asked for land for the poorest, and one landowner gave him some of his own. With this gift a movement began that went through all of India.",
+     "t": "On 13 September 1948 the Indian army marched in, and four days later the Nizam gave up. Most peasants were glad that the Razakars were gone. Now the communists had to decide. Some, like Ravi Narayana Reddy, wanted to lay down the guns. But the party had just decided on {#2-communist-revolt|revolution in all of India}, and the squads picked up the weapons that the Razakars had thrown away.",
      "s": [
       "w-telangana",
+      "k-dhanagare-telangana",
+      "w-polo"
+     ]
+    },
+    {
+     "t": "General J. N. Chaudhuri, who now governed the state, banned the party. The land was to go back to its owners. Landlords came home behind the soldiers and pointed out who had taken their fields. Villages were surrounded at night and people beaten until they talked. Rebels who gave up their guns were offered a pardon, writes Organiser, a weekly close to the RSS, and they refused it. By August 1949 about 2,000 peasants had been killed and 25,000 arrested. A year later 10,000 people were still in jail.",
+     "s": [
       "l-telangana",
+      "w-telangana",
+      "k-dhanagare-telangana",
+      "r-org-hyd26"
+     ]
+    },
+    {
+     "t": "In the same month the government ended the great estates by law. That took from the rebels their best argument, wrote Menon.",
+     "s": [
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In the forest",
+   "d": "1949 to 1951",
+   "p": [
+    {
+     "t": "The fighters went into the forests on the Godavari and the Krishna. A squad now had five people instead of ten. Tribal people gave them food. So their villages were emptied, and they had to live in large camps under guard. Later the American ambassador, Chester Bowles, wrote of “very ruthless suppression” in some places.",
+     "s": [
+      "l-telangana",
+      "w-telangana",
+      "l-banerjee-hyd"
+     ]
+    },
+    {
+     "t": "Kamalamma bore her second child in the forest. For six months she carried him with her. A crying child could betray the whole squad. The party told her to give him up or to leave. She gave him to a family that had lost its own sons. She never learned what became of him.",
+     "s": [
+      "p-kamalamma"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hundred acres",
+   "d": "18 April 1951",
+   "p": [
+    {
+     "t": "On 18 April 1951 a thin man of 55 came on foot to Pochampally in the district of Nalgonda. It was Vinoba Bhave, a follower of {mahatma-gandhi|Gandhi}. There had been some twenty murders around there in two years. He went to the huts of the Dalits first. Forty families told him that they needed eighty acres to live. Could the village itself not help, he asked. Then a landowner, Ramachandra Reddy, stood up and offered a hundred. With this gift a movement began that went through all of India, and over the years landowners promised millions of acres.",
+     "s": [
+      "k-mkg-pochampally",
+      "k-mkg-bhoodan",
       "w-bhoodan"
      ]
     }
@@ -79,10 +163,14 @@
    "d": "October 1951 and after",
    "p": [
     {
-     "t": "In October 1951 the {#2-communist-revolt|Communist Party} called off the fight. A few months later India voted. Ravi Narayana Reddy, just out of jail, was elected to Parliament with more votes than {jawaharlal-nehru|Nehru}.",
+     "t": "Meanwhile the party had quarrelled for a year about whether the fight still had any sense. On 25 October 1951 it was called off. Many did not want to give up their guns. Each family got sixty rupees from the party, Kamalamma remembered, and some were shot even afterwards. Then India voted. Ravi Narayana Reddy, just out of jail, was elected to Parliament with more votes than {jawaharlal-nehru|Nehru}. Many tenants kept their fields, others lost them again. The party counts 4,000 dead on its side. Nobody has a complete list of those whom it killed.",
      "s": [
       "w-telangana",
-      "w-ravi"
+      "p-kamalamma",
+      "w-ravi",
+      "l-telangana",
+      "k-dhanagare-telangana",
+      "r-org-hyd26"
      ]
     }
    ]
@@ -90,7 +178,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-bc-1949-01-24"
    ],
@@ -109,7 +197,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 7,
    "s": [
     "n-bc-1951-05-27"
    ],
@@ -162,8 +250,9 @@
    },
    {
     "d": "18 April 1951",
-    "t": "At Pochampally in Nalgonda, Vinoba Bhave asks for land for the poor, and a landowner gives him some of his. The land-gift movement, Bhoodan, begins.",
+    "t": "At Pochampally in Nalgonda, Vinoba Bhave asks for land for forty Dalit families, and the landowner Ramachandra Reddy offers a hundred acres. The land-gift movement, Bhoodan, begins.",
     "s": [
+     "k-mkg-pochampally",
      "w-bhoodan"
     ]
    },
