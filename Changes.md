@@ -47,6 +47,8 @@
 - Corrected there: nothing was wrong. Not found: the text of President Prasad’s own letter; it is told from Nehru’s answer and from an article.
 - **[The new map](https://shyamun.github.io/Bharatha_Darshana/#3-new-map)**: 1,445 words in ten parts, before that about 410. New are Sriramulu’s 58 days with Nehru’s letter, the unrest in Hubli and the firing in Travancore, the work of the commission in its own numbers, its chapter on Karnataka with Kolar and Bellary, Panikkar’s note on Uttar Pradesh, the plan to make one state of Bengal and Bihar, the gentlemen’s agreement, and the first day of the new map.
 - Corrected there: nothing was wrong. Unclear is how many people died in the firing in Travancore in August 1954: the accounts give four, seven, nine and ten. Not found: a newspaper of 1 November 1956 from Bangalore.
+- **[Land for the tiller](https://shyamun.github.io/Bharatha_Darshana/#3-land-for-the-tiller)**: 1,237 words in nine parts, before that about 430. New are how the old rents worked, Nehru’s words of 1 July 1952, how landlords kept their fields, the walkout over the jagirs in Rajasthan, the morning in Pochampally, the tenants of Kagodu in Karnataka, the first whole village that gave its land, the two days at Yelwal and the speech of Charan Singh at Nagpur.
+- Corrected there: nothing was wrong. Unclear is how much land Ramachandra Reddy owned when he gave 100 acres: one account says 200 acres, another 3,500. Not found: a newspaper of 1951 on Kagodu, and the record of the session at Nagpur.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
