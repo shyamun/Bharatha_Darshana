@@ -63,6 +63,8 @@
 - Corrected there: nothing was wrong. Not found: a copy of the statement of 9 April 1964 that can be read again.
 - **[The light is out](https://shyamun.github.io/Bharatha_Darshana/#3-nehru-dies)**: 1,183 words in nine parts, before that about 415. New are Abdullah in Rawalpindi, the last question of the reporters, the farewell in Dehra Dun, how the news went through the country, the six miles to the river with four dead in the crush, the rites he had not wanted, what his opponents said in Parliament, how Desai gave way, and the train with the urn.
 - Corrected there: nothing was wrong. Unclear: whether he died at 1.44 or at two o’clock, and whether 1.5 or nearly 2 million people came. Not found: a paper of Nehru’s on the plan for Kashmir.
+- **[Three hours of school](https://shyamun.github.io/Bharatha_Darshana/#3-madras-schools-1953)**: 1,197 words in seven parts, before that about 420. New are the circular nobody was asked about, what the children were to do in the free half of the day, Karunanidhi on the rails at Dalmiapuram, what the debate said about shirts and soap, how Rajagopalachari lost his own party, and what Kamaraj did for the schools afterwards.
+- Corrected there: nothing was wrong. Wikipedia gives the second vote as 138 to 137; the printed debate has 139 to 137, and that stays. Not found: whether the short day brought more children in.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
