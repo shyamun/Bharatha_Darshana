@@ -35,6 +35,8 @@
 - Corrected there: 50,000 people at the market is a later estimate, Orissa itself counted 30,000 in Kharsawan and 50,000 in Seraikela. New under “What is disputed”: whether the crowd attacked first. Not found: the report of the inquiry and the list of the 87 names.
 - **[A party born in the rain](https://shyamun.github.io/Bharatha_Darshana/#2-dmk-1949)**: 890 words in six parts, before that about 320. New are the telegram that came into the committee’s meeting, the list of “teardrops”, the evening in Robinson Park with its 26 speakers, what the minister for jails wrote to Patel about Salem and what the communists said, and how the party grew until 1967.
 - Corrected there: the wedding was on 9 July 1949, and the great meeting in the rain on 18 September. The government of Madras accepted the finding of the committee on Salem in May 1950. Not found: the committee’s report itself.
+- **[Signed in Shillong](https://shyamun.github.io/Bharatha_Darshana/#2-manipur-1949)**: 888 words in seven parts, before that about 310. New are the tax on potatoes at Mao, the governor’s written promise of March 1949 that there would be no merger, the king’s four days in the house Redlands, the secret telegram of 18 September that Manipuri writers quote, and the assembly that rejected the agreement a week after it was signed.
+- Corrected there: five people died at Mao, three on the spot and two of their wounds (the page said three). Not found: the telegram in its first printing, because that volume of Patel’s letters cannot be opened, and any count or report made at Mao at the time. Two newspapers from New Zealand of October 1949 could not be read.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
