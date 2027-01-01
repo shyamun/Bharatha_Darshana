@@ -25,6 +25,8 @@
 - Corrected there: the army camp at Jadavpur was taken in November 1947, not in 1948, and it got the name Bijoygarh only after the fight of 1949. Not found: the day on which Binapani Mitra was shot.
 - **[Whose language is Punjabi?](https://shyamun.github.io/Bharatha_Darshana/#2-punjab-language)**: 919 words in eight parts, before that about 320. New are PEPSU and its budgets in Punjabi, Ambedkar’s advice to the Akalis, the schools of Jalandhar and the vote of the university, the days of Kishangarh in March 1949, how Sachar’s plan worked in the schools, and the two members who did not sign the Constitution.
 - Corrected there: Kishangarh has its days now, 16 to 19 March 1949. The sources do not agree on who came with the cannon, the army or the forces of the state.
+- **[The night of 22 December](https://shyamun.github.io/Bharatha_Darshana/#2-ayodhya-1949)**: 906 words in eight parts, before that about 305. New are the two prayers in one yard before 1949, the graves of November and the beating of Akshay Brahmachari, what old witnesses told about the night, Nayar’s message and his two letters, the letters of Nehru and Patel, and the court’s first order of January 1950.
+- New under “What is disputed”: who wrote the police report and when. Not found: a newspaper of those weeks that reports the night.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
