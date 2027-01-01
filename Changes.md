@@ -23,6 +23,8 @@
 - **[The villages that ruled themselves](https://shyamun.github.io/Bharatha_Darshana/#2-telangana-villages)**: 946 words in eight parts, before that about 320. New are Kamalamma, who had to give her child away in the forest, and Chakali Ilamma’s field, how the village committees worked and how hard they judged, what the army and the landlords did after September 1948, and the forty Dalit families at Pochampally who asked Vinoba Bhave for eighty acres. Not found: a complete list of the people whom the communists killed.
 - **[The homeless and the police](https://shyamun.github.io/Bharatha_Darshana/#2-bengal-homeless)**: 991 words in eight parts, before that about 320. New are life on the platforms of Sealdah, the twelve families at Jadavpur, how a colony was built in one night, Roy’s letter about twenty rupees a head, the women shot at Bowbazar, the council of refugees of August 1950 and the law that was rewritten in March 1951.
 - Corrected there: the army camp at Jadavpur was taken in November 1947, not in 1948, and it got the name Bijoygarh only after the fight of 1949. Not found: the day on which Binapani Mitra was shot.
+- **[Whose language is Punjabi?](https://shyamun.github.io/Bharatha_Darshana/#2-punjab-language)**: 919 words in eight parts, before that about 320. New are PEPSU and its budgets in Punjabi, Ambedkar’s advice to the Akalis, the schools of Jalandhar and the vote of the university, the days of Kishangarh in March 1949, how Sachar’s plan worked in the schools, and the two members who did not sign the Constitution.
+- Corrected there: Kishangarh has its days now, 16 to 19 March 1949. The sources do not agree on who came with the cannon, the army or the forces of the state.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
