@@ -1,5 +1,6 @@
 {
  "id": "goa-1961",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 10,
  "state": "goa",
@@ -47,14 +48,21 @@
    "d": "1946 – 1954",
    "p": [
     {
-     "t": "Portugal has held Goa since 1510. The British leave India, the French give up their towns, the Portuguese stay. Their ruler Salazar says that Goa is no colony but a part of Portugal. Parties are forbidden, and even wedding cards go past the censor. In June 1946 {ram-manohar-lohia|Ram Manohar Lohia} speaks at Margao and is put out of the land. {t-b-cunha|T. B. Cunha}, a Goan, speaks there too and gets eight years in prison. In 1954 volunteers take two small places, {#state-dadra-and-nagar-haveli-and-daman-and-diu|Dadra and Nagar Haveli}.",
+     "t": "Portugal had held Goa since 1510. The British left India and the French gave up their towns, but the Portuguese stayed. Their ruler, Salazar, said that Goa was no colony but a part of Portugal. Parties were forbidden, and even a wedding card had to pass the censor.",
      "s": [
       "n-tm-1946-08-26",
       "w-goa61",
-      "w-french-india",
+      "w-french-india"
+     ]
+    },
+    {
+     "t": "In June 1946 {ram-manohar-lohia|Ram Manohar Lohia} spoke at Margao, where no meeting was allowed. He was put out of the land. {t-b-cunha|T. B. Cunha}, a Goan, spoke there too and got eight years in prison. In 1954 volunteers took two small places inland, {#state-dadra-and-nagar-haveli-and-daman-and-diu|Dadra and Nagar Haveli}, and India let no Portuguese soldiers through. From then on Salazar sent more men, and the prisons of Goa filled: more than 2,500 arrests in little over a year.",
+     "s": [
       "w-cunha",
       "w-goa-movement",
-      "w-dnh54"
+      "w-dnh54",
+      "k-nvdb-goa",
+      "w-goa61"
      ]
     }
    ]
@@ -64,14 +72,21 @@
    "d": "15 August 1955",
    "p": [
     {
-     "t": "Since May small groups have walked over the border, against the wish of the government. The socialist {n-g-goray|N. G. Goray} led the first, {jagannathrao-joshi|Jagannathrao Joshi} of the Jana Sangh another. Both end up in prison. On Independence Day 2,960 people go in, men and women of many parties, without weapons. The Portuguese shoot. Twenty-two people die, 225 are hurt. Sahodra Bai from Sagar takes hold of the flag, and they fire at her too. In Bombay and Delhi crowds storm foreign consulates.",
+     "t": "From May 1955 small groups walked over the border from India, against the wish of the government. The socialist {n-g-goray|N. G. Goray} led the first and {jagannathrao-joshi|Jagannathrao Joshi} of the Jana Sangh another. Both ended up in prison. Then came Independence Day. From many parts of India 2,960 people went in, men and women of many parties, without weapons.",
      "s": [
       "p-ls-1955-07-25",
       "p-ls-1955-08-16",
       "p-ls-1955-08-17",
+      "r-org-joshi10"
+     ]
+    },
+    {
+     "t": "The Portuguese shot. Twenty-two people died and 225 were hurt. Sahodra Bai from Sagar took hold of the flag, and they fired at her too. In Bombay and Delhi crowds stormed foreign consulates. The marchers had been armed with nothing but “a burning desire for freedom and dauntless valour”, wrote The Economic Weekly in Bombay. “It was meant to be no more than a moral gesture”.",
+     "s": [
+      "p-ls-1955-08-17",
       "p-ls-1955-08-18",
-      "r-org-joshi10",
-      "w-sahodra"
+      "w-sahodra",
+      "n-ew-1955-08-20"
      ]
     }
    ]
@@ -81,12 +96,20 @@
    "d": "September 1955 – 1961",
    "p": [
     {
-     "t": "In September {jawaharlal-nehru|Nehru} stops the marches. He trusts in patience, in a trade ban and in the voice of the world. But Portugal belongs to NATO, the pact of the West. It says that it protects the Christians of Goa. In Parliament a Catholic from Kerala has given the answer: Christianity came to India “1,500 years before the Portuguese people heard of us”.",
+     "t": "In September {jawaharlal-nehru|Nehru} stopped the marches. “Governments do not do that sort of thing”, he said. He trusted in patience, in a trade ban and in the voice of the world. But Portugal belonged to NATO, the pact of the West. The American foreign minister, Dulles, called Goa “an integral part of Portugal”. And Portugal said that it protected the Christians there. In Parliament a Catholic from Kerala had already given the answer: Christianity came to India “1,500 years before the Portuguese people heard of us”.",
      "s": [
       "n-tm-1955-09-19",
       "n-tm-1962-01-05",
       "k-lhi-goa22",
+      "k-nh-davar22",
       "p-ls-1955-07-26"
+     ]
+    },
+    {
+     "t": "The fight went on in secret. Mohan Ranade had come as a teacher of Marathi and turned to weapons. He was caught in October 1955 and got 26 years, six of them alone in a cell. Two young Goans, Libia Lobo and Vaman Sardesai, ran a secret radio for six years and called it the Voice of Liberation.",
+     "s": [
+      "k-tbi-ranade",
+      "k-herald-goa61"
      ]
     }
    ]
@@ -96,10 +119,25 @@
    "d": "November – December 1961",
    "p": [
     {
-     "t": "On 17 November Portuguese soldiers fire at an Indian steamer, a week later at a fishing boat. A man dies. Trains are cancelled, because the army needs the tracks. On 7 December the Lok Sabha debates. Nehru: “There is no middle way.” The defence minister, {v-k-krishna-menon|V. K. Krishna Menon}, still denies that an army will march. {minoo-masani|Minoo Masani} asks why this must come now, with Chinese soldiers in the mountains and an election at the door. The socialist {nath-pai|Nath Pai} calls for action, at once.",
+     "t": "On 17 November 1961 Portuguese soldiers fired at an Indian steamer, a week later at a fishing boat. A fisherman died. Trains were cancelled, because the army needed the tracks. “The ‘secret’ is the talk of the bazars”, a journalist noted. On 7 December the Lok Sabha debated. “There is no middle way”, said Nehru.",
      "s": [
       "p-ls-1961-12-07",
       "n-ew-1961-12-16"
+     ]
+    },
+    {
+     "t": "The defence minister, {v-k-krishna-menon|V. K. Krishna Menon}, still denied that an army would march. {minoo-masani|Minoo Masani} of the Swatantra Party asked why now, with Chinese soldiers in the mountains and an election at the door. The socialist {nath-pai|Nath Pai} called for action at once.",
+     "s": [
+      "p-ls-1961-12-07"
+     ]
+    },
+    {
+     "t": "The West tried to stop it. America needed its air base on the Portuguese Azores, the “single most valuable facility” of that kind, its embassy in Lisbon wrote. Its ambassador asked Nehru again and again not to do it. Wait another six months, Washington proposed. In Goa the governor sent the European women and children away by ship. Some 700 people crowded onto a boat with room for 380. Nehru had waited fourteen years.",
+     "s": [
+      "p-frus-azores61",
+      "w-goa61",
+      "k-nh-davar22",
+      "p-ls-1961-12-07"
      ]
     }
    ]
@@ -109,25 +147,68 @@
    "d": "17 – 19 December 1961",
    "p": [
     {
-     "t": "The American ambassador asks Nehru again and again not to do it. In the night the Indian army goes in, with planes and warships beside it. Against it stand fewer than 4,000 men, about 800 of them Goans. Salazar wants them to fight to the last and to leave scorched earth. The governor finds it a useless sacrifice. On the evening of the 19th he signs the surrender. Twenty-two Indians and thirty Portuguese are dead.",
+     "t": "In the night to 18 December the army went in from the north, the east and the south, with planes above and warships off the coast. Bombs broke up the runway at Dabolim. There was a loud noise, a woman remembered, and the radio fell silent. Against some 40,000 Indians stood fewer than 4,000 men, about 800 of them Goans. “It was very demoralizing. We realized we had no chance”, one of their officers remembered.",
      "s": [
       "w-goa61",
+      "k-herald-goa61",
+      "k-usi-goa61",
+      "k-cm-goa61",
+      "k-aljube-goa"
+     ]
+    },
+    {
+     "t": "The Portuguese blew up bridges and fell back. One old warship fought for its harbour until its crew ran it aground. At Margao freedom fighters waited for the Indians with fruit. On the morning of the 19th soldiers walked into Panjim, and nobody fired. “Jai Hind”, chanted the Hindus of the town. TIME also saw the others: “many Goans were cool to the idea of union”.",
+     "s": [
+      "w-goa61",
+      "k-herald-goa61",
       "n-tm-1961-12-29"
+     ]
+    },
+    {
+     "t": "Salazar had ordered that there should be only victorious or dead soldiers, and that they should leave scorched earth. The governor, Vassalo e Silva, found it a useless sacrifice. That evening he signed the surrender at Vasco, by the light of car headlamps. Few people watched, and there is no photograph: the officer who should have given the sign for it forgot. About fifty soldiers were dead on both sides.",
+     "s": [
+      "w-goa61",
+      "k-aljube-goa",
+      "k-kanekar-surrender"
      ]
     }
    ]
   },
   {
-   "h": "Afterwards",
+   "h": "The world and Lisbon",
+   "d": "December 1961 – 1962",
+   "p": [
+    {
+     "t": "In New York the Americans and British wanted a call for India to withdraw; the Soviet Union stopped it. Many newspapers in the West mocked the man of peace. “Continuance of Goa under Portuguese rule was an impossibility”, Nehru answered. At home most people were glad. C. Rajagopalachari was not: India had lost the right to speak against force, he wrote.",
+     "s": [
+      "w-goa61",
+      "k-usi-goa61",
+      "n-tm-1961-12-29",
+      "n-tm-1962-01-05"
+     ]
+    },
+    {
+     "t": "More than 3,000 Portuguese soldiers sat in camps for five months, because Salazar was slow to take them back. When they came home, people called them traitors, and the governor was thrown out of the army. Mohan Ranade was sitting in a prison in Portugal. He came free in January 1969, more than seven years after Goa.",
+     "s": [
+      "k-cm-goa61",
+      "k-aljube-goa",
+      "w-goa61",
+      "k-tbi-ranade"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Whose Goa?",
    "d": "After 1961",
    "p": [
     {
-     "t": "In New York the Soviet Union stops a call for India to withdraw. Should Goa now join Maharashtra? The party of {dayanand-bandodkar|Dayanand Bandodkar}, who owns mines, wants that. It wins the first election in December 1963. But in January 1967 the voters say no. Portugal accepts its loss in 1974. Since 1987 {#state-goa|Goa} is a state of its own.",
+     "t": "Should Goa now join Maharashtra? The party of {dayanand-bandodkar|Dayanand Bandodkar}, who owned mines, wanted that. It won the first election in December 1963. But in January 1967 the voters were asked directly, and they said no, by 172,191 to 138,170. Portugal accepted its loss in 1974, after the fall of its dictatorship. Since 1987 {#state-goa|Goa} has been a state of its own. Vassalo e Silva came back once as a guest, and was given a warm welcome.",
      "s": [
-      "w-goa61",
       "w-goavote63",
       "w-bandodkar",
       "w-goapoll",
+      "w-goa61",
       "w-goa"
      ]
     }
@@ -747,6 +828,15 @@
    "s": [
     "n-tm-1961-12-29",
     "w-goa61"
+   ]
+  },
+  {
+   "q": "How many soldiers died in December 1961?",
+   "t": "The usual count is 22 Indians and 30 Portuguese. An Indian brigadier, writing in the journal of the United Service Institution in 2013, counts 34 Indians and 31 Portuguese. A Lisbon paper speaks of about 25 Portuguese.",
+   "s": [
+    "w-goa61",
+    "k-usi-goa61",
+    "k-cm-goa61"
    ]
   }
  ],
