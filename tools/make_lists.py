@@ -165,10 +165,14 @@ def build_list(lang="en"):
                        **({"first": first[pid]} if pid in first else {}), **people.get(pid, {}),
                        **({"life": 1} if (CONTENT / "lives" / f"{pid}.json").exists() else {})}
                  for pid, p in told("people.json")["people"].items()}
+    import next_story                            # here, because it needs this file itself
     groups = {}                                  # only those that have a page already, in the order of tools/groups.json
     for gid, g in json.loads((ROOT / "tools" / "groups.json").read_text(encoding="utf-8"))["groups"].items():
         if (CONTENT / "groups" / f"{gid}.json").exists():
             groups[gid] = {**{k: told(f"groups/{gid}.json")[k] for k in ("name", "role")}, "camp": g["camp"]}
+            page = read(f"groups/{gid}.json")["chapters"]
+            if any(c["ready"] and str(c["n"]) not in page and next_story.acts_in(gid, c["n"]) for c in read("index.json")["chapters"]):
+                groups[gid]["open"] = 1          # a chapter that names it is not told yet
     return f'{{"chapters": {{\n{lines(chapters)}\n}}, "events": {{\n{lines(events)}\n}}, "people": {{\n{lines(everybody)}\n}}, "groups": {{\n{lines(groups)}\n}}}}\n'
 
 

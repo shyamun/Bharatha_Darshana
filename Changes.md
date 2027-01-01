@@ -1,5 +1,16 @@
 # Changes
 
+## 0.31: The rest of the main parties (begun on 31 December 2026)
+
+- Corrected: the pages of the Jana Sangh, the Janata Party, the Swatantra Party and the Hindu Mahasabha said “Still being written”, although they are told to their end. The sentence stands now only where a chapter is really missing.
+- **The parties of Ambedkar and the BSP are told in full**, from the lost vote of 1932 to the end of 2026: about 2,700 words of English in 12 chapters, and in Kannada.
+- **The Dravidian movement is told in full**, with the Justice Party, Periyar’s Dravidar Kazhagam, the DMK and the AIADMK, from 1912 to the end of 2026: about 3,600 words of English in all 13 chapters, and in Kannada. Corrected on the way: the 184 seats of 1971 were won by Karunanidhi’s party alone, not together with its allies.
+- **The Akali Dal is told in full**, from the keepers of the shrines in 1920 to the last days of 2026: about 2,800 words of English in all 13 chapters, and in Kannada.
+- **The Shiv Sena is told in full**, from the lists of names of 1960 to the two parties of 2026: about 2,700 words of English in chapters 4 to 13, and in Kannada.
+- **The National Conference of Kashmir is told in full**, from the sale of 1846 and the shots of 1931 to the end of 2026: about 2,700 words of English in all 13 chapters, and in Kannada.
+- **The Trinamool Congress is told in full**, from the first of January 1998 to the end of 2026: about 2,400 words of English in Chapters 8 to 13, and in Kannada. With it all twenty main groups are told in full.
+- In the life of Mamata Banerjee one sentence about 2004 was not exact: her party had a second member then, P. A. Sangma from Meghalaya. It says now that she was its only winner in Bengal.
+
 ## 0.30: The tab Parties (31 December 2026)
 
 - **A sixth tab, Parties, with 94 political parties and groups**, in English and in Kannada: seven in the whole country, 53 at home in one state, 22 of earlier days, and 12 that do not stand in elections. Each has its name, its years, a few sentences, and the events of this site that name it.
