@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *From ship to mouth* (Chapter 4), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 47 more, on 1 January 2027.
 
 **Next:**
 
-1. The event *From ship to mouth* (Chapter 4).
-2. The event *The cow at the gates of Parliament* (Chapter 4).
-3. The event *The giant falls in half of India* (Chapter 4).
-4. The event *Bows and arrows at Naxalbari* (Chapter 4).
-5. The event *Short stalks, full barns* (Chapter 4).
+1. The event *The cow at the gates of Parliament* (Chapter 4).
+2. The event *The giant falls in half of India* (Chapter 4).
+3. The event *Bows and arrows at Naxalbari* (Chapter 4).
+4. The event *Short stalks, full barns* (Chapter 4).
+5. The event *Fourteen banks and two Congresses* (Chapter 4).
 
 **How far:** 68 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 2 of 31.
 
