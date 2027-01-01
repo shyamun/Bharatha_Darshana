@@ -1,5 +1,6 @@
 {
  "id": "manipur-1949",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 10,
  "state": "manipur",
@@ -35,63 +36,122 @@
  "story": [
   {
    "h": "A small kingdom votes",
-   "d": "1947 and 1948",
+   "d": "1947 and summer 1948",
    "p": [
     {
-     "t": "Manipur is a green valley with hills all around. In August 1947 its king, {bodhchandra-singh|Bodhchandra Singh}, had joined India for defence, foreign affairs and communications only. For the rest Manipur had a constitution of its own. In summer 1948 it elected an assembly. The king’s party governed, together with the peasant party of {hijam-irabot|Hijam Irabot} and members from the hills.",
+     "t": "Manipur is a green valley on the border of Burma, with hills all around. In August 1947 its king, {bodhchandra-singh|Bodhchandra Singh}, {#2-joining-the-princes|joined India} for defence, foreign affairs and communications only. For everything else Manipur had a constitution of its own. In June and July 1948 it elected an assembly of 53. All grown men and women were to have a vote, a thing that India had not yet done. The governor of Assam, Akbar Hydari, called it “a step fraught with considerable danger”. The State Congress came first with 14 seats, but the king’s party made a government with the peasants’ party and the members from the hills. His brother became chief minister.",
      "s": [
       "w-manipur",
-      "w-manipur-state",
-      "p-menon"
+      "w-manipur-const",
+      "p-patel6",
+      "k-cm-search"
      ]
     }
    ]
   },
   {
-   "h": "Two clashes",
-   "d": "27 August and 21 September 1948",
+   "h": "Potatoes at Mao",
+   "d": "27 August 1948",
    "p": [
     {
-     "t": "The Nagas in the hills did not want to be ruled from the valley. At Mao they paid no tax. Soldiers fired on a protest, and three people died.",
+     "t": "The Nagas in the hills in the north did not want to be ruled from the valley. Their league, led by Athiko Daiho, stayed away from the vote and wanted to join the Naga Hills in Assam. Then Manipur put a tax on the potatoes that farmers sold beyond the gate at Mao. They would not pay. Twice the police came to arrest Daiho, and twice they failed. On 27 August soldiers of the Assam Rifles came. The road to his house was full of people. The soldiers fired, and two schoolchildren and a volunteer were dead on the spot. Two more died of their wounds.",
      "s": [
       "k-mao48",
       "k-jneic"
      ]
+    }
+   ]
+  },
+  {
+   "h": "Irabot goes into hiding",
+   "d": "21 September 1948",
+   "p": [
+    {
+     "t": "{hijam-irabot|Hijam Irabot} had married into the king’s family and had given up his post under the king to fight for the poor. Now he was a communist with a seat in the new assembly. He never sat in it. There was a plan to join Manipur to three neighbours in one new province. Irabot was against it, and on 21 September 1948 he called people together in Imphal. Police stopped a crowd on its way at Pungdongbam. There was a clash, and an officer was killed. Irabot’s groups were banned. He went underground and began an armed struggle.",
+     "s": [
+      "w-irabot",
+      "w-manipur-const",
+      "k-jneic"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A promise and a general",
+   "d": "October 1948 to August 1949",
+   "p": [
+    {
+     "t": "On 18 October 1948 the king opened the assembly in the hall of his palace. Delhi was watching. In Burma, next door, there was civil war. In March 1949 the new governor, Sri Prakasa, still promised the king in writing that “no merger with the Centre or any other territory would be effected”. In April he sent a general, Rawal Amar Singh, as dewan, a kind of overseer, with power over police and hills. The king protested. His constitution knew no such post.",
+     "s": [
+      "k-cm-search",
+      "k-laldena",
+      "k-jneic",
+      "p-patel7"
+     ]
     },
     {
-     "t": "Irabot had married into the king’s family and had given up his post under the king to fight for the poor. Now he was a communist. On 21 September he called people together against a plan to join Manipur to its neighbours. On the way there was a clash, and a police officer was killed. Irabot’s groups were banned, and he went into hiding.",
+     "t": "Only the State Congress asked to join India altogether. The governor himself wrote to {vallabhbhai-patel|Patel}, the home minister, that this party stood for about 8 percent of the people. In August members of the assembly asked Delhi to leave things as they were for some years.",
      "s": [
-      "w-irabot"
+      "k-jneic",
+      "k-somorjit"
      ]
     }
    ]
   },
   {
-   "h": "The king in Shillong",
-   "d": "September 1949",
+   "h": "Four days in Redlands",
+   "d": "17 to 21 September 1949",
    "p": [
     {
-     "t": "In September 1949 the king travelled to Shillong to meet the governor. He was given a paper: Manipur was to become a part of India for good. He asked to talk to his ministers first. Delhi did not recognise them, he was told. Manipuri writers say that armed men stood around his house. On 21 September he signed.",
+     "t": "On 17 September the king arrived in Shillong with a few officials, eight riflemen and a bugler. He lived in a house of his own there, called Redlands. He wanted, among other things, to complain about the general. Instead a paper was put before him: Manipur was to become a part of India for good. The king said that he must first ask his ministers and the assembly. India did not recognise either of them, he was told. He said that he would go home.",
+     "s": [
+      "k-somorjit",
+      "w-manipur-const",
+      "k-bhuban"
+     ]
+    },
+    {
+     "t": "That day, 18 September, the governor sent a secret telegram to Delhi. “HH must not under any circumstances be allowed to return to Manipur,” it said. HH stood for His Highness. He asked for leave to hold the king under a law from 1818. Manipuri writers tell that armed men surrounded Redlands and that he had no telephone. On the 20th the king wrote that he had been deprived of “the voice of the popular Assembly”. The governor then came to him alone, one of these writers says: “I have come as your Baba, not as Governor.” He names no witness. On the 21st, at half past two, the king signed.",
+     "s": [
+      "k-somorjit",
+      "k-mangal",
+      "k-jneic",
+      "k-bhuban"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Too late",
+   "d": "September and October 1949",
+   "p": [
+    {
+     "t": "In the last days of September the assembly met in a school in Imphal. It declared that the paper did not bind Manipur. That changed nothing. On 15 October India took over. Delhi sent the ministers and the assembly home, and the general ruled as the first chief commissioner. Soldiers stood in Imphal in case of a rising. Only one protest is recorded, by students. Three days later, a year to the day after the first sitting, members from hills and valley met once more. They had nothing against a strong India, they said, but they had to “strongly protest any undemocratic method of Administration”.",
+     "s": [
+      "k-laldena-hmar",
+      "k-laldena",
+      "k-arambam-merger",
+      "k-jneic",
+      "w-manipur-const",
+      "k-somorjit",
+      "n-bc-1949-10-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "1950 to today",
+   "p": [
+    {
+     "t": "The king kept his title and got 300,000 rupees a year. He had asked for 400,000. In March 1950 the State Congress, which had wanted all this, complained that Manipur was run “without people’s representatives”. Irabot was never caught. He died in the hills on the border of Burma in September 1951. Manipur became a full state only in 1972. Redlands was pulled down in October 2025. How the paper came to be signed there has never been laid to rest. Some still call it an annexation.",
      "s": [
       "p-mn-merger",
-      "w-manipur-state",
-      "k-jneic",
-      "k-redlands"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "No assembly, and a long wait",
-   "d": "Afterwards",
-   "p": [
-    {
-     "t": "On 15 October India took over. The assembly and the ministers were sent home, and an official from Delhi ruled. Irabot died in the hills of Burma in 1951. Manipur became a full state only in 1972. The question of how the paper came to be signed has never been laid to rest, and some still call it an annexation.",
-     "s": [
-      "w-manipur-state",
-      "p-menon",
+      "k-somorjit",
+      "p-patel9",
       "w-irabot",
       "w-manipur",
+      "k-redlands",
       "l-ningthouja"
      ]
     }
@@ -100,7 +160,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-bc-1949-10-16"
    ],
@@ -125,12 +185,13 @@
     "d": "June – July 1948",
     "t": "Manipur elects an assembly. The State Congress is the largest party, but the king’s party governs, with Irabot’s peasant party and members from the hills. The king’s brother is chief minister.",
     "s": [
-     "w-manipur-state"
+     "w-manipur-state",
+     "w-manipur-const"
     ]
    },
    {
     "d": "27 August 1948",
-    "t": "Nagas at Mao will not pay tax to Manipur. Soldiers arrest their leaders and fire on the crowd that protests. Three people are killed.",
+    "t": "Nagas at Mao will not pay a new tax on their potatoes. Soldiers come to arrest their leader and fire on the crowd that blocks the road. Three people are killed on the spot, and two die of their wounds.",
     "s": [
      "k-mao48",
      "k-jneic"
@@ -145,10 +206,20 @@
    },
    {
     "d": "21 September 1949",
-    "t": "Exactly a year later the king, on a visit to Shillong, signs a merger with India. He had asked to consult his ministers first. Delhi, he was told, did not recognise them.",
+    "t": "Exactly a year later the king signs a merger with India in Shillong. He had asked to consult his ministers and the assembly first. Delhi, he was told, did not recognise them.",
     "s": [
      "p-mn-merger",
-     "w-manipur-state"
+     "w-manipur-const",
+     "k-somorjit"
+    ]
+   },
+   {
+    "d": "28 September 1949",
+    "t": "The assembly meets in Imphal and declares that the agreement does not bind Manipur. One account gives the 29th.",
+    "s": [
+     "k-laldena-hmar",
+     "k-arambam-merger",
+     "k-laldena"
     ]
    },
    {
@@ -445,10 +516,11 @@
  "disputed": [
   {
    "q": "Was the king free to leave?",
-   "t": "Manipuri writers say that armed men stood round his house from 18 September and cut him off. On the 20th he wrote that he could not agree without the voice of his people. On the 21st he signed. The government has never admitted force, and no court has judged the matter.",
+   "t": "Manipuri writers say that armed men stood round his house from 18 September and cut him off. They quote a secret telegram of that day, in which the governor asks Delhi for leave to detain him and says that he “must not under any circumstances be allowed to return to Manipur”. One of them gives a volume of Patel’s letters as his source. We could not open it. On the 21st he signed. No court has judged the matter.",
    "s": [
-    "k-jneic",
-    "k-redlands"
+    "k-somorjit",
+    "k-mangal",
+    "k-jneic"
    ]
   },
   {
