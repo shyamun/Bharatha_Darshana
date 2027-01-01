@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *The pact that Mookerjee would not sign* (Chapter 2), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2), the event *The first war over Kashmir* (Chapter 2) and 8 more, on 1 January 2027.
 
 **Next:**
 
 1. The event *Travancore declares itself a country* (Chapter 1, Kerala).
-2. The event *The pact that Mookerjee would not sign* (Chapter 2).
-3. The event *The last fight between Nehru and Patel* (Chapter 2).
-4. The event *Land without a price* (Chapter 2, Jammu and Kashmir).
-5. The event *The villages that ruled themselves* (Chapter 2, Telangana).
+2. The event *The last fight between Nehru and Patel* (Chapter 2).
+3. The event *Land without a price* (Chapter 2, Jammu and Kashmir).
+4. The event *The villages that ruled themselves* (Chapter 2, Telangana).
+5. The event *The homeless and the police* (Chapter 2, West Bengal).
 
 **How far:** 29 of 355. Chapter 1: 18 of 19, and 1 told that will be made longer. Chapter 2: 11 of 23, and 12 told that will be made longer. Chapter 3: 0 of 24, and 24 told that will be made longer.
 
