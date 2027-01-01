@@ -33,6 +33,8 @@
 - Corrected there: the house in Satara was set on fire, and neighbours put the fire out. Before, the list of days said that it had burned. Not found: a full count of the dead, and the judge’s report on Kolhapur itself.
 - **[New Year’s Day at Kharsawan](https://shyamun.github.io/Bharatha_Darshana/#2-kharsawan-1948)**: 883 words in seven parts, before that about 320. New are the morning in Cuttack, Jaipal Singh’s call, what the government of Orissa said the next day, read again in the newspaper of 3 January 1948, the 87 families who later got a pension, and how Menon decided the quarrel of the two provinces.
 - Corrected there: 50,000 people at the market is a later estimate, Orissa itself counted 30,000 in Kharsawan and 50,000 in Seraikela. New under “What is disputed”: whether the crowd attacked first. Not found: the report of the inquiry and the list of the 87 names.
+- **[A party born in the rain](https://shyamun.github.io/Bharatha_Darshana/#2-dmk-1949)**: 890 words in six parts, before that about 320. New are the telegram that came into the committee’s meeting, the list of “teardrops”, the evening in Robinson Park with its 26 speakers, what the minister for jails wrote to Patel about Salem and what the communists said, and how the party grew until 1967.
+- Corrected there: the wedding was on 9 July 1949, and the great meeting in the rain on 18 September. The government of Madras accepted the finding of the committee on Salem in May 1950. Not found: the committee’s report itself.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
