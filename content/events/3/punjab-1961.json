@@ -1,6 +1,7 @@
 {
  "id": "punjab-1961",
  "full": "2027-01-01",
+ "again": "2027-01-01",
  "chapter": 3,
  "n": 9,
  "state": "punjab",
@@ -40,7 +41,7 @@
  "story": [
   {
    "h": "A wish refused",
-   "d": "1955 – 1959",
+   "d": "1955 – 1956",
    "p": [
     {
      "t": "Nearly every big language had a state of its own by now, but not {#2-punjab-language|Punjabi}. In 1955 the commission for the {#3-new-map|new map} of India said no. Even the slogan for a Punjabi state was forbidden for a while, and 12,000 Sikhs went to jail for shouting it. One night that July the police forced their way into the grounds of the Golden Temple and took away even the cooks. Eight days later the ban was lifted, and the chief minister went to the temple and said that he was sorry.",
@@ -56,7 +57,13 @@
       "k-eos-suba",
       "p-ls-1961-08-29m"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "h": "Two tongues in one house",
+   "d": "1956 – 1960",
+   "p": [
     {
      "t": "In 1956 the Akali Dal, the party of the Sikhs, took a middle way: one Punjab with two regions. A year later others filled the jails, this time for Hindi. Every child was to learn both languages at school, and in the Hindi half of the state many parents did not want that. The Arya Samaj, a movement of Hindu reformers, led them, and the Jana Sangh helped. By one count nearly 15,000 went to prison, most of them from around Rohtak. In December 1957 it was called off. Many Hindus who spoke Punjabi at home named Hindi as their language. They feared that a Punjabi state would be a Sikh state. Delhi feared the same.",
      "s": [
@@ -255,7 +262,7 @@
    }
   },
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-ew-1960-10-01"
    ],
@@ -274,7 +281,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 4,
    "s": [
     "n-tm-1961-01-06"
    ],
@@ -292,7 +299,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-ew-1961-09-16"
    ],
@@ -304,7 +311,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-tm-1961-09-22"
    ],
@@ -315,7 +322,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-ew-1961-10-07"
    ],
