@@ -1,5 +1,6 @@
 {
  "id": "rss-ban",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 5,
  "when": "February 1948 – July 1949",
@@ -32,65 +33,150 @@
  "oneLine": "Five days after Gandhi’s murder the RSS is outlawed. Its chief goes to jail twice before a written constitution opens the door again.",
  "story": [
   {
-   "h": "Patriots, says Patel",
-   "d": "January 1948",
+   "h": "Patriots or a danger?",
+   "d": "Winter 1947–48",
    "p": [
     {
-     "t": "The RSS had grown fast in the months of Partition. Its young men drilled every morning, wore a uniform and followed one leader, {m-s-golwalkar|M. S. Golwalkar}. They had helped refugees, and they were accused of attacks on Muslims. The government did not agree about them. In early January {vallabhbhai-patel|Patel} called them patriots who love their country, and he wanted the Congress to win them over. {jawaharlal-nehru|Nehru} saw in them a danger to the kind of country he wanted.",
+     "t": "The RSS had grown fast in the months of {#1-partition-independence|Partition}. Its young men wore a uniform and met every day for drill. They followed one leader, {m-s-golwalkar|M. S. Golwalkar}, 41 years old, whom they called Guruji, teacher. They had guarded refugees on their way out of West Punjab, and many of those refugees now joined them. They were also accused of killing Muslims. In November 1947 the premiers and home ministers of India talked about them. They agreed that those who broke the law should be punished, but that the organisation should not be banned yet.",
      "s": [
       "w-rss",
       "r-relief",
+      "k-ban"
+     ]
+    },
+    {
+     "t": "The two strongest men of the government saw them differently. {vallabhbhai-patel|Patel} said at the beginning of January 1948 that they were “patriots who love their country”, and no thieves. The Congress should win them over by love. {jawaharlal-nehru|Nehru} saw in them a private army, and a danger to a country that was to belong to people of every faith.",
+     "s": [
+      "w-rss",
       "p-patel7"
      ]
     }
    ]
   },
   {
-   "h": "The ban",
-   "d": "February 1948",
+   "h": "Five days after the murder",
+   "d": "30 January to 5 February 1948",
    "p": [
     {
-     "t": "On 30 January {#2-gandhis-last-fast|Gandhi was murdered} by a man who had once been in the RSS. On 4 February the government outlawed the organisation. Its members, said the order, had taken part in arson, robbery and murder and had collected arms. About 20,000 people were arrested in the next months. Golwalkar was one of the first.",
+     "t": "On 30 January {#2-gandhis-last-fast|Gandhi was murdered}. Golwalkar was in Madras when he heard. To Nehru he called it “a treacherous act not merely to an individual but to the whole country”, and he had the branches closed for thirteen days of mourning. He went home to Nagpur. But the murderer had once been in the RSS, and people said that in some places its members had handed out sweets. At the beginning of February Golwalkar was arrested.",
+     "s": [
+      "r-gm-myths",
+      "r-tp-ban21",
+      "w-gandhi-murder",
+      "p-pyarelal"
+     ]
+    },
+    {
+     "t": "On 4 February the government outlawed the RSS. In several parts of the country, said the order, its members had taken part in arson, robbery and murder and had “collected illicit arms and ammunition”. It wanted to “root out the forces of hate and violence”. From jail Golwalkar denied it all. But he closed his organisation for as long as the ban lasted, because, he said, it had always kept the law. Some 20,000 people were arrested in those months.",
      "s": [
       "k-ban",
       "w-gandhi-murder",
       "r-gm-myths"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "h": "“Other sins and crimes”",
+   "d": "February to August 1948",
+   "p": [
     {
-     "t": "On 27 February Patel wrote to Nehru that the RSS had no part in the murder itself. It had “other sins and crimes to answer for, but not for this one”. Most of the prisoners were free again within six months, but the ban stayed.",
+     "t": "Had the RSS been part of the plot? Nehru believed on 26 February that the murder was only one piece of a much wider campaign that the RSS had led. Patel, who read the police reports every day, answered him the next day. It “was not involved in it at all”. The murder had been planned by a small group of the Hindu Mahasabha. But the RSS had “other sins and crimes to answer for”. By the summer most of the prisoners were free again. Without a trial nobody could be held for longer than six months. The ban stayed.",
      "s": [
       "p-patel6",
-      "w-gandhi-murder"
+      "w-gandhi-murder",
+      "w-golwalkar"
+     ]
+    },
+    {
+     "t": "{syama-prasad-mookerjee|Syama Prasad Mookerjee}, who sat in the same cabinet, pleaded for them. There was no evidence against the organisation, he wrote to Patel in July, and its boys were treated like the worst criminals. Patel did not give in to him either. What the RSS did, he answered, had been “a clear threat to the existence of Government and the State”. The communists, whose own party was {#2-communist-revolt|outlawed in West Bengal in March}, said the opposite: the government was only pretending to be strict.",
+     "s": [
+      "p-patel6",
+      "k-ban",
+      "p-cpi-1948",
+      "p-wb-ban"
      ]
     }
    ]
   },
   {
-   "h": "Letters and jail",
-   "d": "August 1948 to spring 1949",
+   "h": "Come into the Congress",
+   "d": "August to November 1948",
    "p": [
     {
-     "t": "Golwalkar came out of prison in August and asked for an end to the ban. Patel answered that the speeches of the RSS had been “full of communal poison”. He asked for a written constitution with open rules. The talks failed, and Golwalkar was arrested again. In that winter men of the RSS went to jail of their own will all over the country, more than 77,000 by their own count.",
+     "t": "Golwalkar too came out at the beginning of August. He was not allowed to leave Nagpur, and he wrote to Nehru and Patel. In September Patel answered. The RSS had helped women and children, he wrote, and nobody could object to that. But then it had begun to take revenge on Muslims, and its speeches had been “full of communal poison”. He had an offer. The men of the RSS could serve their country “only by joining the Congress”. Golwalkar wanted to keep his organisation as it was. Nehru did not want such members at all. The RSS, he wrote, stood against the very idea of a state for all faiths.",
      "s": [
-      "w-rss",
       "k-ban",
-      "r-gm-myths"
+      "k-tp-patelrss",
+      "p-patel7"
+     ]
+    },
+    {
+     "t": "In the autumn he was let go to Delhi and met Patel twice. In the end he said that he could not bind himself to any change until the ban was lifted. The provinces were asked, and all were against lifting it. He wrote that the RSS agreed “entirely in the conception of a secular state”. The government answered that his followers did not act like it. He was told to go home to Nagpur and did not go. So the police arrested him in Delhi and flew him back.",
+     "s": [
+      "k-ban",
+      "k-tp-patelrss",
+      "r-org-guruji3"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Drill in the open",
+   "d": "9 December 1948 to 22 January 1949",
+   "p": [
+    {
+     "t": "From prison he called on his men to act. On 9 December they began to hold their forbidden drill in parks and squares, before everybody’s eyes, and let themselves be arrested for it. “Prove the charges against the RSS or lift the ban,” said their posters. Gandhi’s own method was now used by people who had never believed in him. In Madras the police beat them with sticks. The RSS counted more than 77,000 arrests, others speak of 60,000.",
+     "s": [
+      "r-org-satya06",
+      "r-org-guruji3",
+      "w-golwalkar"
+     ]
+    },
+    {
+     "t": "In January prisoners in some jails stopped eating. Then G. V. Ketkar, the editor of the newspaper “Kesari” in Pune, went twice to see Golwalkar in the jail of Seoni. As long as the protest went on, he said, nobody in the government would talk. On 22 January 1949 Golwalkar called it off.",
+     "s": [
+      "r-org-satya06",
+      "r-org-guruji3",
+      "n-bc-1949-01-24"
      ]
     }
    ]
   },
   {
    "h": "A paper opens the door",
-   "d": "11 July 1949",
+   "d": "Spring to July 1949",
    "p": [
     {
-     "t": "In summer the RSS put down in writing that it accepted the Constitution of India and the national flag and that it rejected violence and secrecy. On 11 July 1949 the ban was lifted, after seventeen months. During those months the RSS had found few friends in Parliament. The wish for a party of its own grew, and in 1951 the Jana Sangh was founded.",
+     "t": "The next go-between was T. R. Venkatarama Sastri, an old lawyer from Madras who belonged to neither side. The RSS had never had a written constitution, and the government said that it was therefore a secret body. So one was written. In May the home ministry answered that the paper was too weak, that Golwalkar’s tone was unbecoming, and that the government alone could judge whether an organisation was dangerous. He was a plain man, Golwalkar wrote back, and he would not confess to what he had not done. Then he stopped writing. Sastri told the newspapers that it was “neither just, nor wise, nor expedient” to keep people in jail any longer.",
+     "s": [
+      "r-org-guruji3",
+      "r-org-guruji4",
+      "r-org-satya06"
+     ]
+    },
+    {
+     "t": "A friend of a minister, Mauli Chandra Sharma, carried the last letter out of the jail. On 11 July 1949 the ban was lifted. Golwalkar, said the government’s note, had promised that loyalty to the Constitution of India and respect for the national flag would be put more clearly into the paper. Violence and secrecy were ruled out. Two days later he walked out of the jail of Betul. He would rather have died, he told his men in Nagpur, than sign anything that dishonoured them. In September the home minister of Bombay, {morarji-desai|Morarji Desai}, told his assembly that there had been no conditions. Both sides still quote what suits them.",
      "s": [
       "k-ban",
-      "w-rss",
+      "r-tp-ban21",
+      "r-gm-questions",
+      "r-org-guruji4"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A party of its own",
+   "d": "1949 to 1951",
+   "p": [
+    {
+     "t": "Seventeen months had changed the RSS. It had seen that hardly anybody in Parliament spoke up for it, and younger members asked for a party. Golwalkar wanted to keep the organisation itself out of politics. When he told his men not to be bitter, he used a picture: the teeth sometimes bite the tongue, but nobody knocks out the teeth for that. In 1951 Mookerjee, who had left Nehru’s cabinet, came to him in Nagpur. Golwalkar gave him some of his best men, and {#3-first-election|the Jana Sangh} was founded.",
+     "s": [
       "r-madhok-spm",
-      "l-yechury"
+      "l-yechury",
+      "r-tp-ban21",
+      "r-modi-rss"
      ]
     }
    ]
@@ -118,7 +204,7 @@
    "front": 1
   },
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-bc-1949-01-24"
    ],
@@ -135,7 +221,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 6,
    "s": [
     "n-bc-1949-07-13"
    ],
