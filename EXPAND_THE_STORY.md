@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), on the branch `claude/blissful-mayer-udr1ch`, since 1 January 2027 (writing the English).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), the event *Calcutta, Noakhali, Bihar* (Chapter 1), the event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1), the event *The road to the 3 June plan* (Chapter 1) and 5 more, on 31 December 2026.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), on 1 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Five hundred kings and one country* (Chapter 2).
 5. The event *The first war over Kashmir* (Chapter 2).
 
-**How far:** 16 of 355. Chapter 1: 16 of 19.
+**How far:** 17 of 355. Chapter 1: 17 of 19.
 
 ### Pages of the chapters
 
