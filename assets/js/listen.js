@@ -14,12 +14,12 @@ const voice = (lang) => {
 };
 
 // Some voices stop in the middle of a long paragraph, so each one is read sentence by sentence.
-// Initials (H. S. Suhrawardy) do not end a sentence.
+// Initials (H. S. Suhrawardy) do not end a sentence. A line of a cutting that is only “…” is not read.
 function sentences(el) {
   const copy = el.cloneNode(true);
   copy.querySelectorAll('.cite, .sr').forEach((x) => x.remove());
   const text = copy.textContent.replace(/\s+/g, ' ').trim();
-  return text.replace(/((?:[a-z0-9’”)]{2}|[\u0c80-\u0cff\u200c]{4}[”)]?)[.?!]”?) /g, '$1\n').split('\n').map((words) => ({ el, words }));
+  return text.replace(/((?:[a-z0-9’”)]{2}|[\u0c80-\u0cff\u200c]{4}[”)]?)[.?!]”?) /g, '$1\n').split('\n').filter((words) => /[\p{L}\p{N}]/u.test(words)).map((words) => ({ el, words }));
 }
 
 function buttons(on) {

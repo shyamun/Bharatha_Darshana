@@ -182,7 +182,7 @@ def issue_of(lang, sid):
     return [known(lang).get(x["t"], x["t"]), dated(day, lang) or day, *([page] if page else [])]
 
 
-PAGES = {"kn": lambda page: re.sub(r"^pages? ", "ಪುಟ ", re.sub(r"\band\b", "ಮತ್ತು", re.sub(r"^front page$", "ಮುಖಪುಟ", page)).replace(" of the news section", ", ಸುದ್ದಿ ವಿಭಾಗ"))}
+PAGES = {"kn": lambda page: re.sub(r"\bpages? ", "ಪುಟ ", re.sub(r"(\d) to (\d)", r"\1–\2", re.sub(r"\band\b", "ಮತ್ತು", page.replace("front page", "ಮುಖಪುಟ"))).replace(" of the news section", ", ಸುದ್ದಿ ವಿಭಾಗ"))}
 
 
 def digest(kind, english):

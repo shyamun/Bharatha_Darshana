@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 30 December 2026.
+Last updated: 1 January 2027.
 
 ## 1. What the owner wants
 
@@ -24,7 +24,7 @@ Last updated: 30 December 2026.
 
 ## 2. Where things stand
 
-Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth.
+Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth. Seventeen of the nineteen are told in full by now. The two others, *One Bengal or two?* and *Travancore declares itself a country*, come next, and after them the page of the chapter.
 
 Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states.
 
@@ -202,6 +202,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
+- The naval mutiny: The Bombay Chronicle of 25 February 1946 (page 5) prints what Aruna Asaf Ali called her “clear-cut plan of action”. The story does not have it yet.
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
 - 235 of the 308 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
@@ -231,6 +232,7 @@ An English text that is changed later has to be changed in Kannada too: `check_c
 Still open:
 
 - Somebody who reads Kannada every day should read a few pages. The translation has not been read by a second person.
+- Simla is written in two ways, ಶಿಮ್ಲಾ and ಸಿಮ್ಲಾ, each on about half of the pages that name it. The weekly papers of Bombay (Bombay Chronicle Weekly, Sunday Chronicle) still have their English names on the newspaper cards.
 
 ### The whole lives of the people
 
