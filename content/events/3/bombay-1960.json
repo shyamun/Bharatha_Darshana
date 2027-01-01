@@ -1,5 +1,7 @@
 {
  "id": "bombay-1960",
+ "full": "2027-01-01",
+ "long": "Two states and the largest city of India came out of these five years, and more than a hundred people were shot",
  "chapter": 3,
  "n": 6,
  "state": "maharashtra",
@@ -37,29 +39,43 @@
  "story": [
   {
    "h": "One city, two peoples",
-   "d": "1955",
+   "d": "Autumn 1955",
    "p": [
     {
-     "t": "Bombay is the richest city of India. The state around it has sixteen million Marathi speakers and eleven million Gujarati speakers. Gujaratis run much of the business, Marathi speakers do much of the work. In September a commission wants to keep them all in one state. In November the Congress plans three: Gujarat, Maharashtra, and the city alone. S. K. Patil of the Congress is said to have sworn that Maharashtra will not get Bombay as long as sun and moon are in the sky.",
+     "t": "Bombay was the richest city of India, and it stood in a state with two languages. Sixteen million people spoke Marathi, eleven million Gujarati. Gujaratis owned many of the mills and trading houses. Marathi speakers worked at the looms and on the docks. In the city itself they were 44 of every 100, less than half, but still two for every Gujarati.",
+     "s": [
+      "p-src",
+      "n-tm-1956-01-30",
+      "p-ls-1960-03-31"
+     ]
+    },
+    {
+     "t": "All over India states were being {#3-new-map|cut along the lines of language}. Here the commission that drew the map hesitated. In September 1955 it wanted to keep everybody in one state. In November the Congress planned three: Gujarat, Maharashtra, and the city alone. S. K. Patil, the boss of the Congress in the city, is said to have sworn that Maharashtra would not get Bombay as long as the sun and the moon were in the sky.",
      "s": [
       "p-src",
       "n-ew-1955-11-19",
-      "n-tm-1956-01-30",
-      "p-ls-1960-03-31"
+      "k-dna-atre"
      ]
     }
    ]
   },
   {
    "h": "Flora Fountain",
-   "d": "21 November 1955",
+   "d": "18 – 21 November 1955",
    "p": [
     {
-     "t": "On Sunday angry people break up a meeting of the Congress on Chowpatty beach. On Monday the left parties call a strike. Buses burn. At Flora Fountain the police fire at the marchers. Twelve people are dead, says an early count. The square is now called Hutatma Chowk, Martyrs’ Square.",
+     "t": "On 18 November protesters stood before the Council Hall, where the state assembly met, and called a strike for Monday the 21st. On Sunday Patil and his friends held a meeting on Chowpatty beach. Stones flew at the platform.",
      "s": [
+      "p-ls-1955-11-23",
+      "n-ew-1955-11-26"
+     ]
+    },
+    {
+     "t": "On Monday the city did not go to work. In the north crowds set fire to police posts and threw stones and acid bulbs at trains. In the afternoon thousands gathered at Flora Fountain, a fountain of 1864 in the middle of the business quarter, to march to the Council Hall. First the police used tear gas, then their rifles. The home minister gave Parliament the count two days later: 12 dead, 266 hurt. A well-known journalist was among the dead. The square is now called Hutatma Chowk, Martyrs’ Square.",
+     "s": [
+      "p-ls-1955-11-23",
       "r-ff-dec55",
-      "n-ew-1955-11-26",
-      "w-samy-mov"
+      "k-dna-hutatma"
      ]
     }
    ]
@@ -69,28 +85,69 @@
    "d": "January 1956",
    "p": [
     {
-     "t": "{jawaharlal-nehru|Nehru} wants to put the city under Delhi. Before dawn the police arrest 435 leaders. Mills and docks stop. For six days crowds throw stones, loot Gujarati shops and derail trains, and the police shoot. Chief Minister {morarji-desai|Morarji Desai}, a Gujarati himself, does not give way. The government counts 75 dead, 70 of them by police bullets. In February the parties that want Maharashtra with Bombay join hands in the Samyukta Maharashtra Samiti. The communist {s-a-dange|S. A. Dange} leads it, the socialist {s-m-joshi|S. M. Joshi} is its secretary, the writer {p-k-atre|P. K. Atre} fights for it in his paper.",
+     "t": "In the middle of January 1956 {jawaharlal-nehru|Nehru} announced that Delhi would rule the city itself. Before dawn the police had arrested 435 leaders. Mills and docks stopped. For six days crowds threw stones, looted shops of Gujaratis and derailed trains, and the police shot, in street after street. An eleven-year-old girl was among the dead.",
+     "s": [
+      "n-tm-1956-01-30",
+      "w-samy-mov",
+      "k-sg-hutatma"
+     ]
+    },
+    {
+     "t": "{morarji-desai|Morarji Desai}, the chief minister, was a Gujarati himself, a man who did not bend. If the government gave in, he said, “democracy in India becomes mobocracy”. His government counted 75 dead, 70 of them by police bullets. TIME heard of nearly 250. The writer {p-k-atre|P. K. Atre} called him a butcher in his weekly and was jailed for it. His daughter carried his next articles out of the prison in a lunch box.",
      "s": [
       "n-tm-1956-01-30",
       "n-bc-1956-01-29",
+      "k-dna-atre"
+     ]
+    },
+    {
+     "t": "In February all who wanted Maharashtra with Bombay joined hands in the Samyukta Maharashtra Samiti: communists, socialists, the parties of the peasants and of the Dalits, and men who had left the Congress. The communist {s-a-dange|S. A. Dange} led it, and the socialist {s-m-joshi|S. M. Joshi} was its secretary.",
+     "s": [
       "w-samy-mov",
-      "w-atre"
+      "w-dange",
+      "k-gn-maharashtra"
      ]
     }
    ]
   },
   {
-   "h": "The big state",
-   "d": "August 1956",
+   "h": "A minister walks out",
+   "d": "25 July 1956",
    "p": [
     {
-     "t": "Finance Minister C. D. Deshmukh leaves the government over Bombay. Then Parliament changes the plan: {#3-new-map|one big state} after all. Now Gujarat rises too. In Ahmedabad students go to the Congress House, and the police shoot between five and eight of them dead. {indulal-yagnik|Indulal Yagnik}, to whom Gandhi once dictated the first chapters of his life, takes the lead. When Morarji Desai comes to speak, the city stays indoors. He fasts until a meeting is arranged.",
+     "t": "The finance minister of India came from the Marathi country. C. D. Deshmukh belonged to no party. About 80 people had been killed and 450 injured in the two rounds of shooting, he told Parliament, and the government would not even allow a judge to look into it. He resigned. The plan was “grossly unjust and unfair to the people of Maharashtra”. Nehru was hurt. A long enquiry, he answered, would not have helped: “We felt that our chief effort should be to establish good relations again.”",
      "s": [
       "p-ls-1956-07-25",
+      "w-cdeshmukh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Now Gujarat",
+   "d": "August – October 1956",
+   "p": [
+    {
+     "t": "A few days later Parliament changed the plan again. It was to be one big state after all, with both languages and with Bombay. Many members thought that this was a way out. Ahmedabad thought that it had been sold. On 8 August students went to the Congress House near Lal Darwaja and asked for a Gujarat of their own. The police shot between five and eight of them dead.",
+     "s": [
       "p-ls-1956-08-09",
       "w-mahagujarat",
+      "k-mp-two-states"
+     ]
+    },
+    {
+     "t": "{indulal-yagnik|Indulal Yagnik} hurried to Ahmedabad. He was 64, lived like a poor man, and had once written down the first chapters of Gandhi’s life as Gandhi spoke them. Now he led the movement. When Morarji Desai came to speak, the whole city stayed indoors: a “people’s curfew”. Desai fasted for a week until a meeting was arranged, and lost eight and a half pounds.",
+     "s": [
       "w-yagnik",
+      "k-kothari-yagnik",
+      "w-mahagujarat",
       "n-bc-1956-08-26-p1"
+     ]
+    },
+    {
+     "t": "In October Nehru came himself. Four thousand students with black flags were waiting. “I detect a sort of mild fever here”, he began. The big state would come on 1 November, he said. “It will not happen!” they shouted. “You want to bet?” he shouted back. Then: “You are monkeys!” He spoke for 82 minutes against the noise before he gave up. The state came on 1 November.",
+     "s": [
+      "n-tm-1956-10-15"
      ]
     }
    ]
@@ -100,31 +157,67 @@
    "d": "1957",
    "p": [
     {
-     "t": "In the elections the Samiti wins 101 of 133 seats, twelve of them in the city. Dange goes to Parliament, and so does Yagnik from Ahmedabad. But Gujarat, Marathwada and Vidarbha keep the Congress in power, and {yashwantrao-chavan|Yashwantrao Chavan} stays chief minister. When Nehru unveils a statue of Shivaji in November, five thousand people of the Samiti shout at the roadside.",
+     "t": "The elections of 1957 were about one question only. In the Marathi west the Samiti won 101 of 133 seats, twelve of them in the city. Dange went to Parliament from Bombay, and Yagnik from Ahmedabad. But other parts of the great state kept the Congress in power, above all Gujarat, Marathwada and Vidarbha. {yashwantrao-chavan|Yashwantrao Chavan}, a farmer’s son of 43, had taken Morarji Desai’s place.",
      "s": [
       "w-samy-mov",
+      "k-gn-maharashtra",
       "w-bom57",
       "w-dange",
       "w-yagnik",
+      "w-chavan"
+     ]
+    },
+    {
+     "t": "In November Nehru unveiled a statue of Shivaji, the old hero of the Marathas, on a hill fort. Five thousand people of the Samiti shouted at the roadside. That evening in Poona he still called the big state just and proper. But he added something: “What the people willed had to be done ultimately.”",
+     "s": [
       "n-bc-1957-12-01"
      ]
     }
    ]
   },
   {
-   "h": "Afterwards",
-   "d": "After 1 May 1960",
+   "h": "May Day 1960",
+   "d": "1959 – 1 May 1960",
    "p": [
     {
-     "t": "Chavan persuades Nehru, and on May Day 1960 there are two states: Maharashtra with Bombay, and Gujarat. Maharashtra has to pay Gujarat 50 crore 55 lakh rupees. The forest hills of the Dangs go to Gujarat. Vidarbha, for which the commission wanted a state of its own, goes to Maharashtra, and the wish returns again and again. The Samiti falls apart in the same month. What stays is a quarrel with Karnataka about 862 villages on the border.",
+     "t": "It was Chavan who told Delhi, politely and again and again, that the big state had no future. {indira-gandhi|Indira Gandhi}, then president of the Congress, came to think so too. In March 1960 Parliament argued about the price. Maharashtra was to pay Gujarat 50 crore 55 lakh rupees over ten years (1 crore = 10 million), part of it for a new capital. The forest hills of the Dangs went to Gujarat. “But was all the suffering necessary”, asked Dange, “105 people being killed in Bombay and several being killed in Ahmedabad?”",
      "s": [
       "w-chavan",
+      "k-dna-atre",
       "p-ls-1960-03-31",
-      "p-ls-1960-04-19",
-      "w-mahagujarat",
-      "w-vidarbha",
+      "p-ls-1960-04-19"
+     ]
+    },
+    {
+     "t": "On 1 May 1960 there were two states. Nehru came to Bombay and gave Maharashtra to Chavan. In the quarters of the workers every street corner had its fort of paper, bamboo and string, like one of Shivaji’s. In Gujarat an old follower of Gandhi, Ravishankar Maharaj, opened the new state, and Jivraj Mehta became its chief minister. Indulal Yagnik was not on the stage.",
+     "s": [
+      "n-ew-1960-04-30-p671",
+      "k-mp-two-states",
+      "k-kothari-yagnik",
+      "w-mahagujarat"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "After 1960",
+   "p": [
+    {
+     "t": "The Samiti fell apart in the same month: it had agreed on one thing only. Since 1963 a bronze man with a torch has stood at Flora Fountain. The memorial is for 106 dead; other lists have 112 or 117. No judge ever looked into the shooting.",
+     "s": [
       "k-ew-rift60",
-      "w-samy-mov"
+      "k-sg-hutatma",
+      "w-samy-mov",
+      "p-ls-1956-07-25"
+     ]
+    },
+    {
+     "t": "Some wishes were left over. Vidarbha, for which the commission had wanted a state of its own, went to Maharashtra, and the wish comes back again and again. With Karnataka Maharashtra still argues about 862 villages on the border, Belgaum above all. And in 1966 a new party was founded in Bombay, {#4-shiv-sena-1966|the Shiv Sena}, which asked once more to whom the city belonged.",
+     "s": [
+      "w-vidarbha",
+      "w-samy-mov",
+      "p-src"
      ]
     }
    ]
@@ -224,7 +317,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-bc-1956-08-26-p1"
    ],
@@ -237,7 +330,7 @@
    ]
   },
   {
-   "at": 5,
+   "at": 6,
    "s": [
     "n-bc-1957-12-01"
    ],
@@ -249,7 +342,7 @@
    ]
   },
   {
-   "at": 6,
+   "at": 7,
    "s": [
     "n-ew-1960-04-30-p671"
    ],
