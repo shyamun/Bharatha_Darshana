@@ -300,6 +300,26 @@
  ],
  "news": [
   {
+   "at": 2,
+   "s": [
+    "n-tm-1975-07-14-p2"
+   ],
+   "h": "ಭಾರತ: ಇಂದಿರಾ ಗಾಂಧಿ ಅವರ ಸರ್ವಾಧಿಕಾರ ಬೇರೂರುತ್ತಿದೆ",
+   "t": [
+    "ಒಮ್ಮೆ ಲವಲವಿಕೆಯಿಂದಿದ್ದ ಭಾರತದ ಪತ್ರಿಕೆಗಳು ಬಿಕ್ಕಟ್ಟಿನ ಬಗ್ಗೆ ಸರ್ಕಾರಿ ಪ್ರಕಟಣೆಗಳನ್ನು ಬಿಟ್ಟು [...] ಬೇರೇನನ್ನೂ ಅಚ್ಚು ಹಾಕದಂತೆ ಕಟ್ಟುನಿಟ್ಟಿನ ಸೆನ್ಸಾರ್ ತಡೆದಿದೆ."
+   ],
+   "o": {
+    "h": "INDIA: Indira Gandhi’s Dictatorship Digs In",
+    "t": [
+     "Strict censorship has prevented the once lively Indian press [...] from printing anything other than official handouts about the crisis."
+    ]
+   },
+   "paper": [
+    "ಟೈಮ್",
+    "14 ಜುಲೈ 1975"
+   ]
+  },
+  {
    "at": 3,
    "s": [
     "n-toi-1975-06-28"
@@ -326,26 +346,6 @@
    "paper": [
     "ದಿ ಟೈಮ್ಸ್ ಆಫ್ ಇಂಡಿಯಾ",
     "28 ಜೂನ್ 1975"
-   ]
-  },
-  {
-   "at": 2,
-   "s": [
-    "n-tm-1975-07-14-p2"
-   ],
-   "h": "ಭಾರತ: ಇಂದಿರಾ ಗಾಂಧಿ ಅವರ ಸರ್ವಾಧಿಕಾರ ಬೇರೂರುತ್ತಿದೆ",
-   "t": [
-    "ಒಮ್ಮೆ ಲವಲವಿಕೆಯಿಂದಿದ್ದ ಭಾರತದ ಪತ್ರಿಕೆಗಳು ಬಿಕ್ಕಟ್ಟಿನ ಬಗ್ಗೆ ಸರ್ಕಾರಿ ಪ್ರಕಟಣೆಗಳನ್ನು ಬಿಟ್ಟು [...] ಬೇರೇನನ್ನೂ ಅಚ್ಚು ಹಾಕದಂತೆ ಕಟ್ಟುನಿಟ್ಟಿನ ಸೆನ್ಸಾರ್ ತಡೆದಿದೆ."
-   ],
-   "o": {
-    "h": "INDIA: Indira Gandhi’s Dictatorship Digs In",
-    "t": [
-     "Strict censorship has prevented the once lively Indian press [...] from printing anything other than official handouts about the crisis."
-    ]
-   },
-   "paper": [
-    "ಟೈಮ್",
-    "14 ಜುಲೈ 1975"
    ]
   },
   {
@@ -788,5 +788,5 @@
   "morarji-desai",
   "i-k-gujral"
  ],
- "of": "89b826d042"
+ "of": "7136b7844a"
 }
