@@ -1,3 +1,6 @@
 # 2/nehru-patel
-2027-01-01 claude/events-one-by-one facts
+2027-01-01 claude/events-one-by-one english
 
+- p-patel10 pp. 205-223 (pictures n298-n320; n = page + 97): 8 Aug Nehru's letter to Tandon; 9 Aug Patel: the letter "has distressed me deeply", Tandon "dear and near to you for the last 30 years", talk to him; 9 Aug Nehru: has known him 50 years; refugee conference; "stop this inner rot in the Congress"; 12 Aug Nehru's own draft statement, he withdraws as candidate; Patel: "We should wait and see"; 25 Aug Nehru after a talk at Rajaji's: a vote of no confidence, "I shall be much happier as a free man"; 26 Aug "a public slap on my face"; 27 Aug Patel "tired and exhausted", letter written by Maniben; second letter: "There can be no question of your going out"; draft of a joint statement; 27/28 Aug Nehru "long after midnight": election would be bad.
+- n-bc-1950-09-03: declared on 2 September, 1,306 of 2,600. k-lhi-tandon: 13 speeches at Nashik; "If you do not want me to remain Prime Minister, you tell me and I shall go"; Aug 1951 Nehru leaves the committee; Sept Tandon resigns.
+- Patel "Jawaharlal Nehru is my leader" Oct 1950 (k-wire-leader). Gujarat gave Kripalani no vote; 12 Dec flown to Bombay (w-patel). Funeral n-bc-1950-12-16: half a million at Birla House, a million in the streets, Rajaji "leaving his brother all alone", Tandon there, 31 guns, 7.45 p.m.

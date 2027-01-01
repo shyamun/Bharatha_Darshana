@@ -1,5 +1,6 @@
 {
  "id": "nehru-patel",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 13,
  "when": "August – December 1950",
@@ -32,11 +33,11 @@
  "oneLine": "Nehru says that he cannot work under Purushottam Das Tandon. Patel backs Tandon, and Tandon wins. Four months later Patel is dead, and people have argued over him ever since.",
  "story": [
   {
-   "h": "Two men, one government",
-   "d": "1947 to 1950",
+   "h": "Lifelong comrades",
+   "d": "1946 to 1950",
    "p": [
     {
-     "t": "{jawaharlal-nehru|Nehru} was Prime Minister and spoke to the crowds. {vallabhbhai-patel|Patel}, fourteen years older, was his deputy and looked after the police and the princes. In 1946 most provinces had named Patel as president of the Congress, but {mahatma-gandhi|Gandhi} wanted Nehru, and Patel stepped back. They disagreed often: about the refugees, about Pakistan, about China. In the week after Gandhi’s murder each wrote to the other that they had to stay together. Patel called the two of them “lifelong comrades”.",
+     "t": "{jawaharlal-nehru|Jawaharlal Nehru} was Prime Minister and spoke to the crowds. {vallabhbhai-patel|Vallabhbhai Patel}, fourteen years older, was his deputy and looked after the police, {#2-joining-the-princes|the princes} and the party. In 1946 most provinces had named Patel as president of the Congress, but {mahatma-gandhi|Gandhi} wanted Nehru, and Patel stepped back. They disagreed often, about the refugees, about Pakistan, about the state and the mills. But in the week after {#2-gandhis-last-fast|Gandhi’s murder} each wrote to the other that they had to stay together. Patel called the two of them “lifelong comrades”.",
      "s": [
       "w-patel",
       "p-patel6",
@@ -48,11 +49,20 @@
    ]
   },
   {
-   "h": "Who leads the party?",
+   "h": "A candidate from Allahabad",
    "d": "August 1950",
    "p": [
     {
-     "t": "In the summer of 1950 the Congress needed a new president. {purushottam-das-tandon|Purushottam Das Tandon} stood, a respected old fighter for freedom and for Hindi. To many people, Nehru wrote to him, he stood for a “communal and revivalist outlook”. Patel backed him. Late in the night of 28 August Nehru wrote to Patel that Tandon’s victory “would be bad for the Congress and the country”. Patel asked him to trust old and loyal friends. Tandon won with 1,306 votes. J. B. Kripalani had 1,092.",
+     "t": "In the summer of 1950 the Congress needed a new president. {purushottam-das-tandon|Purushottam Das Tandon} stood, 68 years old, from Allahabad like Nehru. He had been the speaker of the assembly of his province and a fighter for Hindi. He had been against Partition to the last. In July he sat in the chair when refugees from Pakistan met in Delhi, and they were bitter about the government.",
+     "s": [
+      "n-bc-1950-09-03",
+      "k-lhi-tandon",
+      "w-tandon",
+      "p-patel10"
+     ]
+    },
+    {
+     "t": "On 8 August Nehru wrote to him. To many people, he said, Tandon stood for a “communal and revivalist outlook”. He had known him for fifty years, since he was a small boy, and liked him. But it was not about liking. The Congress was rotting from within, he told Patel, and it had to be stopped.",
      "s": [
       "k-lhi-tandon",
       "p-patel10"
@@ -61,16 +71,100 @@
    ]
   },
   {
-   "h": "A letter about China, and a death",
-   "d": "September to December 1950",
+   "h": "Patel answers",
+   "d": "9 to 12 August 1950",
    "p": [
     {
-     "t": "In September the party met at Nashik. Tandon sat in the chair, and yet the resolutions that Nehru had written were passed. In October China’s army entered Tibet. On 7 November Patel wrote Nehru a long letter and warned him of a new danger in the north. On 15 December he died in Bombay, 75 years old.",
+     "t": "Patel was for Tandon. Nehru’s letter had distressed him deeply, he wrote back. At the meeting of the refugees Tandon had put down every bad word about Nehru and had threatened to walk out. Why did Nehru not simply send for him and talk it over? A president had to follow what the party decided, or go. “We should wait and see.” Nehru thought of a public statement. Patel asked him to leave the name of Tandon out of it.",
      "s": [
-      "k-lhi-tandon",
-      "p-patel10",
-      "r-org-patel18",
+      "p-patel10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“A public slap on my face”",
+   "d": "25 to 28 August 1950",
+   "p": [
+    {
+     "t": "On the evening of 25 August Nehru stopped at the house of {c-rajagopalachari|C. Rajagopalachari}, a friend of both. There he heard that Patel did not take him seriously. If Tandon won, Patel believed, Nehru would get used to it. That night Nehru wrote to Patel. He had nothing against the man, he said. But Tandon had become the symbol of something that was very harmful. His victory would be a vote against the Prime Minister, and then Nehru could not remain in office. “I shall be much happier as a free man.” The next day he wrote again and called it “a public slap on my face”.",
+     "s": [
+      "p-patel10"
+     ]
+    },
+    {
+     "t": "Patel was ill. He was too tired to hold the pen, he answered, and his daughter Maniben had to write for him. But he did not give way. They had both agreed that J. B. Kripalani was out of the question, and now Nehru wanted Kripalani. “There can be no question of your going out,” he wrote. He offered a statement that both would sign: whoever won, nobody had lost his confidence. In the night to 28 August, “long after midnight”, Nehru wrote once more. Tandon’s election “would be bad for the Congress and the country”. People of the Hindu Mahasabha and the RSS were helping him. The statement would do no good, and it was too late for it. He signed “Yours affectionately”.",
+     "s": [
+      "p-patel10"
+     ]
+    },
+    {
+     "t": "Patel answered on 29 August. He was unhappy that he had not been able to convince him, and asked him once more not to judge the men who had been “loyal and devoted” to him for years. All these letters were secret. They were printed only in the 1970s.",
+     "s": [
+      "p-patel10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "1,306 votes",
+   "d": "2 September 1950",
+   "p": [
+    {
+     "t": "The result came on 2 September. Tandon had 1,306 votes, a few more than half. Kripalani had 1,092, and a third man, Shankarrao Deo, 202. In Patel’s Gujarat not one had voted for Kripalani, it is said. Nehru had lost in his own party, and everybody waited for what he would do.",
+     "s": [
+      "n-bc-1950-09-03",
       "w-patel"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nashik",
+   "d": "September 1950",
+   "p": [
+    {
+     "t": "He did not go. In the middle of September the party met at Nashik, with Tandon in the chair. Nehru spoke thirteen times. “If you do not want me to remain Prime Minister, you tell me and I shall go,” he told them. Nobody told him. Every resolution that he had written was passed, also the one on the treatment of minorities. Tandon had his chair, and Nehru had his way.",
+     "s": [
+      "k-lhi-tandon"
+     ]
+    },
+    {
+     "t": "In October Patel spoke of the quarrel as if it had never been. “Jawaharlal Nehru is my leader,” he said. “Bapu appointed him as his successor.”",
+     "s": [
+      "k-wire-leader"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A letter about China",
+   "d": "7 November 1950",
+   "p": [
+    {
+     "t": "Then China’s army marched into Tibet. On 7 November Patel wrote Nehru the longest of his letters. Tibet had put its faith in India, he said, and India had not been able to save it. For centuries the country had looked only to the north-west for its enemies. Now there was a danger in the north as well. He asked for more arms, for roads to the frontier and for more police there. Nehru saw it differently. On 18 November he wrote in a note that Pakistan was the one possible enemy that counted. An invasion from the Chinese side was “exceedingly unlikely”, he wrote, for China had other enemies, and an army would have to cross the Himalayas. Since {#3-china-war|the war of 1962} people have quoted it again and again.",
+     "s": [
+      "p-patel10",
+      "r-org-patel18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The brother left alone",
+   "d": "15 December 1950",
+   "p": [
+    {
+     "t": "In November Patel often lost consciousness. On 12 December he was flown to Bombay, where it was warmer, and carried to the plane in a chair. Nehru was at the airport. Three days later, at 9.37 in the morning, he was dead. He was 75.",
+     "s": [
+      "w-patel",
+      "n-bc-1950-12-16"
+     ]
+    },
+    {
+     "t": "The same day about a million people stood in the streets of Bombay. Nehru stayed near the body for three minutes, “with his eyes filled with unshed tears”, the Bombay Chronicle wrote. Tandon was there too. In the evening, when the fire was burning, Rajagopalachari pointed at Nehru. The Sardar had gone, he said, “leaving his brother all alone”.",
+     "s": [
+      "n-bc-1950-12-16"
      ]
     }
    ]
@@ -80,11 +174,23 @@
    "d": "1951 and after",
    "p": [
     {
-     "t": "Without Patel the balance was gone. In June 1951 Kripalani left the Congress and founded another party. In September Tandon gave up his post, and Nehru led the party as well as the government. Patel has been a quarrel of others ever since. He got the Bharat Ratna 41 years after his death. In 2018 a statue of him, 182 metres high, was opened in Gujarat, the tallest in the world.",
+     "t": "Without Patel the balance was gone. In June 1951 Kripalani left the Congress and founded another party. Tandon had filled the Working Committee, which led the party, with men of his own mind. Rafi Ahmed Kidwai, a Muslim from Uttar Pradesh and an old friend of Nehru, was left out. On 6 August Nehru wrote to Tandon: “I’m convinced that I don’t fit into the Working Committee and I’m not in tune with it.” Then he left it. A London weekly saw more in it than a quarrel of two men. It was about whether India should be a secular state, it wrote, and one day there would be two parties.",
      "s": [
       "w-kmpp",
       "k-lhi-tandon",
-      "w-tandon",
+      "n-spectator-1951"
+     ]
+    },
+    {
+     "t": "{#3-first-election|The first election} was only months away. Nehru drew the crowds, and Tandon did not. The Congress members of Parliament stood behind their Prime Minister. In September Tandon gave up his post, and Nehru led the party as well as the government. He never had to share either with an equal again.",
+     "s": [
+      "k-lhi-tandon",
+      "w-tandon"
+     ]
+    },
+    {
+     "t": "Patel has been a quarrel of others ever since. He got the Bharat Ratna 41 years after his death. In 2018 a statue of him, 182 metres high, was opened in Gujarat, the tallest in the world.",
+     "s": [
       "w-patel",
       "w-statue"
      ]
@@ -94,7 +200,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-bc-1950-09-03"
    ],
@@ -107,7 +213,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 8,
    "s": [
     "n-bc-1950-12-16"
    ],
@@ -131,16 +237,17 @@
     ]
    },
    {
-    "d": "28 August 1950",
-    "t": "Long after midnight Nehru writes to Patel that Tandon’s victory “would be bad for the Congress and the country”.",
+    "d": "25 to 28 August 1950",
+    "t": "Nehru writes to Patel that he cannot remain Prime Minister if Tandon wins. His victory “would be bad for the Congress and the country”. Patel asks him to wait and see.",
     "s": [
      "p-patel10"
     ]
    },
    {
-    "d": "A few days later",
-    "t": "Tandon wins with 1,306 votes. J. B. Kripalani gets 1,092 and Shankarrao Deo 202.",
+    "d": "2 September 1950",
+    "t": "Tandon is declared elected with 1,306 votes. J. B. Kripalani gets 1,092 and Shankarrao Deo 202.",
     "s": [
+     "n-bc-1950-09-03",
      "k-lhi-tandon"
     ]
    },
@@ -479,7 +586,7 @@
   },
   {
    "q": "Did Patel want Nehru to go in 1950?",
-   "t": "Nehru saw Tandon’s victory as a vote against himself. On 29 August Patel wrote to him and asked him to trust the men who had been “loyal and devoted” to him for years.",
+   "t": "Nehru saw Tandon’s victory as a vote against himself. Patel wrote on 27 August: “There can be no question of your going out.” On 29 August he asked him to trust the men who had been “loyal and devoted” to him for years.",
    "s": [
     "p-patel10"
    ]
@@ -498,6 +605,7 @@
   "narendra-modi",
   "abul-kalam-azad",
   "p-sundarayya",
-  "amit-shah"
+  "amit-shah",
+  "c-rajagopalachari"
  ]
 }
