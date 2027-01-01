@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Seven parties, one new district* (Chapter 4, Kerala), on the branch `claude/events-in-full`, since 1 January 2027 (collecting the facts).
 
 **Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 65 more, on 1 January 2027.
 
 **Next:**
 
-1. The event *Seven parties, one new district* (Chapter 4, Kerala).
-2. The event *Madras becomes Tamil Nadu* (Chapter 4, Tamil Nadu).
-3. The event *Aya Ram, Gaya Ram* (Chapter 4, Haryana).
-4. The event *Two fronts and a fast* (Chapter 4, West Bengal).
-5. The event *One language, two hearts* (Chapter 4, Telangana).
+1. The event *Madras becomes Tamil Nadu* (Chapter 4, Tamil Nadu).
+2. The event *Aya Ram, Gaya Ram* (Chapter 4, Haryana).
+3. The event *Two fronts and a fast* (Chapter 4, West Bengal).
+4. The event *One language, two hearts* (Chapter 4, Telangana).
+5. The event *Ahmedabad burns, in Gandhi’s year* (Chapter 4, Gujarat).
 
 **How far:** 86 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 20 of 31.
 
