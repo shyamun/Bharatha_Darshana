@@ -1,5 +1,6 @@
 {
  "id": "fires-of-1948",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 7,
  "state": "maharashtra",
@@ -40,28 +41,44 @@
    "d": "30 January 1948",
    "p": [
     {
-     "t": "{#2-gandhis-last-fast|The man who shot Gandhi} was a Brahmin from Pune. In western Maharashtra Brahmins were few, but they had long been the officials, the teachers, the priests and the moneylenders. Other castes had fought their power for a hundred years. Now many people blamed all Brahmins for the murder.",
+     "t": "{#2-gandhis-last-fast|The man who shot Gandhi} was called Nathuram Godse and was a Brahmin from Pune. That was known within hours. In the Marathi country Brahmins were few, fewer than one in ten people. But under the Peshwas, the ministers who ruled before the British, they had governed the land. Afterwards they were the officials, the teachers and the lawyers, and often the moneylenders. Since the days of Jyotirao Phule, a gardener’s son of the nineteenth century, other castes had fought their power.",
      "s": [
       "w-gandhi-murder",
       "w-mh-brahmin",
+      "p-patel6",
+      "r-opindia-1948"
+     ]
+    },
+    {
+     "t": "In the twenty years before 1948 this quarrel had moved into the parties. Farmers from the other castes joined the Congress in great numbers. Many Brahmins went to the Hindu Mahasabha, above all since {vinayak-damodar-savarkar|V. D. Savarkar} led it. So the murder fell on dry straw.",
+     "s": [
       "p-patel6"
      ]
     }
    ]
   },
   {
-   "h": "At the door",
-   "d": "31 January and 1 February 1948",
+   "h": "The first two days",
+   "d": "30 January to 1 February 1948",
    "p": [
     {
-     "t": "The next day some 500 men stormed the house of {vinayak-damodar-savarkar|V. D. Savarkar} in Bombay. The police came in time. Then the crowd stoned his brother Narayanrao, who was badly hurt. In Bombay 15 people died on the first day, and in Pune 50.",
+     "t": "In Bombay and Pune it began on the same evening. On the first day 15 people are said to have died in Bombay, and 50 in Pune. On the morning after, some 500 men stormed Savarkar’s house in Bombay. The police came in time. But next door the crowd got hold of his brother Narayanrao, a dentist, and stoned him. He never got well again and died in October 1949. B. G. Kher, the premier, went into the shouting crowds himself and talked to them until they went home.",
      "s": [
       "r-keer",
-      "w-mh-brahmin"
+      "w-mh-brahmin",
+      "r-opindia-1948",
+      "r-hvk-narayan",
+      "n-bc-1948-02-02"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "h": "At the door",
+   "d": "1 February 1948",
+   "p": [
     {
-     "t": "On 1 February the Kolhatkar family in Satara was about to have lunch. A crowd stood at the door and politely asked the old grandfather to come out with everyone. Nobody would be hurt, they said. Then they smashed the furniture, broke up the family’s printing press and threw burning paper into the house. The neighbours, most of them not Brahmins, fetched water from the stream and put out the fire.",
+     "t": "In Satara the Kolhatkar family was about to have lunch on 1 February. They were printers. A crowd stood at the door and politely asked the old grandfather to come out with everyone. A man told the five-year-old Arvind to go outside, or he might be hurt. Then they smashed the furniture, broke up the printing press and threw burning paper into the house. The neighbours, most of them not Brahmins, fetched water from the stream and put out the fire.",
      "s": [
       "p-kolhatkar"
      ]
@@ -69,16 +86,42 @@
    ]
   },
   {
-   "h": "A thousand houses",
+   "h": "From village to village",
    "d": "February 1948",
    "p": [
     {
-     "t": "It went on for weeks, in Satara, Sangli, Kolhapur, Belgaum and Nagpur. In the district of Satara alone about 1,000 houses burned in some 300 villages. Men of the Congress were in the crowds, in the name of a man who had lived for non-violence.",
+     "t": "The cities were quiet again soon. It became worst far away from them, in the south-west, in the villages of Satara, Sangli, Kolhapur and Belgaum. In the district of Satara alone about 1,000 houses burned in some 300 villages. That is the official number, and it is probably too low. Three men of one family were killed there because their name was Godse, like the murderer’s. Nobody asked people what they had thought of Gandhi. Inamdar, a lawyer who later defended one of the accused in the murder trial, called it a “manhunt”. In Nagpur, far to the east, the house and the paper of the journalist Madkholkar burned, and people tried to set fire to schools and colleges of Brahmins.",
+     "s": [
+      "k-wq-antibrahmin",
+      "w-mh-brahmin",
+      "r-opindia-1948"
+     ]
+    },
+    {
+     "t": "In most places farmers of the Maratha caste were in the crowds, in Sangli also Jains and Lingayats. Men of the Congress went with them, in the name of a man who had lived for non-violence. In Kolhapur the studio of the film maker Bhalji Pendharkar was damaged.",
      "s": [
       "w-mh-brahmin",
-      "w-chitpavan",
       "r-opindia-1948",
+      "w-chitpavan"
+     ]
+    },
+    {
+     "t": "Why there of all places? In the same villages people had fought the British with sabotage and violence {#1-satara-parallel-government|from 1942 to 1944}, and many leaders had praised them for it. That had taught them the wrong lesson, Kher thought. And some people of the Mahasabha and the RSS had behaved “in such a peculiar manner” after the murder that many lost their balance. He did not want to excuse anything by it, he wrote.",
+     "s": [
       "p-patel6"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Kolhapur",
+   "d": "February 1948 to January 1949",
+   "p": [
+    {
+     "t": "Kolhapur was still a princely state with ministers of its own. They did nothing or worse, said a judge from Bombay who had to look into it. The aim had been to attack “the community of Brahmins” in the city and the state, he wrote. {vallabhbhai-patel|Patel} spoke about it in the Constituent Assembly in January 1949. “A whole family bearing that name was burnt alive,” he said. The judge’s report “condemns the Ministers”. He said it in a debate on why Kolhapur should not remain a state of its own. Soon after it went to Bombay.",
+     "s": [
+      "p-cad-490105",
+      "k-wq-antibrahmin"
      ]
     }
    ]
@@ -88,11 +131,39 @@
    "d": "May and June 1948",
    "p": [
     {
-     "t": "Hundreds were arrested. But in court nobody dared to speak, and the first three trials ended without a sentence. Premier B. G. Kher let many of the accused go if they confessed and helped to build up the houses again. {vallabhbhai-patel|Patel} was not convinced. Many Brahmin families moved to the towns in the years after.",
+     "t": "Hundreds were arrested. But in the villages nobody dared to speak against his neighbour, and the first three trials ended without a sentence. Two leaders of the Congress in Maharashtra, Keshavrao Jedhe and Shankarrao More, even preached that the deeds had been justified. Premier Kher found another way. Whoever confessed and helped to build up the houses again, each as well as he could, was let go. Otherwise no Brahmin could live in those villages any more, he wrote to Patel on 26 May.",
      "s": [
-      "p-patel6",
+      "p-patel6"
+     ]
+    },
+    {
+     "t": "Patel answered on 5 June. “It has never paid to condone crimes of violence under any so-called repentance.” Leniency was soon forgotten, he thought, and most of all when the next mass hysteria came. But since it had been done, he had nothing more to say.",
+     "s": [
+      "p-patel6"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What remained",
+   "d": "After 1948",
+   "p": [
+    {
+     "t": "The Kolhatkars got some money from the state and a loan. They could hardly pay it back. In the 1950s the Chief Minister, {yashwantrao-chavan|Y. B. Chavan}, who came from the same district, let them and others off. Many Brahmin families left the villages and went to Pune and Bombay, for fear, for work, or because of new laws on land. The teacher Sane Guruji, himself a Brahmin and a socialist, had fasted for 21 days after the murder.",
+     "s": [
+      "p-kolhatkar",
+      "w-mh-brahmin",
       "r-opindia-1948",
-      "w-mh-brahmin"
+      "w-sane"
+     ]
+    },
+    {
+     "t": "Jedhe and More left the Congress in the same year and founded the Peasants and Workers Party. Decades later the historian Maureen Patterson wanted to write about the fires of 1948. She was not allowed to see the files. Nobody has ever made a full count of the dead.",
+     "s": [
+      "w-pwp",
+      "w-jedhe",
+      "k-wq-antibrahmin",
+      "p-patel6"
      ]
     }
    ]
@@ -124,7 +195,7 @@
    },
    {
     "d": "1 February 1948",
-    "t": "In Satara a crowd politely asks a family to step outside, then burns the house and breaks up the printing press next door.",
+    "t": "In Satara a crowd politely asks a family to step outside, then breaks up their printing press and sets the house on fire. Neighbours put it out.",
     "s": [
      "p-kolhatkar"
     ]
@@ -160,15 +231,23 @@
     "s": [
      "p-patel6"
     ]
+   },
+   {
+    "d": "5 January 1949",
+    "t": "Patel tells the Constituent Assembly about Kolhapur. A judge’s report condemns the ministers who were in office there.",
+    "s": [
+     "p-cad-490105"
+    ]
    }
   ],
   "numbers": [
    {
     "k": "Houses burnt in Satara district",
     "v": "About 1,000",
-    "note": "In some 300 villages",
+    "note": "In some 300 villages. The official number, probably too low",
     "s": [
-     "w-mh-brahmin"
+     "w-mh-brahmin",
+     "k-wq-antibrahmin"
     ]
    },
    {
@@ -433,6 +512,7 @@
   "vinayak-damodar-savarkar",
   "b-t-ranadive",
   "vallabhbhai-patel",
-  "mahatma-gandhi"
+  "mahatma-gandhi",
+  "yashwantrao-chavan"
  ]
 }
