@@ -79,6 +79,8 @@
 - Corrected there: nothing was wrong. Unclear: the day of the attack on Goreswar. Not found: the judge’s report on Silchar, which has never been published.
 - **[“Our health is not good”](https://shyamun.github.io/Bharatha_Darshana/#3-jabalpur-1961)**: 867 words in six parts, before that about 420. New are the officers who did not know the city, the three newspapers, the mayor’s committee that disappeared, the 20,000 workers who kept the peace, what Nehru wrote about his own Congress, and the student whom these nights made a worker for peace.
 - Corrected there: nothing was wrong. Not found: the judge’s report, and who was punished.
+- **[A vow at the Golden Temple](https://shyamun.github.io/Bharatha_Darshana/#3-punjab-1961)**: 959 words in six parts, before that about 425. New are the forbidden slogan of 1955 and the chief minister who said sorry, who Tara Singh was, the eleven who went to jail each day, why he had to fast himself, the two days in Parliament, the whole penance, and how a war brought what the fasts had not.
+- Corrected there: nothing was wrong. Not found: the inquiry into the shots in the jail of Bathinda.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
