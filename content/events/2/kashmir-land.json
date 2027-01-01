@@ -1,5 +1,6 @@
 {
  "id": "kashmir-land",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 1,
  "state": "jammu-and-kashmir",
@@ -26,11 +27,32 @@
  "oneLine": "Sheikh Abdullah’s government takes land from those who own much and pays them nothing for it. The villages of Kashmir cheer. In Jammu the crowds march against him.",
  "story": [
   {
-   "h": "Who owned the valley?",
-   "d": "1948",
+   "h": "No full meal until 1950",
+   "d": "Before 1948",
    "p": [
     {
-     "t": "When the {#2-kashmir-war|war in Kashmir} began, {sheikh-abdullah|Sheikh Abdullah} took over the government, and he had an old promise to keep. Most of the farm land belonged to landlords, and the villagers worked on it. Above them stood 396 great lords, the jagirdars, who collected the taxes of whole districts for themselves, and about 9,000 large landowners. The first step came in April. The rights of the 396 lords were ended. In October tenants were protected from being thrown out at will.",
+     "t": "Habibullah Dar grew up in a village near Ganderbal, north of Srinagar. Until 1950, he said as an old man, his family had not once eaten its fill. After the harvest the landlord’s men came, and what they left lasted for a few months. So it was with most. About 300,000 peasants in the state had no field of their own. Some 9,000 landowners held the land. Above them stood 396 great lords, the jagirdars, who collected the taxes of whole districts for themselves.",
+     "s": [
+      "k-tc-tilled",
+      "k-jk-land"
+     ]
+    },
+    {
+     "t": "In 1944 the party of {sheikh-abdullah|Sheikh Abdullah}, the National Conference, had written a programme, “Naya Kashmir”, a new Kashmir. Its chief author was B. P. L. Bedi, a communist from Punjab. The landlords should go, it said, and the land should belong to those who tilled it. At that time it was only a book. {#1-quit-kashmir|In 1946 Abdullah went to jail} because he had told the maharaja to leave.",
+     "s": [
+      "k-bedi",
+      "k-ras-kashmir",
+      "k-jk-land"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first steps",
+   "d": "April and October 1948",
+   "p": [
+    {
+     "t": "When the {#2-kashmir-war|war in Kashmir} began, Abdullah took over the government. The fighting was not over yet when he started. In April 1948 he ended the rights of the 396 lords. In October the tenants were protected. Nobody could throw them out any more without a court, and a law said how much of the harvest the landlord could take at most. On a small farm it was half.",
      "s": [
       "k-jk-land",
       "k-abdullah"
@@ -43,46 +65,102 @@
    "d": "1949",
    "p": [
     {
-     "t": "In Jammu many Hindus were angry. They felt ruled by the valley, and later some of their leaders called the land law unfair to Hindu owners. A new party, the Praja Parishad, wanted the state to join India fully, with the same laws as everywhere else. Its leader {prem-nath-dogra|Prem Nath Dogra} and up to 294 members went to jail. In June the maharaja, {hari-singh|Hari Singh}, left the state for good and made his son of 18 the regent.",
+     "t": "In Jammu, in the south, most people were Hindus, and many of them were angry. They felt ruled by the valley. In November 1947 a new party had been founded there, the Praja Parishad. {balraj-madhok|Balraj Madhok} of the RSS was one of the founders. It wanted the state to join India fully, with the same laws as everywhere else. Early in 1949 its leader {prem-nath-dogra|Prem Nath Dogra} went to jail, and with him up to 294 members. People came out into the streets, and women marched too.",
      "s": [
       "w-praja",
       "r-madhok-divided",
-      "k-jk-land",
-      "w-hari"
+      "w-dogra"
      ]
     },
     {
-     "t": "On 17 October the Constituent Assembly in Delhi gave the state a place of its own in the Constitution, later known as Article 370. “Why this discrimination, please?” asked Hasrat Mohani, a poet from the North. The minister pointed to the special conditions of Kashmir.",
+     "t": "In June the maharaja, {hari-singh|Hari Singh}, left the state for good. Nehru and Patel had pressed him to go. His son Karan Singh, 18 years old, became regent.",
      "s": [
-      "p-cad",
-      "w-370"
+      "w-hari"
      ]
     }
    ]
   },
   {
-   "h": "Twenty-three acres",
-   "d": "13 July and 17 October 1950",
+   "h": "A place of its own",
+   "d": "May to October 1949",
    "p": [
     {
-     "t": "Then came the great step. Nobody could keep more than 182 kanals of farm land, about 23 acres. What lay above that went to the families who tilled it. The old owners were paid nothing, while other states of India paid them. Orchards were left out, and so was Ladakh, where the Buddhist monasteries held much of the land.",
+     "t": "In May Abdullah sat down with {jawaharlal-nehru|Nehru} at {vallabhbhai-patel|Patel’s} house in Delhi. In 1947 the maharaja had handed over only defence, foreign affairs and communications. Everything else, they now agreed, the people of the state would decide in an assembly of their own. On 17 October the Constituent Assembly put that into the Constitution. Later the article had the number 370. “Why this discrimination, please?” asked Hasrat Mohani, a poet from the North. The minister pointed to the special conditions of Kashmir.",
+     "s": [
+      "w-370",
+      "p-cad"
+     ]
+    },
+    {
+     "t": "It mattered for the land as well. In the rest of India a state that took land had to pay for it. In Kashmir that part of the Constitution did not count.",
+     "s": [
+      "k-jk-more",
+      "k-jk-land"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Martyrs’ Day",
+   "d": "13 July 1950",
+   "p": [
+    {
+     "t": "The 13th of July was a day of mourning in Kashmir. On that day in 1931 shots had been fired into a crowd at the jail of Srinagar, and twenty-one people had died. In 1950 Abdullah chose it for his announcement. Nobody would keep more than 182 kanals of farm land, about 23 acres. What lay above that went to the families who tilled it. The owners got nothing. The tillers were too poor to pay for it, he said. He and his government were not communists. But there would be no peace in Asia until the land belonged to those who worked on it.",
+     "s": [
+      "n-bc-1950-07-14",
+      "n-bc-1946-06-02-p8",
+      "k-jk-land",
+      "k-bazaz"
+     ]
+    },
+    {
+     "t": "On 17 October it became law. Abdullah said later that Patel had been against it, and Nehru and Azad for it. Prem Nath Bazaz, a Kashmiri Pandit who had asked for land for the tillers as early as 1940, did not trust him. India had promised the people a vote on whether the state should belong to India or to Pakistan. Abdullah was playing to the gallery, wrote Bazaz, to win that vote.",
      "s": [
       "k-jk-land",
-      "k-bazaz",
+      "k-bazaz"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who got what",
+   "d": "1950 to 1953",
+   "p": [
+    {
+     "t": "By the spring of 1953 more than 150,000 families had a piece of land. It was small, a little over an acre each on average, but it was theirs. Old mortgages were cancelled. The villages of the valley cheered Abdullah. It was not only Muslims who gained. One writer speaks of 25,000 Hindu peasants who became owners, many of them Dalits in Jammu. By the official count of later years 230,000 acres changed hands.",
+     "s": [
+      "k-jk-land",
+      "k-cc-landlaws",
+      "k-tc-tilled"
+     ]
+    },
+    {
+     "t": "But orchards did not count, and so some owners planted fruit trees in a hurry. Others divided their land among sons and cousins. Landlords could choose the best fields to keep. Officials wanted bribes. Even a minister of Abdullah’s party, Mir Qasim, wrote later that the great programme had fallen prey to corruption. Those who had no land at all got least, a scholar found who went through the villages in 1953.",
+     "s": [
+      "k-jk-land",
       "r-madhok-divided"
+     ]
+    },
+    {
+     "t": "One paragraph was hard in another way. Whoever counted as an “enemy agent”, and that could be anyone who wanted to join Pakistan, could lose everything. And Ladakh was left out. There the Buddhist monasteries owned much of the land, and the government did not want to anger the lamas.",
+     "s": [
+      "k-jk-land",
+      "k-cc-landlaws",
+      "k-ras-kashmir"
      ]
     }
    ]
   },
   {
    "h": "What came of it",
-   "d": "Afterwards",
+   "d": "1951 and after",
    "p": [
     {
-     "t": "By the official count 230,000 acres went to the tillers. Critics said that many owners had saved their land by dividing it within the family or by planting fruit trees. The villages of the valley cheered Abdullah. In Jammu the fight against him went on, and in the first election of 1951 the Praja Parishad stayed away.",
+     "t": "Many of those who lost land in the valley were Kashmiri Pandits, and in Jammu many were Hindus. The Praja Parishad called it a law against them, although Muslim landlords lost their fields in the same way. In 1951 the state elected its assembly. Thirteen of the party’s 28 candidates were refused, and it stayed away. Every seat in Jammu went to Abdullah’s party. The quarrel went on in the streets. In 1953 it cost {syama-prasad-mookerjee|Syama Prasad Mookerjee} {#3-mookerjee-kashmir|his life} and Abdullah his office.",
      "s": [
       "k-jk-land",
       "w-praja",
+      "r-madhok-divided",
       "r-madhok-spm"
      ]
     }
@@ -91,7 +169,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-bc-1950-07-14"
    ],
@@ -145,8 +223,9 @@
    },
    {
     "d": "13 July 1950",
-    "t": "Abdullah announces that land above a limit will go to those who till it.",
+    "t": "On the day that remembers the dead of 1931, Abdullah announces that land above a limit will go to those who till it.",
     "s": [
+     "n-bc-1950-07-14",
      "k-jk-land"
     ]
    },
@@ -181,6 +260,14 @@
     "k": "Land given to those who tilled it",
     "v": "230,000 acres",
     "note": "By the government’s own count in the late 1950s",
+    "s": [
+     "k-jk-land"
+    ]
+   },
+   {
+    "k": "Average piece of land that a family got",
+    "v": "1.23 acres",
+    "note": "153,399 tillers had received land by March 1953",
     "s": [
      "k-jk-land"
     ]
@@ -445,6 +532,8 @@
   "prem-nath-dogra",
   "syama-prasad-mookerjee",
   "dhanwantri",
-  "amit-shah"
+  "amit-shah",
+  "jawaharlal-nehru",
+  "vallabhbhai-patel"
  ]
 }
