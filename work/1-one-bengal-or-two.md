@@ -1,5 +1,5 @@
 # 1/one-bengal-or-two
-2027-01-01 claude/events-one-by-one facts
+2027-01-01 claude/events-one-by-one english
 
 Sources: [C] Chatterji, Bengal Divided (pictures of the pages) · [SP] Chatterji, Spoils of Partition · [PY] Pyarelal, Last Phase II (pictures, printed pages) · [TP10, TP11] Transfer of Power (pictures or search text) · [REC] official record of the Bengal Assembly, 20 June 1947 · BC = The Bombay Chronicle, read in the picture · [D] Tapan Kumar Das, Vidyasagar Univ. Journal of History IX · [M] Sucheta Mahajan, The Wire 6 July 2026 · [CC] Samik Lahiri (CPI(M)), Countercurrents 2026 · [BC59] Bandyopadhyay/Basu Ray Chaudhury, MCRG 59 · [BP] Banglapedia · W = Wikipedia
 
