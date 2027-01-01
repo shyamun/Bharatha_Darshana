@@ -1,5 +1,6 @@
 {
  "id": "twenty-points-1975",
+ "full": "2027-01-01",
  "chapter": 5,
  "n": 3,
  "when": "1 July 1975 to 1976",
@@ -34,70 +35,242 @@
  "oneLine": "Prices fall, offices fill by nine o’clock and nobody goes on strike. Was this the good side of the Emergency, and who paid for it?",
  "story": [
   {
-   "h": "Twenty points",
+   "h": "Five days later",
    "d": "1 July 1975",
    "p": [
     {
-     "t": "Five days after the arrests {indira-gandhi|Indira Gandhi} speaks on the radio again. She has a programme of twenty points. Land for those who have none, and a plot for a house. An end to old debts and to bonded labour, in which a man works for years to pay off a loan. Cheaper cloth. Less tax for the middle class, and prison for smugglers.",
+     "t": "Five days after {#5-emergency-1975|the arrests} {indira-gandhi|Indira Gandhi} spoke on the radio again. This time it was about bread and land. The Emergency, she said, offered “a new opportunity to go ahead with our economic tasks”. Then came a list of twenty points. Land for those who had none, and a plot for a house. An end to old debts, and to bonded labour, in which a man works for years to pay off a loan. Fair wages for farm workers. Cheaper cloth, and school books for students. Less tax for the middle class, and prison for smugglers.",
      "s": [
+      "k-caravan-ragh25",
       "r-jaitley2",
       "p-ls-1975-07-21",
-      "p-ls-1975-07-22"
+      "k-guha-iag23"
+     ]
+    },
+    {
+     "t": "The list had been put together in a hurry. Much of it stood in older plans, and some ideas came from the CPI, her ally. There were no “magic remedies and dramatic results”, she warned. The country needed hard work and “the strictest discipline”. The Congress gave its own members until 15 August to hand over the land that they owned above the legal limit.",
+     "s": [
+      "k-caravan-ragh25",
+      "n-tm-1975-08-04"
+     ]
+    },
+    {
+     "t": "When Parliament spoke about the list, one thing was missing in it. Why was there nothing about having fewer children? It was not unimportant, said {karan-singh|Karan Singh}, the minister of health, it was “too important to be listed as one of the points”. But the real problem of this nation was poverty and not people. “Development is the best contraceptive”, he said. Within a year {#5-sterilisation-1976|the government was to do something quite different}.",
+     "s": [
+      "p-ls-1975-08-01e",
+      "w-emergency"
      ]
     }
    ]
   },
   {
-   "h": "Queues like in England",
-   "d": "Summer 1975",
+   "h": "No more knitting",
+   "d": "Summer and winter 1975",
    "p": [
     {
-     "t": "Officials come on time. Buses fill in orderly lines, and the trains keep to the clock, “more or less”, notes an American magazine. Senior railwaymen answer with their careers for every delay. The monsoon is kind. Between September 1974 and January 1976 prices fall by a tenth. They had begun to fall months before the Emergency. {vinoba-bhave|Vinoba Bhave}, who is keeping a year of silence, shows a minister a page of the Mahabharata: “Anushasan Parva”, the book of discipline. Soon the words stand on walls everywhere.",
+     "t": "S. N. Misra was a young official in the ministry of finance that year. In other winters the women of the office had sat on the lawns with their knitting until far into the afternoon. Now the lawns were empty. He was at his desk before half past nine, and he rarely left before six. In the vegetable market of old Delhi no bulls wandered between the stalls any more. In a bank, business that had taken four days was done in four hours.",
+     "s": [
+      "k-opost-misra15",
+      "n-tm-1975-08-04"
+     ]
+    },
+    {
+     "t": "On the walls stood short sentences that officials had written. “Talk Less, Work More.” “Discipline Makes the Nation Great.” “Efficiency is our Watchword.” In autumn, at the festival of Dussehra, Hindus burn a figure of the demon Ravana. In 1975 the fireworks of Delhi honoured the twenty points, and in other towns people burned figures of hoarders and smugglers. And yet a schoolboy in Delhi noticed something else as well. People were too afraid to talk about politics.",
+     "s": [
+      "k-guha-iag23",
+      "k-sankalp-20",
+      "k-leaflet-vrij20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The clock in the station",
+   "d": "1975 and 1976",
+   "p": [
+    {
+     "t": "And the trains? “More or less” they kept to the clock, wrote an American magazine in July. The high officials had to stand on the platforms themselves now, and each had to answer for every delay. A train driver named P. Vijaykumar remembers the other side. He had no fixed hours. Often he drove for 14 or 16 hours, sometimes for 24. Before the Emergency the railwaymen had been promised ten hours at most. Now they could not even hold a meeting about it.",
      "s": [
       "n-tm-1975-07-14-p2",
-      "k-rail-veterans25",
-      "p-president-1976",
-      "p-shah1",
+      "k-rail-veterans25"
+     ]
+    },
+    {
+     "t": "It was only one year since {#4-railway-strike-1974|their great strike had been broken}. In March 1976 the minister of railways praised “a new wave of enthusiasm and sense of discipline amongst railwaymen”. Never before had his trains carried so many goods.",
+     "s": [
+      "p-rail-1976"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A page of the Mahabharata",
+   "d": "1975",
+   "p": [
+    {
+     "t": "A minister travelled to the village of Paunar to see {vinoba-bhave|Vinoba Bhave}, the old friend of Gandhi who had walked through India and begged for land for the poor. What did he think of the Emergency? Vinoba was keeping a year of silence. He pointed to a page of the Mahabharata. At the top stood “Anushasan Parva”, the book of discipline. The minister was delighted, and soon the whole country heard that the saint was for the Emergency. Many of his own followers turned away from him.",
+     "s": [
+      "k-godbole-anushasan90"
+     ]
+    },
+    {
+     "t": "When his silence was over, he explained what he had meant. Wise and independent teachers should set the rules for a country, and a government should only carry them out. That was not at all what stood on the walls. But by then hardly anybody was listening.",
+     "s": [
       "k-godbole-anushasan90"
      ]
     }
    ]
   },
   {
-   "h": "The bonus",
+   "h": "Why the rice became cheaper",
+   "d": "1974 to 1976",
+   "p": [
+    {
+     "t": "The best argument for these months was the price of food. In 1974 prices had risen by about a quarter. Now they fell, by about a tenth between September 1974 and January 1976. Hundreds of smugglers and hoarders sat in jail, and in some places rice and cloth cost a quarter less than before. Whoever had lived through {#4-gujarat-1974|the hungry and angry year of 1974} noticed it every day.",
+     "s": [
+      "w-indiraecon",
+      "p-president-1976",
+      "n-tm-1975-08-04"
+     ]
+    },
+    {
+     "t": "But the numbers of the government itself tell it a little differently. Prices had begun to fall in October 1974, nine months before the Emergency. At that time the state had already spent less and lent less money, and that had been hard for many. Then the monsoon of 1975 was kind, and the harvest was large. The minister of finance said so himself in Parliament in July 1975. In April 1974 prices had been 30 per cent higher than a year before, in April 1975 only six and a half. That was two months before the Emergency began.",
+     "s": [
+      "p-budget-1976",
+      "p-ls-1975-07-31e",
+      "p-shah1",
+      "k-guha-iag23",
+      "w-indiraecon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A month’s pay",
    "d": "25 September 1975",
    "p": [
     {
-     "t": "Every autumn before the festivals the workers of a factory get a bonus. The law promises at least 8.33 per cent of a year’s pay, about one month. On 25 September the government cuts it to 4 per cent for this year. After that there is only something if the books show a profit. No union has been asked, not even the one of the Congress. In Calcutta the shopkeepers sit before full shelves.",
+     "t": "Every autumn before the festivals the workers of a factory got a bonus. The law promised them at least 8.33 per cent of a year’s pay, about one month. Families bought clothes and sweets with it. On 25 September the government cut it to 4 per cent for this year. After that there would only be something if the books showed a profit. No union had been asked, not even that of the Congress. In Calcutta the shopkeepers sat before full shelves.",
      "s": [
       "p-ls-1976-02-03"
+     ]
+    },
+    {
+     "t": "This time even her friends were angry. {s-a-dange|S. A. Dange} of the CPI called the cut “a gift to monopoly capital”. In February 1976 his comrade {indrajit-gupta|Indrajit Gupta}, who had voted for the Emergency, spoke of a coup d’état against the workers. Dinen Bhattacharyya of the CPI(M) had his own name for the law. It was the “Payment of Nil Bonus Bill”. Firms that made a loss could not pay for it, Indira Gandhi answered, and higher pay would only drive up the prices again. It passed.",
+     "s": [
+      "p-ls-1976-02-03",
+      "p-ls-1976-01-09g"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Quiet in the factories",
+   "d": "1975 to 1977",
+   "p": [
+    {
+     "t": "Strikes were forbidden, and about 2,000 men and women of the unions were in jail. In the first half of 1975 India had lost about 1.7 crore days of work in strikes. In the second half it was 40 lakh at most. The owner of a hotel in Delhi told a visitor how easy life had become. If a union made trouble, the government put its leaders in jail. “We gave this bitter medicine to the nation”, said Indira Gandhi on the radio in November.",
+     "s": [
+      "k-caravan-ragh25",
+      "k-strikes-libcom13",
+      "k-guha-iag23"
+     ]
+    },
+    {
+     "t": "Nobody had forbidden the owners to shut their gates. In Delhi the days lost in strikes fell from 55,457 to 6,576. At the same time the number of lock-outs, in which a firm shuts out its workers, rose from 525 to 640. In all of India about seven lakh workers lost their places in the first year, one report says. Even so, it did not stay quiet everywhere. In Kanpur the workers of a cotton mill held their managers prisoner.",
+     "s": [
+      "p-ls-1976-04-29",
+      "k-strikes-libcom13"
      ]
     }
    ]
   },
   {
    "h": "Free on paper",
-   "d": "October 1975 to 1976",
+   "d": "24 October 1975 to 1976",
    "p": [
     {
-     "t": "In October a decree frees all bonded labourers and wipes out their debts. In Parliament everybody is for it, and nearly everybody doubts it. How many are there? The minister of labour cannot say. In March 1976 the highest rate of income tax falls from 77 to 66 per cent.",
+     "t": "In October a decree freed all bonded labourers and wiped out their debts. In January 1976 Parliament debated it, and everybody was for it. But how many were there? The minister of labour could not say. Officials in Tamil Nadu and Bihar had told Delhi that there were none at all. Yet the minister himself knew of about fifty people who had been held for five years. When a friend told him of them, they were free within a day.",
+     "s": [
+      "p-ls-1976-01-27b"
+     ]
+    },
+    {
+     "t": "Why did this come only in the 26th year of the republic, asked Erasmo de Sequeira from Goa. And he feared that it would stay on paper. He was not quite wrong. Many who had been freed had no land, no work and no savings. So they went back to the same rich man and asked for a loan, one later study says, and it all began again.",
      "s": [
       "p-ls-1976-01-27b",
-      "p-budget-1976"
+      "k-sankalp-poor"
      ]
     }
    ]
   },
   {
-   "h": "And then",
-   "d": "Afterwards",
+   "h": "A plot for a house",
+   "d": "1975 and 1976",
    "p": [
     {
-     "t": "In 1975–76 the economy grows by nine per cent. The next year it slows down again. In Delhi the days lost in strikes fall by 88 per cent. The number of lock-outs, in which owners shut out their workers, rises. When strikes are allowed again in 1977, they come back at once. The twenty points stay as well. New governments give them new numbers. The words “at least the trains ran on time” are still in use.",
+     "t": "How poor the poorest were, a member from Assam told the Lok Sabha in the summer of 1975. About 4.7 crore people worked on the fields of others. They found work on some 200 days of the year and earned 253 rupees in all of it. Every rich farmer had to give up what he owned above a certain limit, said laws in all the states. In Tamil Nadu these laws stood “only on paper”, complained a member from there.",
+     "s": [
+      "p-ls-1975-07-31e",
+      "p-ls-1975-08-01e"
+     ]
+    },
+    {
+     "t": "In January 1976 Indira Gandhi reported to Parliament. Sixty lakh plots for houses had been given out in six months. 53 lakh false ration cards had been struck from the lists. 1.17 lakh young people had found a place to learn a trade. Later counts speak of eleven lakh acres of land for the landless. If one divides them among all who worked for others, each gets a strip as small as a garden.",
+     "s": [
+      "p-ls-1976-01-09g",
+      "k-cc-puniyani24",
+      "p-ls-1975-07-31e"
+     ]
+    },
+    {
+     "t": "For those who had land to spare were often the very men who carried her party in the villages. “Who prevented the implementation of the ceiling laws all these years?” {a-k-gopalan|A. K. Gopalan} had asked. On the other side {jagannathrao-joshi|Jagannathrao Joshi} mocked the many lists. In 1,16,000 villages, he said, people did not even have clean water.",
+     "s": [
+      "p-ls-1975-07-21",
+      "p-ls-1975-07-22",
+      "k-sankalp-poor"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One last chance",
+   "d": "October 1975 to March 1976",
+   "p": [
+    {
+     "t": "Many rich people had hidden money from the tax office. From October to December 1975 they could declare it, pay a part of it as tax and go free. It was “one last chance to such persons to come to the path of rectitude”, said the young minister {pranab-mukherjee|Pranab Mukherjee}. About 2.42 lakh people came. The opposition was not so pleased. An honest man now paid more than a swindler who owned up, said one member. For Erasmo de Sequeira it was “a partnership between the government and black money”.",
+     "s": [
+      "p-ls-1976-01-19d"
+     ]
+    },
+    {
+     "t": "Businessmen had seldom been so content. Firms might now produce more than their licence allowed, and it became easier to build a new factory. In March 1976 the highest rate of income tax fell from 77 to 66 per cent. J. R. D. Tata, the great industrialist of Bombay, told an American reporter that things had gone too far before. Parliament as India knew it, he said, did not suit the needs of the country.",
+     "s": [
+      "k-caravan-ragh25",
+      "p-budget-1976",
+      "k-guha-iag23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "At least the trains",
+   "d": "1976 and after",
+   "p": [
+    {
+     "t": "In 1975–76 the economy grew by nine per cent. The next year it slowed down again, and prices rose once more. Mainstream, a small magazine in Delhi, printed a cartoon. If there were twenty points, it asked, why did {sanjay-gandhi|Sanjay}, her son, need five of his own? The minister of information was angry. In those {#5-sanjay-1976|five points} stood what people would remember longest. In March 1977 {#5-election-1977|the voters sent the government home}. When strikes were allowed again, they came back at once.",
      "s": [
       "w-indiraecon",
-      "p-ls-1976-04-29",
-      "k-strikes-libcom13"
+      "k-ms-herd24",
+      "k-strikes-libcom13",
+      "w-emergency"
+     ]
+    },
+    {
+     "t": "The list itself stayed. Later governments wrote it anew, in 1982, in 1986 and in 2006, and each time it kept its number. Many who were young then still say that at least the trains ran on time. The drivers remember how long they had to sit in the engine for it.",
+     "s": [
+      "k-bs-tpp11",
+      "k-rail-veterans25"
      ]
     }
    ]
@@ -537,6 +710,10 @@
   "arun-jaitley",
   "dattopant-thengadi",
   "vinoba-bhave",
-  "c-subramaniam"
+  "c-subramaniam",
+  "s-a-dange",
+  "karan-singh",
+  "pranab-mukherjee",
+  "sanjay-gandhi"
  ]
 }
