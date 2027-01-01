@@ -65,6 +65,8 @@
 - Corrected there: nothing was wrong. Unclear: whether he died at 1.44 or at two o’clock, and whether 1.5 or nearly 2 million people came. Not found: a paper of Nehru’s on the plan for Kashmir.
 - **[Three hours of school](https://shyamun.github.io/Bharatha_Darshana/#3-madras-schools-1953)**: 1,197 words in seven parts, before that about 420. New are the circular nobody was asked about, what the children were to do in the free half of the day, Karunanidhi on the rails at Dalmiapuram, what the debate said about shirts and soap, how Rajagopalachari lost his own party, and what Kamaraj did for the schools afterwards.
 - Corrected there: nothing was wrong. Wikipedia gives the second vote as 138 to 137; the printed debate has 139 to 137, and that stays. Not found: whether the short day brought more children in.
+- **[By one vote](https://shyamun.github.io/Bharatha_Darshana/#3-andhra-1955)**: 1,033 words in seven parts, before that about 430. New are the capital in army tents and the post that went by bicycle, the four ministers who resigned over the capital, the two decisions that did not fit together, the quarrel in the Lok Sabha about why the communists were not asked to govern, Patil’s campaign, and the vote count by districts.
+- Corrected there: nothing was wrong. Not found: the communists’ own account of the beatings that TIME wrote about, and the text of the article in Pravda.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
