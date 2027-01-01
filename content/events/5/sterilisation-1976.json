@@ -1,5 +1,6 @@
 {
  "id": "sterilisation-1976",
+ "full": "2027-01-01",
  "chapter": 5,
  "n": 9,
  "when": "April 1976 to March 1977",
@@ -41,41 +42,204 @@
  "story": [
   {
    "h": "Poverty first",
-   "d": "April 1976",
+   "d": "1952 to 1974",
    "p": [
     {
-     "t": "In 1974 the minister of health, {karan-singh|Karan Singh}, told the world that development is the best way to smaller families. Now he says that India cannot wait. The marriage age is to go up, and money goes to states that bring down births. There will be no law from Delhi that forces anybody. But if a state wants one, “we will not stand in their way”.",
+     "t": "In 1952 India became the first developing country with a state programme for smaller families. In some years it used camps. In 1960 more than 10,000 men were operated on in Maharashtra within five weeks. A man who has had this operation, a vasectomy, can father no more children. The Ernakulam district in Kerala later did 100,000, by persuasion, as its member of Parliament said. But births went on. In thirty years the number of Indians had almost doubled, to about 620 million.",
      "s": [
-      "p-ls-1976-04-29f",
+      "w-famplan",
+      "k-connelly06",
+      "p-ls-1976-11-03f",
+      "n-tm-1977-04-04-p2"
+     ]
+    },
+    {
+     "t": "In 1974 the minister of health, {karan-singh|Karan Singh}, spoke before the world in Bucharest. “The path of family planning in every country lies through the eradication of poverty,” he said there. First a better life, then smaller families. Two years later his own ministry no longer wished to wait.",
+     "s": [
+      "p-ls-1976-11-03f",
       "w-karansingh2"
      ]
     }
    ]
   },
   {
-   "h": "The race",
-   "d": "Summer 1976",
+   "h": "“It may do so”",
+   "d": "April 1976",
    "p": [
     {
-     "t": "Delhi asks for 4.3 million operations in a year. The states outbid each other. Officials get numbers and hand them down, to the teacher and the man who sells ration grain. Who does not bring two or three cases gets no salary. Without a certificate there is no job, no plot of land, no licence for a rickshaw. A camp in Karnataka does 2,050 men in one day, and the news agency calls it a national record.",
+     "t": "On 16 April 1976 Karan Singh read out a new population policy. The marriage age was to rise. The payment for an operation went up. A part of the money that Delhi gives the states would go by what they did in family planning. And seats in Parliament would stay as the census of 1971 had set them, so that no state lost by having fewer children. Of a law that forces people to be operated on he said that Delhi would make none for now. But if a state thought the time was ripe, “it may do so”.",
      "s": [
+      "k-core-mahbill",
+      "p-ls-1976-04-29f",
+      "w-karansingh2"
+     ]
+    },
+    {
+     "t": "In the Lok Sabha he was asked about it on the 29th. “Our main enemy is not people, it is poverty,” he assured the members. Ebrahim Sulaiman Sait of the Muslim League saw it differently. “While trying to fight poverty, you are actually making people your enemies.”",
+     "s": [
+      "p-ls-1976-04-29f"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One point out of five",
+   "d": "1975 and 1976",
+   "p": [
+    {
+     "t": "{sanjay-gandhi|Sanjay Gandhi}, the son of the Prime Minister, held no office. But he had {#5-sanjay-1976|five points}, and family planning was the one that was pushed. The old slogan had said two or three children are enough. Now it was “Hum do, hamare do”: we two, our two. In Parliament a communist, C. K. Chandrappan, said that the whole twenty points of his mother had shrunk to “one point programme of sterilisation”.",
+     "s": [
+      "k-whr-steril",
+      "k-scroll-belt",
+      "p-ls-1976-11-03f"
+     ]
+    },
+    {
+     "t": "Delhi went ahead of the rest. In September 1975 one hospital operated on 425 women in a fortnight. “This is a record,” wrote the office of the Lieutenant Governor. By Christmas the next camp had begun, and it did about 1,000. Who brought a woman to the camp now got ten rupees instead of two. Afterwards two women lay in one bed, sometimes three, as somebody who worked there told two reporters. In those drives more than ten of the women died. Delhi was asked for 29,000 operations in the year that followed. It reported 138,517.",
+     "s": [
+      "k-scroll-belt",
+      "k-qz-press14",
+      "p-ls-steril25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The paper that opened doors",
+   "d": "Delhi, April to August 1976",
+   "p": [
+    {
+     "t": "In the spring a small paper became the most important one in the city: the certificate that somebody had been operated on. An order of April told the day labourers of one city office to bring it within four days or lose their work. City workers with more than two children needed it for a loan or a flat. From June a patient with more than two children had to show it in the free hospitals, or pay five or ten rupees a day.",
+     "s": [
+      "k-qz-press14",
+      "k-scroll-belt"
+     ]
+    },
+    {
+     "t": "One day in August an old man with fever stood at the counter of a hospital. He was to sign for the operation before he got his medicine. He held out another paper. It was the slip of the mortuary for his wife, who had died five days earlier. A senior doctor scolded the staff and gave him his medicine. For him, the doctor said, the hospital was still free.",
+     "s": [
+      "k-scroll-belt"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The numbers go down the ladder",
+   "d": "Summer and autumn 1976",
+   "p": [
+    {
+     "t": "Delhi asked the states for 4.3 million operations in a year. The states bid higher. Uttar Pradesh had been given 400,000, and its chief minister made 1.5 million of it. “Presumably to please Sanjay,” wrote TIME. Then the numbers went down, from the state to the district and from there to the policeman, the clerk and the man who sells ration grain. Teachers had to bring two or three men each. Who brought nobody got no salary. Haryana told its officials in August that nobody would be let off because his wife used other means.",
+     "s": [
+      "p-ls-steril25",
+      "n-tm-1977-04-04-p2",
       "n-chp-1977-01-27-p17",
       "p-ls-1976-11-03f",
+      "k-ebsco-birth",
+      "k-lum-steril"
+     ]
+    },
+    {
+     "t": "In September alone 1.7 million people were operated on, as many as in an average year before. Madhya Pradesh had been asked for 267,500 and reported a million. Haryana did four times its number. A camp in Karnataka did 2,050 men in one day, and the news agency called it a national record. It was not so everywhere. Kerala stayed a little below its number, and Kashmir did only half.",
+     "s": [
+      "k-lum-steril",
+      "p-ls-steril25",
+      "n-chp-1977-01-27-p17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A radio and a tin of fat",
+   "d": "1976",
+   "p": [
+    {
+     "t": "There was something to be had as well. Men got money, in the tea gardens of Assam 150 rupees if they had only two children and less if they had more. Others got a tin of cooking fat or a small radio, which came without batteries. Who was caught on a train without a ticket could be let off the fine if he agreed. In some places there was a plot of land for it, or for bringing somebody else.",
+     "s": [
+      "k-lum-steril",
+      "k-qz-press14",
+      "k-open-scalpels25",
+      "k-qz-men18"
+     ]
+    },
+    {
+     "t": "For the better off there was a way out. A clerk who did not want to go himself hired another man for about 200 rupees. So the operation moved down to those who had nothing to pay with. In Uttar Pradesh they were often Muslims or Dalits, and everywhere they were poor. In one hospital a cleaner was told to have it done or go. He kept his job.",
+     "s": [
+      "n-tm-1977-04-04-p2",
+      "k-outlook-steril25",
+      "k-semu-shades"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five to ten minutes",
+   "d": "1976",
+   "p": [
+    {
+     "t": "The camps stood in schools, in tents and in the yards of hospitals. In {#5-muzaffarnagar-1976|Muzaffarnagar} in Uttar Pradesh they did between 1,200 and 1,800 men a day. An operation took five to ten minutes. Who fell ill afterwards often found nobody to look after him. Near the Taj Mahal the police picked up 2,000 beggars, and 1,800 of them were operated on. Boys who had never been married were taken, and men of 75.",
+     "s": [
+      "k-qz-press14",
+      "n-tm-1977-04-04-p2",
+      "n-chp-1977-01-27-p17",
+      "k-lum-steril"
+     ]
+    },
+    {
+     "t": "Doctors who objected were brushed aside, one of them said later. “We were told to do the operation on as many men as possible,” remembered a surgeon, Arvind Bhopalkar. He sent the unmarried and the childless away all the same. “Doctors have hearts too.”",
+     "s": [
+      "k-lum-steril",
+      "k-qz-men18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nights in the fields",
+   "d": "July to December 1976",
+   "p": [
+    {
+     "t": "In the north men slept in the fields and kept away from fairs and weddings. In Delhi some kept away from schools and hospitals. Here and there people fought back. Near Sultanpur a crowd gathered at the end of August, and the police fired. At least ten people died. In October they fired in Muzaffarnagar and Kairana. In {#5-uttawar-1976|Uttawar}, near Delhi, the police surrounded a whole village before dawn.",
+     "s": [
+      "n-tm-1977-04-04-p2",
+      "k-qz-men18",
+      "l-pd-nizampur20",
+      "n-chp-1977-01-27-p17",
+      "p-ls-1976-11-03f"
+     ]
+    },
+    {
+     "t": "The papers were not allowed to write about it. So rumour did their work. Even injections for children were feared. {indira-gandhi|Indira Gandhi} called such stories “nonsense” in Parliament. If anybody was harassed, she said, it could be looked into. In December she reminded her critics that people had once objected to sending girls to school as well.",
+     "s": [
+      "n-tm-1977-04-04-p2",
+      "p-ls-1976-09-01fp",
+      "k-lum-steril"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Neither a man nor a woman”",
+   "d": "Haryana, 1976",
+   "p": [
+    {
+     "t": "In Pipli in Haryana the police had seen to it that the men were operated on. “I feel neither a man nor a woman,” one of them told an American reporter afterwards. The women said to them that they were not men any more. Nobody had come to the village before to explain. Nobody had told them that the operation takes away nothing but the fathering of children. One man had no child at all. By the rules he should never have been taken, so the officials refused him the certificate.",
+     "s": [
       "n-tm-1977-04-04-p2"
      ]
     }
    ]
   },
   {
-   "h": "Beggars at the Taj Mahal",
-   "d": "Autumn 1976",
+   "h": "The law of Bombay",
+   "d": "21 July 1976",
    "p": [
     {
-     "t": "Near the Taj Mahal the police round up 2,000 beggars, and 1,800 are sterilised. Boys who have never been married are taken, and old men. In {#5-muzaffarnagar-1976|Muzaffarnagar} and Kairana people fight back, and the police shoot. In {#5-uttawar-1976|Uttawar} the police surround a whole village before dawn. The papers may not write about it.",
+     "t": "One state took the minister at his word. On 21 July the assembly of Maharashtra passed a law on the size of families. After the third child one of the parents had to be operated on, the man first. Parents with three boys or three girls were allowed a fourth. Who refused could go to prison for up to two years. No court was to hear an appeal. The bill went to Delhi for the President’s signature. It stayed there, and it never came into force.",
      "s": [
-      "n-chp-1977-01-27-p17",
-      "n-tm-1977-04-04-p2",
-      "p-ls-steril25"
+      "k-core-mahbill",
+      "k-ebsco-birth",
+      "k-whr-steril",
+      "p-ls-1976-11-03f"
      ]
     }
    ]
@@ -85,7 +249,13 @@
    "d": "3 November 1976",
    "p": [
     {
-     "t": "Most of the opposition has left Parliament. Dinen Bhattacharyya of the CPI(M) stands up and speaks of hospitals in Delhi that ask the sick for their certificate. “There is a fear psychosis in the ordinary people.” A member of the Congress answers that three children are enough for anybody.",
+     "t": "In November money for the programme was before the Lok Sabha. Most of the opposition stayed away from this session. Dinen Bhattacharyya of the CPI(M) got up and read out orders that asked for the certificate. “Every time, we were assured by the Government that there will be no forced sterilization,” he said. Members of the Congress were uneasy too. One told of old men who had been operated on in his district and then got only 20 rupees. Subhadra Joshi spoke of parents who had beaten a teacher.",
+     "s": [
+      "p-ls-1976-11-03f"
+     ]
+    },
+    {
+     "t": "Others wanted more. “The time has come, therefore, when compulsion has become necessary,” said Y. S. Mahajan from Maharashtra. P. G. Mavalankar, who belonged to no party, warned them: “Let not this programme become a matter of terror.” The deputy minister of finance answered that there must be no pressure. Only men between 25 and 50 were to be taken, and only when the youngest child was two. Reports of anything else had been sent to the states. Then the House voted the money.",
      "s": [
       "p-ls-1976-11-03f"
      ]
@@ -93,13 +263,51 @@
    ]
   },
   {
-   "h": "The count",
-   "d": "March 1977",
+   "h": "The applause from outside",
+   "d": "1976",
    "p": [
     {
-     "t": "In twelve months there have been 8.1 million operations, three times as many as the year before. The judge who looks into it later finds 1,774 deaths linked to them and 548 complaints from people who had never been married. In the villages of the north the voters have their own {#5-election-1977|answer}.",
+     "t": "Abroad there was praise. The World Bank and the United States had pressed India for years to do something about its numbers. “At long last, India is moving to effectively address its population problem,” said Robert McNamara, the president of the bank. At home the well-to-do were often for it as well. A reporter of the Washington Post found that they praised the campaign and had not met it themselves.",
      "s": [
-      "p-ls-steril25"
+      "r-org-ford24",
+      "k-qz-men18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The orders go back",
+   "d": "January to March 1977",
+   "p": [
+    {
+     "t": "In January an {#5-election-1977|election} was called, and the camps stopped almost overnight. In February, a month before the vote, Delhi took back the punishments. It was too late. Villagers had turned the Congress slogan of 1971 into a rude rhyme. In Uttar Pradesh, Haryana and Bihar, where the campaign had been hardest, the Congress did not win one seat.",
+     "s": [
+      "k-outlook-steril25",
+      "k-lum-steril",
+      "n-tm-1977-04-04-p2",
+      "w-ge1977"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count",
+   "d": "1977 and after",
+   "p": [
+    {
+     "t": "In one year 8.1 million people had been operated on, three times as many as the year before. Three of every four were men. The retired judge J. C. Shah, who was asked to look into the Emergency, counted 1,774 deaths linked to it, and 548 complaints that somebody unmarried had been taken. His report was laid before Parliament in August 1978.",
+     "s": [
+      "p-ls-steril25",
+      "k-lum-steril"
+     ]
+    },
+    {
+     "t": "The next year only about 500,000 came. For years no party wished to touch the subject, and the burden passed to the women. They had been a quarter in the year of the camps. A year later they were four out of five. In 2014 more than ten women died after a camp in Chhattisgarh. The seats in Parliament, frozen so that no state would lose by having fewer children, {#13-delimitation-2026|are still argued over today}.",
+     "s": [
+      "k-lhi-steril22",
+      "k-qz-men18",
+      "k-qz-press14",
+      "w-bilaspur14"
      ]
     }
    ]
@@ -107,7 +315,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-chp-1977-01-27-p17"
    ],
@@ -120,7 +328,7 @@
    "front": 2
   },
   {
-   "at": 5,
+   "at": 7,
    "s": [
     "n-tm-1977-04-04-p2"
    ],
