@@ -4,6 +4,8 @@
 
 - **[A cabinet of rivals, a city of refugees](https://shyamun.github.io/Bharatha_Darshana/#2-cabinet-of-rivals)**: 1,307 words in eight parts, before that about 420. New are how the list of ministers was made, the empty envelope of the first night, Ambedkar’s surprise, the secret committee that governed Delhi in September 1947, Nehru among the looters, the guns and the rumours about guns, the camps of the Muslims and those of the Hindus and Sikhs, and the flight over the roads of Punjab. The main sources are volume 12 of *The Transfer of Power*, the diary of Mountbatten’s press man, Pyarelal, studies of Gyanendra Pandey and Pippa Virdee, and *The Bombay Chronicle*. Two more of its reports stand in the story.
 - Corrected there: on the first day the cabinet had thirteen ministers beside Nehru (the page said fifteen). New under “What is disputed”: did Nehru leave Patel out of his first list?
+- **[Five hundred kings and one country](https://shyamun.github.io/Bharatha_Darshana/#2-joining-the-princes)**: 1,316 words in eight parts, before that about 400. New are Mountbatten and his “crystal”, what Patel promised Jodhpur and the maharaja’s revolver, the flight of the nawab of Junagadh, the long night of Cuttack, and what the kings kept. Read anew were V. P. Menon’s book, volume 12 of *The Transfer of Power* and the diary of Mountbatten’s press man.
+- Corrected there: the page said that with the opening of Rajasthan in March 1949 no kingdom was left. Some were still there. Now it names January 1950, when the constitution began. New under “What is disputed”: did Jinnah really hand over a blank sheet?
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
