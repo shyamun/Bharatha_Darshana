@@ -1,5 +1,6 @@
 {
  "id": "emergency-1975",
+ "full": "2027-01-01",
  "chapter": 5,
  "n": 1,
  "when": "12 to 26 June 1975",
@@ -33,67 +34,291 @@
  "oneLine": "A judge takes her seat away. Thirteen days later the Prime Minister wakes a country without rights. Was India in danger, or only she?",
  "story": [
   {
-   "h": "The judge and the stay",
+   "h": "A chair for a witness",
+   "d": "March 1975",
+   "p": [
+    {
+     "t": "In March 1975 a Prime Minister of India sat in a court and answered questions, for the first time ever. {raj-narain|Raj Narain}, a socialist, had lost to {indira-gandhi|Indira Gandhi} in Rae Bareli in 1971 by more than 1,10,000 votes. She had won unfairly, he said, and he went to the High Court in Allahabad. Her lawyers wanted her to be heard somewhere else. Judge Jagmohanlal Sinha refused. But he had a chair put on a raised platform for her, so that she sat as high as he did.",
+     "s": [
+      "k-out-room24",
+      "k-ll-shook",
+      "k-leaflet-judge20",
+      "k-bb-allahabad21"
+     ]
+    },
+    {
+     "t": "What mattered were small things. Since when had she been a candidate? And when exactly had her helper Yashpal Kapoor left his post with the government? On the first day she was calm and sure. “Tomorrow she will walk into the trap”, said {shanti-bhushan|Shanti Bhushan}, Raj Narain’s lawyer, that evening. The next day he held one of her own written statements in front of her. It did not fit what she had said. It was in the language of lawyers, she answered, and that was hard for her to understand.",
+     "s": [
+      "k-ll-shook",
+      "k-lhi-unseating"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judge disappears",
+   "d": "23 May to 11 June 1975",
+   "p": [
+    {
+     "t": "From 23 May the judge wrote. A Congress member of Parliament came to his house day after day. So Sinha shut himself in and let people be told that he was in Indore. He warned his secretary Manna Lal to tell nobody, “not even to your wife”. Detectives of the police asked Manna Lal all the same. The chief justice in Allahabad hinted that Sinha might one day sit in the Supreme Court. On 7 June he passed on a wish from Delhi, to leave the verdict until July. Sinha was angry. He let everybody know that it was ready.",
+     "s": [
+      "k-leaflet-judge20",
+      "k-out-room24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three blows in one day",
+   "d": "12 June 1975",
+   "p": [
+    {
+     "t": "12 June began badly for Indira Gandhi. Before sunrise she was told that D. P. Dhar was dead, one of the men whose advice she trusted most. At ten o’clock Courtroom 24 in Allahabad was full and silent. Sinha read out that her election was void, and the room broke into noise. Officers of the state of Uttar Pradesh had put up the platforms for her speeches. Kapoor had worked for her while he was still paid by the government. For six years she might hold no elected office. Her lawyers asked for time, and the judge gave them twenty days.",
+     "s": [
+      "k-open-12june",
+      "k-quint-katju20",
+      "k-lhi-unseating"
+     ]
+    },
+    {
+     "t": "{#4-gujarat-1974|In Gujarat students had brought down a Congress government the year before}. Now the votes there were counted. Her party won only 75 of 182 seats. In Delhi she heard the news from Allahabad quite calmly. She turned to {siddhartha-shankar-ray|Siddhartha Shankar Ray}, chief minister of West Bengal and a lawyer, whom she had called from Calcutta. “You probably knew this, didn’t you?” Many found the reasons for the verdict rather small. The Times in London compared it with “firing the Prime Minister for a traffic ticket”.",
+     "s": [
+      "k-open-12june",
+      "k-leaflet-judge20",
+      "k-open-14days"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine hundred and eighty-three buses",
    "d": "12 to 24 June 1975",
    "p": [
     {
-     "t": "In Allahabad Judge Jagmohanlal Sinha declares the election of {indira-gandhi|Indira Gandhi} in Rae Bareli void. Officers of the state have helped her in the campaign of 1971. For six years she may hold no elected office. {#4-total-revolution-1974|On the same day} her party loses Gujarat. She goes to the Supreme Court. On 24 June it lets her stay Prime Minister until it has decided, but without a vote in Parliament.",
+     "t": "Would she go? That day she dictated a letter of resignation. Her son {sanjay-gandhi|Sanjay} came from the car factory that he was building and tore the draft up, one historian writes. By half past ten the chief minister of Haryana, {bansi-lal|Bansi Lal}, was already on the telephone. He wanted lorries full of people in front of her house by the afternoon. They were to shout that she must stay. The next day all 983 city buses of Delhi left their routes and drove there. “India is Indira and Indira is India”, said the president of her party.",
      "s": [
-      "w-rajnarain",
-      "w-navnirman"
+      "k-open-12june",
+      "k-lhi-unseating",
+      "p-shah1",
+      "n-tm-1975-07-07"
+     ]
+    },
+    {
+     "t": "She went to the Supreme Court. It was on holiday, and only one judge was on duty, {v-r-krishna-iyer|V. R. Krishna Iyer}. On 24 June he gave her half of what she wanted. She might stay Prime Minister and sit in Parliament until the court had decided. But she might not vote there or draw her pay as a member. For a minister, he wrote himself, there was “practically little difference”. Her opponents saw it differently. She had not been given her full right back, they said, and so she could not remain Prime Minister.",
+     "s": [
+      "k-dailyo-iyer17",
+      "k-lhi-unseating",
+      "k-scroll-goyal19"
      ]
     }
    ]
   },
   {
-   "h": "A shock treatment",
-   "d": "25 June 1975",
+   "h": "Whom could she trust?",
+   "d": "June 1975",
    "p": [
     {
-     "t": "In the morning she calls {siddhartha-shankar-ray|Siddhartha Shankar Ray}, chief minister of West Bengal and a lawyer. India needs a “shock treatment”, she has told him. In the afternoon he comes back with Article 352 of the Constitution. They drive to the President. In the evening {jayaprakash-narayan|Jayaprakash Narayan} speaks to a huge crowd on the Ramlila ground. She must go, he says. Soldiers and policemen should not obey orders that are against the law.",
+     "t": "Behind her lay a hard year. {#4-railway-strike-1974|The railwaymen had gone on strike in May 1974}, and thousands of them had been arrested. In Bihar {jayaprakash-narayan|Jayaprakash Narayan}, whom all called JP, led {#4-total-revolution-1974|a great movement against corruption}. P. N. Dhar worked beside her in those days. Later he wrote that her head was “a jumble of all these personal and public concerns”. She distrusted everybody except Sanjay. But he did not spare her opponents. JP, he wrote, saw it all like an old play about good and evil “in which all the angels were on his side”.",
+     "s": [
+      "w-emergency",
+      "k-out-pndhar02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An article of the law",
+   "d": "25 June 1975, by day",
+   "p": [
+    {
+     "t": "On the morning of 25 June she sent for Ray once more. India needed a “shock treatment”, she had told him earlier. Already in January he had written to her about an emergency inside the country. One emergency was in force already, against danger from outside, since the war of 1971. In the afternoon he came back with Article 352 of the Constitution. If trouble inside the country threatened India’s safety, the President could declare a second one. They drove to the President, Fakhruddin Ali Ahmed, and told him what she had in mind.",
      "s": [
       "p-shah1",
-      "k-quint-ramlila17"
+      "k-open-14days"
      ]
-    }
-   ]
-  },
-  {
-   "h": "Not possible tonight",
-   "d": "25 June, before midnight",
-   "p": [
+    },
     {
-     "t": "Her ministers know nothing. Only the home minister is called, at half past ten. There is an emergency already, he says, since the war of 1971. He signs all the same. “I would have liked to have taken this to Cabinet”, she writes to the President, “but unfortunately this is not possible tonight.” Fakhruddin Ali Ahmed signs a few minutes before midnight.",
+     "t": "The decision was hers, Ray said in an interview in 2009: “it was for her to decide”. Others were told much earlier than her own ministers. In several states the lists of names were ready by noon. In Haryana two huts had been kept free since midday for two “VIPs”. The jail of Delhi was told to expect two hundred “Naga political prisoners”. Her cabinet knew nothing of all this.",
      "s": [
+      "k-out-ssray09",
       "p-shah1"
      ]
     }
    ]
   },
   {
-   "h": "The knock",
-   "d": "26 June 1975",
+   "h": "The ground at Ramlila",
+   "d": "25 June 1975, evening",
    "p": [
     {
-     "t": "The jail in Delhi has been told to expect two hundred “Naga political prisoners”. In Haryana two huts have been reserved since noon for two “VIPs”. Jayaprakash Narayan and {morarji-desai|Morarji Desai} are woken and taken away. In Bangalore the police fetch {atal-bihari-vajpayee|Atal Bihari Vajpayee} and {l-k-advani|L. K. Advani} from breakfast. From two in the morning the printing houses of Delhi have no electricity. At six the cabinet meets and agrees. Then she speaks on the radio.",
+     "t": "That day lakhs of people sat on the Ramlila ground in Delhi, in great heat. JP was 72 years old. He recited the line of a poet: empty the throne, for the people are coming. She must resign, he said, and he called for a week of protest. And then he said the sentence over which India still quarrels. Soldiers and policemen should not obey orders that were against the law and against their conscience. An officer of the city who had to be there heard nothing unusual in the speeches. But he was told to keep his car and his radio ready at home.",
      "s": [
-      "p-shah1",
-      "r-advani-diary",
-      "w-emergency"
+      "k-quint-ramlila17",
+      "n-tm-1975-07-07",
+      "k-print-ghosh25"
      ]
     }
    ]
   },
   {
-   "h": "And then",
-   "d": "Afterwards",
+   "h": "Not possible tonight",
+   "d": "25 June 1975, before midnight",
    "p": [
     {
-     "t": "It lasts 21 months. More than one lakh people are arrested under two special laws, 34,988 of them without any trial. In 1978 a commission under J. C. Shah, once Chief Justice of India, finds that no office had reported a danger. The decision was “exclusively” hers. In the same year Parliament changes the Constitution. Since then only war, attack or armed rebellion can bring an emergency, and the cabinet must ask for it in writing.",
+     "t": "Of her ministers only one was called that evening, the home minister, at half past ten. There was an emergency already, he said. He signed all the same. “I would have liked to have taken this to Cabinet”, she wrote to the President, “but unfortunately this is not possible tonight.” The letter was marked Top Secret. At a quarter past eleven the President called his secretary K. Balachandran and showed it to him. The paper that he was to sign was not even with it.",
      "s": [
       "p-shah1",
+      "k-print-prez19"
+     ]
+    },
+    {
+     "t": "Balachandran told him that this could not be done. What the President himself believed did not count. “What the Constitution required was the advice of the Council of Ministers.” Ahmed wanted to look into the Constitution, and then he wanted to speak to her. A little later he called Balachandran again. Her secretary R. K. Dhawan had come with the missing paper, and he had signed it. It was a few minutes before midnight. The President swallowed a pill to calm himself and went to bed.",
+     "s": [
+      "k-print-prez19",
+      "p-shah1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two hundred names",
+   "d": "The same night, in the offices",
+   "p": [
+    {
+     "t": "At ten o’clock Prodipto Ghosh, a young officer in Delhi, was called to the house of his chief near Tis Hazari. Four others were there already. The chief himself had been sent for by the Prime Minister’s house. After an hour he came back, “shaking like a leaf”. More than 200 people had to be arrested, under a law that allowed jail without a trial. What had they done? Nobody had told him. “If this goes to court tomorrow”, he said, “I’ll have nothing to justify these detentions.”",
+     "s": [
+      "k-print-ghosh25"
+     ]
+    },
+    {
+     "t": "Every order was needed in five copies. There were three machines to print them. The first was broken, the second jammed, and the third had to be turned by hand. By morning fewer than half the orders had been carried out. Elsewhere the work went faster. From two o’clock the printing houses of Delhi had no electricity. The highest official of the home ministry, whose task it was to know of any danger, heard of the Emergency only on 26 June.",
+     "s": [
+      "k-print-ghosh25",
+      "p-shah1",
+      "k-print-goyal25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The knock",
+   "d": "26 June 1975, before dawn",
+   "p": [
+    {
+     "t": "JP was woken in the Gandhi Peace Foundation and taken to a police station. “Vinashakale vipareetha buddhi”, he said there, an old saying in Sanskrit. When the end is near, the mind goes wrong. {morarji-desai|Morarji Desai} let the police wait for an hour and a half while he bathed and dressed. Raj Narain too took a bath and packed some books. {piloo-mody|Piloo Mody} made four policemen wait while he wrote a protest against the “inevitable knock on the door”. {chandra-shekhar|Chandra Shekhar} was arrested as well, and he belonged to her own party.",
+     "s": [
+      "k-scroll-goyal19",
+      "k-iotp-emerg",
+      "k-bs-louis15",
+      "n-tm-1975-07-07"
+     ]
+    },
+    {
+     "t": "Some got away. {nanaji-deshmukh|Nanaji Deshmukh} escaped. {george-fernandes|George Fernandes} was at the sea in Orissa. The telephone exchange warned him, and he went into hiding. In Bangalore {atal-bihari-vajpayee|Atal Bihari Vajpayee} and {l-k-advani|L. K. Advani} heard of the arrests in Delhi early in the morning. They sat at breakfast when the police came for them. In the same city two young socialists fled across the roofs. At a tea shop near the bus station they read in a newspaper who was in jail.",
+     "s": [
+      "k-open-14days",
+      "r-advani-diary",
+      "k-leaflet-nair22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Six in the morning",
+   "d": "26 June 1975",
+   "p": [
+    {
+     "t": "At six the cabinet met and was told what had been done in the night. Only {swaran-singh|Swaran Singh} put a question. Then all agreed. At eight she spoke on the radio. “The President has proclaimed a state of emergency”, she said. “This is nothing to panic about.” It was “not a personal matter”. Later she spoke of a “deep-rooted conspiracy” against India. She showed no proof, and foreign diplomats doubted that there was one. A lawyer of Raj Narain told a newspaper by telephone that this was Mrs Gandhi’s “own personal emergency”.",
+     "s": [
+      "p-shah1",
+      "k-open-14days",
+      "n-tm-1975-07-07",
+      "n-tm-1975-07-14-p2",
+      "k-scroll-goyal19"
+     ]
+    },
+    {
+     "t": "In Ludhiana a student looked for the man who sold the newspapers, and he was not there. Only in the evening did the student learn from the BBC in London who had been arrested. In Delhi the British reporter Jonathan Dimbleby walked through a city that looked strangely normal. People cycled to work, shops were open, and racehorses were taken out for their morning run. But writers and other learned people were shaken. “I never realised what freedom meant until today when I lost it”, one of them said.",
+     "s": [
+      "k-tri-vats25",
+      "k-ms-dimbleby17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The quiet",
+   "d": "27 June to July 1975",
+   "p": [
+    {
+     "t": "It stayed quiet. “There was no mass upsurge”, P. N. Dhar wrote. Shops and schools were open, people stood in orderly lines for the bus, and many in the cities even liked the calm at first. But policemen stood at the crossings, and friends began to avoid each other, for anybody might be an informer. And whoever had been arrested could no longer ask a judge why. On 27 June the President stopped the right to go to court for three basic rights: equality, life and freedom, and protection against arrest. And {#5-press-1975|a censor now read every newspaper before its readers did}.",
+     "s": [
+      "n-tm-1975-07-14-p2",
+      "k-out-pndhar02",
+      "k-ms-dimbleby17",
+      "p-shah1",
+      "k-print-goyal25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "336 to 59",
+   "d": "21 to 23 July 1975",
+   "p": [
+    {
+     "t": "In July Parliament had to say yes or no. Some members were missing, for they sat in jail. It had been done “not to destroy the Constitution but to preserve the Constitution”, said Indira Gandhi. {h-m-patel|H. M. Patel} asked where the danger had been. “Nowhere was there any violence”, he said. {frank-anthony|Frank Anthony} called jail without trial “the gravest of invasions of personal liberty”. {a-k-gopalan|A. K. Gopalan} of the CPI(M) spoke against her, {indrajit-gupta|Indrajit Gupta} of the CPI for her. What her opponents said was not in the papers. The Lok Sabha voted for the Emergency by 336 to 59.",
+     "s": [
+      "p-ls-1975-07-22b",
+      "p-ls-1975-07-22",
+      "p-ls-1975-07-23v"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty-one months",
+   "d": "July 1975 to March 1977",
+   "p": [
+    {
+     "t": "What had begun in one night went on for 21 months. On 1 July Indira Gandhi announced {#5-twenty-points-1975|a programme of twenty points for the poor}. Three days later {#5-rss-ban-1975|the RSS and 25 other groups were banned}. In August {#5-one-seat-1975|Parliament changed the Constitution so that no court could touch her seat}. In 1976 the Supreme Court said that {#5-habeas-corpus-1976|a prisoner could not even ask why he was in jail}. Sanjay, who held no office, {#5-sanjay-1976|gave orders to ministers}. In his name {#5-sterilisation-1976|men were pressed into operations so that they could have no more children}.",
+     "s": [
+      "p-ls-1975-07-21",
+      "n-tm-1975-07-14-p2",
+      "p-ls-1975-08-07",
+      "w-emergency",
+      "p-shah1",
+      "w-shahcomm"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What a commission found",
+   "d": "1977 and 1978",
+   "p": [
+    {
+     "t": "It ended on 21 March 1977. By then {#5-election-1977|she had called an election and lost it}. A commission under J. C. Shah, once Chief Justice of India, looked into the files. Under two laws 1,10,806 people had been arrested, and some of them were ordinary criminals. 34,988 had been held without any trial. Before 25 June no office had reported a danger. The intelligence bureau had sent its reasons only on 11 July, more than two weeks afterwards. Prices had already been falling. The decision, Shah wrote, was “exclusively” hers.",
+     "s": [
+      "w-emergency",
+      "p-shah1",
+      "k-print-goyal25"
+     ]
+    },
+    {
+     "t": "She refused to testify before him under oath and called his report untrue. Only a few low officials were ever punished. But {#6-forty-fourth-1978|in 1978 Parliament changed the Constitution}. Trouble inside the country is no longer enough. Only war, an attack from outside or an armed rebellion can bring an emergency now, and the whole cabinet must ask for it in writing.",
+     "s": [
+      "w-shahcomm",
       "w-emergency",
       "w-emerg-india"
+     ]
+    },
+    {
+     "t": "Since 2024 the government remembers 25 June each year as the day on which the Constitution was murdered. JP had kept a diary in those first weeks, as a prisoner in a hospital in Chandigarh. “My world lies in a shambles all around me”, he wrote on 21 July 1975. “I am afraid I shall not see it put together in my lifetime.” Not two years later the men who had been arrested that night {#6-janata-1977|were the government of India}.",
+     "s": [
+      "k-samvidhan24",
+      "k-jpdiary-dh",
+      "w-emergency"
      ]
     }
    ]
@@ -101,7 +326,7 @@
  ],
  "news": [
   {
-   "at": 4,
+   "at": 11,
    "s": [
     "n-dawn-1975-06-27"
    ],
@@ -119,7 +344,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 11,
    "s": [
     "n-tm-1975-07-07"
    ],
@@ -559,6 +784,16 @@
   "atal-bihari-vajpayee",
   "l-k-advani",
   "sanjay-gandhi",
-  "narendra-modi"
+  "narendra-modi",
+  "raj-narain",
+  "shanti-bhushan",
+  "piloo-mody",
+  "chandra-shekhar",
+  "nanaji-deshmukh",
+  "george-fernandes",
+  "swaran-singh",
+  "frank-anthony",
+  "bansi-lal",
+  "v-r-krishna-iyer"
  ]
 }
