@@ -1,5 +1,6 @@
 {
  "id": "sanjay-1976",
+ "full": "2027-01-01",
  "chapter": 5,
  "n": 6,
  "when": "December 1975 to February 1977",
@@ -32,54 +33,229 @@
  "oneLine": "He is 29 and holds no office. Ministers wait for his calls, and a young party member who wants to rise must bring two men to the surgeon.",
  "story": [
   {
-   "h": "The car that never came",
-   "d": "1970 to 1975",
+   "h": "A workshop in Gulabi Bagh",
+   "d": "1966 to 1970",
    "p": [
     {
-     "t": "{sanjay-gandhi|Sanjay Gandhi} has no degree, but he has learned about engines at Rolls-Royce in England. In 1970 his mother’s government lets him plan a small Indian car, up to 50,000 a year. {bansi-lal|Bansi Lal}, chief minister of Haryana, finds him 297 acres near Gurgaon. Dealers pay in advance. Five years later nobody drives a Maruti. A dealer who wants his money back sits in jail for two months.",
+     "t": "{sanjay-gandhi|Sanjay Gandhi}, born in 1946, loved engines. The younger son of {indira-gandhi|Indira Gandhi} never went to a university. He learned about cars at Rolls-Royce in England instead, for three years, and came home before he had finished. Then he wanted to build one himself. In Gulabi Bagh in Delhi, in a cramped old workshop for lorries, he put the frame together with his own hands. The first engine came from a motorcycle. Other parts came from the traders around the great mosque.",
      "s": [
       "w-sanjay",
+      "k-autocar-sanjay07",
+      "k-lhi-sanjay"
+     ]
+    },
+    {
+     "t": "The welder N. D. Joshi worked beside him. Once petrol leaked on Sanjay’s shirt and it caught fire, he remembers, and they put it out. Every part was to be Indian. By then there was a good reason to hurry. The government wanted a small, cheap car made by a private firm. In September 1970 it allowed Sanjay to plan for up to 50,000 cars a year. His mother was the Prime Minister. He was 23 and had never run a factory.",
+     "s": [
+      "k-autocar-sanjay07",
       "k-bs-maruti15",
-      "w-bansilal"
+      "k-fpj-maruti",
+      "w-sanjay"
      ]
     }
    ]
   },
   {
-   "h": "At the elbow",
-   "d": "25 June to August 1975",
+   "h": "Land next to the ammunition",
+   "d": "1971 to 1974",
    "p": [
     {
-     "t": "On the night of the arrests he walks in and out while {indira-gandhi|Indira Gandhi} dictates her speech. In August he gives an interview. Free business is “the quickest way to grow”, he says, and of the leaders of the CPI, his mother’s ally in Parliament, “I don’t think you will find a richer or more corrupt people anywhere.” She calls this “exceedingly stupid”. The police buy up the evening papers.",
+     "t": "The car was called Maruti, after the son of the wind god. {bansi-lal|Bansi Lal}, chief minister of Haryana, found the place for it, 297 acres near Gurgaon, close to Delhi. About half of it belonged to the ministry of defence, the other half was good farmland. The families there got a little over 11,000 rupees an acre. {jyotirmoy-bosu|Jyotirmoy Bosu} of the CPI(M) asked in Parliament why. Somebody had put its worth at 75,000 or more. A depot for ammunition stood next to the land, and the chief of the air force had objected, said Bosu. Officials would not show him the papers.",
      "s": [
+      "w-bansilal",
+      "k-time-crown76",
+      "p-ls-1973-08-22m"
+     ]
+    },
+    {
+     "t": "Army engineers tried out the car at Ahmednagar and found it unfit for the road. The brakes and the steering gave trouble. The minister, T. A. Pai, told the Lok Sabha that it “has stood the test very well”. In July 1974 the firm received its full licence. Banks that belonged to the state lent it money on easy terms, and dealers were already paying large sums in advance for cars that nobody had seen.",
+     "s": [
+      "k-bs-maruti15",
+      "k-fpj-maruti",
+      "p-ls-1974-04-17m"
+     ]
+    },
+    {
+     "t": "There were warnings from people close to her. P. N. Haksar, who ran her office, advised Indira Gandhi to keep away from her son’s business, and so did the minister {mohan-kumaramangalam|Mohan Kumaramangalam}. Haksar lost his influence. When the finance minister, {c-subramaniam|C. Subramaniam}, told the banks to stop lending, she had tears in her eyes, he recalled. Sanjay married in those years. His wife Maneka was ten years younger.",
+     "s": [
+      "k-fpj-maruti",
+      "k-sg-inquisition",
+      "w-sanjay"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In and out of the room",
+   "d": "25 June to July 1975",
+   "p": [
+    {
+     "t": "On the night of the arrests {#5-emergency-1975|Indira Gandhi was dictating her speech to the nation}. Sanjay walked in and out. He was 28 and held no office at all. In the next days he told the information minister, {i-k-gujral|I. K. Gujral}, that he wished to see the news of the radio before it went on air. Gujral refused. Later Sanjay complained again. “Look, this can’t go on,” he said in Hindi. Gujral told him to be polite to older people. The next morning Gujral was out of his post.",
+     "s": [
+      "k-open-election22",
       "p-shah1",
+      "k-scroll-sanghvi15",
+      "w-sanjay"
+     ]
+    },
+    {
+     "t": "A small circle gathered around him: Bansi Lal, {vidya-charan-shukla|Vidya Charan Shukla}, who now had Gujral’s post, and Om Mehta of the home ministry. People called them the caucus. Officials learned to take a wish of his for an order. Vice President B. D. Jatti is said to have warned Indira Gandhi about her son. After that Sanjay wanted to be rid of the Vice President too.",
+     "s": [
+      "w-bansilal",
+      "k-open-election22",
+      "k-sentinel-shah26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The quickest way to grow",
+   "d": "August 1975",
+   "p": [
+    {
+     "t": "Six weeks into the Emergency he gave a long interview to a Delhi magazine, Surge. He did not drink or smoke, he said, and worked twelve to fourteen hours a day for Maruti. Free business was “the quickest way to grow”. And the leaders of the CPI? “I don’t think you will find a richer or more corrupt people anywhere.” That party was his mother’s ally, and its friends sat in Moscow.",
+     "s": [
       "k-guha-sanjay07",
       "k-open-election22"
      ]
-    }
-   ]
-  },
-  {
-   "h": "Five points",
-   "d": "December 1975 to June 1976",
-   "p": [
+    },
     {
-     "t": "Bansi Lal becomes minister of defence. The Youth Congress now has a programme of its own: teach people to read, plant trees, take no dowry, forget caste, have fewer children. It sounds good. Then it gets numbers. Whoever wants to rise in the Youth Congress must bring two men to be sterilised, plant one tree and teach one adult to read. A well-known weekly makes Sanjay its “Indian of the Year”.",
+     "t": "She called the interview “exceedingly stupid”, but only among her own people. Agencies had already sent it out. Her secretary P. N. Dhar ran to limit the damage. The magazine could not print the piece, and Sanjay signed a few kind words about the CPI.",
      "s": [
-      "w-bansilal",
-      "w-sanjay",
-      "n-chp-1976-03-31-p17",
       "k-guha-sanjay07"
      ]
     }
    ]
   },
   {
-   "h": "Who is not for him",
-   "d": "December 1976",
+   "h": "The youth takes him in",
+   "d": "September to December 1975",
    "p": [
     {
-     "t": "Now even chief ministers can fall. {nandini-satpathy|Nandini Satpathy} of Odisha is a loyal follower of his mother. She quarrels with him over the Youth Congress in her state. Her ministers leave her one after the other, and on 16 December she is out.",
+     "t": "The Congress had a wing for young people, the Youth Congress. Its president was Priya Ranjan Dasmunsi of Bengal. Indira Gandhi asked him to take Sanjay into the national council. He may join like everyone else, said Dasmunsi, but for the council he had too little experience. She kept quiet. Within weeks Dasmunsi was no longer president. Ambika Soni took his place, and in December the council invited Sanjay.",
+     "s": [
+      "k-sg-dasmunsi17",
+      "k-tp-yc26"
+     ]
+    },
+    {
+     "t": "That same month Bansi Lal became minister of defence. When the Congress met at Chandigarh at the turn of the year, Sanjay came into the dining hall for lunch without a word of warning. “Long live Sanjay Gandhi!” shouted the delegates. “He is as courageous as his mother,” said {devaraj-urs|Devaraj Urs}, the chief minister of Karnataka. His rivals, and some friends too, spoke of the “crown prince”.",
+     "s": [
+      "w-bansilal",
+      "k-time-crown76",
+      "k-sg-inquisition"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two men, one tree, one reader",
+   "d": "1976",
+   "p": [
+    {
+     "t": "He now had a programme. {#5-twenty-points-1975|His mother had twenty points}, he had five. Teach somebody to read. Plant trees. Take no dowry. Forget caste. Have few children. It was hard to be against any of them. Then the points became numbers. Whoever wanted to rise in the Youth Congress had to bring two men to the surgeon for sterilisation, plant one tree and teach one grown-up to read. Under his hand the organisation grew from 700,000 to six million members in less than two years.",
+     "s": [
+      "w-sanjay",
+      "n-chp-1976-03-31-p17",
+      "k-tp-yc26"
+     ]
+    },
+    {
+     "t": "Who were they all? Ambika Soni herself is said to have admitted that “hoodlums and gangsters” had come in. Shopkeepers complained that they were pressed to give. Others found in him what they missed in the old leaders, somebody who wanted things done today. Many of the young people he brought in would lead the Congress for decades.",
+     "s": [
+      "k-tp-yc26",
+      "k-spec-hatao77",
+      "k-lhi-sanjay"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "265 times on television",
+   "d": "1976",
+   "p": [
+    {
+     "t": "In one year the radio in Delhi had 192 news items about him, and television 265. Camera teams were sent wherever he went, and the state paid for them. A whole film was made about one trip to Andhra Pradesh. The editor {khushwant-singh|Khushwant Singh} put him into the Illustrated Weekly as “The Man Who Gets Things Done” and named him Indian of the Year.",
+     "s": [
+      "k-guha-sanjay07",
+      "p-ls-1977-07-13tv"
+     ]
+    },
+    {
+     "t": "Who did not join in could disappear from the air. The singer Kishore Kumar would not sing for a rally of the Youth Congress in Bombay. In May 1976 his songs vanished from the radio and from television, and they stayed away until autumn. {#5-press-1975|A film that made fun of power} was taken away with all its copies and burned at the Maruti factory.",
+     "s": [
+      "r-swarajya-kishore",
+      "w-kissa",
+      "w-sanjay"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Your laws don’t apply to me”",
+   "d": "1975 and 1976",
+   "p": [
+    {
+     "t": "And the car? Early in 1976 an American magazine heard that a few were being made at last, for 2,800 dollars each. Later accounts say that not a single one was ever sold. Money came in all the same. Traders in the heart of Delhi were told to buy shares, or their shops would go. This is how the journalist Coomi Kapoor describes it in her book. A sister firm took worn-out road rollers, repaired them and sold them as new to states ruled by the Congress. A dealer who wanted his advance back sat in jail for two months, without trial. When the law minister, H. R. Gokhale, tried to give advice, he is said to have heard: “Mr Gokhale, your laws don’t apply to me.”",
+     "s": [
+      "k-bs-maruti15",
+      "k-fpj-maruti",
+      "w-sanjay",
+      "k-time-crown76"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Houses and surgeons",
+   "d": "1976",
+   "p": [
+    {
+     "t": "In Delhi he wanted order and clean streets, and the officials of the city came to him. Bulldozers pulled down poor quarters, {#5-turkman-gate-1976|also at Turkman Gate}. Tens of thousands lost their homes. From spring on the whole north went after his fifth point. {#5-sterilisation-1976|Teachers, policemen and village clerks got numbers to fill}. His mother later called that campaign “a bit too drastic”. Did he order all this, or did others outdo each other to please him? People still argue about it. He had no office, so there was nothing that he had to sign.",
+     "s": [
+      "w-sanjay",
+      "k-sentinel-shah26",
+      "k-tp-yc26",
+      "k-open-election22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine hours in the Pink City",
+   "d": "1976",
+   "p": [
+    {
+     "t": "When he travelled, the party made a feast of it. In Jaipur the Youth Congress got ready a welcome which “has not been given to any VIP in the 250-year history of the Pink City”, as its leader there promised. Half a million people were on the streets for a visit of nine hours. In Odisha a grand reception is said to have cost 600,000 rupees, in a year of drought.",
+     "s": [
+      "k-spec-hatao77",
+      "k-inkl77"
+     ]
+    },
+    {
+     "t": "Some businessmen saw in him a strong man who could do for India what Lee Kuan Yew had done for Singapore. And elections? He told the journalist Kuldip Nayar after the Emergency that he had not meant to hold any for thirty years or more.",
+     "s": [
+      "k-spec-hatao77",
+      "k-inkl77",
+      "k-open-election22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The tail wags",
+   "d": "November and December 1976",
+   "p": [
+    {
+     "t": "In November the Congress met at Gauhati in Assam. The meeting of the young drew more eyes than that of their elders. “You have stolen our thunder,” said Indira Gandhi to them, half proud. “Youth Congress is no longer the tail; it will set the pace for the parent party,” said her son. In small circles he spoke of “decrepit old people”. He still wanted less planning and fewer permits for business.",
+     "s": [
+      "k-sg-inquisition",
+      "k-tp-yc26",
+      "k-open-election22"
+     ]
+    },
+    {
+     "t": "She warned the chief ministers that some of them were “trying to build their own empires”. Soon everybody knew who was meant. {nandini-satpathy|Nandini Satpathy} of Odisha had risen through Indira Gandhi’s favour, but she had quarrelled with Sanjay over the Youth Congress in her state. One after the other her ministers left her. On 16 December she resigned.",
      "s": [
       "n-chp-1976-12-18-p8",
       "w-satpathy"
@@ -88,15 +264,45 @@
    ]
   },
   {
-   "h": "A mother defends her son",
-   "d": "February 1977",
+   "h": "Two hundred seats",
+   "d": "January and February 1977",
    "p": [
     {
-     "t": "Elections are coming, and {jagjivan-ram|Jagjivan Ram} has left the government in protest. Hundreds of workers come to the Prime Minister’s house. Sanjay stands beside her. The papers, she says, have “spun a long tale” that he will be Prime Minister some day. A week later the Congress gives him a seat next to her own, in Amethi. In March the voters there {#5-election-1977|send him home}.",
+     "t": "Then his mother, to the surprise of nearly everyone, {#5-election-1977|called elections}. Sanjay told his people to draw up a list of 200 candidates of their own. Older leaders heard of it. On 2 February {jagjivan-ram|Jagjivan Ram}, the senior minister in the cabinet, left the government and the party. In the end the young got fewer than ten seats.",
+     "s": [
+      "k-sg-inquisition",
+      "k-tp-yc26"
+     ]
+    },
+    {
+     "t": "Hundreds of labourers came to the Prime Minister’s house to promise their loyalty. Sanjay stood beside her. Papers at home and abroad had “spun a long tale”, she told them, that he would become Prime Minister some day. A few days later the Congress gave him Amethi in Uttar Pradesh, next to her own constituency. He went there to hand in his papers. “Go home, Sanjay,” shouted people in the crowd.",
      "s": [
       "n-chp-1977-02-11-p6",
       "n-chp-1977-02-17-p5",
+      "k-spec-hatao77"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The voters answer",
+   "d": "March 1977",
+   "p": [
+    {
+     "t": "Around Amethi villagers told an American reporter that they slept in the fields, so that no team could fetch them for the operation. The market town of Gauriganj had shut its doors for a time out of the same fear. Students from medical and engineering colleges came to campaign against him. Shortly before the vote somebody shot at his car. He was not hurt.",
+     "s": [
+      "k-time-illwinds77",
+      "k-inkl77",
       "w-sanjay"
+     ]
+    },
+    {
+     "t": "Ravindra Pratap Singh of the Janata Party took the seat. Sanjay said that he might have harmed his mother. He would leave politics for “quiet, constructive work”. The new government closed Maruti and let a judge look into its books. The report was bitter. He was 30, and it was not the end of his story.",
+     "s": [
+      "w-rps-amethi",
+      "k-time-vote77",
+      "w-sanjay",
+      "k-bs-maruti15"
      ]
     }
    ]
@@ -104,7 +310,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-chp-1976-03-31-p17"
    ],
@@ -121,7 +327,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-chp-1976-06-07-p14"
    ],
@@ -133,7 +339,7 @@
    "front": 1
   },
   {
-   "at": 4,
+   "at": 11,
    "s": [
     "n-chp-1976-12-18-p8"
    ],
@@ -144,7 +350,7 @@
    ]
   },
   {
-   "at": 5,
+   "at": 12,
    "s": [
     "n-chp-1977-02-11-p6"
    ],
@@ -549,6 +755,7 @@
   "bansi-lal",
   "nandini-satpathy",
   "jagjivan-ram",
-  "arun-jaitley"
+  "arun-jaitley",
+  "i-k-gujral"
  ]
 }
