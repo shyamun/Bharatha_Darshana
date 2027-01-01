@@ -29,6 +29,8 @@
 - New under “What is disputed”: who wrote the police report and when. Not found: a newspaper of those weeks that reports the night.
 - **[Driven out of Alwar](https://shyamun.github.io/Bharatha_Darshana/#2-alwar-meos)**: 894 words in seven parts, before that about 315. New are how the two states did it in August 1947, the column of 80,000 people on the road to Pakistan, Menon’s secret journey to Alwar, and the long quarrel about the fields from 1948 to 1949.
 - Corrected there: under “What is disputed” the number that Khare is said to have given to an inquiry, 15,000 dead in Alwar, now stands beside the three estimates. Not found: a count made at the time.
+- **[The burning houses](https://shyamun.github.io/Bharatha_Darshana/#2-fires-of-1948)**: 894 words in seven parts, before that about 310. New are the old quarrel behind the fires, Narayanrao Savarkar, Patel’s words about Kolhapur in the Constituent Assembly, the letters of Kher and Patel, read again in full, and what became of the Kolhatkar family and their loan.
+- Corrected there: the house in Satara was set on fire, and neighbours put the fire out. Before, the list of days said that it had burned. Not found: a full count of the dead, and the judge’s report on Kolhapur itself.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
