@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Ninety-nine questions* (Chapter 3, Madhya Pradesh), on the branch `claude/events-one-by-one`, since 1 January 2027 (collecting the facts).
+**Being worked on:** The event *Ninety-nine questions* (Chapter 3, Madhya Pradesh), on the branch `claude/events-one-by-one`, since 1 January 2027 (writing the English).
 
-**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 36 more, on 1 January 2027.
+**Finished last:** The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab), the event *One Bengal or two?* (Chapter 1, West Bengal), the event *Travancore declares itself a country* (Chapter 1, Kerala), the event *A cabinet of rivals, a city of refugees* (Chapter 2), the event *Five hundred kings and one country* (Chapter 2) and 37 more, on 1 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Whose tongue in Assam?* (Chapter 3, Assam).
 5. The event *“Our health is not good”* (Chapter 3, Madhya Pradesh).
 
-**How far:** 57 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 15 of 24.
+**How far:** 58 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 16 of 24.
 
 ### Pages of the chapters
 
@@ -53,8 +53,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 **Next:**
 
 1. The part of *The Naxalites and Maoists* for 1950–1964.
+2. The part of *The VHP and the Bajrang Dal* for 1950–1964.
 
-**How far:** 140 of 141. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 7 of 7. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 3. The VHP and the Bajrang Dal: 5 of 5. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 8 of 8. The Shiv Sena: 5 of 5. The National Conference: 5 of 5. The Trinamool Congress: 4 of 4.
+**How far:** 140 of 142. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 7 of 7. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 3. The VHP and the Bajrang Dal: 5 of 6. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 8 of 8. The Shiv Sena: 5 of 5. The National Conference: 5 of 5. The Trinamool Congress: 4 of 4.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.

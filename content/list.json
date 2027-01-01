@@ -690,7 +690,7 @@
 "naxalites": {"name": "The Naxalites and Maoists", "role": "Communists who took up arms", "camp": "left", "open": 1},
 "socialists": {"name": "The Socialists", "role": "Between the Congress and the communists", "camp": "left"},
 "janata-dal": {"name": "The Janata Dal and its heirs", "role": "Farmers, backward castes and many families", "camp": "centre"},
-"vhp": {"name": "The VHP and the Bajrang Dal", "role": "The Hindu council of the RSS family, and its youth", "camp": "right"},
+"vhp": {"name": "The VHP and the Bajrang Dal", "role": "The Hindu council of the RSS family, and its youth", "camp": "right", "open": 1},
 "swatantra": {"name": "The Swatantra Party", "role": "The party of the free market", "camp": "right"},
 "ambedkar-parties": {"name": "The parties of Ambedkar and the BSP", "role": "Parties of the Dalits", "camp": "outside"},
 "dravidian-parties": {"name": "The Dravidian movement", "role": "Parties of Tamil Nadu", "camp": "outside"},

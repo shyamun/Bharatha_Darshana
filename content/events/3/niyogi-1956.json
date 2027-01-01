@@ -1,5 +1,6 @@
 {
  "id": "niyogi-1956",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 3,
  "state": "madhya-pradesh",
@@ -41,10 +42,17 @@
    "d": "Until 1950",
    "p": [
     {
-     "t": "On the border of Bihar lie small forest kingdoms: Surguja, Jashpur, Raigarh, Udaipur. Many of their people are Adivasis, and moneylenders and landlords live off them. The kings keep Christian priests out, or watch them closely. In 1948 the kingdoms join the Central Provinces, later Madhya Pradesh. The Constitution of 1950 gives everyone the right to practise a religion, and also to spread it. Now the missions come in, with schools and hospitals.",
+     "t": "Where Madhya Pradesh met Bihar lay small kingdoms in the forest: Surguja, Jashpur, Raigarh, Udaipur. Many of their people were Adivasis, and moneylenders and landlords lived off them. Across the border, in Bihar, Christian missions had been at work for generations. The kings kept the priests out, or watched them closely. In 1945 and 1946 Surguja and Udaipur made laws of their own against changing one’s religion.",
      "s": [
       "p-niyogi",
       "w-anticonv",
+      "k-singh-vka17"
+     ]
+    },
+    {
+     "t": "In 1948 the kingdoms joined the Central Provinces, later Madhya Pradesh, and their laws fell away. The Constitution of 1950 gave everyone the right to practise a religion, and also to spread it. Now the missions could come in, with schools, clinics and hymn books.",
+     "s": [
+      "p-niyogi",
       "w-constitution"
      ]
     }
@@ -52,12 +60,18 @@
   },
   {
    "h": "Four thousand in one year",
-   "d": "1952",
+   "d": "1950 – 1953",
    "p": [
     {
-     "t": "In 1951 officials count 40 new Christians in Surguja, in 1952 they count 4,003. Often whole families of the Uraon people come over. The Maharaja, the RSS and the Arya Samaj speak against it, and some of the new Christians turn back. In Jashpur R. K. Deshpande founds the Vanvasi Kalyan Ashram, with the help of the RSS. Christians complain of false charges by officials, their opponents of loans that buy souls.",
+     "t": "The officials of Surguja counted 40 new Christians in 1951. In 1952 they counted 4,003. Often whole families of the Uraon people came over together. The Maharaja, the RSS and the Arya Samaj spoke against it, and some of the new Christians turned back. Christians complained of false charges by officials. Their opponents complained of loans that bought souls.",
      "s": [
-      "p-niyogi",
+      "p-niyogi"
+     ]
+    },
+    {
+     "t": "Politics was mixed up in it from the start. Many Adivasis along the border wanted a state of their own, Jharkhand. When the chief minister, Ravi Shankar Shukla, came to Jashpur, black flags met him, and his officials blamed the missions. They let government schools be opened next to those of the priests. R. K. Deshpande, an officer who had set up many of them, left the service and in December 1952 founded a home and school for Adivasi children in Jashpur, with the help of the RSS: the Vanvasi Kalyan Ashram.",
+     "s": [
+      "k-singh-vka17",
       "r-org-vka16",
       "w-vka"
      ]
@@ -65,14 +79,40 @@
    ]
   },
   {
-   "h": "Ninety-nine questions",
+   "h": "“You have no place”",
    "d": "April 1954",
    "p": [
     {
-     "t": "The Congress government of Ravi Shankar Shukla asks six men to find out what is true. M. B. Niyogi, a retired chief justice, leads them. One of the six, S. K. George, is a Christian. They meet about 11,360 people in 77 places, and then send out 99 questions. The Catholic Church, which has helped at first, protests and goes to court. The judges let the committee go on, but some of its questions, they say, “border on an inquisition”.",
+     "t": "In Delhi, too, the tone had changed. Priests from abroad waited long for their visas. The home minister, K. N. Katju, told the Lok Sabha that a missionary who came to serve was welcome, and who came to call other religions false was not. “People will not tolerate this.” A Christian council answered that so much hostility at once “cannot be spontaneous”.",
+     "s": [
+      "n-tm-1954-04-26"
+     ]
+    },
+    {
+     "t": "In Madhya Pradesh the young {#3-first-election|Jana Sangh} called for a week of protest against foreign missionaries. On 14 April 1954 Shukla’s government, a Congress government, asked six men to find out what was true. M. B. Niyogi, a retired chief justice from Nagpur, led them. One of the six, S. K. George, was a Christian and a follower of Gandhi.",
+     "s": [
+      "w-niyogi",
+      "p-niyogi",
+      "k-skgeorge"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ninety-nine questions",
+   "d": "1954 – 1955",
+   "p": [
+    {
+     "t": "The six travelled through 14 districts. They sat in schools, hospitals and churches, and met about 11,360 people in 77 places. Nobody had to come, and nobody spoke under oath. Then they sent out a paper with 99 questions. Who pays you? How many have you converted, and how? 385 answers came back, 55 of them from Christians.",
      "s": [
       "p-niyogi",
-      "k-skgeorge",
+      "w-niyogi"
+     ]
+    },
+    {
+     "t": "The Catholic Church had helped at first. After the questions it protested, stayed away and went to court. In April 1956 the judges of the High Court let the committee go on, but they did not like its paper either. In many places, they said, it “amounts to an accusation”, and some questions “border on an inquisition”.",
+     "s": [
+      "p-niyogi",
       "w-niyogi"
      ]
     }
@@ -83,7 +123,7 @@
    "d": "2 December 1955",
    "p": [
     {
-     "t": "In Delhi Jethalal Joshi of the Congress wants a law for all India: a licence for every missionary, a register of every convert. {jawaharlal-nehru|Nehru} grants that “in the name of conversion, in the name of religious activity, much evil is done”, and not by one religion only. But such a law “might very well be the cause of great harassment to a large number of people”. Let the Christian members decide, he says. The bill is thrown out.",
+     "t": "Meanwhile Jethalal Joshi of the Congress wanted a law for all India: a licence for every missionary, a register of every convert. {jawaharlal-nehru|Nehru} granted that “in the name of conversion, in the name of religious activity, much evil is done”, and not by one religion only. But such a law “might very well be the cause of great harassment to a large number of people”. Let the Christian members decide, he said. The bill was thrown out.",
      "s": [
       "p-ls-1955-12-02",
       "p-ls-1955-09-30"
@@ -96,24 +136,42 @@
    "d": "July 1956",
    "p": [
     {
-     "t": "The report thanks the missions: India “will ever be grateful” for their schools and hospitals. But most conversions, it says, come about “not by conviction but by various inducements”, such as loans, and with money from abroad. Missionaries who come mainly to convert “should be asked to withdraw”, and only Indians should be free to spread a religion. Christians ask Nehru not to act on it. The Hindu Mahasabha wants action at once.",
+     "t": "The report had two volumes. It thanked the missions: India “will ever be grateful” for their schools and hospitals. But most conversions, it said, came about “not by conviction but by various inducements”. A family took a small loan from the priest, and the debt was forgotten if it joined his church. 29 crore rupees had come from abroad in four and a half years (1 crore = 10 million). Missionaries who came mainly to convert “should be asked to withdraw”. Only Indians should be free to spread a religion, and no hospital should be used for it. Behind it all the committee saw a plan for “the re-establishment of Western supremacy”.",
      "s": [
       "p-niyogi",
+      "n-tm-1956-07-30"
+     ]
+    },
+    {
+     "t": "All-India Radio read out parts of it. Christians from the north of India asked Nehru not to act on it. Cardinal Gracias of Bombay feared that a whole order would be punished for the sins of a few. The Hindu Mahasabha wanted action at once, and held ceremonies by the Ganges to bring people back. In Madras nine well-known Hindus, the historian Jadunath Sarkar among them, signed a defence of the missionaries: “It is not our experience that they seek to undermine patriotic or national loyalties.”",
+     "s": [
+      "n-tm-1956-07-30",
+      "n-bc-1956-07-29",
       "n-bc-1956-08-19",
-      "n-bc-1956-08-26"
+      "n-bc-1956-08-26",
+      "n-ct-1956-12-24"
      ]
     }
    ]
   },
   {
-   "h": "Afterwards",
+   "h": "What came of it",
    "d": "After 1956",
    "p": [
     {
-     "t": "It is not carried out. But in 1968 Madhya Pradesh makes a law against conversion by force, fraud or gifts, as Odisha has done a year before, and in 1977 the Supreme Court lets both stand. Surguja and Jashpur now lie in Chhattisgarh, which passes a new law in 2026, with up to life in prison. And the judge? By one account Niyogi becomes a Buddhist in October 1956, with {b-r-ambedkar|Ambedkar}, {#3-ambedkar-buddha|at Nagpur}.",
+     "t": "Nothing was carried out at the time. The government in Delhi said as late as 2006 that the report had never been its concern. But it was printed again and again, and it lived on. One writer close to the RSS calls it a trigger for the Vishva Hindu Parishad, founded in 1964. In 1968 Madhya Pradesh made a law against conversion by force, fraud or gifts, as Odisha had done a year before, and in 1977 the Supreme Court let both stand.",
      "s": [
+      "p-ls-2006-03-14",
+      "r-anand-niyogi",
       "w-anticonv",
       "p-stain77",
+      "w-niyogi"
+     ]
+    },
+    {
+     "t": "People still argue about it. The lawyer Irfan Engineer writes that the committee made up its mind beforehand and took the wish for Jharkhand for a Christian plot. Surguja and Jashpur now lie in Chhattisgarh, which passed a new law in 2026, with up to life in prison. And the judge? By one account Niyogi became a Buddhist in October 1956, with {b-r-ambedkar|Ambedkar}, {#3-ambedkar-buddha|at Nagpur}.",
+     "s": [
+      "k-engineer-niyogi",
       "k-dc-cg26",
       "k-noa-cgov26",
       "k-es-niyogi"
@@ -124,7 +182,7 @@
  ],
  "news": [
   {
-   "at": 5,
+   "at": 6,
    "s": [
     "n-bc-1956-07-29"
    ],
@@ -143,7 +201,7 @@
    }
   },
   {
-   "at": 5,
+   "at": 6,
    "s": [
     "n-bc-1956-08-19"
    ],
@@ -154,7 +212,7 @@
    ]
   },
   {
-   "at": 5,
+   "at": 6,
    "s": [
     "n-bc-1956-08-26"
    ],
