@@ -83,6 +83,8 @@
 - Corrected there: nothing was wrong. Not found: the inquiry into the shots in the jail of Bathinda.
 - **[Fourteen years, thirty-six hours](https://shyamun.github.io/Bharatha_Darshana/#3-goa-1961)**: 972 words in seven parts, before that about 450. New are the secret radio and the teacher who went to prison for 26 years, the American base that made Washington careful, the crowded ship, the two days as people on both sides remembered them, the surrender by the light of car headlamps, the prisoners whom Lisbon was slow to take back, and the vote of 1967 in numbers.
 - Corrected there: nothing was wrong. Unclear: the number of dead soldiers, which now stands among the disputed questions. Not found: a broad Goan report on how people felt that week.
+- **[Sixteen points, the sixteenth state](https://shyamun.github.io/Bharatha_Darshana/#3-nagaland-1963)**: 1,278 words in eight parts, before that about 430. New are the telegram of 1947 that was never sent, the talk of six Nagas with Nehru in 1956, the villages behind two fences, Matikhrü as the survivors told it, the reporter who walked in from Burma, the day of the new state, and the cease-fire of 1964 with its end.
+- Corrected there: nothing was wrong. Not found: an answer of the army about Matikhrü, and who sent the man who shot Imkongliba Ao.
 
 ## 0.33: The last events of Chapter 1 (1 January 2027)
 
