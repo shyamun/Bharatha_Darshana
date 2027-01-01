@@ -1,5 +1,6 @@
 {
  "id": "nagaland-1963",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 11,
  "state": "nagaland",
@@ -39,16 +40,32 @@
  "story": [
   {
    "h": "A people apart",
-   "d": "1951 – 1953",
+   "d": "1947 – 1953",
    "p": [
     {
-     "t": "In the hills between {#state-assam|Assam} and Burma live many peoples who call themselves Nagas. The British kept them apart from the plains, and many became Christians. In May 1951 the council of {angami-zapu-phizo|A. Z. Phizo} begins a vote of its own. It reports 99.9 per cent for independence. In March 1953 {jawaharlal-nehru|Nehru} comes to Kohima. The Nagas may not read their address to him, and the crowd walks away.",
+     "t": "In the hills between {#state-assam|Assam} and Burma lived many peoples who called themselves Nagas. The British had kept them apart from the plains, and many had become Christians. On 14 August 1947, a day before India, the Naga National Council said that the Nagas were free. Their telegram never reached the newspapers: the postmaster of Kohima had orders not to send it.",
      "s": [
       "w-naganat",
       "w-nnc",
-      "w-phizo",
+      "k-federal-naga19"
+     ]
+    },
+    {
+     "t": "In May 1951 the council of {angami-zapu-phizo|A. Z. Phizo} began a vote of its own, in which people pressed their thumbs on paper. It reported 99.9 per cent for independence. India did not count that. When India held its {#3-first-election|first election}, the Nagas stayed at home.",
+     "s": [
+      "w-nnc",
+      "k-mor-pleb14",
+      "k-federal-naga19",
+      "w-phizo"
+     ]
+    },
+    {
+     "t": "In March 1953 {jawaharlal-nehru|Nehru} came to Kohima with the prime minister of Burma. Thousands waited on the sports ground, and they wanted to read him an address. An official said that no Naga might speak. The crowd stood up and walked away. The secretary of the council, {t-sakhrie|T. Sakhrie}, wrote a few days later: “They were prepared to listen to him if he was prepared to listen to them.”",
+     "s": [
+      "k-mor-kohima53",
       "p-ls-1956-08-23",
-      "n-ew-1955-07-16"
+      "n-ew-1955-07-16",
+      "w-nnc"
      ]
     }
    ]
@@ -58,13 +75,45 @@
    "d": "1955 – 1956",
    "p": [
     {
-     "t": "{t-sakhrie|T. Sakhrie}, the secretary of the council, wants to talk. Phizo wants to fight. In January 1956 Sakhrie is murdered. The army comes, and in March Phizo sets up a government of his own. Villages burn. The rebels burnt 14 and the army none, says Delhi in May. {rishang-keishing|Rishang Keishing}, the first Naga in Parliament, disagrees: the army burnt more than 30 in one part of the hills alone. In December Phizo slips away to East Pakistan.",
+     "t": "Sakhrie wanted to talk. Phizo wanted to fight. They came from the same village, Khonoma. In January 1956 Sakhrie was murdered. The hills were put under the army, and in March Phizo set up a government of his own, with its own soldiers.",
      "s": [
       "w-nnc",
       "w-sakhrie",
       "w-phizo",
+      "k-uca-naga"
+     ]
+    },
+    {
+     "t": "Villages burnt. The rebels had burnt 14 and the army none, said Delhi in May. {rishang-keishing|Rishang Keishing}, a Naga from Manipur and the first of them in Parliament, disagreed in August: the army had burnt more than 30 in one part of the hills alone. Then Nehru admitted that soldiers had burnt some too. It had been stopped, he said.",
+     "s": [
       "p-ls-1956-05-04",
       "p-ls-1956-08-23"
+     ]
+    },
+    {
+     "t": "In September six Nagas sat before Nehru in Delhi. “The Nagas want a straight answer ‘yes’ or ‘No’”, one of them said. Independence was not his to give, Nehru answered: “I cannot change India by law or a decree. I am not a dictator.” He would not deal with Phizo. In December Phizo slipped away to East Pakistan, and a few years later to London.",
+     "s": [
+      "k-mor-nehru56",
+      "w-phizo"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Behind two fences",
+   "d": "1957",
+   "p": [
+    {
+     "t": "To cut the rebels off from food, the army brought whole villages together in camps. In February 1957 the people of Mangmetong got one week to leave. They had to live in another village, behind two fences of bamboo with spikes between them. “Every morning there would be a roll call”, an old man remembered half a century later. “If we did not go, we were fined one rupee.”",
+     "s": [
+      "k-mor-nachiso11",
+      "k-federal-naga19"
+     ]
+    },
+    {
+     "t": "Families of rebels were not let out to their fields. Old people in another village remember a woman who was shot on the way back from her family’s hidden rice. A man who had fought on the side of the rebels said that it did not weaken them. “But it did cause immense suffering to the common people.”",
+     "s": [
+      "k-mor-nachiso11"
      ]
     }
    ]
@@ -74,10 +123,17 @@
    "d": "August 1957 – 1958",
    "p": [
     {
-     "t": "Other Nagas look for a middle way. In August 1957 they meet at Kohima under a doctor, {imkongliba-ao|Imkongliba Ao}. Most Nagas want what Phizo wants, he admits, but “we must be practical”. Delhi pardons those who fought and takes the hills away from Assam. But the war goes on. A law of 1958 lets soldiers in a “disturbed area” shoot after a warning, even to kill, and search and arrest without a warrant. No court can touch them unless Delhi agrees.",
+     "t": "Other Nagas looked for a way between Delhi and Phizo. In August 1957 they met at Kohima under a doctor, {imkongliba-ao|Imkongliba Ao}. Most Nagas wanted what Phizo wanted, he admitted to TIME, but “we must be practical”. They asked for an agreement inside India. Nehru received them in September. Delhi pardoned those who had fought, and from December it ruled the hills itself instead of Assam.",
      "s": [
       "w-npc",
       "n-tm-1957-10-07",
+      "k-mor-npc22",
+      "w-nagaland"
+     ]
+    },
+    {
+     "t": "But the war went on. A law of 1958 let soldiers in a “disturbed area” shoot after a warning, even to kill, and search and arrest without a warrant. No court could touch them unless Delhi agreed. It was “martial law being made into ordinary law”, warned the Adivasi leader {jaipal-singh-munda|Jaipal Singh}. {rungsung-suisa|Rungsung Suisa}, a Naga from Manipur, said of the rebels: “Physically you may suppress them and eliminate them. But the problem will still remain there.”",
+     "s": [
       "p-ls-1958-08-18",
       "w-afspa"
      ]
@@ -86,42 +142,109 @@
   },
   {
    "h": "Sixteen points",
-   "d": "July 1960",
+   "d": "1959 – August 1960",
    "p": [
     {
-     "t": "On 26 July Imkongliba Ao brings sixteen points to Nehru. The Nagas are to have a state inside India and keep their customs. On the same day Phizo, helped by the priest {michael-scott|Michael Scott}, accuses the Indian army in London. On 1 August Nehru tells the Lok Sabha of the agreement. Why is the Foreign Ministry in charge, asks {ashok-mehta|Asoka Mehta}, if this is to be the sixteenth state? “Naturally, it is the sixteenth State”, says Nehru.",
+     "t": "The doctor and his people met again at Mokokchung in October 1959 and wrote down sixteen points. On 26 July 1960 they brought them to Nehru. The Nagas were to have a state inside India, keep their customs and their land, and have their own say over both. Nehru agreed to nearly all of it. Two points were left open, on forests and on Nagas who lived in other states.",
      "s": [
       "w-npc",
-      "p-ls-1960-08-01",
-      "p-nehru-cm5",
-      "w-phizo"
+      "k-mor-npc22",
+      "p-nehru-cm5"
+     ]
+    },
+    {
+     "t": "On the same day Phizo, whom the English priest {michael-scott|Michael Scott} had brought to London, accused the Indian army before the press there. On 1 August Nehru told the Lok Sabha of the agreement. Why was the Foreign Ministry in charge, asked {ashok-mehta|Asoka Mehta}, if this was to be the sixteenth state? “Naturally, it is the sixteenth State”, said Nehru.",
+     "s": [
+      "w-phizo",
+      "k-walker-notquite",
+      "p-ls-1960-08-01"
      ]
     }
    ]
   },
   {
-   "h": "Shots at Mokokchung",
-   "d": "August 1961 – 1962",
+   "h": "Killed on both sides",
+   "d": "August 1960 – August 1961",
    "p": [
     {
-     "t": "On 22 August 1961 Imkongliba Ao walks from his house to his clinic. A man wants to talk to him. He has a revolver under his shawl. Two days later the doctor is dead. A year later the Lok Sabha votes for the new state, 313 to 5. Many dislike the name “Nagaland”. But the Nagas insist on it, and “Naga Pradesh” gets only 29 votes.",
+     "t": "The rebels did not accept the pact. That August they besieged a post of the Assam Rifles and shot down a plane that brought it supplies. The crew was taken prisoner. Soldiers searched the villages round about. On 6 September they came to Matikhrü. They made the men exercise for hours in the sun and then killed nine of them in the house of the chief, and burnt the village. So the survivors told it. Their people keep the day as Black Day to this day.",
+     "s": [
+      "w-matikhru",
+      "k-mor-blackday11",
+      "k-uca-naga"
+     ]
+    },
+    {
+     "t": "India let hardly any foreign reporters into the hills. In 1961 Gavin Young of the London Observer walked in from Burma, dressed up as a missionary. He met armed Nagas, the survivors and the captured pilot. He called it “The Commonwealth’s Unknown War”.",
+     "s": [
+      "k-walker-notquite",
+      "k-mor-blackday11"
+     ]
+    },
+    {
+     "t": "On 22 August 1961 Imkongliba Ao was walking from his house to his clinic. A man wanted to talk to him. He had a revolver under his shawl. Two days later the doctor was dead. Nobody has shown who sent the man.",
      "s": [
       "p-ls-1961-08-25",
+      "w-imkongliba",
       "p-ls-1962-08-28"
      ]
     }
    ]
   },
   {
-   "h": "Afterwards",
+   "h": "The sixteenth state",
+   "d": "August 1962 – December 1963",
+   "p": [
+    {
+     "t": "In August 1962 the Lok Sabha voted for the new state, 313 to 5. {u-m-trivedi|U. M. Trivedi} of the Jana Sangh warned: “The more you satisfy them, the more dissatisfied they become.” Nehru said that “in some measure at least, the fault was ours and that of the Assam Government”. Many disliked the name “Nagaland”. But the Nagas insisted on it, and “Naga Pradesh” got only 29 votes.",
+     "s": [
+      "p-ls-1962-08-28"
+     ]
+    },
+    {
+     "t": "On 1 December 1963 President Radhakrishnan stood in Kohima and opened the new state. It had some 370,000 people. “The highest position in the country is open to every Naga”, he said. “Let all past rancour and misunderstanding be forgotten.” {p-shilu-ao|P. Shilu Ao} became the first chief minister of {#state-nagaland|Nagaland}. Phizo had called it “an example of the duplicity which makes the patriotic Nagas distrust India”. The war went on. In the first months of 1964 more than eighty people died.",
+     "s": [
+      "p-radha-naga63",
+      "k-lbsnaa-naga",
+      "w-shilu",
+      "p-ls-1964-06-01",
+      "p-ls-1962-08-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The guns fall silent",
    "d": "After 1963",
    "p": [
     {
-     "t": "On 1 December 1963 {#state-nagaland|Nagaland} becomes a state, with {p-shilu-ao|P. Shilu Ao} as its first chief minister. The war goes on. In September 1964 the guns fall silent, but the talks fail. In 2015 Delhi signs an agreement with the biggest armed group. Eleven years later there is no final peace. In December 2021 soldiers shoot six miners on their way home, near the village of Oting. The special powers of 1958 are still in force in many districts.",
+     "t": "Now the churches stepped in. In February 1964 the Baptists of Nagaland met at Wokha and asked three men to make peace: {jayaprakash-narayan|Jayaprakash Narayan}, Michael Scott, and the chief minister of Assam, {b-p-chaliha|B. P. Chaliha}. In May more than five thousand people came to the village of Sakraba to see the paper signed. On 6 September 1964 the guns fell silent.",
      "s": [
-      "w-nagaland",
-      "w-shilu",
+      "k-walker-postcol",
+      "k-mor-ceasefire26",
+      "k-uca-naga"
+     ]
+    },
+    {
+     "t": "The talks failed all the same. One side wanted a country, and the other could offer only a state. Jayaprakash Narayan gave up in February 1966. The same year bombs in trains and stations in Assam killed more than a hundred people, and Scott was sent out of India.",
+     "s": [
+      "k-walker-postcol",
+      "k-uca-naga"
+     ]
+    },
+    {
+     "t": "Nagaland was the first state made for one of the hill peoples of the north-east, and others followed: Meghalaya, Manipur, Mizoram. Phizo never came home alive; he died in London in 1990. In 2006 thousands gathered at Khonoma for T. Sakhrie, and his family forgave those who had taken part in his murder.",
+     "s": [
+      "k-lbsnaa-naga",
+      "w-meghalaya",
+      "w-mizoram-h",
       "w-phizo",
+      "k-mor-sakhrie06"
+     ]
+    },
+    {
+     "t": "In 2015 Delhi signed an agreement with the biggest armed group. Eleven years later there was still no final peace. In December 2021 soldiers shot six miners on their way home, near the village of Oting. The special powers of 1958 were still in force in many districts in 2026.",
+     "s": [
       "w-nagaaccord",
       "k-dh-nscn26",
       "w-oting",
@@ -187,7 +310,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 4,
    "s": [
     "n-bc-1957-10-06"
    ],
@@ -206,7 +329,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 4,
    "s": [
     "n-tm-1957-10-07"
    ],
@@ -217,7 +340,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-ew-1960-08-06"
    ],
@@ -230,7 +353,7 @@
    ]
   },
   {
-   "at": 6,
+   "at": 8,
    "s": [
     "n-ew-1964-11-21"
    ],
