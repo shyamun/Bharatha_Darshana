@@ -44,11 +44,20 @@
    "d": "1947 – 1953",
    "p": [
     {
-     "t": "In the hills between {#state-assam|Assam} and Burma lived many peoples who called themselves Nagas. The British had kept them apart from the plains, and many had become Christians. On 14 August 1947, a day before India, the Naga National Council said that the Nagas were free. Their telegram never reached the newspapers: the postmaster of Kohima had orders not to send it.",
+     "t": "In the hills between {#state-assam|Assam} and Burma lived many peoples who called themselves Nagas. The British had kept them apart from the plains, and many had become Christians. Two thousand of them had worked for the British army in France in the First World War. In the Second the Japanese came up to Kohima before they were beaten back. On 14 August 1947, a day before India, the Naga National Council said that the Nagas were free. Their telegram never reached the newspapers: the postmaster of Kohima had orders not to send it.",
      "s": [
       "w-naganat",
       "w-nnc",
-      "k-federal-naga19"
+      "k-federal-naga19",
+      "k-lbsnaa-naga"
+     ]
+    },
+    {
+     "t": "Before that they had gone to Gandhi. What he told them is remembered in two ways. They belonged to India, he said, but nobody would force them. Or: they had every right to be independent. In June 1947 the governor of Assam signed nine points with them. They were to rule themselves in many things, and nobody could take their land. The ninth point spoke of ten years. What would come after that, each side read in its own way.",
+     "s": [
+      "k-lbsnaa-naga",
+      "n-sp-1962-09-14",
+      "w-nnc"
      ]
     },
     {
@@ -133,6 +142,15 @@
      ]
     },
     {
+     "t": "He had not looked for this task. He was “a simple person” and “essentially a family man rather than a politician”, his son wrote. More than 1,700 delegates came to Kohima, and two thousand others came to listen. An officer of India’s secret service had brought the first leaders together. So friends of Phizo abroad said that these people were picked and not elected. {s-c-jamir|S. C. Jamir}, one of the young men of the convention, saw it differently. They could give in and be a district of Assam again, or find something that protected the Nagas.",
+     "s": [
+      "k-mor-father50",
+      "w-npc",
+      "n-sp-1962-09-14",
+      "k-mor-jamir20"
+     ]
+    },
+    {
      "t": "But the war went on. A law of 1958 let soldiers in a “disturbed area” shoot after a warning, even to kill, and search and arrest without a warrant. No court could touch them unless Delhi agreed. It was “martial law being made into ordinary law”, warned the Adivasi leader {jaipal-singh-munda|Jaipal Singh}. {rungsung-suisa|Rungsung Suisa}, a Naga from Manipur, said of the rebels: “Physically you may suppress them and eliminate them. But the problem will still remain there.”",
      "s": [
       "p-ls-1958-08-18",
@@ -154,10 +172,16 @@
      ]
     },
     {
-     "t": "On the same day Phizo, whom the English priest {michael-scott|Michael Scott} had brought to London, accused the Indian army before the press there. On 1 August Nehru told the Lok Sabha of the agreement. Why was the Foreign Ministry in charge, asked {ashok-mehta|Asoka Mehta}, if this was to be the sixteenth state? “Naturally, it is the sixteenth State”, said Nehru.",
+     "t": "Phizo had just come to London. He had travelled from East Pakistan by way of Switzerland, with a false passport of El Salvador. The English priest {michael-scott|Michael Scott} brought him, and old British officers of the hills swore that it was really he. On the day when Nehru sat with the doctor in Delhi, Phizo stood before the press in London and accused the Indian army. “Now where are human rights for the Nagas?”, he asked. “We will fight to the last man.”",
      "s": [
-      "w-phizo",
       "k-walker-notquite",
+      "k-mor-steyn14",
+      "w-phizo"
+     ]
+    },
+    {
+     "t": "On 1 August Nehru told the Lok Sabha of the agreement. Why was the Foreign Ministry in charge, asked {ashok-mehta|Asoka Mehta}, if this was to be the sixteenth state? “Naturally, it is the sixteenth State”, said Nehru. Was it not just an understanding, another member wanted to know. “Agreement means agreement—nothing else”, said Nehru. And how could the Government of India make one with people of India, asked a third.",
+     "s": [
       "p-ls-1960-08-01"
      ]
     }
@@ -176,7 +200,7 @@
      ]
     },
     {
-     "t": "India let hardly any foreign reporters into the hills. In 1961 Gavin Young of the London Observer walked in from Burma, dressed up as a missionary. He met armed Nagas, the survivors and the captured pilot. He called it “The Commonwealth’s Unknown War”.",
+     "t": "India let hardly any foreign reporters into the hills. Once a few were led round under guard and were shown dances. At the end a dancer gave an American a charm to wear. In it were typed lists of what the army was said to have done. In 1961 Gavin Young of the London Observer walked in from Burma, dressed up as a missionary. He met armed Nagas, the survivors and the captured pilot. He called it “The Commonwealth’s Unknown War”.",
      "s": [
       "k-walker-notquite",
       "k-mor-blackday11"
@@ -189,6 +213,14 @@
       "w-imkongliba",
       "p-ls-1962-08-28"
      ]
+    },
+    {
+     "t": "On the first day there was still hope. The doctor had been operated on and was getting better, Nehru told the Lok Sabha. His son was in Bombay. He read it on the front page of The Times of India. His father “fought for a cause that he believed was true and paid with his life for it”, he wrote fifty years later. By then an interim council governed the hills until the state was ready. It was led by {p-shilu-ao|P. Shilu Ao}, who had begun as a village teacher for ten rupees a month.",
+     "s": [
+      "p-ls-1961-08-23n",
+      "k-mor-father50",
+      "w-shilu"
+     ]
     }
    ]
   },
@@ -197,19 +229,50 @@
    "d": "August 1962 – December 1963",
    "p": [
     {
-     "t": "In August 1962 the Lok Sabha voted for the new state, 313 to 5. {u-m-trivedi|U. M. Trivedi} of the Jana Sangh warned: “The more you satisfy them, the more dissatisfied they become.” Nehru said that “in some measure at least, the fault was ours and that of the Assam Government”. Many disliked the name “Nagaland”. But the Nagas insisted on it, and “Naga Pradesh” got only 29 votes.",
+     "t": "In August 1962 the Lok Sabha voted for the new state, 313 to 5. {u-m-trivedi|U. M. Trivedi} of the Jana Sangh warned: “The more you satisfy them, the more dissatisfied they become.” Nehru said that “in some measure at least, the fault was ours and that of the Assam Government”. Many disliked the name “Nagaland”. If the Thais could have their Thailand, Nehru is said to have answered, let the Nagas have their Nagaland. “Naga Pradesh” got only 29 votes.",
      "s": [
-      "p-ls-1962-08-28"
+      "p-ls-1962-08-28",
+      "k-emn-golden"
      ]
     },
     {
-     "t": "On 1 December 1963 President Radhakrishnan stood in Kohima and opened the new state. It had some 370,000 people. “The highest position in the country is open to every Naga”, he said. “Let all past rancour and misunderstanding be forgotten.” {p-shilu-ao|P. Shilu Ao} became the first chief minister of {#state-nagaland|Nagaland}. Phizo had called it “an example of the duplicity which makes the patriotic Nagas distrust India”. The war went on. In the first months of 1964 more than eighty people died.",
+     "t": "The new state got special rights. Laws of Parliament on religion, custom and land would count there only if the Nagas’ own assembly agreed. Tuensang in the east got a council of its own for ten years. And while there was fighting, the governor had the last word on law and order. That was not enough, wrote George Patterson, an adviser of Phizo, in a London weekly: money and police stayed in Indian hands.",
+     "s": [
+      "p-radha-naga63",
+      "p-ls-1962-08-28n",
+      "n-sp-1962-09-14"
+     ]
+    },
+    {
+     "t": "In the summer of 1963 the rebels were offered a pardon if they gave up before September. By 26 August 164 had come, fewer than hoped. In the autumn about two hundred others set out the other way, through Manipur and Burma to East Pakistan, to fetch weapons. One group was scattered, one got through. Phizo offered talks, with conditions. “We want to settle this Naga question”, said Nehru, “but on the basis of the present Constitution.”",
+     "s": [
+      "p-ls-1963-08-26n",
+      "p-ls-1963-12-17n"
+     ]
+    },
+    {
+     "t": "On 1 December 1963 President Radhakrishnan stood in Kohima and opened the new state. It had some 370,000 people. “The highest position in the country is open to every Naga”, he said. “Let all past rancour and misunderstanding be forgotten.” P. Shilu Ao became the first chief minister of {#state-nagaland|Nagaland}. Phizo had called it “an example of the duplicity which makes the patriotic Nagas distrust India”.",
      "s": [
       "p-radha-naga63",
       "k-lbsnaa-naga",
       "w-shilu",
-      "p-ls-1964-06-01",
       "p-ls-1962-08-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first vote",
+   "d": "January 1964",
+   "p": [
+    {
+     "t": "Six weeks later the new state voted. “The apprehension is that there may be a bloodbath”, a member from the hills of Assam had warned in Delhi. The rebels wanted to stop the vote. So it was held in five steps, from 10 to 21 January. No party stood on the papers. Fourteen of the forty members had nobody against them, Shilu Ao among them. He stayed chief minister. His people had 33 of the 46 seats in the assembly, counting those from Tuensang. The war went on. In the first months of 1964 more than eighty people died.",
+     "s": [
+      "p-ls-1963-12-17n",
+      "p-eci-leap273",
+      "w-nagavote64",
+      "k-uca-naga",
+      "p-ls-1964-06-01"
      ]
     }
    ]
@@ -219,15 +282,24 @@
    "d": "After 1963",
    "p": [
     {
-     "t": "Now the churches stepped in. In February 1964 the Baptists of Nagaland met at Wokha and asked three men to make peace: {jayaprakash-narayan|Jayaprakash Narayan}, Michael Scott, and the chief minister of Assam, {b-p-chaliha|B. P. Chaliha}. In May more than five thousand people came to the village of Sakraba to see the paper signed. On 6 September 1964 the guns fell silent.",
+     "t": "Now the churches stepped in. In February 1964 the Baptists of Nagaland met at Wokha and asked three men to make peace: {jayaprakash-narayan|Jayaprakash Narayan}, Michael Scott, and the chief minister of Assam, {b-p-chaliha|B. P. Chaliha}. In May more than five thousand people came to the village of Sakraba to see the paper signed. They went from hiding place to hiding place, often without a road.",
      "s": [
       "k-walker-postcol",
       "k-mor-ceasefire26",
-      "k-uca-naga"
+      "k-uca-naga",
+      "k-mor-jp22"
      ]
     },
     {
-     "t": "The talks failed all the same. One side wanted a country, and the other could offer only a state. Jayaprakash Narayan gave up in February 1966. The same year bombs in trains and stations in Assam killed more than a hundred people, and Scott was sent out of India.",
+     "t": "At midnight before 6 September 1964 the guns fell silent. Soldiers had to stay within a thousand yards of their posts, and no longer searched villages. The rebels were not to show weapons or uniforms in them. “No firing unless first fired on”, was the rule. In the churches people gave thanks. Families found each other again, and farmers went back to fields that they had not dared to work.",
+     "s": [
+      "p-ls-1964-09-07n",
+      "k-emn-peace50",
+      "k-mor-ceasefire26"
+     ]
+    },
+    {
+     "t": "The talks failed all the same. One side wanted a country, and the other could offer only a state. Michael Scott wrote down seven ways between the two. “We cannot redraw the boundaries unless after a war”, said the head of Delhi’s delegation. Jayaprakash Narayan gave up in February 1966. The same year bombs in trains and stations in Assam killed more than a hundred people, and Scott was sent out of India.",
      "s": [
       "k-walker-postcol",
       "k-uca-naga"
@@ -354,7 +426,7 @@
    ]
   },
   {
-   "at": 8,
+   "at": 9,
    "s": [
     "n-ew-1964-11-21"
    ],
