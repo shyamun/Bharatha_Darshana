@@ -1,8 +1,9 @@
 {
  "id": "adani-2023",
+ "full": "2027-01-02",
  "chapter": 12,
  "n": 11,
- "when": "24 January 2023 to September 2026",
+ "when": "24 January 2023 to December 2026",
  "start": "2023-01-24",
  "place": "Ahmedabad and New Delhi",
  "touches": [
@@ -32,12 +33,20 @@
  "story": [
   {
    "h": "A man from Ahmedabad",
-   "d": "1988 to 2022",
+   "d": "1962 to 2022",
    "p": [
     {
-     "t": "Gautam Adani, born in 1962, starts out as a trader in Ahmedabad. In 2022 he owns harbours, airports, coal mines and power stations, and is the third-richest man in the world. He has known {narendra-modi|Narendra Modi} since his time in Gujarat. Critics say that the state has helped him to rise. Both men have always denied it.",
+     "t": "Gautam Adani was the son of a small cloth merchant in Ahmedabad. At sixteen he left school and sorted diamonds in Mumbai. Later he ran a workshop for plastic that belonged to his brother, and in 1988 he founded a trading house. In 1995 he got the contract to run the harbour of Mundra on the coast of Gujarat. It became the largest private port of India. Power stations followed, coal mines as far away as Australia, solar plants and airports. In 2022 he also bought the largest share in the news channel NDTV; its founders said that they had not even been told. By then he was the third-richest man in the world.",
      "s": [
       "w-adani"
+     ]
+    },
+    {
+     "t": "He had known {narendra-modi|Narendra Modi} since Modi’s years as chief minister of Gujarat. When leaders of industry criticised Modi after the riots of 2002, Adani led a rival group that stood by him. Critics said that the state had helped him to rise, and both men always denied it. One example came up again and again. In 2019 his group won the contracts for all six airports that were given to private firms. Officials in the finance ministry had advised that no firm should get more than two. The Indian Express found their note, and it turned out that the committee in charge had not even discussed it.",
+     "s": [
+      "w-adani",
+      "n-scr-airport21",
+      "n-aj-2023-02-06"
      ]
     }
    ]
@@ -47,39 +56,166 @@
    "d": "24 January 2023",
    "p": [
     {
-     "t": "On 24 January 2023 the American firm Hindenburg Research publishes a report. The Adani group has pushed up the price of its own shares for decades and falsified its books, it says. Hindenburg earns money when the shares fall, and says so. The group answers on 413 pages: this is an attack on India. But the shares fall and fall. By the end of February 150 billion dollars have gone.",
+     "t": "On 24 January 2023 the American firm Hindenburg Research published a report. It called what the Adani group was doing “the largest con in corporate history”. For decades, it said, the group had pushed up the price of its own shares and falsified its books. Money had gone in circles through firms in Mauritius and the Emirates that stood close to the family. Hindenburg was no neutral judge. It had bet on the fall of the shares, would earn by it, and said so openly.",
      "s": [
       "w-hindenburg",
-      "w-adani"
+      "n-scr-hind25",
+      "l-pd-basu23"
+     ]
+    },
+    {
+     "t": "The group answered on 413 pages. This was “a calculated attack” on India, it said. Hindenburg replied that the group had dodged the main questions, and dared it to go to court. At that very moment Adani wanted to sell new shares for two and a half billion dollars. He had to call the sale off. The agency Moody’s warned that the group might find it hard to raise money. One big Swiss bank no longer took his bonds as a security. In less than two weeks the firms of the group lost 112 billion dollars of their value on the stock market, and by the end of February 150 billion. Adani himself fell from third to about thirtieth place among the rich of the world.",
+     "s": [
+      "w-hindenburg",
+      "w-adani",
+      "n-aj-2023-02-06"
      ]
     }
    ]
   },
   {
-   "h": "Uproar",
-   "d": "February and March 2023",
+   "h": "Whose money?",
+   "d": "February 2023",
    "p": [
     {
-     "t": "The state insurance LIC and the biggest state bank have money in Adani’s firms. The Congress marches to their doors. In Parliament {rahul-gandhi|Rahul Gandhi} asks what binds Modi and Adani. The opposition wants a committee of both houses. The government refuses, and sittings end in shouting.",
+     "t": "Now it was no longer the affair of one rich man. The state insurance LIC, to which millions of families bring their savings, owned shares in Adani’s firms. The State Bank of India had lent them money. Both said that they were in no danger. On 6 February people of the Congress stood at their doors, and in Mumbai they held up banners with the words “Save SBI”. The Communists asked as well why public money should carry a private fortune. The weekly Organiser saw a “hit job”, planned for years and paid for by foundations abroad, against a man who was building up the country.",
      "s": [
       "n-aj-2023-02-06",
-      "l-cpim-ccapr23",
-      "w-rahulgandhi"
+      "l-pd-basu23",
+      "r-org-hit23"
+     ]
+    },
+    {
+     "t": "On 7 February {rahul-gandhi|Rahul Gandhi} held up a photograph in Parliament. It showed Modi and Adani together in an aeroplane. “How many of these countries you visited have given contracts to Adani?” he asked the prime minister. “How much money has Adani given to the BJP in the last 20 years through electoral bonds?” The minister for Parliament called the charges reckless and without any ground. In the night the Speaker had eighteen passages struck from the record, because Gandhi had brought no evidence.",
+     "s": [
+      "n-nl-adani23",
+      "n-trib-exp23",
+      "n-wire-exp23"
+     ]
+    },
+    {
+     "t": "The next day Modi spoke for more than an hour and did not mention Adani’s name. His shield was the trust of 1.4 billion people, he said; the “weapons of lies and blames” would not get through it. His own side shouted “Modi! Modi!”, and the other answered “Adani! Adani!”. The opposition demanded a committee of both houses. The government refused, and day after day the sittings ended in shouting.",
+     "s": [
+      "n-dh-shield23",
+      "n-nl-adani23",
+      "l-cpim-ccapr23"
      ]
     }
    ]
   },
   {
-   "h": "The answers",
-   "d": "2024 to 2026",
+   "h": "A journey without a destination",
+   "d": "March 2023 to January 2024",
    "p": [
     {
-     "t": "In January 2024 the Supreme Court leaves the case to the watchdog of the stock market, SEBI. In September 2025 SEBI finds no breach of the rules. Hindenburg has closed by then. In November 2024 prosecutors in America charge Adani with bribery for contracts for solar power; he denies it. In 2026 the American government wants to drop the case, and a judge does not let it go so easily.",
+     "t": "The Supreme Court took the matter up. In March 2023 it told SEBI, the watchdog of the stock market, to look into the charges, and set up a committee under a retired judge. “Truth will prevail,” wrote Adani. In May the committee reported: on what it had seen so far it could not say that the watchdog had failed. But it also wrote that SEBI had “drawn a blank”. For years it had been trying to find out who stood behind thirteen foreign funds with shares in Adani’s firms. The search might be a “journey without a destination”.",
      "s": [
-      "n-aj-2024-01-03",
-      "k-aj-sebi25",
-      "w-hindenburg",
+      "n-aj-adsc23",
+      "n-scr-panel23"
+     ]
+    },
+    {
+     "t": "In August 2023 journalists of the network OCCRP named two businessmen from the Emirates and Taiwan. Through such funds they had secretly traded in Adani shares for years, and both had sat on the boards of firms close to the family. In Switzerland public prosecutors later looked into the matter and froze 310 million dollars; they accused nobody. The group denied that it had done anything wrong.",
+     "s": [
+      "n-occrp-adani",
       "w-adani"
+     ]
+    },
+    {
+     "t": "Lawyers asked the Supreme Court for an investigation from outside. On 3 January 2024 it refused. Reports in newspapers were no proof that SEBI had worked badly, said the judges. It had finished 22 of 24 inquiries and was to finish the others within three months. It was also to find out whether Hindenburg and others had broken the law when they bet on the fall, because small savers had lost money by it.",
+     "s": [
+      "n-occrp-adani",
+      "n-ll-adani24",
+      "n-aj-2024-01-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The watchdog itself",
+   "d": "August 2024 to May 2025",
+   "p": [
+    {
+     "t": "In August 2024 Hindenburg aimed at the watchdog. The head of SEBI, Madhabi Puri Buch, and her husband had once put money into the same kind of foreign funds, it wrote; that was perhaps why SEBI had found nothing. The couple called it an attempt to murder their good name. Shortly before, SEBI had accused Hindenburg of misleading the public.",
+     "s": [
+      "n-scr-buch25",
+      "w-hindenburg"
+     ]
+    },
+    {
+     "t": "Members of the opposition lodged complaints with the Lokpal, the office against corruption. In May 2025 it dropped them all. They rested on “presumptions and assumptions”, it wrote, and nothing in them could be verified. Hindenburg itself no longer existed by then. Its founder had closed it in January. There had been no threat, he said; the work had simply eaten him up. “We shook some empires that we felt needed shaking.”",
+     "s": [
+      "n-scr-buch25",
+      "n-scr-hind25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No breach found",
+   "d": "September 2025",
+   "p": [
+    {
+     "t": "On 18 September 2025 SEBI made two orders known. Hindenburg had claimed that firms of the group had hidden dealings with one another. The watchdog found that no rule had been broken. “Those who spread false narratives owe the nation an apology,” wrote Adani. But the two orders dealt with only part of the matter. According to the news agency Reuters more than a dozen other cases were still waiting for an order. SEBI has never published a report on the whole.",
+     "s": [
+      "k-aj-sebi25",
+      "n-occrp-adani"
+     ]
+    },
+    {
+     "t": "In October the Washington Post wrote that officials had drawn up a plan to put 3.9 billion dollars from the insurer LIC into Adani’s firms. LIC denied it twice. It knew no such papers, it said, and the government had given it no instructions.",
+     "s": [
+      "n-trib-lic25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The case in Brooklyn",
+   "d": "November 2024 to May 2026",
+   "p": [
+    {
+     "t": "The heaviest charge came from America. In November 2024 prosecutors in New York accused Adani, his nephew Sagar and others. More than 250 million dollars had been promised to officials in India, they said, so that states would buy solar power from his firm. Two billion dollars of profit were to be expected from it. Investors in America had been told nothing of it. Adani denied everything. Kenya cancelled contracts worth two and a half billion dollars with his group. For more than a year the American watchdog for the stock market tried in vain to have its papers delivered to him in India.",
+     "s": [
+      "w-adani",
+      "w-usvadani",
+      "k-aj-sebi25"
+     ]
+    },
+    {
+     "t": "Then the wind turned. Donald Trump governed in Washington again, and Adani hired a lawyer who also worked for Trump. In May 2026 uncle and nephew paid 18 million dollars together to the watchdog, without admitting anything. In the same month the American ministry of justice asked the court to drop the criminal case. The earlier government had only wished to “name and shame” Adani, it said, and there had never been a real prospect of a trial. Adani’s main firm paid another 275 million in a separate matter: it had bought gas that came from Iran.",
+     "s": [
+      "w-adani",
+      "n-sidhu-ad26",
+      "n-politico-ad26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Highly unusual”",
+   "d": "August to December 2026",
+   "p": [
+    {
+     "t": "Judge Nicholas Garaufis wanted to know why. Had Adani’s promise to invest ten billion dollars in America played a part? Adani declared on oath that he knew of no bargain, and the judge accepted that. On 10 August 2026 he closed the case against Adani, his nephew and a third manager for good. But he called the way in which it had been done “highly unusual”. The official in charge had made the decision largely together with the lawyers of the accused, he wrote, and apparently without asking the investigators. For the claim that the charge had been a political one the judge saw no evidence at all.",
+     "s": [
+      "n-politico-ad26",
+      "n-sidhu-ad26"
+     ]
+    },
+    {
+     "t": "“Our faith in truth, fairness and the rule of law remained unwavering,” wrote Adani. No court has ever examined whether bribes were paid. There was no trial, no verdict of guilty and no acquittal. Against five other men, former managers of a second solar firm and of a Canadian fund, the case was not over. On 3 September the judge refused again to drop it, because the reasons were too thin. The ministry might ask once more.",
+     "s": [
+      "n-nbc-ad26",
+      "n-sidhu-ad26",
+      "n-wire-ad26"
+     ]
+    },
+    {
+     "t": "This page tells the story up to the end of 2026. By then Adani had again become the richest man in Asia for a time. What had become of the cases that were still open at SEBI, and whether the American ministry had asked the judge a third time, the page could not find out.",
+     "s": [
+      "w-adani",
+      "n-occrp-adani"
      ]
     }
    ]
@@ -389,9 +525,10 @@
  "disputed": [
   {
    "q": "What becomes of the case in America?",
-   "t": "The charge of November 2024 says that 250 million dollars had been promised to officials in India. Adani denies it. In May 2026 the government there wanted to drop it. In September 2026 a judge would not allow that yet.",
+   "t": "The charge of November 2024 says that 250 million dollars had been promised to officials in India. Adani denies it. In August 2026 a judge closed the case against him for good, at the wish of the American government and without a trial. Against five other men it was still open in September 2026.",
    "s": [
-    "w-adani",
+    "n-politico-ad26",
+    "n-wire-ad26",
     "k-aj-sebi25"
    ]
   }
