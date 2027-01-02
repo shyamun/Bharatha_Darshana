@@ -1,5 +1,6 @@
 {
  "id": "galwan-2020",
+ "full": "2027-01-02",
  "chapter": 12,
  "n": 5,
  "when": "5 May 2020 to 3 December 2024",
@@ -35,7 +36,21 @@
    "d": "May 2020",
    "p": [
     {
-     "t": "Between India and China there is no border that both accept, only a line on which their patrols meet. In May 2020 many more Chinese soldiers than usual stand there, in Ladakh. On the lake of Pangong men throw stones at one another. India is building a road in the valley of the Galwan, and China objects to it. Generals talk and agree to step back.",
+     "t": "Between India and China there is no border that both accept. There is only a line which each side sees in a slightly different place. Both send out patrols, and where the two lines part, the patrols meet. Since 1975 nobody had been shot there. The two countries had agreed that their soldiers would not use firearms at the line.",
+     "s": [
+      "w-galwan",
+      "n-aj-2020-06-17",
+      "k-aj-china26"
+     ]
+    },
+    {
+     "t": "In May 2020 many more Chinese soldiers than usual stood in Ladakh, high in the mountains. On 5 May men of both armies fought on the shore of the lake of Pangong with fists and stones. According to newspapers 72 Indians were hurt. A few days later there was another brawl, far to the east in Sikkim.",
+     "s": [
+      "w-galwan"
+     ]
+    },
+    {
+     "t": "India was building a road in the north of Ladakh, near the valley of the river Galwan, and China objected to it. India said that the Chinese had crossed the line at three places and put up tents and posts. On 6 June generals of both sides met, and the armies began to step back.",
      "s": [
       "w-galwan",
       "n-aj-2020-06-17"
@@ -45,10 +60,24 @@
   },
   {
    "h": "A night in June",
-   "d": "15 June 2020",
+   "d": "15 and 16 June 2020",
    "p": [
     {
-     "t": "On 15 June there is a fight in the Galwan valley, in the dark and in freezing cold. India says that Chinese tents had not been taken away as agreed. China says that the Indians crossed the line and attacked. By an old agreement nobody fires. Twenty Indian soldiers die. China says only months later that four of its own were killed; others think that it was many more. So many soldiers had not died here for decades.",
+     "t": "One tent in the Galwan valley became the cause of a quarrel. India says that the Chinese put up a post on the Indian side of the line, and that it was to be removed. Colonel Santosh Babu of the 16th Bihar Regiment went there with his men on 15 June. What happened then is told in two ways. China says that the Indians crossed the line and attacked first. India says that the violence was planned by China.",
+     "s": [
+      "w-galwan",
+      "k-aj-china26",
+      "n-aj-2020-06-17"
+     ]
+    },
+    {
+     "t": "The fight lasted up to six hours, in the dark, on a steep slope above an icy river. In the end some six hundred men were in it. They had no use for their guns. They hit each other with stones, clubs and iron rods, and on the Chinese side, according to reports, with clubs full of nails. Many were pushed over the edge or fell into the water.",
+     "s": [
+      "w-galwan"
+     ]
+    },
+    {
+     "t": "Colonel Babu and two other men died on the spot. Seventeen more died of their wounds and of the cold. So many soldiers had not been killed on this border for decades. Ten Indians were held by the Chinese and let go after a few days, newspapers wrote. Both governments denied that there had been prisoners.",
      "s": [
       "w-galwan",
       "n-aj-2020-06-17"
@@ -57,11 +86,56 @@
    ]
   },
   {
-   "h": "“Nobody has entered”",
-   "d": "19 to 21 June 2020",
+   "h": "How many Chinese?",
+   "d": "June 2020 to February 2021",
    "p": [
     {
-     "t": "On 19 June {narendra-modi|Narendra Modi} speaks to the leaders of all parties. Nobody has entered the country, and nobody has taken a post, he says. Then why did they die, asks {rahul-gandhi|Rahul Gandhi}: “If the land was Chinese, why were our soldiers killed?” The next day Modi’s office explains that he had meant the hour after the fight, when the soldiers had thrown the others back.",
+     "t": "China said at the time that there had been dead or wounded, but gave no number. Eight months later it named four dead and honoured them as martyrs. Others think that there were more. Reports from American intelligence spoke of 35 men lost, and other unconfirmed reports of 45 dead. An Indian general said that his men had counted more than sixty Chinese on stretchers. How many of them lived, nobody could say.",
+     "s": [
+      "n-aj-fourpla21",
+      "w-galwan"
+     ]
+    },
+    {
+     "t": "On 20 June the Indian army changed its orders: soldiers at the line might now use their guns. In July both sides drew back one and a half to two kilometres from the place of the fight, and nobody was to patrol in between. In October a memorial was unveiled on the new road, with a list of the twenty. Their names also stand on the National War Memorial in Delhi.",
+     "s": [
+      "w-galwan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Why just then?",
+   "d": "2019 and 2020",
+   "p": [
+    {
+     "t": "China never explained why it had sent so many men. Observers named several reasons. The new road runs close to the line and lets India bring up soldiers and guns quickly; China may have wanted to stop it. In August 2019 {#12-article-370-2019|India had ended the special status of Jammu and Kashmir}, to which Ladakh belonged, and China disliked it. Others saw an old method: to take a little land here and a little there over many years, so that no single piece is worth a war.",
+     "s": [
+      "w-galwan"
+     ]
+    },
+    {
+     "t": "India answered by building faster. Some 12,000 more workers were brought to the mountains for the roads, the first of them on a train from Jharkhand. China built too: barracks, landing places for helicopters and positions in the valley itself, as pictures from space showed.",
+     "s": [
+      "w-galwan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Nobody has entered”",
+   "d": "17 to 21 June 2020",
+   "p": [
+    {
+     "t": "On 17 June the foreign ministry in Delhi said that China had tried to put up a structure on the Indian side and had taken “premeditated and planned action”. Two days later {narendra-modi|Narendra Modi} spoke to the leaders of all parties. Nobody had entered the country, he said, and nobody had taken a post.",
+     "s": [
+      "k-aj-china26",
+      "r-pib-galwan20",
+      "k-scr-surr20"
+     ]
+    },
+    {
+     "t": "Then why did they die, asked {rahul-gandhi|Rahul Gandhi}: “If the land was Chinese, why were our soldiers killed?” He called the prime minister “Surrender Modi”. The next day Modi’s office explained the sentence. He had meant the hour after the fight, when the soldiers had thrown the others back. The quarrel about these few words has lasted to this day.",
      "s": [
       "k-scr-surr20",
       "r-pib-galwan20"
@@ -70,14 +144,109 @@
    ]
   },
   {
-   "h": "Step by step",
-   "d": "2020 to 2026",
+   "h": "The apps",
+   "d": "June 2020 to 2022",
    "p": [
     {
-     "t": "India bans TikTok and more than two hundred other programs from China. In February 2021 both sides leave the lake, later other places. In between lie strips where neither may walk. In December 2024 the foreign minister tells Parliament that the armies stand apart everywhere in Ladakh. In October 2026 there is a new quarrel, in the east, in Arunachal Pradesh.",
+     "t": "In many cities people burned Chinese flags and called for a boycott of Chinese goods. On 29 June the government banned 59 Chinese programs for telephones, among them TikTok. In September 118 more followed, and in February 2022 another 54. The railways and the city of Mumbai cancelled contracts with Chinese firms.",
+     "s": [
+      "w-galwan"
+     ]
+    },
+    {
+     "t": "The boycott had limits. India bought much from China that it could not replace quickly, such as the raw materials for 70 per cent of its medicines. By August 2021 some of the banned programs were back under other names, and a big telephone company was buying Chinese equipment again. In 2022 India bought more from China than ever before.",
+     "s": [
+      "w-galwan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The heights",
+   "d": "August 2020 to February 2021",
+   "p": [
+    {
+     "t": "At the end of August the army acted first. In the night of 29 August Indian soldiers climbed the heights south of the lake, from where they could look down on Chinese camps. Among them were Tibetans from a special force of exiles. One of them, Nyima Tenzin, had died on a mine left from the war of 1962. In September shots were fired into the air, the first at the line for 45 years. Each side blamed the other.",
+     "s": [
+      "w-galwan"
+     ]
+    },
+    {
+     "t": "On 31 August Chinese tanks moved towards a pass called Rechin La. The head of the army at that time was General Manoj Mukund Naravane. In a book that has not been published he tells how he asked the defence minister, the foreign minister and others for orders. Hours later, he writes, the minister {rajnath-singh|Rajnath Singh} told him that he had spoken to Modi, and that the army should do what it thought right. “The onus was now totally on” him, the general writes.",
+     "s": [
+      "n-scr-narav26",
+      "n-dh-narav26"
+     ]
+    },
+    {
+     "t": "Both armies stayed in the mountains through the winter, at down to 40 degrees below zero. Everything had to be brought up from the plains, some 800 kilograms for each soldier. In February 2021 they left both shores of the lake. India also gave up the heights. A general said that China had only begun to give way once India held them.",
      "s": [
       "w-galwan",
+      "n-aj-fourpla21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Strips where nobody walks",
+   "d": "2021 to 2024",
+   "p": [
+    {
+     "t": "One place after another was settled in this way. Both sides stepped back, and between them lay a strip where neither might patrol. Critics said that India had thereby lost ground which it used to walk. In January 2023 a police officer in Leh wrote that the patrols could no longer reach 26 of 65 points. China took land “inch-by-inch”, she wrote. The paper was handed in at a meeting of police chiefs, but was not discussed there.",
+     "s": [
+      "n-wire-patrol24",
+      "n-scr-pp23",
+      "w-galwan"
+     ]
+    },
+    {
+     "t": "The government has always denied that any land was given up. In December 2022 there was another brawl, near Tawang in Arunachal Pradesh, with slight injuries. On 21 October 2024 India announced an agreement about the last two places in Ladakh, Depsang and Demchok. Two days later Modi and Xi Jinping held their first formal talks for five years. On 3 December the foreign minister told Parliament that the armies now stood apart everywhere in the east of Ladakh.",
+     "s": [
+      "k-aj-china26",
+      "n-scr-pp23",
+      "n-wire-patrol24",
+      "w-galwan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A thaw, and two quarrels at home",
+   "d": "2025 and 2026",
+   "p": [
+    {
+     "t": "In January 2025 the two countries agreed to let planes fly directly again, and pilgrims go to Mount Kailash. At home the quarrel went on. Rahul Gandhi had spoken on a march in 2022 about the clashes and about 2,000 square kilometres that China was said to have taken. A man in Lucknow sued him for insulting the army. “How do you get to know” this, asked the Supreme Court in August 2025. But it stopped the trial for the time being, and in December it agreed to hear his appeal in full. A judgment was not found for this page.",
+     "s": [
+      "n-scr-fly25",
+      "n-trib-rgarmy25"
+     ]
+    },
+    {
+     "t": "On 2 February 2026 Gandhi wanted to read from General Naravane’s book in the lower house. Rajnath Singh and {amit-shah|Amit Shah} objected: the book had not been published, and he was misleading the house. The Speaker did not allow it, and the sitting broke down. The ministry of defence had been examining the book since 2024.",
+     "s": [
+      "n-scr-narav26",
+      "n-dh-narav26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The other end of the line",
+   "d": "July to November 2026",
+   "p": [
+    {
+     "t": "In July 2026 patrols met at the other end of the border, in Arunachal Pradesh, which China claims as its own. A few days later Chinese soldiers came back in larger numbers and pitched tents near Taksing. According to government sources they stood six or seven kilometres inside what India regards as its side. India sent more soldiers too. In September Xi Jinping came to Delhi for a summit, for the first time in seven years.",
+     "s": [
+      "n-wire-itbp26",
       "k-aj-china26"
+     ]
+    },
+    {
+     "t": "On 22 October the head of the border police said openly that there were face-offs at several places, and that they were going on. His own men had weapons about fifty years old, he added, and needed drones. The leader of the Congress in the state claimed that the Chinese had come nearly fifty kilometres into the country. The foreign ministry spoke only in general terms. Pema Khandu, the chief minister of Arunachal Pradesh, said that such things were not new, because the border had never been fixed. The armed forces were guarding it well. In September and again in November generals of both armies met to keep their patrols from clashing. This page is told up to 22 November 2026. No withdrawal had been reported by then.",
+     "s": [
+      "n-wire-itbp26",
+      "k-aj-china26",
+      "n-nh-arun26"
      ]
     }
    ]
