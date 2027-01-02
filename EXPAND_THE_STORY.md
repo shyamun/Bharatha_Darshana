@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *A leaf and a bowl of rice* (Chapter 5, Kerala), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts); the event *The only woman among them* (Chapter 5, Karnataka), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
+**Being worked on:** The event *The only woman among them* (Chapter 5, Karnataka), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *A leaf and a bowl of rice* (Chapter 5, Kerala), the event *The line on the map* (Chapter 5, Delhi), the event *Seven hundred policemen before dawn* (Chapter 5, Haryana), on 2 January 2027.
 
