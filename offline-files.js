@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '3b980bb1a915';
+self.VERSION = '1fc03c70f62d';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -993,6 +993,7 @@ self.FILES = [
  "content/search/b.json",
  "content/search/ba.json",
  "content/search/be.json",
+ "content/search/bi.json",
  "content/search/bo.json",
  "content/search/br.json",
  "content/search/bu.json",
