@@ -1,5 +1,6 @@
 {
  "id": "tehelka-2001",
+ "full": "2027-01-02",
  "chapter": 9,
  "n": 8,
  "when": "13 to 16 March 2001",
@@ -19,73 +20,243 @@
  "oneLine": "Two reporters invent an arms company and carry cash through Delhi. Officers and politicians take it, and a camera is running.",
  "story": [
   {
-   "h": "A company that did not exist",
-   "d": "August 2000 to January 2001",
+   "h": "On the Deccan Queen",
+   "d": "Summer 2000",
    "p": [
     {
-     "t": "Aniruddha Bahal and Mathew Samuel work for Tehelka, a small news page on the internet. They pretend to sell thermal cameras to the army for a firm in London called West End. The firm does not exist. For more than seven months they go from door to door. Clerks take money, then officers, then people who know people. On 1 January 2001 Bangaru Laxman, president of the BJP, accepts one lakh rupees in his office.",
+     "t": "It began on a train. Mathew Samuel, a young reporter from Kerala, was riding from Pune to Mumbai on the Deccan Queen and got talking with the man beside him. The man sold goods to the canteens of the army. They came to speak of the bribes that were paid there, and the man knew how it was done. Samuel worked for Tehelka, a news page on the internet that was hardly a year old.",
      "s": [
-      "w-westend",
-      "w-bangaru"
+      "k-outl-samuel12",
+      "w-tehelka"
+     ]
+    },
+    {
+     "t": "Three men from the magazine Outlook had founded it, with Tarun Tejpal as editor. In the spring of 2000 it had become famous at one blow: a cricketer had filmed his comrades with a hidden camera while they spoke of bought games. Now Aniruddha Bahal, who had led that hunt, wanted to try the camera on the state. The supplier from the train paid the first bribe himself, two thousand rupees to a clerk.",
+     "s": [
+      "w-tehelka",
+      "k-jm-tehelka",
+      "k-outl-samuel12"
      ]
     }
    ]
   },
   {
-   "h": "Four days in March",
-   "d": "13 to 16 March 2001",
+   "h": "“Manchester United”",
+   "d": "August to December 2000",
    "p": [
     {
-     "t": "On 13 March 2001 Tehelka shows the films. The whole country watches on television. Laxman, the first Dalit at the head of the BJP, resigns on the same evening. Jaya Jaitly, president of the Samata Party, had received a man of the firm in the house of the minister of defence, and money had changed hands. She resigns too. On 15 March so does the minister, {george-fernandes|George Fernandes}. {mamata-banerjee|Mamata Banerjee} takes her party out of the government.",
+     "t": "They printed visiting cards and brochures for a firm in London that did not exist: West End International. It was supposed to sell cameras with which soldiers see the enemy by his warmth at night. Nobody in the team understood much about them. How far does the camera see, a retired general asked Samuel. “Unlimited”, he answered. Which was the firm’s bank? “Thomas Cook.” Where had he stayed in England? “Manchester United.” Nobody laughed, and nobody checked.",
      "s": [
+      "k-outl-samuel12",
+      "k-outl-bahal01",
+      "w-westend"
+     ]
+    },
+    {
+     "t": "One camera sat in a briefcase, another in a tie pin. They began quite low, with a section officer in the ministry of defence. He brought papers marked as secret. He led them to a brigadier, and he to others. Each one took something: twenty thousand, fifty thousand, a gold chain. In the end there were more than a hundred hours of film. The whole hunt cost Tehelka about 40,000 dollars.",
+     "s": [
+      "k-outl-samuel12",
+      "k-outl-westend01",
       "w-westend",
-      "n-tri-2001-03-14",
+      "l-wsws-westend01",
+      "n-csm-2001-03-27"
+     ]
+    },
+    {
+     "t": "The officers were not careful. In a five-star hotel they raised their glasses with the guests from London. A brigadier gave good advice. The camera had to work at forty degrees below zero, he said, because it was meant for Siachen, the glacier in Kashmir where India’s soldiers stand guard in the ice. “Keep our rate a bit low”, he added. Before he went on he wanted money. Another officer named the room in the air force building where the buyers could be found on Thursday.",
+     "s": [
+      "k-outl-westend01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Yes. You will bring cash?”",
+   "d": "December 2000 and January 2001",
+   "p": [
+    {
+     "t": "For a large order the cabinet had to agree, they were told. So one needed a politician. Bangaru Laxman had been president of the BJP since the summer. He came from a Dalit family near Hyderabad, had joined the RSS at twelve and had begun as a clerk of the electricity works. The party showed him with pride: the first Dalit at its head.",
+     "s": [
+      "k-outl-samuel12",
+      "w-bangaru"
+     ]
+    },
+    {
+     "t": "His secretary got a gold chain and opened the door. “Yes. You will bring cash?”, Laxman asks in the recording. On 1 January 2001 Samuel sat in his office and handed him a bundle, one lakh rupees. Laxman laid it in the drawer of his desk without looking up. Samuel had to turn the briefcase so that the camera could see it, and he was sick with fear. How would he like the rest? “Dollars. You can give dollars.”",
+     "s": [
+      "k-nl-laxman12",
+      "k-outl-samuel12",
+      "w-westend",
+      "w-bangaru"
+     ]
+    },
+    {
+     "t": "A few days earlier two men had taken him to the official house of the minister of defence, {george-fernandes|George Fernandes}. There he met Jaya Jaitly, the president of Fernandes’s Samata Party. A packet with two lakh is offered in the film. Jaitly has always denied that she took it. She never touched money, she said. She had asked that it be sent to a colleague, for a meeting of the party. Of the film she said: “It’s the furthest possible from the truth.”",
+     "s": [
+      "k-nl-jaitly20",
+      "w-westend",
+      "k-nh-jaitly20",
+      "k-jm-tehelka"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A Tuesday afternoon",
+   "d": "13 March 2001",
+   "p": [
+    {
+     "t": "On 13 March Laxman had flown in from Hyderabad in the morning. In the afternoon a reporter from a Telugu newspaper rang him: Tehelka was showing films, and he was in them. He switched on the television. All over India people sat before the same pictures: a hand, a bundle of notes, a drawer. In the evening four leaders of the party came to his house to hear his side. The money had been a gift for the party, he said, and he had given it to the treasurer.",
+     "s": [
+      "k-nl-laxman12",
+      "k-cbs-arms01"
+     ]
+    },
+    {
+     "t": "The same night he resigned. “I don’t want to cause any embarrassment to the party, on account of this”, he said. Later he was sure that he had been picked because of his “humble background”.",
+     "s": [
+      "k-nl-laxman12",
+      "n-tri-2001-03-14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "In the minister’s own house",
+   "d": "15 March 2001",
+   "p": [
+    {
+     "t": "For Fernandes it was a bitter hour. He had left a school for priests at nineteen because word and deed did not agree there. He had fought for taxi drivers and {#5-emergency-1975|sat in jail in the Emergency}. In 1989 he had become a minister because the country had voted against Rajiv Gandhi and {#7-bofors-1987|the guns from Bofors}. As minister he had gone to the soldiers on Siachen eighteen times. Now money had changed hands in his own house, and the whole country had seen the room.",
+     "s": [
+      "w-georgef",
+      "w-westend",
+      "w-bofors"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four days",
+   "d": "14 to 17 March 2001",
+   "p": [
+    {
+     "t": "The army suspended a general and opened an inquiry. On Thursday {mamata-banerjee|Mamata Banerjee}, the minister for railways, left the government with her party. In West Bengal an election was near. A few hours later Fernandes spoke on television. The charges were false, he said, and he went only to keep up the morale of the soldiers. Jaitly went as well. {nitish-kumar|Nitish Kumar} and two others offered their posts out of loyalty.",
+     "s": [
       "n-tri-2001-03-16",
-      "w-bangaru"
+      "k-cbs-arms01",
+      "n-csm-2001-03-27"
+     ]
+    },
+    {
+     "t": "The opposition smelled an end. The government had lost the moral right to rule, said {sonia-gandhi|Sonia Gandhi}. The parties of the Left and Mulayam Singh Yadav’s socialists announced a front of their own. From the other side the RSS demanded that the Prime Minister part with his closest adviser.",
+     "s": [
+      "l-wsws-westend01"
+     ]
+    },
+    {
+     "t": "On Friday {atal-bihari-vajpayee|Atal Bihari Vajpayee} spoke to the nation. In 52 years of public life he had seen nothing like it, he said. A judge of the Supreme Court was to find out everything within four months. In Parliament nobody heard anybody any more. “Thief”, the opposition called to the government. After nine days the house went on holiday early. But the alliance had more than 300 votes, and it held.",
+     "s": [
+      "n-tri-2001-03-17",
+      "n-csm-2001-03-27",
+      "k-cbs-arms01"
      ]
     }
    ]
   },
   {
-   "h": "A judge is to find out",
-   "d": "16 March 2001",
+   "h": "The other tapes",
+   "d": "Summer 2001 to 2024",
    "p": [
     {
-     "t": "{atal-bihari-vajpayee|Atal Bihari Vajpayee} speaks to the nation. A judge shall look into the matter within four months, he promises. In Parliament nothing goes on for days, because the opposition demands that the government resign.",
+     "t": "Months later a newspaper printed what Tehelka had kept back. To hold the officers in a good mood the reporters had also paid prostitutes for three of them, and the cameras had been running. The officers had asked for it, said Tejpal, and one had to play the part to the end. But he apologised. For many who had cheered, the hunt now had a stain.",
      "s": [
-      "n-tri-2001-03-17"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "The hunters are hunted",
-   "d": "2001 to 2004",
-   "p": [
-    {
-     "t": "In October 2001, before the judge has finished, Fernandes is minister of defence again. Tax officers and the police search Tehelka, two of its reporters are arrested, and Shankar Sharma, who had put money into it, sits in jail for more than ten weeks. Of 120 people at Tehelka about twenty are left in April 2002. The government says that nobody is being persecuted. Early in 2004 a second judge is said to have found nothing against the minister. He himself says later that he never called him innocent. The new government of 2004 gives the case to the police of the Centre.",
-     "s": [
+      "w-tehelka",
+      "k-probe-tehelka02",
       "w-westend",
-      "k-cpj-ind03",
-      "n-bs-2001-10-16",
-      "k-print-westend20",
-      "l-cpim-tehelka04",
+      "k-jm-tehelka"
+     ]
+    },
+    {
+     "t": "And not everybody in the film had taken something. The report had also named Major General M. S. Ahluwalia, who had neither asked for money nor taken any. He went to court in 2002. He won 21 years later: two crore rupees in damages. In 2024 Tejpal and Bahal had to promise an apology in a newspaper.",
+     "s": [
+      "k-nl-ahluwalia24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is being investigated here?",
+   "d": "2001 to 2003",
+   "p": [
+    {
+     "t": "The judge was asked to look not only at the bribes but also at “the making” of the films. So the men from Tehelka sat for months before lawyers of the state, who wanted to know who had paid them. Ten days after the films the first tax men stood at their door. Shankar Sharma, a broker, owned a seventh of the page. The government suspected that he had used the scandal to push down the stock market. He sat in Tihar jail for ten weeks. His firm was searched 25 times and was not allowed to trade. “There have been days of pure panic and pure terror”, he said.",
+     "s": [
+      "k-outl-farce04",
+      "k-jm-tehelka",
       "k-probe-tehelka02",
       "k-manushi-firstglobal02"
      ]
+    },
+    {
+     "t": "Two reporters were arrested over other stories. Samuel’s landlord put his family out on the street, and men from the secret service questioned his father in Kerala. Of 120 people in the office four were left in the end. The page went dark. The government said that all this had nothing to do with revenge.",
+     "s": [
+      "k-outl-samuel12",
+      "k-an-tejpal04",
+      "k-probe-tehelka02",
+      "k-cpj-ind03"
+     ]
     }
    ]
   },
   {
-   "h": "In court",
-   "d": "2012 to 2020",
+   "h": "Back in the ministry",
+   "d": "October 2001 to October 2004",
    "p": [
     {
-     "t": "In April 2012 a court sentences Laxman to four years in prison for bribery. He is free on bail when he dies in 2014. In July 2020 a court sentences Jaitly and a general to four years as well. A few hours later the High Court suspends the punishment and takes up her appeal. A verdict on it we have not found. Fernandes was never charged in this case.",
+     "t": "In October 2001 Vajpayee brought Fernandes back into the ministry, before the judge had finished. The opposition refused to listen to him in Parliament. Soon it had a second word for him, {#9-kargil-1999|the coffins of Kargil}. The first judge did not finish his work. The second sent the films to experts abroad, who found them genuine. In February 2004 he cleared the minister, according to the papers. Then the government changed. In October 2004 the new one sent the commission home and gave the case to the police of the Centre.",
      "s": [
-      "w-bangaru",
+      "n-bs-2001-10-16",
+      "w-georgef",
+      "k-outl-farce04",
+      "k-bs-phukan04",
+      "k-an-tejpal04",
+      "l-cpim-tehelka04"
+     ]
+    },
+    {
+     "t": "Tehelka had risen again by then, as a weekly paper. Tejpal had travelled through the country and asked readers for money in advance. 209 people gave one lakh each, among them film stars, and thousands gave smaller sums.",
+     "s": [
+      "k-bs-tehelka04",
+      "k-an-tejpal04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the courts said",
+   "d": "2006 to today",
+   "p": [
+    {
+     "t": "It took eleven years until the first politician was sentenced. In April 2012 a court gave Laxman four years in prison. That the firm was invented did not help him, for he had not known it. Corruption, said the judge, was “worse than prostitution”, because it endangers everybody. Laxman was released on bail because he was ill. He died in March 2014.",
+     "s": [
+      "k-dna-bangaru12",
+      "w-bangaru"
+     ]
+    },
+    {
+     "t": "In July 2020 Jaitly, a party friend and a retired general were given four years as well. The High Court suspended her sentence within hours, and we have found no decision on her appeal. Fernandes died in 2019 after a long illness. He was never charged. Tejpal himself was accused of rape by a young colleague in 2013. One court acquitted him, a higher one sentenced him to ten years in August 2026, and he has gone to the Supreme Court.",
+     "s": [
       "k-nh-jaitly20",
+      "k-bs-fernandes19",
+      "k-ll-tejpal26",
       "w-westend"
+     ]
+    },
+    {
+     "t": "Samuel had to travel to the courts for years as a witness, for 250 rupees a day. The buying of weapons was no cleaner than before, he said in 2012, and he advised young reporters against such tricks. In 2016 he did it again himself. He published films from West Bengal, made with a telephone, in which leaders of the Trinamool Congress seem to take cash. The party spoke of a conspiracy.",
+     "s": [
+      "k-outl-samuel12",
+      "k-bs-samuel16"
      ]
     }
    ]
@@ -93,7 +264,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 4,
    "s": [
     "n-tri-2001-03-14"
    ],
@@ -110,7 +281,17 @@
    "front": 2
   },
   {
-   "at": 2,
+   "at": 4,
+   "s": [
+    "n-csm-2001-03-27"
+   ],
+   "h": "India’s new watchdogs bite back",
+   "t": [
+    "The TV was the court this time, and sentence was passed by the people when they saw the wads of bills being accepted by the politicians."
+   ]
+  },
+  {
+   "at": 6,
    "s": [
     "n-tri-2001-03-16"
    ],
@@ -126,7 +307,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-tri-2001-03-17"
    ],
@@ -472,6 +653,7 @@
   "l-k-advani",
   "somnath-chatterjee",
   "nitish-kumar",
-  "chandra-shekhar"
+  "chandra-shekhar",
+  "sonia-gandhi"
  ]
 }
