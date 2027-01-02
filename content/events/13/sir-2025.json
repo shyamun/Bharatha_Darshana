@@ -2,7 +2,7 @@
  "id": "sir-2025",
  "chapter": 13,
  "n": 7,
- "when": "24 June 2025 to December 2026",
+ "when": "24 June 2025 to 31 December 2026",
  "start": "2025-06-24",
  "place": "New Delhi and Patna",
  "touches": [
@@ -29,31 +29,173 @@
  "oneLine": "The Election Commission goes through every name in the country. Thirteen crore are struck off. Were they dead and gone, or were they robbed of their vote?",
  "story": [
   {
-   "h": "A month for Bihar",
-   "d": "June to September 2025",
+   "h": "Eleven papers",
+   "d": "24 June to 26 July 2025",
    "p": [
     {
-     "t": "A few months before the election in Bihar the Election Commission wants a new list of voters. The last one made from the ground up is from 2003. Whoever is not on that one has to show papers, and there is only a month for it. Many who work far away know nothing about it. In September about 47 lakh fewer names are on the list. In August {rahul-gandhi|Rahul Gandhi} says that votes have been stolen elsewhere too, and shows lists.",
+     "t": "In Kahra in Bihar lived a man whom a reporter called Aslam, because he did not want to read his real name. He had voted in every election. Now he was to show that he was allowed to. On 24 June 2025 the Election Commission had ordered a new list of voters for Bihar, where there was to be an election in autumn. Everybody got a form and a month’s time. Those who were not on the list of 2003 needed a paper as well, and eleven kinds counted. Aslam had none of the eleven. What he had was a voter’s card and an Aadhaar card, and those did not count.",
      "s": [
-      "w-sir",
-      "k-sco-sir26",
-      "l-cpim-sir25",
-      "w-2025ind"
+      "k-out-fear25",
+      "w-sir"
+     ]
+    },
+    {
+     "t": "About three crore people had to look for papers. In the village of Adaraha the river stands in the houses each monsoon, and the young men are away at work in Punjab and Delhi. In Kutha Bhetta a fire had burnt the papers of 117 families. “Where will people find the documents the Commission wants now?”, asked a member of a village council. A politician of the BJP saw it differently: the opposition was only worried about Bangladeshis and Rohingyas.",
+     "s": [
+      "k-out-fear25"
      ]
     }
    ]
   },
   {
-   "h": "The whole country",
-   "d": "October 2025 to May 2026",
+   "h": "Tea with the dead",
+   "d": "1 August to 30 September 2025",
    "p": [
     {
-     "t": "In autumn nine states and three territories follow, with some 51 crore voters. In Uttar Pradesh alone two crore names go. Most belong to the dead, to people who have moved, or stand there twice, says the Commission. In West Bengal the lists are the great quarrel before the election. In Parliament {amit-shah|Amit Shah} says that no foreigner shall vote in India. The opposition says that the poor are struck off, and Muslims most of all.",
+     "t": "On 1 August a first list hung on the walls. It lacked 65 lakh names. They were dead, had moved away or stood there twice, said the Commission. Less than two weeks later a few of the dead came to Delhi. The activist Yogendra Yadav led two of them into the Supreme Court. “Drama”, said the Commission’s lawyer; the judges thought of an “inadvertent error”. {rahul-gandhi|Rahul Gandhi} had seven to tea. “But I am alive”, said one of them. “I have come to declare I am not dead.” In Siwan, on the other hand, a woman was to vote for the first time who was 124 years old by the list.",
+     "s": [
+      "n-ll-yadav25",
+      "n-out-tea25",
+      "n-on-list25"
+     ]
+    },
+    {
+     "t": "The judges did not stop it. But on 14 August they ordered that all 65 lakh names be put on the internet, each with the reason. “Why should a voter run after a political party to know their status?”, they asked. In September they made the Aadhaar card the twelfth paper. It proved who somebody was, they said, but not that he was an Indian; of the other eleven only two proved that. In the end Bihar’s list was shorter by 47 lakh names.",
+     "s": [
+      "n-on-list25",
+      "n-ll-aadhaar25",
+      "w-sir"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One room, eighty voters",
+   "d": "August to October 2025",
+   "p": [
+    {
+     "t": "In the same weeks Rahul Gandhi stood before a screen. For six months thirty to forty people had gone through the paper lists of a single constituency, Mahadevapura in Bengaluru. He counted 1,00,250 votes there that had been stolen at the election of 2024: people entered several times, eighty voters in one room, fathers with names like “ilsdfhug”. The Commission was working together with the BJP, he said. He found two words for it that were soon on every poster: vote chori, theft of votes.",
+     "s": [
+      "k-on-chori25",
+      "w-gyan"
+     ]
+    },
+    {
+     "t": "The Commission called it “baseless”. He should swear an oath on it or apologise. No oath ever came. His party had received the lists before and had objected to nothing, it said, and a man whom he had shown in three states did not stand on the list in Uttar Pradesh at all. It did not hand over the films from the polling stations. The Supreme Court did not order an inquiry; the man who had asked for one was to turn to the Commission.",
+     "s": [
+      "k-on-chori25",
+      "w-gyan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two hundred forms",
+   "d": "November and December 2025",
+   "p": [
+    {
+     "t": "On 27 October the head of the Commission, Gyanesh Kumar, announced that nine more states and three territories would follow, with 51 crore voters. The work was done by the officers of the booths, and many of them were teachers. Vijay Kumar Verma was a teacher in Lucknow. His telephone rang without end. “Quickly complete 200 forms”, one message said, or he would be charged. On 14 November he collapsed, and ten days later he was dead. “An inhuman task”, said his son.",
      "s": [
       "w-sir",
-      "n-out-2026-10-07",
-      "r-pib-sir25",
-      "l-cpim-sir26"
+      "k-aj-blo25"
+     ]
+    },
+    {
+     "t": "By the middle of December at least 33 of these officers had died, a research group counted. At least nine of them had ended their lives, and some left letters about the pressure of the work. The Commission answered that the work was “not overburdening at all”. It doubled the pay and gave some states more time. It also showed a film in which officers danced to get rid of the strain, and that made many angry.",
+     "s": [
+      "k-aj-blo25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Under the banyan tree",
+   "d": "November 2025",
+   "p": [
+    {
+     "t": "At Hakimpur, where West Bengal ends, people with bags sat under a banyan tree and asked to be let out. Shahin Bibi had come from Khulna in Bangladesh because she was poor, and had cleaned houses in Kolkata. “I have no proper documents”, she said, and she had her small child with her. Many had bought themselves Indian cards from middlemen. Imran Gazi said that he had voted in four elections. About 1,200 people went back to Bangladesh there within six days. For the BJP this was the proof: the government of the state had let them in for their votes, it said. How many foreigners stood on the lists, the Commission has never published.",
+     "s": [
+      "n-dh-hakim25",
+      "r-bhalla26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The first was in 1952",
+   "d": "10 December 2025",
+   "p": [
+    {
+     "t": "The opposition had demanded a debate, and in December the lower house held it. There had been such revisions since 1952, {amit-shah|Amit Shah} reminded it, and nobody had called them theft. The Commission did it, and not the government. The dead went out, those of eighteen came in, and “a voter should not be able to vote in more than one place”. Foreigners were to choose neither the Parliament nor the assemblies of the states.",
+     "s": [
+      "w-sir",
+      "r-pib-sir25"
+     ]
+    },
+    {
+     "t": "In Uttar Pradesh the new list was shorter by about two crore names, more than one in eight. There it was the chief minister of the BJP who worried in public, because most of the gaps were in the seats of his own party. In the constituencies of forty of his ministers more names were gone than the votes by which they had won. In Lakshadweep 206 names were missing.",
+     "s": [
+      "w-sir",
+      "n-fpj-up26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A letter for Amartya Sen",
+   "d": "January 2026",
+   "p": [
+    {
+     "t": "In West Bengal a computer compared the forms with the list of 2002 and found “logical discrepancies” with 1.36 crore people. One of them was past ninety and had a Nobel prize. The economist Amartya Sen got a letter at his house in Santiniketan: his parents were less than fifteen years older than he was, it said, and he was to come on 16 January at noon. It was a spelling mistake, the Commission found out, and he could stay at home. “Like many Indian citizens born in rural India, I do not have a birth certificate”, said Sen.",
+     "s": [
+      "k-dh-ballot26",
+      "n-sab-notice26"
+     ]
+    },
+    {
+     "t": "A former head of the navy got such a letter in Goa, and in Kolkata the cricketer Mohammed Shami. Shami came. “If called 10 times, I will come and prove my citizenship on every single occasion”, he said. The Supreme Court ordered that the names be hung up, so that everybody could see whom the computer doubted.",
+     "s": [
+      "n-sab-notice26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man who ran the booth",
+   "d": "April 2026",
+   "p": [
+    {
+     "t": "Sixty lakh of these cases went to judges. In April, two weeks before the election, 27 lakh of these people were struck off. They could appeal, and there were 19 tribunals for it, all of them in Kolkata. A man of 68 died on the way there. In Malda a crowd held seven of the judges captive for hours. “Who will vote then?”, {mamata-banerjee|Mamata Banerjee} asked at a rally where more than half of the hands were up.",
+     "s": [
+      "k-dh-ballot26",
+      "k-quint-27l26"
+     ]
+    },
+    {
+     "t": "On 23 April 2026 the teacher Akhtar Ali was in charge of a polling station in Hariharpara. He checked who was on the list. He was not on it himself. His father’s name had been spelt wrong in 2002. “The irony is that I received the letter for becoming a Presiding Officer after I was deleted from the electoral roll”, he said.",
+     "s": [
+      "k-quint-ali26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine out of ten",
+   "d": "May to August 2026",
+   "p": [
+    {
+     "t": "The BJP won the state for the first time, with 207 of 294 seats. The Trinamool had counted out before that 91 lakh names had gone in all, more than the 65 lakh votes that had lain between the two parties in 2021. The economist Surjit Bhalla worked it out afterwards: the missing names might have cost the Trinamool some 13 seats, but not the state.",
+     "s": [
+      "n-samb-2026",
+      "k-dh-ballot26",
+      "r-bhalla26"
+     ]
+    },
+    {
+     "t": "By August the tribunals had decided 82,782 appeals, and in more than nine out of ten the voter was put back. That was two in a hundred of all the appeals. More than 37 lakh were still waiting. Most of these did not come from people who wanted to get back on the list; they asked for others to be struck off. And three in four of those whom the judges had removed had not gone to a tribunal at all.",
+     "s": [
+      "n-wire-trib26",
+      "n-wire-31l26"
      ]
     }
    ]
@@ -63,25 +205,87 @@
    "d": "27 May 2026",
    "p": [
     {
-     "t": "After 29 days of hearings two judges, Chief Justice Surya Kant and Joymalya Bagchi, decide: the Commission may do it. It serves free and fair elections. It may look at whether somebody is a citizen, but only for the list; whether he really is one, others decide. By then the third round has begun, with sixteen more states.",
+     "t": "After 29 days of hearings the Chief Justice Surya Kant and Justice Joymalya Bagchi decided. The Commission may do it, and it serves free and fair elections. It may look at whether somebody is a citizen, but only for the list. Whether he really is one, others decide. Whoever stood on the old list has the presumption on his side. That the Commission had gone another way than in earlier years did not make the exercise invalid. The CPI(M) called the judgment “a travesty of justice”. By then the third round had begun, with sixteen more states and 36 crore voters.",
      "s": [
       "k-sco-sir26",
+      "k-tnm-sir26",
+      "l-cpim-sir26",
+      "w-sir"
+     ]
+    },
+    {
+     "t": "In Tamil Nadu, where 74 lakh names had gone, {m-k-stalin|M. K. Stalin} did not give up. In October he asked the President to dismiss the head of the Commission, which was not “a personal body” of one man.",
+     "s": [
       "w-sir",
-      "k-tnm-sir26"
+      "n-dc-stalin26"
      ]
     }
    ]
   },
   {
-   "h": "Arrested three times",
-   "d": "October to December 2026",
+   "h": "Three on the top floor",
+   "d": "September 2026",
    "p": [
     {
-     "t": "In October 2026 the count is 13.39 crore names. The opposition marches in Delhi and wants the head of the Commission, Gyanesh Kumar, to resign. Rahul Gandhi is taken away by the police three times in two days and let go again. The Commission and the government reject the charges: whoever is entitled can have himself entered. Now 48 questions of the opposition to the Commission lie before the Supreme Court.",
+     "t": "Three people lead the Election Commission. In September the Indian Express reported that two of them, Sukhbir Singh Sandhu and Vivek Joshi, had objected in writing at least fourteen times within ten months. Decisions had been taken without their knowledge, they had noted. One objection was about a form. Whoever wanted to be entered anew was suddenly asked whether a parent or a grandparent had stood on the old list. Sandhu called that “unauthorised”. Gyanesh Kumar had been the first head of the Commission to be chosen under a law of 2023 that had put a minister in the place of the Chief Justice. Rahul Gandhi sat in that committee as well, and he had taken no part in the choice.",
+     "s": [
+      "n-out-obj26",
+      "w-gyan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three times in two days",
+   "d": "October 2026",
+   "p": [
+    {
+     "t": "On 6 October the opposition marched through Delhi. The police took Rahul Gandhi away, let him go and took him away again, three times within two days. “Gyanesh Kumar will have to resign”, he called. The young people who called themselves after the cockroach, and who had driven out a minister in summer, marched on 10 October. Three of their leaders were arrested when they tried to enter the square for protests. “Jailing youth for it is an act of cowardice”, wrote Rahul Gandhi, whose party had stayed away from their march.",
+     "s": [
+      "n-aj-2026-10-07",
+      "n-out-jantar26"
+     ]
+    },
+    {
+     "t": "The Commission answered with a figure. It had looked at 95.40 crore names and struck off 13.39 crore. They were absent, moved, dead or entered twice, and whoever was left out wrongly could have himself entered. That it had helped the BJP, it denied, and so did the government.",
      "s": [
       "n-out-2026-10-07",
-      "n-aj-2026-10-07",
-      "n-dh-2026-11-17"
+      "n-aj-2026-10-07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Almost nothing?",
+   "d": "17 October 2026",
+   "p": [
+    {
+     "t": "Were the names thrown out rightly or wrongly? Surjit Bhalla compared the lists with the number of adults whom India must have by the census and the registers of births and deaths. Where the lists were final, 5.8 crore names had gone, and 5.1 crore of them had to go. About 70 lakh people were missing who should have been there, fifty lakh of them in West Bengal alone. That was far less than the opposition claimed, he wrote, but “not quite nothing”. In West Bengal Muslims were 27 in a hundred adults, and two thirds of those whom the judges struck off. He put it down to a bad rule and not to a plan.",
+     "s": [
+      "r-bhalla26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "48 questions",
+   "d": "15 October to 31 December 2026",
+   "p": [
+    {
+     "t": "Before the Supreme Court lay a petition by leaders of a dozen parties. They had sent along 48 questions. Who decided, and on which day, and who was against it? All three had agreed, said the Commission in writing; to the questions it had “serious reservations”. The judges wanted to hear that on 9 December, and then they put it off until after the new year.",
+     "s": [
+      "n-ll-48q26",
+      "n-neta-26"
+     ]
+    },
+    {
+     "t": "On 29 December the list of Jharkhand was finished. There too a computer had found something strange about 45 lakh people. They had all got letters, and for 44 lakh of them everything was in order. In Telangana almost one in five was missing, and of 73 lakh who had been struck off in summer, some ten thousand had come back. By the last day of the year 13.8 crore names had been struck off in 31 states and territories, one in seven. Delhi was to follow at the end of January 2027, and after it Himachal Pradesh, Jammu and Kashmir and Ladakh.",
+     "s": [
+      "n-dh-jhar26",
+      "n-vb-tel26",
+      "n-samb-2026",
+      "n-neta-26",
+      "w-sir"
      ]
     }
    ]
@@ -89,7 +293,7 @@
  ],
  "news": [
   {
-   "at": 4,
+   "at": 12,
    "s": [
     "n-aj-2026-10-07"
    ],
@@ -107,7 +311,7 @@
    "front": 1
   },
   {
-   "at": 4,
+   "at": 12,
    "s": [
     "n-out-2026-10-07"
    ],
