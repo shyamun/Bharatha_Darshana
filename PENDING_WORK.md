@@ -38,11 +38,11 @@ Chapter 6 (1977–1984) is written: thirteen events at the Centre and fourteen s
 
 Chapter 7 (1984–1989) is written: thirteen events at the Centre and thirteen stories from the states (Gujarat, Odisha, Andhra Pradesh, Assam, West Bengal, Mizoram, Goa, Jammu and Kashmir, Uttar Pradesh, Rajasthan, Tamil Nadu, Karnataka, Bihar). Version 0.11. It ends on 2 December 1989, when V. P. Singh was sworn in. All twenty-six are told in full by now.
 
-The 180 events of Chapters 2 to 8 (and *Travancore* in Chapter 1) were told at their full length on 1 and 2 January 2027, about 1,850 words each on average. Those of Chapter 8 are the shortest, about 1,620 words. Every sentence rests on a page that was opened. Still to be done for them: a second reader for the Kannada, and a look at every page in a real browser. The pages of these chapters themselves are still short.
+The 209 events of Chapters 2 to 9 (and *Travancore* in Chapter 1) were told at their full length on 1 and 2 January 2027, about 1,830 words each on average. Those of Chapter 8 are the shortest, about 1,620 words, then those of Chapter 9, about 1,670. Every sentence rests on a page that was opened. Still to be done for them: a second reader for the Kannada, and a look at every page in a real browser. The pages of these chapters themselves are still short.
 
 Chapter 8 (1989–1998) is written: fifteen events at the Centre and twelve stories from the states (Jammu and Kashmir, Chhattisgarh, Maharashtra, Gujarat, West Bengal, Karnataka, Tamil Nadu, Uttarakhand, Uttar Pradesh, Punjab, Rajasthan, Bihar). Version 0.12. It ends on 19 March 1998, when Atal Bihari Vajpayee was sworn in. All twenty-seven are told in full by now.
 
-Chapter 9 (1998–2004) is written: sixteen events at the Centre and thirteen stories from the states (Delhi, Odisha, Bihar, West Bengal, Telangana, Manipur, Maharashtra, Tamil Nadu, Gujarat, Jammu and Kashmir, Haryana, Kerala, Uttar Pradesh). Version 0.13. It ends on 22 May 2004, when Manmohan Singh was sworn in.
+Chapter 9 (1998–2004) is written: sixteen events at the Centre and thirteen stories from the states (Delhi, Odisha, Bihar, West Bengal, Telangana, Manipur, Maharashtra, Tamil Nadu, Gujarat, Jammu and Kashmir, Haryana, Kerala, Uttar Pradesh). Version 0.13. It ends on 22 May 2004, when Manmohan Singh was sworn in. All twenty-nine are told in full by now.
 
 Chapter 10 (2004–2014) is written: seventeen events at the Centre and fourteen stories from the states (Gujarat, Bihar, Chhattisgarh, Maharashtra, West Bengal, Tamil Nadu, Uttar Pradesh twice, Odisha, Jammu and Kashmir, Karnataka, Assam, Kerala, Telangana). Version 0.14. It ends on 26 May 2014, when Narendra Modi was sworn in.
 
