@@ -246,6 +246,11 @@ Still open:
 
 - No good source was found yet for the symbol of the Praja Parishad and the GNLF. The page says so.
 - The pictures are listed in `content/symbols.json`, each with its maker, its licence and the page it comes from. No picture that is free to use was found for the VHP (its emblem is under copyright), the Razakars (the known photographs belong to LIFE) and the Praja Parishad, nor for two symbols of the 1970s, the horse of the Kerala Congress and the flower of the All Party Hill Leaders’ Conference. Those two are still drawings made for this site, in `assets/js/symbols.js`. The ABVP, whose emblem is under copyright too, is shown with a photograph of a march.
+- **Symbols in colour.** 39 parties show their symbol in colour. Each coloured picture was looked at, and it shows the symbol that the lists give for that party. Whether it is free to use rests on what its page on Wikimedia Commons says, also where it comes from the logo of a party. These stay black and white, because no free picture in colour was found:
+  - parties of today: the CPI, the CPI(ML) Liberation, the Jana Sena, the PPA, the AGP, the LJP, the INLD, the PDP, the Kerala Congress (M), the RSP, the PWP, the MNF, the ZPM, the N.R. Congress, the SKM, the TVK, the VCK, the IPFT, the RLD and the Forward Bloc
+  - symbols of earlier days: the calf and cow and the two bullocks of the Congress, the Hindu Mahasabha, the Socialists, the PSP, the Scheduled Castes Federation and the RPI, the Ram Rajya Parishad, the Jana Sangh, the Jharkhand Party, the Ganatantra Parishad, the APHLC, the Bangla Congress, the Congress (O), the wheel with the farmer of the Lok Dal and the Janata Party, and the Samata Party
+  - in colour only under copyright, on Wikipedia: the DMK, the MGP, the Muslim League (IUML) and the SSP
+  - Three coloured pictures on Commons were left out because they were made with AI, two of the CPI(ML) Liberation and one of the CPI.
 - The symbols of 1951 rest on a blog that repeats the list of the Election Commission. Its own list of that year was not found as text. The lists of 1975, 1979, 1989, 2016, 2023 and 2024 were read at the source.
 - Recognised parties that act in no story and led no government are not in the list yet, for example the RLP, the Goa Forward Party, the DMDK and Apna Dal.
 

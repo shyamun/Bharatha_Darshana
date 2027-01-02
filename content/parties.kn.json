@@ -123,7 +123,7 @@
    "group": "ambedkar-parties",
    "symbols": [
     {
-     "icon": "elephant",
+     "icon": "elephant_bsp",
      "k": "ಆನೆ",
      "s": [
       "p-eci-2023"
@@ -194,7 +194,7 @@
    "state": "andhra-pradesh",
    "symbols": [
     {
-     "icon": "bicycle",
+     "icon": "bicycle_tdp",
      "k": "ಸೈಕಲ್",
      "s": [
       "p-eci-2024"
@@ -538,7 +538,7 @@
    "group": "national-conference",
    "symbols": [
     {
-     "icon": "plough",
+     "icon": "plough_nc",
      "k": "ನೇಗಿಲು",
      "s": [
       "p-eci-1979",
@@ -585,7 +585,7 @@
    "state": "jharkhand",
    "symbols": [
     {
-     "icon": "bow_arrow",
+     "icon": "bow_arrow_jmm",
      "k": "ಬಿಲ್ಲು ಬಾಣ",
      "s": [
       "p-eci-2024"
@@ -735,7 +735,7 @@
    "group": "shiv-sena",
    "symbols": [
     {
-     "icon": "bow_arrow",
+     "icon": "bow_arrow_shiv_sena",
      "k": "ಬಿಲ್ಲು ಬಾಣ",
      "when": "1989ರಿಂದ",
      "s": [
@@ -759,7 +759,7 @@
    "group": "shiv-sena",
    "symbols": [
     {
-     "icon": "torch",
+     "icon": "torch_ubt",
      "k": "ಉರಿಯುವ ಪಂಜು",
      "when": "2022ರಿಂದ",
      "s": [
@@ -974,7 +974,7 @@
    "state": "nagaland",
    "symbols": [
     {
-     "icon": "cock",
+     "icon": "cock_npf",
      "k": "ಹುಂಜ",
      "s": [
       "p-eci-2024"
@@ -1141,7 +1141,7 @@
    "group": "dravidian-parties",
    "symbols": [
     {
-     "icon": "two_leaves",
+     "icon": "two_leaves_aiadmk",
      "k": "ಎರಡು ಎಲೆಗಳು",
      "s": [
       "p-eci-1975",
@@ -1329,7 +1329,7 @@
    "group": "janata-dal",
    "symbols": [
     {
-     "icon": "bicycle",
+     "icon": "bicycle_sp",
      "k": "ಸೈಕಲ್",
      "s": [
       "p-eci-2024"
@@ -1716,7 +1716,7 @@
    "group": "swatantra",
    "symbols": [
     {
-     "icon": "star_1962",
+     "icon": "star_swatantra",
      "k": "ನಕ್ಷತ್ರ",
      "when": "1962ರಿಂದ",
      "s": [

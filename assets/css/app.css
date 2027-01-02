@@ -405,7 +405,7 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 .party { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: 0 1rem; padding-block: 1.1rem 1.2rem; border-top: 1px solid var(--line); break-inside: avoid; }
 /* a symbol, a flag or a photograph. Black lines need a white ground in the dark mode too */
 .emblem { align-self: start; flex: none; width: 5rem; height: 5rem; display: grid; grid-template: 100% / 100%; place-items: center; padding: .4rem; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-.emblem img { display: block; width: 100%; height: 100%; object-fit: contain; } .emblem.photo { padding: 0; } .emblem.photo img { object-fit: cover; }
+.emblem img { display: block; width: 100%; height: 100%; object-fit: contain; } span.emblem.full { padding: 0; } .emblem.full img { object-fit: cover; }
 .emblem.none { background: var(--wash); border: 0; color: var(--ink2); font-size: 1.5rem; opacity: .75; }
 .emblem.drawn { --ground: #fff; color: #111; } .symbol { display: block; width: 100%; height: 100%; fill: currentColor; } .symbol [fill="#fff"] { fill: var(--ground); } .symbol [stroke="#fff"] { stroke: var(--ground); }
 .named { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.25rem; } .named > div { flex: 1 1 14rem; min-width: 0; } .named > div > * + * { margin-top: .8rem; } .named .emblem { width: 6.5rem; height: 6.5rem; padding: .55rem; }

@@ -96,11 +96,11 @@ export const picture = (person, size = 120) => person.img
   : `<span class="letters" aria-hidden="true">${esc(initials(person.name))}</span>`;
 
 // The election symbol of a party, or the flag, the emblem or a photograph of a group without one. They stand on white in the dark
-// mode too, because most are black lines. all is content/symbols.json; two symbols of which no picture was found are drawn.
+// mode too, because many are black lines. full: a picture with a ground of its own colour fills the box. all is content/symbols.json; two symbols of which no picture was found are drawn.
 export function emblem(name, all) {
   const pic = all[name];
   if (!pic) return `<span class="emblem drawn"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true">${SYMBOLS[name]}</svg></span>`;
-  return `<span class="emblem${pic.photo ? ' photo' : ''}"><img src="${esc(pic.src)}" alt="" width="${pic.w}" height="${pic.h}" loading="lazy" decoding="async"></span>`;
+  return `<span class="emblem${pic.photo || pic.full ? ' full' : ''}"><img src="${esc(pic.src)}" alt="" width="${pic.w}" height="${pic.h}" loading="lazy" decoding="async"></span>`;
 }
 
 // A place where a very long name (Namboodiripad) may be divided with a hyphen when a card is narrow.
