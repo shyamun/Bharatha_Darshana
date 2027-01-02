@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *The hills of Kandhamal* (Chapter 10, Odisha), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 172 more, on 2 January 2027.
 
 **Next:**
 
-1. The event *The hills of Kandhamal* (Chapter 10, Odisha).
-2. The event *A summer of stones* (Chapter 10, Jammu and Kashmir).
-3. The event *Four hundred thousand on the road* (Chapter 10, Assam).
-4. The event *Killed for leaving* (Chapter 10, Kerala).
-5. The event *Neighbours in the sugar cane* (Chapter 10, Uttar Pradesh).
+1. The event *A summer of stones* (Chapter 10, Jammu and Kashmir).
+2. The event *Four hundred thousand on the road* (Chapter 10, Assam).
+3. The event *Killed for leaving* (Chapter 10, Kerala).
+4. The event *Neighbours in the sugar cane* (Chapter 10, Uttar Pradesh).
+5. The event *The twenty-ninth state* (Chapter 10, Telangana).
 
 **How far:** 285 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 9: 29 of 29. Chapter 10: 25 of 31. Chapter 13: 32 of 32.
 
