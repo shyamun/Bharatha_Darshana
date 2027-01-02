@@ -1,5 +1,6 @@
 {
  "id": "goa-1987",
+ "full": "2027-01-02",
  "chapter": 7,
  "n": 7,
  "state": "goa",
@@ -26,24 +27,125 @@
  "oneLine": "Goa is ruled from Delhi and quarrels over its language. Rajiv Gandhi sets the order: first agree on the language, then you get your state.",
  "story": [
   {
-   "h": "Konkani or Marathi",
-   "d": "1961 to 1985",
+   "h": "The language of the servants",
+   "d": "1684 to 1961",
    "p": [
     {
-     "t": "Until 1961 Goa belonged to Portugal. People there speak Konkani. But many Hindus learned to read and pray in Marathi, and there is the wish to join Maharashtra. In 1967 the voters turned that down. Since then the friends of Konkani demand that it becomes the language of the offices. The government in Panaji puts them off.",
+     "t": "Goa belonged to Portugal for more than four hundred and fifty years. Its people spoke Konkani. In 1684 the viceroy forbade it. Within three years all were to speak Portuguese, or go to prison. That did not work, but the rulers tried it again and again. In the schools of the church children were not allowed to speak it. Rich Christians turned to Portuguese and educated Hindus to Marathi. Konkani was called the language of the servants.",
      "s": [
+      "w-konkagit",
+      "w-goapoll"
+     ]
+    },
+    {
+     "t": "In December 1961 Indian soldiers marched in, and the rule of Portugal was over. Goa did not become a state. Together with Daman and Diu, two small places far to the north, it became a territory ruled from Delhi.",
+     "s": [
+      "p-ls-1987-05-11",
+      "w-goapoll"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The flower and the two leaves",
+   "d": "1963 to 1967",
+   "p": [
+    {
+     "t": "Where did Goa belong? The party that won the first election wanted to join it to Maharashtra. Konkani was only a dialect of Marathi, its people said, and Goa was too small to live alone. The others, Christians above all but Hindus as well, were afraid of losing their jobs and their ways. On 16 January 1967 the Goans were asked. On the ballot paper stood a flower for Maharashtra and two leaves for Goa by itself. The leaves won by 34,021 votes.",
+     "s": [
+      "w-goapoll"
+     ]
+    },
+    {
+     "t": "A newspaper in Marathi had helped the leaves to win. In it Uday Bhembre, a young lawyer, wrote a column that made many people think again. When the result was known, crowds danced in Panaji until the police drove them apart with tear gas. But the losers went on governing in Panaji. They made Marathi compulsory in the schools. And Goa was still not a state.",
+     "s": [
+      "w-goapoll",
       "w-konkagit"
      ]
     }
    ]
   },
   {
-   "h": "Roads dug up",
-   "d": "1986",
+   "h": "A promise before every election",
+   "d": "1975 to 1985",
    "p": [
     {
-     "t": "In 1986 patience is at an end. A movement called “the voice of the Konkani people” blocks the roads. On 18 December a huge crowd gathers in Panaji. In villages young people dig up the asphalt at night. The police shoot. Seven people who fought for Konkani die, one of them the young Floriano Vaz in Margao. The other side demands the same rank for Marathi.",
+     "t": "In 1975 the academy of letters in Delhi decided that Konkani was a language of its own. The Congress promised twice, in 1980 and in 1984, to make it the language of the offices, and to fight for a state. It won, and Pratapsingh Rane became chief minister. He put it off.",
      "s": [
+      "w-konkagit",
+      "k-herald-oll23"
+     ]
+    },
+    {
+     "t": "On 19 July 1985 Luizinho Faleiro stood up in the assembly. He was the only member of a small party. He brought in a bill of his own for Konkani and reminded the others of what they had all promised. Three members voted for it, Faleiro and Bhembre among them. “The Bill was treated in a despicable manner”, said Bhembre. Two days later the editor of a small Konkani newspaper came to his house. This could not be left as it was, he said.",
+     "s": [
+      "k-herald-faleiro23",
+      "k-goan-crusade16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "More than they had expected",
+   "d": "29 July 1985",
+   "p": [
+    {
+     "t": "The two thought of a march of writers and artists to the assembly. Perhaps two and a half thousand people would come. On 29 July 1985 far more came. At the landing stage by the river they broke through the line of the police. Between one thousand and three thousand let themselves be arrested, poets and actors among them. In the evening the movement had a name, Konkani Porjecho Avaz, the voice of the Konkani people. Writers were its leaders.",
+     "s": [
+      "k-goan-crusade16",
+      "k-herald-faleiro23"
+     ]
+    },
+    {
+     "t": "It wanted three things: Konkani in the offices, Goa as a state, and Konkani among the languages in the constitution of India. In November it filled the squares in Margao and in Panaji. Seventy-five thousand people are said to have come there, in a land of ten lakh.",
+     "s": [
+      "k-goan-crusade16",
+      "k-herald-faleiro23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two newspapers",
+   "d": "1985 and 1986",
+   "p": [
+    {
+     "t": "Not all Goans wanted that. Nearly everybody spoke Konkani at home. But most Hindus had learned to read, write and pray in Marathi, and many of them said that Marathi was their real language. They demanded the same rank for it. “Let this body break, let this head burst”, went their call, but nobody should stop singing the praise of Marathi. The editor of the newspaper Gomantak was their voice. The Herald was the fortress of Konkani.",
+     "s": [
+      "k-aguiar-konk",
+      "k-herald-ola",
+      "k-goan-statehood"
+     ]
+    },
+    {
+     "t": "John Aguiar was a young reporter of the Herald then. When the Congress decided in a closed hall that Konkani should come, he and a colleague had slipped in unseen. On the next morning only their two papers had the news. Later somebody from the other camp advised his father to take care of his son. Aguiar stopped going home and slept on the tables in the office.",
+     "s": [
+      "k-aguiar-konk"
+     ]
+    },
+    {
+     "t": "In Panaji people sat down on the great square, a new group every day, and ate nothing. Loudspeakers drove through the villages on jeeps. Again and again all of Goa was closed.",
+     "s": [
+      "k-aguiar-konk"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The roads of December",
+   "d": "December 1986",
+   "p": [
+    {
+     "t": "On 18 December 1986 the movement called the people to Panaji. On the next day it would be twenty-five years since the Portuguese had gone. Almost a lakh are said to have come. Before that Margao had been closed for more than a week. In the villages young people dug up the roads at night, piled up stones and burned tyres. At the crossing of Cortalim a great blockade brought all of Goa to a halt. For the first time in its history Goa saw the army in its streets.",
+     "s": [
+      "k-goan-crusade16",
+      "k-aguiar-konk"
+     ]
+    },
+    {
+     "t": "On 20 December a policeman from a troop from Gujarat shot Floriano Vaz, twenty-three years old, in a quarter of Margao. He came from one of the old tribes of Goa. The police said that a crowd had attacked them. A journalist who looked into the case spoke of murder in cold blood. In the evening the BBC reported his death before the Indian news agencies did, and Margao rose. Six more men who had fought for Konkani died in those days near Agassaim. Their names stand on the wall of the church there.",
+     "s": [
+      "w-florianovaz",
       "w-konkagit",
       "k-aguiar-konk"
      ]
@@ -51,28 +153,87 @@
    ]
   },
   {
-   "h": "The law",
+   "h": "“Solve your language problem first”",
+   "d": "Winter 1986",
+   "p": [
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} had been to Goa, and somebody had asked him about the state. “Solve your language problem first, and then we will immediately consider the demand of statehood”, he said. So everything hung on the one question. The chief minister was told from Delhi to bring in a law. Even ministers of his own had joined the people who were for Konkani. In the end the speakers of the two languages sat down together and found a sentence with which both could live.",
+     "s": [
+      "k-goan-statehood",
+      "k-herald-oll23",
+      "k-goan-crusade16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Half past three, twenty-five past four",
    "d": "4 February 1987",
    "p": [
     {
-     "t": "{rajiv-gandhi|Rajiv Gandhi} has let the Goans know that they must solve the question of language first, and then he would look at the question of a state. The two sides talk to each other. On 4 February 1987 the assembly makes Konkani, in the Nagari script, the official language. Marathi may be used in the offices as well.",
+     "t": "On 4 February 1987 at half past three in the afternoon the speaker sent the members out, so that the order of the day could be changed. At twenty-five past four they came back, and the law was on the table. Konkani became the official language. Marathi could be used in the offices as well, and Gujarati in Daman and Diu. Only one change was allowed, and it was about Marathi.",
      "s": [
-      "k-goan-statehood",
-      "w-konkagit",
+      "k-herald-faleiro23",
+      "w-konkagit"
+     ]
+    },
+    {
+     "t": "In the law stood one more word. Konkani meant Konkani in the Nagari script, the one in which Hindi is written. But many Christians in Goa write Konkani in Roman letters, and have their newspapers and plays in it. Faleiro asked that their script be named as well. The chief minister gave no answer. He walked out with two others, came back and voted for it all the same. It was twenty-one votes to eight.",
+     "s": [
+      "k-herald-faleiro23",
+      "k-herald-ola"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "310 to nothing",
+   "d": "11 May 1987",
+   "p": [
+    {
+     "t": "In May the Lok Sabha debated the new state for hours. {madhu-dandavate|Madhu Dandavate} recalled a saying of Mahatma Gandhi: Goa was a small pimple on the face of India, and it would go when India was free. He called it outdated that Delhi should still rule territories in a free country. Others recalled those who had been shot or locked up under the Portuguese. The home minister praised the Goans. They had quarrelled about a language, and not about religion.",
+     "s": [
+      "p-ls-1987-05-11"
+     ]
+    },
+    {
+     "t": "What was to become of Daman and Diu? Daman was a paradise of smugglers, said a member from Gujarat, and should go to Gujarat. Another wanted it for Maharashtra. They stayed under Delhi. Then the members voted: 310 for it, and nobody against.",
+     "s": [
       "p-ls-1987-05-11"
      ]
     }
    ]
   },
   {
-   "h": "The twenty-fifth state",
-   "d": "May 1987",
+   "h": "A girl with a lamp",
+   "d": "30 May 1987",
    "p": [
     {
-     "t": "On 11 May the Lok Sabha speaks about Goa for hours, and almost everybody welcomes the bill. {madhu-dandavate|Madhu Dandavate} calls it an outdated thing that Delhi still rules territories in a free country. On 30 May 1987 Goa becomes a state. Daman and Diu, far to the north, stay under Delhi.",
+     "t": "On 30 May 1987 Rajiv Gandhi came to Panaji and unveiled a plaque. Goa was the twenty-fifth state of India. A little girl had been chosen to greet him with a lamp on a tray. She did not really understand what it was all about, she said decades later. In a bookshop in the town people had argued about it for hours every day. Now ministers in Panaji could decide things for which they had had to ask in Delhi before. And the people of Daman no longer had to travel all the way to Goa to their offices.",
      "s": [
-      "p-ls-1987-05-11",
-      "w-konkagit"
+      "k-goan-statehood",
+      "p-ls-1987-05-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Which Konkani?",
+   "d": "1992 to 2026",
+   "p": [
+    {
+     "t": "In 1992 Konkani came into the constitution as well. All three wishes of 1985 were fulfilled. But the quarrel over the one word in the law has not ended. Writers who use Roman letters say that they have been left out of prizes, academies and posts ever since. “At no point was the issue of script raised”, one of them writes about the years of protest. And many of those who died had been among them. In 2024 and 2025 they marched and petitioned again. The government of the BJP in Panaji answered that it did not plan to change the law.",
+     "s": [
+      "w-goapoll",
+      "k-herald-ola",
+      "k-devd-goa24"
+     ]
+    },
+    {
+     "t": "Every year on 20 December people lay flowers at the bust of Floriano Vaz in Margao. His relatives said in 2015 that a post promised to the family had never come. And a third language has quietly overtaken the two. In the schools of the church in Goa the small children learn in English, and six out of ten of them are Hindus, a writer there reckons.",
+     "s": [
+      "w-florianovaz",
+      "k-scr-goaeng16"
      ]
     }
    ]
