@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '283b0563c559';
+self.VERSION = 'ff89a5febaf0';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -1521,6 +1521,7 @@ self.TONGUES = {
   "content/search/kn/cacca6.json",
   "content/search/kn/caccb0.json",
   "content/search/kn/caccb2.json",
+  "content/search/kn/caccb3.json",
   "content/search/kn/caccbe.json",
   "content/search/kn/caccbf.json",
   "content/search/kn/caccc6.json",
