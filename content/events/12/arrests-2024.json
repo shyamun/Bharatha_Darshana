@@ -1,5 +1,6 @@
 {
  "id": "arrests-2024",
+ "full": "2027-01-02",
  "chapter": 12,
  "n": 15,
  "when": "31 January 2024 to December 2026",
@@ -29,51 +30,217 @@
    "d": "31 January 2024",
    "p": [
     {
-     "t": "The Enforcement Directorate, ED for short, looks into dirty money. It answers to the government in Delhi. On 31 January 2024 it questions {hemant-soren|Hemant Soren}, chief minister of Jharkhand, about a piece of land in Ranchi. He hands the governor his resignation, and then he is arrested. He says that he has nothing to do with the land.",
+     "t": "The Enforcement Directorate, ED for short, looks for dirty money, and it answers to the government in Delhi. Its law is a hard one. Whoever is arrested under it gets bail only if a judge has reason to believe that he is not guilty. In Ranchi, the capital of Jharkhand, the ED was looking into a ring that was said to have forged the old land books. In the phone of an officer who kept those books it said it had found traces that led to the top of the state.",
      "s": [
-      "w-hemant",
-      "k-scr-soren26"
+      "k-scr-soren26",
+      "k-dc-soren24",
+      "w-hemant"
+     ]
+    },
+    {
+     "t": "There sat {hemant-soren|Hemant Soren}, chief minister and leader of the JMM, a party that had made the land of the Adivasis its cause. The ED said that 8.86 acres of land in Ranchi had come to him by fraud. Ten times it called him, and by its account he came twice. At the end of January it searched his house in Delhi and carried off 36 lakh rupees in cash and a costly car. Neither was his, he said. He went to the police himself and reported the officers: they had wanted to humiliate him and his whole community.",
+     "s": [
+      "k-scr-soren26",
+      "n-tri-soren24",
+      "w-hemant"
+     ]
+    },
+    {
+     "t": "On 31 January it questioned him for more than seven hours. Then he went to the governor, handed in his resignation and was arrested. “The one who does not go with Modi will go to jail,” said {mallikarjun-kharge|Mallikarjun Kharge} of the Congress. Soren had named his companion Champai Soren as his successor. But the governor took his time, and the alliance was afraid that the BJP would lure its members away. It wanted to fly them out to another state, and the plane could not take off in the bad weather. On 2 February Champai Soren took the oath.",
+     "s": [
+      "n-tri-soren24",
+      "n-scr-champai24"
      ]
     }
    ]
   },
   {
-   "h": "Delhi",
-   "d": "21 March 2024",
+   "h": "The liquor of Delhi",
+   "d": "2021 to 2024",
    "p": [
     {
-     "t": "{arvind-kejriwal|Arvind Kejriwal} has ignored nine summonses. He is to explain how Delhi gave out licences to sell liquor; money is said to have flowed to his party. On the evening of 21 March officers stand at his door. Never before has a chief minister been arrested in office. He does not resign and says that he will govern from the cell.",
+     "t": "{arvind-kejriwal|Arvind Kejriwal} had come into politics as a fighter against corruption. In 2021 his government in Delhi handed the sale of liquor to private dealers, with new licences and prices. The next year it took the rule back, because there was talk of favours. A man from the Congress had been among the first to complain. The ED and the federal police, the CBI, said that a group of dealers from the south had paid about 100 crore rupees for a rule to their taste, and that money from it had gone into his party’s election in Goa. His party denied it.",
      "s": [
-      "w-arrestak"
+      "n-gn-kejri26",
+      "w-arrestak",
+      "n-scr-approver24",
+      "n-scr-baillaw24"
+     ]
+    },
+    {
+     "t": "One after another they went to prison: in February 2023 Manish Sisodia, his deputy, in October Sanjay Singh, a member of Parliament, and in March 2024 K. Kavitha, a politician from Telangana. Kejriwal was called nine times, and nine times he did not go. The letters were against the law, he said. Whoever is called has to come, said the BJP.",
+     "s": [
+      "n-wire-kejri24",
+      "n-scr-baillaw24",
+      "n-air-patra24"
+     ]
+    },
+    {
+     "t": "On 21 March the High Court refused to protect him. Within hours officers stood at his door, and at nine in the evening they took him away, while his people shouted outside. Never before had a chief minister been arrested in office. In court the ED called him the “kingpin”. “Not a single rupee has been recovered,” said his minister Atishi. He did not resign; he would govern from jail.",
+     "s": [
+      "w-arrestak",
+      "n-wire-kejri24",
+      "r-org-kingpin24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man who changed sides",
+   "d": "March 2024",
+   "p": [
+    {
+     "t": "On the same day a list came out that the Supreme Court had forced into the open. It showed who had given money to which party through {#11-bonds-2017|electoral bonds}. Among the givers was a medicine firm from Hyderabad. One of its directors, Sarath Chandra Reddy, had been arrested in the liquor case in November 2022. Five days later his firm bought bonds for 5 crore rupees, and the BJP cashed them. In June 2023 he became a witness for the state. That autumn the firm gave the BJP another 25 crore.",
+     "s": [
+      "n-wire-kejri24",
+      "n-scr-approver24"
+     ]
+    },
+    {
+     "t": "At first this man had said that he did not know Kejriwal, and after months in jail he spoke against him, said Atishi. So the trail of the money led to the BJP. The firm had given to two other parties as well, before his arrest. That the gifts had bought him anything was her charge; no court has found it.",
+     "s": [
+      "n-scr-moneytrail24",
+      "n-scr-approver24"
      ]
     }
    ]
   },
   {
    "h": "An election with gaps",
-   "d": "March to June 2024",
+   "d": "February to June 2024",
    "p": [
     {
-     "t": "The Congress under {mallikarjun-kharge|Mallikarjun Kharge} says that its bank accounts are frozen because of old tax returns, and that this is meant to cripple it before the vote. The BJP answers that the party did not hand in its tax papers as it should have. In May the Supreme Court lets Kejriwal out for the campaign. On 2 June he goes back to jail.",
+     "t": "The vote was four weeks away. In February the tax office had already laid its hand on the accounts of the Congress. It wanted 210 crore rupees for the year 2018–19. A tribunal let the party use its accounts again, but 115 crore had to stay in them, and that, said its treasurer, was more than there was. “We have no money to campaign,” said {rahul-gandhi|Rahul Gandhi} on the day of Kejriwal’s arrest. His mother {sonia-gandhi|Sonia Gandhi} spoke of an effort to cripple the party. It was a routine matter, said people in the government, such as every citizen meets who does not pay.",
      "s": [
-      "n-aj-2024-03-21",
+      "n-scr-conglien24",
+      "n-aj-2024-03-21"
+     ]
+    },
+    {
+     "t": "At the end of March the bill rose to more than 3,500 crore. A few days before, the High Court had found that the tax office had good grounds to look again. But on 1 April the office promised the Supreme Court to take nothing until the vote was over. Abroad, too, people were watching. Berlin and Washington spoke of a fair trial for Kejriwal, and the foreign ministry in Delhi called the words from Berlin an interference in its courts.",
+     "s": [
+      "n-scr-congtax24",
       "w-arrestak"
+     ]
+    },
+    {
+     "t": "On 10 May the Supreme Court let Kejriwal out for three weeks, so that he could speak in the campaign. The ED had been against it: people would think that politicians get better treatment than others. On 2 June, two days before the count, he went back to jail. The BJP {#12-election-2024|lost its majority} in the country and stayed in power with its partners. Kejriwal’s party, too, did badly.",
+     "s": [
+      "n-sco-kejri24",
+      "w-arrestak",
+      "w-ge24"
      ]
     }
    ]
   },
   {
-   "h": "What the courts say",
-   "d": "June 2024 to December 2026",
+   "h": "The door opens, and shuts",
+   "d": "June to August 2024",
    "p": [
     {
-     "t": "In June 2024 a judge lets Soren go on bail: there is “reason to believe” that he is not guilty. In November he wins his state again. Kejriwal gets bail in September. In February 2026 a court in Delhi drops the case of the federal police against him and 22 others. It does not show even at first sight that there was a crime, says the judge. The police have appealed, and the High Court is still hearing them.",
+     "t": "On 28 June a judge in Ranchi let Soren go on bail after five months. There was “reason to believe” that he was not guilty, for nothing tied him to the land, directly or indirectly. “Very well reasoned,” said the Supreme Court, when the ED complained. But it added that this was only about bail and bound nobody in the trial. On 4 July he was chief minister again, and in November his alliance won the state with 56 seats.",
      "s": [
       "k-dc-soren24",
-      "w-hemant",
-      "w-arrestak",
-      "n-bs-2026-02-27",
-      "k-lawchakra26"
+      "n-ll-soren24",
+      "w-hemant"
+     ]
+    },
+    {
+     "t": "For Kejriwal the door opened and shut. On 20 June a judge let him out; the next day the High Court stopped it. On the 26th, minutes before the Supreme Court was to hear him, the CBI arrested him in the same matter. A “demand of justice”, said the BJP in Delhi. In July the Supreme Court let him go in the case of the ED, but he stayed inside because of the other one.",
+     "s": [
+      "n-sco-kejri24",
+      "n-tri-sachdeva24",
+      "w-arrestak"
+     ]
+    },
+    {
+     "t": "In August it freed Sisodia, after almost 17 months, and then Kavitha. The trial had not even begun. There were 493 witnesses to hear and some 50,000 pages to read. Nobody may be kept in jail as long as that without a judgment, the judges found: “bail is rule and jail is exception”. They also told the ED that a grave suspicion is not enough for an arrest.",
+     "s": [
+      "n-scr-baillaw24",
+      "n-gn-kejri26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A caged parrot",
+   "d": "September 2024 to February 2025",
+   "p": [
+    {
+     "t": "On 13 September the last door opened for Kejriwal. Both judges found that he had been held too long, but they did not agree on the arrest by the CBI. It had been lawful, held judge Surya Kant. Judge Ujjal Bhuyan did not think so. For 22 months the CBI had not needed him, and it woke only when he was about to go free. It had to show, he said, that it was not a “caged parrot”.",
+     "s": [
+      "n-scr-kejribail24",
+      "n-onm-parrot24"
+     ]
+    },
+    {
+     "t": "Now, of all times, Kejriwal resigned. “I will not sit on the chief minister’s chair till the people pronounce their verdict,” he said, and Atishi took his place. The verdict came in February 2025. The BJP won 48 of the 70 seats in Delhi, and he lost his own by 4,089 votes.",
+     "s": [
+      "n-scr-resign24",
+      "n-scr-kejrilost25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Not even at first sight",
+   "d": "February to December 2026",
+   "p": [
+    {
+     "t": "On 27 February 2026 judge Jitendra Singh in Delhi threw out the case of the CBI against Kejriwal, Sisodia, Kavitha and 20 others, before a trial had begun. On some 600 pages he wrote that no crime could be seen in the papers, and no plot either. He wanted the officer who had led the inquiry to answer for it. Kejriwal wept outside the court. “It was a completely bogus case,” he said, and accused {narendra-modi|Narendra Modi} and {amit-shah|Amit Shah} of a plot of their own.",
+     "s": [
+      "n-gn-kejri26",
+      "n-verd-courts26",
+      "n-wire-kejrihc26"
+     ]
+    },
+    {
+     "t": "The CBI went to the High Court the same day. This was an acquittal without a trial, it said. Judge Swarana Kanta Sharma found some of the words mistaken at first sight, and put the steps against the officer on hold. Kejriwal did not trust her; she had been at a meeting of a body close to the RSS. She refused to step aside, and he stayed away. In May she began a case of contempt of court against him, and passed the other matter on.",
+     "s": [
+      "n-wire-kejrihc26",
+      "n-scr-kejricont26"
+     ]
+    },
+    {
+     "t": "Another judge has heard the CBI to the end, and from 4 January 2027 it is the turn of the others, day by day. Until he decides, the ruling of February stands, and Kejriwal is not on trial in this case. The case of the ED hangs on the same answer: the High Court asked in March that it should wait.",
+     "s": [
+      "k-lawchakra26",
+      "n-verd-courts26",
+      "n-wire-kejrihc26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A trial in Ranchi",
+   "d": "2026",
+   "p": [
+    {
+     "t": "For Soren things went the other way. In June 2026 the special court in Ranchi refused to drop his case, and on 30 September it laid the charges before him and 16 others. All of it was false and he was innocent, he told the judge by video. That is the beginning of a trial, not a verdict. In another case he is accused of not coming when he was called; the Supreme Court stopped that one in February for the time being. The BJP told him to resign and face the trial. His party called the case made up. He is still chief minister. What the High Court said to his newest petitions, this page could not find.",
+     "s": [
+      "n-eest-soren26",
+      "k-scr-soren26",
+      "w-hemant"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who goes to jail",
+   "d": "2025 and 2026",
+   "p": [
+    {
+     "t": "In March 2025 a minister gave Parliament a number: in ten years the ED had opened 193 cases against politicians, and two had ended in a conviction. A newspaper had counted in another way: of 121 well-known politicians whom the ED had looked into up to 2022, 115 came from the opposition.",
+     "s": [
+      "n-dh-ed193",
+      "n-wire-130th25"
+     ]
+    },
+    {
+     "t": "In August 2025 Shah brought in an amendment to the constitution. A minister who sits in jail for thirty days on a grave charge would lose his office, and so would a chief minister or the prime minister. He spoke of “declining moral standards” in politics. Then an arrest would be enough to bring down an elected government, without any judgment, said the opposition, and it sent nobody to the committee. In July 2026 the committee put off its report. This page tells the story up to the end of 2026.",
+     "s": [
+      "n-wire-130th25",
+      "n-tsf-130th26"
      ]
     }
    ]
@@ -98,7 +265,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 4,
    "s": [
     "n-aj-2024-03-21"
    ],
@@ -144,6 +311,13 @@
     "t": "A court drops the case of the federal police against Kejriwal; the police appeal.",
     "s": [
      "n-bs-2026-02-27"
+    ]
+   },
+   {
+    "d": "30 September 2026",
+    "t": "The court in Ranchi lays the charges before Soren and 16 others.",
+    "s": [
+     "n-eest-soren26"
     ]
    }
   ],
