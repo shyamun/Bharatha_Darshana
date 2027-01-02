@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Fifty-nine clauses* (Chapter 5), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra), the event *A government gone in one evening* (Chapter 5, Tamil Nadu) and 5 more, on 2 January 2027.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 6 more, on 2 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *A man of the Jana Sangh in Islamabad* (Chapter 6).
 5. The event *Two words instead of two others* (Chapter 6).
 
-**How far:** 118 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 21 of 22.
+**How far:** 119 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22.
 
 ### Pages of the chapters
 
@@ -35,6 +35,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 2. The page of Chapter 2, *Making the Union*.
 3. The page of Chapter 3, *Nehru’s India*.
 4. The page of Chapter 4, *From Shastri to Indira*.
+5. The page of Chapter 5, *The Emergency*.
 
 **How far:** 0 of 13.
 
