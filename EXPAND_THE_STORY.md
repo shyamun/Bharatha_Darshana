@@ -9,19 +9,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The end of a long rule* (Chapter 9, West Bengal), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 110 more, on 2 January 2027.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 112 more, on 2 January 2027.
 
 **Next:**
 
 1. The event *Shining, says the poster* (Chapter 9).
-2. The event *The onion was after us* (Chapter 9, Delhi).
-3. The event *A car in the night* (Chapter 9, Odisha).
-4. The event *Huts in the forest* (Chapter 9, Kerala).
-5. The event *Held up from outside* (Chapter 10).
+2. The event *A car in the night* (Chapter 9, Odisha).
+3. The event *Huts in the forest* (Chapter 9, Kerala).
+4. The event *Held up from outside* (Chapter 10).
+5. The event *Ten rupees and a question* (Chapter 10).
 
-**How far:** 223 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 9: 24 of 29.
+**How far:** 225 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 9: 26 of 29.
 
 ### Pages of the chapters
 
