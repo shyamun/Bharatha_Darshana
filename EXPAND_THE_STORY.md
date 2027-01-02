@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The tenth oath* (Chapter 13, Bihar), on the branch `claude/events-from-the-end`, since 2 January 2027 (collecting the facts).
+**Being worked on:** The event *The tenth oath* (Chapter 13, Bihar), on the branch `claude/events-from-the-end`, since 2 January 2027 (writing the Kannada).
 
 **Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 75 more, on 2 January 2027.
 
