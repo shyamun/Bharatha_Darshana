@@ -1,5 +1,6 @@
 {
  "id": "shops-2012",
+ "full": "2027-01-02",
  "chapter": 10,
  "n": 14,
  "when": "14 September to 5 December 2012",
@@ -25,27 +26,96 @@
  "oneLine": "The government wants to let the great supermarkets of the world into India. A partner walks out, the shops close for a day, and Parliament votes.",
  "story": [
   {
-   "h": "A Friday in September",
-   "d": "14 September 2012",
+   "h": "Fifteen million small shops",
+   "d": "2011",
    "p": [
     {
-     "t": "India’s economy is growing more slowly and the state is short of money. So {manmohan-singh|Manmohan Singh} does what he has put off for a year. Diesel becomes dearer. And foreign chains like Walmart may own up to 51 per cent of supermarkets in India, if the state concerned agrees.",
+     "t": "Rice from the sack, soap from the shelf, and the bill goes into a notebook until pay day: that is the kirana, the small shop on the corner. In 2011 India had between 12 and 15 million of them, and about 40 million people lived by trade. Of every hundred rupees only six went to supermarkets. A shopkeeper in Delhi said that more than half his customers bought on credit. He doubted that an American chain would offer them that. Another, in Thane near Mumbai, was 72 years old. Every new big shop takes customers from him, he said, and an Indian one no less than a foreign one. So why this fuss about the foreigners?",
      "s": [
-      "w-retail",
-      "p-pm-2012-09-21",
-      "n-tri-2012-09-19"
+      "k-csm-walmart11",
+      "k-bt-kirana11",
+      "k-bs-kirana11"
+     ]
+    },
+    {
+     "t": "Indian companies had been opening supermarkets for years. Foreign ones might sell wholesale only. Walmart came to terms with the Indian firm Bharti in 2006, and a few years later the two supplied dealers from big halls. Even that was too much for many. The communists and the unions put it on the list for a general strike. A cloth dealer in Delhi compared Walmart to the East India Company, which had also come to trade.",
+     "s": [
+      "k-bs-fditime12",
+      "k-aj-wmsplit13",
+      "k-csm-wal06"
      ]
     }
    ]
   },
   {
-   "h": "“We will not be in UPA II”",
+   "h": "Who was for it, who against?",
+   "d": "2002 to 2010",
+   "p": [
+    {
+     "t": "The parties had long changed places on this question. In December 2002 the BJP governed, and {manmohan-singh|Manmohan Singh} led the opposition in the upper house. He wanted a promise from the finance minister that no foreigners would be let into the shops. He got it and reported it to the traders of Maharashtra. Ten years later {l-k-advani|L. K. Advani} brought out this letter. Two years later a paper of the BJP’s alliance spoke of a share of 26 per cent for foreigners. Then the BJP lost power and the Congress came. The communists supported it from outside and wanted nothing of the kind, so the plan stayed in the drawer.",
+     "s": [
+      "k-bs-adv02",
+      "k-quint-fdi15",
+      "k-bs-fditime12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirteen days",
+   "d": "24 November to 7 December 2011",
+   "p": [
+    {
+     "t": "On 24 November 2011 the government decided on it. Foreign chains might hold 51 per cent of supermarkets, but only in the 53 cities with more than a million people. Each had to bring at least 100 million dollars, half of it for cold stores, lorries and warehouses, and to buy about a third of its goods from small firms. The minister for trade promised ten million jobs in three years.",
+     "s": [
+      "k-whar-fdi11",
+      "w-retail",
+      "k-bt-kirana11"
+     ]
+    },
+    {
+     "t": "In Parliament hardly anything went on after that, so loud was the protest. On 1 December many traders closed their shops for a day, though by no means all. {uma-bharti|Uma Bharti} of the BJP was reported as saying that she would set fire to the first Walmart herself. But the government could bear all that. What it could not bear was the no of {mamata-banerjee|Mamata Banerjee}, for her party sat in it. On 7 December the minister put the decision on ice until all agreed.",
+     "s": [
+      "k-whar-fdi11",
+      "w-retail"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A Friday in September",
+   "d": "14 September 2012",
+   "p": [
+    {
+     "t": "All did not agree. But in the summer of 2012 the country was doing badly. The economy grew by little more than five per cent a year, after eight years with more than eight. It was feared that the agencies which judge the debts of states would soon call India a risky debtor. {#10-spectrum-2010|The scandals} were in the papers every day, and it was said that the government could decide nothing any more.",
+     "s": [
+      "k-gulf-slow12",
+      "n-tri-2012-09-19"
+     ]
+    },
+    {
+     "t": "So in the middle of September Singh did what he had put off. Diesel became five rupees dearer. Each household got only six cheap gas cylinders a year. And on Friday 14 September the foreign supermarkets were allowed after all, in every state that wanted them.",
+     "s": [
+      "p-pm-2012-09-21",
+      "w-retail",
+      "k-bs-fditime12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nineteen members leave",
    "d": "18 September 2012",
    "p": [
     {
-     "t": "{mamata-banerjee|Mamata Banerjee}, since the year before chief minister of West Bengal, gives the government three days. Then she takes her nineteen members out of it, for the sake of the small traders, she says. The government has lost its majority. On 20 September traders shut their shops. Eight opposition parties have called for it. In Delhi the president of the BJP and {sitaram-yechury|Sitaram Yechury} of the CPI(M) speak from the same platform.",
+     "t": "Mamata Banerjee, chief minister of West Bengal since the year before, set a date. Diesel, gas and shops: everything should be taken back. On 18 September she announced that her nineteen members would leave the government. She did not take a call from the Prime Minister. Now the government was without a majority. It lived on two parties from Uttar Pradesh that did not belong to it, those of {mulayam-singh-yadav|Mulayam Singh Yadav} and {mayawati|Mayawati}.",
      "s": [
-      "n-tri-2012-09-19",
+      "n-tri-2012-09-19"
+     ]
+    },
+    {
+     "t": "On 20 September eight opposition parties called the country to a strike. In Delhi the president of the BJP and {sitaram-yechury|Sitaram Yechury} of the CPI(M) protested at the same place, and there was some mockery about it. In Mumbai the trains and buses ran, because the festival of Ganesh was on. But the traders there kept their shops shut.",
+     "s": [
       "k-dom-bandh12"
      ]
     }
@@ -56,34 +126,140 @@
    "d": "21 September 2012",
    "p": [
     {
-     "t": "In the evening the Prime Minister speaks to the nation. “Money does not grow on trees”, he says. If India does not act, foreigners and Indians alike will stop putting money into it. The big shops, he promises, will help farmers and make millions of jobs.",
+     "t": "Next evening the Prime Minister spoke to the nation. “Money does not grow on trees”, he said. Cheap diesel, gas and kerosene cost the state more than schools and health together. In 1991 {#8-reforms-1991|the same fears} had been stirred up, and they had been wrong. A third of all fruit and vegetables rotted on the way, because there were no cold stores. The foreigners would build them. That the small shops would die was without any foundation: in Delhi there were three times as many as a few years before, in spite of the new malls. And no state was forced. But one state should not stop another that wanted a better life for its farmers.",
      "s": [
-      "p-pm-2012-09-21"
+      "p-pm-2012-09-21",
+      "k-out-bullet12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the farmers knew",
+   "d": "2008 to 2012",
+   "p": [
+    {
+     "t": "What would it mean for those who grow the vegetables? Several farmers’ unions were for it. A farmer gets about a third of what the customer pays, they said, and elsewhere two thirds. In Punjab some already supplied Walmart’s halls. A reporter went to see them. The company paid up to ten per cent more than the market and sent people with good advice. But one day it ordered two tons, and the next only half a ton. What did not please was rejected. One grower spoke of a new kind of middleman.",
+     "s": [
+      "w-retail",
+      "k-tw-farmers12"
+     ]
+    },
+    {
+     "t": "A study for the government had looked at the shops as early as 2008. Where a supermarket opens nearby, the small shop earns less at first, it found, but after some time this wears off. Of a hundred small shops about four closed each year, and not even two of them because of the big chains. Critics such as {murli-manohar-joshi|Murli Manohar Joshi} of the BJP feared for the livelihood of fifty million people.",
+     "s": [
+      "k-bs-kirana11",
+      "r-itv-sushma12",
+      "k-mp-shourie12"
      ]
     }
    ]
   },
   {
    "h": "253 to 218",
-   "d": "4 and 5 December 2012",
+   "d": "22 November to 7 December 2012",
    "p": [
     {
-     "t": "The Lok Sabha debates for two days. {sushma-swaraj|Sushma Swaraj} asks the house to throw the plan out. {mulayam-singh-yadav|Mulayam Singh Yadav} and {mayawati|Mayawati} speak against foreign shops, and then their members leave the hall before the vote. That saves the government, 253 to 218.",
+     "t": "In November Mamata Banerjee’s party wanted to bring the government down. For such a motion 54 members had to stand up, and only 21 did. The others did not want an election, they wanted a vote on the shops. After days of uproar they got it.",
+     "s": [
+      "k-gn-notrust12",
+      "k-bs-fditime12"
+     ]
+    },
+    {
+     "t": "{sushma-swaraj|Sushma Swaraj} put the motion that the decision be withdrawn. Who speaks against it must also vote against it, she demanded. Others worried about the potato farmers and about cheap goods from China. McDonald’s had come under the BJP, answered the minister for trade, and the Indian snack chains had grown all the more since. Mulayam Singh Yadav said that the government was sacrificing five crore traders and twenty crore farmers. Then, before the vote, first Mayawati’s 21 members went out and after them his own 22. So 253 votes were enough for the government, against 218.",
      "s": [
       "n-oi-2012-12-05",
-      "r-itv-sushma12",
-      "n-oi-2012-12-04"
+      "n-oi-2012-12-04",
+      "r-itv-sushma12"
+     ]
+    },
+    {
+     "t": "Was it about the CBI or about the shops, asked Sushma Swaraj. The federal police had for years been looking into the wealth of both leaders. Mayawati denied any fear: it was the BJP that had set the police on her when it governed. Two days later, in the upper house, she even voted with the government. It won there by 123 to 109. In 2013 the police closed their files on both of them. In her case the Supreme Court had called the whole inquiry unwarranted, and in his they said that they had found too little.",
+     "s": [
+      "k-tcn-mulayam12",
+      "k-bs-mayacbi12",
+      "k-bs-rsfdi12",
+      "k-dh-mayaclose13",
+      "k-scroll-mulcbi19"
      ]
     }
    ]
   },
   {
-   "h": "Nothing happens",
+   "h": "Twenty-five million dollars",
+   "d": "December 2012 to June 2019",
+   "p": [
+    {
+     "t": "Hardly had the votes been counted when a paper came out in Washington. Walmart had spent 25 million dollars since 2008 to win over American politicians, among other things for its way into India. Had money flowed in India as well? The houses were in uproar. Lobbying is not bribery, others replied. But the company was just then looking into suspicions in its own Indian business, and had sent five managers home.",
+     "s": [
+      "k-bs-lobby12"
+     ]
+    },
+    {
+     "t": "A former chief justice, Mukul Mudgal, was to clear it up. He was not satisfied with Walmart’s answers, but for lack of evidence he came to no conclusion. Certainty came only in June 2019, and from America. From 2009 to 2011, the authorities there found, middlemen of Walmart’s business in India had paid officials for permits. In the books it stood as “misc fees”. For this and for cases in Mexico, Brazil and China the company paid 282 million dollars.",
+     "s": [
+      "k-dh-mudgal14",
+      "p-doj-walmart19",
+      "p-sec-walmart19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Only one came",
+   "d": "October 2013 to 2014",
+   "p": [
+    {
+     "t": "In October 2013 Walmart parted from its Indian partner. It could not keep to the rule that a third of the goods must come from small Indian firms, it said, and it opened no shops. Only the British chain Tesco made use of the new law. In December 2013 it was allowed to put 110 million dollars into the supermarkets of the Tata group. In 2025 the chain had 78 shops.",
+     "s": [
+      "k-aj-wmsplit13",
+      "k-bs-tesco13",
+      "w-retail",
+      "w-trent"
+     ]
+    },
+    {
+     "t": "Eleven of the 28 states had said yes, most of them governed by the Congress. In January 2014 the new chief minister of Delhi, {arvind-kejriwal|Arvind Kejriwal}, took the yes of his city back. Rajasthan followed. In Chennai the authorities had sealed a big warehouse that was said to be meant for Walmart. Then came {#10-election-2014|the election}. The BJP promised in its programme to keep foreigners out of such shops.",
+     "s": [
+      "k-domb-aapfdi14",
+      "w-retail",
+      "k-quint-fdi15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The rule that nobody uses",
    "d": "2014 to 2024",
    "p": [
     {
-     "t": "In 2014 the BJP comes to power. It does not strike out the rule, but it lets it lie. Ten years later a business paper writes that it has remained on paper.",
+     "t": "{narendra-modi|Narendra Modi} won the election. His government did not strike out the rule, as the programme had said. It left it standing and did not use it. For food that is grown or made in India it even opened the door wide: such a shop may belong to a foreigner alone. In 2017 Amazon was allowed to bring 3,500 crore rupees for that. About the supermarkets a newspaper wrote ten years later that the law had remained on paper.",
      "s": [
+      "k-bs-fdi24",
+      "k-quint-fdi15",
+      "k-bs-food17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "By telephone",
+   "d": "2018 to 2026",
+   "p": [
+    {
+     "t": "The foreigners came all the same, but by another door. Whoever runs only a marketplace on the internet, where others sell, may belong wholly to foreigners. In 2018 Walmart bought 77 per cent of the Indian company Flipkart for 16 billion dollars. In dozens of cities traders demonstrated, far fewer than their federation had hoped for. Since 2019 the competition authority has been examining whether the great platforms favour certain sellers. In 2024 the agency Reuters reported that its investigators had found just that, with Amazon as well as with Flipkart.",
+     "s": [
+      "k-bs-fdi24",
+      "k-fort-flip18",
+      "k-star-cci24"
+     ]
+    },
+    {
+     "t": "Then firms came that deliver milk and bread within minutes. In one year about 200,000 corner shops had closed because of them, a federation of distributors said in 2024. In December 2026 a federation of retailers warned that it could be 18.5 lakh by 2031. These are their own figures, and nobody has checked them. At the same time there are more traders in the country than ever, says another federation: about nine crore.",
+     "s": [
+      "k-bs-quick24",
+      "k-bt-kirana26",
       "k-bs-fdi24"
      ]
     }
@@ -92,7 +268,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-tri-2012-09-19"
    ],
@@ -109,7 +285,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 8,
    "s": [
     "n-oi-2012-12-05"
    ],
@@ -128,6 +304,14 @@
  ],
  "facts": {
   "steps": [
+   {
+    "d": "24 November 2011",
+    "t": "The government allows foreign supermarkets and takes it back after two weeks.",
+    "s": [
+     "w-retail",
+     "k-whar-fdi11"
+    ]
+   },
    {
     "d": "18 September 2012",
     "t": "Mamata Banerjee leaves the government.",
@@ -154,6 +338,20 @@
     "t": "The Lok Sabha votes down the motion against foreign shops.",
     "s": [
      "n-oi-2012-12-05"
+    ]
+   },
+   {
+    "d": "7 December 2012",
+    "t": "The Rajya Sabha too votes for the government, 123 to 109.",
+    "s": [
+     "k-bs-rsfdi12"
+    ]
+   },
+   {
+    "d": "30 December 2013",
+    "t": "Tesco is the only foreign chain to get permission.",
+    "s": [
+     "k-bs-tesco13"
     ]
    }
   ],
@@ -413,6 +611,10 @@
   "sushma-swaraj",
   "murli-manohar-joshi",
   "mulayam-singh-yadav",
-  "mayawati"
+  "mayawati",
+  "narendra-modi",
+  "arvind-kejriwal",
+  "l-k-advani",
+  "uma-bharti"
  ]
 }
