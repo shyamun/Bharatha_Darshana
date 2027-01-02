@@ -1,8 +1,9 @@
 {
  "id": "caste-census-2025",
+ "full": "2027-01-02",
  "chapter": 13,
  "n": 5,
- "when": "30 April 2025 to December 2026",
+ "when": "30 April 2025 to 30 December 2026",
  "start": "2025-04-30",
  "place": "New Delhi",
  "touches": [
@@ -23,37 +24,167 @@
  "oneLine": "The last time all castes were counted, the British ruled. The government that did not want to ask decides to ask after all.",
  "story": [
   {
-   "h": "1931",
-   "d": "Until 2024",
+   "h": "The family of the sun",
+   "d": "1931",
    "p": [
     {
-     "t": "Every ten years India counts its people. All castes were counted for the last time in 1931; since independence only the Dalits and the Adivasis. How many belong to the backward castes nobody knows for sure, though seats and posts are set aside for them. The census of 2021 is put off because of the virus and then again and again. In 2023 {nitish-kumar|Nitish Kumar} counts the castes in Bihar alone. {rahul-gandhi|Rahul Gandhi} wants it for the whole country.",
+     "t": "In 1931 a counter asked a man from Coorg, who carried water for a living, for his caste. “Surryavamsa”, he answered, the family of the sun. Many used the day to rise a little. Herdsmen with quite different names called themselves Yadavs, and smiths, carpenters and masons all became Vishwakarmas. Almost two million people said that they had no caste, and nearly all of them lived in Bengal.",
+     "s": [
+      "n-dh-cast31"
+     ]
+    },
+    {
+     "t": "There were voices even then that said the counting itself kept the system alive. The commissioner of the census, J. H. Hutton, let them be overruled. An institution does not disappear, it was said, through the “mere denial of its existence”. It was the last time. In 1941 and in 1951 the count of the castes was planned, as it seems, and given up. From then on the census asked only the Dalits and the Adivasis.",
+     "s": [
+      "n-dh-cast31",
+      "n-ht-persists21",
+      "n-bs-forty26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Forty ways to write a name",
+   "d": "1979 to 2021",
+   "p": [
+    {
+     "t": "So India worked with old numbers. When {#6-mandal-1978|a commission reckoned} how many people belonged to the backward castes, it started from 1931 and came to 52 per cent. In May 2010 three leaders of these castes, {lalu-prasad|Lalu Prasad}, {mulayam-singh-yadav|Mulayam Singh Yadav} and {sharad-yadav|Sharad Yadav}, pressed the government in the lower house. {manmohan-singh|Manmohan Singh} promised a decision. “Yes, we will include it (caste) in this census”, said his minister {pranab-mukherjee|Pranab Mukherjee}.",
+     "s": [
+      "k-tp-code23",
+      "n-domb-2010"
+     ]
+    },
+    {
+     "t": "It was not put into the census. Instead the government had a count of its own made, and it went wrong. The counters had no list, they wrote down what they heard. More than 4.6 million names came together. The Mappilas of Kerala alone stood there in forty spellings, and some columns held numbers or an X. The result was never published.",
+     "s": [
+      "n-mor-secc26"
+     ]
+    },
+    {
+     "t": "In 2018 {rajnath-singh|Rajnath Singh}, now home minister for the BJP, announced that the backward castes would be counted in 2021. A year later the question was missing from the form, and in 2020 the government refused it outright. Such a count was “administratively extremely complex”, it told the Supreme Court in 2021. A list to choose from, it added, might have given better data.",
+     "s": [
+      "w-census27",
+      "n-mor-secc26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Number 26",
+   "d": "January 2023 to June 2024",
+   "p": [
+    {
+     "t": "Then {nitish-kumar|Nitish Kumar} did it in Bihar. In April 2023 the teacher Kahkshan left home at six in the morning and travelled fifteen kilometres to ask in a hundred homes. In the booklet stood 215 castes, each with a number. Rambaran Singh, 85 years old, was number 26, a Kushwaha. “Even if there is an advantage, I will hardly be alive by then”, he said. The answers went into a telephone, and another teacher complained that the program got stuck at the picture of Nitish Kumar’s face. For three months a court stopped the work, then it went on.",
+     "s": [
+      "w-biharcaste23",
+      "k-tp-code23"
+     ]
+    },
+    {
+     "t": "On 2 October 2023 the numbers were on the table. The castes that count as extremely backward were 36 per cent of the people, the other backward castes 27, the upper castes fewer than 16. Measured by their number the Kayasthas, an upper caste, had the most posts with the government. Every third household lived on less than 6,000 rupees a month. It “will give impetus to nationwide census”, said Nitish Kumar. Ravi Shankar Prasad of the BJP doubted the numbers and said that nobody had been to see his family.",
+     "s": [
+      "n-tri-bihar23",
+      "w-biharcaste23",
+      "k-tp-code23"
+     ]
+    },
+    {
+     "t": "Nitish Kumar raised the share of the reserved places to 65 per cent. The High Court in Patna struck that down in June 2024, for {#8-mandal-1990|since the quarrel over Mandal} the limit has been fifty.",
+     "s": [
+      "n-bs-patna24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two short films",
+   "d": "October 2023 to September 2024",
+   "p": [
+    {
+     "t": "{narendra-modi|Narendra Modi} spoke against it. On the very day of the numbers from Bihar he said that the opposition used to divide society by caste. In the election of 2024 {rahul-gandhi|Rahul Gandhi} and his allies demanded a count for the whole country. That was the thinking of “urban Naxals”, answered Modi in April. The words were filmed both times.",
+     "s": [
+      "n-dh-2025-05-26",
+      "w-census27"
+     ]
+    },
+    {
+     "t": "But in his own alliance two parties from Bihar wanted the count as well. In September 2024 the RSS met in Palakkad in Kerala. Its spokesman Sunil Ambekar said that the government might very well collect such numbers, for the good of those who had stayed behind. “It should not be used as a political tool for elections”, he added.",
+     "s": [
+      "n-bs-2024-09-02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A Wednesday in April",
+   "d": "30 April to 26 May 2025",
+   "p": [
+    {
+     "t": "On 30 April 2025 the papers were full of {#13-pahalgam-2025|the attack in Kashmir}, which was eight days old. That afternoon the minister Ashwini Vaishnaw stepped before the press with something else. The castes would be counted in the next census. The governments of the Congress “have always opposed caste census”, he said, and the counts of single states had been made for politics and without openness.",
+     "s": [
+      "n-dh-2025-04-30",
+      "r-org-caste25"
+     ]
+    },
+    {
+     "t": "“After 11 years of opposing it, they have suddenly announced this”, said Rahul Gandhi a few hours later. He was for it, but he wanted a date, and next he wanted the limit of fifty per cent to fall. Was it because of the election in Bihar? “I don’t speculate. I work on facts.” In May Modi praised the decision before the chief ministers of his alliance. The next day the Congress showed the two short films.",
+     "s": [
+      "n-dh-2025-04-30",
+      "n-dh-2025-05-26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The drawer in Bengaluru",
+   "d": "November 2024 to December 2026",
+   "p": [
+    {
+     "t": "Some states did not wait. In Telangana 103,000 people went from door to door for fifty days at the end of 2024. More than 56 per cent belonged to backward castes, they found. The Congress government there wanted to keep 42 per cent of the seats in villages and towns for them instead of 24. In October 2025 the High Court stopped it, because together with the other reserved seats it would have been 67 per cent.",
+     "s": [
+      "n-bs-2025-02-03",
+      "n-dh-telang42"
+     ]
+    },
+    {
+     "t": "In Karnataka a count of 2015 lay in a drawer for nine years. When it came out, the Lingayats and the Vokkaligas, the two most powerful castes, found themselves too small in it. The head of the Lingayats’ union said that nobody had ever come to his house. A union of toiling castes among the Lingayats had told its people to name only their caste, because more reserved places are open to them that way. Siddaramaiah, the chief minister, had everything counted again. The High Court let it happen, but nobody was to be forced to answer.",
+     "s": [
+      "k-tnm-three25",
+      "n-tnm-karn26",
+      "n-dh-karnhc25"
+     ]
+    },
+    {
+     "t": "The second count cost 6.35 billion rupees and had 54 questions. At the end of May 2026 the report was handed to Siddaramaiah, in his last days in office. It put the Muslims at about 14 per cent and the Lingayats at 11. Then it lay there again. “There is no stay. There is no injunction by the court”, Siddaramaiah reminded his successor in December.",
+     "s": [
+      "n-tnm-karn26",
+      "n-tnm-urge26",
+      "r-org-karn26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Walls, water, telephone",
+   "d": "January to September 2026",
+   "p": [
+    {
+     "t": "The census itself should have been held in 2021. The virus had stopped it, and then it was put off again and again. That had never happened since the British began it, not even in the war year 1941. More than 140 countries had counted their people by then, and of the ten largest only India and Nigeria had not. {amit-shah|Amit Shah} had announced the first census by mobile phone as early as 2019.",
      "s": [
       "w-census27"
      ]
-    }
-   ]
-  },
-  {
-   "h": "A Wednesday",
-   "d": "30 April 2025",
-   "p": [
+    },
     {
-     "t": "{narendra-modi|Narendra Modi} had been against it. In October 2023 he spoke of those who split society by caste, in April 2024 of the way of thinking of “urban Naxals”. A year later, eight days after an attack in Kashmir, his cabinet decides: the next census will ask for the caste. The minister Ashwini Vaishnaw says that it is the Congress that had always been against it. Rahul Gandhi is glad, and asks when.",
+     "t": "On 1 April 2026 the first round began, without paper. Modi filled in the form himself on a tablet. Thirty-one questions asked about walls, water, kitchens and latrines. Whoever wanted could answer alone on a website. The caste was not among the questions, except whether the head of the house was a Dalit or an Adivasi. “No caste column, so what will they count?”, {akhilesh-yadav|Akhilesh Yadav} had asked in January. It would come in the second round, said the ministry.",
      "s": [
-      "n-dh-2025-05-26",
-      "r-org-caste25",
-      "n-dh-2025-04-30"
+      "w-census27",
+      "n-inf-boycott26",
+      "k-baudh26",
+      "r-org-census26"
      ]
-    }
-   ]
-  },
-  {
-   "h": "Thirty-one questions",
-   "d": "2026",
-   "p": [
+    },
     {
-     "t": "The census becomes the first one on mobile phones. From April to September 2026 the houses are listed: walls, water, kitchen, telephone. Whoever wants can fill in the answers alone. In August the government names forty questions for the second round. Dalits and Adivasis choose their caste from a list. All others say a name, and it is written down as they say it.",
+     "t": "Much hung on the numbers. The seats in Parliament {#13-delimitation-2026|were to be shared out anew} by them, until both houses voted in December 2026 to take those of 2011.",
      "s": [
       "w-census27",
       "l-pd-memo26"
@@ -62,14 +193,85 @@
    ]
   },
   {
-   "h": "How does one write it?",
-   "d": "September 2026 to today",
+   "h": "As you say it",
+   "d": "August and September 2026",
    "p": [
     {
-     "t": "There is a quarrel about that. A count of the castes in 2011 is seen as full of faults. In September the assembly of Tamil Nadu speaks against writing down whatever is said, and Telangana wants the backward castes to be asked for by name. In Uttar Pradesh, where a new assembly will be elected in 2027, counters go from house to house in December 2026. Most of the country follows from 9 to 28 February 2027. The first numbers are expected late in 2027.",
+     "t": "On 14 August the forty questions for the second round stood in the gazette. One line read “SC/ST/Caste”. Dalits and Adivasis pick their caste from a list. With everybody else the counter writes what he is told. It was the way of 2011. That raised “serious doubts on intent”, wrote Jairam Ramesh of the Congress. Officials explained that the lists of the backward classes were “a list of classes and not a list of castes”. The workers in the tea gardens of Assam stood on them, for example, and some castes counted as backward in one state and as Dalits in the next. The names would be sorted afterwards. By whom, nobody said.",
      "s": [
+      "n-bs-forty26",
+      "l-pd-memo26",
+      "n-mor-secc26",
+      "k-civ-open26"
+     ]
+    },
+    {
+     "t": "On 8 September the assembly of Tamil Nadu asked for a list, and the members of the BJP voted for it too. Telangana followed. Unions of the backward castes did not accept the reason either: the state gave out certificates with the names of these castes, so it had to know them. The Communist Party (Marxist) had another worry: the counters also asked for identity cards and bank accounts. It feared that the census might be used to question who was a citizen.",
+     "s": [
+      "n-dtn-tn26",
       "w-census27",
+      "k-civ-flawed26",
+      "l-pd-memo26",
+      "n-bs-forty26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "First in the snow",
+   "d": "September 2026",
+   "p": [
+    {
+     "t": "The high valleys lie under snow in February. So counters climbed in September 2026 to the villages of Ladakh, and in the closed areas of the army they wrote on paper. On 6 October it was announced that Ladakh was the first to have finished. The first whole district was Kishtwar in the mountains of Jammu. So the first people whom a census asked for their caste again, after 95 years, lived in the Himalayas.",
+     "s": [
+      "n-tri-ladakh26",
+      "n-bs-forty26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hundred and forty houses",
+   "d": "December 2026",
+   "p": [
+    {
+     "t": "On 1 December it was the turn of Uttar Pradesh, Punjab, Goa and Uttarakhand, because new assemblies were to be elected there soon. {yogi-adityanath|Yogi Adityanath} opened it himself. His state was still planning with the numbers of 2011, he said, and he named the Musahars in the east, who had gone without the simplest things for decades. “If you have accurate and reliable data, your planning will be better.” His opponent Akhilesh Yadav promised a count of his own within three months if he won.",
+     "s": [
+      "n-ani-up26",
+      "n-mmt-dec26",
       "r-org-census26"
+     ]
+    },
+    {
+     "t": "Many of the counters were teachers. In the district of Mirzapur Mohammad Qasim had 140 houses on his list and had managed 36. A suspension followed. In Pratapgarh it was 26 teachers at once, and they had to go on counting all the same. In Kushinagar Bharat Singh Kushwaha, a helper teacher of 48, came back to his school from the census with a pain in the chest and died. Colleagues blocked the road and blamed the pressure. Those who had no house were to be counted last, in the night of 4 January 2027.",
+     "s": [
+      "n-au-mirz26",
+      "n-ibc-prat26",
+      "k-civ-open26",
+      "n-au-kush26",
+      "n-ani-up26",
+      "n-mmt-dec26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The open line",
+   "d": "28 November to 30 December 2026",
+   "p": [
+    {
+     "t": "On 28 November some 75 organisations of the backward castes had met on the Ramlila Maidan in New Delhi. “We will boycott the census until the government listens to us”, said the student leader Kiran Kumar. They wanted a column of their own and a list to choose from. On 14 December the Supreme Court agreed to hear Umesh Korram from Maharashtra, who wanted the same. The petition held the government’s own words of 2021 against it. It was given four weeks to answer.",
+     "s": [
+      "n-inf-boycott26",
+      "n-law-korram26"
+     ]
+    },
+    {
+     "t": "For the rest of India the count was fixed for 25 January to 28 February 2027, with 3.4 million helpers. Nobody has to prove his caste with a paper, the lower house was told on 29 December. The first numbers were expected late in 2027. Who would turn millions of names into a list, and by what rule, was still open.",
+     "s": [
+      "n-out-glitch26",
+      "w-census27",
+      "k-civ-open26"
      ]
     }
    ]
@@ -77,7 +279,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-dh-2025-04-30"
    ],
@@ -87,7 +289,7 @@
    ]
   },
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-dh-2025-05-26"
    ],
@@ -127,10 +329,10 @@
     ]
    },
    {
-    "d": "9 to 28 February 2027",
+    "d": "25 January to 28 February 2027",
     "t": "The people are to be counted in most of India.",
     "s": [
-     "w-census27"
+     "n-out-glitch26"
     ]
    }
   ],

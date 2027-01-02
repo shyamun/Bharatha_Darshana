@@ -11,7 +11,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 86 more, on 2 January 2027.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 118 more, on 2 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *A week in Kandahar* (Chapter 9).
 5. The event *Has it failed us, or we it?* (Chapter 9).
 
-**How far:** 199 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27.
+**How far:** 231 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 13: 32 of 32.
 
 ### Pages of the chapters
 
@@ -51,17 +51,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 142 more, on 31 December 2026.
+**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 145 more, on 31 December 2026.
 
 **Next:**
 
 1. The part of *The Bharatiya Jana Sangh* for 1984–1989.
 2. The part of *The Bharatiya Jana Sangh* for 1989–1998.
-3. The part of *The Naxalites and Maoists* for 1950–1964.
-4. The part of *The Janata Dal and its heirs* for 1977–1984.
-5. The part of *The VHP and the Bajrang Dal* for 1950–1964.
+3. The part of *The Hindu Mahasabha* for 2024–2026.
+4. The part of *The Naxalites and Maoists* for 1950–1964.
+5. The part of *The Janata Dal and its heirs* for 1977–1984.
 
-**How far:** 148 of 154. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 7. The Muslim League: 10 of 10. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 4. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 8 of 8. The Shiv Sena: 7 of 8. The National Conference: 7 of 7. The Trinamool Congress: 4 of 4.
+**How far:** 151 of 158. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 11 of 11. The Bharatiya Jana Sangh: 5 of 7. The Muslim League: 10 of 10. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 6. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 4 of 5. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 8 of 8. The Shiv Sena: 8 of 9. The National Conference: 7 of 7. The Trinamool Congress: 4 of 4.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
@@ -114,6 +114,8 @@ The numbers are a guide. Facts make the length, never the other way round.
 The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full"` with the day in its file, like `"full": "2026-12-30"`. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
 
 **How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. On 1 January 2027 the owner added that all events on the list are important, and on 2 January 2027 settled the length: **about 1,800 words are enough for an event, and 2,000 or more only where it has more to tell**. Then it may be much longer. So the facts and the weight of an event decide where it lies in its range: one that turned the way of the whole country, or of a state for good, usually has more to tell. The heaviest may have up to 3,600 words in 16 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+
+**Is it big and disputed?** A riot, a scam, a court case: for these the owner asked on 2 January 2027 for more context and facts. Such an event says what was alleged and who alleged it, who investigated and what they found, whether somebody was given a clean chit and by whom, what the courts said in brief, and where the case stands today. It may be longer than 2,000 words for that. Nobody who is only accused is called guilty (docs/EDITORIAL_POLICY.md, rule 8).
 
 **Told already, but too short.** The events of Chapters 2 and 3, and one of Chapter 1, were told in full on 1 January 2027 by the lengths of before, with about 1,170 words each. They carry `"again"` with that day in both languages. Such a piece counts as open: `next_story.py` offers it before the next chapter, `claim` and `done` work as always, and `done` takes the mark away. Making it longer means new reading and a second look at the facts that are there, not more words for the same facts. What stays word for word keeps its Kannada.
 
@@ -270,6 +272,7 @@ What the owner decided:
 - 1 January 2027: the session that told the events so far ends with *The Punjab that was neither League nor Congress*. Another session goes on with the events, from *One Bengal or two?*.
 - 31 December 2026: “dont stop until you hit a limit and restart again when it get reset”. So the people’s session goes from one piece straight to the next. A question to him, an open pull request or a merge that waits for his word does not stop the writing.
 - 1 January 2027, about the length of the events: “those are very inportant events so based on the relevence and importance(i think all events what we have listed are important) make it longer as per the initial instruction like 2.5k words on avg continue dont stop after each chapter unless you have something to say or need any input”. So Chapters 2 and 3 are made longer first, then Chapters 4 to 13 follow, one piece straight after the other. Section 3 has the new lengths.
+- 2 January 2027, about the big and disputed events: “For big and disputed events (riots, scams, court cases), give more context and facts: the allegations and who made them, the investigations, any clean chit and who gave it, the court judgments in brief, and where the case stands today. These may be longer than 2,000 words.” It holds for every event told after that day, and the disputed ones of Chapter 13 told before are looked at again. Section 3 says it too.
 - 2 January 2027: he sets up a second session for the events, which works from the last chapter backwards. Where the two parts meet, between Chapters 10 and 11, was not his choice but a proposal.
 - 2 January 2027, about the length, which replaces the 2,500 words of the day before: “1800 is also fine try to reach 2000 words only if that event has more info (if more info you can go higher numbers also no problem) otherwise 1800 is enough”.
 - 2 January 2027, about the live site: “after 7 go live after merging and after each chapter merge for 8th 9th 10th”. So the branch `claude/events-in-full` goes into `main` after each of these four chapters, without another question. This holds for that branch and these chapters only.
