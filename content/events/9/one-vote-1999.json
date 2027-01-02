@@ -1,5 +1,6 @@
 {
  "id": "one-vote-1999",
+ "full": "2027-01-02",
  "chapter": 9,
  "n": 2,
  "when": "17 April 1999 and the summer after",
@@ -29,74 +30,272 @@
  "oneLine": "A partner walks out, the house votes, and the government falls by a single vote. Nobody else finds a majority, and India has to vote for the third time in four years.",
  "story": [
   {
-   "h": "A partner who wants more",
-   "d": "March 1998 to April 1999",
+   "h": "The most difficult ally",
+   "d": "March 1998 to March 1999",
    "p": [
     {
-     "t": "{atal-bihari-vajpayee|Atal Bihari Vajpayee} governs with more than a dozen parties. The most difficult partner is {jayalalithaa|Jayalalithaa} of Tamil Nadu. She demands that Delhi dismiss the government of her rival {m-karunanidhi|M. Karunanidhi} in Chennai. Vajpayee refuses. At the end of March 1999 she drinks tea with {sonia-gandhi|Sonia Gandhi}. On 14 April she takes her support away.",
+     "t": "{atal-bihari-vajpayee|Atal Bihari Vajpayee} governed with 18 parties. The second largest was the AIADMK from Tamil Nadu, and {jayalalithaa|Jayalalithaa}, its leader, wanted to be paid for her 18 members. Above all Delhi was to dismiss the government of her rival {m-karunanidhi|M. Karunanidhi} in Chennai. It was having her prosecuted for corruption. She asked for posts for her people, and her new television channel got its place on a satellite. But Vajpayee would not dismiss Karunanidhi.",
      "s": [
-      "w-ge99",
+      "k-wsws-apr99",
+      "k-wsws-may99",
+      "k-out-dramatis99",
+      "k-tnm-nag18"
+     ]
+    },
+    {
+     "t": "At the end of 1998 defence minister {george-fernandes|George Fernandes} sacked the head of the navy, Admiral Vishnu Bhagwat. He was a danger to the country, said the government. Bhagwat spoke of corruption in the arms trade. Jayalalithaa now made his case her own. The admiral must come back, she demanded, Fernandes must go, and a committee of Parliament must look into it. “We are not slaves of the BJP”, said one of her people.",
+     "s": [
+      "k-wsws-apr99",
+      "k-tri-apr4-99",
+      "k-out-brink99"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ten minutes of tea",
+   "d": "29 March 1999",
+   "p": [
+    {
+     "t": "At the end of March {subramanian-swamy|Subramanian Swamy} gave a tea party in the Hotel Ashoka in Delhi. She wanted to see him as finance minister. His most important guest was {sonia-gandhi|Sonia Gandhi}, president of the Congress for a year. The two women sat together for less than ten minutes. They were old friends, said Sonia Gandhi. That this was a trump card, and only to be played when there was no other way, he had told Jayalalithaa before, Swamy said later.",
+     "s": [
+      "k-aajtak-tea",
+      "r-swarajya-onevote"
+     ]
+    },
+    {
+     "t": "There was nothing wrong with political leaders meeting in a democracy, said Vajpayee. But in those weeks Sonia Gandhi also met {harkishan-singh-surjeet|Harkishan Singh Surjeet} of the CPI(M) five times, and he wanted to see the BJP gone. And the men who had cursed the Congress a year before now spoke of it with respect.",
+     "s": [
+      "k-out-dramatis99"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A flight to Delhi",
+   "d": "5 to 14 April 1999",
+   "p": [
+    {
+     "t": "On 5 April the cabinet refused all demands. Jayalalithaa ordered her two ministers to resign. Vajpayee waited for 48 hours before he accepted it, in case they changed their minds. On the 12th she stood at the airport of Chennai before the cameras. “I am going to Delhi to dislodge the Vajpayee government and to install a new government.” Two days later, on the Tamil New Year, she handed the President her letter. {k-r-narayanan|K. R. Narayanan} asked Vajpayee to prove his majority.",
+     "s": [
+      "k-wsws-apr99",
+      "k-out-dramatis99",
+      "k-out-queen99",
       "r-swarajya-onevote"
      ]
     }
    ]
   },
   {
-   "h": "One vote",
+   "h": "The man who counted",
+   "d": "15 to 17 April 1999",
+   "p": [
+    {
+     "t": "For three days the Lok Sabha debated. Why now, asked Vajpayee, after thirteen months? The economy was growing by almost six per cent, the harvest had been better than ever before. And what would come afterwards? A new government would stand within a minute, {lalu-prasad|Lalu Prasad} had promised. Behind the scenes Rangarajan Kumaramangalam was counting for Vajpayee. On the morning of the vote the leaders of the Bahujan Samaj Party telephoned the Prime Minister once more: their five members would abstain. And still Kumaramangalam was one vote short.",
+     "s": [
+      "p-ls-1999-04-15",
+      "p-ls-1999-04-17",
+      "k-out-sozcost99",
+      "w-ge98"
+     ]
+    },
+    {
+     "t": "He was hoping for Saifuddin Soz from Kashmir, whose party governed with Vajpayee. Soz did not want to. If two others abstained with him, he would stay out of it too, he offered {farooq-abdullah|Farooq Abdullah}, the head of his party, through Abdullah’s son. He waited until noon. Then the son told him that his father would not agree. “I was left with no choice but to cast the vote against the government”, said Soz.",
+     "s": [
+      "k-tri-sozview99",
+      "k-out-sozcost99"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "269 to 270",
    "d": "17 April 1999",
    "p": [
     {
-     "t": "The President asks Vajpayee to prove his majority. At the last moment {mayawati|Mayawati} turns against him, though the government had counted on her five members. Saifuddin Soz of Kashmir votes no, against the order of his party. Giridhar Gamang has been chief minister of Odisha for two months, but he still sits in the house, and he votes too. The count: 269 for the government, 270 against it.",
+     "t": "In the house {mayawati|Mayawati} stood up. Her party would vote against the government, she said. The ministers were thunderstruck. Then they saw Giridhar Gamang on the benches of the Congress. He had been chief minister of Odisha for two months, but he had never given up his seat. Was he allowed to vote? The government had sent a note to the Speaker at half past ten. The Speaker let him.",
      "s": [
       "r-swarajya-onevote",
+      "k-out-sozcost99",
       "k-dh-gamang15"
+     ]
+    },
+    {
+     "t": "Two sick members of the BJP had been brought in wheelchairs. Everybody pressed a button. But the numbers on the board could not be right, so it was counted again. 269 for the government, 270 against it. No government of India had ever fallen by so little. In Bombay the shares lost almost seven per cent.",
+     "s": [
+      "k-st-onevote99",
+      "r-swarajya-onevote"
      ]
     }
    ]
   },
   {
-   "h": "“We have 272”",
-   "d": "21 to 26 April 1999",
+   "h": "Only one vote",
+   "d": "17 April 1999, evening",
    "p": [
     {
-     "t": "Sonia Gandhi goes to the President. “We have 272 and we hope to get more”, she tells the reporters. But {mulayam-singh-yadav|Mulayam Singh Yadav} will not have her, and two small parties of West Bengal refuse too. On 23 April she can show letters from 233 members. Others propose {jyoti-basu|Jyoti Basu}, and the Congress says no. On 26 April the cabinet asks for new elections, and the house is dissolved.",
+     "t": "Vajpayee went to his office. There he wept, remembers his adviser Sudheendra Kulkarni. They had lost by only one vote, he said, only one. Kumar Ketkar, an old newspaper man, had never seen him so downcast. Vajpayee resigned, and the President asked him to stay until there was a new government.",
+     "s": [
+      "k-tnm-nag18",
+      "k-st-onevote99"
+     ]
+    },
+    {
+     "t": "In Delhi cheerful supporters came to Sonia Gandhi, and she smiled for the cameras. But who was to govern now? It was a game for power in which nobody had thought of an alternative, said a researcher in Delhi. It was the fourth government to fall in three years.",
+     "s": [
+      "k-st-onevote99",
+      "n-csm-1999-04-19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "272",
+   "d": "21 April 1999",
+   "p": [
+    {
+     "t": "Four days later Sonia Gandhi came out of the palace of the President and walked towards the reporters. She had never spoken to such a crowd of them, and she felt her heart sink. That is how she describes it in the book about her life. “We have 272 and we hope to get more”, she said. Could she spell out how she had got to this number, asked a journalist.",
+     "s": [
+      "k-one-sonia26",
+      "k-mint-272"
+     ]
+    },
+    {
+     "t": "She could not. {mulayam-singh-yadav|Mulayam Singh Yadav} had twenty members, and without them it was not enough. Until a short time ago he had called the Congress his enemy number one in Uttar Pradesh. Now he wrote to the President, he could accept neither the BJP nor the Congress. Two small left-wing parties from West Bengal refused as well. On 23 April the Congress could show letters from 233 members.",
      "s": [
       "k-mint-272",
       "n-out-1999-04-24",
-      "k-wsws-may99",
-      "l-cpim-cc99",
-      "n-tri-1999-04-27"
+      "k-wsws-may99"
      ]
     }
    ]
   },
   {
-   "h": "Born in Italy",
-   "d": "May and June 1999",
+   "h": "The Prime Minister who was not wanted",
+   "d": "24 to 26 April 1999",
    "p": [
     {
-     "t": "Now the Congress itself breaks. {sharad-pawar|Sharad Pawar}, P. A. Sangma and Tariq Anwar question whether a woman born in Italy should lead it. On 20 May they are thrown out, and on 10 June they found a party of their own.",
+     "t": "Surjeet talked to Mulayam Singh Yadav for two hours, in vain. Mulayam had another idea, and Jayalalithaa supported it: {jyoti-basu|Jyoti Basu}, chief minister of West Bengal for 22 years, should become Prime Minister. {#8-thirteen-days-1996|In 1996} his party had forbidden it. This time it said yes. But now the Congress did not want it. It would “not budge”, said Sonia Gandhi. She wanted to govern alone, with help from outside.",
      "s": [
-      "w-ncp",
+      "n-out-1999-04-24",
+      "k-wsws-may99",
       "k-mint-272"
      ]
+    },
+    {
+     "t": "Then she told the President that she did not have the numbers. On 26 April he dissolved the house. India was to vote for the third time in four years, but only after the rains. Jayalalithaa had overthrown one government and not got another. Surjeet and Mulayam had not even come to see her in her hotel. “Poor Vajpayee, he deserved to be in power”, said one of her own followers.",
+     "s": [
+      "k-wsws-may99",
+      "n-tri-1999-04-27",
+      "k-out-queen99",
+      "w-ge99"
+     ]
     }
    ]
   },
   {
-   "h": "Bellary and the rest",
-   "d": "September and October 1999",
+   "h": "Three against one",
+   "d": "15 May to 10 June 1999",
    "p": [
     {
-     "t": "After {#9-kargil-1999|the war of Kargil} India votes from 5 September to 3 October. Sonia Gandhi stands in Amethi and in Bellary in Karnataka. There {sushma-swaraj|Sushma Swaraj} runs against her, learns Kannada, and loses by 56,100 votes. The BJP wins 182 seats, as many as the year before. But with its partners it now has a firm majority. The Congress falls to 114. On 13 October Vajpayee is sworn in again, and this time he stays until 2004.",
+     "t": "On 15 May the leaders of the Congress sat together. She was born abroad, Sonia Gandhi read from a sheet of paper. Would that do harm to the party? P. A. Sangma said yes. {sharad-pawar|Sharad Pawar} agreed with him. A student in Bombay had asked him why a country of one billion could not find a leader of Indian origin, he tells in his memoirs. Then the two of them and Tariq Anwar wrote her a letter. Only people born in India should be allowed to become Prime Minister, and that should stand in the constitution.",
+     "s": [
+      "k-scroll-pawar16",
+      "k-it-revolt99"
+     ]
+    },
+    {
+     "t": "At a meeting of the leaders she felt the tears coming and walked out. She resigned. In the street the followers of both sides came to blows. For a week people demonstrated in front of her house. On 20 May the three were thrown out, and on the 24th she came back. The party celebrated it in a stadium, with a shehnai band, dancers and a man on stilts. Anyone who still called Pawar “ji”, as one does out of respect, was booed. On 10 June the three founded a party of their own.",
+     "s": [
+      "k-one-sonia26",
+      "k-it-revolt99",
+      "k-scroll-pawar16",
+      "w-ncp",
+      "k-tri-talkatora99"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Forty minutes before the deadline",
+   "d": "18 August 1999",
+   "p": [
+    {
+     "t": "Meanwhile Vajpayee governed on, as a caretaker. So he led the country through {#9-kargil-1999|the war of Kargil}. Then the campaign started. Sonia Gandhi was standing for the first time, in Amethi, her husband’s old constituency. Her advisers wanted a second, safer one. But which one remained a secret.",
      "s": [
       "w-ge99",
+      "k-utex-99",
+      "k-scroll-bellary"
+     ]
+    },
+    {
+     "t": "On 18 August she flew to Hyderabad, as if she wanted to go to Cuddapah. But in Bellary in Karnataka the guards were already standing. The Congress had won there since 1952. The BJP had noticed it during the night. {l-k-advani|L. K. Advani} and the others picked {sushma-swaraj|Sushma Swaraj}. She took an aeroplane to Bangalore and a helicopter to Bellary and landed 90 minutes before the deadline. At twenty past two, 40 minutes before it ended, Sonia Gandhi handed in her papers.",
+     "s": [
+      "k-scroll-bellary"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Daughter and daughter-in-law",
+   "d": "August and September 1999",
+   "p": [
+    {
+     "t": "Sushma Swaraj learned Kannada, in a few weeks, and went into the remotest villages. Vajpayee came and praised how well she spoke. She was “desi beti”, the daughter of the land, the other one “videshi bahu”, the foreign daughter-in-law. “I am your beti. I have come to seek your blessings and your vote.” She celebrated the festival of Varamahalakshmi with the women. The Congress replied that Sonia was the daughter-in-law of Indira Gandhi, and that was enough.",
+     "s": [
+      "r-swa-bellary",
+      "k-week-ballari19",
+      "k-dh-bellary26"
+     ]
+    },
+    {
+     "t": "She won by 56,100 votes. It had surprised even her, she writes. Then she gave Bellary back, because she had also won Amethi and could keep only one seat. Sushma Swaraj, the loser, came back for the festival for years. Among her hosts were the Reddy brothers, {#10-bellary-2008|of whom more was to be heard}.",
+     "s": [
+      "k-dh-bellary26",
       "k-scroll-bellary",
-      "r-swarajya-onevote",
+      "k-week-ballari19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Forty-eight hours of television",
+   "d": "5 September to 13 October 1999",
+   "p": [
+    {
+     "t": "India voted on five days, from 5 September to 3 October. Then people sat in front of their televisions for 48 hours. The BJP won 182 seats, exactly as many as before, but its alliance of 24 parties now had 299. One of them was the party of Karunanidhi: he had taken the place of Jayalalithaa. Of every hundred votes the Congress had 28, more than the BJP, and yet only 114 seats, fewer than ever. In many places the price of onions and the power cuts had counted for more than Kargil.",
+     "s": [
+      "w-ge99",
+      "k-utex-99",
+      "k-csm-oct99"
+     ]
+    },
+    {
+     "t": "On 13 October Vajpayee took the oath with 70 ministers. This time he stayed {#9-shining-2004|until 2004}. In Bombay Sharad Pawar’s new party governed from October together with the Congress, which had thrown him out five months before.",
+     "s": [
+      "k-utex-99",
       "n-tri-1999-10-14",
-      "n-tri-1999-09-07",
-      "w-vajp2",
-      "w-sushma"
+      "w-ncp"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Whose vote was it?",
+   "d": "2015 to today",
+   "p": [
+    {
+     "t": "One vote, and many had cast it. Soz was thrown out of his party and read about it in the newspaper. There had never been an order to vote for Vajpayee, he said. Gamang complained in 2015 that he was blamed for it in every campaign. “It was not my vote which turned the tables against the Vajpayee government”, he wrote to Sonia Gandhi. Then he joined the BJP.",
+     "s": [
+      "k-tri-sozview99",
+      "k-dh-gamang15",
+      "r-swarajya-onevote"
+     ]
+    },
+    {
+     "t": "In November 2026 Sonia Gandhi’s own account appeared. She had been “too hasty”, she writes, and had only wanted to get that government out of the way. {arjun-singh|Arjun Singh} had told her to be careful. She had relied on people who then did not come.",
+     "s": [
+      "k-one-sonia26"
      ]
     }
    ]
@@ -104,7 +303,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-tri-1999-04-20"
    ],
@@ -120,7 +319,18 @@
    }
   },
   {
-   "at": 3,
+   "at": 6,
+   "s": [
+    "n-csm-1999-04-19"
+   ],
+   "h": "India: grudge-match politics?",
+   "t": [
+    "The way in which the government has fallen does not augur well for the country.",
+    "It is more a cynical game of power without any sense of an alternative."
+   ]
+  },
+  {
+   "at": 8,
    "s": [
     "n-tri-1999-04-27"
    ],
@@ -136,7 +346,7 @@
    }
   },
   {
-   "at": 5,
+   "at": 10,
    "s": [
     "n-tri-1999-08-19"
    ],
@@ -234,6 +444,14 @@
     "s": [
      "w-ge99",
      "w-ge98"
+    ]
+   },
+   {
+    "k": "Less than 10 minutes",
+    "v": "The tea of 29 March 1999",
+    "note": "As a newspaper in New York wrote",
+    "s": [
+     "k-aajtak-tea"
     ]
    }
   ]
@@ -517,6 +735,11 @@
   "l-k-advani",
   "sushma-swaraj",
   "m-karunanidhi",
-  "lalu-prasad"
+  "lalu-prasad",
+  "george-fernandes",
+  "subramanian-swamy",
+  "k-r-narayanan",
+  "farooq-abdullah",
+  "arjun-singh"
  ]
 }
