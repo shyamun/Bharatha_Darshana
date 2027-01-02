@@ -1,5 +1,6 @@
 {
  "id": "election-1989",
+ "full": "2027-01-02",
  "chapter": 7,
  "n": 13,
  "when": "22 November to 2 December 1989",
@@ -29,16 +30,39 @@
  "oneLine": "Five years after the greatest victory of the Congress India votes again. Nobody wins, and two parties that despise each other keep the same Prime Minister in office.",
  "story": [
   {
-   "h": "Mr. Clean and Mr. Dirty",
+   "h": "Mr. Dirty",
    "d": "October 1989",
    "p": [
     {
-     "t": "In 1984 the Congress won 414 seats. {#7-bofors-1987|The guns of Bofors} have eaten up much of its good name. When Parliament meets in October 1989, members greet {rajiv-gandhi|Rajiv Gandhi} with shouts of “Mr. Dirty”. The election is announced on 17 October. For the first time people of eighteen may elect a Lok Sabha. Until 1988 the age was twenty-one.",
+     "t": "“Mr. Dirty!”, members called out when {rajiv-gandhi|Rajiv Gandhi} came into Parliament in October 1989. Five years before he had been Mr. Clean, and his party had won 414 seats. Then came {#7-bofors-1987|the guns of Bofors}. In July more than ninety members of the opposition had given up their seats in protest. On 17 October he had the election called. For the first time people of eighteen could choose a Lok Sabha too. Until then one had had to be twenty-one.",
      "s": [
-      "w-ge89",
       "n-csm-1989-11-24",
+      "w-ge89",
       "n-des-1989-11-22",
-      "w-61st"
+      "w-61st",
+      "k-wsn-resign89"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man with the white cover",
+   "d": "1987 to 1989",
+   "p": [
+    {
+     "t": "His opponent had once sat at his side. {v-p-singh|V. P. Singh}, a quiet man with glasses from an old family of landowners, had been his finance minister and his defence minister. In April 1987 he had left a white cover at the house of the Prime Minister, and in it lay his resignation. The next year he won a seat in Allahabad against the candidate of the Congress. On 11 October 1988, the birthday of {jayaprakash-narayan|Jayaprakash Narayan}, he made four parties into one, the Janata Dal. Together with parties of the states it stood in the National Front, whose chairman was {n-t-rama-rao|N. T. Rama Rao}.",
+     "s": [
+      "k-inkl-e89",
+      "w-vpsingh",
+      "n-time-1989-12-04"
+     ]
+    },
+    {
+     "t": "“Who is the Bofors broker?”, his people asked at the meetings, and the crowd shouted the name of the Prime Minister. Nothing of the kind had been proved, and Rajiv Gandhi denied it. Life had become dear as well. Sugar had risen from six and a half rupees to thirteen, the communist {harkishan-singh-surjeet|Harkishan Singh Surjeet} reckoned up.",
+     "s": [
+      "k-inkl-e89",
+      "n-csm-1989-11-24",
+      "l-surjeet-ms89"
      ]
     }
    ]
@@ -48,54 +72,193 @@
    "d": "Autumn 1989",
    "p": [
     {
-     "t": "{v-p-singh|V. P. Singh} has brought old rivals together in the Janata Dal and the National Front. In many states his party and the BJP agree not to stand against each other. The two communist parties advise against it. Singh does not want to share a stage with candidates of the BJP. In Ayodhya {#7-ayodhya-1986|the first stone of a temple} is laid two weeks before the vote.",
+     "t": "The sum was simple. If its opponents stood against one another, the Congress would win. So there should be only one of them in every seat. In many states the Janata Dal and the BJP agreed who would stand where. The communists warned against it, and V. P. Singh would not share a stage with candidates of the BJP. At a meeting for the birthday of Devi Lal, the old farmers’ leader of Haryana, Vijaya Raje Scindia of the BJP began to speak of the temple in Ayodhya. She was jeered, Surjeet wrote.",
      "s": [
       "l-surjeet-tactics90",
-      "n-csm-1989-12-05",
-      "w-vpsingh"
+      "l-surjeet-ms89",
+      "n-csm-1989-12-05"
      ]
     }
    ]
   },
   {
-   "h": "Bombs and torn lists",
-   "d": "22 to 26 November 1989",
+   "h": "Six kilometres from the mosque",
+   "d": "November 1989",
    "p": [
     {
-     "t": "It is a violent election. On the first day about forty people are killed, and by 26 November more than a hundred. In Amethi, where Rajiv Gandhi stands, shots are fired and the ballot is rigged. The Election Commission orders a new vote in his own seat and wants two police chiefs removed. Six out of ten people entitled to vote do so.",
+     "t": "Rajiv Gandhi opened his campaign in Faizabad, six kilometres from the mosque of {#7-ayodhya-1986|Ayodhya}. He promised Ram Rajya, the golden age of Rama. On 9 November the Vishva Hindu Parishad was allowed to lay a first stone for its temple there. He wanted to keep the Hindus and not lose the Muslims. He lost both, people in his own party said afterwards. The highest Muslim leader of the country called on the faithful to vote against the Congress, and in {#7-bhagalpur-1989|Bhagalpur} people were dying while the speeches were made.",
+     "s": [
+      "k-scroll-rajiv23",
+      "k-inkl-e89",
+      "n-csm-1989-11-21",
+      "n-csm-1989-11-28"
+     ]
+    },
+    {
+     "t": "“Can these people govern?”, his party asked about the many who had come together against him. It also claimed that V. P. Singh was working with the American secret service. Of the money for the villages only fifteen per cent arrived, Rajiv Gandhi admitted at his own meetings. He wanted to change that, he said, with {#7-panchayat-1989|councils elected everywhere}. State television was attacked as the mouthpiece of the government, and the opposition wanted it to be as free as the BBC.",
+     "s": [
+      "n-csm-1989-11-21",
+      "n-des-1989-12-03",
+      "n-csm-1989-10-17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Once in four years",
+   "d": "November 1989",
+   "p": [
+    {
+     "t": "Three days before the vote a reporter from Boston sat in a muddy courtyard in Khadoli, ninety kilometres east of Delhi. “We should give someone else a chance”, said the farmer Chidda Singh, whose word counted in the village. The lower castes had always been for the Congress, but nobody could be sure of them any more. The tailor had heard about the guns. There must be something in it, he thought. “What has Rajiv Gandhi done for us?”, asked an old woman in a torn sari. She wanted water, and a place to dry her dung cakes for the fire.",
+     "s": [
+      "n-csm-1989-11-22"
+     ]
+    },
+    {
+     "t": "“These politicians come only once every four years as beggars to get our votes”, said Ratno, a mother of four. Not far away, in {#7-hashimpura-1987|Meerut}, policemen had shot dozens of Muslims two years before. Why should Muslims vote for the Congress after what had been done to them, asked the lawyer Liaqat Ali. A labourer did not know yet whom he would choose. There were still three days left.",
+     "s": [
+      "n-csm-1989-11-22",
+      "w-hashimpura"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Gandhi against Gandhi",
+   "d": "November 1989",
+   "p": [
+    {
+     "t": "In Amethi, his own seat, another Gandhi stood against the Prime Minister. Rajmohan Gandhi is a grandson of the Mahatma. After a talk on television he got thousands of letters, and in many of them lay one or two rupees. Young people came to help him. On the other side stood five years of work and the whole Congress. Its banners hung across the roads, and even the trees were painted in its colours. {kanshi-ram|Kanshi Ram}, who was building a party of the Dalits, was a candidate too.",
+     "s": [
+      "k-foc-amethi90",
+      "k-itv-rajmohan24"
+     ]
+    },
+    {
+     "t": "On 22 November shots were fired there. A local leader of the Janata Dal was hit and had to be operated on in Lucknow. There was cheating with the ballot papers too. The Election Commission had people vote again in 97 polling stations, and it wanted two police chiefs removed for their part in it. Rajiv Gandhi won by a wide margin. Rajmohan Gandhi stayed away from the second vote and went to court. On that first day Pupul Jayakar, a friend of his mother, gave up her office as his adviser. She had planned it for months, she said, but the violence troubled her deeply.",
      "s": [
       "n-des-1989-11-23",
       "n-des-1989-11-26",
-      "n-csm-1989-11-28",
-      "w-ge89"
+      "k-itv-rajmohan24",
+      "k-foc-amethi90"
      ]
     }
    ]
   },
   {
-   "h": "No winner",
-   "d": "27 to 30 November",
+   "h": "Three days",
+   "d": "22 to 26 November 1989",
    "p": [
     {
-     "t": "The Congress gets 197 seats and is still the largest party. The Janata Dal has 143, the BJP 85, the CPI(M) 33 and the CPI 12. In the south the National Front gets only four seats, but in the north the Congress has lost heavily. Rajiv Gandhi does not try to form a government. The BJP and the communist parties both say that they will support a National Front government from outside.",
+     "t": "Nearly fifty crore people were entitled to vote, more than anywhere else in the world, and 6,160 candidates stood, more than ever before. The country voted on three days, and more than a million policemen and soldiers stood guard. About thirty crore people went to the polls. In Uttar Pradesh many of the eighteen-year-olds were missing from the lists, the opposition complained. In Gujarat the health minister was stabbed to death. In Allahabad a bomb killed a candidate for the state assembly on his motorcycle. In Calcutta the police drove fighting crowds apart with tear gas. By 26 November 107 people were dead. It was the most violent election the country had seen.",
+     "s": [
+      "n-time-1989-12-04",
+      "n-des-1989-11-22",
+      "n-des-1989-11-26",
+      "n-csm-1989-11-22",
+      "k-zee-e89"
+     ]
+    },
+    {
+     "t": "At the edges the country told another story. Assam did not vote at all, because its lists weren’t finished. In the valley of Kashmir armed groups had called for a boycott. In Anantnag and in Baramulla five of a hundred voted, and in Srinagar nobody stood against the only candidate. In Punjab the Sikhs of Tarn Taran elected a man who had been in prison for five years. Simranjit Singh Mann had been accused of a part in the plot against {indira-gandhi|Indira Gandhi}. He won by 480,000 votes, and the charge was dropped.",
+     "s": [
+      "n-des-1989-11-22",
+      "k-gk-1989",
+      "w-simranjit"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The last laugh",
+   "d": "26 to 28 November 1989",
+   "p": [
+    {
+     "t": "The Congress came out with 197 seats. It had lost more than half, and was still the largest party. The Janata Dal had 143, the BJP 85, the CPI(M) 33 and the CPI 12. Four of ten voters had chosen the Congress, and fewer than two of ten the party of V. P. Singh. But in the north its opponents had stood one against one. Of the 54 seats of Bihar it kept four, and in Rajasthan not a single one.",
      "s": [
       "w-ge89",
-      "n-spec-1989-12-02",
+      "n-csm-1989-11-28",
       "l-surjeet-tactics90",
-      "p-ls-1989-12-21"
+      "k-tn-circus23",
+      "k-zee-parties89"
+     ]
+    },
+    {
+     "t": "In the south it was the other way round. There the opposition ruled, and there it was driven out. The National Front got four of 132 seats. Rama Rao lost Andhra, and the Janata Dal lost Karnataka, where the Congress won 27 of 28. People were tired of whoever was in power, wrote the journalist Karan Thapar. “‘The masses’, it seems, are determined to have the last laugh.”",
+     "s": [
+      "n-spec-1989-12-02",
+      "n-des-1989-12-03"
      ]
     }
    ]
   },
   {
-   "h": "A trick with a garland",
-   "d": "1 and 2 December 1989",
+   "h": "A good watchdog",
+   "d": "29 November 1989",
    "p": [
     {
-     "t": "The members of the new alliance meet to choose a leader. V. P. Singh proposes Devi Lal, the old farmer from Haryana. Devi Lal declines and proposes Singh. Chandra Shekhar, the rival of Singh, had expected Devi Lal to accept. He walks out. On 2 December V. P. Singh is sworn in as Prime Minister. His government will last eleven months.",
+     "t": "“The people have given their verdict”, Rajiv Gandhi said on television on 29 November. “In all humility, we respect the verdict.” He handed in his resignation. Would he lead the opposition, a reporter asked. “Absolutely. We will be a very good watchdog”, he answered and smiled.",
      "s": [
-      "w-devilal",
+      "n-crim-1989-11-30"
+     ]
+    },
+    {
+     "t": "For the first time nobody had a majority. Whom should the President call? The Constitution doesn’t say. {r-venkataraman|R. Venkataraman} made himself a rule: always the largest party first. He saw a danger in a President who may choose as he likes, he wrote later. The Congress declined. There remained the National Front, which needed the BJP and the communists as well, and those two did not want to sit in one government. So both promised to support it from outside.",
+     "s": [
+      "k-tc-rv",
+      "n-csm-1989-11-28",
+      "l-surjeet-tactics90",
+      "n-crim-1989-11-30"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The formula",
+   "d": "1 December 1989",
+   "p": [
+    {
+     "t": "But who should lead it? V. P. Singh had said again and again that he did not want the office. “It is political suicide to depend too much on an individual”, he told reporters during the election. {chandra-shekhar|Chandra Shekhar}, his rival in the party, wanted it. If Singh stood, he would stand too, he warned. A vote could have torn the party apart on its first day. So on 1 December, two hours before the meeting, Biju Patnaik of Orissa and Devi Lal called him to the guest house of Orissa in Delhi. Devi Lal would become Prime Minister, they told him. Singh would propose him, and he himself should second it. So the journalist Neerja Chowdhury tells it.",
+     "s": [
+      "n-des-1989-11-26",
+      "k-chowdhury-89"
+     ]
+    },
+    {
+     "t": "At four in the afternoon the members met in the Central Hall of Parliament, and {madhu-dandavate|Madhu Dandavate} was in the chair. Singh proposed Devi Lal, Chandra Shekhar seconded it, and nobody else was named. There was a shocked silence. Devi Lal was elected. A reporter ran out with the news. Then the old man rose in his white dhoti and his brown cardigan. This election had been fought against corruption, he said, and V. P. Singh had led it. He would rather be an elder uncle to the government. And he proposed Singh. This time the hall clapped.",
+     "s": [
+      "k-chowdhury-89",
       "w-vpsingh"
+     ]
+    },
+    {
+     "t": "Chandra Shekhar sat in a corner and was furious. “This does not portend well for the future”, he said and drove off to his ashram outside the city. They offered him any ministry he liked. He took none. Devi Lal became deputy prime minister. “You became the Prime Minister only because I told a lie”, he threw at Singh when they had fallen out, as the journalist Janardan Thakur writes.",
+     "s": [
+      "k-chowdhury-89",
+      "w-vpsingh",
+      "k-gf-vpsingh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On a platter",
+   "d": "2 to 21 December 1989",
+   "p": [
+    {
+     "t": "On 2 December V. P. Singh was sworn in. Within days {#8-kashmir-1990|armed men in Srinagar} kidnapped the daughter of his home minister. On 21 December he asked the Lok Sabha for its confidence. The Congress had handed him the government “on a platter”, mocked A. R. Antulay. {l-k-advani|L. K. Advani} answered that the people had voted for a change. The Congress abstained.",
+     "s": [
+      "w-vpsingh",
+      "k-lhi-vpsingh",
+      "p-ls-1989-12-21"
+     ]
+    },
+    {
+     "t": "It held for eleven months. Then the BJP took its hand away, and the quarrel over {#8-mandal-1990|the jobs for the backward castes} and over the temple tore everything apart. For twenty-five years no party won a majority of its own again, until {#10-election-2014|2014}.",
+     "s": [
+      "w-vpsingh",
+      "k-lhi-vpsingh",
+      "w-ge14"
      ]
     }
    ]
@@ -103,7 +266,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 6,
    "s": [
     "n-des-1989-11-26"
    ],
@@ -468,9 +631,10 @@
  "disputed": [
   {
    "q": "Was the choice of the leader on 1 December agreed beforehand?",
-   "t": "Devi Lal was proposed and passed the office on at once. Chandra Shekhar, who had counted on Devi Lal, left the hall and refused a post in the cabinet. Whether the two men had planned it, and who else knew, our sources do not say.",
+   "t": "Yes, writes the journalist Neerja Chowdhury in her book on India’s Prime Ministers. It was worked out at the guest house of Orissa a few hours before, and Biju Patnaik and Devi Lal told Chandra Shekhar only half of it. By another account Arun Nehru had even told the members beforehand. Whether V. P. Singh himself knew everything, she does not say clearly.",
    "s": [
-    "w-devilal",
+    "k-chowdhury-89",
+    "k-gf-vpsingh",
     "w-vpsingh"
    ]
   }
@@ -479,6 +643,13 @@
   "rajiv-gandhi",
   "v-p-singh",
   "l-k-advani",
-  "harkishan-singh-surjeet"
+  "harkishan-singh-surjeet",
+  "jayaprakash-narayan",
+  "n-t-rama-rao",
+  "kanshi-ram",
+  "r-venkataraman",
+  "chandra-shekhar",
+  "indira-gandhi",
+  "madhu-dandavate"
  ]
 }

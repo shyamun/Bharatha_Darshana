@@ -1,5 +1,6 @@
 {
  "id": "mizo-hills-1966",
+ "full": "2027-01-01",
  "chapter": 4,
  "n": 1,
  "state": "mizoram",
@@ -29,24 +30,63 @@
  "story": [
   {
    "h": "The bamboo flowers",
-   "d": "1959 to 1965",
+   "d": "1958 to 1960",
    "p": [
     {
-     "t": "About every fifty years the bamboo in the Mizo Hills flowers. Then come the rats, and after them hunger. In 1959 the hills belong to Assam. The people warn of the famine, and feel that nobody listens. A clerk named {laldenga|Laldenga} founds a group that carries rice to the villages. In October 1961 it becomes the Mizo National Front. It wants a country of its own.",
+     "t": "The Mizo Hills lie far in the east, between Burma and what was then East Pakistan. About every fifty years the bamboo there flowers, all at once. The rats eat its fruit and multiply. When nothing is left of it, they come into the rice fields. So it had been around 1861 and around 1911, and the old people knew it. In October 1958 the council of the district warned the government of Assam, to which the hills belonged, and asked for money. The officials thought it was superstition.",
      "s": [
+      "k-nbu-bamboo",
+      "n-tm-1960-02-29",
+      "n-dawn-rats08",
+      "k-nl-mizo15"
+     ]
+    },
+    {
+     "t": "In 1959 the whole harvest was gone. Of 250,000 people four in five were close to starving, a magazine wrote. Now aeroplanes dropped rice, 40 tonnes a day. In the Lok Sabha members spoke of eleven people who had died of hunger. The government knew of no such reports. {jawaharlal-nehru|Jawaharlal Nehru} said that there was rice enough, and that the trouble was to bring it there. The hills had hardly any roads. Many villages got little or nothing.",
+     "s": [
+      "n-tm-1960-02-29",
+      "p-ls-1960-02-15m",
+      "k-nbu-bamboo"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A clerk and his front",
+   "d": "1960 to 1965",
+   "p": [
+    {
+     "t": "{laldenga|Laldenga} had been a soldier, and now he kept the accounts in the office of the district council in Aizawl. In 1960 he and his friends founded a famine front. It carried rice to the villages. In the same year Assam made Assamese its official language. Whoever wanted a post with the state had to know it now, and many Mizos felt shut out. In October 1961 the famine front dropped one word from its name. It was the Mizo National Front now, and it wanted a country of its own.",
+     "s": [
+      "w-laldenga",
       "w-mnfup",
-      "w-laldenga"
+      "k-nl-mizo15"
+     ]
+    },
+    {
+     "t": "Did all Mizos want that? No. The Mizo Union, a moderate party, wanted a state of their own within India. But the front was getting ready. In December 1963 Laldenga and others went secretly to Dacca in East Pakistan and asked for help. When he came back he was arrested, and after some time set free. Assam had disbanded a battalion of Mizo soldiers, and many of these men now joined him. In July 1965 the front formed a government of its own, in secret.",
+     "s": [
+      "p-ls-1966-03-03m",
+      "w-mnfup",
+      "k-nl-mizo15"
      ]
     }
    ]
   },
   {
    "h": "One night in February",
-   "d": "28 February to 3 March 1966",
+   "d": "28 February to 2 March 1966",
    "p": [
     {
-     "t": "On the night of 28 February 1966 the rebels strike in many places at once. They empty the treasury in Aizawl and take rifles. On 1 March Laldenga declares the hills independent. On 3 March the Lok Sabha debates it. Nobody there wants to let the hills go. But G. G. Swell, a member from the hills of Assam, says to the government: “You have taught us to be independent”.",
+     "t": "On 28 February 1966, at half past ten in the evening, at least 500 rebels attacked the treasury in Lunglei. They were thrown back, and then they lay around the camp of the soldiers for three days. In Aizawl they cut the telephone lines, so that nobody could call for help. Before dawn about 150 men broke into the treasury there. They took the money, the rifles and the cartridges. At Champhai the post of the Assam Rifles fell, for some of the men inside helped the attackers. All this happened in a few hours and in many places at once.",
      "s": [
+      "w-mnfup"
+     ]
+    },
+    {
+     "t": "On 1 March the front declared that “Mizoram is, and of right ought to be, free and independent”. By the next evening the whole district had fallen, said a member in Delhi, all but Aizawl. And in Aizawl the soldiers were shut in behind their own fence. How many rebels were there? Ten thousand, said the chief minister of Assam, {b-p-chaliha|B. P. Chaliha}. Between 800 and 1,300, said the home minister, {gulzarilal-nanda|Gulzarilal Nanda}. They did not even agree on that.",
+     "s": [
+      "k-jafa-mizo99",
       "w-mnfup",
       "p-ls-1966-03-03m"
      ]
@@ -54,13 +94,60 @@
    ]
   },
   {
-   "h": "Aeroplanes",
+   "h": "“You have taught us to be independent”",
+   "d": "3 March 1966",
+   "p": [
+    {
+     "t": "On 3 March the Lok Sabha debated it. {indira-gandhi|Indira Gandhi} had been Prime Minister since January. Nobody in the House wanted to let the hills go. “If India dies, who lives? India must live”, said {hem-barua|Hem Barua}, a socialist from Assam. G. G. Swell came from the hills of Assam himself, and he put the blame on the government. “You have taught us to be independent”, he said. With such a policy “you cannot expect peace in this land”.",
+     "s": [
+      "p-ls-1966-03-03m"
+     ]
+    },
+    {
+     "t": "A minister from Assam, Fakhruddin Ali Ahmed, answered with figures. For each person in the Mizo Hills the state spent 342 rupees, he said, and in Assam as a whole only about 161. Had money been the trouble, then? {hiren-mukerjee|Hiren Mukerjee} of the CPI said that these were “simple-hearted and genuine people” who had waited for a hand held out to them. {n-g-ranga|N. G. Ranga} of the Swatantra Party had once travelled there with other members and written a report. Nobody had acted on it, he said.",
+     "s": [
+      "p-ls-1966-03-03m"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Aeroplanes over Aizawl",
    "d": "4 to 13 March 1966",
    "p": [
     {
-     "t": "The soldiers cannot get through. On 5 March fighter planes shoot at Aizawl, and the centre of the town burns. People flee into the hills. Asked by a newspaper, {indira-gandhi|Indira Gandhi} says that the planes were sent “to drop men and supplies”. On 25 March {gulzarilal-nanda|Gulzarilal Nanda} tells the Lok Sabha that things are quickly getting better. In the pages of that debate the bombs do not appear.",
+     "t": "On 4 March six helicopters tried to bring soldiers to Aizawl. The rebels fired at them, and they turned back. The plane of General {sam-manekshaw|Sam Manekshaw} came home with bullet holes. Then the government sent the air force. On the morning of 5 March four fighter planes flew over the town, where about 30,000 people lived. They shot with machine guns, and later they came back with fire bombs. The market burned, and whole quarters with it.",
      "s": [
+      "w-mnfup",
       "w-aizawl66",
+      "l-sen-mizo26"
+     ]
+    },
+    {
+     "t": "People ran into the hills and hid in the forest and in caves. Women and children “watched and wept as homes and businesses went up in flames”, a witness said later. Another wrote that Aizawl “was no longer a town - it was just a big fire”. The historian J. V. Hluna counted thirteen dead in the town. Other places were attacked too in the days that followed. In the village of Hnahlan about 200 of 270 houses burned down.",
+     "s": [
+      "l-sen-mizo26",
+      "k-scroll-aizawl15",
+      "w-aizawl66"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Men and supplies",
+   "d": "March and April 1966",
+   "p": [
+    {
+     "t": "What did India learn of it? The newspapers of those days did not write of the bombs. On 9 March Indira Gandhi spoke to one of them, the Hindustan Standard. The planes had been sent “to drop men and supplies”, she said. The government of Assam denied the attack as well. Stanley Nichols-Roy, a member of the assembly of Assam, went to the hills to see for himself. In April he told the assembly that the planes had been used for machine gunning, “and as far as we can understand, bombing Aijal town”. That was how one wrote Aizawl then.",
+     "s": [
+      "k-emojo-mizo25",
+      "w-aizawl66",
+      "k-scroll-aizawl15"
+     ]
+    },
+    {
+     "t": "By then the army had won. It reached Aizawl on 6 March and Lunglei a week later. The front had been banned. Its vice-president had offered talks, and he had been told to give himself up within a day. “There cannot be any kind of political negotiations with the people of our own country”, Nanda told the Lok Sabha on 25 March. {ram-manohar-lohia|Ram Manohar Lohia} asked him not to throw the Mizos who rebelled together with the Mizos who loved India. Of the bombs nobody spoke in the pages of that debate.",
+     "s": [
       "w-mnfup",
       "p-ls-1966-03-25m"
      ]
@@ -72,24 +159,83 @@
    "d": "1967 to 1970",
    "p": [
     {
-     "t": "To cut the rebels off from food, the army moves the people. Small villages are emptied and often burned. Their people must live in large camps along the road, under guard. By 1970 more than 2,30,000 people have been moved, that is four of every five.",
+     "t": "The rebels were in the forest now, and the villages fed them. So the army took away the villages. Between 4 January and 23 February 1967 it moved 45,107 people from 109 villages into 18 centres along the road. Around each there was a fence of bamboo and barbed wire. Everybody got an identity card, and the army gave out the rice, so much a day. More followed, until 1970. In the end about 236,000 people lived in such places, four of every five in the hills. Many of the old villages were burned.",
      "s": [
+      "k-jafa-mizo99",
       "w-mnfup",
-      "l-sen-mizo26"
+      "k-nl-mizo15"
+     ]
+    },
+    {
+     "t": "The government called them protected and progressive villages. Lal Thanhawla, who was later chief minister, said that people had been moved like cattle and “lived there miserably”. In 1967 the village of Hualtu was burned, and its people had to go to Baktawng. A writer told this in 2023, for his grandmother came from there. The rebels were hard too. They killed about 350 civilians of their own people, as the official Vijendra Singh Jafa estimated, most of them in 1968 and in 1973 and 1974.",
+     "s": [
+      "k-boell-rambuai16",
+      "k-outlook-mizo23",
+      "k-jafa-mizo99"
      ]
     }
    ]
   },
   {
-   "h": "A peace that held",
-   "d": "Afterwards",
+   "h": "The officer at Darzo",
+   "d": "1967",
    "p": [
     {
-     "t": "In 1972 the hills leave Assam and become a territory of their own. {laldenga|Laldenga} lives in Pakistan and later in London. On 30 June 1986 he signs a peace, and the rebels lay down their arms. He becomes chief minister, and in February 1987 Mizoram becomes a state. It has been one of the most peaceful of the north-east since. In 2023 {narendra-modi|Narendra Modi} speaks of the bombs in Parliament.",
+     "t": "Later an officer told what he had done at Darzo. It was one of the richest villages he had seen, with stores full of rice, with pigs and fowl. He had orders to burn it at seven in the evening. For three hours he talked to the people. Nobody would set fire to his own house. So he took a torch and lit the first one himself. “Women were wailing and shouting and cursing”, he said. The men were silent. Then they all walked through the night, fifteen miles.",
+     "s": [
+      "k-jafa-mizo99"
+     ]
+    },
+    {
+     "t": "The rice that nobody could carry was to be burned as well. That he could not do, and he told the people to hide it in caves. But he did something else. They had to sign a paper that they had come of their own will. At first they refused. Then he called them in one by one, with a loaded revolver on the table, and they signed. “I knew I was carrying out orders, and would hate to do such a thing if I had my way”, he said. He never gave his name.",
+     "s": [
+      "k-jafa-mizo99"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty years of talking",
+   "d": "1966 to 1986",
+   "p": [
+    {
+     "t": "Who still talked to the rebels? The pastors did. In November 1966 leaders of the churches went secretly to a village to meet Laldenga and told him that they were against the violence. In 1968 the government offered a pardon, and 1,524 rebels came out of the forest. In 1972 the hills left Assam and became a territory of their own. By then Laldenga had gone abroad. He met men from Delhi in Geneva and in Cologne. In 1976 he signed that Mizoram belonged to India, and soon it was worth nothing again.",
+     "s": [
+      "k-satp-mizo",
+      "w-mnfup"
+     ]
+    },
+    {
+     "t": "On 31 October 1984 he came back from London to speak with Indira Gandhi. It was {#6-indira-murder-1984|the day on which she was murdered}. {rajiv-gandhi|Rajiv Gandhi} let the talks go on. On 30 June 1986 {#7-mizoram-1986|the peace was signed}. The rebels gave up their rifles and their country, and Mizoram became a state of India. The clerk from the council office was its chief minister. The peace has held.",
      "s": [
       "w-mnfup",
       "w-laldenga",
-      "k-tri-mizo23"
+      "w-mizacc"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Every fifth of March",
+   "d": "Afterwards",
+   "p": [
+    {
+     "t": "Zoramthanga was one of those who joined the front because of “the relentless bombing of Aizawl”, as he said himself. Later he too was chief minister. “Making peace involves a lot of give and take”, he said in 2026. On 5 March the Mizos remember the day of the planes. “Never forgive, never forget”, some say, and many in the hills want an apology from Delhi. In August 2023 {narendra-modi|Narendra Modi} spoke of the bombs in Parliament and laid them at the door of the Congress. A Mizo writer answered that his people were only “pawns in their political game”.",
+     "s": [
+      "k-nl-mizo15",
+      "k-print-mizo26",
+      "w-aizawl66",
+      "k-emojo-mizo25",
+      "k-mex-aizawl23",
+      "k-tri-mizo23",
+      "k-emojo-mizo23"
+     ]
+    },
+    {
+     "t": "Around 2007 the bamboo flowered again, 48 years after the last time. This time everybody knew, and the state had made a plan. Still the rats ate the rice, and in 2008 a news agency wrote that about a million people were facing famine. But nobody founded an army. The Mizos “turned their back on 20 years of conflict but they did not apportion blame to India or its people”, writes the author Sanjoy Hazarika.",
+     "s": [
+      "n-dawn-rats08",
+      "k-boell-voices16"
      ]
     }
    ]
@@ -453,6 +599,10 @@
   "madhu-limaye",
   "n-g-ranga",
   "hem-barua",
-  "narendra-modi"
+  "narendra-modi",
+  "jawaharlal-nehru",
+  "b-p-chaliha",
+  "sam-manekshaw",
+  "rajiv-gandhi"
  ]
 }

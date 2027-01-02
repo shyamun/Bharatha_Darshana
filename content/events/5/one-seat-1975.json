@@ -1,5 +1,6 @@
 {
  "id": "one-seat-1975",
+ "full": "2027-01-01",
  "chapter": 5,
  "n": 5,
  "when": "July to November 1975",
@@ -30,11 +31,33 @@
  "oneLine": "On Monday the Supreme Court will hear the case against the Prime Minister. By Sunday the Constitution has been changed, and there is no case any more.",
  "story": [
   {
+   "h": "The lawyer gives the papers back",
+   "d": "June 1975",
+   "p": [
+    {
+     "t": "In June a judge in Allahabad had taken {indira-gandhi|Indira Gandhi}’s seat in Parliament from her, because of two offences in the campaign of 1971. {nani-palkhivala|Nani Palkhivala} went to the Supreme Court for her. He thought the ruling wrong, since a leader was made to answer for the faults of helpers. He won her some time. She might remain Prime Minister until the last word was spoken. One night later {#5-emergency-1975|she declared the Emergency}. Palkhivala gave the case back. In those weeks, when a person could be locked up without any reason, that took courage.",
+     "s": [
+      "k-parsi-palkhivala15",
+      "w-rajnarain",
+      "k-ll-mauritius25"
+     ]
+    },
+    {
+     "t": "Asoke Sen now led her lawyers. Even a barrister from the island of Mauritius, Madun Gujadhur, helped with the papers. On the other side stood {raj-narain|Raj Narain}, who had lost to her in 1971 and had brought the case. He was in jail. The Supreme Court was to begin on Monday, 11 August. Before that day Parliament still had time.",
+     "s": [
+      "k-ll-mauritius25",
+      "k-bb-sax20",
+      "w-indiravraj"
+     ]
+    }
+   ]
+  },
+  {
    "h": "Nobody left to object",
    "d": "23 July 1975",
    "p": [
     {
-     "t": "The Lok Sabha has said yes to the Emergency. Then a member stands up for most of the opposition. No newspaper prints what they say here, and many of them are in jail. “No useful purpose” will be served by staying. They leave the hall. Of the larger parties against the Congress only the CPI stays, and it is on the government’s side.",
+     "t": "In the Lok Sabha Tridib Chaudhuri stood up for most of the opposition. Many leading members sat in prison, he said. Papers might not print what was said in this hall. Such a house was “in no position to discharge the function of a free and democratic” Parliament. Then they walked out. Of the larger parties against the Congress only the CPI stayed, and it was on the government’s side. The Speaker answered that the debates were “fully reported in our own records”. That was true. Anyone may read them today. At that time hardly anyone could.",
      "s": [
       "p-ls-1975-07-23v",
       "n-chp-1975-08-09-p15"
@@ -43,15 +66,95 @@
    ]
   },
   {
-   "h": "Before Monday",
-   "d": "4 to 10 August 1975",
+   "h": "Two offences disappear",
+   "d": "4 and 5 August 1975",
    "p": [
     {
-     "t": "The case of {raj-narain|Raj Narain} against {indira-gandhi|Indira Gandhi} is to begin in the Supreme Court on Monday, 11 August. In the week before, Parliament changes the law on elections and makes it valid for the past. On Thursday morning the members find a new amendment at their doors. The election of a Prime Minister is no matter for courts any more, not even in cases that are already running. By evening it has passed, by 336 votes to none. On Friday the upper house agrees, on Saturday the states, on Sunday the President.",
+     "t": "What had she done? Officers of the state had put up the platforms for her speeches. And Yashpal Kapoor had worked for her campaign while he was still in the service of the government. A week before the hearing the law minister, H. R. Gokhale, brought in a bill on elections. Members should have two clear days to read a bill, objected Mohan Dharia of Poona. They did not get them.",
      "s": [
-      "p-ls-1975-08-07",
+      "w-rajnarain",
+      "k-bb-sax20",
+      "p-ls-1975-08-04"
+     ]
+    },
+    {
+     "t": "The bill read like a list of answers to the judge. A person was a candidate only from the day of the nomination, not from the day when they first spoke like one. What officers did as part of their duty was no help in a campaign. And the date printed in the government’s Gazette settled when somebody had left the service. For Kapoor the Gazette named a day early enough. All this held for the past too, and for cases already in court.",
+     "s": [
+      "p-ls-1975-08-05",
+      "p-sc-indira75"
+     ]
+    },
+    {
+     "t": "It was “not intended for any single individual”, said Gokhale. It was made “for the convenience of a few individuals as against society”, said Dharia. The Speaker told him not to blame Parliament for bad motives. His changes were voted down, and the bill passed the same day. One member wanted to know something else. Would the next elections to the Lok Sabha be put off? That question did not arise, answered Gokhale.",
+     "s": [
+      "p-ls-1975-08-05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A quarter past eight",
+   "d": "7 August 1975",
+   "p": [
+    {
+     "t": "Two mornings later there was something much bigger at the members’ doors, a change of the Constitution itself. Dharia got his copy at a quarter past eight. He had no time to read it, he told the House. “We all received this Bill very late—only this morning,” said Ebrahim Sulaiman Sait of Kozhikode, though he was for it. H. N. Mukerjee of Calcutta asked for “a little of the ordinary parliamentary charity”.",
+     "s": [
+      "p-ls-1975-08-07b"
+     ]
+    },
+    {
+     "t": "Even the partner was angry. {indrajit-gupta|Indrajit Gupta} of the CPI said that the bill came “in a hurry without proper consultation and discussion”. “Let us understand what we are passing.” His party would not vote against it all the same. He complained too that the censors kept even the debates of this House out of the papers. Gokhale promised that the government would look at that. Others only missed a name in the bill. Should the Deputy Speaker not be protected as well? By lunch the debate was nearly over.",
+     "s": [
+      "p-ls-1975-08-07b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The highest four",
+   "d": "7 August 1975",
+   "p": [
+    {
+     "t": "What were they passing? No court should deal any more with the election of four people: the President, the Vice President, the Speaker and the Prime Minister. Quarrels about them would go to some new body, which “will not be a court”, as Gokhale put it. What kind of body, he could not say yet. That “the undisputed leader of this nation” had to stand before a judge because of her election was for him “a very ridiculous position”.",
+     "s": [
+      "p-ls-1975-08-07b",
+      "w-am39"
+     ]
+    },
+    {
+     "t": "One paragraph, clause 4, went further still. The old law on elections had never applied to her, it said. So her election was valid, whatever a court had found. And at the end of the bill stood a long list of other laws which no judge might examine for a breach of basic rights. Many were about land. One was MISA, the law under which people were arrested without trial. P. G. Shenoy of Udupi was ready to protect the land laws, but “strongly” against putting MISA beside them.",
+     "s": [
+      "p-sc-indira75",
+      "p-ls-1975-08-07b",
       "n-chp-1975-08-09-p15",
-      "w-indiravraj"
+      "w-am39"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nobody against",
+   "d": "7 August 1975",
+   "p": [
+    {
+     "t": "For such a change the votes must be counted. Before that Dharia left the hall. He would not come back, he said. At 26 minutes past one the board showed 335 for taking up the bill and nobody against. When it finally passed, it was 336 to none. Gokhale thanked “almost all the Members of this House” for their support. The seats of the others were empty.",
+     "s": [
+      "p-ls-1975-08-07b",
+      "n-chp-1975-08-09-p15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Friday, Saturday, Sunday",
+   "d": "8 to 10 August 1975",
+   "p": [
+    {
+     "t": "On Friday the upper house agreed by 161 votes to none. The opposition stayed away there as well, in protest against the arrests and the censors. But more than half of the 22 states also had to say yes. So their assemblies were called to special sittings at once. On Sunday President Fakhruddin Ali Ahmed signed. From the first copy at the door to the signature it had been four days. The hearing was to begin the next morning.",
+     "s": [
+      "n-chp-1975-08-09-p15",
+      "w-indiravraj",
+      "p-ls-1975-08-07b"
      ]
     }
    ]
@@ -61,38 +164,117 @@
    "d": "9 August 1975",
    "p": [
     {
-     "t": "On the same Saturday the upper house passes one more bill. Nobody may ever bring a Prime Minister before a criminal court, not even after the time in office. The lower house is to vote on it in some days. It never does.",
+     "t": "On that Saturday the upper house passed yet another change of the Constitution. Whatever a Prime Minister had done, before or during the time in office, no criminal court should ever be able to touch it. This protection was for life. Until then only the President and the governors had been safe in this way. The Lok Sabha was to vote about it within days. But the bill was put away and never came back. Why, nobody explained.",
      "s": [
       "n-dawn-1975-08-10",
-      "r-vif-swaran18"
+      "r-vif-prakash14"
      ]
     }
    ]
   },
   {
-   "h": "Five judges",
+   "h": "A case without a case",
+   "d": "11 August to 9 October 1975",
+   "p": [
+    {
+     "t": "Five judges sat down on Monday: Chief Justice A. N. Ray, {h-r-khanna|H. R. Khanna}, K. K. Mathew, M. H. Beg and Y. V. Chandrachud. They were the last ones still in office of the thirteen who had decided in 1973 that {#4-judges-1973|the frame of the Constitution cannot be changed}. But was there anything left to decide? By clause 4 the case was already won.",
+     "s": [
+      "k-bb-sax20",
+      "p-sc-indira75"
+     ]
+    },
+    {
+     "t": "So {shanti-bhushan|Shanti Bhushan}, for Raj Narain, attacked the clause itself. Here Parliament had played the judge in a case of its own leader. The Prime Minister was put above every other citizen. And was that a Parliament at all? Members had been locked up without being told why, and their voices were missing in the hall. Her side answered that quarrels about elections were a matter for politics, not for courts, and that dangers inside and outside the country called for a safe Prime Minister. They argued for about 30 days.",
+     "s": [
+      "p-sc-indira75",
+      "k-ipl-indira",
+      "k-bb-sax20",
+      "k-ll-shook17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Every judge writes his own",
    "d": "7 November 1975",
    "p": [
     {
-     "t": "The judges read for hours. Her election stands, they say, because under the changed law nothing was wrong with it. But the paragraph that threw the case out of court is itself void. Not even Parliament may decide by a law who has won one certain lawsuit. A free election and a judge to watch over it belong to the frame of the Constitution.",
+     "t": "The judgment came on 7 November, and each of the five had written his own. She kept her seat. On that they all agreed. Under the new law on elections, which was good law, nothing was left of the two offences. Nor had she spent too much money, since the platforms of the state did not count as hers. The members in jail did not help Raj Narain either. Whether they had been locked up rightly was a different case, said the Chief Justice.",
+     "s": [
+      "w-indiravraj",
+      "k-bb-sax20",
+      "p-sc-indira75"
+     ]
+    },
+    {
+     "t": "But four of the five struck down clause 4, and even Ray was among them. Parliament had not made a law here. It had spoken a judgment, without any rule to judge by, and that offended the rule of law. Khanna saw free and fair elections in danger. Chandrachud found that the clause hurt the common man’s idea of justice. Beg did not decide that point. This was the first time that the Supreme Court used the idea of 1973 to stop a change of the Constitution.",
      "s": [
       "p-sc-indira75",
-      "w-indiravraj",
-      "n-chp-1975-11-08-p17"
+      "k-bb-sax20",
+      "k-divan-darkest",
+      "k-ll-shook17"
+     ]
+    },
+    {
+     "t": "So both sides had won something. The case was won “not on facts but on changing of the law”, says Prashant Bhushan, the son of Raj Narain’s lawyer, who wrote a book about it. Raj Narain asked the court to look at the case once more. It would not.",
+     "s": [
+      "k-ll-shook17",
+      "k-bb-sax20"
      ]
     }
    ]
   },
   {
-   "h": "This bench is dissolved",
-   "d": "10 to 12 November 1975",
+   "h": "Who asked for this?",
+   "d": "10 November 1975",
    "p": [
     {
-     "t": "Three days later Chief Justice A. N. Ray calls thirteen judges together. They shall look again at {#4-judges-1973|the ruling of 1973}, which says that this frame cannot be changed at all. {nani-palkhivala|Nani Palkhivala}, once her own lawyer, speaks against it. Who has asked for this, he wants to know. Nobody can say. On the third morning Ray sits down and speaks four words: “This Bench Is Dissolved.” In 1978 Parliament takes the paragraph out of the Constitution.",
+     "t": "Three days later thirteen judges sat side by side. Ray had called them in October, while the other case was still waiting for its end. They should look again at the ruling of 1973. If it fell, Parliament could change everything. Palkhivala had written to the Prime Minister and begged her to let it be. Now he stood in court again, this time against her government. Democracy was in danger, he said, and this ruling was the one thing that could save it. Judge Beg said that the court found it hard to understand. Was this court a debating society, Palkhivala asked back, as a lawyer remembers it.",
+     "s": [
+      "k-livelaw-dissolved25",
+      "k-divan-darkest"
+     ]
+    },
+    {
+     "t": "And who had asked for this, he wanted to know. No paper lay there. Tamil Nadu had, said Ray. Its lawyer, Govind Swaminathan, stood up. “I beg your pardon, my Lord. We never even once asked for a review.” Gujarat’s lawyer said the same for his state. The Attorney General had only once spoken of it aloud during the other case.",
+     "s": [
+      "k-livelaw-dissolved25",
+      "k-divan-darkest"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four words",
+   "d": "11 and 12 November 1975",
+   "p": [
+    {
+     "t": "On the second day the judges themselves began to ask. Had this ruling ever stopped a law that helped the poor? Khanna wanted to know that, and the Attorney General had no example. “I am talking of amendments in public interest,” Judge Untwalia pressed him. On the third morning Ray sat down and spoke four words: “This Bench is dissolved.” He gave no order in writing. Khanna said later that such eloquence as Palkhivala’s had “seldom been equaled” in that court.",
      "s": [
       "k-livelaw-dissolved25",
       "k-parsi-palkhivala15",
-      "w-emerg-india"
+      "k-divan-darkest"
+     ]
+    },
+    {
+     "t": "Few people in India heard of it. Papers could hardly write about the courts in those months, and no official report of the three days exists. The lawyer T. R. Andhyarujina put the story together many years later. He read the memoirs of those who had been there and talked to judges who had sat on that bench. Perhaps most of them had been against the whole idea, and Ray had noticed it.",
+     "s": [
+      "k-scc-untold20",
+      "k-livelaw-dissolved25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What stayed",
+   "d": "1976 to 1979",
+   "p": [
+    {
+     "t": "Indira Gandhi’s government did not give up. A year later {#5-forty-second-1976|another change} told the courts that no change of the Constitution might be questioned at all. That did not last either. After she had lost power, {#6-forty-fourth-1978|the new Parliament} crossed out the whole article about the highest four, from 20 June 1979. Since then the election of a Prime Minister can be fought in court like that of any member. And judges still go back to the ruling that thirteen of them had been called to bury.",
+     "s": [
+      "w-am39",
+      "k-coi-329a",
+      "k-ll-soul26"
      ]
     }
    ]
@@ -100,7 +282,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 7,
    "s": [
     "n-chp-1975-08-09-p15"
    ],
@@ -112,7 +294,7 @@
    "front": 1
   },
   {
-   "at": 3,
+   "at": 8,
    "s": [
     "n-dawn-1975-08-10"
    ],
@@ -129,7 +311,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 10,
    "s": [
     "n-chp-1975-11-08-p17"
    ],
@@ -548,6 +730,7 @@
   "h-r-khanna",
   "h-m-patel",
   "arun-jaitley",
-  "sitaram-yechury"
+  "sitaram-yechury",
+  "shanti-bhushan"
  ]
 }

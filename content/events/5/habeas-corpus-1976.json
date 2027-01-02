@@ -1,5 +1,6 @@
 {
  "id": "habeas-corpus-1976",
+ "full": "2027-01-01",
  "chapter": 5,
  "n": 7,
  "when": "December 1975 to January 1977",
@@ -32,15 +33,89 @@
  "oneLine": "May the state lock up a man, and even kill him, without any court asking why? In April 1976 five judges have to say yes or no.",
  "story": [
   {
-   "h": "An old Latin rule",
-   "d": "June to December 1975",
+   "h": "Bring me the prisoner",
+   "d": "June 1975",
    "p": [
     {
-     "t": "Habeas corpus is an old order from a judge to a jailer: bring me the prisoner and tell me why you hold him. Two days after the Emergency begins, the President suspends the right to go to court for one’s freedom. Yet judges in seven high courts still open their doors. In Bangalore {l-k-advani|L. K. Advani}, {atal-bihari-vajpayee|Atal Bihari Vajpayee} and the socialist {madhu-dandavate|Madhu Dandavate} may argue against their arrest. In Delhi the wife of the journalist {kuldip-nayar|Kuldip Nayar} wins. The government goes to the Supreme Court.",
+     "t": "Habeas corpus is Latin and very old. It is an order from a judge to a jailer: bring me the prisoner and tell me why you hold this person. If there is no good reason, the door must open. Two days after {#5-emergency-1975|the Emergency had begun}, on 27 June, the President shut this road. Nobody might go to court any more for equality, for life and freedom, or for the rules that protect a prisoner. Thousands were in jail by then, and most of them had not been told why.",
+     "s": [
+      "k-leaflet-adm20",
+      "k-leaflet-adm26",
+      "w-admjab"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A verdict typed at night",
+   "d": "July to September 1975",
+   "p": [
+    {
+     "t": "Some families went to court all the same. In Delhi the old judge V. M. Tarkunde, now a lawyer, spoke for the journalist {kuldip-nayar|Kuldip Nayar} and for Nayar’s father-in-law, Bhimsen Sachar, who was past eighty. The case came before Judge S. Rangarajan. Another prisoner, K. S. Radhakrishna, was led into the courtroom in handcuffs. Only then did his family learn in which jail he was. It was Tihar, in Delhi itself. Rangarajan ordered that a doctor should see the prisoners every week, and their families too.",
+     "s": [
+      "k-ll-rangarajan21",
+      "k-leaflet-adm26",
+      "p-ls-1976-01-21m"
+     ]
+    },
+    {
+     "t": "He feared that somebody might stop his verdict. So he typed it himself, it is told, at three in the morning on an old machine. Before he could read it out, the government let Nayar go. Then no verdict was needed any more, said its lawyers. Rangarajan read it anyway, and he had added some lines.",
+     "s": [
+      "k-ll-rangarajan21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The courts in the states",
+   "d": "Autumn 1975",
+   "p": [
+    {
+     "t": "From Bangalore the prisoners wrote their own petitions. {l-k-advani|L. K. Advani}, {atal-bihari-vajpayee|Atal Bihari Vajpayee} and the socialist {madhu-dandavate|Madhu Dandavate} had been arrested there. Two judges, D. M. Chandrashekhar and Sadananda Swamy, were ready to hear them. In Jabalpur two others did the same for a man named Shivkant Shukla. A court could still ask whether the police had kept to the law, they found, or had acted out of spite.",
+     "s": [
+      "k-bb-judges26",
+      "k-leaflet-expenses21",
+      "w-admjab"
+     ]
+    },
+    {
+     "t": "In Allahabad the lawyer V. K. S. Chaudhary sat in jail, a man of the RSS. His son Yatindra Singh, a young lawyer himself, was on a train home from Kashmir in the night when the Emergency began. Now he wrote letters to the newspapers and helped with the petition. Four of five judges there found that the court could hear it. Much later the son became the head of a high court himself and wrote all this down.",
+     "s": [
+      "k-leaflet-adm26"
+     ]
+    },
+    {
+     "t": "In all, judges in seven states left the door open. That did not free everybody. Some petitions failed in the end. But the officials now had to answer questions. The government went to the Supreme Court and wanted one rule for the whole country. So the case is called to this day after the official who had locked up Shukla, the additional district magistrate of Jabalpur: ADM Jabalpur.",
      "s": [
       "k-leaflet-adm26",
-      "k-bb-judges26",
-      "k-print-judges25"
+      "w-admjab"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who shall lead?",
+   "d": "December 1975",
+   "p": [
+    {
+     "t": "Before the great hearing in Delhi began, the lawyers of the prisoners went to Chief Justice A. N. Ray, led by C. K. Daftary. Such a question should not be left to junior judges, they said. Ray agreed and took the most senior ones: himself, {h-r-khanna|H. R. Khanna}, M. H. Beg, Y. V. Chandrachud and P. N. Bhagwati. One more was passed over because he would soon retire. Then the lawyers met in Daftary’s house. Who should speak first for the prisoners? {shanti-bhushan|Shanti Bhushan}, said {ram-jethmalani|Ram Jethmalani}. On 15 December they started.",
+     "s": [
+      "k-leaflet-adm26",
+      "w-admjab"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No halfway house",
+   "d": "16 December 1975",
+   "p": [
+    {
+     "t": "Niren De, the Attorney General, spoke for the government. On the first day nobody asked him anything. On the second Khanna had a question. The article on freedom speaks of life too. Did his words hold for life as well? “There is no halfway house,” answered De. “Even if life was taken away illegally, courts are helpless.” He added that it shocked his own conscience. Then Chandrachud and Bhagwati pressed him with hard questions as well. To the lawyers on the other side that sounded like hope.",
+     "s": [
+      "k-leaflet-adm26",
+      "r-jaitley2",
+      "k-iacl-khanna19"
      ]
     }
    ]
@@ -50,35 +125,92 @@
    "d": "January 1976",
    "p": [
     {
-     "t": "Meanwhile Parliament changes the law. A prisoner need not be told why he is in jail, and neither need the judge. {indrajit-gupta|Indrajit Gupta} of the CPI, whose party stands by the government, can hardly believe it. “You lock me up. You do not give me any grounds.” Two girls have been in jail since June, he says. “What was their crime?”",
+     "t": "While the judges listened, Parliament helped the government too. It changed the law on arrests without trial. A prisoner need not be told why he was in jail, and neither need the judge. {indrajit-gupta|Indrajit Gupta} of the CPI, whose party stood by the government, could hardly believe it. “You lock me up. You do not give me any grounds.” At least seven of his own people sat in Bihar under this law. Two street sweepers in Basti were held, and two young women in Delhi. One of these had been beaten by the men of big farm owners some time before.",
      "s": [
       "p-ls-1976-01-21m"
      ]
-    }
-   ]
-  },
-  {
-   "h": "No halfway house",
-   "d": "The hearing",
-   "p": [
+    },
     {
-     "t": "Judge {h-r-khanna|H. R. Khanna} has a question for the government’s lawyer, Niren De. The article on freedom speaks of life as well. Does what he says hold for life too? “There is no halfway house,” De answers. “Even if life was taken away illegally, courts are helpless.” He says that this shocks his own conscience.",
+     "t": "How many were there in all? The government kept that “a closely guarded secret”, he said. {somnath-chatterjee|Somnath Chatterjee} of the CPI(M) read out what Judge Rangarajan had written in Delhi: “I cannot compel the Government to give grounds.” Chatterjee named others who were in jail too, members of Parliament, journalists and a man of 81. The bill passed.",
      "s": [
-      "k-leaflet-adm26",
-      "r-jaitley2"
+      "p-ls-1976-01-21m",
+      "p-ls-1976-01-22m"
      ]
     }
    ]
   },
   {
-   "h": "Four to one",
+   "h": "An old book and a guest",
+   "d": "Early 1976",
+   "p": [
+    {
+     "t": "The other side answered that freedom does not come from one paragraph. It is older. No official may take it without a law, and whether there is a law a court must be able to ask. Shanti Bhushan had found a rare old book for this. There was one single copy for five judges. He also read out rulings of {v-r-krishna-iyer|V. R. Krishna Iyer}, who liked unusual words. What did they mean, asked Ray. Niren De said that he did not know them, and the court put those rulings aside. Beg made fun of the Scots, until a lawyer asked him to stop.",
+     "s": [
+      "k-leaflet-adm26",
+      "k-iacl-khanna19"
+     ]
+    },
+    {
+     "t": "Lord Denning, a famous judge from England, happened to come to Delhi, and all five sat in the hall and heard him speak. His subject was: let justice be done. Then the judges went away to write, and wrote for weeks. All that time the prisoners stayed where they were. At last their lawyers asked the court either to speak or to let the courts in the states go on with their work.",
+     "s": [
+      "k-leaflet-adm26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "By the river",
+   "d": "April 1976",
+   "p": [
+    {
+     "t": "Khanna had made up his mind. He travelled with his family to Haridwar, where the Ganga comes out of the mountains. They sat on the bank. “I have prepared the judgment which is going to cost me the Chief Justiceship of India,” he told his sister. By seniority the post would be his in less than a year.",
+     "s": [
+      "k-livelaw-khanna20",
+      "w-hrkhanna"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four",
    "d": "28 April 1976",
    "p": [
     {
-     "t": "Four judges side with the government. As long as the order stands, nobody can go to court for his freedom. Khanna alone says no. Life and freedom are older than the Constitution, and no order can take them away. “Detention without trial is an anathema to all those who love personal liberty.” Before that he told his sister at Haridwar what this judgment would cost him.",
+     "t": "The judgment came on 28 April. Ray, Beg, Chandrachud and Bhagwati stood with the government. As long as the order of the President was in force, nobody could go to any court because of an arrest. Not even if the arrest broke the law. Not even if an official had acted out of hatred. They leaned on an English ruling from the war, which had trusted the minister in 1941.",
      "s": [
-      "n-chp-1976-04-30-p9",
       "w-admjab",
+      "n-chp-1976-04-30-p9",
+      "r-vif-maternal25",
+      "k-leaflet-adm26"
+     ]
+    },
+    {
+     "t": "Two of their sentences have followed them ever since. The state cared for the prisoners in a way that was “almost maternal”, wrote Beg. And could people be beaten or killed in custody? He had “a diamond-bright, diamond-hard hope”, wrote Chandrachud, that such things would never come to pass. At that time {#5-rajan-1976|they had already come to pass}.",
+     "s": [
+      "r-vif-maternal25",
+      "k-semu-shades"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One",
+   "d": "28 April 1976",
+   "p": [
+    {
+     "t": "Khanna alone said no. Life and freedom are older than the Constitution. They were not a present from it, and so no order could take them back. “Detention without trial is an anathema to all those who love personal liberty.” These were not toys for somebody’s moods, he wrote. “What is at stake is the rule of law.” Later he said that even the rule of the Nazis had kept to the letter of laws. The government no longer asked him to its official dinners. The other judges still got their cards.",
+     "s": [
+      "w-hrkhanna",
+      "k-iacl-khanna19",
+      "k-caravan-truth12",
+      "k-leaflet-adm20",
+      "k-livelaw-khanna20"
+     ]
+    },
+    {
+     "t": "In India the papers could not say much about it. The New York Times could. If this country ever found its way back to freedom, it wrote, “someone will surely erect a monument to Justice H. R. Khanna of the Supreme Court”.",
+     "s": [
+      "k-caravan-truth12",
       "w-hrkhanna",
       "k-livelaw-khanna20"
      ]
@@ -86,15 +218,80 @@
    ]
   },
   {
-   "h": "The price",
-   "d": "June 1976 to January 1977",
+   "h": "The open sky",
+   "d": "Summer 1976",
    "p": [
     {
-     "t": "In June and July judges who had helped prisoners are moved to far-off courts, one from Delhi to Assam. In January 1977 Khanna is next in line for Chief Justice. On the 28th he hears on the radio that a younger colleague, one of the four, has got the post. He sits down and types his resignation. Forty years later nine judges declare that the four were wrong.",
+     "t": "Now the petitions were thrown out everywhere. In Allahabad the state wanted it done at once, without even bringing the prisoners to court. That would be costly. The judge was Chandrashekhar, who had been moved there from Bangalore. He had them brought. They saw the open sky again and spoke with friends and relatives in the corridors. He heard each of them. Then he had to send them back.",
+     "s": [
+      "k-leaflet-expenses21",
+      "k-leaflet-adm26"
+     ]
+    },
+    {
+     "t": "The Supreme Court itself fell silent. In eighteen months before the Emergency it had written 52 smaller judgments on people locked up without trial. In the year and a half after December 1975 it wrote none. Courts in Bombay and Bangalore had allowed prisoners food from home, more money and visits, or a guarded journey to an examination. On 25 January 1977 the Supreme Court took back most of that too.",
+     "s": [
+      "k-bb-fifty25",
+      "p-sc-gawde77"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sent away",
+   "d": "June to September 1976",
+   "p": [
+    {
+     "t": "Chandrashekhar had not asked to go to Allahabad. The government was moving judges, 21 in all during the Emergency. Rangarajan of Delhi had to go to Gauhati in the far north-east. The judge from Jabalpur who had heard Shukla went to Rajasthan. Judges should come from other states, said the government, for the unity of the country. It was “open war on the judiciary”, Chandrashekhar told an American diplomat. They wanted it “toothless”. The chief judge of Delhi would never make it to the Supreme Court, Indira Gandhi is said to have told an aide.",
+     "s": [
+      "p-ls-1977-04-05j",
+      "k-bb-judges26",
+      "k-dh-toothless",
+      "k-ll-rangarajan21"
+     ]
+    },
+    {
+     "t": "R. N. Aggarwal, who had sat beside Rangarajan, lost his seat in the high court. He belonged to the RSS, somebody whispered. A commission later found that this was false. In Gujarat Judge Sankalchand Sheth went to court against his own transfer, and his colleagues let him win. In Bombay Judge P. N. Mukhi, who was to be sent to Calcutta, had a heart attack. The order was dropped, but he died in September.",
      "s": [
       "k-bb-judges26",
+      "k-ll-rangarajan21",
+      "p-ls-1977-04-05j"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five o’clock",
+   "d": "28 January 1977",
+   "p": [
+    {
+     "t": "Ray was to retire at the end of January, and Khanna was next. On the 28th he went to court as on every day. At five in the afternoon he heard the news on the radio. M. H. Beg, who was junior to him, would be Chief Justice. Khanna sat down and typed his resignation. Lawyers stayed away from the courts in protest and marched in their black coats. Khanna would have had only five months before his retirement, and Beg had thirteen. The old government had thought five too short, said the new one later, when it was asked in Parliament.",
+     "s": [
       "k-livelaw-khanna20",
-      "w-admjab"
+      "w-hrkhanna",
+      "p-ls-1977-04-05j"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The long way back",
+   "d": "1977 to 2017",
+   "p": [
+    {
+     "t": "After the change of government Khanna was asked to lead the inquiry into the Emergency. He said no, since people might think him biased. In 1982 the opposition put him up for President of India, and he lost.",
+     "s": [
+      "w-hrkhanna"
+     ]
+    },
+    {
+     "t": "In 1978 {#6-forty-fourth-1978|Parliament changed the Constitution}. The right to life and freedom can no longer be shut off, not even in an emergency. Khanna’s picture hangs in the second courtroom of the Supreme Court. Bhagwati, nearly ninety by then, called his own vote an act of weakness in 2011. And on 24 August 2017 nine judges struck the judgment from the books. All four had been “seriously flawed”, wrote one of the nine, D. Y. Chandrachud. He is the son of Y. V. Chandrachud. Khanna, he wrote, “was clearly right”.",
+     "s": [
+      "w-44th",
+      "w-admjab",
+      "k-bb-tenfathoms19",
+      "k-semu-shades",
+      "k-livelaw-khanna20"
      ]
     }
    ]
@@ -102,7 +299,7 @@
  ],
  "news": [
   {
-   "at": 4,
+   "at": 9,
    "s": [
     "n-chp-1976-04-30-p9"
    ],
@@ -492,6 +689,7 @@
   "arun-jaitley",
   "sitaram-yechury",
   "shanti-bhushan",
-  "kuldip-nayar"
+  "kuldip-nayar",
+  "ram-jethmalani"
  ]
 }

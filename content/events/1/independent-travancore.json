@@ -1,5 +1,6 @@
 {
  "id": "independent-travancore",
+ "full": "2027-01-01",
  "chapter": 1,
  "n": 7,
  "state": "kerala",
@@ -30,69 +31,231 @@
  "oneLine": "A kingdom at the southern tip of India plans to go its own way. Under its beaches lies a mineral that the atom powers want.",
  "story": [
   {
-   "h": "A kingdom with its own plans",
-   "d": "1946",
+   "h": "A kingdom with its own ports",
+   "d": "1936 to 1946",
    "p": [
     {
-     "t": "Travancore was a princely state at the southern tip of India. Its maharaja was young, and the man who decided was his Dewan, or chief minister, a famous lawyer from Madras: {c-p-ramaswami-iyer|C. P. Ramaswami Iyer}. Under him the temples had been opened to every caste in 1936, and factories were built.",
+     "t": "Travancore lay at the southern tip of India, a green coast with six and a half million people, good schools and its own ports. Half of its income came from customs duties. The maharaja, Chithira Thirunal, was 34 years old. Beside him stood his Dewan, or chief minister, a famous lawyer from Madras: {c-p-ramaswami-iyer|C. P. Ramaswami Iyer}. In their time the temples had been opened to every caste, in 1936, and factories and a power station were built.",
+     "s": [
+      "w-cp",
+      "w-chithira",
+      "n-bc-1947-06-19",
+      "p-menon"
+     ]
+    },
+    {
+     "t": "Iyer was full of ideas. He put an end to the death penalty, gave poor children a meal at school and made the buses a business of the state. “One of the cleverest men in India”, a British minister had once called him. Later some praised him as a “Master Builder”. Others remember how hard he was with those who opposed him.",
      "s": [
       "w-cp"
      ]
     },
     {
-     "t": "But in the constitution that he planned, all power stayed with the Dewan. He called it the “American model”. Against it workers {#1-peasant-risings|rose at Punnapra and Vayalar} in October 1946, and hundreds were killed.",
+     "t": "Then the war came. In 1942 Japan took Burma, and the ships with rice stayed away. Travancore grew tea, rubber and coconuts for the world, but far too little rice for itself. The ration was eight ounces a day, a good 200 grams. In Madras it was more than double. Some 90,000 people died of hunger and the diseases that came with it, a count of church registers suggests. Neighbouring Cochin had acted sooner and came through better. In those years the communists won the workers of the coast.",
      "s": [
-      "w-mani",
-      "w-vayalar",
-      "l-akg"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "“Travancore will become an independent country”",
-   "d": "June 1947",
-   "p": [
-    {
-     "t": "On 11 June 1947, eight days after the British plan for Partition, Iyer announced that Travancore would belong to neither India nor Pakistan. On 18 June the maharaja repeated it on the radio. {vinayak-damodar-savarkar|Savarkar} sent a telegram of support. Iyer had already talked with {muhammad-ali-jinnah|Jinnah} about trade. And he knew that the beaches of Travancore held thorium, which the atomic powers wanted.",
-     "s": [
-      "k-manorama-1947",
-      "k-lhi-travancore",
-      "k-manorama-cp"
+      "w-travfamine",
+      "k-iforum-famine"
      ]
     },
     {
-     "t": "There was protest from all sides. He banned the state’s own Congress party. On 22 July he told {lord-mountbatten|Mountbatten} that Travancore would never join India.",
+     "t": "But power was not to be shared. In the constitution that Iyer planned, no assembly could remove the Dewan. He called it the “American model”. “Throw the American Model in the Arabian Sea!”, the communists answered. Workers {#1-peasant-risings|rose at Punnapra and Vayalar} in October 1946, against it and against hunger, and hundreds were killed. The Travancore State Congress, the local sister of the Congress, wanted a government that answered to the people.",
      "s": [
-      "k-manorama-1947",
-      "k-manorama-cp"
+      "w-vayalar",
+      "l-akg",
+      "n-bc-1947-06-19",
+      "k-iforum-famine"
      ]
     }
    ]
   },
   {
-   "h": "An attack after a concert",
+   "h": "Black sand",
+   "d": "August 1945 to April 1947",
+   "p": [
+    {
+     "t": "The beaches of Travancore held monazite, a heavy sand with thorium in it. Before 1914 it had gone to Germany, where it made the mantles of gas lamps glow. Now it was wanted for something else.",
+     "s": [
+      "k-maddy-monazite",
+      "k-lhi-travancore"
+     ]
+    },
+    {
+     "t": "After the bomb on Hiroshima Iyer wrote to the maharaja that such bombs could perhaps be made from thorium too. Then Travancore would “enjoy position very high in the world”. On 2 April 1947 he signed an agreement with a British ministry: sand for Britain, and British help with a factory in Travancore. {jawaharlal-nehru|Nehru}, who led the interim government in Delhi, is said to have spoken in cabinet that month of sending aeroplanes.",
+     "s": [
+      "k-manorama-1947",
+      "p-transfer12",
+      "k-lhi-travancore"
+     ]
+    },
+    {
+     "t": "The agreement was meant to be secret: some 9,000 tons in three years. But a Bombay weekly, Blitz, had printed the draft in February. Around the beginning of June two men of science flew south from Bombay, S. S. Bhatnagar and Homi Bhabha, to speak for India about the sand. Travancore agreed to a joint commission with Delhi on atomic energy. A few days later it declared itself a country.",
+     "s": [
+      "k-orf-princestan2",
+      "k-lhi-travancore"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“I find his statement jarring”",
+   "d": "June 1947",
+   "p": [
+    {
+     "t": "On 11 June, eight days after the {#1-road-to-partition|British plan for two countries}, Iyer spoke to the press. Once the British were gone, he said, Travancore would be independent “in law as well as in fact”. The Congress itself had accepted that India was to be divided. So Travancore was free as well, and would make treaties with its neighbours. On the evening of 18 June the maharaja said it on the radio. From 15 August his state would “reassume its independence and sovereignty in full measure”.",
+     "s": [
+      "k-manorama-1947",
+      "p-transfer11",
+      "p-transfer12"
+     ]
+    },
+    {
+     "t": "{muhammad-ali-jinnah|Jinnah} was glad. The princes were free to do as they liked, he said, and Pakistan agreed to receive a man from Travancore. {vinayak-damodar-savarkar|Savarkar} praised a Hindu ruler’s courage in a telegram. {mahatma-gandhi|Gandhi} did not. He had once been Iyer’s guest and called him a learned man. “I find his statement jarring,” he said on 13 June. Iyer was reported to have said that whoever was against independence should leave Travancore. “This order comes from a man who himself belongs not to Travancore but to Madras.”",
+     "s": [
+      "p-transfer11",
+      "p-transfer12",
+      "k-manorama-cp",
+      "p-gandhi-prayer470613"
+     ]
+    },
+    {
+     "t": "Travancore chose its man for Pakistan: Abdul Karim, once the head of its police. From Delhi, it is said, came the threat that the state would be starved out. So Iyer looked for rice in Sindh, in Burma and in Siam, and offered coconuts for it. Jinnah is said to have promised help with food.",
+     "s": [
+      "k-ala-trav",
+      "k-lhi-travancore"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Except the Dewan”",
+   "d": "June and July 1947",
+   "p": [
+    {
+     "t": "Pattom Thanu Pillai, the president of the State Congress, answered from Delhi on 18 June. The Dewan had “no stake in the State”, he said, and there was no constitution there any more “except the Dewan”. Let the people vote on independence. Iyer replied that nearly all were behind the maharaja, and that the next elections would show it. By then officials could ban a meeting wherever they feared trouble.",
+     "s": [
+      "n-bc-1947-06-19",
+      "p-transfer11",
+      "n-bc-1947-06-13"
+     ]
+    },
+    {
+     "t": "On 13 July thousands came to a meeting of the State Congress at Pettah, a part of the capital Trivandrum. The police beat them, used tear gas and then fired. They had blocked the roads, said Pillai, and people could escape only through a narrow lane. The government said that supporters and opponents had come to blows, and that the police had been stoned. A seller of oil was dead, and some fifteen people were hurt. Independence, it declared, was “no longer a live issue”. Parliament in London would recognise it within days.",
+     "s": [
+      "n-bc-1947-07-15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What London thought",
+   "d": "July 1947",
+   "p": [
+    {
+     "t": "London would not, and it said so only in secret papers. Iyer had sent the British prime minister a telegram. Travancore could not join a country that was exchanging ambassadors with the Soviet Union, it said. The minister for India advised his colleagues to say nothing that would help Travancore. The minister of supply was thinking of the thorium. For him “it would be an advantage” if Travancore stayed independent, “at least for the time being”. But he, too, saw that Britain could not openly help.",
+     "s": [
+      "p-transfer12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two hours with the Viceroy",
+   "d": "20 to 23 July 1947",
+   "p": [
+    {
+     "t": "{lord-mountbatten|Mountbatten} called Iyer to Delhi. India asked for very little, explained V. P. Menon, the head of the new ministry for the princes: defence, foreign affairs, and posts and railways. Then Iyer sat before the Viceroy with a pile of files. In the first were cartoons of himself. One from that very morning showed him being spanked by Mountbatten at this meeting. He spoke badly of Gandhi, called Nehru unstable, and declared that Travancore would never join. After two hours he thought that he might perhaps consider a treaty.",
+     "s": [
+      "p-menon",
+      "p-transfer12"
+     ]
+    },
+    {
+     "t": "The next day Mountbatten told him that {vallabhbhai-patel|Patel} would accept no treaty. A rich businessman had just given five lakh rupees to the State Congress, he added, and more would follow. Only by joining could Iyer escape trouble at home. Iyer took a letter for the maharaja and promised to be back on 27 July. Menon wrote later that by then he had agreed that it could not be avoided. Mountbatten wrote that he had bound neither himself nor his state.",
+     "s": [
+      "p-transfer12",
+      "p-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "When the lights went out",
    "d": "25 July 1947",
    "p": [
     {
-     "t": "On the evening of 25 July Iyer left a concert in Trivandrum. K. C. S. Mani, a socialist of 25, stabbed him. Iyer lived. Three days later he wrote to the maharaja and left the choice to him. On 30 July Travancore agreed to join India. The country had been independent, on paper, for 42 days, and before the British had even left.",
+     "t": "On the evening of 25 July Iyer sat in the Music Academy of Trivandrum. A hundred years before, a maharaja had died who was also a great composer, and a concert was given in his memory. Iyer spoke to the audience of a “new era of sovereign independent status for Travancore”. In the front row sat K. C. S. Mani, a socialist of 25, with a heavy knife tied under his cloth. When Iyer walked to his car, Mani sprang at him. The first blow missed, he told later. He struck again, and then the lights went out. He climbed over a fence and got away.",
      "s": [
-      "w-mani",
-      "w-cp",
-      "k-manorama-1947"
+      "p-menon",
+      "p-mani-account",
+      "k-manorama-1947",
+      "w-mani"
+     ]
+    },
+    {
+     "t": "Iyer had seven wounds in his face, neck and hand, but he lived. Thanu Pillai condemned the deed. His party stood for non-violence, he said. He was arrested all the same, with many others, for the State Congress had announced a great campaign from 1 August. Ten thousand rupees were offered for the attackers. Mani was caught later, but a magistrate dismissed the case.",
+     "s": [
+      "k-manorama-1947",
+      "n-bc-1947-07-28",
+      "p-menon",
+      "p-mani-account"
      ]
     }
    ]
   },
   {
-   "h": "One state fewer to worry about",
-   "d": "Afterwards",
+   "h": "“Though not without hesitation”",
+   "d": "28 July 1947 – 1948",
    "p": [
     {
-     "t": "On 19 August Iyer resigned and left. For the other princes it was a sign. How {#2-joining-the-princes|more than five hundred of them} joined India is told in the next chapter. In 1949 Travancore was united with its neighbour Cochin, and in 1956 it became a part of Kerala.",
+     "t": "From his hospital bed Iyer wrote to the maharaja on 28 July. He could join India, or stay alone and fight, and then it would be “either death or victory”. On 30 July the maharaja told Mountbatten that he had decided to join, “though not without hesitation”. The same day Pillai and some forty others were set free. The plan had lived for 42 days. Travancore had never been independent, since that was to begin only on 15 August. “I am delighted that you are coming in,” Mountbatten wired. It made an impression on {#2-joining-the-princes|the other princes} who were still waiting.",
      "s": [
-      "w-mani",
-      "w-kerala"
+      "k-manorama-1947",
+      "p-transfer12",
+      "n-bc-1947-07-31",
+      "p-menon"
+     ]
+    },
+    {
+     "t": "In Trivandrum 15 August was a strange day all the same. Three days before, Iyer had forbidden the flag of India. Only Travancore’s own, with the conch shell, was to fly. The government offices stayed closed. At half past seven in the morning Thanu Pillai and his friends hoisted the Indian flag at the house of the YMCA. The evening before, people had stood round a radio in a park, and Congress men had let off firecrackers.",
+     "s": [
+      "k-kk-aug47",
+      "k-tnie-aug47"
+     ]
+    },
+    {
+     "t": "At the high school of Cherthala, close to Vayalar, the headmaster raised the flag too. K. L. Mohana Varma, later a writer, was eleven years old and stood there. Nobody had a radio, he remembered, and there was no electricity. Four of five people did not know that India was free. He himself read about it three days later in a newspaper.",
+     "s": [
+      "k-varma-aug47"
+     ]
+    },
+    {
+     "t": "On 19 August Iyer resigned and left. He later led the Hindu university in Benares, and died in London in 1966. In 1948 all adults of Travancore elected an assembly, and Thanu Pillai became the first head of a people’s government.",
+     "s": [
+      "w-cp",
+      "p-niyamasabha-48",
+      "w-pattom",
+      "w-kerala",
+      "w-mani"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An oath already given",
+   "d": "1949 – 1956",
+   "p": [
+    {
+     "t": "India now wanted to unite Travancore with its neighbour Cochin. The maharaja was to be the head of the new state, and for that he had to swear an oath. He could not do it. He had sworn one to Padmanabha, the god of his family, in whose name his forefathers had ruled the land. He would rather step down, he said. V. P. Menon found a way out: a letter was enough.",
+     "s": [
+      "w-chithira"
+     ]
+    },
+    {
+     "t": "On 1 July 1949 Travancore-Cochin came into being. The maharaja of Cochin wanted no title for himself. Trivandrum stayed the capital, and the High Court went to Ernakulam, so that both had something. In 1956 it all became a part of {#3-new-map|Kerala}. Mani lived until 1987. In old age, it is said, he was troubled by deep guilt.",
+     "s": [
+      "w-chithira",
+      "k-southfirst-capital",
+      "w-kerala",
+      "w-mani"
      ]
     }
    ]
@@ -100,7 +263,31 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 4,
+   "s": [
+    "n-bc-1947-06-19"
+   ],
+   "from": "New Delhi, June 18",
+   "h": "State Where Dewan Is The Constitution!",
+   "sub": "State Congress Challenge To Sir C. P.",
+   "t": [
+    "Mr. Pattom Thanu Pillai, President of the Travancore State Congress, today envisaged a “mighty conflict” in the form of a mass civil disobedience movement between the Travancore Government and the people of the State if the demand for responsible government under the aegis of the Ruler and entry into the Constituent Assembly and the Indian Union was not conceded."
+   ]
+  },
+  {
+   "at": 4,
+   "s": [
+    "n-bc-1947-07-15"
+   ],
+   "from": "Trivandrum, July 14",
+   "h": "All Exits Blocked While Police Opened Fire",
+   "sub": "State Congress Chief On Trivandrum Tragedy",
+   "t": [
+    "He says: “The audience dispersed in panic. While they were dispersing, not content with the lathi charge the police opened fire and firing continued for a considerable time. The police had blocked roads on all sides and the terror-stricken people could only escape through a narrow lane. Many received bullet wounds”"
+   ]
+  },
+  {
+   "at": 7,
    "s": [
     "n-bc-1947-07-26"
    ],
@@ -123,40 +310,56 @@
     ]
    },
    {
+    "d": "2 April 1947",
+    "t": "Travancore and the British Ministry of Supply sign an agreement on monazite sand, from which thorium is won.",
+    "s": [
+     "p-transfer12"
+    ]
+   },
+   {
     "d": "11 June 1947",
-    "t": "Iyer announces: “In law as well as in fact, Travancore will become an independent country.” He bans the state’s Congress party.",
+    "t": "Iyer announces: “In law as well as in fact, Travancore will become an independent country.” Officials may ban meetings of the State Congress.",
     "s": [
      "k-manorama-1947",
-     "k-lhi-travancore"
+     "p-transfer11"
     ]
    },
    {
     "d": "18 June 1947",
-    "t": "The maharaja repeats the declaration on the radio. The next day Savarkar sends a telegram of support.",
+    "t": "The maharaja says on the radio that Travancore will be independent from 15 August. The next day Savarkar sends a telegram of support.",
     "s": [
      "k-manorama-1947",
      "k-manorama-cp"
     ]
    },
    {
-    "d": "22 July 1947",
-    "t": "Iyer tells Mountbatten that Travancore will never join India.",
+    "d": "13 July 1947",
+    "t": "Police fire at a meeting of the State Congress at Pettah in Trivandrum. One man dies.",
     "s": [
-     "k-manorama-cp"
+     "n-bc-1947-07-15"
+    ]
+   },
+   {
+    "d": "20 – 23 July 1947",
+    "t": "Iyer in Delhi. He tells Mountbatten that Travancore will never join India, then takes his letter to the maharaja home.",
+    "s": [
+     "p-transfer12",
+     "p-menon"
     ]
    },
    {
     "d": "25 July 1947",
-    "t": "K. C. S. Mani, a socialist of 25, stabs Iyer after a concert in Trivandrum. He survives.",
+    "t": "K. C. S. Mani, a socialist of 25, attacks Iyer with a heavy knife after a concert in Trivandrum. He survives.",
     "s": [
-     "w-mani",
-     "w-cp"
+     "n-bc-1947-07-26",
+     "p-mani-account"
     ]
    },
    {
     "d": "30 July 1947",
     "t": "The maharaja agrees to join India.",
     "s": [
+     "p-transfer12",
      "k-manorama-1947"
     ]
    },
@@ -165,6 +368,13 @@
     "t": "Iyer resigns.",
     "s": [
      "w-mani"
+    ]
+   },
+   {
+    "d": "24 March 1948",
+    "t": "A government that answers to an elected assembly takes office in Travancore, led by Pattom Thanu Pillai.",
+    "s": [
+     "p-niyamasabha-48"
     ]
    }
   ],
@@ -175,6 +385,14 @@
     "note": "18 June to 30 July 1947",
     "s": [
      "k-manorama-1947"
+    ]
+   },
+   {
+    "k": "People of Travancore in 1947",
+    "v": "About 6.5 million",
+    "note": "The State Congress had about 80,000 members, its president said",
+    "s": [
+     "n-bc-1947-06-19"
     ]
    },
    {
@@ -352,7 +570,7 @@
    },
    {
     "q": "Was a knife the people’s answer?",
-    "a": "The attack ended the matter within days. It was also an attempt to kill a man of 67 on his way out of a concert. Mani belonged to a socialist party, not to the communists. In later life he is said to have been troubled by guilt. Books that praise the result should name the method.",
+    "a": "Within days of the attack the matter was over. It was also an attempt to kill a man of 67 on his way out of a concert. Mani belonged to a socialist party, not to the communists. In later life he is said to have been troubled by guilt. Books that praise the result should name the method.",
     "s": [
      "w-mani",
      "w-cp"
@@ -403,6 +621,31 @@
    "t": "Iyer’s letter of 28 July leaves the choice to the king and reminds him that he had earlier wished to fight it out. Others say that the king only followed his minister until the attack.",
    "s": [
     "k-manorama-1947"
+   ]
+  },
+  {
+   "q": "Did the knife decide it?",
+   "t": "Iyer had already given in before the attack, wrote V. P. Menon, who had dealt with him in Delhi. Mountbatten wrote at the time that Iyer had bound himself to nothing. In his eyes it was the movement of the states’ people that, after the attack, “turned the heat full on”, and then Travancore gave in at once.",
+   "s": [
+    "p-menon",
+    "p-transfer12"
+   ]
+  },
+  {
+   "q": "What did the people of Travancore want?",
+   "t": "They were never asked. Iyer claimed that an “overwhelming mass” stood behind independence. The State Congress was so sure of the opposite that it asked for a vote. Namboodiripad wrote that only among the Tamils of the south did the idea have “some mass following”.",
+   "s": [
+    "p-transfer12",
+    "n-bc-1947-06-19",
+    "l-ems-kerala84-9"
+   ]
+  },
+  {
+   "q": "Was it Mani who struck?",
+   "t": "Mani described the deed himself. A book by E. N. Nandakumar, which came out at the end of 2026, doubts it. It asks whether Mani was made a scapegoat. We have read only the report of a news agency about it.",
+   "s": [
+    "p-mani-account",
+    "n-uni-2026-12-30cp"
    ]
   }
  ],

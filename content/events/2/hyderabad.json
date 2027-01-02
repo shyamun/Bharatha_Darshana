@@ -1,5 +1,7 @@
 {
  "id": "hyderabad",
+ "full": "2027-01-01",
+ "long": "It is the end of the largest princely state: a year of talks, a war of five days and a mass killing that was hidden for 65 years.",
  "chapter": 2,
  "n": 8,
  "when": "November 1947 – November 1949",
@@ -37,33 +39,152 @@
    "d": "1947",
    "p": [
     {
-     "t": "Hyderabad was the largest of the princely states. It lay in the middle of India and had 16 million people. About 85 of 100 were Hindus, but the ruler, the Nizam {mir-osman-ali-khan|Mir Osman Ali Khan}, was a Muslim, and so were most of his officers. He had once been called the richest man in the world. He wanted to join neither India nor Pakistan. On 29 November 1947 he signed an agreement with Delhi: for one year everything should stay as it was.",
+     "t": "Hyderabad was the largest of the princely states. It lay in the middle of India, and 16 million people lived there. They spoke Telugu, Marathi, Kannada and Urdu. About 85 of 100 were Hindus. But the ruler, the Nizam {mir-osman-ali-khan|Mir Osman Ali Khan}, was a Muslim, and the police, the army and the offices were almost closed to everybody else. He had once been called the richest man in the world. In the villages landlords ruled, most of them Hindus, and peasants had to work for them without pay.",
      "s": [
       "w-sunderlal",
       "w-nizam",
-      "r-munshi",
-      "p-menon"
+      "p-menon",
+      "l-telangana"
+     ]
+    },
+    {
+     "t": "In June 1947 the Nizam announced that he would join neither India nor Pakistan. When the British left, he would be a king of his own. That was not foolish to him. His house had ruled for more than two hundred years. But his land had no coast, and every road and railway out of it led through India.",
+     "s": [
+      "p-menon",
+      "w-nizam"
+     ]
+    },
+    {
+     "t": "Many of his people wanted something else. At midnight on 14 August meetings were forbidden in parts of the city. On the 15th men of the Congress and of the Arya Samaj, a Hindu reform movement, raised the Indian flag in Sultan Bazaar and Secunderabad all the same. The police beat them with sticks and took the flag down. Two days later religious leaders, Christians among them, raised the flag of the Nizam to support his rule. Before the end as many as 21,000 Congress people had been arrested, it is said.",
+     "s": [
+      "k-dc-curbs17",
+      "k-sherman-hyd"
      ]
     }
    ]
   },
   {
-   "h": "The Razakars",
-   "d": "1948",
+   "h": "The night of the loudspeakers",
+   "d": "October 1947",
    "p": [
     {
-     "t": "Two forces shook the state from below. In the villages of the east {#2-telangana-villages|peasants led by communists} drove out landlords. And a Muslim militia, the Razakars of {kasim-razvi|Kasim Razvi}, raided villages that were for India or for the communists. Hundreds of thousands of people fled across the border. Not all Muslims were with Razvi. The editor Shoaibullah Khan wrote for joining India. On 22 August he was shot, and his hands were cut off.",
+     "t": "{vallabhbhai-patel|Patel} wanted him to {#2-joining-the-princes|join like the other princes}. {lord-mountbatten|Mountbatten} asked for patience, and so there were talks. In October the Nizam’s men brought home a paper. For one year everything should stay as it was, and Delhi should look after defence and foreign affairs. His council accepted it by six votes to three. The Nizam agreed as well. But he put off signing, once and then again.",
      "s": [
-      "w-telangana",
+      "p-menon"
+     ]
+    },
+    {
+     "t": "At three in the morning on 27 October some 25,000 to 30,000 people surrounded the houses of his envoys. Loudspeakers asked the crowd to be orderly, and only to stop these men from flying to Delhi. There was no policeman to be seen. Behind it stood {kasim-razvi|Kasim Razvi}, a lawyer from Latur. He led the party of the Muslims of Hyderabad and had built up a militia, the Razakars, which means volunteers. The next morning the Nizam called Razvi in and listened to him. India had its hands full in {#2-kashmir-war|Kashmir}, said Razvi, and could refuse them nothing. The old envoys resigned. A month of new talks brought the same paper back, and on 29 November 1947 the Nizam signed it.",
+     "s": [
+      "p-menon",
+      "w-razvi",
+      "r-munshi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An engineer and a bomb",
+   "d": "December 1947 to March 1948",
+   "p": [
+    {
+     "t": "The new prime minister was Mir Laik Ali, an engineer and businessman who had never held a post in politics. He put four Muslims, four Hindus and four officials into his government. On 4 December, a few days after the signing, the Nizam was driving near his palace. A man in his early twenties threw a bomb at him. Narayan Rao Pawar belonged to the Arya Samaj, and two friends were with him. The Nizam was not hurt. Pawar was sentenced to death. What saved his life was that the Nizam’s own rule ended first.",
+     "s": [
+      "k-siasat-laiq",
+      "w-laiq-ali",
+      "w-nr-pawar",
+      "k-open-gorata"
+     ]
+    },
+    {
+     "t": "Razvi spoke louder and louder. On 31 March 1948 he spoke in the hall of his party, where they were holding a “weapons week”. Muslims had ruled the Deccan for 800 years, he said, and would rule it “whether the Indian Union likes it or not”. They should march with the Quran in one hand and the sword in the other. A Delhi newspaper printed the speech a week later, and in Parliament there was an uproar. He also promised that the flag of the Nizam would soon fly on the Red Fort.",
+     "s": [
+      "r-dd-razvi23",
+      "k-dc-razvi23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "By day and by night",
+   "d": "Winter and spring 1948",
+   "p": [
+    {
+     "t": "Neither side kept to it for long. The Nizam’s government had secretly lent Pakistan 200 million rupees, and it forbade Indian money in its shops. India held back goods and weapons. {k-m-munshi|K. M. Munshi}, whom Patel had sent to Hyderabad as India’s agent, got a house far outside the city. Men on bicycles wrote down who visited him.",
+     "s": [
+      "p-menon",
+      "r-munshi",
+      "k-forum-hyd"
+     ]
+    },
+    {
+     "t": "The villages suffered most. The Razakars demanded money from them, and where people refused they robbed, burnt, raped and killed. In the east {#2-telangana-villages|peasants led by communists} had driven out their landlords. There, people said, the Razakars ruled by day and the communists by night. Congress men and socialists crossed the border from Bombay with guns and attacked as well. The Nizam’s own minister J. V. Joshi went to see the town of Loha and wrote: “My heart wrung in anguish.” Then he resigned. Hundreds of thousands of people, most of them Hindus, fled to the provinces around.",
+     "s": [
+      "p-menon",
       "w-sunderlal",
+      "w-hydmassacre"
+     ]
+    },
+    {
+     "t": "One of the villages was Gorta near Bidar, with some 400 houses. People there had raised the Indian flag. On 8 and 9 May 1948 the Razakars came. Hundreds saved themselves in the one house that had thick walls. About 200 others were killed. The Nizam’s government denied it. Munshi went there and saw the burnt houses for himself. The women of Gorta still sing about those days.",
+     "s": [
+      "k-open-gorata",
+      "w-gorta"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Lost”",
+   "d": "May to June 1948",
+   "p": [
+    {
+     "t": "Mountbatten was to go home in June, and he wanted to leave with a settlement. India gave way on one point after another. The Nizam was to keep his throne and 20,000 soldiers, if he dissolved the Razakars and let his people share in the government. Patel, who was ill in Dehra Dun, refused the last changes flatly. He gave in only because Mountbatten asked it of him as a friend. But Hyderabad came back with new wishes. On 17 June the Nizam’s English adviser Walter Monckton telephoned from Hyderabad. He said only one word: “Lost.” Nehru told the newspapers that there would be no more bargaining, and that the door stayed open. Four days later Mountbatten left India.",
+     "s": [
+      "p-menon",
+      "r-seshadri"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The editor Shoaibullah Khan",
+   "d": "July to August 1948",
+   "p": [
+    {
+     "t": "Not all Muslims were with Razvi. On 13 August seven well-known men of the city asked the Nizam in public to dissolve them and to form a government that answered to the people. The editor Shoaibullah Khan printed the letter in his Urdu paper Imroze. He had long written for joining India. In the night of 21 to 22 August he was on his way home. One man stopped him and talked to him, another shot him from behind. Then they cut off his hands.",
+     "s": [
+      "k-siasat-mirzas",
+      "k-siasat-shoeb",
       "r-munshi"
      ]
     },
     {
-     "t": "Letters went back and forth. {lord-mountbatten|Mountbatten} tried to find a compromise and left India in June without one. The Nizam took his case to the United Nations.",
+     "t": "The state was arming. An Australian pilot, Sidney Cotton, flew in weapons from Karachi by night. India counted 200,000 Razakars, most of them with swords and old guns, and 42,000 soldiers. More than ten thousand members of the Congress in the state sat in jail. In the same week the Nizam’s government took its case to the United Nations.",
      "s": [
       "p-menon",
-      "r-munshi"
+      "w-sunderlal"
+     ]
+    },
+    {
+     "t": "The man who would have to fight knew how things stood. General Syed Ahmed El Edroos, the son of an Arab family, had served in both world wars. He had flown to Europe to buy weapons, with the Indian and the British secret services behind him, and had come home with little. In August he asked to resign. The Nizam did not let him go. The prime minister did not believe his warnings and thought of putting somebody else in his place.",
+     "s": [
+      "k-scroll-edroos",
+      "k-siasat-laiq"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Should the army go?",
+   "d": "7 to 12 September 1948",
+   "p": [
+    {
+     "t": "In Delhi many were afraid. If the army marched, they said, the Hindus of Hyderabad would be killed by the thousand, and then the Muslims in the rest of India. Pakistan might come in. Bombs might fall on Bombay. Patel had wanted to act for months. {jawaharlal-nehru|Nehru} had long hoped for an agreement. On 7 September India demanded for the last time that the Razakars be dissolved and that Indian soldiers should return to their old camp at Secunderabad. The Nizam said no. On 9 September the cabinet decided. Two days later {muhammad-ali-jinnah|Jinnah} died in Karachi.",
+     "s": [
+      "p-menon",
+      "r-munshi",
+      "w-jinnah-death"
      ]
     }
    ]
@@ -73,25 +194,173 @@
    "d": "13 to 17 September 1948",
    "p": [
     {
-     "t": "On 13 September the Indian army marched in from two sides. {vallabhbhai-patel|Patel} had long wanted to act. The government called it a “police action”. After 108 hours the Nizam’s army gave up. More than 800 men had been killed on its side. On 18 September Major-General Chaudhuri entered the city of Hyderabad and ruled as military governor.",
+     "t": "Early on Monday, 13 September, Indian tanks crossed the border. The main force came from Sholapur in the west under Major-General J. N. Chaudhuri, a smaller one from the east. They met hard resistance for two days. On the first morning they stopped a jeep full of explosives. At the wheel sat a former British officer in the Nizam’s service, who was to blow up the bridges. He had been told that the Indians would come on the 15th.",
+     "s": [
+      "p-menon"
+     ]
+    },
+    {
+     "t": "The fighting was short and sometimes fierce. At the bridge over the Tungabhadra a Gurkha corporal, Narbahadur Thapa, ran at a machine gun with only his curved knife in his hand, and took it. In the streets of Osmanabad they fought through a whole night, and 75 Razakars died. Planes attacked where the road was blocked. By the 17th the tanks stood some sixty kilometres from the city. “It’s the game of life,” General Edroos told an American reporter, before he handed over his army. “We did our best.”",
+     "s": [
+      "k-br-polo",
+      "k-scroll-edroos"
+     ]
+    },
+    {
+     "t": "Then the defence fell apart. The Razakars had been promised the Red Fort in Delhi. Now they threw their uniforms into wells. On 17 September the ministers resigned. The Nizam sent for Munshi, whom he had never wanted to see, and said that he did not know what to do. In the evening he spoke on the radio. He was sorry, he said, that he had not taken things into his own hands earlier. India called it all a “police action”. It had lasted 108 hours. Over 800 of the Nizam’s soldiers had been killed and some 1,300 Razakars. The counts for the Indian army run from fewer than ten to 42.",
      "s": [
       "p-menon",
-      "w-sunderlal"
+      "r-munshi",
+      "w-sunderlal",
+      "k-siasat-polo",
+      "n-bc-1948-09-18"
      ]
     }
    ]
   },
   {
-   "h": "A report in a drawer",
-   "d": "Afterwards",
+   "h": "Flags in the streets",
+   "d": "18 September 1948",
    "p": [
     {
-     "t": "Then came the revenge. Mobs killed Muslims in the villages, most of all in the Marathi and Kannada districts, and in places soldiers joined in. {jawaharlal-nehru|Nehru} sent Pandit Sunderlal and two others to look. They estimated 27,000 to 40,000 dead. Patel rejected the paper, and it stayed secret until 2013. The Nizam accepted India’s Constitution in 1949 and remained the head of the state in name until 1956.",
+     "t": "On 18 September Chaudhuri drove into the city, and crowds cheered the tanks. He ruled now as military governor. Razvi was arrested the next day. In the rest of India everything stayed calm. None of the great bloodbaths had come that the doubters had feared. From Karachi came protests and no soldiers. A few days later the Nizam withdrew his case from the United Nations.",
      "s": [
-      "w-sunderlal",
-      "k-quint-hyd",
       "p-menon",
-      "w-nizam"
+      "r-munshi"
+     ]
+    },
+    {
+     "t": "Nehru said on the radio on the same day that it had been done without bloodshed. The Red Cross had offered help, and he had said no the day before. “Hostilities have ceased in Hyderabad.” He believed it. In October the first letters reached him that told of something else. “The information is contrary to what I had believed,” he wrote to Patel’s ministry.",
+     "s": [
+      "k-scroll-hyd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The villages",
+   "d": "September to October 1948",
+   "p": [
+    {
+     "t": "But in the villages people were being killed. The Razakars had been Muslims, and now mobs took revenge on Muslims who had been Razakars and on many more who had not. It was worst in the Marathi and Kannada districts of Osmanabad, Gulbarga, Bidar and Nanded. In Latur, Razvi’s town, the killing went on for twenty days. Of nearly 10,000 Muslims there about 3,000 were left. Women were raped and carried off, people were made to change their faith, houses and land were taken. Armed men came over the border from Sholapur. In some places soldiers told the crowd to loot, and in some they shot Muslim men themselves. In others they protected them.",
+     "s": [
+      "w-hydmassacre",
+      "k-scroll-hyd",
+      "k-cc-sunderlal",
+      "k-quint-hyd"
+     ]
+    },
+    {
+     "t": "There were Hindus who hid their neighbours. In the villages of the communists, writes their leader {p-sundarayya|P. Sundarayya}, thousands of Muslim families found shelter. Padmaja Naidu, a daughter of the city and a friend of Nehru, reported to him in November that thousands had died.",
+     "s": [
+      "l-telangana",
+      "k-scroll-hyd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three men and 109 villages",
+   "d": "29 November 1948 to January 1949",
+   "p": [
+    {
+     "t": "Nehru sent three men to look: Pandit Sunderlal, Qazi Abdul Ghaffar and Maulana Abdulla Misri. For three weeks they travelled through nine of the sixteen districts. They spoke with more than 500 people from 109 villages. “In many places we were shown wells still full of corpses that were rotting,” they wrote. They heard too what the Razakars had done before. At least 27,000 to 40,000 people, they estimated, had lost their lives, at least 18,000 of them in the four worst districts. In the town of Osmanabad alone they counted 725 dead and 190 missing.",
+     "s": [
+      "k-cc-sunderlal",
+      "k-scroll-hyd",
+      "w-hydmassacre"
+     ]
+    },
+    {
+     "t": "Patel was angry. There “could have been no question” of the government sending such a mission, he answered. And where was a word about the crimes of the Razakars? He saw in the killings the anger of a people that had been tortured. Military governor Chaudhuri spoke of about 2,000 dead. In 1949 those Hindus who had taken part were pardoned. The order said that “no publicity should be given to it”. The report was not printed. Only in 2013 could everybody read it, 65 years later. No court and no public inquiry has ever looked into what happened.",
+     "s": [
+      "w-hydmassacre",
+      "k-scroll-hyd",
+      "k-quint-hyd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Widows, prisoners and clerks",
+   "d": "1948 to 1952",
+   "p": [
+    {
+     "t": "In 1949 a paper of the state government counted at least 3,375 Muslim widows. Two years later a committee found 6,000 orphans in only 47 villages of Osmanabad. The army had locked up some 17,500 people, more than 13,000 of them Muslims. Most had done nothing that anybody could prove. Within six months over 11,000 Muslims were let out again. Thirteen Urdu newspapers asked together for the release of those who sat in jail “on mere suspicion”.",
+     "s": [
+      "k-scroll-hyd",
+      "k-sherman-hyd"
+     ]
+    },
+    {
+     "t": "The offices changed hands as well. All sixteen district collectors were dismissed, and all sixteen police chiefs. For a time no Muslim was to be hired. Nehru protested. In October 1950 he asked for mercy for the prisoners. The crimes of 1948 had been a kind of madness, he wrote, like that of partition, and for that too most people had never been punished. Patel answered that this would look like favour for one side. The last ministers of the Nizam were set free in January 1952.",
+     "s": [
+      "k-sherman-hyd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The ruler and the lawyer",
+   "d": "1948 to 1949",
+   "p": [
+    {
+     "t": "V. P. Menon, Patel’s right hand, visited the losers. The Nizam had spent 220 million rupees on weapons and on friends abroad. Menon asked him what good it had done. The Nizam listened patiently and promised to be loyal to India. Nobody wanted to push him from his throne. His prime minister was kept under guard in his own house. In March 1950 Laik Ali got out, hidden under a woman’s burqa, and reached Pakistan. He could not even be charged for it. The law under which he was held had fallen away with {#2-constitution|the new Constitution}.",
+     "s": [
+      "p-menon",
+      "k-dc-razvi23",
+      "k-coi-laiq21",
+      "w-laiq-ali"
+     ]
+    },
+    {
+     "t": "Razvi sat in a barracks and was surprised that Menon shook his hand. He had had great plans for peace between the faiths in the south, he said. General Chaudhuri wanted to try him in the Red Fort, of which Razvi had talked so much. “I hardly think this would be wise,” wrote Nehru, and Patel agreed. For the murder of the editor Shoaibullah Khan a special court found him guilty, but the High Court did not. He went to prison for robbery and other crimes. In 1957 he was let out, on condition that he left for Pakistan. He died in Karachi in 1970.",
+     "s": [
+      "p-menon",
+      "w-razvi",
+      "k-dc-razvi23",
+      "k-sherman-hyd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A state of India",
+   "d": "1949 to 1956",
+   "p": [
+    {
+     "t": "On 23 November 1949 the Nizam accepted the Constitution of India for his land. The soldiers handed over to civil servants at the end of that year, and in March 1952, after the first election, a ministry chosen by the people took office. In the east the communists fought on against the Indian army until October 1951. The Nizam stayed as head of the state in name until 1956. Then {#3-new-map|Hyderabad was divided} among its neighbours by language, and the largest of the princely states was gone from the map.",
+     "s": [
+      "p-menon",
+      "w-nizam",
+      "w-telangana",
+      "k-scroll-hyd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A million pounds in London",
+   "d": "1948 to 2019",
+   "p": [
+    {
+     "t": "One thing of the old state lived on in a bank in London. In September 1948, while the tanks were rolling, the Nizam’s finance minister had a million pounds sent to the account of Pakistan’s envoy there. A week later the Nizam said that he had never allowed it and wanted the money back. The quarrel went to the courts in 1954 and again in 2013, and all the while the interest grew. On 2 October 2019 a judge in London decided that the money had been the Nizam’s. By then it was 35 million pounds. India and two princes of his family had agreed before how to share it.",
+     "s": [
+      "k-dawn-nizam19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What is the day called?",
+   "d": "Since 2022",
+   "p": [
+    {
+     "t": "There are still several names for 17 September. In the city many simply say “Police Action”. In 2022 the government in Delhi made it Hyderabad Liberation Day. The state government of that time spoke of a day of national integration, and the next one of a day on which the people began to rule. Nobody has yet counted the dead of the villages.",
+     "s": [
+      "r-shah22",
+      "k-southfirst",
+      "k-siasat-polo"
      ]
     }
    ]
@@ -99,7 +368,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 8,
    "s": [
     "n-bc-1948-09-14"
    ],
@@ -111,7 +380,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 8,
    "s": [
     "n-bc-1948-09-18"
    ],
@@ -127,6 +396,13 @@
  "facts": {
   "steps": [
    {
+    "d": "27 October 1947",
+    "t": "A crowd stops the Nizam’s envoys from flying to Delhi with the agreement. Kasim Razvi, the leader of the Razakars, now has the Nizam’s ear.",
+    "s": [
+     "p-menon"
+    ]
+   },
+   {
     "d": "29 November 1947",
     "t": "The Nizam, Mir Osman Ali Khan, signs an agreement with Delhi. For one year everything is to stay as it is.",
     "s": [
@@ -140,6 +416,13 @@
     "s": [
      "w-sunderlal",
      "r-munshi"
+    ]
+   },
+   {
+    "d": "17 June 1948",
+    "t": "The last talks fail. Mountbatten, who wanted a compromise, leaves India four days later.",
+    "s": [
+     "p-menon"
     ]
    },
    {
@@ -165,11 +448,12 @@
     ]
    },
    {
-    "d": "November – December 1948",
+    "d": "29 November – 21 December 1948",
     "t": "Nehru sends Pandit Sunderlal and two others to look. They estimate 27,000 to 40,000 dead. Patel rejects the paper. It becomes public in 2013.",
     "s": [
      "w-sunderlal",
-     "k-quint-hyd"
+     "k-quint-hyd",
+     "k-scroll-hyd"
     ]
    },
    {
@@ -192,10 +476,12 @@
    },
    {
     "k": "Killed in the fighting",
-    "v": "Over 800",
-    "note": "On the losing side, by V. P. Menon’s count",
+    "v": "Over 2,000",
+    "note": "Over 800 soldiers of the Nizam and some 1,300 Razakars. The Indian army lost between ten and 42 men",
     "s": [
-     "p-menon"
+     "w-sunderlal",
+     "p-menon",
+     "k-siasat-polo"
     ]
    },
    {
@@ -490,6 +776,7 @@
   "jawaharlal-nehru",
   "v-p-menon",
   "lord-mountbatten",
-  "amit-shah"
+  "amit-shah",
+  "muhammad-ali-jinnah"
  ]
 }

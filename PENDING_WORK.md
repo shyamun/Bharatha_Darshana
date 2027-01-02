@@ -2,7 +2,7 @@
 
 For the next person or session that continues Bharatha Darshana. Finished work is in [Changes.md](Changes.md). When something here is done, delete it here and say so there.
 
-Last updated: 30 December 2026.
+Last updated: 2 January 2027.
 
 ## 1. What the owner wants
 
@@ -20,23 +20,25 @@ Last updated: 30 December 2026.
 11. **The colours of the device and the layout only in the settings**, not in the top bar.
 12. **The complete site in Kannada**, as the first translation, after the life stories.
 13. **A tab Events** beside Chapters, in which every event of the chapters stands with its title and a brief synopsis in three lines.
-14. **More context, later:** “later we need to write more context about all chapters events ppl and groups that we will see later” (30 December 2026). How every session works on it is in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). The writing began on 30 December 2026, on the owner’s word. One session writes all the events, a second one the famous and influential people and the political parties. Where it stands is at the top of that file.
+14. **More context, later:** “later we need to write more context about all chapters events ppl and groups that we will see later” (30 December 2026). How every session works on it is in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md). The writing began on 30 December 2026, on the owner’s word. One session writes the events of Chapters 1 to 10, another one those of Chapters 13, 12 and 11. Where it stands is at the top of that file.
 
 ## 2. Where things stand
 
-Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth.
+Chapter 1 (1942–1947) is written: twelve events at the Centre and seven stories from the states. The owner likes the format and the depth. All nineteen are told in full by now. The page of the chapter itself is still to come.
 
-Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states.
+Chapter 2 (1947–1950) is written: thirteen events at the Centre and ten stories from the states. All twenty-three are told in full by now.
 
-Chapter 3 (1950–1964) is written: thirteen events at the Centre and eleven stories from the states (Madras 1953, Andhra 1955, Madhya Pradesh 1956, Kerala 1959, West Bengal 1959, Bombay 1960, Assam 1960, Jabalpur 1961, Punjab 1961, Goa 1961, Nagaland 1963). It is open since version 0.6.
+Chapter 3 (1950–1964) is written: thirteen events at the Centre and eleven stories from the states (Madras 1953, Andhra 1955, Madhya Pradesh 1956, Kerala 1959, West Bengal 1959, Bombay 1960, Assam 1960, Jabalpur 1961, Punjab 1961, Goa 1961, Nagaland 1963). It is open since version 0.6. All twenty-four are told in full by now.
 
-Chapter 4 (1964–1975) is written: sixteen events at the Centre and fifteen stories from the states. It is open since version 0.8.
+Chapter 4 (1964–1975) is written: sixteen events at the Centre and fifteen stories from the states. It is open since version 0.8. All thirty-one are told in full by now.
 
-Chapter 5 (1975–1977) is written: eleven events at the Centre and eleven stories from the states (Punjab, Nagaland, Telangana, Maharashtra, Tamil Nadu, Kerala, Gujarat, Delhi, Karnataka, Uttar Pradesh, Haryana). Version 0.9.
+Chapter 5 (1975–1977) is written: eleven events at the Centre and eleven stories from the states (Punjab, Nagaland, Telangana, Maharashtra, Tamil Nadu, Kerala, Gujarat, Delhi, Karnataka, Uttar Pradesh, Haryana). Version 0.9. All twenty-two are told in full by now.
 
-Chapter 6 (1977–1984) is written: thirteen events at the Centre and fourteen stories from the states (Punjab, West Bengal twice, Bihar, Jharkhand, Kerala, Tripura, Uttar Pradesh, Gujarat, Tamil Nadu, Maharashtra, Assam, Jammu and Kashmir, Andhra Pradesh). Version 0.10. It ends in the first days of November 1984.
+Chapter 6 (1977–1984) is written: thirteen events at the Centre and fourteen stories from the states (Punjab, West Bengal twice, Bihar, Jharkhand, Kerala, Tripura, Uttar Pradesh, Gujarat, Tamil Nadu, Maharashtra, Assam, Jammu and Kashmir, Andhra Pradesh). Version 0.10. It ends in the first days of November 1984. All twenty-seven are told in full by now.
 
-Chapter 7 (1984–1989) is written: thirteen events at the Centre and thirteen stories from the states (Gujarat, Odisha, Andhra Pradesh, Assam, West Bengal, Mizoram, Goa, Jammu and Kashmir, Uttar Pradesh, Rajasthan, Tamil Nadu, Karnataka, Bihar). Version 0.11. It ends on 2 December 1989, when V. P. Singh was sworn in.
+Chapter 7 (1984–1989) is written: thirteen events at the Centre and thirteen stories from the states (Gujarat, Odisha, Andhra Pradesh, Assam, West Bengal, Mizoram, Goa, Jammu and Kashmir, Uttar Pradesh, Rajasthan, Tamil Nadu, Karnataka, Bihar). Version 0.11. It ends on 2 December 1989, when V. P. Singh was sworn in. All twenty-six are told in full by now.
+
+The 153 events of Chapters 2 to 7 (and *Travancore* in Chapter 1) were told at their full length on 1 and 2 January 2027, about 1,900 words each on average. Every sentence rests on a page that was opened. Still to be done for them: a second reader for the Kannada, and a look at every page in a real browser. The pages of these chapters themselves are still short.
 
 Chapter 8 (1989–1998) is written: fifteen events at the Centre and twelve stories from the states (Jammu and Kashmir, Chhattisgarh, Maharashtra, Gujarat, West Bengal, Karnataka, Tamil Nadu, Uttarakhand, Uttar Pradesh, Punjab, Rajasthan, Bihar). Version 0.12. It ends on 19 March 1998, when Atal Bihari Vajpayee was sworn in.
 
@@ -202,6 +204,7 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
+- The naval mutiny: The Bombay Chronicle of 25 February 1946 (page 5) prints what Aruna Asaf Ali called her “clear-cut plan of action”. The story does not have it yet.
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
 - 43 of the 308 people have no picture. Looked for on Wikimedia Commons and in the Wikipedia article of each in January 2027. Use only pictures with a clear free licence, whose own title or description names the person.
   - English Wikipedia has one that is under copyright, and the owner has not decided about those: Angami Zapu Phizo, Minoo Masani, Hifzur Rahman Seoharwi, Charu Majumdar, Jarnail Singh Bhindranwale, Datta Samant, Geeta Mukherjee and Ashok Singhal.
@@ -233,6 +236,7 @@ An English text that is changed later has to be changed in Kannada too: `check_c
 Still open:
 
 - Somebody who reads Kannada every day should read a few pages. The translation has not been read by a second person.
+- Simla is written in two ways, ಶಿಮ್ಲಾ and ಸಿಮ್ಲಾ, each on about half of the pages that name it. The weekly papers of Bombay (Bombay Chronicle Weekly, Sunday Chronicle) still have their English names on the newspaper cards.
 
 ### The whole lives of the people
 

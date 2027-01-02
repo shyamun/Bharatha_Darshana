@@ -1,5 +1,6 @@
 {
  "id": "election-1977",
+ "full": "2027-01-01",
  "chapter": 5,
  "n": 11,
  "when": "18 January to 24 March 1977",
@@ -37,13 +38,42 @@
  "oneLine": "Nobody has forced her to it. In January 1977 the Prime Minister calls an election. She may have known that she would lose.",
  "story": [
   {
+   "h": "A cup of tea",
+   "d": "November and December 1976",
+   "p": [
+    {
+     "t": "In November 1976 {indira-gandhi|Indira Gandhi} told two of her closest officials a secret. She would end the Emergency and let the people vote. She expected to lose, writes the son of one of them, Sharada Prasad. “This is something which I absolutely need to do,” she said. The other, P. N. Dhar, asked the chief election commissioner, T. Swaminathan, to tea. Could he begin to prepare, without any noise?",
+     "s": [
+      "k-open-election22",
+      "k-open-jagjivan"
+     ]
+    },
+    {
+     "t": "In December Dhar laid a report of the secret service before her. She would win 340 seats, it said. “The IB will tell me what they think I want to hear,” she answered. To lose would be a relief. Another of her men, R. K. Dhawan, remembers it the other way round. She called the vote because that report promised her victory, he says. Both were near her. They cannot both be right.",
+     "s": [
+      "k-open-election22",
+      "k-dc-dhawan15"
+     ]
+    }
+   ]
+  },
+  {
    "h": "Ten minutes on the radio",
    "d": "18 January 1977",
    "p": [
     {
-     "t": "Nothing points to an election. The day before, {jyoti-basu|Jyoti Basu} of the CPI(M) tells a reporter in Bengal that a one-party state has come to stay. Then {indira-gandhi|Indira Gandhi} speaks on the radio for ten minutes. Parliament must report back to the people. “So let us go to the polls to reaffirm the power of the people.” A few hours earlier {morarji-desai|Morarji Desai} has come out of detention. He is 80 and says that nothing she does can surprise him.",
+     "t": "Nothing pointed to an election. On 17 January {jyoti-basu|Jyoti Basu} of the CPI(M) told a reporter in Bengal that the rule of one party had come to stay. The next evening Indira Gandhi spoke on the radio for ten minutes. Every few years, she said, a parliament must report back to the people. “So let us go to the polls to reaffirm the power of the people.” Eleven days earlier the ruler of Pakistan, Zulfikar Ali Bhutto, had called an election too.",
      "s": [
       "n-chp-1977-01-18-p19",
+      "n-chp-1977-01-20-p7",
+      "k-open-election22"
+     ]
+    },
+    {
+     "t": "Her ministers had heard of it only shortly before, in a cabinet called in haste. Many were out of town. {#5-sanjay-1976|Her son Sanjay} had not known either, and there was a loud scene at home, it is told. A few hours before the speech {morarji-desai|Morarji Desai} had been let out after nearly nineteen months. He was 80. Nothing that she did could surprise him, he said. In London the writer John Grigg praised her within hours. She was “no irresponsible despot”, he wrote, but somebody who let voters judge her.",
+     "s": [
+      "k-open-election22",
+      "k-open-jagjivan",
       "n-chp-1977-01-20-p7"
      ]
     }
@@ -51,14 +81,44 @@
   },
   {
    "h": "Four parties in one",
-   "d": "20 January to 1 February 1977",
+   "d": "19 to 25 January 1977",
    "p": [
     {
-     "t": "The opposition has eight weeks, no money and most of its people still in jail. Within days four parties become one: the Congress (O), the Jana Sangh, the Bharatiya Lok Dal of {charan-singh|Charan Singh} and the socialists. {jayaprakash-narayan|Jayaprakash Narayan}, who is very ill, has made it his condition. Their name is Janata, the people. At first many are afraid to be seen with them. Then in Delhi a great crowd comes to the Ramlila ground.",
+     "t": "The opposition had eight weeks. It had no money, and many of its people still sat in jail. In the old house its parties had about 50 seats, and the Congress had 350. {jayaprakash-narayan|Jayaprakash Narayan}, 74 and very ill since his time in prison, set one condition. He would speak for them only if they became one party. Before, they had argued about it for years. Now it took days. The Congress (O), the Jana Sangh, the Bharatiya Lok Dal of {charan-singh|Charan Singh} and the socialists became the Janata, the people. They took the Lok Dal’s sign, a farmer with a plough inside a wheel. Their programme was short. The papers should be free, and nobody should be locked up without a trial.",
      "s": [
-      "n-chp-1977-01-20-p7",
+      "r-jaitley3",
+      "k-crimson77",
       "n-chp-1977-03-22-p8",
-      "r-jaitley3"
+      "k-aa-tryst17",
+      "k-brew-77"
+     ]
+    },
+    {
+     "t": "Every day more prisoners came home. The young {arun-jaitley|Arun Jaitley} was out on the 25th. Some censors’ rules were loosened. But the Emergency itself was still in force, and at first many did not dare to be seen with the new party. {george-fernandes|George Fernandes} sent word from his cell that this was a sham and no election. Later {#5-baroda-dynamite-1976|he stood for a seat himself, in chains}.",
+     "s": [
+      "r-jaitley3",
+      "k-brew-77",
+      "n-chp-1977-03-22-p8",
+      "k-crimson77"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Wet sheets",
+   "d": "30 January 1977",
+   "p": [
+    {
+     "t": "Posters said that the leaders would speak at the Ramlila ground in Delhi. The young reporter Tavleen Singh took it for a joke. It had rained, and the ground was mud. Then she saw the people. They came from every side, sat on plastic sheets and stood on the roofs as far as Turkman Gate. She had never seen so many. They did not laugh and sing as at other rallies. They were quite still. It was the 30th of January, the day on which Gandhi had been killed.",
+     "s": [
+      "r-myind-tavleen",
+      "k-brew-77"
+     ]
+    },
+    {
+     "t": "It was after half past nine, in a cold drizzle, when {atal-bihari-vajpayee|Atal Bihari Vajpayee} got up. He began with a line of verse: after a long time these mad ones meet again. The crowd roared. Then he spoke in simple Hindi of what had been done to people. At the end helpers went round with wet sheets to collect money. Men who pulled rickshaws gave what they had. That was when Singh first thought that Indira Gandhi might lose.",
+     "s": [
+      "r-myind-tavleen"
      ]
     }
    ]
@@ -68,39 +128,189 @@
    "d": "2 February 1977",
    "p": [
     {
-     "t": "{jagjivan-ram|Jagjivan Ram} has been in nearly every government since 1946. Millions of Dalits see him as their man. Now he goes, with five others, and founds a party of his own. Many who have kept quiet for twenty months begin to talk. In the villages of the north they talk of the vans that came for the men.",
+     "t": "{jagjivan-ram|Jagjivan Ram} had been in nearly every government since 1946. Millions of Dalits saw him as their man. On 2 February he went, and with him H. N. Bahuguna of Uttar Pradesh and {nandini-satpathy|Nandini Satpathy} of Odisha. They founded a party of their own, the Congress for Democracy, and stood beside the Janata. The Emergency had been the rule of one and a half persons, joked Bahuguna. Everybody knew who the half was.",
+     "s": [
+      "w-jagjivan",
+      "r-jaitley3",
+      "k-open-jagjivan"
+     ]
+    },
+    {
+     "t": "Now many who had kept quiet for twenty months began to talk. If such a man was not afraid any more, why should they be?",
      "s": [
       "n-chp-1977-02-11-p6",
-      "w-jagjivan",
-      "n-chp-1977-03-23-p8"
+      "w-jagjivan"
      ]
     }
    ]
   },
   {
-   "h": "The night of 20 March",
-   "d": "20 and 21 March 1977",
+   "h": "Babu beats Bobby",
+   "d": "February 1977",
    "p": [
     {
-     "t": "Crowds stand before the boards on which the newspapers write the results. In Rae Bareli {raj-narain|Raj Narain} beats her by more than 55,000 votes. In Amethi her son loses as well. In Uttar Pradesh, Bihar, Punjab, Haryana and Delhi the Congress does not win a single seat. The south votes for her. In the small hours the cabinet ends the Emergency.",
+     "t": "On a Sunday in February he was to speak at the Ramlila ground together with Jayaprakash Narayan. Television had planned an old film for that evening. Suddenly it showed “Bobby”, the love story that the whole country was mad about. It should keep people at home, said the opposition. They came all the same, 200,000 of them. “Babu beats Bobby,” wrote a paper the next day.",
      "s": [
-      "w-ge1977",
-      "n-chp-1977-03-22-p8",
-      "w-rajnarain-p",
-      "n-chp-1977-03-23-p8"
+      "n-dh-bobby14",
+      "k-crimson77"
+     ]
+    },
+    {
+     "t": "“The question is whether you and your children and the country will be free or slaves,” Jayaprakash Narayan told them. Indira Gandhi had spoken there some days earlier. Fewer than half as many had come.",
+     "s": [
+      "k-out-ramlila",
+      "k-crimson77"
      ]
     }
    ]
   },
   {
-   "h": "An old man and an oath",
+   "h": "Vote without fear",
+   "d": "February and March 1977",
+   "p": [
+    {
+     "t": "She had something to show. The last harvest had been the best ever. There were 17 million tons of grain in store, and prices had fallen a little. An American reporter thought that she was firmly in the saddle. On the walls hung her own picture, and hardly ever that of the man who stood for the seat. The state’s radio praised her so much that people called it “All Indira Radio”.",
+     "s": [
+      "k-crimson77",
+      "l-ali-nlr77",
+      "k-time-vote77c"
+     ]
+    },
+    {
+     "t": "Her word was stability. The Janata’s was “democracy or dictatorship”, and “bread with liberty”. She flew from town to town in a helicopter of the air force. The opposition was not allowed to hire one. Officials got more money for rent and doctors, and farmers were let off loans. Desai hardly said a word about her son. It was about the way a country is ruled, he told his listeners. She noticed how still her crowds were. On the walls hung posters of the Election Commission with three words on them: “Vote without fear.”",
+     "s": [
+      "k-aa-tryst17",
+      "k-time-illwinds77",
+      "k-time-vote77c",
+      "k-dh-nofear24"
+     ]
+    },
+    {
+     "t": "In the villages of the north one subject stood above all others. {#5-sterilisation-1976|Vans had come for the men}. In the middle of February an official wrote to her that nobody would believe her promises while the old orders were still in force. They were taken back the next day. At meetings she spoke of “certain injustices”. It came late. In the south hardly anyone had seen such vans, and there people were content with her.",
+     "s": [
+      "k-brew-77",
+      "k-time-illwinds77",
+      "n-chp-1977-03-23-p8",
+      "l-ali-nlr77"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nights away from home",
+   "d": "16 to 20 March 1977",
+   "p": [
+    {
+     "t": "The vote went on from Wednesday to Sunday, in one part of the country after the other. A week before it 200,000 policemen and men of the armed forces that guard the country’s order had been sent into the villages. Some feared that this would keep voters at home.",
+     "s": [
+      "k-time-illwinds77",
+      "w-ge1977",
+      "k-brew-77"
+     ]
+    },
+    {
+     "t": "Would she let herself be voted out at all? Some of her advisers are said to have begged her to stop it and to shut the door again. It is also told that Sanjay wanted to use the army and that its chief, T. N. Raina, would not hear of it. Leaders of the opposition slept in other people’s houses, just in case. Nothing happened. More than 194 million people voted, more than in any election before, sixty out of a hundred. “We hope to win a thumping majority,” Desai had said when it all began. Hardly anyone had believed him then.",
+     "s": [
+      "k-time-illwinds77",
+      "k-time-vote77c",
+      "w-ge1977",
+      "l-ali-nlr77",
+      "k-crimson77"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The boards in the street",
+   "d": "20 March 1977",
+   "p": [
+    {
+     "t": "It was a Sunday. In the evening crowds stood before the boards on which the newspapers wrote the numbers. They did not trust their eyes. In the offices of the news agencies, a young editor remembered, people could hardly believe it either. In Rae Bareli {raj-narain|Raj Narain}, the same man who had once taken her to court, had 1,77,719 votes. She had 1,22,517. Six years before, she had beaten him by 112,000. Next door, in Amethi, Sanjay lost by more than 75,000.",
+     "s": [
+      "n-chp-1977-03-22-p8",
+      "k-brew-77",
+      "k-time-vote77",
+      "n-tm-1977-04-04",
+      "k-sam-basu20"
+     ]
+    },
+    {
+     "t": "Her ministers fell one after the other, {bansi-lal|Bansi Lal}, {vidya-charan-shukla|Vidya Charan Shukla}, Gokhale. Of 49 who stood, 15 came back. “India is Indira, and Indira is India,” the head of her party had once said. “This is not an election, it is a revolution,” said Arif Beg, a winner of the Janata.",
+     "s": [
+      "n-chp-1977-03-22-p8",
+      "k-brew-77",
+      "l-ali-nlr77",
+      "k-time-vote77",
+      "n-tm-1977-04-04",
+      "k-inkl77",
+      "k-sam-basu20"
+     ]
+    },
+    {
+     "t": "She sat at dinner when Dhawan brought her the news. “Thank God, I’ll have time to myself,” she said, as he recalls. In Uttar Pradesh, Bihar, Punjab, Haryana and Delhi the Congress did not win a single seat. In Andhra Pradesh it won 41 of 42. The south had voted for her and the north against her. In all of India she had 34 voters out of a hundred, and the Janata had 43. The CPI, which had stood by her, fell from 23 seats to 7.",
+     "s": [
+      "k-dc-dhawan15",
+      "w-ge1977",
+      "k-time-vote77",
+      "l-ali-nlr77"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four in the morning",
+   "d": "21 March 1977",
+   "p": [
+    {
+     "t": "In the small hours the cabinet met for the last time and ended what had begun in one night, 21 months before. The home minister carried the paper to B. D. Jatti. He was acting as President, for Fakhruddin Ali Ahmed had died in February. Jatti signed and then did not let the minister go. He had to sit there until the printed sheet came from the press, at four in the morning. Only then was it certain.",
+     "s": [
+      "k-open-election22",
+      "k-open-jagjivan",
+      "w-ge1977"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An umpire and his players",
+   "d": "22 to 24 March 1977",
+   "p": [
+    {
+     "t": "On the morning of the 22nd she drove to Jatti and resigned. The Janata and its friends had 298 seats or more, and three men who wished to rule: Desai, Charan Singh and Jagjivan Ram. Jayaprakash Narayan and {j-b-kripalani|J. B. Kripalani} should decide. Charan Singh went to Kripalani and spoke for himself. A player does not talk to the umpire, Kripalani scolded him. Charan Singh fell ill and lay in hospital.",
+     "s": [
+      "n-chp-1977-03-23-p8",
+      "w-ge1977",
+      "k-open-morarji22"
+     ]
+    },
+    {
+     "t": "On the 24th the new members were to write down their wishes, one by one. They had not finished when somebody stepped out and said that it was Morarji Desai. A letter from Charan Singh’s sickbed had settled it. “A murder of democracy,” cried Jagjivan Ram. Jayaprakash Narayan begged him to join the cabinet all the same. He did, some days later.",
+     "s": [
+      "k-open-morarji22",
+      "k-open-jagjivan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "We are your servants",
    "d": "24 March 1977",
    "p": [
     {
-     "t": "On the morning of the 22nd she drives to the acting President and resigns. Two days later Morarji Desai becomes Prime Minister, at eighty-one. For the first time since 1947 somebody other than the Congress governs India. In Raipur people march and shout: “Victory of free press!”",
+     "t": "The same day Morarji Desai took the oath. For the first time since 1947 somebody other than the Congress governed India, and the change was peaceful. At 81 he was the oldest man ever chosen for the post. “We are your servants, not your masters,” he told a great crowd. He would drive fear out of society. Nobody need be afraid of a knock at midnight any more, he said on the radio.",
      "s": [
       "n-chp-1977-03-23-p8",
-      "w-ge1977"
+      "w-ge1977",
+      "k-time-vote77b",
+      "k-aa-tryst17"
+     ]
+    },
+    {
+     "t": "In Raipur people marched and shouted: “Victory of free press!” A newspaper wrote of “a second liberation struggle”. In Washington an official said that Indian democracy had “worked, and with a vengeance”. In Moscow the readers of the papers heard nothing for two days. Indira Gandhi had ruled for eleven years. {#6-janata-1977|The new rulers would soon have trouble enough}, and {#6-indira-returns-1978|she would not stay away for long}.",
+     "s": [
+      "n-chp-1977-03-23-p8",
+      "k-time-vote77b",
+      "n-tm-1977-04-04"
      ]
     }
    ]
@@ -108,7 +318,7 @@
  ],
  "news": [
   {
-   "at": 1,
+   "at": 2,
    "s": [
     "n-chp-1977-01-20-p7"
    ],
@@ -119,7 +329,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 9,
    "s": [
     "n-chp-1977-03-22-p8"
    ],
@@ -137,7 +347,7 @@
    "front": 2
   },
   {
-   "at": 5,
+   "at": 11,
    "s": [
     "n-chp-1977-03-23-p8"
    ],
@@ -536,6 +746,12 @@
   "jyoti-basu",
   "charan-singh",
   "arun-jaitley",
-  "sanjay-gandhi"
+  "sanjay-gandhi",
+  "george-fernandes",
+  "atal-bihari-vajpayee",
+  "j-b-kripalani",
+  "nandini-satpathy",
+  "bansi-lal",
+  "vidya-charan-shukla"
  ]
 }

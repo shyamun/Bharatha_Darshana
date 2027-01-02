@@ -1,5 +1,6 @@
 {
  "id": "coca-cola-1977",
+ "full": "2027-01-02",
  "chapter": 6,
  "n": 2,
  "when": "8 August 1977 to 1978",
@@ -31,11 +32,18 @@
  "oneLine": "A minister asks an American company for sixty percent of its shares and for the recipe of a brown drink. It would rather go.",
  "story": [
   {
-   "h": "A strange question in Parliament",
-   "d": "8 August 1977",
+   "h": "A bottle for Nehru",
+   "d": "1950 to 1973",
    "p": [
     {
-     "t": "{jyotirmoy-bosu|Jyotirmoy Bosu} of the CPI(M) asks about a lemonade. {george-fernandes|George Fernandes}, the new minister of industry, has the figures ready. Coca-Cola came with 6.6 lakh rupees. It has sent home 6.87 crore in foreign money. Under a law of 1973 it must now become an Indian company, with no more than forty percent in foreign hands. And it must bring its knowledge to India.",
+     "t": "In 1950 a foundation stone was laid for a factory in India that would fill bottles with Coca-Cola. {jawaharlal-nehru|Jawaharlal Nehru} was there, and he drank one. Soon the drink was sold in four cities, Bombay, Calcutta, Delhi and Kanpur. By 1970 it was filled in 22 places. The bottling firms belonged to Indians and gave work to about 6,000 people. Only the brown syrup came from the American company itself. It had one works of its own, and that was the heart of the whole thing.",
+     "s": [
+      "n-tm-1977-08-22",
+      "p-ls-1977-08-08"
+     ]
+    },
+    {
+     "t": "The company had come with very little. It had brought 6.6 lakh rupees. Until 1974 it sent home 6.87 crore, about a hundred times as much. It had permission for a small works and had made it nearly nine times as large without asking. To the bottlers it sold its syrup for several times what it cost. Yet as late as 1975 it got a special licence to import goods for 30 lakh rupees more.",
      "s": [
       "p-ls-1977-08-08",
       "n-tm-1977-08-22"
@@ -44,27 +52,140 @@
    ]
   },
   {
-   "h": "The vault in Atlanta",
+   "h": "Forty in a hundred",
+   "d": "1973 to 1976",
+   "p": [
+    {
+     "t": "In 1973 Indira Gandhi’s government made a strict law about foreign money. A foreign firm in India should own no more than forty parts in a hundred of its business here. The rest had to go to Indians. Whoever wished to keep more needed a special yes from the Reserve Bank. Firms that made something which India could not make, or that sold most of it abroad, might hope for that yes. A sweet drink was not on the list.",
+     "s": [
+      "n-tm-1977-08-22",
+      "k-wire-ibm19",
+      "n-tm-1977-11-28",
+      "p-ls-1977-08-08"
+     ]
+    },
+    {
+     "t": "The law was there, but it bit slowly. In the summer of 1976 an American came to Delhi with a tourist’s visa, stayed for about a year and spoke for Coca-Cola, as Parliament heard later. Then the Emergency ended, and with it the old government. In April 1977 the Reserve Bank set a date. Within twelve months Coca-Cola must be an Indian company. The new government wished to show that it could use the law of 1973 better than those who had made it.",
+     "s": [
+      "p-ls-1977-08-08",
+      "n-tm-1977-08-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "No partners for biscuits",
+   "d": "6 to 8 July 1977",
+   "p": [
+    {
+     "t": "On 6 July 1977 {george-fernandes|George Fernandes} became minister of industry. He had led the railwaymen in their great strike and the workers of Bombay before that. In the 1960s he had led protests against computers in Bombay, because people feared for their work. Less than four months before he had still been in prison. Before the election he had said what he thought: India needed no foreign knowledge to make brassieres and toothpaste.",
+     "s": [
+      "k-wire-ibm19",
+      "w-georgef",
+      "w-desaimin"
+     ]
+    },
+    {
+     "t": "Two days later he stood before Parliament. India would work with foreign firms, he said, but it would choose. It needed them for difficult machines and not for easy things. “There shall be no collaboration for brassiers and biscuits.” He had numbers too. The banks lent far more to the great houses of business than to the small workshops. There was one rule for those who had and another for those who had not, he said, and that must end.",
+     "s": [
+      "p-ls-1977-07-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A question about a drink",
+   "d": "8 August 1977",
+   "p": [
+    {
+     "t": "A month later {jyotirmoy-bosu|Jyotirmoy Bosu} of the CPI(M) asked in Parliament about Coca-Cola. He read out a long list of complaints. Once a bottle had cost 25 paise, and now it cost one rupee and 25, he said. It did children no good, an office in Hyderabad had found. And why had an Indian recipe from Mysore been left in a drawer? Fernandes answered with the figures. The company had earned far more here than it had ever brought.",
+     "s": [
+      "p-ls-1977-08-08"
+     ]
+    },
+    {
+     "t": "The Reserve Bank’s order stood, he said. By April 1978 no more than forty in a hundred might be in foreign hands. The company had offered to become Indian if it could keep one small office of its own, to watch over the quality. This the government refused, for the knowledge had to come to India as well. “The manufacture of beverages should be Indianized,” Fernandes told a reporter from TIME.",
+     "s": [
+      "p-ls-1977-08-08",
+      "n-tm-1977-08-22"
+     ]
+    },
+    {
+     "t": "Bosu wanted to know more. Had somebody high up in Delhi ordered that the recipe from Mysore be forgotten? This would be looked into, Fernandes said. Another member, Bhadauria from Etawah, spoke of the villages. Coca-Cola reached them sooner than drinking water did, he said. Why not make a drink of buttermilk or lemon instead? Then the house went on to other things. For Coca-Cola in India the matter was as good as decided.",
+     "s": [
+      "p-ls-1977-08-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What lies in the vault",
    "d": "Autumn 1977",
    "p": [
     {
-     "t": "The company would give up the shares. It will not give up the recipe. Only ten people in the world are said to know it, and there is a part in it called 7X that nobody has ever copied. Then the government stops the paper that is needed to bring in the syrup. The factories stand still. About 6,000 people work for the Indian bottlers.",
+     "t": "Forty in a hundred was not the trouble. Coca-Cola had no great objection to Indian owners, its people said. But the recipe was another matter. It was said to lie in the vault of a bank in Georgia. No more than ten people in the world knew it. One part of it was only called 7X, and nobody had ever managed to copy that. If the company told it to Delhi, it would be a secret no longer.",
      "s": [
       "n-tm-1977-08-22",
-      "p-ls-1977-08-08",
+      "k-tri-double7"
+     ]
+    },
+    {
+     "t": "So it came to a stop, and quietly. To bring in what it needed for the syrup, the company had to have a paper from the government. The paper ran out, and the new one did not come. The works stood still. By the end of November there was hardly any Coca-Cola left. The company packed up. India had been only a tiny part of its business, one fifth of one part in a hundred. For the 22 bottlers it was nearly everything.",
+     "s": [
+      "n-tm-1977-08-22",
+      "n-tm-1977-11-28",
       "k-tri-double7"
      ]
     }
    ]
   },
   {
-   "h": "IBM goes as well",
-   "d": "November 1977",
+   "h": "“You get out”",
+   "d": "1975 to November 1977",
    "p": [
     {
-     "t": "The makers of the great computers are asked the same. IBM came in 1951, at the invitation of Nehru. It is used to owning its firms whole, and does not want a partner. In November it says that it will leave. It sells its 125 old machines cheaply. 57 foreign firms close their works in India rather than share them.",
+     "t": "A bigger guest was asked the same question. IBM made the great computers that the railways and many offices of the state worked with. Nehru had invited it in 1951. For a long time eight of every ten computers in the country were its own. But many of them were old ones. The firm brought in machines that nobody in America wanted any more, repaired them in Bombay and lent them to Indian offices for high rents.",
      "s": [
+      "k-bt-ibm11",
+      "k-wire-ibm19",
       "n-tm-1977-11-28"
+     ]
+    },
+    {
+     "t": "A committee of Parliament had looked into this since 1975, long before Fernandes. Its head was a communist, Hirendra Nath Mukherjee. IBM had cheated the country of very large sums, it found. IBM made an offer. Part of its work in India could have Indian owners. But selling and repairing computers, the heart of it, it would share with nobody, here or anywhere else. In all the world it wished to own its business whole.",
+     "s": [
+      "k-wire-ibm19",
+      "n-tm-1977-11-28"
+     ]
+    },
+    {
+     "t": "In the autumn of 1977 its men went to the Prime Minister. {morarji-desai|Morarji Desai} sent them to Fernandes. Many years later Fernandes told what he had said to them. General de Gaulle might have given in to them in France, but he would not. “You get out.” In November IBM said that it would go. Its chairman called it “a great disappointment”. 57 foreign firms closed their works in India in those years rather than take Indian partners. Others stayed and sold their shares.",
+     "s": [
+      "k-wire-ibm19",
+      "n-tm-1977-11-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who mends the machines?",
+   "d": "December 1977 to June 1978",
+   "p": [
+    {
+     "t": "On 7 December Desai told Parliament how it would be done. Whoever had rented a computer from IBM could buy it. The price was what he paid in three months of rent. That was cheap, but then the machines were old, and about 125 of them were of a model that was long out of date. Who would mend them? For this the state had founded a firm of its own in December 1975, the Computer Maintenance Corporation, in short CMC. It took over more than 800 places all over India. A German paper reported in April 1978 that it asked higher prices than IBM had done.",
+     "s": [
+      "p-ls-1977-12-07-ibm",
+      "n-tm-1977-11-28",
+      "w-cmc",
+      "n-cw-1978-04-14"
+     ]
+    },
+    {
+     "t": "On 1 June 1978 IBM was gone. Into the gap stepped Indians. In 1976 Shiv Nadar had founded a small firm with six friends and 1.75 lakh rupees, and it became HCL. In 1980 Azim Premji, began to build computers at Wipro. In 1981 N. R. Narayana Murthy started Infosys with 10,000 rupees. IBM had trained many people in programming, and they stayed. Whether its leaving helped this new trade or held it back, people who know it argue about to this day.",
+     "s": [
+      "k-dq-bigblue",
+      "k-bt-ibm11",
+      "k-wire-ibm19"
      ]
     }
    ]
@@ -74,26 +195,89 @@
    "d": "1977 and 1978",
    "p": [
     {
-     "t": "In Mysore state chemists have mixed a cola of their own. A state company makes it and sells it. {h-v-kamath|H. V. Kamath}, a member of Parliament, gets a prize for the name: Double Seven, after the year in which freedom came back. It is launched at the great fair in Delhi. In December Fernandes reserves 504 goods for small workshops.",
+     "t": "What should the 22 bottling works fill now? In Mysore the chemists of a state institute took their recipe out of the drawer. Modern Food Industries, a state company that baked bread, got the task of making it. Whoever found a good name could win a prize. {h-v-kamath|H. V. Kamath}, a member of Parliament, won it: “77”, after the year in which the people had voted for freedom. In India it was called Double Seven, or simply Satattar.",
      "s": [
-      "w-double7",
       "k-tri-double7",
+      "w-double7",
+      "p-ls-1977-08-08"
+     ]
+    },
+    {
+     "t": "With a great show it was launched at the trade fair in Delhi, in the halls of Pragati Maidan. “The taste that tingles,” said the posters. So now there was a cola of the state. But private firms had been just as quick. The old bottler of Coca-Cola in Delhi made Campa Cola. Ramesh Chauhan tried one mixture after another, with cinnamon, cardamom, nutmeg and orange oil, until the taste was right. He called his drink Thums Up. It was less sweet than the American one and had more gas. That was the one which people liked.",
+     "s": [
+      "k-tri-double7",
+      "w-double7",
+      "k-ob-thumsup"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "504 goods for small hands",
+   "d": "23 December 1977",
+   "p": [
+    {
+     "t": "Fernandes wanted more than to send two firms home. On the last day of the winter session he laid a new plan for industry before the house. Man should stand “at the centre of planning”. Many things of daily life could be made in small workshops, and there they should be made. About 180 goods had been kept for them so far. Now the list grew to 504. Large firms were not allowed to begin with any of them.",
+     "s": [
+      "p-ls-1977-12-23"
+     ]
+    },
+    {
+     "t": "In each district there should be one office where a weaver or a smith could get advice, a loan and all his papers. In the largest cities no new factories should be allowed. Steel, machines and fertiliser would stay with the large works. Some members were angry, but not about the plan. Why did they get it on the very last day, they asked, when nobody could speak about it any more? Within four years every district should have its office.",
+     "s": [
       "p-ls-1977-12-23"
      ]
     }
    ]
   },
   {
-   "h": "Notes that are worth nothing",
+   "h": "Worth nothing by morning",
    "d": "16 January 1978",
    "p": [
     {
-     "t": "In January the radio says that notes of 1,000, 5,000 and 10,000 rupees are no longer money. The finance minister, {h-m-patel|H. M. Patel}, wants to hit black money. The governor of the Reserve Bank is against it. It is mostly the rich who own such notes. Double Seven loses its buyers after Indira Gandhi returns in 1980. In 1993 Coca-Cola comes back.",
+     "t": "On 16 January 1978, at about six in the evening, telephones rang in the houses of the ministers. They should come to the Prime Minister at once. Nobody was told why. Only three men knew: Desai, the finance minister {h-m-patel|H. M. Patel} and the law minister {shanti-bhushan|Shanti Bhushan}. Later that evening the radio read it out. Notes of 1,000, 5,000 and 10,000 rupees were no longer money. The notes made it easy to move black money, the paper said.",
      "s": [
-      "w-notes78",
+      "k-ht-notes16",
+      "k-qz-notes16",
+      "w-notes78"
+     ]
+    },
+    {
+     "t": "The next day the banks were closed. After that people had two days to bring their old notes, and only 71 branches took them. In Bombay and Delhi there were long queues, and the police had to come. So the time was made longer, until 25 January. In Calcutta black marketeers sent poor men with their money, even sellers of betel leaves, a communist told Parliament later. Yet for most people it was only a story in the newspaper. Very few had ever held a note of a thousand rupees in their hands.",
+     "s": [
+      "k-qz-notes16",
+      "k-ht-notes16"
+     ]
+    },
+    {
+     "t": "The governor of the Reserve Bank, I. G. Patel, had told Desai that it would not work. It was naive, he wrote later, to think that black money lay under mattresses. It was turned into land, gold and dollars. The finance minister had once thought the same. In 1972 he had written that such a step was “not worthwhile” and would bring hardship to many innocent people. Now he sat there and smiled, somebody who was in the room remembered. In March Parliament made it a law.",
+     "s": [
       "k-quint-hmpatel16",
+      "k-qz-notes16",
+      "w-notes78"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "They all came back",
+   "d": "1980 to 2016",
+   "p": [
+    {
+     "t": "In January 1980 Indira Gandhi returned to power, and her government had no love for a drink that was called after her defeat. Double Seven lost its buyers and disappeared. Thums Up went on to rule the market. Ministers of the Janata government had been proud that the great firms went, Shashi Tharoor wrote later. With them, he thought, went the hope of a friendlier air for business. In the 1990s the wind turned. IBM came back in 1992, together with the house of Tata. In October 1993 Coca-Cola returned, and this time nobody asked for the recipe.",
+     "s": [
+      "k-tri-double7",
       "w-double7",
+      "k-bt-ibm11",
       "k-quint-gf19"
+     ]
+    },
+    {
+     "t": "Ramesh Chauhan could not stand against it for long. He sold Thums Up and four other drinks to the Americans. When he signed the paper in Atlanta, he wept. And the notes? In 1978 very few people had felt it. In November 2016 {#11-notes-2016|another Prime Minister} spoke in the evening too, and the next morning the whole country stood in the queue.",
+     "s": [
+      "k-ob-thumsup",
+      "k-qz-notes16",
+      "k-ht-notes16"
      ]
     }
    ]
@@ -101,7 +285,7 @@
  ],
  "news": [
   {
-   "at": 1,
+   "at": 4,
    "s": [
     "n-tm-1977-08-22"
    ],
@@ -112,7 +296,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-tm-1977-11-28"
    ],
@@ -499,6 +683,8 @@
   "h-v-kamath",
   "madhu-limaye",
   "dattopant-thengadi",
-  "morarji-desai"
+  "morarji-desai",
+  "jawaharlal-nehru",
+  "shanti-bhushan"
  ]
 }

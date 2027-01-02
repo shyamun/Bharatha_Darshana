@@ -1,5 +1,7 @@
 {
  "id": "china-war",
+ "full": "2027-01-01",
+ "long": "The defeat ended Nehru’s policy towards China, cost his defence minister the office and helped to split the Communist Party, and it is fought over to this day.",
  "chapter": 3,
  "n": 10,
  "when": "October and November 1962",
@@ -65,6 +67,13 @@
       "w-kongka",
       "p-ls-1959-11-26"
      ]
+    },
+    {
+     "t": "The policemen had gone out to look for a patrol that had not come back. Their leader was Karam Singh, 49 years old. The Chinese lay in trenches above them. Karam Singh and eight of his men were taken prisoner. They were put into a pit for storing vegetables, at more than 16,000 feet. He was questioned for twelve hours, until he signed that the Indians had fired first. For a film he had to wave a handkerchief, as if he were giving the order to shoot. In the middle of November they were let go, together with the bodies of their dead. India’s police remember them every year on 21 October.",
+     "s": [
+      "k-trib-kongka02",
+      "n-time-59-12-28"
+     ]
     }
    ]
   },
@@ -73,7 +82,7 @@
    "d": "April 1960",
    "p": [
     {
-     "t": "China’s prime minister, Chou En-lai, came to Delhi. China could live with the border that the British had drawn in the east, the McMahon Line. In return India should give up Aksai Chin. Nehru refused. A crowd stood before his house, and he promised it that not an inch would be given to China. From December 1961 Indian soldiers were sent “as far forward as possible”. They set up small posts, some of them behind the Chinese ones.",
+     "t": "China’s prime minister, Chou En-lai, came to Delhi. China could live with the border that the British had drawn in the east, the McMahon Line. In return India should give up Aksai Chin. Nehru refused. A crowd stood before his house, and he promised it that not an inch would be given to China. Officers of both countries then sat over old maps and letters for months. They wrote two reports, one for each side.",
      "s": [
       "k-mankekar",
       "w-sinowar",
@@ -83,31 +92,265 @@
    ]
   },
   {
-   "h": "The attack",
+   "h": "“No hair grows on my head”",
+   "d": "December 1961 to February 1962",
+   "p": [
+    {
+     "t": "Parliament wanted to know why the road had been found so late. The land up there was bare mountain, Nehru told it on 5 December 1961, hardly anybody lived there and no tree grew. Mahavir Tyagi, an old Congressman without much hair, could not let that pass. “No hair grows on my head”, he called. “Does it mean that the head has no value?” India was friendly with every country in the world, China included, said Nehru, “but we will fight China if necessary”.",
+     "s": [
+      "p-ls-1961-12-05"
+     ]
+    },
+    {
+     "t": "More and more anger fell on Krishna Menon. In 1959 the head of the army, General Thimayya, had wanted to resign because the minister brushed his advice aside. Nehru had talked him out of it. In February 1962 Menon stood for election in the north of Bombay, and {j-b-kripalani|J. B. Kripalani}, 74 years old, stood against him. He charged him with “neglect of the defense of the country against the aggression of Communist China”. Three parties that otherwise fought one another stood behind Kripalani. Nehru spoke before 200,000 people for his friend. Young Congress workers who had left because of Menon could “go to hell”, he said. Menon won almost twice as many votes as Kripalani.",
+     "s": [
+      "k-trib-thimayya06",
+      "n-tm-1962-02-02b",
+      "w-menon"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Little posts",
+   "d": "November 1961 to September 1962",
+   "p": [
+    {
+     "t": "From December 1961 Indian soldiers were sent “as far forward as possible”. They set up small posts, some of them behind the Chinese ones. Planes had to drop them their food. Delhi did not think that China would shoot. In July 1962 Chinese troops surrounded a small group of Gurkhas in the Galwan valley in Ladakh and cut them off from their food. Peking wrote that it would “never yield”. In the east an Indian post was set up at Dhola, on a river called Namka Chu. In September the Chinese came down from the ridge above it.",
+     "s": [
+      "w-sinowar",
+      "k-print-galwan62",
+      "k-mankekar"
+     ]
+    },
+    {
+     "t": "On 22 September a meeting in the defence ministry decided that they had to be driven out. Nehru was abroad. The general in charge, B. M. Kaul, had never led men in war. On 12 October, on his way to Ceylon, the Prime Minister told reporters at the airport that he had ordered the army to clear Indian land of the Chinese. When, that was for the army to say. China later used this sentence to say that India had wanted the war.",
+     "s": [
+      "k-bhasin-1962",
+      "w-sinowar",
+      "k-mankekar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The river Namka Chu",
    "d": "20 October 1962",
    "p": [
     {
-     "t": "China struck in the east and in Ladakh on the same day. At Dhola two Indian battalions had food for three days, fifty rounds for each man, and summer uniforms. Tawang was lost. The country was shaken, and it stood together. Men offered to join the army, and old quarrels were put off. Krishna Menon had to go. The Communist Party condemned China’s attack, but many of its members, {a-k-gopalan|A. K. Gopalan} among them, were locked up without trial.",
+     "t": "It was still dark when the guns began, at five in the morning. About 2,000 Indians lay along the river at the bottom of a deep valley, in cotton uniforms, with food for three days and fifty rounds for each man. Around 12,000 Chinese came at them, and many had crossed in the night and stood behind them. One battalion, the 2nd Rajputs, lost 282 men. Two days later the brigade no longer existed, and its commander, John Dalvi, was a prisoner.",
      "s": [
+      "k-namka20",
+      "k-mankekar",
+      "w-sinowar"
+     ]
+    },
+    {
+     "t": "On the same day China struck in Ladakh. The little posts fell one after another, Galwan among them. On 22 October the Chinese walked into Tawang. Most of its people had fled with the army. Those who were too old or too poor stayed. “Our fight is with the Indian government, not with the people of Tawang”, the soldiers told them. They cut the villagers’ crops for them and paid for what they took. The villagers drank tea with them, said as little as they could, and were glad when they left.",
+     "s": [
+      "k-print-galwan62",
+      "w-sinowar",
+      "k-shukla-tawang12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Six tanks in the sky",
+   "d": "22 to 26 October 1962",
+   "p": [
+    {
+     "t": "At Chushul in Ladakh there was an airstrip at more than 14,000 feet, and next to it a gap in the mountains, wide enough for tanks. India wanted tanks of its own there, and at once. So they had to fly. At the first try in Chandigarh a tank broke the floor of the plane. Lieutenant Colonel Gurbachan Singh called carpenters. In a day and a night they built a ramp and a floor of wood. The guns stayed on, but fuel and shells were taken out until the weight was right.",
+     "s": [
+      "k-swa-chushul",
+      "k-salute-chushul"
+     ]
+    },
+    {
+     "t": "One of the drivers asked for leave, because his wife was about to give birth. A doctor was sent to her, and came back with a photograph of mother and child. On the morning of 25 October the first tanks rolled out at Chushul. The planes kept their engines running and were gone within a quarter of an hour. The crews had to keep one tank warm all the time, in order to start the others with it.",
+     "s": [
+      "k-swa-chushul",
+      "k-salute-chushul"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Gold and blood",
+   "d": "October and November 1962",
+   "p": [
+    {
+     "t": "The country was shaken, and it stood together. Men queued to join the army. Women took the bangles off their arms and gave them. On Nehru’s birthday Punjab handed him 130 kilos of gold, among it coins from the days of Ranjit Singh. By the end of November eight crore rupees had come in. Students drilled, and two lakh women in Punjab were to learn to shoot. In Madras the DMK of {c-n-annadurai|C. N. Annadurai}, which had wanted a country of its own, put its demand away.",
+     "s": [
+      "k-tri-kairon20",
+      "n-ew-1962-10-27",
+      "w-dravida",
+      "p-ls-1962-11-09"
+     ]
+    },
+    {
+     "t": "The government put the question on paper: “For what good are gold bangles today, if tomorrow we are all in iron shackles?” {indira-gandhi|Indira Gandhi} gave 367 grams of jewellery. A temple in Andhra Pradesh turned its gold into war bonds, and clerks of the banks in Delhi cleaned shoes after work for the fund. The {dalai-lama|Dalai Lama} gave as well, 150 tolas. Thirty-five members of Parliament wrote to Nehru that they would serve wherever he sent them.",
+     "s": [
+      "k-bt-gold26",
+      "n-time-62-11-30",
+      "k-trib-dlgold25",
+      "p-nehru-1962-11-14"
+     ]
+    },
+    {
+     "t": "From 8 November the Lok Sabha talked about the war for days, and 165 members spoke. Nehru admitted it: “We were unprepared to meet a massive invasion of two or three divisions.” But what people said about missing blankets was mostly wrong, he added. “We should have prepared ourselves for this”, answered {n-g-ranga|N. G. Ranga} of the Swatantra Party. “Nothing in the world can justify armed invasion”, said {hiren-mukerjee|Hiren Mukerjee} for the communists. The DMK promised its help without any condition. In the end everybody voted for the emergency.",
+     "s": [
+      "p-ls-1962-11-08-d",
+      "p-nehru-1962-11-14",
+      "p-ls-1962-11-09"
+     ]
+    },
+    {
+     "t": "Who was to blame? “We are all to blame in a sense”, said Nehru. That was not enough for his own party. First he took the ministry from Krishna Menon, and on 7 November Menon had to leave the government altogether. {yashwantrao-chavan|Y. B. Chavan} was called from Bombay in his place. America sent sixty planes full of weapons, and twelve large transport planes to carry soldiers and supplies to the front. Britain sent arms as well. India had refused to join their bloc for fifteen years. Nehru said that it still did, and that the weapons came without conditions.",
+     "s": [
+      "p-ls-1962-11-08",
+      "n-ew-1962-11-17",
       "w-sinowar",
       "k-mankekar",
-      "n-ew-1962-10-27",
-      "n-ew-1962-11-17",
-      "p-cpi-vol9"
+      "n-time-62-11-30"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Locked up",
+   "d": "November 1962",
+   "p": [
+    {
+     "t": "The Communist Party condemned China’s attack. But many of its members, {a-k-gopalan|A. K. Gopalan} among them, were locked up without trial, because the government doubted that they meant it. Others had done nothing at all but have a Chinese grandfather. They were dentists, shoemakers and owners of sawmills, and some had Indian passports. The police came and said that it was for a few days. A train took them for a week across India. At some stations people threw stones at it and shouted “Chinese, go back!”",
+     "s": [
+      "p-cpi-vol9",
+      "l-akg",
+      "k-caravan-deoli",
+      "k-open-deoli10"
+     ]
+    },
+    {
+     "t": "About 3,000 were put behind barbed wire at Deoli, in the desert of Rajasthan. Monica Leong was eleven, and number 808. Babies had numbers too. Some families were sent to China on ships, others split in two. The last came out in 1967 and found strangers in their houses. No court had ever tried them.",
+     "s": [
+      "k-caravan-deoli",
+      "k-open-deoli10",
+      "w-deoli"
      ]
     }
    ]
   },
   {
    "h": "The second blow",
-   "d": "14 to 21 November 1962",
+   "d": "14 to 20 November 1962",
    "p": [
     {
-     "t": "On 14 November Parliament vowed to drive the enemy out. On that day the fighting began again. At Rezang La in Ladakh Major Shaitan Singh fell with most of his company. In the east the Chinese came over mountain trails and cut the roads. Se La and Bomdila were lost, and the people of Tezpur had to flee. Nehru wrote twice to President Kennedy and asked for fighter planes. Then China declared that it would stop, and in December its troops went back over the mountains.",
+     "t": "For three weeks it was quiet. Then, on 14 November, Parliament stood up and vowed to drive the enemy out, however long it took. On that same day Indian troops attacked at Walong, in the far east. It was their only attack of the war. Of two hundred men who went up the hill in the morning, ninety came back. Two days later Walong was lost.",
      "s": [
       "p-ls-1962-11-14",
+      "k-print-walong22"
+     ]
+    },
+    {
+     "t": "Nobody could have fought at Walong without the people of the valley. Men of the Mishmi and Meyor tribes carried rice and shells from the airstrip up to the posts. Alorno Pul, a young man from the village of Walla, went with 122 others. They walked at night, and nobody was allowed to light a lamp or to smoke. When he was an old man he was the last of them still alive. After the war the border was shut. Many Mishmis have relatives on the other side, and could not visit them any more.",
+     "s": [
+      "k-at-pul10",
+      "k-print-mishmi22"
+     ]
+    },
+    {
+     "t": "The main army waited behind Se La, a pass more than 4,000 metres high. The Chinese did not come up the road. They came round it, over mountain trails, and sat down between the soldiers and their food. On the night of 17 November the order to leave came, and the division fell apart in the dark. Bomdila went next. Those who were not killed or caught made their way on foot through the hills to the plains.",
+     "s": [
       "w-sinowar",
+      "k-athale-sela23",
+      "k-mankekar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The company that stayed",
+   "d": "18 November 1962",
+   "p": [
+    {
+     "t": "In Ladakh, on a pass called Rezang La, a company of the Kumaon Regiment had been told to hold on. It was about 120 men from villages in what is now Haryana, under Major Shaitan Singh. They stood at five thousand metres, and a hill behind them blocked their own guns. All day the Chinese came. When the major was hit, a soldier, Ramchander Yadav, tied him to his own body with a rifle sling and rolled down the slope with him, until he saw that he was dead.",
+     "s": [
+      "k-print-rezang26",
+      "k-print-rezangtalk",
       "w-rezang"
+     ]
+    },
+    {
+     "t": "About 110 were killed. The few who came back were not believed: so many dead, and nobody had run? In February 1963 a party climbed up. It found 97 men in the snow, frozen where they had fallen, and wounds in the chest and not in the back. The major received the highest medal for bravery.",
+     "s": [
+      "k-print-rezang26",
+      "k-print-rezangtalk",
+      "w-rezang"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Our heart goes out”",
+   "d": "19 and 20 November 1962",
+   "p": [
+    {
+     "t": "On 19 November Nehru wrote twice in one day to President Kennedy. He called the situation “really desperate”. He asked for twelve squadrons of fighters, with Americans to fly them, and for bombers. India’s own fighters had stayed on the ground: Delhi feared bombs on its cities. That evening he spoke on the radio. Of the people of Assam he said that “our heart goes out” to them. In Assam many understood it as a farewell, and it is held against him to this day.",
+     "s": [
+      "p-frus203",
+      "k-print-iaf22",
+      "p-nehru-radio62",
+      "k-nayar-nehru62"
+     ]
+    },
+    {
+     "t": "In Tezpur the order came to leave. Nine in ten people went. The bank burned its notes and threw some into a pond. The gates of the jail and of the hospital for the mentally ill were opened. Only some young men stayed, in their teens or just over twenty. They had no weapons. They walked through the dark streets at night and kept the keys of those who had gone. When the highest official of the district tried to fly out, they fetched him back from the airport.",
+     "s": [
+      "k-at-tezpur10",
+      "w-sinowar"
+     ]
+    },
+    {
+     "t": "The tea planters, many of them British, had made lists and named leaders for their flight. Families were flown out to Calcutta from small airstrips between the gardens. At the landing place on the Brahmaputra the boats lay ready, but there was nobody to row them. On 21 November an official in Assam even advised government servants to send their families away. In the Lok Sabha Nehru called that “undesirable”. The district officer was suspended. In Delhi the head of the army, General P. N. Thapar, gave up his post, and J. N. Chaudhuri took it over.",
+     "s": [
+      "k-iotp-tea",
+      "k-at-elders10",
+      "p-ls-1962-11-26",
+      "n-time-62-11-30"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“They have stopped”",
+   "d": "21 November 1962",
+   "p": [
+    {
+     "t": "The next morning the world heard that it was over. China would cease fire at midnight, and go back from 1 December, twenty kilometres behind the line as it saw it. It had not been beaten and it had not been asked. In the east its soldiers really went. In Ladakh it kept what it had taken. Soon the snow would have closed the passes behind them. In December six countries of Asia and Africa met in Colombo and proposed how talks could begin, but no treaty came of it.",
+     "s": [
+      "w-sinowar",
+      "n-ew-1962-11-24",
+      "w-sinobord"
+     ]
+    },
+    {
+     "t": "India counted 1,383 dead and almost as many missing. Nearly 4,000 were prisoners in Tibet. There they slept on straw and listened to lectures about who had started the war. One officer wrote a diary on toilet paper and hid it in his belt. To make them homesick, the loudspeakers played a song of Lata Mangeshkar. In the spring they came home.",
+     "s": [
+      "w-sinowar",
+      "k-tewari-pow",
+      "k-arpi-pow19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The song",
+   "d": "27 January 1963",
+   "p": [
+    {
+     "t": "In January Lata Mangeshkar herself stood in the stadium in Delhi before Nehru and sang a new song: “Ae mere watan ke logon”, O people of my country. It asks them to remember those who did not come home. The poet Pradeep had thought of Shaitan Singh when he wrote it. The first lines, it is said, he put on the foil of a cigarette packet. Nehru wept.",
+     "s": [
+      "k-tbi-lata19"
      ]
     }
    ]
@@ -117,16 +360,21 @@
    "d": "Afterwards",
    "p": [
     {
-     "t": "China kept Aksai Chin, and no border has been agreed to this day. The army looked into the defeat, but its report is still secret. About 3,000 Indians of Chinese origin, old people and children too, were taken from their homes to a camp at Deoli in Rajasthan. No court had tried them, and the last came out in 1967. In Madras the DMK of {c-n-annadurai|C. N. Annadurai} gave up its call for a country of its own. India began to build a much larger army. Nehru’s health had begun to fail, and {#3-nehru-dies|eighteen months later he was dead}.",
+     "t": "China kept Aksai Chin, and no border has been agreed to this day. The army looked into the defeat, but its report is still secret. India began to build a much larger army, with whole divisions for the mountains. Two years later the Communist Party {#3-communist-split|broke in two}, and the quarrel over China was one of the reasons. His health had begun to fail, and {#3-nehru-dies|eighteen months later he was dead}.",
      "s": [
-      "w-aksai",
       "w-sinobord",
       "w-hbb",
-      "w-deoli",
-      "k-caravan-deoli",
-      "w-dravida",
       "w-sinowar",
+      "w-cpi",
       "w-nehru"
+     ]
+    },
+    {
+     "t": "In 2020 soldiers of the two countries {#12-galwan-2020|fought hand to hand} in the Galwan valley, where the Gurkhas had been surrounded in 1962. Twenty Indians died there. Since the first shots of 1959 the two largest nations of the world have talked about this border again and again. There is still no line on which both agree.",
+     "s": [
+      "k-print-galwan62",
+      "w-galwan",
+      "w-sinobord"
      ]
     }
    ]
@@ -162,7 +410,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-ew-1962-10-27"
    ],
@@ -174,7 +422,7 @@
    "front": 2
   },
   {
-   "at": 3,
+   "at": 7,
    "s": [
     "n-ew-1962-11-17"
    ],
@@ -185,7 +433,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 12,
    "s": [
     "n-ew-1962-11-24"
    ],
@@ -638,6 +886,9 @@
   "atal-bihari-vajpayee",
   "j-b-kripalani",
   "c-n-annadurai",
-  "u-m-trivedi"
+  "u-m-trivedi",
+  "yashwantrao-chavan",
+  "dalai-lama",
+  "indira-gandhi"
  ]
 }

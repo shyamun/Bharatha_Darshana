@@ -195,7 +195,7 @@ const PARTS = {
           const r = seen.reports[i];
           const issue = sources[n.s[0]];          // the paper, the day and, if its archive gives one, the page
           return r.at === n.at && r.h === n.h && r.words.join('|') === n.t.join('|') && r.note === !!n.note && r.ours === n.t.join('').split('[').length - 1
-            && r.fits && r.link === new URL(issue.u).href && r.about === [issue.t, ...issue.d.split(', ')].join(' ');
+            && r.fits && r.link === new URL(issue.u).href && r.about === `${issue.t} ${issue.d.replace(', ', ' ')}`;
         });
         check(right && seen.told === new Set(news.map(paperOf)).size, `${kind} ${name}: the reports of the time are shown as printed (${JSON.stringify(seen).slice(0, 400)})`);
       }

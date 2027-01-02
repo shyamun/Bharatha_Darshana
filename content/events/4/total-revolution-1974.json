@@ -1,5 +1,6 @@
 {
  "id": "total-revolution-1974",
+ "full": "2027-01-01",
  "chapter": 4,
  "n": 16,
  "when": "March 1974 to June 1975",
@@ -37,68 +38,273 @@
  "oneLine": "Students in Bihar are angry about prices and corruption. They ask Jayaprakash Narayan to lead them. He wants to change everything. May a crowd send home a parliament?",
  "story": [
   {
-   "h": "Students and prices",
-   "d": "Winter 1973 to 1974",
+   "h": "A bad winter",
+   "d": "December 1973 to February 1974",
    "p": [
     {
-     "t": "Food is dear, and work is hard to find. In Gujarat students bring down the government of the state in February 1974. In Bihar students found a committee in the same month. The young men of the RSS family and young socialists sit in it together. Its president is Lalu Prasad Yadav. On 18 March they surround the assembly in Patna. There is fire in the streets, and the police shoot. Three students die.",
+     "t": "The winter was hard. Grain and oil cost more every week, and young people with a good certificate found no work. In Gujarat students refused to pay more for their dinner, and ten weeks later {#4-gujarat-1974|the government of the state had to go}. That gave the students of Bihar new courage. A few years before, {indira-gandhi|Indira Gandhi} had won a great election with the promise to do away with poverty. People remembered that now.",
+     "s": [
+      "w-navnirman",
+      "k-fl-jp22",
+      "k-quint-guj15"
+     ]
+    },
+    {
+     "t": "On 18 February 1974 the students of Patna founded a committee for struggle. Young socialists sat in it beside young men of the RSS family. {lalu-prasad|Lalu Prasad} became its president, and Sushil Kumar Modi was one of its leaders. Their list was modest at first. It was about schools and about the food in the hostels. Soon there was more: an end to dear food and to corrupt ministers.",
      "s": [
       "w-biharmov",
-      "w-navnirman"
+      "k-open-inevitable20",
+      "k-scroll-raghurai24"
      ]
     }
    ]
   },
   {
-   "h": "They need somebody",
-   "d": "March to June 1974",
+   "h": "Smoke over Patna",
+   "d": "18 March 1974",
    "p": [
     {
-     "t": "They go to {jayaprakash-narayan|Jayaprakash Narayan}. He is seventy-one. In 1942 he was the hero of the underground. For twenty years he has walked through villages and stayed away from parties. He says yes, if they stay peaceful. In April the police shoot in Gaya too. On 5 June he speaks to a huge crowd in Patna. The assembly must go, he says. But that is only the start: “This is a revolution. A total revolution.”",
+     "t": "On 18 March the assembly was to open its session. The students wanted to shut the members in, or out. Half a mile around the building there was barbed wire. By noon the streets were blocked, the telephone exchange was damaged, and the house of a former minister was on fire. The police shot. Three students were dead. In Delhi members shouted that soldiers were on their way to Patna. “I do not have adequate information”, said the home minister.",
      "s": [
       "w-biharmov",
+      "p-ls-1974-03-18",
+      "k-fl-jp22"
+     ]
+    },
+    {
+     "t": "The chief minister, Abdul Ghafoor, promised to look into the demands. Nobody waited for that. On 23 March the students called a strike in the whole state, and again there was trouble in the streets. They were many, they were angry, and nobody held them together. They needed an old man whom all of Bihar trusted, and they knew one.",
+     "s": [
+      "w-biharmov",
+      "k-print-jp26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man they asked",
+   "d": "1902 to 1974",
+   "p": [
+    {
+     "t": "{jayaprakash-narayan|Jayaprakash Narayan} was 71 years old. Everybody called him JP. He had studied in America, and had picked grapes and washed dishes there to pay for it. He came home as a communist, and later he founded a party of socialists inside the Congress. In {#1-quit-india|1942} he climbed over the wall of a prison and led the fight from hiding. Nehru offered him a seat in the government. He said no, and in the 1950s he left politics altogether.",
+     "s": [
       "w-jp",
       "n-tm-1975-07-14"
      ]
-    }
-   ]
-  },
-  {
-   "h": "The fourth of November",
-   "d": "October to November 1974",
-   "p": [
+    },
     {
-     "t": "For three days in October nothing moves in Bihar. On 4 November the government turns Patna into a fortress. A plane flies circles over the roads. He walks into the city all the same. Police swing their sticks, and men throw themselves over him: Nanaji Deshmukh of the Jana Sangh and Lakhan Lal Kapur of the socialists. A week later the CPI brings its own crowd to Patna, against him.",
+     "t": "Since then he had walked from village to village for the poor, as a pupil of Gandhi. In April 1972 hundreds of robbers in the Chambal valley laid down their guns before him. He had promised that none of them would be hanged. A year later his wife Prabhavati died of cancer. They had been married for more than fifty years. In February 1974 he travelled to Gujarat to see the students there. He had wasted two years on trying to bring all parties together, he wrote later. “Then I saw students in Gujarat bring about a political change with the backing of the people.”",
      "s": [
-      "p-ls-1974-11-11",
+      "n-tm-1972-05-01",
+      "w-prabhavati",
+      "k-open-inevitable20",
+      "k-quint-guj15",
       "w-biharmov"
      ]
     }
    ]
   },
   {
-   "h": "To Delhi",
-   "d": "March to June 1975",
+   "h": "One condition",
+   "d": "March and April 1974",
    "p": [
     {
-     "t": "Now he goes to the whole country. On 6 March 1975 lakhs of people walk with him to Parliament. {morarji-desai|Morarji Desai} fasts until {indira-gandhi|Indira Gandhi} lets Gujarat vote. Then comes 12 June. In Allahabad Judge Sinha declares her own election of 1971 void, because officers of the state had helped her. On the same day the votes of Gujarat are counted, and her party has lost.",
+     "t": "The students came to him in his house in Patna. He had one condition: it must be peaceful. They promised. On 30 March he said that he would lead them. On 8 April about 10,000 people walked through the city, and nobody said a word. Four days later the police in the town of Gaya shot at a crowd. Eight people died. JP did not want to be a “mute spectator” any more, he said.",
      "s": [
-      "p-ls-1975-03-14",
-      "w-navnirman",
-      "w-rajnarain"
+      "k-print-jp26",
+      "w-biharmov",
+      "k-fl-jp22",
+      "k-lhi-jp22"
+     ]
+    },
+    {
+     "t": "Indira Gandhi had known him since she was a child. She would not hear of sending home an elected assembly. On 1 April she spoke in Bhubaneswar. “How can such persons who continue to seek favours from the moneyed people … dare to speak of corruption?”, she asked. She named no name, but everybody knew whom she meant. He had rich friends, and he did not hide it. Gandhi too had been a guest of Birla, he said. She had sunk to “the lowest depths”, he wrote. Later she sent him a friendly letter. It did not help.",
+     "s": [
+      "n-tm-1975-07-14",
+      "w-biharmov",
+      "k-scroll-jpdream21",
+      "p-ls-1974-11-11"
      ]
     }
    ]
   },
   {
-   "h": "And then",
-   "d": "Afterwards",
+   "h": "“A total revolution”",
+   "d": "5 June 1974",
    "p": [
     {
-     "t": "On 25 June 1975 she declares an Emergency. He is arrested that night, with thousands of others. His kidneys fail in prison. In 1977 the parties that he has brought together beat her and form a government. They quarrel, and it breaks in two years. He dies in October 1979. The students of 1974 rule Bihar for decades, on opposite sides: Lalu Prasad Yadav with the Congress, others with the BJP. That is a story for the next chapters.",
+     "t": "On 5 June JP spoke to a huge crowd on the great field in the middle of Patna. A student of 21 lived close by, and his parents told him to stay indoors. The assembly must go, said JP, and so must the ministers. But he would not stop there. He wanted to change the whole of society. “This is a revolution. A total revolution.” In Hindi it was called Sampoorna Kranti.",
+     "s": [
+      "k-print-kranti24",
+      "n-tm-1975-07-14",
+      "w-biharmov",
+      "k-ignou-totalrev"
+     ]
+    },
+    {
+     "t": "What did he mean? Later he counted seven revolutions: in society, the economy, politics, culture, ideas, schools and in the heart of each person. “Total Revolution is basic change in all aspects of life”, he wrote. The villages should have the power, and no parties were needed for that. There should be no bloodshed. TIME missed a clear plan in all this. And {indrajit-gupta|Indrajit Gupta} of the CPI asked who would rule in the end if there were no more parties.",
+     "s": [
+      "k-ignou-totalrev",
+      "n-tm-1975-07-14",
+      "p-ls-1974-11-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A year without college",
+   "d": "June to October 1974",
+   "p": [
+    {
+     "t": "Give this year to the country, he asked the students. Close the colleges, go to the villages. From 7 June volunteers sat down before the assembly day after day and let themselves be arrested. By 1 July 1,600 people were in prison. But in July most students went to their examinations after all. In the assembly 42 of the 318 members gave up their seats, some because they wanted to, some because a crowd stood at the door.",
+     "s": [
+      "k-scroll-jpdream21",
+      "w-biharmov",
+      "p-ls-1974-11-11"
+     ]
+    },
+    {
+     "t": "In August many in Bihar went hungry, and he called on farmers to give no more grain to the state as a tax. Here and there villages made their own small governments. From 3 to 5 October everything stood still for three days, trains, shops and offices. Nearly all of it was peaceful, but the police shot at several places. How many people died nobody knows for certain. One story spoke of seventy-five in the old part of Patna alone. Then 50,000 people gathered in Delhi, and old {j-b-kripalani|J. B. Kripalani} took their demand to the Prime Minister. She said no.",
+     "s": [
+      "k-scroll-jpdream21",
+      "w-biharmov",
+      "k-scroll-raghurai24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The letters of Kamala Nehru",
+   "d": "1 November 1974",
+   "p": [
+    {
+     "t": "Friends of both tried all summer to bring them together. On 1 November he went to see her in Delhi. There are two stories about that evening. One says that she offered to send home the government of Bihar if he stopped, and that he would not. The other comes from her private secretary. They hardly spoke about politics, he said. JP had brought her a parcel. In it were letters which her mother, Kamala Nehru, had written long ago to Prabhavati, her close friend.",
+     "s": [
+      "k-swa-kapoor19",
+      "k-open-inevitable20",
+      "w-prabhavati"
+     ]
+    },
+    {
+     "t": "They parted in bitterness. From now on it was not about Bihar any more. It was about her. But that step had a price. Who wants to beat a Prime Minister needs parties, and he had wanted to live without them. Now he spoke with all of them, from the Jana Sangh to the socialists.",
+     "s": [
+      "k-swa-kapoor19",
+      "w-biharmov",
+      "k-open-inevitable20",
+      "k-lhi-jp22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The fourth of November",
+   "d": "4 November 1974",
+   "p": [
+    {
+     "t": "He called the people to Patna for 4 November. The government wanted to keep them out at any price. Fifty trains were cancelled. Boats on the Ganga were seized, buses and trucks were stopped, and tens of thousands of armed police stood in the state. A plane flew over the city and threw down leaflets. All the same 40,000 or more got through, a newspaper of the city counted, and he was at their head.",
+     "s": [
+      "p-ls-1974-11-11b",
+      "p-ls-1974-11-11",
+      "w-biharmov"
+     ]
+    },
+    {
+     "t": "Then the sticks came down. {nanaji-deshmukh|Nanaji Deshmukh} of the Jana Sangh threw himself over him, and so did the socialist Lakhan Lal Kapur. The photographer Raghu Rai stood close by and pressed the button. Had he been hit? He himself did not want to talk of it. A doctor found only scratches, said the Congress. His friends spoke of broken bones, and that it was a wonder he was alive.",
+     "s": [
+      "p-ls-1974-11-11b",
+      "k-scroll-raghurai24",
+      "p-ls-1974-11-11",
+      "k-open-inevitable20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "May a crowd send members home?",
+   "d": "11 November 1974",
+   "p": [
+    {
+     "t": "A week later the Lok Sabha debated the sticks of Patna, and soon the real question. An assembly is elected for five years. May a crowd end it after two? Yes, said Samar Mukherjee of the CPI(M). The voters have no right to call back a member who betrays them, so they have at least “the moral right” to demand that the ministers go. {atal-bihari-vajpayee|Atal Bihari Vajpayee} recalled the year 1959. Then Indira Gandhi herself had led the protest against {#3-kerala-1959|the elected communists of Kerala}, and Delhi had sent them home.",
+     "s": [
+      "p-ls-1974-11-11",
+      "p-ls-1974-11-11b"
+     ]
+    },
+    {
+     "t": "No, said Indrajit Gupta. Members of the assembly had been taken “by the scruff of their necks” and made to sign that they gave up their seats. Was that democracy? Good or bad, the assembly was elected, and he asked what should come after it. A young member of the Congress counted what the students had already got: ten rupees more a month for a scholarship, and a crore for the hostels. So why did they go on? On that same day the streets of Patna were full once more. This time the CPI marched, against JP.",
+     "s": [
+      "p-ls-1974-11-11",
+      "p-ls-1974-11-11b",
+      "w-biharmov"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "With whom?",
+   "d": "November 1974 to March 1975",
+   "p": [
+    {
+     "t": "Who stood behind him? The Congress spoke of crores from rich traders. The CPI stood by the government. It saw the RSS at work. The CPI(M) called it a movement of the people. In Patna JP stood before a great crowd again on 18 November, and now he spoke to all the parties of the opposition. JP himself knew that the young men of the RSS were the ones who could organise. On 5 March 1975 he was a guest of the Jana Sangh. If these people were fascists, he said, “I am also a fascist.”",
+     "s": [
+      "p-ls-1974-11-11",
+      "w-biharmov",
+      "p-ls-1975-03-14",
+      "k-open-inevitable20"
+     ]
+    },
+    {
+     "t": "The next day he walked at the head of an endless procession to Parliament in Delhi. Two lakh people, said a member of the Congress, and newspapers wrote of four. They had built a platform for him like the one for a Prime Minister, a member grumbled. But hatred grew, too. In November young men of the Congress had beaten on his car with sticks, on the road to Haryana. In January a bomb had killed L. N. Mishra, the minister for railways, in Bihar. The Congress said that JP had let this spirit loose.",
+     "s": [
+      "p-ls-1975-03-14",
+      "n-tm-1975-07-14",
+      "w-lnmishra",
+      "p-ls-1974-11-28"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twelfth of June, twenty-fifth of June",
+   "d": "June 1975",
+   "p": [
+    {
+     "t": "On 12 June 1975 a judge in Allahabad took away the seat of Indira Gandhi in Parliament, because officers of the state had helped her in the election of 1971. On the same day her party lost Gujarat. Now she must go, said JP. On the evening of 25 June he spoke on a big field in Delhi, and {morarji-desai|Morarji Desai} beside him. He recited a poem by Dinkar which tells the ruler to leave the throne. And he asked the police and the army not to obey orders that were against the law.",
+     "s": [
+      "w-rajnarain",
+      "w-navnirman",
+      "k-open-14days"
+     ]
+    },
+    {
+     "t": "At dinner somebody asked him whether she might have him arrested. “Will she be so stupid?”, he said. “That will be the end of her.” At three in the morning the police woke him. {#5-emergency-1975|The Emergency} had begun, and with him thousands went to prison. That he had called on soldiers to disobey was one of the reasons which her government gave.",
+     "s": [
+      "k-open-14days",
+      "k-swa-kapoor19",
+      "w-jp",
+      "k-quint-guj15"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What became of them",
+   "d": "1975 to today",
+   "p": [
+    {
+     "t": "For 130 days he was held, nearly always alone. His kidneys failed. In November 1975 he was let go. That was not out of kindness, wrote {l-k-advani|L. K. Advani}, who was in prison himself. They did not want him to die there. From then on he lived with the help of a machine. He brought the quarrelling parties together into one, the Janata Party, and in March 1977 {#5-election-1977|it beat her}. He did not want any post. But the new ministers fought each other, and {#6-janata-falls-1979|in two years it was all over}. In March 1979 Delhi announced by mistake that he was dead, and he smiled when he heard of it. He died in Patna on 8 October 1979.",
+     "s": [
+      "k-swa-kapoor19",
+      "w-jp",
+      "w-biharmov"
+     ]
+    },
+    {
+     "t": "Many students of 1974 went far. Lalu Prasad, {nitish-kumar|Nitish Kumar} and {ram-vilas-paswan|Ram Vilas Paswan} ruled Bihar or sat in Delhi for decades, most of the time against each other. In Gujarat a young man of the RSS named {narendra-modi|Narendra Modi} saw all this from near, and as Prime Minister he praised JP on his birthday. Since 2002 a fast train has run between Patna and Delhi. Its name is Sampoorna Kranti, total revolution, and it needs less than twelve hours.",
      "s": [
       "w-biharmov",
-      "w-jp"
+      "r-modi-jp25",
+      "k-print-kranti24",
+      "k-open-inevitable20"
      ]
     }
    ]
@@ -106,7 +312,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-tm-1975-07-14"
    ],
@@ -521,6 +727,11 @@
   "morarji-desai",
   "nanaji-deshmukh",
   "narendra-modi",
-  "piloo-mody"
+  "piloo-mody",
+  "lalu-prasad",
+  "nitish-kumar",
+  "ram-vilas-paswan",
+  "j-b-kripalani",
+  "l-k-advani"
  ]
 }

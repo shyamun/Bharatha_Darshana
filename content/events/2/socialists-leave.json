@@ -1,5 +1,6 @@
 {
  "id": "socialists-leave",
+ "full": "2027-01-01",
  "chapter": 2,
  "n": 7,
  "when": "March – July 1948",
@@ -32,18 +33,95 @@
  "story": [
   {
    "h": "A party inside the party",
-   "d": "1934 to 1947",
+   "d": "1934 to 1946",
    "p": [
     {
-     "t": "In 1934 young Congressmen, some of them just out of prison, founded a Socialist Party inside the Congress. {jayaprakash-narayan|Jayaprakash Narayan}, {narendra-deva|Narendra Deva} and {ram-manohar-lohia|Ram Manohar Lohia} wanted freedom, and then land for the peasants and factories for the workers. In {#1-quit-india|1942} they led much of the revolt from hiding. They were heroes when freedom came, but they had almost no power in the new government.",
+     "t": "In 1932 and 1933 some young Congressmen sat in the jail of Nashik, because they had followed {mahatma-gandhi|Gandhi} against the British. There they talked about what should come after freedom. In October 1934 they founded a socialist party in Bombay. They did it inside the Congress. They wanted freedom from the British first, and then land for the peasants and factories for the workers. {jayaprakash-narayan|Jayaprakash Narayan}, who had studied in America, ran the office. {narendra-deva|Narendra Deva}, a scholar of Buddhism from Faizabad, was the elder whom all respected. {ram-manohar-lohia|Ram Manohar Lohia} wrote the paper. Their model was {jawaharlal-nehru|Nehru}, who was in jail then. He was glad, but he never became a member. In 1936 they let communists join, and in 1940 they threw them out again.",
      "s": [
-      "l-jp-ssd",
       "w-csp",
-      "l-deva-speech"
+      "l-jp-ssd",
+      "w-deva",
+      "w-lohia",
+      "k-nauriya",
+      "r-masani-raju",
+      "k-dh-soc09"
      ]
     },
     {
-     "t": "In February 1947 they took the word “Congress” out of their name, so that others could join them too. In November {mahatma-gandhi|Gandhi} suggested one of them, Narayan or Narendra Deva, as president of the Congress. {jawaharlal-nehru|Nehru} and {vallabhbhai-patel|Patel} did not want that, and {rajendra-prasad|Rajendra Prasad} got the post.",
+     "t": "In {#1-quit-india|1942}, when the leaders of the Congress were in jail, the socialists led much of the revolt from hiding. Narayan and Lohia came out of prison in 1946 as heroes. Crowds wanted to see them. But in the new government they had almost no power.",
+     "s": [
+      "l-jp-ssd",
+      "k-ls-jp",
+      "w-lohia"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What they wanted",
+   "d": "1946",
+   "p": [
+    {
+     "t": "In 1946 Narayan wrote down what his India would look like. The big industries and the banks would belong to the state, and the unions would have a say in running them. Cooperatives would run the small workshops. The land would go to those who ploughed it, at most thirty acres to a peasant. But he also warned against a state that owned everything, as in Russia. It could become “an all-powerful tyrant”. The communists made fun of such a socialism. It would come by votes, they said, and even pay the owners for what it took from them.",
+     "s": [
+      "l-jp-ssd",
+      "p-cpi-1948"
+     ]
+    },
+    {
+     "t": "In May 1946 the people who had led the revolt of 1942 met in Bombay. Should there be a party for them at all? A few said no, and more wanted a new one just for the rebels of that August. In the end most agreed that the old socialist party should be built up again, with full force. In June Lohia spoke to a crowd at Margao in Goa, which belonged to Portugal, and was arrested on the spot. In September he was in a fort there again for ten days.",
+     "s": [
+      "k-sp-split",
+      "k-wire-lohia25",
+      "l-ms-lohia"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three conditions",
+   "d": "1946 to 1947",
+   "p": [
+    {
+     "t": "Nehru thought highly of Narayan. In 1946 he already saw in him a future prime minister of India, writes one of his biographers. He offered Narayan and Lohia places in the Working Committee, the inner circle of the Congress. They set three conditions. No minister should sit in it, its president should hold no office in the government, and members should be free to criticise the government. Nehru could not accept that. Narayan joined later all the same. But when the next list of names came out in November 1946, there was no Lohia on it. In December Narayan resigned.",
+     "s": [
+      "k-sp-split",
+      "k-stm-words"
+     ]
+    },
+    {
+     "t": "On 28 February 1947 the socialists took the word “Congress” out of their name, and people from outside could now join them. For {vallabhbhai-patel|Patel} that was one step too many. Unity was essential, he told the Congress in June, and there was “no place for different groups” in it. In the same days the socialists spoke against {#1-partition-independence|the partition of the country}, which he and Nehru had accepted.",
+     "s": [
+      "k-sp-split"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The old man and the young man",
+   "d": "April to June 1947",
+   "p": [
+    {
+     "t": "In the spring of 1947 Patel and Narayan wrote each other letters. Patel was 71, Narayan 44. Give me one more year, Patel asked the socialists, and then do what you think best. He had failed to win Narayan over, he wrote in April, and Narayan was “consciously or unconsciously trying to divide our forces”. In May he said that he had made “earnest endeavours” to get the party to work with him. Narayan answered that he had never seen one.",
+     "s": [
+      "k-sp-split"
+     ]
+    },
+    {
+     "t": "The president of the Congress, {j-b-kripalani|J. B. Kripalani}, complained that the socialists were harassing the governments of his own party. Gandhi tried to make peace, when the leaders met in Delhi before partition. The socialists had a bold proposal. The Congress had done its work, they said. It should be dissolved, and in its place there should be parties that stood for something. On the day before his death Gandhi himself would write something like it.",
+     "s": [
+      "k-sp-split",
+      "p-gandhi-will48"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Gandhi’s candidate",
+   "d": "Autumn 1947",
+   "p": [
+    {
+     "t": "In the autumn the Congress needed a new president. Gandhi suggested a socialist, Narayan or Narendra Deva. It might have kept the family together. Nehru thought of older members. Patel was against a man who belonged to a group within the party. So {rajendra-prasad|Rajendra Prasad} got the post. A circular told Congress members to stay away from the meetings of the socialists. Yet the socialists still held back. In October their own paper advised them to stop thinking about leaving for the time being. They would stay, Narayan said in November, if the Congress took over their programme.",
      "s": [
       "k-sp-split",
       "l-ems"
@@ -53,13 +131,49 @@
   },
   {
    "h": "A new rule",
-   "d": "Early 1948",
+   "d": "February to March 1948",
    "p": [
     {
-     "t": "A few weeks after Gandhi’s death the Congress changed its rules. Whoever belonged to another party could no longer be a member. The socialists had to choose. In March they met at Nashik and decided to go. They also decided to give back every seat that they had won under the name of the Congress.",
+     "t": "Then {#2-gandhis-last-fast|Gandhi was murdered}, and nobody was left who could hold the two sides together. Narayan blamed Patel, the home minister, who “could not escape the responsibility for this assassination”. A man of 74 had departments that would be too heavy for a man of thirty. He asked for a new home minister. Patel was deeply hurt, and a month after the murder his heart gave way, though he lived. More than twenty years later, when Patel was long dead, Narayan wrote that he felt “self-reproach”.",
      "s": [
+      "k-tp-jp-patel24",
       "k-sp-split",
+      "l-lohia-guilty"
+     ]
+    },
+    {
+     "t": "A few weeks later the Congress changed its rules. Nobody could be a member any more who also belonged to another party. It named no one, but everybody knew who was meant. The socialists could dissolve their party, or they could go. {aruna-asaf-ali|Aruna Asaf Ali}, who had been hunted by the police in 1942, wrote on 14 March that they should go. They had to cut themselves loose from the past of the Congress and think of nothing but socialism.",
+     "s": [
+      "k-sp-split"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nashik",
+   "d": "20 March 1948",
+   "p": [
+    {
+     "t": "They met at Nashik, the town of the jail where it had all begun. On 20 March 1948 they passed the resolution, without a debate. By 15 April every member was to leave the Congress. Whoever had won a seat under its name was to give it up, from the town council to Parliament. Only from the fund for Gandhi’s memorial nobody should resign.",
+     "s": [
+      "n-bc-1948-03-21",
+      "k-ls-jp",
+      "k-dh-soc09"
+     ]
+    },
+    {
+     "t": "Narayan gave them a speech about something new. People in India knew only one kind of opposition, he said, the one against the British, which had wanted to tear the government down “root and branch”. In a democracy an opposition was loyal to the state and only wanted other policies. He also spoke of the means. After the riots and the murder of Gandhi he no longer believed that a good end made every way right. And a state that did everything would make each person “a cog in a vast unhuman machine”.",
+     "s": [
       "l-jp-ssd"
+     ]
+    },
+    {
+     "t": "Almost all the leaders came along, but not every one of them gladly. Narendra Deva had been against leaving almost to the last, and Lohia too had doubted. Narayan and Lohia went “with a heavy heart”, says a book of the movement. {minoo-masani|Minoo Masani}, one of the founders, had already turned away from socialism. The same newspaper page that reported the decision of Nashik said that he was going to Brazil as India’s envoy.",
+     "s": [
+      "k-nauriya",
+      "n-bc-1948-03-21",
+      "r-masani-raju",
+      "l-sm-extract23"
      ]
     }
    ]
@@ -69,7 +183,7 @@
    "d": "30 March 1948",
    "p": [
     {
-     "t": "In Lucknow Narendra Deva stood up in the assembly of the United Provinces. “We are leaving today our ancestral house with a sad and a heavy heart,” he said, “but we are not relinquishing our claim to our inheritance.” Then he and eleven others resigned. They had been elected as men of the Congress. Now the voters were to choose again.",
+     "t": "Ten days later Narendra Deva rose in the assembly of the United Provinces in Lucknow. He and eleven others had been elected as men of the Congress. No law asked them to go. But they had no moral right to the seats any more, he said. “Separation is always painful and sad.” They were leaving “our ancestral house with a sad and a heavy heart”, but they did not give up their claim to what they had inherited. He did not mean property. He meant the ideals. They would avoid personal attacks, he promised, and would always be guided by Gandhi’s teachings. Then the twelve resigned. Now the voters were to choose again, and the twelve would stand as socialists.",
      "s": [
       "l-deva-speech"
      ]
@@ -77,21 +191,86 @@
    ]
   },
   {
-   "h": "Faizabad",
-   "d": "Summer 1948",
+   "h": "Ram against Ravan",
+   "d": "June to July 1948",
    "p": [
     {
-     "t": "Narendra Deva stood again in his home town, Faizabad, next to Ayodhya. The Congress sent a holy man against him, Baba Raghav Das. The voters were told that the scholar did not believe in God. Posters made him Ravana, the demon king, and his opponent Rama. He lost by 4,080 votes to 5,392.",
+     "t": "Narendra Deva stood in his home town, Faizabad, next to Ayodhya. Nehru wanted him to win, though he was no longer a Congressman. But {govind-ballabh-pant|Govind Ballabh Pant}, the premier of the province, wanted to beat him. The Congress sent a holy man from Gorakhpur, Baba Raghav Das. He had marched with Gandhi, had sat in British jails and had founded homes for people with leprosy. Now he promised to free the birthplace of Ram in Ayodhya from unbelievers. His victory would help the Hindus to get the place, the voters heard, and would even help India in the quarrel over Kashmir.",
      "s": [
-      "l-deva-speech",
+      "k-federal-ayodhya",
+      "k-asianage-ayodhya",
       "w-raghav-das"
      ]
     },
     {
-     "t": "From now on the socialists were a party of their own, against the Congress and against the communists. In the same town, a year later, {#2-ayodhya-1949|idols of Rama appeared in a mosque}.",
+     "t": "The scholar did not believe in God or in Ram, Pant told them. A leaflet was called “Rama-Ravana Samvad”, a talk between Ram and the demon king, and posters asked people to defeat “Ravana”. The Muslims of Ayodhya voted for Narendra Deva. It was not enough. He lost by 4,080 votes to 5,392. The authors Valay Singh and Dhirendra K. Jha see here the first time that the quarrel over the birthplace was used in an election of free India. A year and a half later {#2-ayodhya-1949|an idol of Ram stood in the mosque of Ayodhya}. Raghav Das threatened to give up his seat if it was taken away.",
+     "s": [
+      "l-deva-speech",
+      "k-out-janmabhoomi",
+      "k-asianage-ayodhya",
+      "w-raghav-das",
+      "k-federal-ayodhya"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "On the other side of the house",
+   "d": "1949 to 1950",
+   "p": [
+    {
+     "t": "From now on the socialists stood by themselves, against the Congress and against {#2-communist-revolt|the communists}, who were trying to start a revolution in the same months. They led unions and marches, and people liked to hear them. Early in 1949 Narayan telegraphed to Nehru that a new law against strikes was “an ugly example of growing Indian fascism”. In May Lohia led a march in Delhi on a day for the people of Nepal. He was locked up, for the first time in free India. In the same year he founded a union of peasants. “The Congress is drifting away from the masses,” said Narendra Deva.",
+     "s": [
+      "l-ms-lohia",
+      "k-stm-words",
+      "k-wire-lohia25"
+     ]
+    },
+    {
+     "t": "To some of their own friends all this was too tame. Aruna Asaf Ali called the party “essentially reformist”. In 1950 she left it with a small group that stood close to the communists, and travelled through the Soviet Union for three months. Narayan had told his people at Nashik what he thought of that country. “With the fifth columnists of a foreign power” there could be no unity.",
+     "s": [
+      "k-parr-aruna",
+      "l-sm-extract23",
+      "l-jp-ssd"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Alone",
+   "d": "1950 to 1964",
+   "p": [
+    {
+     "t": "In {#3-first-election|the first general election} the socialists won only twelve seats. Narayan had seen trouble coming. At their conference in Madras in 1950 he had told them that they were “busy more with generalities and first principles” than with the daily troubles of the people. In 1952 they joined with Kripalani, who had by then left the Congress with a group of his own.",
      "s": [
       "l-jp-ssd",
-      "w-ayodhya"
+      "l-sp-1950",
+      "w-sp48",
+      "l-ms-lohia",
+      "k-stm-bhai"
+     ]
+    },
+    {
+     "t": "In 1953 Nehru tried to win them back and offered them places in his government. Narayan answered from a train, and he called the prime minister “Bhai”, elder brother. “I am afraid we are, in your mind, doctrinaire socialists,” he wrote. He put down what the two parties should do together in four years: land reform, more industries for the state, and no more upper houses. Narendra Deva did not want to join the government at all. Nothing came of it.",
+     "s": [
+      "k-stm-bhai",
+      "k-nauriya",
+      "l-jp-ssd"
+     ]
+    },
+    {
+     "t": "In January 1955 the Congress itself promised the country “a socialistic pattern of society”. Should one now work with it? {ashok-mehta|Asoka Mehta} said yes. Lohia said no, was suspended, and founded his own party at Hyderabad. Many of the others went back to the Congress one by one, Mehta and Aruna Asaf Ali among them.",
+     "s": [
+      "l-ms-lohia",
+      "l-sm-extract23",
+      "k-nauriya"
+     ]
+    },
+    {
+     "t": "Were they right to go? In July 1964, a few weeks after {#3-nehru-dies|Nehru’s death}, Narayan himself called it a mistake. They had judged the Congress wrongly, he said. Yet somebody had to be the first to sit down on the other side of the house, and to show that one could be against the government and for the country.",
+     "s": [
+      "k-nauriya",
+      "l-jp-ssd"
      ]
     }
    ]
@@ -99,7 +278,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 6,
    "s": [
     "n-bc-1948-03-21"
    ],
@@ -114,7 +293,7 @@
  "facts": {
   "steps": [
    {
-    "d": "February 1947",
+    "d": "28 February 1947",
     "t": "The Congress Socialist Party strikes the word “Congress” from its name. People who are not in the Congress may now join it.",
     "s": [
      "k-sp-split"
@@ -136,9 +315,10 @@
     ]
    },
    {
-    "d": "March 1948",
-    "t": "At Nashik the Socialist Party decides to go its own way. Its members are to give up every seat they won for the Congress.",
+    "d": "20 March 1948",
+    "t": "At Nashik the Socialist Party decides to go its own way. By 15 April its members are to leave the Congress and give up every seat they won under its name.",
     "s": [
+     "n-bc-1948-03-21",
      "l-jp-ssd",
      "k-sp-split"
     ]
@@ -151,7 +331,7 @@
     ]
    },
    {
-    "d": "Summer 1948",
+    "d": "June – July 1948",
     "t": "Narendra Deva loses Faizabad. The Congress has put up a holy man against him, Baba Raghav Das.",
     "s": [
      "l-deva-speech",
@@ -165,6 +345,7 @@
     "v": "14",
     "note": "1934 to 1948",
     "s": [
+     "w-csp",
      "l-jp-ssd"
     ]
    },
@@ -459,6 +640,14 @@
     "k-sp-split",
     "k-nauriya"
    ]
+  },
+  {
+   "q": "How many gave up their seats in Lucknow?",
+   "t": "Twelve, with Narendra Deva, says the article that prints his speech. The page on Baba Raghav Das speaks of thirteen.",
+   "s": [
+    "l-deva-speech",
+    "w-raghav-das"
+   ]
   }
  ],
  "people": [
@@ -467,6 +656,8 @@
   "ram-manohar-lohia",
   "aruna-asaf-ali",
   "kamaladevi-chattopadhyay",
+  "govind-ballabh-pant",
+  "minoo-masani",
   "b-t-ranadive",
   "jawaharlal-nehru",
   "vallabhbhai-patel",
