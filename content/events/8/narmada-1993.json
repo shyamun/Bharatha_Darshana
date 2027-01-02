@@ -1,5 +1,6 @@
 {
  "id": "narmada-1993",
+ "full": "2027-01-02",
  "chapter": 8,
  "n": 4,
  "state": "gujarat",
@@ -27,71 +28,206 @@
  "oneLine": "A dam in Gujarat is to bring water to millions who have too little of it. For that 245 villages have to go. A movement of farmers and Adivasis drives the World Bank out of the project, but not the dam.",
  "story": [
   {
-   "h": "A river for four states",
-   "d": "1961 to 1987",
+   "h": "A stone by the river",
+   "d": "1961 to 1985",
    "p": [
     {
-     "t": "The Narmada flows from the middle of India to the west into the sea. In 1961 {jawaharlal-nehru|Jawaharlal Nehru} lays a stone for a dam in Gujarat. For almost twenty years the states quarrel about the water. In 1979 a tribunal divides it up: who gets how much, and on what conditions the people who lose their land must be settled anew. In 1987 the builders begin in earnest, with money from the World Bank.",
+     "t": "The Narmada flows for more than 1,300 kilometres through the middle of India, past temples and forests, into the western sea. Farther north, in Kutch and Saurashtra, the wells run dry year after year. Why not bring the water there? In April 1961 {jawaharlal-nehru|Jawaharlal Nehru} laid a stone for a dam in Gujarat. After that the states quarrelled for almost twenty years about who was to get how much.",
      "s": [
-      "w-sardarsarovar",
-      "k-swarth-narmada"
+      "k-fl-narmada22",
+      "w-sardarsarovar"
+     ]
+    },
+    {
+     "t": "In December 1979 a tribunal decided. Thirty large dams were to be built in the valley, 135 medium ones and 3,000 small ones. The Sardar Sarovar in Gujarat was the last before the sea. The judges also wrote down what was due to those who would lose their fields: land for land, and that a year before the water came. In 1985 the World Bank in Washington promised 450 million dollars. Nobody had asked the people in the valley.",
+     "s": [
+      "w-nba",
+      "k-swarth-narmada",
+      "k-dte-manibeli93"
      ]
     }
    ]
   },
   {
-   "h": "Those above the dam",
-   "d": "1985 to 1991",
+   "h": "A woman walks through the valley",
+   "d": "1985 to 1989",
    "p": [
     {
-     "t": "Behind the wall the water will rise and cover 245 villages, most of them in Madhya Pradesh. Many of the people there are Adivasis. {medha-patkar|Medha Patkar}, a social worker from Bombay, walks from village to village. In 1989 60,000 people gather in Harsud. In the winter of 1990 thousands march to Gujarat, and at its border the police stop them. Seven of them fast for 22 days.",
+     "t": "In the same year {medha-patkar|Medha Patkar}, a social worker from Bombay, came into the valley. She walked from village to village and asked the people what they knew. They knew next to nothing. Behind the wall 245 villages were to go under, a few in Gujarat and Maharashtra, most in Madhya Pradesh. In the hills lived Adivasis, in the plain farmers with good black soil. Many had no papers for the land that their grandfathers had already tilled.",
      "s": [
-      "k-swarth-narmada",
       "w-nba",
+      "k-swarth-narmada",
       "p-ls-1993-04-26"
      ]
+    },
+    {
+     "t": "At first they asked for just new land. Then they asked whether the dam was right at all. “No one shall move, the dam shall not be built,” became their cry. In September 1989 about 60,000 people came together in the small town of Harsud, which was to drown as well. Many groups joined to form one movement there, the Narmada Bachao Andolan, Save the Narmada.",
+     "s": [
+      "k-tif-oza",
+      "k-swarth-narmada",
+      "k-fl-narmada22"
+     ]
     }
    ]
   },
   {
-   "h": "The bank leaves",
+   "h": "The border",
+   "d": "December 1990 and January 1991",
+   "p": [
+    {
+     "t": "On 25 December 1990 more than 5,000 people set out on foot for the dam. After a good hundred kilometres they stood at the border of Gujarat, near the village of Ferkuva. Some 1,500 policemen did not let them through. On the other side people from Gujarat had gathered who wanted the dam, students, followers of Gandhi, even the wife of the chief minister. For them the marchers were keeping water from thirsty children.",
+     "s": [
+      "k-hrw-narmada92",
+      "k-swarth-narmada",
+      "k-oral-bhatt"
+     ]
+    },
+    {
+     "t": "The nights were cold, barely five degrees. About two thousand Adivasis camped in the open. On 7 January seven of them and their friends stopped eating, Medha Patkar among them. They held out for 22 days. Then came news from Washington: the World Bank wanted to have the whole project examined, by people who did not belong to it. That had never happened in its history. The marchers went home, and they did not feel beaten.",
+     "s": [
+      "k-swarth-narmada",
+      "k-oral-bhatt",
+      "k-tif-oza"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Arrested in Manibeli",
+   "d": "1991 and 1992",
+   "p": [
+    {
+     "t": "Manibeli was the first village in Maharashtra that the water would reach. So the police came there first. In August 1991 they arrested 79 people in one day, in March 1992 another 150, when bulldozers were to tear down houses. People were beaten, an organisation for human rights wrote in a report. More than a thousand had been locked up in the valley by then, most of them for days, some for weeks.",
+     "s": [
+      "k-hrw-narmada92"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A slap in the face",
    "d": "June 1992 to March 1993",
    "p": [
     {
-     "t": "The World Bank sends examiners. Their report comes in June 1992 and is a slap in the face: the bank’s own rules on people and nature are being broken, and the dam could perhaps only be finished by “unacceptable means”. The bank sets conditions with a date. One day before it runs out, on 30 March 1993, India declares that it does without the rest of the money. The building goes on with India’s own.",
+     "t": "The examiners were led by Bradford Morse, an American who had headed a large office of the United Nations. They travelled through the villages and read the files of the bank. In June 1992 they handed in 357 pages. Nobody had properly examined what the dam would do to nature, they wrote. To settle the people anew was not possible under these circumstances. The bank had broken its own rules. It should step back and think about everything once more.",
      "s": [
+      "k-mm-morse92",
+      "w-nba"
+     ]
+    },
+    {
+     "t": "The bank did not want to. In October America, Germany, Japan, Canada and others voted for a stop, but they had only 42 per cent of the votes. India got a list of duties and a date: the end of March 1993. It was clear to many that the date could not be kept. One day before, on 30 March, the government in Delhi announced that it did without the rest of the loan. It wanted to decide for itself.",
+     "s": [
+      "k-mm-morse92",
       "k-probe-narmada93",
-      "w-nba",
+      "p-ls-1993-04-26"
+     ]
+    },
+    {
+     "t": "Who had thrown out whom? The two sides have quarrelled about it ever since. But never before had the World Bank left a project that was being built because villagers defended themselves. Since then it has had an office to which people can complain about its projects.",
+     "s": [
+      "k-mj-patkar06",
+      "k-lse-wade11",
       "k-swarth-narmada"
      ]
     }
    ]
   },
   {
-   "h": "Manibeli",
+   "h": "Rather into the water",
    "d": "Summer of 1993",
    "p": [
     {
-     "t": "Manibeli is the first village in Maharashtra that the water will reach. Medha Patkar fasts again. The government promises to examine everything once more. Police stand around the village. Some of the movement announce that they will rather go into the water than leave. In 1995 the Supreme Court stops the building for some years.",
+     "t": "The wall went on growing, with India’s own money. In the summer the rain came. Medha Patkar fasted again, until the government promised to examine everything anew. People had heard that before. Police stood around Manibeli. Some of the movement announced that they would go into the river on 6 August if nothing happened, and not come out. At the last moment they called it off, because the government set up a group of experts.",
      "s": [
       "k-dte-manibeli93",
-      "w-sardarsarovar",
+      "k-tif-oza",
       "w-nba"
+     ]
+    },
+    {
+     "t": "In the villages people stood in the rising water for hours and did not want to leave. Houses went under, fields too. The experts reported, and little changed. In 1994 the movement went to the highest court of the country. In 1995 it stopped the building, at a height of eighty metres.",
+     "s": [
+      "k-tif-oza",
+      "w-sardarsarovar",
+      "k-mj-patkar06"
      ]
     }
    ]
   },
   {
-   "h": "The wall is finished",
-   "d": "2000 to 2017",
+   "h": "Up to the chin",
+   "d": "1999",
    "p": [
     {
-     "t": "In October 2000 the court decides with two votes to one: the dam may grow, step by step, and each step only when the people have been given new land. On 17 September 2017 {narendra-modi|Narendra Modi} dedicates it to the nation. It supplies thousands of villages with drinking water, as far as the dry districts in the north. In the valley the movement still counts families without land.",
+     "t": "For four years nothing was built. In February 1999 the court allowed another eight metres. In August the water reached a hut in the village of Domkhedi. Medha Patkar and others stood in it, hour after hour, up to their necks. The police came with a boat, broke through the wall and dragged them out. 62 people were arrested. The writer Arundhati Roy had come to the valley with hundreds of others. The newspapers of the world reported.",
+     "s": [
+      "k-gl-drown99",
+      "k-mj-patkar06",
+      "n-csm-1999-08-05",
+      "w-sardarsarovar"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two to one",
+   "d": "October 2000",
+   "p": [
+    {
+     "t": "On 18 October 2000 the court decided, with two judges to one. The dam might grow, metre by metre. But each metre was only allowed when the people below that line had been given their new land. Large dams had made India strong, the majority found. The third judge wanted to have everything stopped until nature had been examined. For Gujarat it was a feast. For the movement it was the heaviest day.",
      "s": [
       "w-sardarsarovar",
       "w-nba",
-      "r-quint-modi17",
-      "l-cpm-narmada17"
+      "k-fl-narmada22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two birthdays",
+   "d": "2014 to 2019",
+   "p": [
+    {
+     "t": "In June 2014, 17 days after {narendra-modi|Narendra Modi} had become Prime Minister, the last stretch was allowed. On 17 September 2017, his 67th birthday, he dedicated the dam to the nation. It is 138 metres high. Two years later, again on his birthday, it was full to the brim for the first time. In Madhya Pradesh houses, temples and shops stood in the water. “Here we feel like prisoners,” said a woman who fished for a living and now sat in a camp.",
+     "s": [
+      "k-fl-narmada22",
+      "w-sardarsarovar",
+      "k-aj-narmada19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the water brought",
+   "d": "Until today",
+   "p": [
+    {
+     "t": "In July 2022 the water of the Narmada arrived at the last village of the canal in Kutch, 750 kilometres from the dam. People stood on the bank with tears in their eyes, a paper wrote. More than 9,000 villages drink from the river, and more than half of all people in Gujarat depend on it. The fear of the dry months has become smaller there. That is no small thing.",
+     "s": [
+      "r-org-kutch22",
+      "k-dte-dream19",
+      "w-sardarsarovar"
+     ]
+    },
+    {
+     "t": "In the fields it looks different. 1.8 million hectares were to be watered. In 2017 and 2018 it was about 630,000. The large canals were ready, but thousands of kilometres of the small ones were missing, those that lead to the farmers.",
+     "s": [
+      "k-dte-dream19",
+      "k-scr-gujwater19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is still counted",
+   "d": "Until today",
+   "p": [
+    {
+     "t": "The state says that all of them have been settled, more than 32,000 families. The movement says that it was 48,000, and that many are still waiting. In September 2023 the river rose higher in the valley than the officials had calculated. It flooded houses that were supposed to lie outside the lake, and their owners had no claim to anything. One of them was 73 years old. Not even his ancestors had told of such a flood, he said.",
+     "s": [
+      "k-aj-narmada19",
+      "k-scr-narmada24"
      ]
     }
    ]
@@ -399,5 +535,17 @@
   "jawaharlal-nehru",
   "narendra-modi",
   "atal-bihari-vajpayee"
+ ],
+ "news": [
+  {
+   "at": 7,
+   "s": [
+    "n-csm-1999-08-05"
+   ],
+   "h": "Indian dam protests evoke Gandhi",
+   "t": [
+    "Acceptable is a word that varies from man to man. It is impossible to do what the NBA wants."
+   ]
+  }
  ]
 }
