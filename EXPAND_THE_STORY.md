@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *A truck by the canal* (Chapter 7, Uttar Pradesh), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 50 more, on 2 January 2027.
 
@@ -19,7 +19,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 2. The event *Twenty-four days* (Chapter 7).
 3. The event *Power to the village* (Chapter 7).
 4. The event *From 414 to 197* (Chapter 7).
-5. The event *A truck by the canal* (Chapter 7, Uttar Pradesh).
+5. The event *The widow of Deorala* (Chapter 7, Rajasthan).
 
 **How far:** 163 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 17 of 26.
 
