@@ -1,5 +1,5 @@
 # 13/chhattisgarh-2025
-2027-01-02 claude/events-from-the-end facts
+2027-01-02 claude/events-from-the-end kannada
 
 1. Bastar: 38,932 sq km, three million people, mostly Adivasi; 19 per cent of India's iron ore; 51 leases, 36 to private firms [n-aj-2025-05-22]
 2. Armed rebellion since the rising of Naxalbari in 1967; CPI (Maoist) formed in 2004; over 11,000 civilians and men of the forces and 6,160 rebels dead 2000 to 2024; Manmohan Singh: greatest threat to internal security [n-aj-2025-05-22]
@@ -36,3 +36,13 @@
 33. CPI(M): over 21 leaders arrested, set them free; the chief minister Vishnu Deo Sai, himself an Adivasi, had spoken of a “Naxalite mindset” [l-pd-chh26]
 34. Arvind Netam: “Whether it's the Maoists or the DRG, the one who kills is tribal and the one who dies is also tribal.” [n-aj-2025-05-22]
 35. DRG formed in 2008, largely of former Maoists and young people of the place [n-nh-bastar25]
+36. In the night of 14 July 2025 two teachers were killed in Bijapur, Vinod Maade and Suresh Metta, by Maoists, the police say, as informers; schools there had been closed for almost twenty years and had just reopened; 24 civilians killed by Maoists in Bastar in the first half of 2025, 71 in 2024 [n-dc-teachers25]
+37. All ten have always said that they are innocent; 29 people of the Congress had been killed in 2013; PUCL: “Justice cannot become synonymous with vengeance.”; demands that the sentences be changed [k-pucl-jhiram26]
+38. The government: first the weapons, then talks; doors open only within the Constitution [n-aj-2025-05-22]
+39. Chief Minister Sai: Hidma “the face of bloodshed, violence and terror in Bastar for years”; the party speaks of a fake encounter, the police of a gunfight; no inquiry is named [n-out-hidma25]
+40. From 2005 the movement Salwa Judum armed villagers against the Maoists as special police; the Supreme Court forbade it in 2011 [n-aj-2025-05-22]
+41. Umesh Sundam of Tarlaguda: “We are 30 years behind the rest of the world because of the Maoists.”; security forces had shot his brother and wrongly called him a rebel; few have a title to their land: “If our land is taken over by some industry, there is no way for us to even seek compensation.” [k-star-maoist26]
+42. Vijay Sharma: in two years over 3,000 gave up, over 2,000 arrested, over 500 killed in the state; Bhupesh Baghel of the Congress, chief minister before: Shah's reproach that his government had not helped was “entirely baseless”; “We've lost our senior leaders to Naxalite attacks.” [n-etv-naxal26]
+43. 1,040 gave up in Chhattisgarh in 2025 up to October, 471 killed; October 2025: 210 in one day at Jagdalpur [n-etv-naxal26]
+44. Vijay Sharma: “There is nothing here that is about minerals”; Manish Kunjam, an Adivasi once in the assembly: the roads “are also being built keeping in mind the mines”; 10 million tonnes more a year allowed in three years, 900 hectares of forest [k-star-maoist26]
+45. Shah: it was only after December 2023 that one could act in Bastar, the Congress government before had not worked with Delhi [n-pion-naxal26]
