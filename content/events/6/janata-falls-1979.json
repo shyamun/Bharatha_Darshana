@@ -1,5 +1,6 @@
 {
  "id": "janata-falls-1979",
+ "full": "2027-01-02",
  "chapter": 6,
  "n": 7,
  "when": "11 July to 22 August 1979",
@@ -19,13 +20,42 @@
  "oneLine": "On a Wednesday in July somebody proposes a vote that nobody takes seriously. Four days later the Prime Minister is gone.",
  "story": [
   {
-   "h": "The handkerchief",
-   "d": "Summer 1978",
+   "h": "A handkerchief with perfume",
+   "d": "June and July 1978",
    "p": [
     {
-     "t": "{morarji-desai|Morarji Desai} comes home from America. His health minister {raj-narain|Raj Narain} holds out a handkerchief with perfume. Desai snaps that he spreads a bad smell about the party elsewhere. Raj Narain and {charan-singh|Charan Singh} have to leave. Charan Singh had said that the people take the ministers for “a bunch of impotents”. In January 1979 he is back, as minister of finance.",
+     "t": "On a hot June day in 1978 {morarji-desai|Morarji Desai} came home from America. It was 39 degrees at the airport of Delhi. His minister of health, {raj-narain|Raj Narain}, a heavy man, stepped up to him and held out a handkerchief with perfume on it. Desai pushed it away. “You put perfume here, but you spread a bad smell about the party elsewhere,” he snapped. For weeks Raj Narain had demanded that the president of the party, {chandra-shekhar|Chandra Shekhar}, must go.",
+     "s": [
+      "n-tm-1978-07-17"
+     ]
+    },
+    {
+     "t": "{charan-singh|Charan Singh}, the home minister, stood behind Raj Narain. He had wished to be Prime Minister {#6-janata-1977|in 1977}, and he still wished it. He was just getting over a heart attack. The party had heard its death bell, he said. He wanted {indira-gandhi|Indira Gandhi} in prison at once. “The people think that we in the government are a bunch of impotents who cannot govern the country.” That was too much. On 30 June Desai demanded that both resign. Four younger ministers went with them.",
      "s": [
       "n-tm-1978-07-17",
+      "k-scroll-janata19",
+      "w-charan"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The farmers come to Delhi",
+   "d": "December 1978 and January 1979",
+   "p": [
+    {
+     "t": "Charan Singh did not go home quietly. He accused Desai’s son Kanti of dirty business. On 22 December he put out a paper with heavy charges against the Prime Minister himself. On the next day, his own birthday, farmers came to Delhi in great masses to cheer him. The message was clear enough: whoever pushed this man aside would have to pay for it. His helpers were already asking whether they should leave the Janata Party and bring their old one back to life.",
+     "s": [
+      "k-scroll-janata19",
+      "k-gj-patchup79",
+      "w-charan"
+     ]
+    },
+    {
+     "t": "So they made peace, or something like it. On 24 January 1979 he was back in the cabinet as minister of finance. He was also made deputy prime minister, and so that nobody should be hurt, {jagjivan-ram|Jagjivan Ram} was made one too. Raj Narain stayed outside. Desai had not wanted any of this. He had acted under something like force, wrote the Times of India on the same day.",
+     "s": [
+      "k-gj-patchup79",
+      "k-scroll-janata19",
       "w-charan"
      ]
     }
@@ -33,55 +63,212 @@
   },
   {
    "h": "Whose man are you?",
-   "d": "1977 to 1979",
+   "d": "1976 to April 1979",
    "p": [
     {
-     "t": "Under the quarrel of the old men lies another one. The men of the Jana Sangh also belong to the RSS. May a member of the Janata Party do that? {madhu-limaye|Madhu Limaye}, a socialist, says no: the RSS must open its doors to all, or its people must choose. They will not choose. For them the RSS is a mother and no party.",
+     "t": "Under the quarrel of the old men lay another one. Those members of the Janata Party who came from the Jana Sangh also belonged to the RSS. Might one belong to both? As early as 1976 Charan Singh had said no. Now {madhu-limaye|Madhu Limaye}, a socialist, made it his great question. The RSS wanted a Hindu state, he wrote, and the Janata had promised one for everybody. It should open its doors to people of all faiths, or its men should choose.",
      "s": [
       "l-limaye79",
       "k-lhi-dual",
-      "r-org-jha24"
+      "k-scroll-janata19"
+     ]
+    },
+    {
+     "t": "They would not choose. The RSS was no party, they answered, and nobody had asked them in 1977. Balasaheb Deoras, its head, told a great meeting in Delhi on 4 March that it kept out of politics. The socialists held up a paper that the RSS itself had given to a court in Nagpur, and it spoke of a political philosophy. On 2 April 24 leaders sat together and argued. Vajpayee said that all this had been settled when the party was founded. They went home without an answer. Nine days later {#6-jamshedpur-1979|blood flowed in Jamshedpur}.",
+     "s": [
+      "k-scroll-janata19",
+      "l-limaye79",
+      "k-lhi-dual"
+     ]
+    },
+    {
+     "t": "In the states the question had long become a matter of chairs. In Uttar Pradesh the chief minister put out four ministers, two of them from the Jana Sangh, and lost his own post for it. In Bihar {karpoori-thakur|Karpoori Thakur}, who had {#6-karpoori-1978|kept posts for the lower castes}, was voted out, and in Haryana Devi Lal. Each time the Jana Sangh and Charan Singh’s men stood on opposite sides.",
+     "s": [
+      "k-scroll-janata19"
      ]
     }
    ]
   },
   {
-   "h": "A routine motion",
-   "d": "11 to 15 July 1979",
+   "h": "Silence for a living man",
+   "d": "22 March 1979",
    "p": [
     {
-     "t": "{yashwantrao-chavan|Yashwantrao Chavan}, leader of the opposition, says that only God can save the country, and asks for a vote. Nobody takes it seriously. Then members of the Janata Party leave it, day after day, for a new party of Raj Narain. {george-fernandes|George Fernandes} defends the government in a great speech and leaves it. On 15 July Desai resigns before the count.",
+     "t": "There was one man to whom they might still have listened. {jayaprakash-narayan|Jayaprakash Narayan} lay in a hospital in Bombay and lived only by a machine that cleaned his blood. On 22 March 1979 a message reached the Prime Minister that he was dead. The Speaker told the house. The members stood up in silence and praised the dead man, and then they went home.",
+     "s": [
+      "p-ls-1979-03-22",
+      "w-jp"
+     ]
+    },
+    {
+     "t": "A quarter of an hour later it turned out that he was alive. Desai had believed a message that came through the Intelligence Bureau, and had not waited to ask the hospital. “A blunder, no doubt,” he said, but no reason to resign, and he begged the nation’s pardon. Parliament had made itself a laughing stock, C. M. Stephen of the Congress called. Then the members voted once more, and this time they wished him a long life.",
+     "s": [
+      "p-ls-1979-03-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The police march",
+   "d": "May and June 1979",
+   "p": [
+    {
+     "t": "In the summer even the police stood up. It began in Patiala in May. A member of the assembly accused a constable of being drunk because he had not saluted. The man had a fever. His comrades refused to parade and marched through the town. They were paid badly, they worked without end, and they lived in wretched rooms. From Punjab it ran on into seven states, all of them governed by the Janata Party.",
+     "s": [
+      "k-print-police79"
+     ]
+    },
+    {
+     "t": "In June it reached the central forces. At Jharoda Kalan near Delhi 1,700 men locked the gate of their camp, and soldiers had to open it. At the steel works of Bokaro the men had sandbags and 65 rifles. Before dawn on 25 June the army came. They shot at each other for three hours, and at least 22 people died. On 9 July Parliament debated it. “Your party is cracking now,” Samar Mukherjee of the CPI(M) told the government a few days later. A magazine counted that soldiers had been called out a hundred times in the 26 months of the Janata.",
+     "s": [
+      "k-print-police79",
+      "w-cisf-bokaro",
+      "p-ls-1979-07-09",
+      "p-ls-1979-07-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One chair further left",
+   "d": "June and July 1979",
+   "p": [
+    {
+     "t": "On 6 June Raj Narain asked the Speaker for another seat, away from the benches of the government. Three days later he founded a party of his own. It was called Janata too, with the word Secular behind it. More and more members of Parliament followed him in the next weeks. The country had plenty of grain and of foreign money, wrote TIME. But nobody in the government could say what should be done with it.",
+     "s": [
+      "k-scroll-janata19",
+      "n-tm-1979-07-30"
+     ]
+    },
+    {
+     "t": "On 11 July {yashwantrao-chavan|Yashwantrao Chavan}, leader of the opposition, moved a vote of no confidence. “A situation has been reached where only God can save the country,” he said. At the time nobody took it very seriously. Kanwar Lal Gupta begged him to take it back. After the Janata there would be nothing but chaos, he said. On the next day Yadvendra Dutt declared that he was proud to be an RSS man and did not hide it. C. Subramaniam answered for many. It had been a government of several parties, and it had behaved like one party, he said. Meanwhile the letters of those who left the Janata came in, day after day.",
      "s": [
       "n-tm-1979-07-30",
       "p-ls-1979-07-11",
-      "p-ls-1979-07-12",
-      "w-georgef"
+      "p-ls-1979-07-12"
      ]
     }
    ]
   },
   {
-   "h": "Two lists",
+   "h": "“Do our years mean nothing?”",
+   "d": "12 to 15 July 1979",
+   "p": [
+    {
+     "t": "Desai asked his best speaker for help. {george-fernandes|George Fernandes} stood up on 12 July and defended the government with all his force. He also turned to the communists around {jyoti-basu|Jyoti Basu} and begged them not to help bring it down. Then Madhu Limaye came to him, an old friend and a socialist like himself. He spoke for a long time about the RSS, and Fernandes was not convinced.",
+     "s": [
+      "k-scroll-jaitly19",
+      "w-georgef",
+      "k-scroll-janata19"
+     ]
+    },
+    {
+     "t": "“Do all our years of friendship mean nothing to you?” Limaye asked at last. “If it all comes down to just that, I will submit my resignation tomorrow morning,” said Fernandes. He did. His friends were stunned, and it followed him for years. Now it was over. On 15 July, before anybody could count the votes, Desai wrote to the President that he was resigning. The next morning the Speaker read out the letter and closed the session. It had taken five minutes.",
+     "s": [
+      "k-scroll-jaitly19",
+      "p-ls-1979-07-16",
+      "k-lhi-dual"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two lists with 279 names",
    "d": "16 to 28 July 1979",
    "p": [
     {
-     "t": "Desai and Charan Singh each bring the President a list. On each stand 279 names. Behind the scene members change sides. The President chooses Charan Singh and asks him to prove it in Parliament. Behind him stands {indira-gandhi|Indira Gandhi}, whom he had arrested in 1977. On 28 July the farmer’s son from Meerut takes the oath.",
+     "t": "Who should govern now? President Neelam Sanjiva Reddy first asked Chavan, whose party had 77 members. He could not find enough friends. Then Desai and Charan Singh each came with a list. On both stood 279 names, nine more than were needed. That made 558, and the house had only 542 seats. While the President read, members went on changing sides. In the end he found that Charan Singh was 24 ahead. Desai said that he had been promised more time. Desai gave up the leadership of the party to Jagjivan Ram and left politics at 83.",
      "s": [
+      "n-tm-1979-07-30",
       "n-tm-1979-08-06",
       "k-print-charan19",
+      "p-frus-reddy79"
+     ]
+    },
+    {
+     "t": "But who were these friends of Charan Singh? Among them stood Indira Gandhi with 71 members. In 1977 he had sent the police to her door, and she had locked him up in 1975. He had called her a liar who had wanted to have her opponents murdered. Now she sent a letter that she was for him. The President asked him to let the Lok Sabha vote “at the earliest possible opportunity”. On 28 July the farmer’s son from Meerut took the oath. He was 76.",
+     "s": [
+      "n-tm-1979-08-06",
+      "n-tm-1979-09-03",
+      "k-print-charan19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "At her gate",
+   "d": "August 1979",
+   "p": [
+    {
+     "t": "He had Chavan as his deputy and a cabinet that few people admired. On 15 August he raised the flag on the Red Fort, as every Prime Minister does once a year. A country where people are corrupt will never get on, he told the crowd. Parliament was to meet on the 20th, and he needed every single vote that Indira Gandhi had.",
+     "s": [
+      "w-charanmin",
+      "w-charan",
+      "n-spec-1979-08-25"
+     ]
+    },
+    {
+     "t": "What did she want for them? Parliament had made a law in May for special courts that should try her and her son {sanjay-gandhi|Sanjay}. She wished it gone. He said no. A friend tells that he once drove to her house to pay her a visit. At the gate he told the driver to turn round. People would think that he had come to make a bargain. She was waiting inside and was furious. “I struck no deal,” he always said later.",
+     "s": [
+      "k-print-charan19",
+      "w-charan",
+      "w-shahcomm"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A quarter of an hour",
+   "d": "19 and 20 August 1979",
+   "p": [
+    {
+     "t": "In the last days everybody tried to win somebody. Friends of Charan Singh and friends of Jagjivan Ram went to see Sanjay Gandhi on the same day. Two ministers from a party in Tamil Nadu were sworn in less than 24 hours before the vote. The CPI(M) made up its mind to stand by Charan Singh, 48 hours before the end. Late in the evening of the 19th Indira Gandhi’s people said that she would not vote for him.",
+     "s": [
+      "n-spec-1979-08-25",
+      "k-print-charan19"
+     ]
+    },
+    {
+     "t": "On Monday, 20 August, the Lok Sabha met at eleven. Fifteen minutes before, he had sent his resignation to the President. The Speaker read the letter to a noisy house. He had run away from the house, called Kanwar Lal Gupta. {subramanian-swamy|Subramanian Swamy} called it defection, the word for those who change sides. Outside the crowd had a rhyme: Charan Singh had made such a storm that Indira Gandhi was the leader of the country again. He is the only Prime Minister of India who never once sat before Parliament as one.",
+     "s": [
+      "p-ls-1979-08-20",
+      "n-tm-1979-09-03",
+      "n-spec-1979-08-25",
+      "k-print-charan19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The President decides",
+   "d": "20 to 24 August 1979",
+   "p": [
+    {
+     "t": "Now Jagjivan Ram believed that his hour had come. He was 71, and he had been a minister in nearly every government since 1946. No Dalit had ever been Prime Minister. His party was still the largest, and he would bring a list, he said. But Charan Singh, who had just resigned, advised the President to dissolve the house and call an election. Did such advice count, from a man who had never won a vote there? Most lawyers thought that Ram had to be asked first.",
+     "s": [
+      "n-tm-1979-09-03",
+      "n-spec-1979-08-25",
+      "k-toi-jain79"
+     ]
+    },
+    {
+     "t": "On 22 August Reddy signed. Everybody wanted the voters to decide, said his office. Jagjivan Ram spoke of a plot that had been made long before. Chandra Shekhar called the President a “Lilliputian Fuehrer”, and 160 members stood shouting before his gate. The country would not forgive him, said Ram. The Times of India thought that he should have been given his chance. Charan Singh stayed in office until the election, with power to sign papers and little else.",
+     "s": [
+      "p-frus-reddy79",
+      "n-tm-1979-09-03",
+      "k-toi-jain79",
       "w-charan"
      ]
     }
    ]
   },
   {
-   "h": "Fifteen minutes",
-   "d": "20 to 22 August 1979",
+   "h": "What was left of 1977",
+   "d": "October 1979 to January 1980",
    "p": [
     {
-     "t": "She wants the special courts closed. He refuses. The evening before the vote she drops him. On 20 August he resigns, a quarter of an hour before the house meets. {jagjivan-ram|Jagjivan Ram}, a Dalit, hopes to become Prime Minister. The President does not call him and orders elections. In October {jayaprakash-narayan|Jayaprakash Narayan} dies.",
+     "t": "36 crore people could vote, and it took months to get everything ready. Prices had risen by 15 percent in a year. In the cities more people wished for Indira Gandhi than for anybody else, a survey found. On 8 October Jayaprakash Narayan died in Patna, this time truly. He had lived just long enough to see everything that he had put together come apart. In January {#6-election-1980|the voters had the last word}.",
      "s": [
-      "k-print-charan19",
       "n-tm-1979-09-03",
       "w-jp"
      ]
@@ -102,7 +289,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-tm-1979-07-30"
    ],
@@ -114,7 +301,7 @@
    "front": 1
   },
   {
-   "at": 4,
+   "at": 8,
    "s": [
     "n-tm-1979-08-06"
    ],
@@ -513,6 +700,11 @@
   "yashwantrao-chavan",
   "george-fernandes",
   "samar-mukherjee",
-  "jayaprakash-narayan"
+  "jayaprakash-narayan",
+  "jyoti-basu",
+  "chandra-shekhar",
+  "karpoori-thakur",
+  "sanjay-gandhi",
+  "subramanian-swamy"
  ]
 }
