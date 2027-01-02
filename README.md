@@ -134,6 +134,7 @@ content/states.json       the states, and content/states/*.json with a page for 
 content/people.json       people and picture credits, and content/lives/*.json with the whole life of some of them
 content/sources.json      every source, once. The pages read it in pieces from content/sources/, made by tools/make_lists.py
 content/parties.json      all parties and groups with their symbols, and content/groups/*.json with the whole story of the important ones
+content/symbols.json      the pictures of the symbols and flags, with their credits
 content/named.json        which events name which party, made by tools/make_lists.py
 content/i18n/en.json      the words of the interface
 content/search/*.json     the index of the search, made by tools/make_lists.py
@@ -145,4 +146,4 @@ The engine follows [Itihāsa](https://github.com/shyamun/Indian_History), the ol
 
 ## Licences
 
-Code: [MIT](LICENSE). Text: [CC BY-SA 4.0](LICENSE-CONTENT.md). Pictures of people come from Wikimedia Commons, each under its own licence, listed on the About page. Coast and rivers: Natural Earth, public domain. Typefaces: Anek Latin, Anek Kannada, Eczar, Martel and Noto Serif Kannada, SIL Open Font License.
+Code: [MIT](LICENSE). Text: [CC BY-SA 4.0](LICENSE-CONTENT.md). Pictures of people, and the symbols and flags of parties, come from Wikimedia Commons, each under its own licence, listed on the About page. Coast and rivers: Natural Earth, public domain. Typefaces: Anek Latin, Anek Kannada, Eczar, Martel and Noto Serif Kannada, SIL Open Font License.

@@ -325,6 +325,16 @@ def check_parties():
     """The list of the parties and groups: what each is, and its election symbol or the reason why it has none."""
     parties = (load(CONTENT / "parties.json") or {}).get("parties", {})
     drawn = set(re.findall(r"^  (\w+): '", (ROOT / "assets" / "js" / "symbols.js").read_text(encoding="utf-8"), re.M))
+    pictures = (load(CONTENT / "symbols.json") or {}).get("symbols", {})
+    for name, pic in pictures.items():
+        if not (ROOT / pic.get("src", "-")).is_file():
+            err(f"symbols.{name}", f"picture missing: {pic.get('src')}")
+        for k in ("w", "h", "credit", "license", "url"):
+            if not pic.get(k):
+                err(f"symbols.{name}", f"picture has no {k}")
+    used = {x.get("icon") for p in parties.values() for x in [*p.get("symbols", []), p.get("mark", {})]}
+    for name in sorted(set(pictures) - used):
+        err(f"symbols.{name}", "is the picture of no party in parties.json")
     for pid, p in parties.items():
         w = f"parties.{pid}"
         check_text(f"{w}.name", p.get("name"))
@@ -338,8 +348,12 @@ def check_parties():
             err(w, "needs its symbols, or none with other (stands in no election), before (older than the symbols) or unknown")
         for i, x in enumerate(p.get("symbols", [])):
             check_block(f"{w}.symbols[{i}]", x, ("k",))
-            if x.get("icon") not in drawn:
-                err(f"{w}.symbols[{i}]", f"assets/js/symbols.js has no drawing {x.get('icon')}")
+            if x.get("icon") not in drawn | set(pictures):
+                err(f"{w}.symbols[{i}]", f"content/symbols.json has no picture {x.get('icon')}")
+        if "mark" in p:          # the flag, the emblem or a photograph of a group without a symbol, and a sentence that says what it is
+            check_text(f"{w}.mark", p["mark"].get("k"))
+            if p.get("symbols") or p["mark"].get("icon") not in pictures:
+                err(f"{w}.mark", "is for a party without symbols, and its icon is a picture of content/symbols.json")
         check_told(f"{w}.text", p.get("text", {}), names=True)
     if (CONTENT / "named.json").read_text(encoding="utf-8") != make_lists.build_named():
         err("content/named.json", "is old. Run python3 tools/make_lists.py")
