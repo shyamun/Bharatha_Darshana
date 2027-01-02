@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The girls on bicycles* (Chapter 10, Bihar), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 165 more, on 2 January 2027.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 166 more, on 2 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *A bridge for a god* (Chapter 10, Tamil Nadu).
 5. The event *The elephant alone* (Chapter 10, Uttar Pradesh).
 
-**How far:** 278 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 9: 29 of 29. Chapter 10: 18 of 31. Chapter 13: 32 of 32.
+**How far:** 279 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 9: 29 of 29. Chapter 10: 19 of 31. Chapter 13: 32 of 32.
 
 ### Pages of the chapters
 
