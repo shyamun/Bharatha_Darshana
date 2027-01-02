@@ -1,5 +1,6 @@
 {
  "id": "second-wave-2021",
+ "full": "2027-01-02",
  "chapter": 12,
  "n": 7,
  "when": "16 January to 22 October 2021",
@@ -35,13 +36,50 @@
  "story": [
   {
    "h": "Over, they think",
-   "d": "January to March 2021",
+   "d": "October 2020 to February 2021",
    "p": [
     {
-     "t": "On 16 January 2021 the first nurses get a vaccine, and it is made in India. The numbers are falling. Five states are going to vote, and there are big meetings, in West Bengal above all. In Haridwar millions come to bathe in the Ganges at the feast of Kumbh Mela. In March the numbers rise again. Then they shoot up.",
+     "t": "In the autumn of 2020 India had got through its first wave, which came after {#12-lockdown-2020|the lockdown}. More than 90,000 people a day had been found ill in September. In January 2021 there were fewer than 15,000. A group of experts advising the government had worked out that the peak was past and that the disease could be under control by February. Temporary hospitals were taken down again. Many believed that India, with so many young people, had something which protected it.",
      "s": [
-      "w-covid-in",
-      "n-aj-2021-04-19"
+      "w-covid-in"
+     ]
+    },
+    {
+     "t": "On 16 January 2021 the vaccination began, with nurses and doctors first. Both vaccines were made in India. One of them, Covaxin, had not yet finished its tests, and whoever got it had to sign a paper. From March the old could come, and from April everybody over 45. India also sent vaccine to its neighbours and to poor countries.",
+     "s": [
+      "w-covid-in"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Crowds",
+   "d": "March and April 2021",
+   "p": [
+    {
+     "t": "Meanwhile a new form of the virus had been found in India, which passed more easily from one person to the next. Later it was called Delta and went round the world. In March the numbers rose, first in Maharashtra. On 7 April, for the first time, more than 100,000 people were found ill in a single day.",
+     "s": [
+      "w-covid-in"
+     ]
+    },
+    {
+     "t": "Scientists who watched the virus for the government said that they had warned it early in March. No strong measures followed, four of them told the news agency Reuters. One of their heads said that decisions were the business of the government, not of science.",
+     "s": [
+      "n-aj-warn21"
+     ]
+    },
+    {
+     "t": "There were elections in five states, and politicians spoke to big crowds, few of whom wore masks. {narendra-modi|Narendra Modi} and his ministers were often in West Bengal. In Haridwar crowds of pilgrims came to bathe in the Ganges at the Kumbh Mela. In five days of April at least 1,700 of those tested there were ill. On 17 April Modi asked that the feast be kept only as a symbol.",
+     "s": [
+      "n-aj-2021-04-19",
+      "w-covid-in"
+     ]
+    },
+    {
+     "t": "The High Court in Madras was angry with the Election Commission. “Your institution is singularly responsible for the second wave,” it said on 26 April. Perhaps its officers should be charged with murder. It was a word spoken in the hearing, not a judgment. As for Haridwar, investigators of the finance ministry said later that laboratories had invented test results for pilgrims, so that far too few seemed ill. That was an accusation; the page found no judgment on it.",
+     "s": [
+      "n-scr-madras21",
+      "n-scr-kumbh21"
      ]
     }
    ]
@@ -51,10 +89,85 @@
    "d": "April and May 2021",
    "p": [
     {
-     "t": "At the end of April more than 300,000 people a day are found to be ill, on 30 April more than 400,000. No country has ever counted so many. The Batra hospital in Delhi reports that its oxygen will last for ninety minutes; 260 people lie there. In another hospital at least twenty die in one night. The dead are burned on car parks. “There will be a tragedy here”, says {arvind-kejriwal|Arvind Kejriwal} and begs for help. Trains and army planes bring oxygen.",
+     "t": "At the end of April more than 300,000 people a day were found ill, and on 6 May 412,262. No country had ever counted so many in a day. In Delhi the hospitals were full, and the sick and their families queued outside. Hotels and wedding halls became hospitals. Volunteers passed on by telephone and internet where there was still a bed or a bottle of oxygen. In the first wave one or two people in a house had fallen ill, one of them said; now it was the whole house.",
      "s": [
       "w-covid-in",
       "n-aj-2021-04-24"
+     ]
+    },
+    {
+     "t": "Above all there was no oxygen. It had to be brought from far away, and there were not enough tankers for it. The Batra hospital in the capital said that its stock would last for ninety minutes. In the Jaipur Golden hospital at least twenty people died in one night, when the supply came seven hours late. “There will be a tragedy here,” said {arvind-kejriwal|Arvind Kejriwal}, the chief minister of Delhi.",
+     "s": [
+      "n-aj-2021-04-24",
+      "n-scr-oxy21",
+      "w-covid-in"
+     ]
+    },
+    {
+     "t": "The need had grown to 9,000 tonnes a day, three times as much as in the first wave. The government sent trains with tankers, and planes of the air force fetched more from abroad. For the first time in sixteen years India took emergency help from other countries. It came from America, Europe and elsewhere. There was no lockdown for the whole country this time. The states closed shops and streets one by one.",
+     "s": [
+      "n-dte-oxy21",
+      "w-covid-in",
+      "n-aj-2021-04-24"
+     ]
+    },
+    {
+     "t": "A doctor at the Batra hospital told how it went. He needed 8,000 litres a day and got 2,000 or less. The firms that had supplied the hospital for thirty years no longer picked up the telephone. Armed guards stood beside the tankers. Not everywhere was it as bad as in Delhi and Lucknow, but deaths for want of oxygen were reported from Jaipur and Amritsar too.",
+     "s": [
+      "n-aj-2021-04-24",
+      "n-scr-oxy21"
+     ]
+    },
+    {
+     "t": "In the last week of May the wave went down. By then more than 300,000 people had died by the official count, a third of them within 26 days. Many Covid patients also caught a second illness that could kill them, the “black fungus”. Gujarat alone counted at least 300 such cases.",
+     "s": [
+      "w-covid-in"
+     ]
+    },
+    {
+     "t": "The government also had about a hundred messages removed from the internet, among them some by politicians and film makers. They spread panic or false news, it said. On 30 April the Supreme Court warned against such things. This was a national crisis, it said, one had to hear the voices of the people, and there was to be no “clampdown”.",
+     "s": [
+      "w-covid-in"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who died for want of oxygen?",
+   "d": "May to July 2021",
+   "p": [
+    {
+     "t": "Delhi and the Centre quarrelled over how much the capital needed and who had failed. The Supreme Court ordered that Delhi get 700 tonnes a day. On 8 May it set up a group of twelve doctors and experts to share out the oxygen and to check where it went. That group’s team for Delhi said that the city had asked for four times as much as it needed. One of its own members objected that the sum was wrong.",
+     "s": [
+      "n-dh-oxyaudit21",
+      "n-scr-oxy21"
+     ]
+    },
+    {
+     "t": "On 20 July a minister told Parliament that “no deaths due to lack of oxygen have been specifically reported” by the states. The opposition was furious. So were families of the dead. “This means that they do not know anything about the ground reality,” said a relative of a lawyer who had died in the Jaipur Golden hospital. Several states said that nobody had asked them. But a committee of Delhi’s own government had also written that no such cause could be proved at the Jaipur Golden hospital. Independent researchers counted at least 619 such deaths in the country from reports in the press.",
+     "s": [
+      "n-dte-oxy21",
+      "n-scr-oxy21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bodies on the river",
+   "d": "May 2021",
+   "p": [
+    {
+     "t": "The places where the dead were burned worked day and night, until metal parts of the ovens melted. In Delhi pyres stood on a car park. In May bodies floated down the Ganges in Bihar and Uttar Pradesh. Near Prayagraj rain washed the sand from shallow graves on the bank, and a photographer counted at least three hundred.",
+     "s": [
+      "w-covid-in",
+      "n-pbs-ganga21",
+      "n-aj-2021-04-24"
+     ]
+    },
+    {
+     "t": "The government of Uttar Pradesh said that burying on the river bank was an old custom of some villages, and that these dead had nothing to do with the epidemic. A man who helped the poor with funerals said something else. Very many were dying in the villages, and a cremation now cost three times as much as before. Wood was short too.",
+     "s": [
+      "n-pbs-ganga21"
      ]
     }
    ]
@@ -64,25 +177,70 @@
    "d": "May and June 2021",
    "p": [
     {
-     "t": "From 1 May the states are to buy a part of the vaccine themselves, and at a higher price. There is not enough. Twelve leaders of the opposition ask the government in a letter to buy for everybody. On 7 June {narendra-modi|Narendra Modi} takes the purchase back into his own hands: everyone over eighteen will be vaccinated for nothing. In October the thousand-millionth dose is given.",
+     "t": "From 1 May everybody over eighteen might be vaccinated. But for those under 45 the states were to buy the vaccine themselves, at a higher price, or people were to pay for it in private hospitals. There was not enough, and some places had to send people home. Twelve leaders of the opposition asked in a letter that the Centre buy for everybody and give it free. At the end of May the Supreme Court found the rule, at first sight, “arbitrary and irrational”.",
      "s": [
-      "l-pd-citu21",
+      "w-covid-in",
+      "n-dh-vaccsc21",
       "l-cpim-joint21",
+      "l-pd-citu21"
+     ]
+    },
+    {
+     "t": "On 7 June Modi took the purchase back. All adults would be vaccinated for nothing at the places of the state. On 21 October 2021 the thousand-millionth dose was given. A study in a medical journal reckoned that the vaccine saved more than four million lives in India in that year.",
+     "s": [
       "r-pib-vacc21",
-      "w-covid-in"
+      "w-covid-in",
+      "w-vaccind"
      ]
     }
    ]
   },
   {
    "h": "How many?",
-   "d": "until today",
+   "d": "2021 to 2025",
    "p": [
     {
-     "t": "The official count speaks of some 534,000 dead in all the years of the pandemic. The World Health Organization estimates that 4.7 million more people died in India than in ordinary years. The government of India rejects that and “strongly objects” to such models. In May and June 2021 bodies had floated in the Ganges.",
+     "t": "By the official count some 534,000 people died in all the years of the epidemic. In May 2022 the World Health Organization published another number: by the end of 2021, 4.7 million more people had died in India than in ordinary years, almost ten times the official count. The health ministry rejected it. One could not reckon the dead with models, it said, when a country registered every death.",
      "s": [
       "w-covid-in",
-      "l-cpim-ccaug21"
+      "n-scr-who22",
+      "k-pib-who22"
+     ]
+    },
+    {
+     "t": "The register of 2021 came out only in May 2025. In that year 10.2 million deaths had been registered, 2.1 million more than the year before. The official count of Covid deaths for the same year was 332,468. In Gujarat the register had risen by 195,000, but the state had named 5,809 dead. In Kerala the two numbers lay much closer together.",
+     "s": [
+      "n-onm-crs25",
+      "n-wire-crs25"
+     ]
+    },
+    {
+     "t": "Not each of these deaths must have come from Covid. More deaths than before were being registered anyway, two to ten per cent more each year. But in 2021 it was 26 per cent, and only about one death in four had a cause written down by a doctor. So nobody can say exactly how many people the epidemic killed.",
+     "s": [
+      "n-onm-crs25",
+      "n-wire-crs25",
+      "n-isp-crs25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the families got",
+   "d": "2021 to 2026",
+   "p": [
+    {
+     "t": "In October 2021 the Supreme Court fixed help of 50,000 rupees for the family of each dead person. No state might refuse it only because the paper named another cause. Soon Gujarat had granted more than 16,000 such requests, though by its own count only 10,099 people had died. More than 100,000 children had lost a father, a mother or both since the epidemic began, from Covid or other causes, the commission for children’s rights told the court. The judges asked whether the PM CARES fund, for which the government had collected gifts, could pay for their schooling.",
+     "s": [
+      "n-dh-exgr21",
+      "n-med-guj21",
+      "n-scr-orph21"
+     ]
+    },
+    {
+     "t": "The last big judgment was about the vaccine. Parents who had lost children soon after the injection had gone to court. On 10 March 2026 the Supreme Court did not say that the vaccine had killed them. But it told the government to draw up rules, by which those badly harmed after a vaccination get money without having to prove anybody’s fault. This page is told up to the end of 2026. Until then no such rules had been found in the news.",
+     "s": [
+      "n-scc-vacc26",
+      "n-sco-vacc26"
      ]
     }
    ]
@@ -90,7 +248,7 @@
  ],
  "news": [
   {
-   "at": 1,
+   "at": 2,
    "s": [
     "n-aj-2021-04-19"
    ],
@@ -106,7 +264,7 @@
    }
   },
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-aj-2021-04-24"
    ],
