@@ -1,5 +1,12 @@
 # Changes
 
+## 0.36: Fifteen more portraits (2 January 2027)
+
+- **15 more people have a picture**, so now 280 of 308. Wikimedia Commons had none of them, so they come from elsewhere. From Parliament’s own old records: Minoo Masani, Seth Govind Das, Hifzur Rahman Seoharwi, Nana Patil, P. K. Deo, Surendra Mohanty and Rungsung Suisa (the book of members of 1957), H. V. Kamath (that of 1962), and N. B. Khare, U. M. Trivedi and Rishang Keishing (the list of members on sansad.in). From other sites: B. S. Moonje, Samaldas Gandhi, K. M. Ashraf and Dhanwantri.
+- All of them are so old that copyright in India is over. The rule for that stands in section 11 of [the editorial policy](docs/EDITORIAL_POLICY.md).
+- Each was looked at, and the book or the page it comes from names the person. Most are scans from print, so they are less sharp than the others.
+- The 28 people who still have none, and where a picture under copyright can be found, are in [PENDING_WORK.md](PENDING_WORK.md).
+
 ## 0.35: The events at the length they deserve (begun on 1 January 2027)
 
 The owner wanted about 2,500 words for an event on average. On 2 January 2027 the owner settled it: about 1,800 words are enough, and 2,000 or more only where an event has more to tell. The events of Chapters 2 and 3, told a few hours before with about 1,170 words each, are read anew and made longer first. Then the chapters from the fourth on follow.
