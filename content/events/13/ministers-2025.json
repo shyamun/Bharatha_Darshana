@@ -2,7 +2,7 @@
  "id": "ministers-2025",
  "chapter": 13,
  "n": 8,
- "when": "20 August 2025 to December 2026",
+ "when": "21 March 2024 to 23 December 2026",
  "start": "2025-08-20",
  "place": "New Delhi",
  "touches": [
@@ -21,44 +21,230 @@
  "oneLine": "A minister who sits in jail for a month is to lose his office, without any judgment. Torn paper flies through Parliament.",
  "story": [
   {
-   "h": "A chief minister in cell",
-   "d": "2024",
+   "h": "A note from the cell",
+   "d": "21 to 24 March 2024",
    "p": [
     {
-     "t": "In March 2024 {arvind-kejriwal|Arvind Kejriwal} was arrested as the first chief minister in office. He did not resign. For months Delhi had a head of government who sat in prison. {hemant-soren|Hemant Soren} of Jharkhand had resigned shortly before his own arrest. Nothing in the Constitution forced either of them to go. Both men were in opposition to the BJP. In February 2026 a court dropped the case against Kejriwal; an appeal is open.",
+     "t": "Towards nine in the evening of 21 March 2024 officers took {arvind-kejriwal|Arvind Kejriwal} away from his official house. Delhi’s rules for the sale of liquor had been made for bribes, they said. He denied it. No chief minister in office had ever been arrested before. He would govern from jail, said his party. Three days later the first order came out, a note about tankers and sewers for the districts that had no water. “This brought tears to my eyes”, said Atishi, the minister who had received it.",
      "s": [
       "w-arrestak",
+      "n-out-note24",
+      "n-aj-2025-08-23",
+      "n-sg-cry26"
+     ]
+    },
+    {
+     "t": "{hemant-soren|Hemant Soren} of Jharkhand had done it differently seven weeks before. When the officers came to his house, he drove to the governor first and resigned. Then they arrested him. In June the High Court let him out on bail, in July he was chief minister again, and in November the voters gave his alliance 56 seats. Nothing in the Constitution told either of them what to do.",
+     "s": [
       "w-hemant",
-      "w-kejriwal",
-      "n-aj-2025-08-23"
+      "n-bs-narula14"
      ]
     }
    ]
   },
   {
-   "h": "Torn paper",
+   "h": "Books that did not come",
+   "d": "April 2024",
+   "p": [
+    {
+     "t": "In the schools of Delhi’s city council a new year began without books. Somebody would have had to hand over the right to pay for them, and for that the chief minister’s signature was needed. “A chief minister’s post in any state, leave alone a buzzing capital city like Delhi is not a ceremonial post”, said the judges of the High Court. That he kept it was his own decision. The children were not to suffer for it. They ordered that the books be paid without him. He was the victim of a conspiracy, answered his party, and he stayed.",
+     "s": [
+      "n-scr-books24"
+     ]
+    },
+    {
+     "t": "On 13 September the Supreme Court released him, after more than five months in jail. But he was not to enter his office, and he was not to sign files. Two days later he announced that he would go. “I will sit in the CM’s chair only after people give me a certificate of honesty”, he said. Atishi took over, and she put a chair of her own beside his, which stayed empty. “This drama in Delhi must stop”, wrote a man of the BJP. In February 2025 the voters decided. Kejriwal lost the election and his own seat too.",
+     "s": [
+      "w-arrestak",
+      "n-aj-2025-08-23",
+      "n-tri-honest24",
+      "n-nb-chair24",
+      "w-kejriwal"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "471 days",
+   "d": "June 2023 to April 2025",
+   "p": [
+    {
+     "t": "Two of Kejriwal’s ministers had resigned a year before, when one of them was arrested too. “I am not their target, but you are”, Manish Sisodia had written to him. In Tamil Nadu it was the other way round. The minister V. Senthil Balaji was arrested in June 2023. Years before, in another party, he was said to have sold jobs for drivers and conductors. He denied it, sat in prison for 471 days and got bail because his trial would take too long, with more than 2,000 accused. Three days later he was a minister again.",
+     "s": [
+      "n-gn-sisodia23",
+      "n-fed-balaji25"
+     ]
+    },
+    {
+     "t": "How was a witness to speak against a man who sat in the government? That was asked of the Supreme Court by one of them. In April 2025 it let Balaji choose between his office and his freedom. He resigned. If he ever took office again before the judgment, the investigators were to come back.",
+     "s": [
+      "k-sco-balaji25",
+      "n-fed-balaji25"
+     ]
+    },
+    {
+     "t": "Long before that, in 2014, five judges of the same court had thought about ministers with charges against them. They could not forbid a Prime Minister to appoint such people, they had found. He was expected not to do it. “We say nothing more, nothing less.”",
+     "s": [
+      "n-bs-narula14"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The thirty-first day",
+   "d": "August 2025",
+   "p": [
+    {
+     "t": "On 20 August 2025, one day before Parliament went home, {amit-shah|Amit Shah} brought in three bills, and one of them was to change the Constitution. Whoever is a minister, a chief minister or the Prime Minister and is held for thirty days without a break is out of office on the thirty-first. The offence must be one for which there can be five years of prison. A judgment is not needed. The President or the governor dismisses him; if they do not, the office ends by itself. Whoever is free again may come back. The conduct of ministers “should be beyond suspicion”, said the reasons that came with it.",
+     "s": [
+      "n-tri-2025-08-21",
+      "n-bs-2026-12-23",
+      "n-bs-adr25",
+      "k-if-morality25"
+     ]
+    },
+    {
+     "t": "Two days later {narendra-modi|Narendra Modi} spoke of it at Gaya in Bihar. If somebody in the service of the state sits for fifty hours, he is suspended, “be it a driver, a clerk or a peon”. But ministers signed their files in a cell. This law was for everybody, and for the Prime Minister as well. Shah reminded people of the year 1975, when {indira-gandhi|Indira Gandhi} had changed the Constitution to put the Prime Minister above the courts. This time the Prime Minister had written himself into the law.",
+     "s": [
+      "n-fed-gaya25",
+      "r-pib-130"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Paper in the air",
    "d": "20 August 2025",
    "p": [
     {
-     "t": "On 20 August 2025 {amit-shah|Amit Shah} brings in a change of the Constitution. A Prime Minister, a chief minister or a minister who is held for thirty days without a break loses his office on the thirty-first. It is enough that the offence can bring five years; a judgment is not needed. Members of the opposition tear the paper up and throw the pieces at Shah. Someone calls that he himself was once arrested. He had resigned before that, he answers.",
+     "t": "“This is against the jurisprudence of criminal justice”, Manish Tewari of the Congress had called out before. It was there to bring down governments, said Asaduddin Owaisi. Then K. C. Venugopal stood up and turned to the minister himself. Where had morality been when Amit Shah was arrested as home minister of Gujarat?",
+     "s": [
+      "n-tri-2025-08-21"
+     ]
+    },
+    {
+     "t": "That had been in July 2010. The police of Gujarat had killed a man and his wife in 2005, and the investigators took the minister for the head of it. After three months he got bail, and in 2014 a court struck him out of the case before the trial. The case had been made up, Shah answered; he had resigned before his arrest and had taken no office until he was cleared. “We cannot be so shameless that we continue to occupy constitutional positions while facing serious charges.”",
+     "s": [
+      "n-quint-sohra18",
+      "n-tri-2025-08-21",
+      "n-dh-scuffle25"
+     ]
+    },
+    {
+     "t": "Members tore up the bill and threw the pieces at him. Two ministers stood in front of him, and a member of the Trinamool said later that they had pushed her. At three o’clock the house met again. Fourteen marshals stood about, and Shah spoke from the third row, because nobody could sit in the first two. Not everybody in the Congress thought alike. “If somebody spends 30 days in jail, can he continue to be a minister?”, asked Shashi Tharoor, and added that he had not read the bill yet.",
      "s": [
       "n-tri-2025-08-21",
-      "n-aj-2025-08-23",
-      "n-bs-2026-07-12"
+      "n-dh-scuffle25",
+      "n-on-tharoor25"
      ]
     }
    ]
   },
   {
-   "h": "Who sits at the table",
-   "d": "2025 and 2026",
+   "h": "Who would have fallen?",
+   "d": "2014 to 2025",
    "p": [
     {
-     "t": "The bill goes to a committee of 31 members. The Congress and the Trinamool Congress do not want to take part. In July 2026 one hears what the committee thinks: a minister should not lose his office for good but have to let it rest until his case is decided. If he is acquitted, he comes back.",
+     "t": "Since 2014 at least twelve ministers of the opposition had been held for more than thirty days, Al Jazeera counted, nine of them from Delhi and West Bengal. No minister of the BJP stood on that list. The party newspaper of the CPI(M) recalled two dozen politicians against whom there had been investigations until they went over to the BJP. An agency that answers to the Centre could topple any government of a state within a month: this was the fear.",
      "s": [
-      "n-tri-2025-08-21",
-      "n-bs-2026-07-12",
-      "n-bs-2026-12-23"
+      "n-aj-2025-08-23",
+      "l-pd-130",
+      "k-if-morality25"
+     ]
+    },
+    {
+     "t": "On the other side stood figures too. Twelve of thirty chief ministers had written in their own papers that there were cases against them, ten of them serious ones. Of the members of Parliament it was nearly half. Shubham Kumar, who writes about law, countered that three out of four people in Indian prisons have not been convicted of anything. In ten years the agency against money laundering had opened 193 cases against politicians, and two had ended with a conviction.",
+     "s": [
+      "n-bs-adr25",
+      "n-aj-2025-08-23",
+      "k-if-morality25"
+     ]
+    },
+    {
+     "t": "There was also something odd about the bill. A member of Parliament who sits in jail keeps the seat until there is a sentence of two years or more. A minister would be gone after a month without one. A retired official thought the bill far too weak: two days in a cell should be enough, but a Prime Minister should be arrested only if nine judges of the Supreme Court allowed it.",
+     "s": [
+      "k-if-morality25",
+      "r-pib-130",
+      "k-dh-arora25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An empty half of the table",
+   "d": "November 2025 to January 2026",
+   "p": [
+    {
+     "t": "The bills went to a committee of 31 members. For 84 days it did not come about, because the opposition named nobody. Most of it stayed away in the end. {mamata-banerjee|Mamata Banerjee} called them “an assault on the spirit of federalism”. The CPI(M) would rather have gone in, but it followed the others. Supriya Sule came all the same, and so did Owaisi. So 26 of the 31 belonged to the BJP and its partners. In January the members asked the head of the Law Commission a question that nobody had thought of: would it also hold for the leader of the opposition?",
+     "s": [
+      "n-tri-sule25",
+      "n-dh-panel25",
+      "n-dc-lop26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "598 pages",
+   "d": "27 February 2026",
+   "p": [
+    {
+     "t": "On 27 February 2026 Judge Jitendra Singh read out what he thought of the case against Kejriwal. Nobody had paid him anything, as far as the papers showed. There was no trail of money, only the words of witnesses and of people who were accused themselves. He did not even let it come to a trial, for none of the 23, and he wanted the officer who had led the investigation to answer for it. Freedom that had been taken away could not be given back by a later acquittal, it said in the 598 pages. Kejriwal wept before the cameras. “I am not corrupt”, he said.",
+     "s": [
+      "n-ll-akreas26",
+      "n-sg-cry26"
+     ]
+    },
+    {
+     "t": "By the law that Shah had proposed he would have lost his office on the thirty-first day, in April 2024. The investigators of the CBI went to the High Court on the same day. It stopped for the time being what the judge had written about them. When leaders of the party then attacked a judge of the High Court on the internet, this judge opened a case for contempt against six of them, and the matter went to others. In December 2026 a judge there decided to hear the whole case again, day by day from 4 January 2027, and until then Kejriwal counted as free of the charge.",
+     "s": [
+      "n-bs-2026-12-23",
+      "n-bs-adr25",
+      "w-arrestak",
+      "n-etv-cbi26",
+      "w-kejriwal",
+      "k-ll-excise26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two who sit there now",
+   "d": "June to December 2026",
+   "p": [
+    {
+     "t": "For Hemant Soren it went differently. In June 2026 a court in Ranchi refused to close his case. It is about 8.86 acres of land, and he says that he has nothing to do with it. He is the chief minister, and he is free, so the bill would not touch him. A second trial, because he had not come when he was summoned, has been stopped by the Supreme Court for the time being.",
+     "s": [
+      "n-nh-soren26",
+      "n-bs-2026-12-23",
+      "n-bs-adr25",
+      "n-tri-soren26"
+     ]
+    },
+    {
+     "t": "Sanjeev Arora it would have touched. The industry minister of Punjab has been in custody since 9 May 2026. His firm is said to have sold telephones to the Emirates that existed only on paper; he says that every one of them went through the customs. In July, on his sixtieth day in a cell, he was still a minister. In October the High Court refused him bail.",
+     "s": [
+      "n-tri-arora26",
+      "w-arora"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "To rest instead of to go",
+   "d": "July 2026",
+   "p": [
+    {
+     "t": "The committee travelled through eleven states in which the BJP and its partners governed. Delhi and Maharashtra had nothing against it, Andhra Pradesh had two small wishes. “No one has questioned the intent of this move”, said the chairperson, Aparajita Sarangi of the BJP. But the bill changed on the way. In July 2026 its draft said that a minister should not fall but be suspended. If he is acquitted, or if the trial does not move, he is back by himself. Special courts were to judge quickly.",
+     "s": [
+      "n-dh-jpc26",
+      "n-bs-2026-07-12"
+     ]
+    },
+    {
+     "t": "On 17 July the members voted on it, point by point. Some of the BJP were against it. In the middle of the third of five points they broke off. “There should be unanimity in thought and expression”, said Sarangi.",
+     "s": [
+      "n-out-defer26"
      ]
     }
    ]
@@ -68,10 +254,12 @@
    "d": "December 2026",
    "p": [
     {
-     "t": "The report is put off once more, to the spring of 2027. For the change two thirds of both houses are needed, and for that the BJP and its partners are too few. In the meantime the old law applies. Whoever is a minister and goes to jail decides himself whether he stays.",
+     "t": "On 23 December the lower house gave the committee more time, until the end of the budget session of 2027. For a change of the Constitution two thirds of each house are needed, and the BJP and its partners did not have them in July. So the old order still holds. A minister who is arrested decides for himself.",
      "s": [
       "n-bs-2026-12-23",
-      "n-aj-2025-08-23"
+      "n-dh-jpc26",
+      "n-aj-2025-08-23",
+      "n-bs-narula14"
      ]
     }
    ]
@@ -79,7 +267,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-tri-2025-08-21"
    ],
@@ -96,7 +284,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 10,
    "s": [
     "n-bs-2026-07-12"
    ],
