@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Peace, signed by the brother* (Chapter 5, Nagaland), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *The tailor and the farmer* (Chapter 5, Telangana), the event *A government gone in one evening* (Chapter 5, Tamil Nadu), the event *A leaf and a bowl of rice* (Chapter 5, Kerala), the event *The line on the map* (Chapter 5, Delhi), the event *The only woman among them* (Chapter 5, Karnataka) and 1 more, on 2 January 2027.
 
@@ -17,9 +17,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 1. The event *Fifty-nine clauses* (Chapter 5).
 2. The event *Every day a few more* (Chapter 5, Punjab).
-3. The event *Peace, signed by the brother* (Chapter 5, Nagaland).
-4. The event *The minister in the front row* (Chapter 5, Maharashtra).
-5. The event *The island goes under* (Chapter 5, Gujarat).
+3. The event *The minister in the front row* (Chapter 5, Maharashtra).
+4. The event *The island goes under* (Chapter 5, Gujarat).
+5. The event *The prisoners take over* (Chapter 6).
 
 **How far:** 114 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 17 of 22.
 
