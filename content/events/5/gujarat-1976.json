@@ -1,5 +1,6 @@
 {
  "id": "gujarat-1976",
+ "full": "2027-01-02",
  "chapter": 5,
  "n": 7,
  "state": "gujarat",
@@ -30,27 +31,138 @@
  "oneLine": "For nine months one state is ruled by the opponents of Indira Gandhi. Whoever is hunted elsewhere travels to Gujarat. Then the majority melts, one member at a time.",
  "story": [
   {
-   "h": "Days before the night",
+   "h": "Seventeen seats short",
    "d": "June 1975",
    "p": [
     {
-     "t": "In the middle of June 1975 {babubhai-patel|Babubhai Patel} becomes chief minister in Gandhinagar. He belongs to the old Congress of {morarji-desai|Morarji Desai}, and the Jana Sangh sits in his government. Together they have no full majority. They need the farmers’ party of Chimanbhai Patel, whom {#4-gujarat-1974|students had driven from office} the year before. About ten days later the Emergency comes.",
+     "t": "Gujarat had been without a government of its own for more than a year. In 1974 {#4-gujarat-1974|students had driven} the Congress chief minister Chimanbhai Patel from office. {morarji-desai|Morarji Desai}, the old man of the other Congress, fasted until Delhi let the state vote. In June 1975 a front of several parties stood against {indira-gandhi|Indira Gandhi}. She travelled through Gujarat for ten days. Her party fell from 140 seats to 75.",
      "s": [
       "r-swa-guj75",
-      "w-babubhai"
+      "w-guj75"
+     ]
+    },
+    {
+     "t": "But the front had not won either. Desai’s party had 56 seats and the Jana Sangh 18. That made 74 of 182, and 17 more were needed. The missing votes lay with Chimanbhai Patel of all people. He now had a farmers’ party with 12 seats, and Desai had refused to take him into the front. Now it had to live by his help. So about 86 members stood behind the new government.",
+     "s": [
+      "r-swa-guj75",
+      "w-guj75",
+      "p-ls-guj76"
      ]
     }
    ]
   },
   {
-   "h": "An open door",
-   "d": "July to December 1975",
+   "h": "A man from Nadiad",
+   "d": "June 1975",
    "p": [
     {
-     "t": "Here the opposition itself commands the police. Leaders who are wanted in other states come and sleep in the homes of party workers. A 25-year-old man of the RSS, {narendra-modi|Narendra Modi}, helps to find them beds and rooms. At the end of December members of Parliament meet openly in Gandhinagar, and wanted men sit in the next house.",
+     "t": "In the middle of June {babubhai-patel|Babubhai Patel} became chief minister in Gandhinagar. He was 64, a lawyer from Nadiad, and the British had put him in prison seven times. The Jana Sangh sat in his government. Many call it the first in Gujarat without the Congress, though he came from the old Congress himself. It was hardly ten days old when the {#5-emergency-1975|Emergency} came.",
+     "s": [
+      "w-babubhai",
+      "r-swa-guj75"
+     ]
+    },
+    {
+     "t": "It had to do the work of every government as well. It fixed a daily wage of 5.50 rupees for farm workers. In Kutch nobody paid it, a member from there complained. It promised the growers of groundnuts a firm price. In March 1976 Parliament heard that 20 kilos had once brought 55 rupees and now brought 28. It raised taxes on electricity and motor cars. Those who did not like it could say so, and that was rare in India now.",
+     "s": [
+      "p-ls-guj76mar25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bail within three days",
+   "d": "June and July 1975",
+   "p": [
+    {
+     "t": "Delhi’s orders were law here as well. The RSS was banned, and its men were arrested in Gujarat too. But the police of this state took them under a milder rule, and a court could let them go. Most were free again in two or three days. One of their leaders sat in the police station of Maninagar with secret papers in his bag. A woman brought him tea and snacks, and among newspapers and books she carried the papers out.",
+     "s": [
+      "r-modi-book-031"
+     ]
+    },
+    {
+     "t": "From then on the hunted travelled to Gujarat. They slept in the homes of party workers. A 25-year-old man of the RSS, {narendra-modi|Narendra Modi}, helped to find them rooms. Forbidden papers were printed here for other states. In Gujarat the machines were safe, while elsewhere the police carried them off.",
      "s": [
       "r-balashankar24",
       "r-modi-book-103"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Say it aloud",
+   "d": "September to November 1975",
+   "p": [
+    {
+     "t": "The censor sat in Gujarat too, for he belonged to Delhi. But people could still meet. On 24 September editors and reporters wrote to the President from Ahmedabad and asked him to end the censorship. About 500 teachers of the university in the city signed for democracy. Writers spoke against the censor at their congress in Porbandar. On 18 October the lawyers of the High Court decided without a vote against that the constitution must not be changed behind the people’s back.",
+     "s": [
+      "r-modi-book-065",
+      "r-modi-book-060",
+      "r-modi-book-064",
+      "r-modi-book-061"
+     ]
+    },
+    {
+     "t": "On 12 October people who defended civil rights came together in Ahmedabad. J. C. Shah, once the highest judge of India, was in the chair. M. C. Chagla had been a minister and the chief judge of Bombay. He called the end of freedom a “stark, grim, ghastly reality”. The Emergency was the original sin, he said. Anyone could be locked up without a reason, and could not defend himself.",
+     "s": [
+      "k-cv-chagla25",
+      "k-print-judges25",
+      "k-scroll-judges21"
+     ]
+    },
+    {
+     "t": "On 16 November the front held a great meeting, with about ten thousand delegates. The socialist {karpoori-thakur|Karpoori Thakur} sat there, though the police were looking for him. An underground paper was handed out openly. What had worked in Gujarat should be tried in the whole country, the delegates said. The parties should build one front.",
+     "s": [
+      "r-modi-book-065",
+      "r-modi-book-066"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Houses with two doors",
+   "d": "29 to 31 December 1975",
+   "p": [
+    {
+     "t": "On 29 and 30 December members of Parliament of the opposition met openly in Gandhinagar. They would sit together in the House from January, as one bloc. Men who were wanted met them wherever it could be done. Everybody watched this meeting. That was the plan.",
+     "s": [
+      "r-modi-book-103",
+      "r-modi-book-104"
+     ]
+    },
+    {
+     "t": "For on the 31st the secret committee of the resistance met in Ahmedabad, about 35 people. Nearly half of them were wanted, and detectives followed many of the others. In the old city the houses stand wall to wall, and some have doors to two lanes. The leaders went in at one door, waited a while, went out at the other and got into a car. By nine in the morning nearly all had arrived.",
+     "s": [
+      "r-modi-book-104",
+      "r-modi-book-105"
+     ]
+    },
+    {
+     "t": "Then {george-fernandes|George Fernandes} came. He was led to another room, for some feared a spy among the guests. That evening Modi told him what had been decided. The struggle had to stay without violence, as Gandhi had taught.",
+     "s": [
+      "r-modi-book-105",
+      "r-modi-book-106"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Four towns",
+   "d": "January and February 1976",
+   "p": [
+    {
+     "t": "The front won the elections in four cities. Now the villages were to vote as well, and the Congress of Gujarat grew uneasy. At the end of January 1976 Delhi dismissed the government of {#5-tamil-nadu-1976|Tamil Nadu}, the other state that was ruled by opponents. In Gujarat it chose another way, Modi wrote later. It let its party there know that members could be won over, and promised help.",
+     "s": [
+      "r-modi-book-108"
+     ]
+    },
+    {
+     "t": "The front held some two hundred meetings against members who change sides. Thousands of telegrams went to the governor. On 18 January opponents of the Emergency sat together in Gandhi’s ashram on the Sabarmati. On 1 February teachers from the whole state founded a union for democracy. On the last two days of the month the lawyers met again and condemned the censorship.",
+     "s": [
+      "r-modi-book-108",
+      "r-modi-book-109",
+      "r-modi-book-064",
+      "r-modi-book-061"
      ]
     }
    ]
@@ -60,24 +172,54 @@
    "d": "January to March 1976",
    "p": [
     {
-     "t": "The government in Delhi is annoyed. Members of the assembly change sides. Some want an office, Modi writes later, and many are afraid of prison without trial. At Baroda the police find dynamite, and Delhi’s detectives take over the case. {#5-baroda-dynamite-1976|Another story} tells of it. On 12 March the government loses an important vote and goes home.",
+     "t": "But in the assembly the front melted. Members changed sides, among them one from Surat. Some wanted an office, Modi wrote later, and many were afraid of prison without trial. At Baroda the police of the state found dynamite, and Delhi’s detectives took over the case. {#5-baroda-dynamite-1976|Another story} tells of it. The Congress spoke of it loudly and blamed the front.",
      "s": [
       "r-modi-book-112",
       "r-modi-book-113",
-      "p-ls-guj76"
+      "p-ls-guj76mar25"
+     ]
+    },
+    {
+     "t": "One thing still succeeded. The front wanted to send {l-k-advani|L. K. Advani} to the upper house, but he was in prison in Bangalore. A minister from Gujarat travelled there and was not let in to him. He went to court. On 9 March Advani was flown to Ahmedabad under guard, signed his papers in a guest house in Gandhinagar, and was elected.",
+     "s": [
+      "r-modi-book-111",
+      "r-modi-book-112"
+     ]
+    },
+    {
+     "t": "In February the government had laid its budget before the house. It was never passed. On 12 March it was beaten on the floor of the assembly. Babubhai Patel resigned, and on the same day Delhi took over the state.",
+     "s": [
+      "p-ls-guj76",
+      "p-ls-guj76mar25",
+      "p-ls-guj76aug",
+      "r-modi-book-113"
      ]
     }
    ]
   },
   {
    "h": "Midnight",
-   "d": "13 March 1976",
+   "d": "11 to 20 March 1976",
    "p": [
     {
-     "t": "On 11 March the leaders of the resistance have said goodbye to one another. From midnight on the 13th the police go from house to house. They open cupboards, they look into a refrigerator, they poke with sticks in the grain. Gandhian helpers of the villages are taken as well. The state stays quiet.",
+     "t": "On 11 March the leaders of the resistance had met once more in a house in Ahmedabad. It was like a farewell. They wished one another that they would meet again in a free India. Then they agreed on secret places. Some prepared for prison, and some went into hiding.",
      "s": [
-      "r-modi-book-114",
-      "r-modi-book-115"
+      "r-modi-book-113",
+      "r-modi-book-114"
+     ]
+    },
+    {
+     "t": "From midnight on the 13th the police went from house to house. They opened cupboards, looked into a refrigerator and poked with sticks in the grain. Gandhian helpers of the villages were taken as well. In one house only the wife was at home, and more than 20 men searched it for an hour. Men who had been out on bail were now locked up without trial. The state stayed quiet.",
+     "s": [
+      "r-modi-book-115",
+      "r-modi-book-116"
+     ]
+    },
+    {
+     "t": "Each met it in his own way. In Deesa a man of the RSS announced his arrest on leaflets and gave himself up before a large crowd. In Rajkot a young woman was locked up who had fasted in the student movement of 1974. Modi calls her the first woman held without trial in Gujarat. And others wrote to their party that they were leaving it, and sent the police a copy.",
+     "s": [
+      "r-modi-book-116",
+      "r-modi-book-117"
      ]
     }
    ]
@@ -87,10 +229,55 @@
    "d": "March 1976",
    "p": [
     {
-     "t": "Chunibhai Vaidya, the editor of a small Gandhian paper, Bhoomi Putra, has gone to court. The paper has printed a speech by M. C. Chagla, and the censor is after it. Two judges in Ahmedabad agree with the editor. Peaceful criticism is something else than a call to violence, even in an Emergency. And a censor stands under the law, not above it.",
+     "t": "In those days a verdict came. Chunibhai Vaidya edited Bhoomi Putra, a small Gandhian paper. It had printed a speech by Chagla on the rights of the citizen, and the censor had ordered that the paper and its press be taken away. Vaidya went to the High Court in Ahmedabad. The judges J. B. Mehta and S. H. Sheth agreed with him. Peaceful criticism is something else than a call to violence, even in an Emergency. And no censor may decide what the papers write about a court.",
      "s": [
       "p-ghc-bhumi76",
-      "l-pnshah00"
+      "l-pnshah00",
+      "k-scroll-judges21"
+     ]
+    },
+    {
+     "t": "Judge Sheth was transferred to Hyderabad that year, far from home. He went, but he sued the government before his own old court, and it found for him. In the same months judges of other courts were being moved who had decided against Delhi.",
+     "s": [
+      "k-scroll-judges21",
+      "k-ipl-sheth",
+      "k-print-judges25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The chief minister in prison",
+   "d": "March to December 1976",
+   "p": [
+    {
+     "t": "Delhi did not dissolve the assembly. It only sent the members home. By the end of August the Congress counted 104 of them as its own, though it had won only 75 seats. P. G. Mavalankar, a member without a party, did the sum in Parliament. “Seventy two cannot topple the government of eighty-six”, he said. The rest had come over from the other side.",
+     "s": [
+      "p-ls-guj76aug",
+      "p-ls-guj76sep",
+      "w-guj75"
+     ]
+    },
+    {
+     "t": "He told the House who was in prison in Gujarat without trial. They were about 700 people: teachers, students, writers, doctors and lawyers. So were 20 to 24 members of the assembly, and Babubhai Patel himself with most of his ministers. The home minister answered that the front had broken by its own quarrels. Traders had been locked up too, and the prices were falling. On 24 December the Congress took office under {madhavsinh-solanki|Madhavsinh Solanki}.",
+     "s": [
+      "p-ls-guj76sep",
+      "p-ls-guj76aug",
+      "w-solanki"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Back again",
+   "d": "1977",
+   "p": [
+    {
+     "t": "Solanki had 107 days. In March 1977 India voted, and in Gujarat the new Janata Party won 16 of 26 seats. On 11 April Babubhai Patel was chief minister again. The parties that had first sat together in Gandhinagar were now governing the whole country, and the Prime Minister was Morarji Desai.",
+     "s": [
+      "w-ge1977",
+      "w-babubhai2",
+      "w-solanki"
      ]
     }
    ]
@@ -448,6 +635,8 @@
   "morarji-desai",
   "l-k-advani",
   "george-fernandes",
-  "indira-gandhi"
+  "indira-gandhi",
+  "karpoori-thakur",
+  "madhavsinh-solanki"
  ]
 }
