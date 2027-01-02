@@ -2,7 +2,7 @@
 
 ## 0.35: The events at the length they deserve (begun on 1 January 2027)
 
-The owner wants about 2,500 words for an event on average. The events of Chapters 2 and 3, told a few hours before with about 1,170 words each, are read anew and made longer first. Then the chapters from the fourth on follow.
+The owner wanted about 2,500 words for an event on average. On 2 January 2027 he settled it: about 1,800 words are enough, and 2,000 or more only where an event has more to tell. The events of Chapters 2 and 3, told a few hours before with about 1,170 words each, are read anew and made longer first. Then the chapters from the fourth on follow.
 
 - The lengths in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md), `tools/next_story.py` and `tools/check_content.py` have changed. A page that still waits for its longer version carries `"again"` and counts as open.
 - **[A cabinet of rivals, a city of refugees](https://shyamun.github.io/Bharatha_Darshana/#2-cabinet-of-rivals)**: 2,586 words in twelve parts, before that 1,307. New are Zakir Husain at Jalandhar station, the night train from Simla, Nehru at Connaught Place, the streets in which neighbours stood by each other, the quarrel over the houses and mosques of those who had fled, the search for the abducted women, and how the refugees built Faridabad. Corrected: the line under the title said that every fourth person in Delhi was a refugee after three weeks. That was so only later (28 per cent in 1951).

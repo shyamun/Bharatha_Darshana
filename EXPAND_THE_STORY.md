@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Winding-up charges* (Chapter 7), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 49 more, on 2 January 2027.
 
 **Next:**
 
-1. The event *Winding-up charges* (Chapter 7).
-2. The event *Peacekeepers at war* (Chapter 7).
-3. The event *Twenty-four days* (Chapter 7).
-4. The event *Power to the village* (Chapter 7).
-5. The event *From 414 to 197* (Chapter 7).
+1. The event *Peacekeepers at war* (Chapter 7).
+2. The event *Twenty-four days* (Chapter 7).
+3. The event *Power to the village* (Chapter 7).
+4. The event *From 414 to 197* (Chapter 7).
+5. The event *A truck by the canal* (Chapter 7, Uttar Pradesh).
 
 **How far:** 162 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 16 of 26.
 
@@ -103,7 +103,7 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 | Piece | Today | Told in full | Parts | File |
 |---|---|---|---|---|
-| Event at the Centre (187) | about 320 words | 2,000 to 3,200 | 8 to 14 | `story` in `content/events/<n>/<id>.json` |
+| Event at the Centre (187) | about 320 words | 1,800 to 3,200 | 8 to 14 | `story` in `content/events/<n>/<id>.json` |
 | Story from a state (168) | about 300 | 1,600 to 2,800 | 7 to 13 | the same |
 | Person on 10 or more event pages (58) | a profile of about 75 words, 105 people also have a life of about 460 | 1,500 to 2,200 | 6 to 10 | `story` in `content/lives/<id>.json` |
 | Person on 4 to 9 (72) | the same | 900 to 1,400 | 5 to 8 | the same |
@@ -113,7 +113,7 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full"` with the day in its file, like `"full": "2026-12-30"`. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
 
-**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. On 1 January 2027 he added that all events on the list are important and that an event should have **about 2,500 words on average**. So the weight of an event decides where it lies in its range: one that turned the way of the whole country, or of a state for good, goes above the average, a smaller one may stay below it. The heaviest may have up to 3,600 words in 16 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. On 1 January 2027 he added that all events on the list are important. On 2 January 2027 he settled the length: **about 1,800 words are enough for an event, and 2,000 or more only where it has more to tell**. Then it may be much longer. So the facts and the weight of an event decide where it lies in its range: one that turned the way of the whole country, or of a state for good, usually has more to tell. The heaviest may have up to 3,600 words in 16 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
 
 **Told already, but too short.** The events of Chapters 2 and 3, and one of Chapter 1, were told in full on 1 January 2027 by the lengths of before, with about 1,170 words each. They carry `"again"` with that day in both languages. Such a piece counts as open: `next_story.py` offers it before the next chapter, `claim` and `done` work as always, and `done` takes the mark away. Making it longer means new reading and a second look at the facts that are there, not more words for the same facts. What stays word for word keeps its Kannada.
 
@@ -271,3 +271,5 @@ What the owner decided:
 - 31 December 2026: “dont stop until you hit a limit and restart again when it get reset”. So the people’s session goes from one piece straight to the next. A question to him, an open pull request or a merge that waits for his word does not stop the writing.
 - 1 January 2027, about the length of the events: “those are very inportant events so based on the relevence and importance(i think all events what we have listed are important) make it longer as per the initial instruction like 2.5k words on avg continue dont stop after each chapter unless you have something to say or need any input”. So Chapters 2 and 3 are made longer first, then Chapters 4 to 13 follow, one piece straight after the other. Section 3 has the new lengths.
 - 2 January 2027: he sets up a second session for the events, which works from the last chapter backwards. Where the two parts meet, between Chapters 10 and 11, was not his choice but a proposal.
+- 2 January 2027, about the length, which replaces the 2,500 words of the day before: “1800 is also fine try to reach 2000 words only if that event has more info (if more info you can go higher numbers also no problem) otherwise 1800 is enough”.
+- 2 January 2027, about the live site: “after 7 go live after merging and after each chapter merge for 8th 9th 10th”. So the branch `claude/events-in-full` goes into `main` after each of these four chapters, without another question. This holds for that branch and these chapters only.
