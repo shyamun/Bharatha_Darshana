@@ -1,5 +1,13 @@
 # Changes
 
+## 0.36: Fifteen more portraits (2 January 2027)
+
+- **15 more people have a picture**, so now 280 of 308. Wikimedia Commons had none of them, so they come from elsewhere. From Parliament’s own old records: Minoo Masani, Seth Govind Das, Hifzur Rahman Seoharwi, Nana Patil, P. K. Deo, Surendra Mohanty and Rungsung Suisa (the book of members of 1957), H. V. Kamath (that of 1962), and N. B. Khare, U. M. Trivedi and Rishang Keishing (the list of members on sansad.in). From other sites: B. S. Moonje, Samaldas Gandhi, K. M. Ashraf and Dhanwantri.
+- All of them are so old that copyright in India is over. The rule for that stands in section 11 of [the editorial policy](docs/EDITORIAL_POLICY.md).
+- Each was looked at, and the book or the page it comes from names the person. Most are scans from print, so they are less sharp than the others.
+- The 28 people who still have none, and where a picture under copyright can be found, are in [PENDING_WORK.md](PENDING_WORK.md).
+- The numbers 0.34 and 0.35 are used on the branch on which the events are being told in full.
+
 ## 0.33: Symbols in colour, and whole (2 January 2027)
 
 - **37 more parties show their symbol in colour**, so now 39: the hand of the Congress in the three colours of the flag, the orange lotus of the BJP, the red hammer, sickle and star of the CPI(M), the white elephant on blue of the BSP, the flowers of the Trinamool Congress, the lantern of the RJD on green and many more. They are real pictures from Wikimedia Commons, mostly cut from the logo or the flag of the party, and none was coloured in for this site. Parties that share a symbol, such as the bicycle of the TDP and of the SP, each have their own picture now. Which ones stay black and white, and why, is in [PENDING_WORK.md](PENDING_WORK.md).

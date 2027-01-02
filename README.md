@@ -146,4 +146,4 @@ The engine follows [Itihāsa](https://github.com/shyamun/Indian_History), the ol
 
 ## Licences
 
-Code: [MIT](LICENSE). Text: [CC BY-SA 4.0](LICENSE-CONTENT.md). Pictures of people, and the symbols and flags of parties, come from Wikimedia Commons, each under its own licence, listed on the About page. Coast and rivers: Natural Earth, public domain. Typefaces: Anek Latin, Anek Kannada, Eczar, Martel and Noto Serif Kannada, SIL Open Font License.
+Code: [MIT](LICENSE). Text: [CC BY-SA 4.0](LICENSE-CONTENT.md). Pictures of people, and the symbols and flags of parties, come from Wikimedia Commons, and a few old portraits from Parliament’s books of its members and from other sites. Each has its own licence, listed on the About page. Coast and rivers: Natural Earth, public domain. Typefaces: Anek Latin, Anek Kannada, Eczar, Martel and Noto Serif Kannada, SIL Open Font License.
