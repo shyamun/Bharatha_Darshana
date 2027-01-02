@@ -1,5 +1,6 @@
 {
  "id": "information-2005",
+ "full": "2027-01-02",
  "chapter": 10,
  "n": 2,
  "when": "11 May to 12 October 2005",
@@ -25,31 +26,83 @@
  "oneLine": "For the first time every Indian may ask the state what it does, and the state must answer within thirty days.",
  "story": [
   {
-   "h": "From a village to Delhi",
-   "d": "1996 to 2004",
+   "h": "The file the minister opened",
+   "d": "1996 to 1999",
    "p": [
     {
-     "t": "{#8-beawar-1996|In Beawar} in Rajasthan villagers, with {aruna-roy|Aruna Roy} among them, once sat in the street because they wanted to see the bills of their council. From this grew the demand for a law for the whole country. Vajpayee’s government had one passed in December 2002, but it never came into force. The new alliance promises a better one.",
+     "t": "It had begun with wages. {#8-beawar-1996|In Beawar} in Rajasthan villagers had sat in the street for forty days in the spring of 1996, because they wanted to see the bills for their own work. {aruna-roy|Aruna Roy}, who had once been a high official herself, was with them. In the same year people who wanted a law for the whole country joined together, and the council that watches over the press wrote a first draft.",
      "s": [
       "k-chri-rajasthan",
-      "p-pib-foi02",
-      "w-rti",
-      "p-cmp04"
+      "k-chri-rti",
+      "k-outl-know04",
+      "k-week-beawar"
+     ]
+    },
+    {
+     "t": "Even in the cabinet there was somebody who did not want to wait. In 1999 the minister Ram Jethmalani let any citizen look at the files of his ministry. But the highest official of the government stopped it.",
+     "s": [
+      "k-chri-rti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A law that slept",
+   "d": "2002 to 2004",
+   "p": [
+    {
+     "t": "In December 2002, under Vajpayee, Parliament passed a law on the freedom of information. In January 2003 the President signed it. Now only one thing was missing, a date on which it was to begin. Nobody ever fixed it. So there was a law, and nobody could use it.",
+     "s": [
+      "k-chri-rti",
+      "p-pib-foi02"
+     ]
+    },
+    {
+     "t": "Nine states had laws of their own by then. In Sundernagri, a poor quarter of Delhi, Triveni read about it on a leaflet. The ration shop had again and again sent her away without grain. She asked to see its books. They said that she had received 25 kilos of wheat and ten kilos of rice every month, and next to it was the print of a thumb. But Triveni could write her name. The owner of the shop offered her 20,000 rupees and free grain for half a year, she said, if she did not complain. She refused.",
+     "s": [
+      "k-outl-know04"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The council and the ministry",
+   "d": "July to December 2004",
+   "p": [
+    {
+     "t": "The government that came in 2004 {#10-programme-2004|had promised} to make the law “more progressive, participatory and meaningful”. In July the council of advisers under {sonia-gandhi|Sonia Gandhi} met for the first time, and Aruna Roy had a seat on it. In the middle of August it sent its wishes to the government: as few secrets as possible, fines for officials who kept silent, and somebody independent to whom one could complain.",
+     "s": [
+      "p-cmp04",
+      "k-chri-rti",
+      "k-itog-nacrti",
+      "k-outl-know04"
+     ]
+    },
+    {
+     "t": "But two days earlier the ministry had published rules of its own, and they were for the old, weak law. It was to be woken after all. In the end the council got its way. On 23 December 2004 a new bill lay before Parliament, and a committee of members went through it for three months.",
+     "s": [
+      "k-chri-rti"
      ]
     }
    ]
   },
   {
    "h": "“This is a historic day!”",
-   "d": "11 May 2005",
+   "d": "11 and 12 May 2005",
    "p": [
     {
-     "t": "The Lok Sabha debates the bill. Prime Minister {manmohan-singh|Manmohan Singh} asks the officials to look at it in a friendly spirit. It is not made to paralyse the government, he says, but to improve the way in which it deals with citizens. An old communist from Kerala, Varkala Radhakrishnan, calls out that this is a historic day. The house says yes, and the upper house soon after.",
+     "t": "When it came back to the Lok Sabha on 11 May 2005, there were about 150 changes. The committee had touched 21 of 28 clauses. K. Yerrannaidu of the Telugu Desam Party complained of “the poor quality of drafting of the Bill”. Prison for officials, which had once stood in it, was gone. What was left was a fine, 250 rupees for every day of delay and 25,000 at most. The official was to pay it himself.",
+     "s": [
+      "p-ls-2005-05-11"
+     ]
+    },
+    {
+     "t": "{manmohan-singh|Manmohan Singh} asked the civil servants to look at it in a friendly spirit. It was not “a draconian law for paralysing Government”, he said, but was to make it better. Varkala Radhakrishnan, an old communist from Kerala, called out that this was a historic day. The house said yes, and the upper house a day later. On 15 June President {a-p-j-abdul-kalam|Abdul Kalam} signed it.",
      "s": [
       "p-ls-2005-05-11",
       "p-ls-2005-05-11pm",
       "n-dawn-2005-05-12",
-      "w-rti"
+      "k-chri-rti"
      ]
     }
    ]
@@ -59,39 +112,182 @@
    "d": "From 12 October 2005",
    "p": [
     {
-     "t": "Since that October anybody may send a question and a small fee to an office. If no answer comes, a commission can fine the official. People ask for their ration cards and for the bill of a road. In ten years more than 17 million questions are asked. Some who ask too much seem to pay for it with their lives. A group that keeps count speaks of more than fifty murders.",
+     "t": "This time there was a date. Since 12 October 2005 a sheet of paper has been enough, and at most offices ten rupees. Whoever lives below the poverty line pays nothing. The office has thirty days for its answer, and only 48 hours if a life or somebody’s freedom is at stake. Whoever gets no answer can complain, and in the last place a commission decides, which can fine the official. The secret services are left out, except when it is about corruption or human rights.",
+     "s": [
+      "w-rti",
+      "k-nyaaya-rti",
+      "p-ls-2005-05-11",
+      "k-chri-rti"
+     ]
+    },
+    {
+     "t": "In the first ten years more than 17 million questions were asked. That is 4,800 a day.",
      "s": [
       "w-rti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A house, a clinic, a pond",
+   "d": "2006 to 2012",
+   "p": [
+    {
+     "t": "Chanchala Devi, a day labourer in the village of Banta in Jharkhand, had three children and a roof that leaked. For four years she had waited for the money that the state gives the poor for a house. Neighbours who were better off got it. In 2010 an activist helped her to ask who had received it and why. Within days she was told that her money was coming. In a village nearby somebody wanted to know when the midwife of the clinic had been at work. Soon she came regularly.",
+     "s": [
+      "k-nyt-rti10"
+     ]
+    },
+    {
+     "t": "In Allahabad nine parents asked in December 2006 where the school uniforms were. In the first week of January the children had them. In Kushmal in Odisha K. S. Sagaria asked in 2010 about seven ponds that the state had paid for. They had never been dug, and some of those who were on the list of diggers were dead. And in Vailpoor in Telangana Manoj, nine years old, the son of a beedi worker, asked for the scholarships of his school. Ten children got theirs.",
+     "s": [
+      "k-huff-rti15",
+      "k-tnm-rti16"
+     ]
+    },
+    {
+     "t": "Mostly it helped the one who asked, and no more than that. Sunil Kumar Mahto from Ranchi had found a road that had been paid for and did not exist. After his question it was built, with new money. Nobody was punished for the old money.",
+     "s": [
+      "k-nyt-rti10"
      ]
     }
    ]
   },
   {
    "h": "Whose notes?",
-   "d": "2006 to 2013",
+   "d": "2006 to 2012",
    "p": [
     {
-     "t": "In July 2006 the cabinet wants to keep back what officials write on the files. The protest is so loud that the plan stays in a drawer and is dropped in 2012. In June 2013 the commission decides that the six largest parties must answer questions as well. None of them does.",
+     "t": "When a file goes from desk to desk, every official writes down a few words: who was for it, who warned, who gave way in the end. In July 2006 the cabinet wanted to keep these notes back. The parties of communists that held the government up said that they would fight it, in Parliament and outside. {arun-jaitley|Arun Jaitley} of the BJP asked for the reasons. The plan went into a drawer. Only on 1 November 2012 did the cabinet withdraw it.",
      "s": [
       "n-oi-2006-07-21",
-      "k-finfo-rti12",
-      "n-bs-2013-06-04",
-      "r-org-cic13",
+      "n-oi-2006-07-21-p2",
+      "n-bs-2006-07-04",
+      "k-finfo-rti12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A tower in Mumbai",
+   "d": "2010 to today",
+   "p": [
+    {
+     "t": "In Colaba in Mumbai stood a tower of 31 floors with the name Adarsh, the ideal. Six floors had been planned, for war widows and the heroes {#9-kargil-1999|of Kargil}. Two citizens, Simpreet Singh and Yogacharya Anandji, used the law to find out how the flats had been given away. Officers, officials and politicians had broken the rules, their papers showed, and had bought below the market price. It came out that relatives of chief minister Ashok Chavan had flats there. In November 2010 Chavan, a man of the Congress, had to go.",
+     "s": [
+      "k-tnm-rti16",
+      "k-gulf-adarsh16",
+      "k-uday-chavan17"
+     ]
+    },
+    {
+     "t": "The CBI said that he had let the house grow and got two flats for his relatives in return. A first Governor did not let it put him on trial, a second one did. In April 2016 the High Court in Mumbai ordered the tower to be pulled down. In December 2017 it struck out the second Governor’s permission, for the CBI had no new evidence to show. Chavan had called it illegal and unjust. The Supreme Court stopped the demolition in 2018 and had the army guard the house. In 2024 there was still no last word.",
+     "s": [
+      "w-adarsh",
+      "k-uday-chavan17",
+      "k-gulf-adarsh16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The price of a question",
+   "d": "2010 to today",
+   "p": [
+    {
+     "t": "Satish Shetty in Talegaon near Pune brought swindles with land to light. In November 2009 he asked the police to protect him, and gave names. They refused. On 13 January 2010 masked men killed him on his morning walk. Twice the CBI closed the case because it had no proof. His brother Sandeep went up to the Supreme Court, and in 2023 it told the High Court to look at his request again. “The killers of my brother may never be convicted”, he said in 2025.",
+     "s": [
+      "k-week-rti25"
+     ]
+    },
+    {
+     "t": "In July of the same year Amit Jethwa was shot in front of the High Court in Ahmedabad. There he had complained about illegal mines around the forest of Gir, where the lions live. The state’s police cleared a former member of Parliament of any part in it, and the CBI accused him. At the trial 105 of 196 witnesses turned. It was held once more, and a court found him and six others guilty. In May 2024 the High Court acquitted all seven. The inquiry seemed to have been an “eyewash” from the start, said the judges.",
+     "s": [
+      "k-ll-jethwa24"
+     ]
+    },
+    {
+     "t": "A group that stands up for human rights has counted at least 107 people who were killed because of their questions. Not every case is proved.",
+     "s": [
+      "k-week-rti25",
       "w-rti"
      ]
     }
    ]
   },
   {
-   "h": "A smaller window",
-   "d": "2019 to 2026",
+   "h": "The parties do not answer",
+   "d": "2013 to today",
    "p": [
     {
-     "t": "In 2019 the government of the day gets the power to set the pay and the term of the commissioners. In 2023 a law on private data cuts out a sentence of the old law: that personal details may be given out if the public has a strong interest in them. In August 2026 the Supreme Court asks the government to explain that.",
+     "t": "On 3 June 2013 the commission in Delhi decided that the six largest parties must answer questions too. For the state gives them cheap land and free time on the air. The Congress called it unacceptable. The CPI(M) spoke of a misunderstanding about what parties are. The BJP wanted to hear first what the Election Commission thought. In August the government brought a bill that was to keep all parties out of the law.",
+     "s": [
+      "n-bs-2013-06-04",
+      "k-finfo-rti12",
+      "r-org-cic13",
+      "w-rti"
+     ]
+    },
+    {
+     "t": "It was never passed. But none of the parties answered either. In 2015 a group that watches over elections went to the Supreme Court. In February 2025 its lawyer said there that the case had been waiting for ten years. We have found no judgment.",
      "s": [
       "w-rti",
+      "k-ll-partyrti25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Even the judges",
+   "d": "2007 to 2019",
+   "p": [
+    {
+     "t": "Subhash Chandra Agarwal wanted to know something from the Supreme Court itself. Had its judges told the Chief Justice what they owned, as they had promised each other in 2007? The court’s office did not want to say. The commission ordered it to in 2009, and the High Court in Delhi did too. So in the end the Supreme Court had to judge about itself. It took until 13 November 2019. Five judges, the Chief Justice among them, decided that the law holds for their house as well. But it must be weighed each time what the public gains and what the judges’ freedom loses.",
+     "s": [
+      "k-sco-cjirti19",
+      "w-rti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who pays the commissioners?",
+   "d": "July 2019",
+   "p": [
+    {
+     "t": "Until then the law itself had given the commissioners five years in office and a rank like that of the Election Commission. In July 2019 the government of {narendra-modi|Narendra Modi} had this changed. From now on it set their time and their pay by rules of its own. The two bodies had quite different tasks, so the old rank was a mistake, said the minister Jitendra Singh. Shashi Tharoor of the Congress called it a bill for the “elimination” of the right to information. Now whoever judges the government’s silence depends on the government, he argued. Parliament passed it, and the five years became three.",
+     "s": [
       "p-ls-rti19",
-      "k-bs-dpdp26"
+      "w-rti",
+      "k-dte-rti20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The name on the list",
+   "d": "2023 to today",
+   "p": [
+    {
+     "t": "In 2023 Parliament passed a law to protect private data. It also changed one sentence of the law of 2005. Until then an office could keep back what was private and had nothing to do with its work. But it had to give it out if the public’s interest weighed more. Now it may keep back whatever is personal. Then nobody can check any longer whose name stands on a ration list, said those who had once fought for the law. They went to the Supreme Court, and reporters went with them.",
+     "s": [
+      "k-bs-dpdp26",
+      "k-ll-rti26"
+     ]
+    },
+    {
+     "t": "In February 2026 the judges passed the question on to a larger bench. They did not stop the new rule, for Parliament had wanted it so. “The balance has to be worked out with the right to privacy”, they said in August. They wanted to go on hearing it on 9 December. We have found no report of that day.",
+     "s": [
+      "k-bs-dpdp26",
+      "k-ll-rti26",
+      "k-egov-dpdp26"
+     ]
+    },
+    {
+     "t": "Each year between four and six million questions are asked. In October 2025, when the law was twenty years old, more than 400,000 complaints were lying at the commissions. Six commissions had had nobody at all for a time. In Chhattisgarh it took more than five years until a complaint was settled. The Supreme Court had warned two years earlier that the right could become “a dead letter”.",
+     "s": [
+      "k-bs-rtivac25",
+      "k-dte-rti20"
      ]
     }
    ]
@@ -99,7 +295,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 4,
    "s": [
     "n-dawn-2005-05-12"
    ],
@@ -115,7 +311,7 @@
    }
   },
   {
-   "at": 2,
+   "at": 4,
    "s": [
     "n-bs-2005-05-13"
    ],
@@ -131,7 +327,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 7,
    "s": [
     "n-oi-2006-07-21"
    ],
@@ -209,6 +405,14 @@
     "note": "By the count of a group for human rights. Not every one is proved",
     "s": [
      "w-rti"
+    ]
+   },
+   {
+    "k": "Complaints waiting at the commissions, 2025",
+    "v": "More than 400,000",
+    "note": "In one state it takes more than five years until one is heard",
+    "s": [
+     "k-dte-rti20"
     ]
    }
   ]
