@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *The man who would not leave prison* (Chapter 10), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 159 more, on 2 January 2027.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 160 more, on 2 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Good days are coming* (Chapter 10).
 5. The event *Shot at dawn* (Chapter 10, Gujarat).
 
-**How far:** 272 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 9: 29 of 29. Chapter 10: 12 of 31. Chapter 13: 32 of 32.
+**How far:** 273 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 9: 29 of 29. Chapter 10: 13 of 31. Chapter 13: 32 of 32.
 
 ### Pages of the chapters
 
@@ -51,7 +51,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 150 more, on 31 December 2026.
+**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 151 more, on 31 December 2026.
 
 **Next:**
 
@@ -61,7 +61,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The part of *The Hindu Mahasabha* for 2024–2026.
 5. The part of *The Naxalites and Maoists* for 1950–1964.
 
-**How far:** 156 of 166. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 12 of 12. The Bharatiya Jana Sangh: 5 of 8. The Muslim League: 10 of 10. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 6. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 10. The Janata Dal and its heirs: 5 of 6. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 5 of 5. The Dravidian movement: 12 of 12. The Akali Dal: 9 of 9. The Shiv Sena: 8 of 9. The National Conference: 7 of 7. The Trinamool Congress: 4 of 4.
+**How far:** 157 of 167. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 12 of 12. The Bharatiya Jana Sangh: 5 of 8. The Muslim League: 10 of 10. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 6. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 10. The Janata Dal and its heirs: 5 of 6. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 5 of 5. The Dravidian movement: 12 of 12. The Akali Dal: 9 of 9. The Shiv Sena: 8 of 9. The National Conference: 7 of 7. The Trinamool Congress: 5 of 5.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
