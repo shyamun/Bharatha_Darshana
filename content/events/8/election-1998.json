@@ -1,5 +1,6 @@
 {
  "id": "election-1998",
+ "full": "2027-01-02",
  "chapter": 8,
  "n": 15,
  "when": "April 1997 to 28 March 1998",
@@ -25,16 +26,58 @@
  "oneLine": "The Congress brings down one Prime Minister and then the next. India votes again after less than two years. This time the BJP finds partners in time, and Atal Bihari Vajpayee returns.",
  "story": [
   {
-   "h": "One falls, another comes",
+   "h": "An old man in a hurry",
+   "d": "30 March to 11 April 1997",
+   "p": [
+    {
+     "t": "On 30 March 1997 a letter brought down the government of India. It came from {sitaram-kesri|Sitaram Kesri}, 77 years old, the head of the Congress. For ten months his party had held up {h-d-deve-gowda|H. D. Deve Gowda} and his thirteen parties from outside. Now it no longer wanted to. Kesri accused the government of lacking the will to govern. To many it was a riddle what had suddenly driven him.",
+     "s": [
+      "n-it-1997-04-12",
+      "k-inkl-uf96",
+      "w-kesri"
+     ]
+    },
+    {
+     "t": "On 11 April Deve Gowda faced the house. He had invited Kesri to lunch and sat with him for two hours, he told the members. He himself had fought ten elections. And Kesri? “He has not fought a single direct election.” The man wanted to sit in his chair, that was all. With relish he read out what a London newspaper had called the head of the Congress: “an old man in a hurry”. Then they voted, 158 for him and 292 against.",
+     "s": [
+      "n-bs-1997-04-12",
+      "n-it-1997-04-12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The quiet one",
    "d": "April 1997",
    "p": [
     {
-     "t": "{sitaram-kesri|Sitaram Kesri}, 77 years old, heads the Congress. In the spring of 1997 he suddenly takes away its support from {h-d-deve-gowda|H. D. Deve Gowda}. On 11 April the Prime Minister asks the house for its confidence and loses. But nobody wants an election. The thirteen parties of the United Front agree on {i-k-gujral|Inder Kumar Gujral}, a quiet man who was born in what is Pakistan today. On 21 April he takes the oath.",
+     "t": "Nobody wanted an election. So the front looked for another head. On 19 April it chose its foreign minister, {i-k-gujral|Inder Kumar Gujral}, a quiet man and just as old as Kesri. He was born in what is Pakistan today, and the British had locked him up in 1942. The Tamil party of G. K. Moopanar was hurt, for he had wanted the office himself. His people stayed away from the government. For more than a week half of the front ran after him with pleas. Then his party came back after all.",
      "s": [
-      "w-devegowda",
       "w-gujral",
-      "p-ls-1997-04-11",
-      "k-bs-kesri17"
+      "k-out-wooing97",
+      "k-bs-pride97"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seven months",
+   "d": "April to November 1997",
+   "p": [
+    {
+     "t": "Gujral had an idea for which he is remembered. To its small neighbours, he said, India should give without asking for something in return. In May he met the Prime Minister of Pakistan, Nawaz Sharif, on an island of the Maldives. It was the first such meeting in four years. Gujral recited verses of a Pakistani poet, they agreed on a telephone line between them, and prisoners were to go home. “I like this man very much,” said Sharif, and the journalists laughed. At home Gujral had less luck. In July {lalu-prasad|Lalu Prasad} split the largest party of the front, when {#8-lalu-1997|a court case over stolen money for fodder} threatened him.",
+     "s": [
+      "k-dna-gujral13",
+      "k-inkl-uf96",
+      "k-out-poetic97",
+      "k-bs-hotline97"
+     ]
+    },
+    {
+     "t": "In October the assembly of Uttar Pradesh ended in a brawl. Kesri pressed for it, and the cabinet decided to dismiss the government of the BJP there. In the middle of the night the paper was brought to President {k-r-narayanan|K. R. Narayanan}. He had studied {#7-bommai-1989|the judgment in the case of Bommai} that evening and asked the attorney general only one thing: what is the law? Half an hour later he sent the paper back. No President had ever done that before. The cabinet gave in.",
+     "s": [
+      "k-outl-raisina",
+      "k-inkl-uf96"
      ]
     }
    ]
@@ -44,9 +87,17 @@
    "d": "November 1997",
    "p": [
     {
-     "t": "In November a report on {#8-rajiv-killed-1991|the murder of Rajiv Gandhi} leaks out. Judge Jain names no party as part of the plot. But he finds that the DMK, which governs Tamil Nadu, had encouraged the Tamil fighters from Sri Lanka. The DMK has ministers in Delhi. The Congress demands: they must go. Gujral refuses. There is “no question of punishing any party or individual”, he writes. On 28 November Kesri withdraws the support, and on 4 December the President dissolves the house.",
+     "t": "On 8 November parts of a report on {#8-rajiv-killed-1991|the murder of Rajiv Gandhi} came out. Judge Jain found that the DMK of {m-karunanidhi|M. Karunanidhi} had encouraged the Tamil fighters from Sri Lanka. The DMK governed Tamil Nadu, and it had ministers in Delhi. They must go, demanded the Congress. Gujral wrote back that 41 people stood before a court for the murder, and not one of them belonged to the DMK. He would punish nobody on suspicion.",
      "s": [
+      "k-inkl-uf96",
       "n-bs-1997-11-25",
+      "k-bs-kesri17"
+     ]
+    },
+    {
+     "t": "On 28 November Kesri withdrew his support once more. This time he claimed the office for the Congress. But his party had only 138 members, and the front did not want to help him. The BJP tried as well and found too few. A group of members who had been elected for the first time begged that the house should live on. On 4 December the President dissolved it. Pranab Mukherjee of the Congress wrote twenty years later that Kesri had wanted to become Prime Minister.",
+     "s": [
+      "n-des-1997-11-29",
       "p-dissolve97",
       "k-bs-kesri17"
      ]
@@ -54,15 +105,79 @@
    ]
   },
   {
-   "h": "Seven months of partners",
-   "d": "Winter 1997 to 1998",
+   "h": "Partners before the vote",
+   "d": "December 1997 to February 1998",
    "p": [
     {
-     "t": "The BJP has learned from {#8-thirteen-days-1996|its thirteen days}. Before the vote it makes agreements in state after state: with J. Jayalalithaa in Tamil Nadu, with {mamata-banerjee|Mamata Banerjee} in West Bengal, with Naveen Patnaik in Odisha. For the Congress {sonia-gandhi|Sonia Gandhi} speaks to crowds for the first time. On 14 February bombs go off in Coimbatore, where {l-k-advani|L. K. Advani} is to speak. Fifty-eight people die. Later a court convicts the founder of a group of Islamists.",
+     "t": "The BJP had learned from {#8-thirteen-days-1996|its thirteen days}. Hardly anybody had come to it after the election of 1996. So it now looked for partners before the vote, state by state. In Odisha {naveen-patnaik|Naveen Patnaik} founded a party on 26 December that bore the name of his dead father, and allied himself with the BJP. In Tamil Nadu {jayalalithaa|J. Jayalalithaa} joined, in Karnataka Ramakrishna Hegde, in Bihar the Samata Party.",
      "s": [
       "w-ge98",
+      "k-week-bjd17",
+      "k-wire-coal98",
+      "k-bs-cmp98"
+     ]
+    },
+    {
+     "t": "In West Bengal {mamata-banerjee|Mamata Banerjee} had quarrelled with her Congress for months, because it was too soft on the communists for her. On 22 December Kesri threw her out. On 1 January 1998 she founded the Trinamool Congress, the Congress of the grass roots. It too made a pact with the BJP.",
+     "s": [
+      "k-gulf-mamata97",
+      "k-itv-dumdum",
+      "w-tmc"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A programme and its small print",
+   "d": "3 February 1998",
+   "p": [
+    {
+     "t": "“Vote for an Able Prime Minister” stood on the manifesto of the BJP. Everybody knew who was meant. The temple in Ayodhya was in it, the end of Kashmir’s special rights and one civil law for all religions. But it all sounded softer than in 1996. {l-k-advani|L. K. Advani} explained it to the press. {atal-bihari-vajpayee|Atal Bihari Vajpayee} had himself photographed and left. Allies said openly that they would not go along with some of the promises. Two weeks later people in the party already spoke of a programme without them.",
+     "s": [
+      "r-bjp-mani98",
+      "k-bs-manif98",
+      "k-bs-cmp98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The widow speaks",
+   "d": "January 1998",
+   "p": [
+    {
+     "t": "Some forecasts gave the Congress fewer than a hundred seats. Then {sonia-gandhi|Sonia Gandhi} decided to speak. On 11 January she stood in Sriperumbudur in Tamil Nadu, where her husband had been murdered. Tens of thousands had come. The time had come, she said, to put aside her own feelings and step forward. She was visibly moved. “Prime Minister Sonia!” shouted the crowd. She did not say that she would stand for election, and she did not.",
+     "s": [
+      "n-sr-1998-01-12",
+      "k-out-selling98",
+      "w-sonia"
+     ]
+    },
+    {
+     "t": "From there she travelled on through the country. Huge painted figures of Nehru, Indira, Rajiv and herself stood by the stages. In Bangalore she spoke of {#7-bofors-1987|the guns of Bofors}: nobody would be happier than she if all the papers were published. In Hyderabad she condemned {#8-ayodhya-1992|the destruction of the mosque}. The newspapers were full of her, and the other parties slid to the inside pages.",
+     "s": [
+      "k-out-selling98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Coimbatore",
+   "d": "14 February 1998",
+   "p": [
+    {
+     "t": "In November 1997 a policeman had been murdered in the textile city of Coimbatore. In the riots that followed 18 Muslims and two Hindus died, some of them from the bullets of the police. On 14 February Advani was to speak there. Ten minutes before, the first bomb exploded, and then one after another in many parts of the city, also in front of the hospital. 58 people died, Hindus and Muslims. After that Muslim shops were set on fire, and the army had to come.",
+     "s": [
       "w-coimb98",
-      "n-csm-1998-03-16"
+      "k-out-echoes98",
+      "l-sabrang-coimb"
+     ]
+    },
+    {
+     "t": "Advani was unhurt. The bombs had been meant for him, he said, and his party accused the government of the DMK of having looked away for too long. A group of Islamists called Al-Umma was banned. Its founder, S. A. Basha, was sentenced to prison for life in 2007, and the High Court confirmed the judgment in 2009.",
+     "s": [
+      "k-out-echoes98",
+      "w-coimb98"
      ]
     }
    ]
@@ -72,27 +187,89 @@
    "d": "March 1998",
    "p": [
     {
-     "t": "The BJP wins 182 seats, the Congress 141. With its partners the BJP comes close to half of the house. The Telugu Desam of Andhra had belonged to the United Front until then. Now it helps from outside, and one of its men becomes speaker. On 14 March the Congress puts Kesri aside and chooses Sonia Gandhi.",
+     "t": "India voted on 16, 22 and 28 February. About 606 million people were on the lists, and 62 per cent of them came. The BJP won 182 seats, as many as never before, the Congress 141, though it had a few more votes. In Amethi, the old seat of the Gandhis, the Congress lost. In Dum Dum near Calcutta the BJP won its first seat in West Bengal, with Mamata Banerjee’s help. In Tamil Nadu the alliance of Jayalalithaa won 27 seats, which hardly anybody had expected. Together with its partners the BJP had about 250. It needed 272.",
      "s": [
       "w-ge98",
-      "n-csm-1998-03-16",
-      "k-bs-kesri17",
-      "k-bs-balayogi98",
-      "w-sonia"
+      "k-wire-coal98",
+      "k-itv-dumdum",
+      "k-out-smiles98",
+      "p-ls-1998-03-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A name plate at noon",
+   "d": "14 March 1998",
+   "p": [
+    {
+     "t": "In the Congress everything now cried for Sonia Gandhi. Kesri had said that he would go, but only when a great assembly of the party allowed it. On the morning of 14 March most of the leaders met in the house of Pranab Mukherjee. A resolution lay ready. Then they drove to the party’s office. Kesri protested that he was still the president. He broke off the meeting and walked out of the room. The others went on without him. When he left the house, his name plate was gone. A printed sheet hung there: “Congress President Sonia Gandhi”.",
+     "s": [
+      "k-tri-coup",
+      "k-kidwai-kesri",
+      "k-gulf-sonia98"
+     ]
+    },
+    {
+     "t": "Was that allowed? The rules of the party knew no such way, leaders admitted later. Sonia Gandhi drove straight to his house and touched his feet. He laid his hand on her head, she wrote many years later, and he had tears in his eyes.",
+     "s": [
+      "k-tri-coup",
+      "k-week-belong26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Waiting for a letter",
+   "d": "March 1998",
+   "p": [
+    {
+     "t": "Vajpayee was waiting too. Jayalalithaa commanded 27 members, her own and those of her allies, and she let him wait for three days for her letter. On 12 March he went to the President with 240 names and said honestly that it was not enough. On 14 March she sent the letter at last. She had been treated like a citizen of the second class, she complained. Then {chandrababu-naidu|N. Chandrababu Naidu} moved. Until then he had led the meetings of the United Front. Now he declared that his twelve members of the Telugu Desam would not help the Congress in any case. On 15 March the President asked Vajpayee to form a government.",
+     "s": [
+      "k-out-smiles98",
+      "k-out-wait98",
+      "p-ls-1998-03-27",
+      "w-uf96",
+      "p-jpi-1998-06"
      ]
     }
    ]
   },
   {
    "h": "19 March",
-   "d": "19 and 28 March 1998",
+   "d": "19 March 1998",
    "p": [
     {
-     "t": "On 19 March 1998 {atal-bihari-vajpayee|Atal Bihari Vajpayee} takes the oath for the second time. On the same day {e-m-s-namboodiripad|E. M. S. Namboodiripad} dies in Kerala, the old man of the Indian communists. A few hours before, he had still dictated two articles. On 28 March the new Prime Minister asks the house for its confidence, and this time he gets it.",
+     "t": "On 19 March 1998 Vajpayee took the oath for the second time. Behind him stood more than two dozen parties, a newspaper counted. Of the temple, of Kashmir and of the one civil law nothing was left in their common programme. On the same afternoon {e-m-s-namboodiripad|E. M. S. Namboodiripad} died in Kerala, 88 years old, who had led {#3-kerala-1959|the first communist government of an Indian state}. A few hours before, he had still dictated two articles for the newspaper of his party.",
      "s": [
       "w-vajp2",
+      "n-csm-1998-03-17",
       "w-ems",
-      "p-ls-1998-03-28"
+      "p-ls-1998-03-28",
+      "p-ls-1998-03-27b",
+      "k-wire-coal98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "By slip of paper",
+   "d": "24 to 28 March 1998",
+   "p": [
+    {
+     "t": "The new house first needed a Speaker. The BJP gave the chair to G. M. C. Balayogi of the Telugu Desam, a Dalit from Andhra. A bargain, cried the others. On 27 March Vajpayee asked for the confidence of the house. {somnath-chatterjee|Somnath Chatterjee} called it his patriotic duty to say no. 41 members spoke, for almost eighteen hours on two days. Parliament had never argued so long over such a question. Then they voted, with slips of paper, because the members had not been given their numbers for the machine yet. 275 were for Vajpayee and 260 against. This time he had enough.",
+     "s": [
+      "k-bs-balayogi98",
+      "p-ls-1998-03-28",
+      "p-ls-1998-03-27b",
+      "p-jpi-1998-06"
+     ]
+    },
+    {
+     "t": "It lasted thirteen months. In May 1998 Vajpayee had {#9-pokhran-1998|atom bombs tested in the desert}. In April 1999 Jayalalithaa took her support away again, and {#9-one-vote-1999|a single vote was missing}.",
+     "s": [
+      "w-vajp2",
+      "w-ge98"
      ]
     }
    ]
@@ -101,6 +278,16 @@
  "news": [
   {
    "at": 4,
+   "s": [
+    "n-des-1997-11-29"
+   ],
+   "h": "India’s government collapses",
+   "t": [
+    "We are sure, given a chance, we would be able to prove our majority on the floor of the house."
+   ]
+  },
+  {
+   "at": 12,
    "s": [
     "n-csm-1998-03-16"
    ],
@@ -160,6 +347,13 @@
     "t": "Atal Bihari Vajpayee is sworn in.",
     "s": [
      "w-vajp2"
+    ]
+   },
+   {
+    "d": "28 March 1998",
+    "t": "Vajpayee wins the vote of confidence, by 275 votes to 260.",
+    "s": [
+     "p-jpi-1998-06"
     ]
    }
   ],
@@ -426,6 +620,11 @@
   "l-k-advani",
   "m-karunanidhi",
   "mamata-banerjee",
-  "e-m-s-namboodiripad"
+  "e-m-s-namboodiripad",
+  "lalu-prasad",
+  "k-r-narayanan",
+  "naveen-patnaik",
+  "jayalalithaa",
+  "chandrababu-naidu"
  ]
 }
