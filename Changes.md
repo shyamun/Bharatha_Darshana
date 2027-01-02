@@ -1,5 +1,11 @@
 # Changes
 
+## 0.50: The events from the end: Chapters 13, 12 and 11 (begun on 2 January 2027)
+
+The events of the last three chapters are told in full, about 2,500 words each, beginning with Chapter 13. Another session tells the chapters before them at the same time. The number of this entry leaves room for its entries.
+
+- **[A government that has to count again](https://shyamun.github.io/Bharatha_Darshana/#13-coalition-2024)**: 2,300 words in twelve parts, before that 262. New are the wishes of the two partners, the meeting of 7 June and the evening of the oaths, the two minutes of silence for the Emergency, what was struck from Rahul Gandhi’s speech, the no to a special status for Bihar, the four steps back of August 2024, and how the partners lost their weight in 2026. Told up to the end of December 2026.
+
 ## 0.35: The events at the length they deserve (begun on 1 January 2027)
 
 The owner wants about 2,500 words for an event on average. The events of Chapters 2 and 3, told a few hours before with about 1,170 words each, are read anew and made longer first. Then the chapters from the fourth on follow.
