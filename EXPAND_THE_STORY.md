@@ -9,9 +9,9 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *Signed on the night of freedom* (Chapter 7, Assam), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
+**Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 42 more, on 2 January 2027.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 43 more, on 2 January 2027.
 
 **Next:**
 
@@ -21,7 +21,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 4. The event *Peacekeepers at war* (Chapter 7).
 5. The event *Twenty-four days* (Chapter 7).
 
-**How far:** 155 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 9 of 26.
+**How far:** 156 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 10 of 26.
 
 ### Pages of the chapters
 
