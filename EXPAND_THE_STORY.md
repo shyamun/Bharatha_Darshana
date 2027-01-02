@@ -9,17 +9,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Full barns, empty pots* (Chapter 9), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 94 more, on 2 January 2027.
 
 **Next:**
 
-1. The event *Full barns, empty pots* (Chapter 9).
-2. The event *What did you learn in school today?* (Chapter 9).
-3. The event *Thirty minutes in December* (Chapter 9).
-4. The event *425 against 296* (Chapter 9).
-5. The event *What have you done before?* (Chapter 9).
+1. The event *What did you learn in school today?* (Chapter 9).
+2. The event *Thirty minutes in December* (Chapter 9).
+3. The event *425 against 296* (Chapter 9).
+4. The event *What have you done before?* (Chapter 9).
+5. The event *The rocket man and the captain* (Chapter 9).
 
 **How far:** 207 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 9: 8 of 29.
 
