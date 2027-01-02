@@ -1,5 +1,6 @@
 {
  "id": "encounters-2005",
+ "full": "2027-01-02",
  "chapter": 10,
  "n": 1,
  "state": "gujarat",
@@ -24,27 +25,80 @@
  "care": "This page speaks of killings. The case is before the Supreme Court. Whoever has been acquitted counts as innocent.",
  "story": [
   {
-   "h": "Out of the bus",
-   "d": "November 2005",
+   "h": "Always the same report",
+   "d": "Gujarat, 2002 to 2004",
    "p": [
     {
-     "t": "At half past one in the night policemen stop a bus from Hyderabad. They take out Sohrabuddin Sheikh, a man wanted for extortion, his wife Kausar Bi and a companion. On 26 November Sheikh is shot at the edge of Ahmedabad. He had been a terrorist, the police announce, and had wanted to kill {narendra-modi|Narendra Modi}. A few days later his wife is killed too, and her body is burned, the inquiry finds.",
+     "t": "In India an “encounter” is what the police call it when they meet an armed man and he does not survive. In Gujarat there were many of them after {#9-gujarat-2002|the killings of 2002}. The reports were much alike. The dead man had been a terrorist, they said, he had come to murder {narendra-modi|Narendra Modi}, the chief minister, and he had fired first. So it was with Samir Khan Pathan in October 2002 and with Sadiq Jamal in January 2003. On 15 June 2004 four people were shot in a car outside Ahmedabad. One of them was Ishrat Jahan, a student of 19 from a suburb of Mumbai. A magazine later counted twenty dead in eleven such cases up to 2006.",
      "s": [
-      "k-hrw-sohrab07",
-      "w-sohrab"
+      "k-open-modikind",
+      "k-boom-ishrat21",
+      "w-ishrat"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Out of the bus",
+   "d": "22 to 29 November 2005",
+   "p": [
+    {
+     "t": "Sohrabuddin Sheikh was no harmless man. In 1995 forty automatic rifles had been found at his house near Ujjain. He was said to have squeezed money out of marble works, and there were some sixty cases against him. In November 2005 he sat in a night bus from Hyderabad with his wife Kausar Bi. Policemen from Gujarat stopped it and took the two with them. Against the wife there was nothing.",
+     "s": [
+      "w-sohrab",
+      "k-hrw-sohrab07"
+     ]
+    },
+    {
+     "t": "On the morning of 26 November Sheikh lay dead on a road at the edge of Ahmedabad. He had fired on the police, they announced, he belonged to a terror group from Pakistan, and he had wanted to kill Modi. Of Kausar Bi they said nothing. Nobody saw her again.",
+     "s": [
+      "w-sohrab",
+      "k-oi-kausar07",
+      "k-hrw-sohrab07"
      ]
     }
    ]
   },
   {
    "h": "A brother writes",
-   "d": "2005 to 2007",
+   "d": "December 2005 to December 2006",
    "p": [
     {
-     "t": "Sheikh’s brother writes to the highest judge of India. A year later the companion is shot by the police as well. In 2007 the government of Gujarat admits before the Supreme Court that the gunfight was staged. An officer of the state’s own police, Rajnish Rai, arrests three of his fellow officers, among them D. G. Vanzara.",
+     "t": "Sheikh’s brother Rubabuddin wrote to the Chief Justice of India. It had been murder, he wrote, and where was his sister-in-law? The Supreme Court passed the letter on to the police of Gujarat, of all people, and for months little came back. In November 2006 a reporter of the newspaper Divya Bhaskar brought the story out. Policemen had boasted of the deed in front of him.",
      "s": [
       "w-sohrab",
-      "k-hrw-sohrab07"
+      "k-out-fakeenc",
+      "p-sc-sohrab07"
+     ]
+    },
+    {
+     "t": "There was a witness, Tulsiram Prajapati, a companion of Sheikh’s. He sat in a prison in Rajasthan. On 28 December 2006 he too was dead. He had escaped from his guards, said the police, and had then fired at them.",
+     "s": [
+      "w-sohrab",
+      "k-out-fakeenc",
+      "k-quint-sohrabtl"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The state admits it",
+   "d": "April to July 2007",
+   "p": [
+    {
+     "t": "Then the police investigated against the police. On 24 April 2007 Rajnish Rai, an officer of the state, arrested three high officers, among them D. G. Vanzara, who had led the unit against terrorism. He had not asked the minister. Soon afterwards he was taken off the case. Geeta Johri, who led the inquiry, wrote down that the minister had pressed her. The state took her off it as well, and the Supreme Court put her back.",
+     "s": [
+      "w-sohrab",
+      "w-rajnishrai"
+     ]
+    },
+    {
+     "t": "On 30 April the state’s lawyer stood before the Supreme Court. Kausar Bi was dead, he said, and her body had been burned in a village. So it stands in a report of the state’s own police. Sheikh had been no terrorist, and the gunfight had been staged. In July thirteen policemen were charged. Years later Vanzara counted 32 policemen who sat in prison for this case and others like it.",
+     "s": [
+      "p-sc-sohrab07",
+      "k-oi-kausar07",
+      "k-hrw-sohrab07",
+      "p-vanzara13"
      ]
     }
    ]
@@ -54,7 +108,7 @@
    "d": "December 2007",
    "p": [
     {
-     "t": "At a meeting before the state election Modi says, as reporters write it down, that the dead man got what he deserved. The crowd shouts: kill him. {sonia-gandhi|Sonia Gandhi} has called those who govern Gujarat merchants of death. The election commission asks Modi to explain himself. Modi wins the election.",
+     "t": "In December Gujarat voted. {sonia-gandhi|Sonia Gandhi} spoke of merchants of death who governed the state. On 5 December Modi spoke at a meeting about Sheikh. He had got what he deserved, reporters took down, and the crowd shouted: kill him. The election commission wanted an explanation. The state’s own lawyer said that he would not stand before the Supreme Court again until Modi had explained himself. That gives every policeman a green light, wrote Human Rights Watch in New York. He had been provoked, answered Modi. He had only reacted to Sonia Gandhi, and it should be about a terrorist’s deeds and not about his religion. He won the election.",
      "s": [
       "k-hrw-sohrab07",
       "n-oi-2007-12-07",
@@ -65,29 +119,163 @@
   },
   {
    "h": "The minister",
-   "d": "July 2010 to December 2014",
+   "d": "January 2010 to September 2012",
    "p": [
     {
-     "t": "The Supreme Court gives the case to the CBI, the police of the Centre. In July 2010 it arrests {amit-shah|Amit Shah}, who runs the ministry of the interior in Gujarat. He calls everything invented. After three months he gets bail. The trial is moved to Mumbai. In December 2014 a judge finds no evidence against him and lets him out of the case.",
+     "t": "In January 2010 the Supreme Court took the case away from Gujarat. There was a strong suspicion, it wrote, that a witness had been got rid of on purpose. Now the CBI investigated, which answers to the government in Delhi, and there the Congress ruled. On 25 July it arrested {amit-shah|Amit Shah}, Gujarat’s minister for the police. The charge was murder, conspiracy, kidnapping and extortion. A former police chief, it said later, had had 331 of the minister’s telephone calls taken out of the files.",
      "s": [
       "w-sohrab",
       "n-oi-2010-07-25",
+      "k-out-fakeenc"
+     ]
+    },
+    {
+     "t": "Everything was invented on orders from the Congress, he said. The BJP called the CBI a weapon. The CBI would hardly dare to lie under the eyes of the Supreme Court, answered the Congress.",
+     "s": [
       "n-tri-2010-07-26",
-      "w-shah"
+      "n-oi-2010-07-25"
+     ]
+    },
+    {
+     "t": "After three months he was released on bail, but he had to stay outside Gujarat. In September 2012 the Supreme Court let him go home. At the same time it moved the trial to Mumbai, as the CBI had asked, so that nobody could put pressure on the witnesses.",
+     "s": [
+      "k-bs-shahsc12",
+      "k-quint-sohrabtl",
+      "k-ll-hc26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A letter from the cell",
+   "d": "1 September 2013",
+   "p": [
+    {
+     "t": "After six years in prison Vanzara wrote ten pages. He and his men had only carried out the conscious policy of the government, he wrote. If the gunfights had been false, then those who made the policy belonged in prison too. He had looked up to Modi as to a god. But Shah had let the officers down and thought only of his own election. That was an accusation and not a proof. The state did not accept his resignation.",
+     "s": [
+      "p-vanzara13",
+      "k-quint-sohrabtl",
+      "w-sohrab"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three judges",
+   "d": "June to December 2014",
+   "p": [
+    {
+     "t": "In May 2014 {#10-election-2014|Modi became Prime Minister}, and Shah soon led the party. In Mumbai the first judge, who had insisted that Shah should appear, was transferred in June. The second, B. H. Loya, wanted to see him too. He died on 1 December, at the age of 47. He had gone to Nagpur for a wedding, and his heart had stopped.",
+     "s": [
+      "w-sohrab",
+      "w-loya"
+     ]
+    },
+    {
+     "t": "The third judge ruled on 30 December. There was no evidence against Shah, he found, and the CBI had drawn him in for political reasons. He let him out of the case. Sheikh’s brother went to the High Court against it and then withdrew. An activist tried it too. The High Court turned him away in March 2016 and the Supreme Court in August, since he had no part in the case himself.",
+     "s": [
+      "w-sohrab",
+      "w-loya",
+      "k-quint-sohrabtl",
+      "k-out-fakeenc",
+      "k-ll-shah26"
+     ]
+    },
+    {
+     "t": "Three years later a magazine printed what Loya’s sister said. He had been offered a great deal of money for a favourable judgment, and his death seemed strange to the family. His son declared that he had no suspicion. In April 2018 the Supreme Court decided: the judge had died a natural death. Four of his colleagues had been with him. Whoever claimed otherwise was attacking the courts for political ends.",
+     "s": [
+      "w-loya",
+      "k-bs-loya18"
      ]
     }
    ]
   },
   {
    "h": "Ninety-two witnesses",
-   "d": "2017 to 2026",
+   "d": "November 2017 to December 2018",
    "p": [
     {
-     "t": "In the trial 92 of 210 witnesses take back what they had said. In December 2018 all 22 accused are acquitted, nearly all of them policemen. In May 2026 the High Court confirms that. In September the Supreme Court calls the many lost witnesses “a serious concern” and wants to look at the acquittals. The decision about Shah it will not open again.",
+     "t": "When the trial at last began, 22 men were left, nearly all of them policemen of low rank. Of 210 witnesses 92 did not want to have said what stood in the files. On 21 December 2018 Judge S. J. Sharma acquitted all of them. Prajapati had died in a real gunfight, he found. How Sheikh and his wife had died had not been proved. The CBI had had a finished script, meant to get at politicians. It had written down statements that had never been made like that, and had put some witnesses under pressure. So he wrote.",
      "s": [
-      "w-sohrab",
-      "k-wire-sohrab26",
-      "k-ll-sohrab26"
+      "k-wire-sharma18",
+      "k-quint-sohrabtl",
+      "w-sohrab"
+     ]
+    },
+    {
+     "t": "He spoke of the pain that remained when a crime goes unpunished. But suspicion cannot take the place of proof. Several high officers, Vanzara among them, had been let out of the case before the trial, and the High Court had confirmed that in September 2018. So nobody killed them, wrote {rahul-gandhi|Rahul Gandhi} bitterly, they simply died.",
+     "s": [
+      "k-wire-sharma18",
+      "k-quint-sohrabtl",
+      "w-sohrab"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The student from Mumbra",
+   "d": "2009 to 2021",
+   "p": [
+    {
+     "t": "The other great case went a similar way. In 2009 a magistrate found that Ishrat Jahan and the three men had been shot in the hands of the police. The High Court stopped his report and had a team of its own look into the case. In 2011 the team came to the same result: no real gunfight. In 2013 the CBI accused policemen of cold-blooded murder. Whether the student had belonged to a terror group it left open. Yes, said the secret service, and in 2016 David Headley, a terrorist in prison in America, said so too. Her daughter had studied and worked to keep her brothers and sisters since the father’s death, said her mother. She wanted to know the whole truth, and who had profited from it.",
+     "s": [
+      "w-ishrat",
+      "k-cc-shamima13"
+     ]
+    },
+    {
+     "t": "There was no trial. The state of Gujarat did not give the permission that the law requires for officials. One after the other the officers were let out of the case, the last on 31 March 2021. They had done their duty on information that was good, wrote the judge, and nothing showed that the four had not been terrorists. Two of them had been Pakistanis.",
+     "s": [
+      "k-boom-ishrat21",
+      "k-ll-ishrat21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three of seventeen",
+   "d": "2012 to 2024",
+   "p": [
+    {
+     "t": "In 2007 a journalist and a poet, B. G. Verghese and Javed Akhtar, had asked the Supreme Court to have all such deaths looked into. A former judge, H. S. Bedi, went through seventeen of them. In fourteen he found no foul play. But Samir Khan and two other men had in all likelihood been murdered, he wrote, and nine policemen belonged before a court. Gujarat wanted to keep the report secret. Why always only Gujarat, its lawyer asked in January 2024. The case was put off once more.",
+     "s": [
+      "k-scroll-bedi19",
+      "k-ll-bedi24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rules for the gun",
+   "d": "2014 to 2022",
+   "p": [
+    {
+     "t": "It was not only Gujarat. In September 2014 the Supreme Court had to judge more than ninety such deaths in Mumbai in the 1990s. It laid down sixteen rules. Each time there must be a case, and others must investigate than those who fired. Nobody may be given a medal straight after. The family must be told at once. Still 655 people were shot dead by the police between 2017 and the beginning of 2022, most of them in Chhattisgarh and Uttar Pradesh.",
+     "s": [
+      "k-bb-pucl14",
+      "k-zee-655"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The last court",
+   "d": "May to September 2026",
+   "p": [
+    {
+     "t": "On 7 May 2026 the High Court in Mumbai confirmed the acquittals. The chain of proof was broken in several places, it found. Nobody had seen how the wife’s body was burned. There was nothing to show that politicians and police had worked together. The CBI had accepted the judgment of 2018, and only Sheikh’s family had appealed. An acquittal may not be overturned just because one could also see things differently.",
+     "s": [
+      "k-ll-hc26",
+      "k-bb-sc26",
+      "k-wire-sohrab26"
+     ]
+    },
+    {
+     "t": "They went on to the Supreme Court. On 28 September it asked the CBI and the 22 men for an answer. That so many witnesses had changed their minds troubled the judges, and they want to see whether the trial was fair. Shah’s case they will not open again. In Mumbai too a businessman had asked for that, and had been sent away. He had hidden that others had failed with it before him, and behind him probably stood political opponents, the judges wrote. Since 2019 he has been India’s minister for the police. Three people are dead. Who killed them no court has said in more than twenty years.",
+     "s": [
+      "k-ll-sohrab26",
+      "k-bb-sc26",
+      "w-shah"
      ]
     }
    ]
@@ -95,7 +283,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-oi-2007-12-07"
    ],
@@ -112,7 +300,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 6,
    "s": [
     "n-tri-2010-07-26"
    ],
@@ -408,6 +596,7 @@
  "people": [
   "amit-shah",
   "narendra-modi",
-  "sonia-gandhi"
+  "sonia-gandhi",
+  "rahul-gandhi"
  ]
 }
