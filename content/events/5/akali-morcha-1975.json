@@ -1,5 +1,6 @@
 {
  "id": "akali-morcha-1975",
+ "full": "2027-01-02",
  "chapter": 5,
  "n": 1,
  "state": "punjab",
@@ -32,28 +33,88 @@
  "oneLine": "Elsewhere in India the Emergency is quiet after a week. From the Golden Temple in Amritsar men walk into jail for nineteen months, day after day.",
  "story": [
   {
-   "h": "An offer",
-   "d": "26 to 30 June 1975",
+   "h": "People who know the way",
+   "d": "1920 to 1975",
    "p": [
     {
-     "t": "On the first day, {parkash-singh-badal|Parkash Singh Badal} will tell later, a messenger comes from {indira-gandhi|Indira Gandhi}. The party of the Sikhs, the Akali Dal, can rule in Punjab if it does not oppose her. On 30 June its leaders meet in the Golden Temple. They decide to fight “the fascist tendency of the Congress”.",
+     "t": "The Akali Dal, the party of the Sikhs, was older than free India. It had been founded in 1920 to win back the temples from corrupt guardians. Since then it had one weapon that it knew better than any other party. Its people walked out of the temple in small groups, day after day, and let themselves be arrested. In Punjabi such a campaign is called a morcha. In {#3-punjab-1961|one of them} tens of thousands had gone to jail for a state of their language.",
      "s": [
-      "k-tri-badal15",
+      "k-sikhri17",
+      "w-dharamyudh"
+     ]
+    },
+    {
+     "t": "In 1975 the Congress ruled Punjab. Its chief minister {zail-singh|Zail Singh} was a pious man himself. He had built a road from temple to temple and named a university and hospitals after the gurus. That left the Akalis little to ask for. So they spoke of other things, of more rights for the state, of better prices for the farmers and of a dam that was not being built.",
+     "s": [
+      "w-zail",
       "k-sikhri17"
      ]
     }
    ]
   },
   {
-   "h": "Save democracy",
-   "d": "From July 1975",
+   "h": "An offer",
+   "d": "26 to 30 June 1975",
    "p": [
     {
-     "t": "On 7 July the first leaders let themselves be arrested. From then on a group gathers at the temple every day and walks to the police station. When the big names are in jail, {harchand-singh-longowal|Harchand Singh Longowal} leads the campaign. At the end of the year 100 to 150 people go every day. They call it the “Save Democracy” campaign.",
+     "t": "In the first night of the {#5-emergency-1975|Emergency} Zail Singh called the head of the administration of Chandigarh. The Tribune, the great newspaper of the north, should be closed and its editor arrested. The chief of the police wanted to see that in writing first. He sent a few men to watch the building, and the next morning the paper came out with the news in large letters.",
+     "s": [
+      "k-tri-zail25"
+     ]
+    },
+    {
+     "t": "In those days no leader of the Akalis was arrested. {parkash-singh-badal|Parkash Singh Badal} told later what came instead. A messenger of {indira-gandhi|Indira Gandhi} promised them the government of Punjab for good, if only they kept quiet. Others speak of talks about religious wishes of the Sikhs. On 30 June the leaders met in the Golden Temple at Amritsar. They decided to fight “the fascist tendency of the Congress”.",
+     "s": [
+      "w-longowal",
+      "k-tri-badal15",
+      "k-khalsa23",
+      "k-sikhri17",
+      "k-nl-akali24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The crocodile",
+   "d": "July 1975",
+   "p": [
+    {
+     "t": "The campaign began on 7 July at the Akal Takht, the highest seat of the Sikhs. Its name was “Save Democracy”. Two days later the leaders stood there in prayer: Badal, Gurcharan Singh Tohra, Jagdev Singh Talwandi and the old president of the party, Mohan Singh Tur. Some of their people still wanted to negotiate. “The crocodile is set upon devouring you all”, said Tur, “and you wish to negotiate with it?” Then they went to jail.",
      "s": [
       "k-sikhri17",
       "k-khalsa23",
-      "w-longowal"
+      "w-dharamyudh"
+     ]
+    },
+    {
+     "t": "One had to stay free, so that it could go on. That was {harchand-singh-longowal|Harchand Singh Longowal}, 43 years old, a reader of the holy book from a small town. People called him the saint. Democracy needs a strong opposition, free judges and a free press, he said, and the Emergency had destroyed all three.",
+     "s": [
+      "w-longowal",
+      "k-tri-badal15",
+      "w-dharamyudh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A robe and a prayer",
+   "d": "July 1975 to January 1977",
+   "p": [
+    {
+     "t": "From then on it was the same every day. A group of volunteers came to the temple. They were given a robe of honour and said a prayer. Then they marched to the police station and shouted against the Emergency on the way. At the end of 1975 there were 100 to 150 a day. In Ludhiana five men had themselves arrested daily at the clock tower, until everything was moved to Amritsar. People from other states who were being hunted found shelter in the temple.",
+     "s": [
+      "k-khalsa23",
+      "k-tri-vats25",
+      "w-dharamyudh"
+     ]
+    },
+    {
+     "t": "The Akalis counted 40,000 by the end, and a newspaper 43,000. If that is true, more than a quarter of all prisoners of the Emergency came from this small people. The commission of Judge Shah found 440 who were held without trial, and 2,423 arrests under the special rules. Others were held for disturbing the peace, and some only for a short time.",
+     "s": [
+      "k-sikhri17",
+      "k-tri-pb77",
+      "w-dharamyudh",
+      "p-shah3"
      ]
     }
    ]
@@ -63,7 +124,13 @@
    "d": "Summer 1975",
    "p": [
     {
-     "t": "The communists of the CPI(M) do it another way: they hide. {harkishan-singh-surjeet|Harkishan Singh Surjeet} jumps from the roof of his house when the police come, and hurts his ankle. {jyoti-basu|Jyoti Basu} travels from Calcutta under a false name. An Akali, Kuldip Singh Wadala, puts the leaders of the party up on his farm for three days. At night he takes them to stay with relatives, so that one raid cannot catch them all. Basu wants a photograph with the family, beside the well.",
+     "t": "The communists of the CPI(M) did it another way: they hid. On the night of 26 June the police came to the village of {harkishan-singh-surjeet|Harkishan Singh Surjeet}. He jumped from the roof, sprained his ankle and got away. An Akali friend, the farmer Kuldip Singh Wadala, had the foot bandaged at his house. Later he drove him out of Punjab, dressed as a farmer.",
+     "s": [
+      "k-tri-basu10"
+     ]
+    },
+    {
+     "t": "Then Surjeet asked him for a safe place for the leaders of his party. {jyoti-basu|Jyoti Basu} travelled from Calcutta by train, under a false name. For three days they sat together on Wadala’s farm near Jalandhar. At night he took each of them to other relatives, so that one raid could not catch them all. Basu asked what so many guests cost him. Before he left he wanted a photograph with the family, beside the well.",
      "s": [
       "k-tri-basu10"
      ]
@@ -71,14 +138,93 @@
    ]
   },
   {
-   "h": "One barrack",
+   "h": "Sixty-four men in one barrack",
    "d": "1975 and 1976",
    "p": [
     {
-     "t": "In the jail of Bathinda 64 men live in one barrack. In July come Akalis, people of the Jana Sangh, communists of the CPI(M) and trade unionists. Outside they have often been opponents. In jail, a chronicle says, Badal begins to talk with the others about one common party against the Congress.",
+     "t": "Chaman Lal taught Hindi at a village school. On the morning of 26 June the police came for somebody else, and took him as well. In the jail of Bathinda 64 men lay in one barrack, half of them on the floor. In July came Akalis, people of the Jana Sangh, communists and trade unionists. Later he met {chandra-shekhar|Chandra Shekhar} in the jail of Patiala, a man of the Congress who would one day be Prime Minister. Chaman Lal came out on bail in January 1976. His school had sent him away, and a university in Delhi refused him because of a police report. He became a professor all the same, later.",
      "s": [
-      "l-chaman25",
+      "l-chaman25"
+     ]
+    },
+    {
+     "t": "Badal spent most of the time in Tihar at Delhi. At first the political prisoners were not allowed to meet. Then it became easier. On 6 February 1976 he gave a lunch for 409 of them. Such men had fought each other for years. Now they spoke of one common party against the Congress. His son Sukhbir was 14 and could visit him only now and then, with an officer of the secret service beside them.",
+     "s": [
+      "k-tri-badal15",
       "k-khalsa23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The far corner of the stadium",
+   "d": "July 1975 to 1976",
+   "p": [
+    {
+     "t": "The Akalis were not the only people in Punjab who did not keep quiet. In Jalandhar some newspapers left their columns white rather than let the censor fill them. In Chandigarh the Jana Sangh began its own protest on 15 July 1975. When the Congress held its great meeting near the city, a lawyer threw posters at its president. They were taken for a bomb. The Nihangs, Sikhs who ride with spears and rifles, marched through Delhi. They were warned that the army would come. “We are an army ourselves”, their leader answered.",
+     "s": [
+      "k-tri-vats25",
+      "k-tri-cgh25",
+      "k-khalsa23"
+     ]
+    },
+    {
+     "t": "Early in 1976 two wrestlers fought in Delhi for the title of the best in India, and one came from Amritsar. His people were put into the farthest corner of the stadium. Then the loudspeaker announced Sanjay Gandhi. The whole corner rose and shouted against him and against the Emergency, until the police came with sticks.",
+     "s": [
+      "k-tri-diaries25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Exams in handcuffs",
+   "d": "November 1975 to 1976",
+   "p": [
+    {
+     "t": "Others stood alone. In Fazilka, on the border with Pakistan, five friends between 18 and 21 handed out leaflets in secret. On 14 November 1975 they shouted their slogans in the open and were arrested. They were beaten and tortured, two of them say to this day. For six months they were held as makers of bombs. They were taken to their college for the exams in handcuffs. One of them became a father in that time. He called the boy Kranti, revolution.",
+     "s": [
+      "k-tri-fazilka25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The water",
+   "d": "1976",
+   "p": [
+    {
+     "t": "In the middle of the campaign Delhi decided an old quarrel. On 24 March 1976 Indira Gandhi divided the water of the rivers that Punjab had claimed for itself. Of every 72 litres Delhi got two, and Punjab and Haryana 35 each. Zail Singh objected, but he stayed in office. The fields of Punjab live on that water, and the anger about it never went away.",
+     "s": [
+      "w-dharamyudh",
+      "k-sikhri17"
+     ]
+    },
+    {
+     "t": "He also drove a programme of Sanjay Gandhi with great zeal. In one year 139,905 people were {#5-sterilisation-1976|sterilised} in Punjab, three times as many as Delhi had asked for. At a great feast in Anandpur Sahib up to 2.2 million people came together for the 300th year after the death of Guru Tegh Bahadur. Indira Gandhi spoke there. A preacher, Kartar Singh Bhindranwale, criticised her from the same stage.",
+     "s": [
+      "w-zail",
+      "p-ls-steril25",
+      "k-khalsa23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The gates open",
+   "d": "January 1977",
+   "p": [
+    {
+     "t": "In January 1977 elections were called, and the campaign ended after nineteen months. “When the jail gates opened, we were amazed”, said the Akali leader Surjit Singh Barnala. In every village people stood with garlands and food. A cobbler at the roadside gave him a one-rupee note, and he kept it all his life. Another man held out his wallet with 80 rupees to Badal, who did not take it.",
+     "s": [
+      "w-longowal",
+      "k-khalsa23",
+      "k-tri-badal15"
+     ]
+    },
+    {
+     "t": "Vijaya Lakshmi Pandit, the aunt of Indira Gandhi, came to Chandigarh. Only in Punjab, she said, had there been a great resistance.",
+     "s": [
+      "k-sikhri17"
      ]
     }
    ]
@@ -88,11 +234,18 @@
    "d": "March to June 1977",
    "p": [
     {
-     "t": "In January 1977 the jails open. In March the Congress loses every one of the 13 seats in Punjab. In June the Akalis win the state together with the Janata Party and the CPI(M), and Badal becomes chief minister. The Congress keeps 17 seats of 66.",
+     "t": "In March the Congress lost every one of the 13 seats in Punjab. The Akalis won nine, the Janata Party three and the CPI(M) one. In June these three won the state as well. The Congress kept 17 seats and had had 66. On 20 June Badal became chief minister.",
+     "s": [
+      "w-ge1977",
+      "w-pb77",
+      "k-tri-pb77"
+     ]
+    },
+    {
+     "t": "Now they had to govern what they had defended. The wish for more rights of the state soon divided the partners, and {#6-punjab-1978|the next year} brought blood in Amritsar. Many Sikhs believe to this day that Indira Gandhi never forgave them those nineteen months.",
      "s": [
       "k-tri-pb77",
-      "w-longowal",
-      "w-ge1977"
+      "w-dharamyudh"
      ]
     }
    ]
@@ -455,6 +608,8 @@
   "harkishan-singh-surjeet",
   "jyoti-basu",
   "amit-shah",
-  "narendra-modi"
+  "narendra-modi",
+  "zail-singh",
+  "chandra-shekhar"
  ]
 }
