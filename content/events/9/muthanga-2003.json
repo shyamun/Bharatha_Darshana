@@ -1,5 +1,6 @@
 {
  "id": "muthanga-2003",
+ "full": "2027-01-02",
  "chapter": 9,
  "n": 12,
  "state": "kerala",
@@ -22,28 +23,123 @@
  "story": [
   {
    "h": "Land that was stolen",
-   "d": "1975 to 2001",
+   "d": "1960 to 1996",
    "p": [
     {
-     "t": "In 1975 all parties in Kerala vote for a law: whoever has taken land from Adivasis must give it back. Nobody carries it out. In 1996 the government of the communists and their friends changes the law so that the new owners may keep most of it. Nearly all of the opposition votes with it. In 2001 Adivasis camp for 48 days in front of the seat of the government.",
+     "t": "In Kerala only about one person in a hundred belongs to the Adivasis, the first people of the forests and hills. Settlers had come up into their hills, and a World Bank report later reckoned that they had lost some 80,000 hectares of their land. In April 1975 every party in the assembly voted for a law: whoever had bought or taken land from Adivasis since 1960 had to give it back. Then nothing happened for eleven years. No government wrote the rules, and no government touched the new owners. A second law, of 1971, was to give them a part of the forests. It was not carried out either.",
      "s": [
       "k-cc-muthanga03",
-      "w-muthanga",
-      "w-ckjanu"
+      "k-himal-muthanga03",
+      "k-dte-rawdeal02"
+     ]
+    },
+    {
+     "t": "A man named Nalla Thampi Thera went to the High Court in 1988. In 1993 the judges ordered the state to carry out its own law. The government answered that the settlers would resist. In 1996 the judges did not accept that any longer and gave it six weeks.",
+     "s": [
+      "k-cc-muthanga03",
+      "k-dte-rawdeal02"
      ]
     }
    ]
   },
   {
-   "h": "A promise",
-   "d": "October 2001 to January 2003",
+   "h": "The law is changed",
+   "d": "1996 to 2009",
    "p": [
     {
-     "t": "Their leader is {c-k-janu|C. K. Janu}, who learnt to read in a literacy course and once worked for the farm workers’ union of the CPI(M). Chief Minister A. K. Antony of the Congress promises her people land. A year passes, and hardly anybody gets any. In January 2003 hundreds of families go into the forest of Muthanga and put up huts.",
+     "t": "The state changed the law instead. In September 1996 the government of the communists and their friends made nearly all sales up to 1986 lawful. Nearly all of the opposition voted with it. President {k-r-narayanan|K. R. Narayanan} did not sign, though politicians of both great alliances had come to Delhi together to ask him for it. So in 1999 the assembly passed another law that needed no signature of his. Whoever had bought might keep up to two hectares, and whoever had lost the field was to get as much somewhere else from the state.",
+     "s": [
+      "k-cc-muthanga03",
+      "k-dte-rawdeal02",
+      "p-sc-kerala09"
+     ]
+    },
+    {
+     "t": "In August 2000 the High Court threw out the heart of this law too. The state went to the Supreme Court, and there the matter lay for nine years. In 2009 those judges found that Kerala had been free to make such a law. So for the fields the old promise of 1975 was gone. But the state must now really give other land, good enough to farm, they wrote, and if possible within six months.",
+     "s": [
+      "p-sc-kerala09b",
+      "p-sc-kerala09",
+      "k-cc-muthanga03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Huts in the capital",
+   "d": "August to October 2001",
+   "p": [
+    {
+     "t": "In the rains of 2001 Adivasis starved. Activists counted more than thirty dead. The government spoke of dirty water, liquor and bad health. In August Adivasis from Wayanad and other hills came to the capital, Thiruvananthapuram, and put up huts in front of the seat of the government. They called them refugee camps, for they saw themselves as refugees in their own land.",
+     "s": [
+      "k-dte-rawdeal02",
+      "k-cc-betrayed03",
+      "l-rti-janu03",
+      "k-caravan-janu19"
+     ]
+    },
+    {
+     "t": "Their leader was {c-k-janu|C. K. Janu}. At seven she had been a servant in the house of a teacher, at thirteen she earned two rupees a day in the fields. For years she had worked for the farm workers’ union of the CPI(M), until 1987, when she went her own way. The huts stood for 48 days.",
      "s": [
       "w-ckjanu",
+      "w-muthanga"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A promise on paper",
+   "d": "October 2001 to December 2002",
+   "p": [
+    {
+     "t": "On 16 October 2001 Chief Minister A. K. Antony of the Congress signed. Every family without land was to get between one and five acres, and help for five years. The huts came down. On New Year’s Day 2002 the handing out began in the hills of Idukki.",
+     "s": [
+      "k-dte-rawdeal02",
+      "k-cc-betrayed03"
+     ]
+    },
+    {
+     "t": "The state’s own office counted more than 53,000 families who had a claim, and over 22,000 of them had no land whatever. By the end of 2002 just 843 families had received any. At this speed, their leaders reckoned, it would take more than fifty years. Much of the land that the state had listed was forest, and without leave from Delhi no state may give forest away. In August 2002 thousands of Adivasis met in Wayanad and decided that they would not wait.",
+     "s": [
+      "k-cc-betrayed03",
+      "k-dte-rawdeal02",
+      "k-front-muthanga03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Among elephants and eucalyptus",
+   "d": "January 2003",
+   "p": [
+    {
+     "t": "On 4 January 2003 hundreds of families moved into the forest of Muthanga, near the border with Karnataka. Adivasi families had lived there until they were sent away, first for a sanctuary for wild animals, later for plantations of eucalyptus. Now others came back. They put up more than 700 huts, dug fields and opened small schools. Liquor was forbidden. Village meetings decided what was to be done. They set up a barrier on the road and said that they now governed themselves.",
+     "s": [
+      "k-cc-betrayed03",
+      "l-rti-janu03",
       "w-muthanga",
-      "p-ls-muthanga03"
+      "k-onm-janu25"
+     ]
+    },
+    {
+     "t": "To the government it was a state within the state, in the middle of a home of elephants. It was not the only camp. A few days later a union close to the CPI(M) led its own people into the forest in some fifteen other places. A committee of the Supreme Court that watches over forests asked what was being done. Talks with the officials led nowhere.",
+     "s": [
+      "p-ls-muthanga03",
+      "k-cc-betrayed03",
+      "k-front-muthanga03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty-one prisoners",
+   "d": "17 and 18 February 2003",
+   "p": [
+    {
+     "t": "On 17 February a fire broke out near the huts. The Adivasis were sure that somebody had lit it to drive them out. They stopped a jeep with foresters, watchers and other men and locked up 21 people. The next day the head of the district came and talked with them, and at two in the afternoon the prisoners were set free. There are two accounts of these hours. The state says that the men had been tortured. A human rights group says that the official had heard them one by one, and that none had been harmed. The Adivasis believed they had his word that they could stay.",
+     "s": [
+      "p-ls-muthanga03",
+      "k-cc-pwatch03",
+      "k-himal-muthanga03"
      ]
     }
    ]
@@ -53,12 +149,45 @@
    "d": "19 February 2003",
    "p": [
     {
-     "t": "They put up barriers and hold officials of the forest for a time. Then some 350 policemen and foresters come to clear the camp. There is a fight. The police shoot. Jogi, an Adivasi, is killed, and so is the constable K. V. Vinod. Many people are hurt. Janu is arrested two days later, and says that she was beaten.",
+     "t": "The next morning the police came. The state speaks of 350 men and women, others of up to a thousand. They tore down the barrier and called to the people to leave. Then they pulled down empty huts. Men in uniform also set huts on fire, Janu says. There was tear gas. The Adivasis fought with sticks, axes, and bows and arrows, and they let loose bees.",
      "s": [
       "p-ls-muthanga03",
+      "k-cc-pwatch03",
+      "k-cc-betrayed03",
+      "k-tnm-muthanga19"
+     ]
+    },
+    {
+     "t": "In a shed the campers held a forester and a young constable, K. V. Vinod. Both were badly hurt, and Vinod died. The police fired eighteen shots. Jogi, an Adivasi from the camp, was killed. Some forty Adivasis and twenty policemen were injured, the state counted. The fighting went on until evening, and in the dark families fled with their children towards Karnataka and Tamil Nadu. For many hours no outsider was let in.",
+     "s": [
+      "p-ls-muthanga03",
+      "k-onm-vinod26",
+      "k-himal-muthanga03",
+      "k-cc-betrayed03",
+      "k-livelaw-muthanga26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The leader and the teacher",
+   "d": "20 February to March 2003",
+   "p": [
+    {
+     "t": "More than 130 people were arrested, most of them women, and 37 children were taken along with them. Janu and her companion M. Geethanandan were caught in a village two or three days later. In the police van, she says, she was tortured. The government called them extremists and spoke of forces from outside. But the weapons that the police had found were for the most part tools for the field, reporters wrote.",
+     "s": [
       "w-muthanga",
-      "k-onm-verdict26",
-      "k-onm-janu25"
+      "k-scroll-muthanga18",
+      "k-onm-janu25",
+      "k-front-muthanga03",
+      "k-cc-betrayed03"
+     ]
+    },
+    {
+     "t": "K. K. Surendran had not been there at all. He trained teachers in Wayanad, and his telephone number stood in Geethanandan’s diary. Policemen fetched him from his staff room, he says, and beat him for hours, until an eardrum burst. They said that he had taught the Adivasis to use weapons. The CBI later found nothing against him.",
+     "s": [
+      "k-nl-surendran26",
+      "k-onm-surendran26"
      ]
     }
    ]
@@ -68,24 +197,80 @@
    "d": "February and March 2003",
    "p": [
     {
-     "t": "The government speaks of one dead Adivasi, others of sixteen. Antony refuses an inquiry by a judge. The National Human Rights Commission does not accept the report of the state. Under this pressure he lets the central police, the CBI, look into it.",
+     "t": "At first the Chief Minister spoke of five dead Adivasis, then only of one. Citizens who complained to the National Human Rights Commission spoke of sixteen. The writer Arundhati Roy went to the hospital and the prison and wrote Antony an open letter. The official number was “completely untrue”, she said.",
+     "s": [
+      "p-nhrc-muthanga03",
+      "k-front-muthanga03"
+     ]
+    },
+    {
+     "t": "Antony refused an inquiry by a judge. {pinarayi-vijayan|Pinarayi Vijayan} and other communists went on hunger strike. In March the opposition blocked the police offices of every district, and hundreds were hurt when the police used their sticks. On 20 March the Commission threw out the report of the state. It rested on the word of the very officials whose conduct was in doubt. Now Antony let the CBI look into it.",
      "s": [
       "p-nhrc-muthanga03",
       "n-tri-2003-03-26",
-      "l-cpim-june03"
+      "l-cpim-june03",
+      "k-front-muthanga03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The price of an acre",
+   "d": "April 2003 to 2023",
+   "p": [
+    {
+     "t": "In April the High Court let Janu out on bail. She said that she would build huts again. For years she travelled from one court to the next, for dozens of cases were open against her. Every year on 19 February people go to Muthanga to remember Jogi.",
+     "s": [
+      "n-tri-2003-04-13",
+      "k-tnm-muthanga19",
+      "w-ckjanu"
+     ]
+    },
+    {
+     "t": "In 2014 Adivasis stood in front of the government’s seat for 162 days, and did nothing but stand. Again there was an agreement. In 2016 Janu went to the election on the side of the BJP and lost, and her old companions went another way. Of the 617 families that she had counted at Muthanga, 283 had been promised an acre each. The last of them got their papers in March 2023, twenty years after the shots.",
+     "s": [
+      "k-scroll-muthanga18",
+      "k-tnm-muthanga19",
+      "w-muthanga",
+      "w-ckjanu"
      ]
     }
    ]
   },
   {
    "h": "After twenty-three years",
-   "d": "31 July 2026",
+   "d": "31 July and August 2026",
    "p": [
     {
-     "t": "A court in Wayanad acquits all the accused of the murder of the constable. Four men are sentenced to five years for trying to kill another policeman. In August the High Court lets them go free until it has looked at the case. We have found no trial about the death of Jogi.",
+     "t": "The CBI brought the death of the constable before the court, and 57 people stood before the court. The trial itself took 23 years to reach its end, and several of the accused died on the way. Their lawyers said that nobody had seen how Vinod was killed. The reporters had stood more than fifty metres from the shed, and smoke lay over everything. On 31 July 2026 the judge in Wayanad acquitted all the accused of the murder. The deadly wound had been given by a man who was no longer alive, he found. Four men got five years in prison for trying to kill another policeman and for carrying off a forester. In August the High Court let them go until it has heard the case. The way the judge had reached his findings needed “thorough scrutiny”, it said.",
      "s": [
       "k-onm-verdict26",
-      "k-livelaw-muthanga26"
+      "k-livelaw-muthanga26",
+      "k-dte-muthverdict26",
+      "k-dte-muthanga26",
+      "k-onm-vinod26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The case that never was",
+   "d": "March to October 2026",
+   "p": [
+    {
+     "t": "And Jogi? The CBI had not looked into his death, its lawyer said, since it had happened while the police were keeping order. We have found no trial about it. No policeman and no official has had to answer before a criminal court in the same way, wrote the magazine Down To Earth in August 2026.",
+     "s": [
+      "k-tnm-muthverdict26",
+      "k-dte-muthverdict26"
+     ]
+    },
+    {
+     "t": "But one bill was paid. Surendran, the teacher, had gone to court against the men who beat him. His criminal case was struck out in 2008. The other, for damages, went on for 22 years. In March 2026 a court gave him 12.5 lakh rupees, and two former policemen were to pay it out of their own pockets. In October the government of {v-d-satheesan|V. D. Satheesan} decided not to fight the order any longer.",
+     "s": [
+      "k-tnm-muthverdict26",
+      "k-dte-muthverdict26",
+      "k-nl-surendran26",
+      "k-onm-surendran26"
      ]
     }
    ]
@@ -93,7 +278,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 9,
    "s": [
     "n-tri-2003-03-26"
    ],
@@ -109,7 +294,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 10,
    "s": [
     "n-tri-2003-04-13"
    ],
@@ -132,6 +317,14 @@
     "t": "Kerala votes for a law to give Adivasis their land back.",
     "s": [
      "k-cc-muthanga03"
+    ]
+   },
+   {
+    "d": "16 October 2001",
+    "t": "After 48 days of huts in the capital the government signs: land for every family that has none.",
+    "s": [
+     "k-dte-rawdeal02",
+     "k-cc-betrayed03"
     ]
    },
    {
@@ -161,6 +354,13 @@
     "s": [
      "k-onm-verdict26"
     ]
+   },
+   {
+    "d": "October 2026",
+    "t": "The state decides to pay the teacher who was beaten in 2003.",
+    "s": [
+     "k-onm-surendran26"
+    ]
    }
   ],
   "numbers": [
@@ -187,6 +387,14 @@
     "note": "From February 2003 to July 2026",
     "s": [
      "k-onm-verdict26"
+    ]
+   },
+   {
+    "k": "Families that had got land by the end of 2002",
+    "v": "843",
+    "note": "Of more than 53,000 that the state itself had counted",
+    "s": [
+     "k-cc-betrayed03"
     ]
    }
   ]
@@ -397,6 +605,9 @@
   "c-k-janu",
   "l-k-advani",
   "v-r-krishna-iyer",
-  "pinarayi-vijayan"
+  "pinarayi-vijayan",
+  "k-r-narayanan",
+  "v-s-achuthanandan",
+  "v-d-satheesan"
  ]
 }
