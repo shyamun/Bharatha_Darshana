@@ -4,6 +4,7 @@ import { t, language, translated } from './i18n.js';
 import { cite, source } from './cite.js';
 import { control } from './settings.js';
 import { keepPlace } from './place.js';
+import { SYMBOLS } from './symbols.js';
 
 export const REPO = 'https://github.com/shyamun/Bharatha_Darshana';
 export const ELECTIONS = 'https://shyamun.github.io/india-election-results/';   // the sister site with every result
@@ -93,6 +94,14 @@ const initials = (name) => { if (/^[\u0c80-\u0cff]/.test(name)) { const k = name
 export const picture = (person, size = 120) => person.img
   ? `<img src="${esc(person.img.src)}" alt="" width="${size}" height="${Math.round(size * 1.2)}" loading="lazy" decoding="async">`
   : `<span class="letters" aria-hidden="true">${esc(initials(person.name))}</span>`;
+
+// The election symbol of a party, or the flag, the emblem or a photograph of a group without one. They stand on white in the dark
+// mode too, because most are black lines. all is content/symbols.json; two symbols of which no picture was found are drawn.
+export function emblem(name, all) {
+  const pic = all[name];
+  if (!pic) return `<span class="emblem drawn"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true">${SYMBOLS[name]}</svg></span>`;
+  return `<span class="emblem${pic.photo ? ' photo' : ''}"><img src="${esc(pic.src)}" alt="" width="${pic.w}" height="${pic.h}" loading="lazy" decoding="async"></span>`;
+}
 
 // A place where a very long name (Namboodiripad) may be divided with a hyphen when a card is narrow.
 const soft = (name) => name.replace(/\p{L}{11,}/gu, (w) => w.replace(/^(.{6,}?[aeiouy](?:(?:sh|[^aeiouy])(?=[^aeiouyh]h?[aeiouy]))?)(?=[^aeiouyh]h?[aeiouy].)/, '$1\u00AD'));

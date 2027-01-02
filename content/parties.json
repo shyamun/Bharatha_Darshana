@@ -1445,6 +1445,10 @@
    "life": "Since 1980",
    "state": "west-bengal",
    "none": "unknown",
+   "mark": {
+    "icon": "gnlf",
+    "k": "The picture shows the flag of Gorkhaland."
+   },
    "text": {
     "t": "Founded by {subhash-ghising|Subhash Ghising} for a state of the Gorkhas around Darjeeling. In 1988 it got a hill council instead.",
     "s": [
@@ -1460,6 +1464,10 @@
    "life": "1906–1947",
    "group": "muslim-league",
    "none": "before",
+   "mark": {
+    "icon": "muslim-league",
+    "k": "The picture shows its flag."
+   },
    "text": {
     "t": "Under {muhammad-ali-jinnah|Muhammad Ali Jinnah} it asked for Pakistan, and got it. With the division it came to an end.",
     "s": [
@@ -1474,6 +1482,10 @@
    "state": "tamil-nadu",
    "group": "dravidian-parties",
    "none": "before",
+   "mark": {
+    "icon": "justice-party",
+    "k": "The picture shows leaders of the party in the 1920s."
+   },
    "text": {
     "t": "A party of those in Madras who were not Brahmins. In 1944 {e-v-ramasamy|Periyar E. V. Ramasamy} made it the Dravidar Kazhagam, which no longer stood in elections.",
     "s": [
@@ -1489,6 +1501,10 @@
    "life": "1923–1947",
    "state": "punjab",
    "none": "before",
+   "mark": {
+    "icon": "unionist",
+    "k": "The picture shows the first government that the party led in Punjab, in 1937."
+   },
    "text": {
     "t": "Landowners and farmers of all three faiths governed Punjab together. The election of 1946 swept them away.",
     "s": [
@@ -1604,7 +1620,7 @@
    "group": "ambedkar-parties",
    "symbols": [
     {
-     "icon": "elephant",
+     "icon": "elephant_1951",
      "k": "Elephant",
      "when": "1951",
      "s": [
@@ -1629,7 +1645,7 @@
    "group": "ambedkar-parties",
    "symbols": [
     {
-     "icon": "elephant",
+     "icon": "elephant_1951",
      "k": "Elephant",
      "when": "before it went to the BSP",
      "s": [
@@ -1651,7 +1667,7 @@
    "life": "1948–1971",
    "symbols": [
     {
-     "icon": "rising_sun",
+     "icon": "rising_sun_1951",
      "k": "Rising sun",
      "when": "1951",
      "s": [
@@ -1700,7 +1716,7 @@
    "group": "swatantra",
    "symbols": [
     {
-     "icon": "star",
+     "icon": "star_1962",
      "k": "Star",
      "when": "since 1962",
      "s": [
@@ -1734,7 +1750,16 @@
    "name": "Jharkhand Party",
    "life": "Since 1949",
    "state": "jharkhand",
-   "none": "unknown",
+   "symbols": [
+    {
+     "icon": "cock",
+     "k": "Cock",
+     "when": "in the election of 1957",
+     "s": [
+      "p-sc-deogam59"
+     ]
+    }
+   ],
    "text": {
     "t": "Founded by {jaipal-singh-munda|Jaipal Singh Munda} for a state of the Adivasis. In 1952 it was the main opposition in Bihar. In 1963 it went into the Congress.",
     "s": [
@@ -1749,7 +1774,16 @@
    "name": "Ganatantra Parishad",
    "life": "1950–1962",
    "state": "odisha",
-   "none": "unknown",
+   "symbols": [
+    {
+     "icon": "bow_arrow",
+     "k": "Bow and arrow",
+     "when": "in the election of 1951–52",
+     "s": [
+      "k-sambad-gp19"
+     ]
+    }
+   ],
    "text": {
     "t": "The party of former princes and landlords in Odisha. In 1959 it shared a government with the Congress. In 1962 it joined the Swatantra Party.",
     "s": [
@@ -1789,7 +1823,16 @@
    "name": "Bangla Congress",
    "life": "Since 1966",
    "state": "west-bengal",
-   "none": "unknown",
+   "symbols": [
+    {
+     "icon": "plough",
+     "k": "Plough",
+     "when": "1969–1972",
+     "s": [
+      "p-chc-dhara72"
+     ]
+    }
+   ],
    "text": {
     "t": "Ajoy Mukherjee left the Congress with it. In 1967 he became the first chief minister of West Bengal who was not from the Congress. Later it went back into the Congress.",
     "s": [
@@ -1931,6 +1974,10 @@
    "life": "Since 1925",
    "group": "rss",
    "none": "other",
+   "mark": {
+    "icon": "rss",
+    "k": "The picture shows its flag."
+   },
    "text": {
     "t": "Volunteers who meet every day for exercise and lessons, for a Hindu nation. Many leaders of the Jana Sangh and the BJP came from it. The government has banned it three times.",
     "s": [
@@ -1958,6 +2005,10 @@
    "short": "ABVP",
    "life": "Since 1949",
    "none": "other",
+   "mark": {
+    "icon": "abvp",
+    "k": "The picture shows a march of the ABVP."
+   },
    "text": {
     "t": "The students’ organisation of the RSS. It stands in elections at universities, not for a parliament.",
     "s": [
@@ -1972,6 +2023,10 @@
    "short": "BMS",
    "life": "Since 1955",
    "none": "other",
+   "mark": {
+    "icon": "bms",
+    "k": "The picture shows its flag."
+   },
    "text": {
     "t": "The trade union close to the RSS, founded by {dattopant-thengadi|Dattopant Thengadi}.",
     "s": [
@@ -1986,6 +2041,10 @@
    "name": "All India Kisan Sabha",
    "life": "Since 1936",
    "none": "other",
+   "mark": {
+    "icon": "kisan-sabha",
+    "k": "The picture shows its flag."
+   },
    "text": {
     "t": "The peasants’ union of all India. Its first president was {sahajanand-saraswati|Swami Sahajanand Saraswati}. Later the communists led it.",
     "s": [
@@ -2002,6 +2061,10 @@
    "state": "tamil-nadu",
    "group": "dravidian-parties",
    "none": "other",
+   "mark": {
+    "icon": "dravidar-kazhagam",
+    "k": "The picture shows its flag."
+   },
    "text": {
     "t": "The movement of {e-v-ramasamy|Periyar E. V. Ramasamy} against caste and the power of the Brahmins. The DMK broke away from it in 1949.",
     "s": [
@@ -2016,6 +2079,10 @@
    "life": "Since 1967",
    "group": "naxalites",
    "none": "other",
+   "mark": {
+    "icon": "maoists",
+    "k": "The picture shows the red flag with hammer and sickle."
+   },
    "text": {
     "t": "The armed movement that began at Naxalbari. In 2004 its two biggest groups became the CPI (Maoist), which the government banned in 2009.",
     "s": [
@@ -2045,6 +2112,10 @@
    "life": "Since 1946",
    "state": "nagaland",
    "none": "other",
+   "mark": {
+    "icon": "naga",
+    "k": "The picture shows the Naga flag."
+   },
    "text": {
     "t": "Under {angami-zapu-phizo|Angami Zapu Phizo} it declared the Nagas independent and held a vote of its own in 1951.",
     "s": [
@@ -2060,6 +2131,10 @@
    "life": "Since 1980",
    "state": "nagaland",
    "none": "other",
+   "mark": {
+    "icon": "naga",
+    "k": "The picture shows the Naga flag."
+   },
    "text": {
     "t": "Founded by Isak Swu, {thuingaleng-muivah|Thuingaleng Muivah} and S. S. Khaplang against the Shillong Accord. Since 1997 there has been a truce with the part of Swu and Muivah.",
     "s": [
@@ -2075,6 +2150,10 @@
    "life": "1979–2023",
    "state": "assam",
    "none": "other",
+   "mark": {
+    "icon": "ulfa",
+    "k": "The picture shows its flag."
+   },
    "text": {
     "t": "Fought with arms for an independent Assam and was banned in 1990. The part that wanted to talk signed a peace accord in December 2023 and was dissolved. Another part goes on.",
     "s": [
@@ -2089,6 +2168,10 @@
    "life": "Since 1993",
    "state": "jammu-and-kashmir",
    "none": "other",
+   "mark": {
+    "icon": "hurriyat",
+    "k": "The picture shows its emblem."
+   },
    "text": {
     "t": "A union of groups in Kashmir that do not want to belong to India. It has kept away from elections.",
     "s": [

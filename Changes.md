@@ -1,5 +1,15 @@
 # Changes
 
+## 0.32: Real pictures (2 January 2027)
+
+- **192 more people have a picture**, so now 265 of 308. 51 came over from [Itihāsa](https://github.com/shyamun/Indian_History), 141 were found on Wikimedia Commons: photographs, and stamps of India Post where no free photograph was found. Each was looked at, its own title or description names the person, and its maker and licence stand on the page of the person and on the About page. Who is still without one, and why, is in [PENDING_WORK.md](PENDING_WORK.md).
+- **The parties show their real election symbols** in place of the drawings made for this site. Most are the Election Commission’s own drawings. The symbols of earlier days are there too: the two bullocks and the calf and cow of the Congress, the lamp of the Jana Sangh, the tree of the Socialists, the elephant of Ambedkar’s federation.
+- **Groups that never had a symbol show their flag or their emblem**: the RSS, the Muslim League, the Dravidar Kazhagam, the Kisan Sabha, the ULFA and others. The Justice Party, the Unionist Party and the ABVP are shown with a photograph.
+- The symbols of three parties were found at a source, and the page no longer says that they are unknown: the cock of the Jharkhand Party, the bow and arrow of the Ganatantra Parishad, and the plough of the Bangla Congress.
+- The pages with the whole story of a party begin with its symbol, and those of a family of parties with all of theirs.
+- The symbols stand on white in the dark theme too, because most of them are black lines.
+- Checked: `check_content.py`, which now also looks at the pictures of the symbols, the search, the update for returning readers, all 662 pages of people and parties drawn in both languages with no picture missing, each new portrait and symbol looked at, and the look of the cards and the heads of the pages at laptop and phone width, light and dark, with a simple renderer. Not checked: a real browser and a real phone.
+
 ## 0.31: The rest of the main parties (begun on 31 December 2026)
 
 - Corrected: the pages of the Jana Sangh, the Janata Party, the Swatantra Party and the Hindu Mahasabha said “Still being written”, although they are told to their end. The sentence stands now only where a chapter is really missing.

@@ -203,7 +203,9 @@ Also: the position of the Republican Party on joint farming (one empty cell in t
 - A historian from each side should read them.
 - More stories from the states for 1947–1950: Tripura, Nagaland, Gujarat (Junagadh and Saurashtra).
 - Most dates and numbers rest on Wikipedia articles. Replace them with books, archives and studies where possible.
-- 235 of the 308 people have no picture yet. Use only pictures with a clear free licence, whose own title names the person.
+- 43 of the 308 people have no picture. Looked for on Wikimedia Commons and in the Wikipedia article of each in January 2027. Use only pictures with a clear free licence, whose own title or description names the person.
+  - English Wikipedia has one that is under copyright, and the owner has not decided about those: Angami Zapu Phizo, Minoo Masani, Hifzur Rahman Seoharwi, Charu Majumdar, Jarnail Singh Bhindranwale, Datta Samant, Geeta Mukherjee and Ashok Singhal.
+  - None that can be used was found: B. S. Moonje, N. C. Chatterjee, Bhowani Sen, Dhanwantri, H. V. Seshadri, Dhananjay Keer, Nana Patil, Balraj Madhok, N. B. Khare, Samaldas Gandhi, K. M. Ashraf, Mahant Digvijaynath, Prem Nath Dogra, Ajoy Ghosh, Romesh Thapar, K. R. Malkani, Williamson Sangma, Seth Govind Das, Jagannathrao Joshi, U. M. Trivedi, Rishang Keishing, H. V. Kamath, P. K. Deo, Surendra Mohanty, Imkongliba Ao, P. Shilu Ao, Michael Scott, Rungsung Suisa, Pravir Chandra Bhanj Deo, Jyotirmoy Bosu, Babubhai J. Patel, Mrinal Gore, Subhash Ghising, Shankar Guha Niyogi and K. S. Sudarshan. Of some there is one where the face cannot be made out (Samaldas Gandhi, N. B. Khare), or where the description does not say who of several it is (Rishang Keishing in Parliament, 2012).
 - The people pages of some state leaders show no view from the Left or the Right, because no source was found.
 
 ### News of the time
@@ -242,7 +244,8 @@ Still open:
 
 ### The parties and their symbols
 
-- No good source was found yet for the symbol of the Jharkhand Party, the Ganatantra Parishad, the Praja Parishad, the Bangla Congress and the GNLF. The page says so.
+- No good source was found yet for the symbol of the Praja Parishad and the GNLF. The page says so.
+- The pictures are listed in `content/symbols.json`, each with its maker, its licence and the page it comes from. No picture that is free to use was found for the VHP (its emblem is under copyright), the Razakars (the known photographs belong to LIFE) and the Praja Parishad, nor for two symbols of the 1970s, the horse of the Kerala Congress and the flower of the All Party Hill Leaders’ Conference. Those two are still drawings made for this site, in `assets/js/symbols.js`. The ABVP, whose emblem is under copyright too, is shown with a photograph of a march.
 - The symbols of 1951 rest on a blog that repeats the list of the Election Commission. Its own list of that year was not found as text. The lists of 1975, 1979, 1989, 2016, 2023 and 2024 were read at the source.
 - Recognised parties that act in no story and led no government are not in the list yet, for example the RLP, the Goa Forward Party, the DMDK and Apna Dal.
 

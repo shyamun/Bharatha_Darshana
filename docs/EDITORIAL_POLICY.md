@@ -70,6 +70,7 @@ Each source has a mark: reference page, newspaper of the time, first-hand docume
 
 - Maps show only coast and rivers. They draw no borders, because the borders of these years changed and some are still disputed.
 - Portraits are shown as they are, only cut to size, with credit and licence. No edited or generated pictures of real people.
+- Parties are shown with their real election symbol, the drawing of the Election Commission wherever one was found, and groups without a symbol with their flag, their emblem or a photograph. Every picture has its maker and its licence on the About page. A picture under copyright is not used.
 
 ## 12. Plain language
 
