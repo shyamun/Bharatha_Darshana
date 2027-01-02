@@ -1,5 +1,6 @@
 {
  "id": "rahul-2023",
+ "full": "2027-01-02",
  "chapter": 12,
  "n": 12,
  "when": "7 September 2022 to 7 August 2023",
@@ -40,13 +41,73 @@
  "story": [
   {
    "h": "The walk",
-   "d": "7 September 2022 to 30 January 2023",
+   "d": "7 September to December 2022",
    "p": [
     {
-     "t": "{rahul-gandhi|Rahul Gandhi}, 52, has led the Congress into a heavy defeat in 2019 and given up its presidency. On 7 September 2022 he sets out on foot from Kanyakumari, the southern tip of India. He walks some 23 kilometres a day and sleeps in a container on a lorry. Film people, a former head of the central bank and many others walk a stretch with him. On 30 January 2023 the walk ends in Srinagar.",
+     "t": "{rahul-gandhi|Rahul Gandhi} was 52 years old, the son, grandson and great-grandson of prime ministers, and for many a man who had lost too often. He had led the Congress into a heavy defeat in 2019 and then given up its presidency. Now he did something that no campaign manager would have advised. On 7 September 2022 he set out on foot from Kanyakumari, the southern tip of India. He wanted to reach Kashmir, some 4,000 kilometres away. “Bharat Jodo” stood on the banners: join India together.",
      "s": [
       "w-bharatjodo",
-      "w-rahulgandhi"
+      "w-rahulgandhi",
+      "n-aj-2023-03-25"
+     ]
+    },
+    {
+     "t": "During the march the Congress chose a president who was not of his family, which was unusual, and its people hoped for a new beginning. “The purpose of this march is to stand against the hate and violence spread by the BJP and RSS,” he said. He also spoke of prices, and of work that was nowhere to be found. “It will go like a river.”",
+     "s": [
+      "n-aj-walk22"
+     ]
+    },
+    {
+     "t": "More than a hundred people walked the whole way with him, twenty to twenty-five kilometres a day. At night they slept in containers on lorries. Sheeba Ramachandran from Kerala had left her husband and two children at home. When her daughter rang her up crying, she locked herself into the toilet of a petrol station and let the water run, so that nobody should hear her weep. Lhinkim Haokip Shingnaisui from Manipur tore a ligament in the crowd. The doctor wanted to put the leg in plaster; she refused, and after five days she was walking again.",
+     "s": [
+      "n-out-women22",
+      "n-aj-walk22"
+     ]
+    },
+    {
+     "t": "In the breaks he sat with cashew workers, weavers and young people without work. In a village of Karnataka he opened a road between the houses of Dalits and Lingayats, which had been closed since a bloody quarrel in 1993. At Ballari he spoke in pouring rain. Film people, writers, a former head of the central bank and the mother of {#11-vemula-2016|Rohith Vemula} walked a stretch with him.",
+     "s": [
+      "w-bharatjodo"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The man in the T-shirt",
+   "d": "September 2022 to January 2023",
+   "p": [
+    {
+     "t": "Not everybody was pleased. The BJP called it a march to save a family. The CPI(M) mocked that he spent 18 days in Kerala, where the Communists governed, and two in Uttar Pradesh: was this “Bharat Jodo or seat jodo”? In Rajasthan farmers stood by the road because the Congress government there had not kept its promise about their debts. Invited leaders of other parties stayed away.",
+     "s": [
+      "w-bharatjodo",
+      "k-tnm-seatjodo22"
+     ]
+    },
+    {
+     "t": "In the north winter came, and he still walked in a white T-shirt. All the newspapers wrote about it. Three poor girls had come to him in Madhya Pradesh, he said, shivering in torn clothes. That day he had decided to wear nothing warmer until he shivered himself. Why, he asked, did nobody write about the clothes of the farmers and labourers who walked beside him? In Punjab a member of Parliament of his party, Santokh Singh Chaudhary, 76 years old, collapsed on the march and died. The walk stood still for a day.",
+     "s": [
+      "n-out-tshirt23",
+      "n-scr-santokh23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Snow in Srinagar",
+   "d": "27 to 30 January 2023",
+   "p": [
+    {
+     "t": "On 30 January 2023 it ended in Srinagar. Snow fell so thickly that many could not come. Rows of chairs stood empty. Now he did wear a warm Kashmiri cloak. He spoke of the two telephone calls of his life: they had told him of the murder of his grandmother and of the murder of his father, who had both been prime ministers. Soldiers’ families knew this pain, he said, and so did Kashmiris. He had walked in order to “end the phone calls announcing the deaths of loved ones”. About the special status that Kashmir had {#12-article-370-2019|lost in 2019} he said nothing.",
+     "s": [
+      "n-scr-lastday23",
+      "n-nl-snow23"
+     ]
+    },
+    {
+     "t": "When he had entered the valley of Kashmir three days before, thousands had stood by the road. It was the largest crowd that a party from Delhi had drawn there since 2019. The press was so great that his guards took him away in a car. He complained that the police at the rope had vanished; the police said that nobody had told them how many would come. In the old centre of Srinagar he raised the flag of India. At the rally on the last day not all had come out of love. “If both are evil,” said a young man who sold things from a cart, “I think it’s right to go with the lesser evil.”",
+     "s": [
+      "n-nl-snow23",
+      "n-scr-lastday23"
      ]
     }
    ]
@@ -56,10 +117,26 @@
    "d": "April 2019 to March 2023",
    "p": [
     {
-     "t": "At an election meeting in Kolar in 2019 he had asked why all thieves are called Modi. A politician of the BJP in Gujarat who is called Modi himself went to court. On 23 March 2023 a judge in Surat gives Gandhi two years in prison, the most that the law allows. He is let out on bail.",
+     "t": "A week later he stood in Parliament and asked the prime minister about {#12-adani-2023|Gautam Adani}. And then an old sentence caught up with him. In April 2019, at an election meeting in Kolar in Karnataka, he had named a diamond dealer who had fled the country, a banned manager of cricket, and {narendra-modi|Narendra Modi}. “Why are all these thieves named Modi?” he had asked. In Gujarat Purnesh Modi went to court, a member of the state assembly for the BJP. The sentence had insulted everybody with this name, he said. Gandhi answered that he had spoken of corruption, and of no community.",
      "s": [
+      "n-sco-modi23",
+      "w-rahulgandhi"
+     ]
+    },
+    {
+     "t": "Lawyers doubted whether one can defame everybody of one name at all. And the accuser’s family, said Gandhi’s side, had once had a different name, Bhutala. The accuser replied that the Modis were a clear group of people, and that the head of the second-largest party had to weigh his words.",
+     "s": [
+      "n-sco-modi23",
       "w-rahulgandhi",
-      "n-aj-2023-08-04"
+      "n-gfe-modi23"
+     ]
+    },
+    {
+     "t": "For some time the case lay still, because the accuser himself had asked the High Court to stop it. In February 2023, nine days after the speech on Adani, he had that lifted. On 23 March the judge in Surat found Gandhi guilty of defamation and gave him two years in prison. It was the most that the law allows. He remained free on bail and could appeal. The Congress told people to look closely at the dates. The BJP answered that a court had judged and nobody else.",
+     "s": [
+      "n-trib-ord23",
+      "n-sco-modi23",
+      "w-rahulgandhi"
      ]
     }
    ]
@@ -69,10 +146,41 @@
    "d": "24 March 2023",
    "p": [
     {
-     "t": "Whoever is sentenced to two years loses his seat. The very next day the office of the lower house declares Gandhi’s place empty. He says that it is about something else: “I have been disqualified because the prime minister … is scared of the next speech that is going to come on Adani.” The BJP says that a court has judged, and nobody else.",
+     "t": "Two years is not any number. Whoever gets two years or more loses his seat in Parliament. With one day less Gandhi would have kept it. The very next day the office of the lower house declared his place empty. “They are used to everybody being scared of them. I am not scared of them,” he said. He spoke of fear on the other side, of his next speech on Adani. J. P. Nadda, the president of the BJP, saw it in another way: by calling people thieves for their name Gandhi had insulted all the lower castes that bear it, out of “a pathetic and casteist mindset”.",
      "s": [
       "n-aj-2023-03-25",
-      "w-rahulgandhi"
+      "r-org-nadda23",
+      "n-scr-stay23"
+     ]
+    },
+    {
+     "t": "Many remembered a day in 2013. Until then a convicted member could keep his seat as long as his appeal was running. The Supreme Court had struck this down. The Congress government of that time wanted to protect convicted members with an emergency decree. It was Rahul Gandhi who had called the paper nonsense and torn it up before the press. The decree was dropped. Now it might have saved him. “He stands trapped in the consequences of his own actions,” said a minister.",
+     "s": [
+      "n-trib-ord23",
+      "n-bb-ord23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The house in Tughlaq Lane",
+   "d": "April to July 2023",
+   "p": [
+    {
+     "t": "Three days after his seat he lost his home. The state house in Delhi in which he had lived for 19 years was for members of Parliament. On 22 April he handed over the key and moved in with his mother. “I am willing to pay any price for the truth,” he said.",
+     "s": [
+      "n-scr-bungalow23",
+      "n-wire-tughlaq23"
+     ]
+    },
+    {
+     "t": "Two days before, a higher judge in Surat had refused to put the verdict on ice. Gandhi was no ordinary man, wrote the judge, and his words weighed more. The Wire reported that this judge had once been a lawyer of {amit-shah|Amit Shah}. In July the High Court of Gujarat said no as well, on 125 pages. At least ten more cases were waiting for him, it remarked.",
+     "s": [
+      "n-scr-bungalow23",
+      "n-wire-tughlaq23",
+      "r-org-surat23",
+      "n-sco-modi23",
+      "n-scr-stay23"
      ]
     }
    ]
@@ -82,10 +190,43 @@
    "d": "4 to 7 August 2023",
    "p": [
     {
-     "t": "The courts in Gujarat, up to the High Court, leave the judgment as it is. On 4 August the Supreme Court puts it on ice. The words were not in good taste, say the judges, and a man in public life should be more careful. But nobody had explained why it had to be the longest sentence, and the voters of his seat were being punished too. Three days later he is back. In June 2024 he becomes leader of the opposition.",
+     "t": "On 4 August the Supreme Court decided. The words had not been in “good taste”, said the judges, and a man in public life had to be more careful. But the judge in Surat should at least have explained why it had to be the longest sentence. And the people of Wayanad, his seat in Kerala, were being punished too, for they had no voice in Parliament. Until his appeal was decided, the verdict was not to count. “The truth emerges victorious one day or the other,” he said.",
      "s": [
       "n-aj-2023-08-04",
-      "w-rahulgandhi"
+      "n-scr-stay23",
+      "n-scr-back23"
+     ]
+    },
+    {
+     "t": "It had taken one day to put him out, said the president of the Congress, and now one would see how long it took to let him in. It took three. On 9 August he spoke in the debate about {#12-manipur-2023|Manipur}: the government had “murdered Bharat Mata”, Mother India, there. The Speaker had the words struck out. As he left, the minister Smriti Irani accused him of having blown a kiss towards the women of the other side, which the Congress called a trick to change the subject.",
+     "s": [
+      "n-scr-victory23",
+      "n-scr-back23",
+      "n-nation-kiss23",
+      "n-nl-manipur23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What remained",
+   "d": "2023 to 2026",
+   "p": [
+    {
+     "t": "Where he had walked, in Karnataka and Telangana, the Congress won in 2023. In the north it lost three states to the BJP in the same year. In January 2024 he set out once more, this time from Manipur to Mumbai, and not always on foot. After the election of that summer he became leader of the opposition. The page found no report that the appeal in Surat had been decided. So the verdict of 2023 still stood on paper, without effect.",
+     "s": [
+      "w-bharatjodo",
+      "w-rahulgandhi",
+      "n-scr-stay23"
+     ]
+    },
+    {
+     "t": "Other cases came and went. In August 2025 a judge of the Supreme Court scolded him for what he had said on the walk about Chinese soldiers: “If you were a true Indian, you would not say all this.” But the court stopped the case, and it was still lying there in September 2026. In August 2026 the court threw out a case about his words on Savarkar, because the state had never given the permission that was needed. In October a judge in Sultanpur acquitted him in a case about Amit Shah, for want of evidence. This page tells the story up to the end of 2026.",
+     "s": [
+      "n-ll-army25",
+      "n-bb-army26",
+      "n-lb-sav26",
+      "n-fpj-sult26"
      ]
     }
    ]
@@ -93,7 +234,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-aj-2023-03-25"
    ],
@@ -110,7 +251,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 7,
    "s": [
     "n-aj-2023-08-04"
    ],
