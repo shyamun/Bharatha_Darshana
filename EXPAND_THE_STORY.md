@@ -11,17 +11,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *The naval mutiny* (Chapter 1), the event *The Cabinet Mission* (Chapter 1), the event *Calcutta, Noakhali, Bihar* (Chapter 1), the event *Tebhaga, Telangana, Punnapra–Vayalar* (Chapter 1), the event *The road to the 3 June plan* (Chapter 1) and 5 more, on 31 December 2026.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 86 more, on 2 January 2027.
 
 **Next:**
 
-1. The event *The Punjab that was neither League nor Congress* (Chapter 1, Punjab).
-2. The event *One Bengal or two?* (Chapter 1, West Bengal).
-3. The event *Travancore declares itself a country* (Chapter 1, Kerala).
-4. The event *A cabinet of rivals, a city of refugees* (Chapter 2).
-5. The event *Five hundred kings and one country* (Chapter 2).
+1. The event *The desert shakes* (Chapter 9).
+2. The event *269 to 270* (Chapter 9).
+3. The event *The peaks above the road* (Chapter 9).
+4. The event *A week in Kandahar* (Chapter 9).
+5. The event *Has it failed us, or we it?* (Chapter 9).
 
-**How far:** 16 of 355. Chapter 1: 16 of 19.
+**How far:** 199 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27.
 
 ### Pages of the chapters
 
@@ -29,7 +29,13 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Finished last:** None yet.
 
-**Next:** They wait until the events of a chapter are told in full.
+**Next:**
+
+1. The page of Chapter 1, *Quit India to Partition*.
+2. The page of Chapter 2, *Making the Union*.
+3. The page of Chapter 3, *Nehru’s India*.
+4. The page of Chapter 4, *From Shastri to Indira*.
+5. The page of Chapter 5, *The Emergency*.
 
 **How far:** 0 of 13.
 
@@ -45,9 +51,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 133 more, on 31 December 2026.
+**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 142 more, on 31 December 2026.
 
-**How far:** 139 of 139. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 5. The Muslim League: 7 of 7. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 6. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 3. The VHP and the Bajrang Dal: 5 of 5. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 8 of 8. The Shiv Sena: 5 of 5. The National Conference: 4 of 4. The Trinamool Congress: 4 of 4.
+**Next:**
+
+1. The part of *The Bharatiya Jana Sangh* for 1984–1989.
+2. The part of *The Bharatiya Jana Sangh* for 1989–1998.
+3. The part of *The Naxalites and Maoists* for 1950–1964.
+4. The part of *The Janata Dal and its heirs* for 1977–1984.
+5. The part of *The VHP and the Bajrang Dal* for 1950–1964.
+
+**How far:** 148 of 154. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 7. The Muslim League: 10 of 10. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 4. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 8 of 8. The Shiv Sena: 7 of 8. The National Conference: 7 of 7. The Trinamool Congress: 4 of 4.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
@@ -89,8 +103,8 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 | Piece | Today | Told in full | Parts | File |
 |---|---|---|---|---|
-| Event at the Centre (187) | about 320 words | 1,200 to 1,800 | 6 to 10 | `story` in `content/events/<n>/<id>.json` |
-| Story from a state (168) | about 300 | 900 to 1,500 | 5 to 8 | the same |
+| Event at the Centre (187) | about 320 words | 1,800 to 3,200 | 8 to 14 | `story` in `content/events/<n>/<id>.json` |
+| Story from a state (168) | about 300 | 1,600 to 2,800 | 7 to 13 | the same |
 | Person on 10 or more event pages (58) | a profile of about 75 words, 105 people also have a life of about 460 | 1,500 to 2,200 | 6 to 10 | `story` in `content/lives/<id>.json` |
 | Person on 4 to 9 (72) | the same | 900 to 1,400 | 5 to 8 | the same |
 | Person on 3 or fewer (178) | the same | 500 to 900 | 3 to 6 | the same |
@@ -99,7 +113,9 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full"` with the day in its file, like `"full": "2026-12-30"`. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
 
-**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. So the weight of an event decides where it lies in its range. One that turned the way of the whole country, or of a state for good, may have up to 3,000 words in 14 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. On 1 January 2027 the owner added that all events on the list are important, and on 2 January 2027 settled the length: **about 1,800 words are enough for an event, and 2,000 or more only where it has more to tell**. Then it may be much longer. So the facts and the weight of an event decide where it lies in its range: one that turned the way of the whole country, or of a state for good, usually has more to tell. The heaviest may have up to 3,600 words in 16 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+
+**Told already, but too short.** The events of Chapters 2 and 3, and one of Chapter 1, were told in full on 1 January 2027 by the lengths of before, with about 1,170 words each. They carry `"again"` with that day in both languages. Such a piece counts as open: `next_story.py` offers it before the next chapter, `claim` and `done` work as always, and `done` takes the mark away. Making it longer means new reading and a second look at the facts that are there, not more words for the same facts. What stays word for word keeps its Kannada.
 
 **Is there too little to know?** Then the story stays shorter, down to 500 words for an event and 300 for a person, and the file gets `"thin": "what was looked for and not found"`. A short true story is finished work. A stretched one is not.
 
@@ -116,6 +132,7 @@ The full story **replaces** the short one in the same place. There is no short a
 1. Begin with the sources that the page already has, then search for more. For an event, open at least five that say something, and at least three that are not Wikipedia, among them a newspaper of the time, a first-hand document or a study. For a person or a group at least three, one of them not Wikipedia. Some pages will not open or give nothing useful, so expect to try more.
 2. Ask the fetch tool for “every concrete fact as numbered lines in order of time, with names, dates, hours, numbers, and quotes word for word”. Its answer is a summary made by a program and can be wrong. For each quote, each number of dead, each charge against somebody, ask again for the exact sentence. A long page may need a second call for its end.
    Better than any summary is **the text itself**. Many pages can be loaded with `curl` and searched with `grep`: Wikipedia, the full text of old books and papers on archive.org (`https://archive.org/stream/<id>/<file>_djvu.txt`), history.state.gov, the archive of TIME, mkgandhi.org, marxists.org. Machine-read text has mistakes, so check names and numbers in the picture of the page or in a second source.
+   **One day of The Bombay Chronicle** is found with `curl -sG https://archive.org/advancedsearch.php --data-urlencode 'q=title:("bombay chronicle") AND title:("28 April 1947")' -d 'fl[]=identifier' -d 'fl[]=title' -d output=json` (a few days are missing there). The answer is an item such as `india.history.resource.11488`, and the number at its end names the files: `https://archive.org/download/<item>/<number>_hocr_searchtext.txt.gz` is the text of the whole day, `<number>_hocr_pageindex.json.gz` beside it says from which letter to which each page goes, and `https://archive.org/download/<item>/page/n<page − 1>_w1600.jpg` is the picture of a page. In this way ten days can be searched for a name in a minute.
 3. Write the facts into the work file (section 5), numbered, each with its source. About 50 facts carry 1,200 words. With 20 facts, write 500.
 4. **Sources differ?** Print both numbers and say whose they are, as rule 1 of the policy says. If one is clearly better (a court, a count, a study with documents), say why. If only one side claims it, it does not belong in the story. The page has **Still disputed** for open questions.
 5. A source of one camp never stands alone under a disputed fact.
@@ -191,8 +208,9 @@ The preparation (pull request 13) and three samples (pull request 14: Quit India
 
 | Part | Pieces | Order | Branch |
 |---|---|---|---|
-| **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/blissful-mayer-udr1ch` |
-| **Pages of the chapters** | 13 | each when all its events are told in full | the same |
+| **Events, Chapters 1 to 10** | 259 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/events-in-full` |
+| **Events from the end, Chapters 13, 12 and 11** | 96 | Chapter 13 first, then 12, then 11, in each the same order | `claude/events-from-the-end`, begun from `claude/events-in-full` |
+| **Pages of the chapters** | 13 | each when all its events are told in full | `claude/events-in-full` |
 | **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-parties` |
 | **Parties and groups** | 20 pages, in each one part for every chapter that names the group | the order of `tools/groups.json`, in each the chapters in their order | the same |
 
@@ -213,7 +231,8 @@ The session writes them and the parties in turns: first the prime ministers and 
 **So that the two do not get in each other’s way:**
 
 - The events session writes in `content/events/` and `content/chapters/`, the people session in `content/lives/`, `content/groups/` and `content/parties.json`. Whoever finds a wrong fact on a page of the other part corrects that one fact and names it in [Changes.md](Changes.md), as rule 9 of section 4 says.
-- Each part has its own branch and its own pull requests, begun from `main` and never from the branch of the other.
+- Each part has its own branch and its own pull requests, begun from `main` and never from the branch of the other. The one exception are the two sessions on the events.
+- Since 2 January 2027 two sessions tell the events. One goes on with Chapters 7 to 10, the other begins at the end with Chapter 13 and stops after Chapter 11. Neither changes an event page in the part of the other: a wrong fact found there is named in Changes.md. Each writes an entry of its own in Changes.md.
 - An event links people and a life links events as always, whether the other page is told in full already or not.
 - When something of the other part has gone live, bring it in with `python3 tools/bring_main.py`. It makes the made files again, keeps the new sources of both, and names what is left to settle by hand. For a page the version of the session whose part it is counts. In [Changes.md](Changes.md) both entries stay, and the later one takes the next number.
 - If two sessions ever work on the same part, they share its branch, and the claims keep them apart.
@@ -248,4 +267,9 @@ What the owner decided:
 - 31 December 2026, about the three samples: their length and their tone are right, and Chapter 1 begins. They are the measure for every piece that follows.
 - 31 December 2026: one session works through all events, each as long as its relevance and importance ask for, the most important ones longer than the samples. A second session can tell the people at the same time, on a branch of its own.
 - 31 December 2026: another session has the chapters and all events. This part of the work is for the people, only the “famous and influential” ones, and for the political parties and groups: a new tab lists all of them with their names and symbols, and the important ones get their complete story.
+- 1 January 2027: the session that told the events so far ends with *The Punjab that was neither League nor Congress*. Another session goes on with the events, from *One Bengal or two?*.
 - 31 December 2026: “dont stop until you hit a limit and restart again when it get reset”. So the people’s session goes from one piece straight to the next. A question to him, an open pull request or a merge that waits for his word does not stop the writing.
+- 1 January 2027, about the length of the events: “those are very inportant events so based on the relevence and importance(i think all events what we have listed are important) make it longer as per the initial instruction like 2.5k words on avg continue dont stop after each chapter unless you have something to say or need any input”. So Chapters 2 and 3 are made longer first, then Chapters 4 to 13 follow, one piece straight after the other. Section 3 has the new lengths.
+- 2 January 2027: he sets up a second session for the events, which works from the last chapter backwards. Where the two parts meet, between Chapters 10 and 11, was not his choice but a proposal.
+- 2 January 2027, about the length, which replaces the 2,500 words of the day before: “1800 is also fine try to reach 2000 words only if that event has more info (if more info you can go higher numbers also no problem) otherwise 1800 is enough”.
+- 2 January 2027, about the live site: “after 7 go live after merging and after each chapter merge for 8th 9th 10th”. So the branch `claude/events-in-full` goes into `main` after each of these four chapters, without another question. This holds for that branch and these chapters only.

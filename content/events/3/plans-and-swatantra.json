@@ -1,5 +1,6 @@
 {
  "id": "plans-and-swatantra",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 7,
  "when": "1951 – 1962",
@@ -43,43 +44,170 @@
  "story": [
   {
    "h": "A plan for everything",
-   "d": "1951",
+   "d": "1951 to 1954",
    "p": [
     {
-     "t": "{jawaharlal-nehru|Nehru} wanted the state to lead a poor country out of poverty, step by step, by plan. The first plan ran from 1951 to 1956. It put its money into farms, canals and great dams like Bhakra and Hirakud. The rains were good, and the country grew faster than the planners had hoped. A new law said that a large factory needed a licence from the government, to open and to grow.",
+     "t": "In the last forty years of British rule India had hardly grown at all. {jawaharlal-nehru|Nehru} wanted the state to lead the country out of poverty, step by step, by plan. He was not the only one. In 1944 the biggest businessmen of Bombay had drawn up a plan of their own. Since 1950 there was a Planning Commission with Nehru himself in the chair. The first plan ran from 1951 to 1956. It put its money into farms, canals and great dams. The rains were good, and the country grew faster than the planners had hoped.",
      "s": [
       "w-plans",
-      "w-licence"
+      "w-licence",
+      "k-menon-mercatus"
+     ]
+    },
+    {
+     "t": "The plan needed engineers. In 1951 the first of the great technical colleges, the IITs, was set up near Kharagpur in Bengal. It moved into Hijli, a camp where the British had locked up freedom fighters. In 1956 the first students got their degrees. “Here in the place of that Hijli Detention Camp stands the fine monument of India,” Nehru told them. Four more such colleges were to follow, in every corner of the country.",
+     "s": [
+      "k-lhi-iit"
+     ]
+    },
+    {
+     "t": "In July 1954 Nehru stood above the river Sutlej in Punjab, where the dam of Bhakra was growing between the mountains. Men had shed blood and sweat there and some had died, he said. “These days the biggest temple and mosque and gurdwara is the place where man works for the good of mankind.” The water would make Punjab green. But behind the dam some 11,800 families lost their homes, and hundreds of them were still waiting for new land in 2023.",
+     "s": [
+      "p-nehru-bhakra54",
+      "k-outl-bhakra"
+     ]
+    },
+    {
+     "t": "It was not the only such place. On 13 January 1957 Nehru opened the dam of Hirakud across the Mahanadi in Orissa. It was to hold back the floods of the delta and bring water and light. More than 360 villages went under, and 26,561 families had to leave. They had been promised watered fields, schools and work. Only in 2017 did the government recognise the villages where many of their children live, at the edge of the water.",
+     "s": [
+      "k-iwp-hirakud"
      ]
     }
    ]
   },
   {
-   "h": "Steel first",
-   "d": "1955 and 1956",
+   "h": "The professor",
+   "d": "1954 to 1956",
    "p": [
     {
-     "t": "At Avadi, near Madras, the Congress named its goal in January 1955: a “socialist pattern of society”. The next year the state took over life insurance. The second plan followed a statistician from Calcutta, P. C. Mahalanobis. He wanted India to build its own machines, so steel came first. The Soviet Union helped to build the mill at Bhilai, West Germany the one at Rourkela, and Britain the one at Durgapur.",
+     "t": "The second plan was the work of a man without any training in economics. P. C. Mahalanobis was a statistician with an institute by a lake near Calcutta. He travelled to Moscow, London and America, collected advice and invited famous guests. His idea was simple. Whoever makes his own machines can later make everything else himself. So steel and heavy industry came first, in the hands of the state. Cloth, soap and bicycles would have to wait. In January 1955 the Congress had already named its goal at Avadi near Madras: a “socialist pattern of society”.",
+     "s": [
+      "k-menon-scroll",
+      "w-pcm",
+      "w-plans",
+      "w-licence"
+     ]
+    },
+    {
+     "t": "For his sums Mahalanobis wanted a machine that India did not have yet: a computer. He had seen one at Harvard in 1947. The Americans hesitated. “Notorious fellow traveler” of the Soviet Union, their embassy wrote about him in a secret paper. So he bought a smaller one in London. Early in 1956 it came to Calcutta in two crates, and it took two months to put it together. A second one was a present from Moscow. It could calculate “600 times faster than a single man”, a newspaper wrote.",
+     "s": [
+      "k-caravan-comp"
+     ]
+    },
+    {
+     "t": "The plan had to be loved as well. Films about it ran before every film in the cinema. Colleges had planning clubs. In 1956 even some fifty holy men met ministers in a Delhi temple, and a society of sadhus was founded to preach the plan. One economist on the official panel did not join in. B. R. Shenoy wrote a note of his own, alone against all the others. Too much money would be printed, he warned. Prices would rise, or the country would run out of foreign money.",
+     "s": [
+      "k-menon-mercatus",
+      "k-cato-shenoy"
+     ]
+    },
+    {
+     "t": "There was a doubter from abroad too. In the autumn of 1955 the American economist Milton Friedman came to advise the finance minister. In his paper he warned against putting the money into heavy industry at one end and handicrafts at the other, and forgetting the small factories in between. Later he made fun of the rule that no used cars could be brought in from abroad, while new ones were built in India at a high price. “We are too poor to buy second-hand motor vehicles from abroad, we must buy new ones at home!”",
+     "s": [
+      "p-friedman-india"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Steel in the rice fields",
+   "d": "1955 to 1959",
+   "p": [
+    {
+     "t": "At Bhilai in today’s Chhattisgarh there were rice fields and a few villages. In 1955 India signed an agreement with the Soviet Union, and hundreds of Russian engineers came. West Germany helped to build a second mill at Rourkela and Britain a third at Durgapur. In the years of the Cold War India took help from East and West alike. In 1959 President {rajendra-prasad|Rajendra Prasad} started the first furnace of Bhilai. A whole town grew around it. Once the iron went hard inside a furnace, because the new workers had made a mistake. British, German and American experts said that it had to be torn down. Four men from a Russian mill had it running again in twelve days.",
+     "s": [
+      "k-rbth-bhilai",
+      "w-bhilai",
+      "w-plans"
+     ]
+    },
+    {
+     "t": "Others paid for it with their homes. For Rourkela 32 villages had to go, and many of the people were Adivasis. “The entire population will, therefore, have immediately to be found alternative sites,” the government of Orissa announced in June 1955. Almost 2,500 families were moved for the mill alone, more for its dam. When the President came in February 1959 to start the first furnace there, they handed him a letter. Of some 16,000 people only 4,000 lived in the new colonies, they wrote, eight miles away from the work. They called the whole thing “fraud and fiasco”.",
+     "s": [
+      "k-rourkela50"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ask first",
+   "d": "1951 and after",
+   "p": [
+    {
+     "t": "What private firms could do was also part of the plan. By a law of 1951 a larger factory needed a licence, to open, to grow, to move or to make something new. “We are lacking in resources,” said the minister, Harekrushna Mahtab: nobody was to waste scarce steel and foreign money. And a few rich families should not own everything. The businessmen had sat on the committees that wrote the law, and at first they did not mind. Most of those who asked were given a licence, 1,142 of 1,440 by 1955.",
+     "s": [
+      "k-tif-licence",
+      "w-licence"
+     ]
+    },
+    {
+     "t": "But whoever had a licence had few rivals and no reason to hurry. Up to 80 offices had to agree to a new one. The Bajaj family wanted to build scooters with the Italian maker of the Vespa. In 1958 the first licence went to another man, and they waited two years for theirs. One maker was allowed to build about 2,000 scooters a year, though far more people wanted one. In the 1970s a buyer had to wait ten years for a Bajaj. Some paid for favours. {c-rajagopalachari|C. Rajagopalachari} found a name for it: the permit-licence raj.",
      "s": [
       "w-licence",
-      "p-ls-1956-05-23",
-      "w-plans",
-      "w-pcm",
-      "w-bhilai"
+      "k-menon-mercatus",
+      "k-bs-bajaj",
+      "k-tif-licence"
      ]
     }
    ]
   },
   {
    "h": "The son-in-law asks questions",
-   "d": "16 December 1957",
+   "d": "1957 and 1958",
    "p": [
     {
-     "t": "Feroze Gandhi was a member of the Congress and the husband of Nehru’s daughter Indira. In the Lok Sabha he showed how the new state insurance company had bought bad shares from a speculator, Haridas Mundhra, for more than a crore of rupees. It lost most of the money. The finance minister, T. T. Krishnamachari, had to go.",
+     "t": "In 1956 the state took over life insurance, and with it the savings of countless families. On 16 December 1957 Feroze Gandhi stood up in the Lok Sabha. He was a member of the Congress and the husband of Nehru’s daughter {indira-gandhi|Indira}. “Silence becomes a crime,” he said. On a single day in June the new corporation had bought shares for 1.25 crore rupees from a speculator named Haridas Mundhra, above the market price, in firms that were doing badly. Since then they had lost some 37 lakhs.",
      "s": [
+      "p-feroze57",
       "p-ls-1957-12-16",
       "w-mundhra",
+      "p-ls-1956-05-23"
+     ]
+    },
+    {
+     "t": "“That is not the fact,” the finance minister, T. T. Krishnamachari, had snapped when the question first came up. Now it was about the money of 55 lakh people who had put something aside for their families. The corporation should not have touched such firms “with a tadpole’s tail”, said Feroze Gandhi.",
+     "s": [
+      "n-time-mundhra58",
+      "p-ls-1957-12-16"
+     ]
+    },
+    {
+     "t": "Nehru ordered an inquiry. The judge M. C. Chagla held it in public, and found within weeks that the minister had to answer for what his ministry did. In February 1958 Krishnamachari resigned. Mundhra was arrested at dawn in a hotel in Delhi and later went to prison. He had also given money to the Congress for the elections.",
+     "s": [
+      "k-lhi-mundhra",
+      "n-time-mundhra58",
+      "w-ttk",
+      "n-bc-1958-02-09"
+     ]
+    },
+    {
+     "t": "The deal “was not entered into in accordance with business principles”, Nehru admitted to the House on 19 February. Yet he did not want to hear a word against state firms as such. His policy was right, he said, there was “not a shadow of doubt”. One newspaper saw more in it. “Nothing short of Indian democracy itself was on trial,” wrote the Hindustan Standard. A man of the ruling party had brought down one of its strongest ministers. Four years later Krishnamachari was a minister again.",
+     "s": [
+      "p-nehru-580219",
+      "n-time-mundhra58",
       "w-ttk"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The money runs out",
+   "d": "1957 and 1958",
+   "p": [
+    {
+     "t": "What Shenoy had feared came true within two years. Machines had to be bought abroad, the government spent more than it took in, and prices rose. In two years 563 crore rupees of foreign money were gone, Shenoy counted. By the summer of 1958 it looked as if India’s foreign money would be gone by the end of the year. In August the World Bank called five rich countries to Washington: the United States, Britain, West Germany, Canada and Japan. There was a gap of 350 million dollars for the next months alone, and they lent the money. From then on the group met again and again.",
+     "s": [
+      "w-plans",
+      "k-wb-consortium",
+      "k-cato-shenoy",
+      "k-shenoy-58"
+     ]
+    },
+    {
+     "t": "It was not only machines that India lacked. In August 1956 it signed an agreement with the United States on wheat, cotton and milk powder from the full American stores, worth 360 million dollars over three years. India could pay in its own rupees, and most of them came back to it for the second plan. In September 1958 it asked for more grain, for another 239 million dollars.",
+     "s": [
+      "p-frus-pl480-56",
+      "p-frus-pl480-58"
      ]
     }
    ]
@@ -89,12 +217,52 @@
    "d": "Summer 1959",
    "p": [
     {
-     "t": "{c-rajagopalachari|C. Rajagopalachari} had been the last governor-general of India and for most of his life a man of the Congress. In June 1959, at eighty, he announced a new party in Madras. It was called Swatantra, “free”. {n-g-ranga|N. G. Ranga} and {minoo-masani|Minoo Masani} joined him. It was against licences, high taxes and {#3-land-for-the-tiller|joint farms}. Nehru laughed at the “ghosts of the last century”.",
+     "t": "Some businessmen were uneasy too. In July 1956 A. D. Shroff, one of the men behind the plan of 1944, had started a Forum of Free Enterprise in Bombay. It was not for the old capitalism, he told the press, and it had nothing against rules. But wanting a reward for one’s effort was “legitimate and inherent in human nature”. The forum printed little booklets and held talks. A party it was not. For that somebody else was needed.",
+     "s": [
+      "p-shroff56",
+      "k-1991-forum",
+      "w-shroff"
+     ]
+    },
+    {
+     "t": "Rajagopalachari had been the last governor-general of India and for most of his life a man of the Congress. He was eighty. When the Congress decided at Nagpur for {#3-land-for-the-tiller|joint farms}, he had had enough. In June 1959 he met {minoo-masani|Minoo Masani}, {n-g-ranga|N. G. Ranga} and a few others in a hotel in Madras. He had written down 21 principles. He asked {jayaprakash-narayan|Jayaprakash Narayan} to lead them, who said no. What should the party be called? Conservative? Liberal? In the evening he told a public meeting: “The name is Swatantra Party!” Swatantra means free.",
      "s": [
       "r-masani-raju",
-      "w-rajaji",
-      "w-swatantra",
-      "k-bs-swat"
+      "k-dtnext-swatantra",
+      "w-rajaji"
+     ]
+    },
+    {
+     "t": "It wanted low taxes, no joint farms and as few licences as possible. Farmers with land came to it, retired officials and businessmen, and in Rajasthan and Orissa the old princes. Even the President was uneasy. That summer the papers reported a letter of Rajendra Prasad to the prime minister, full of doubts about joint farms and state trade. Nehru laughed at the new party and its “ghosts of the last century”.",
+     "s": [
+      "k-bs-swat",
+      "r-masani-raju",
+      "k-dtnext-swatantra",
+      "n-ew-1959-07-04"
+     ]
+    },
+    {
+     "t": "Nehru and Rajagopalachari had worked side by side in the Congress for decades. “He likes the Old Testament. I like the New Testament,” Nehru said in June 1959, when reporters asked what divided them. The writer Monica Felton told Rajagopalachari that if she were their mother, she would bang their two heads together. But it became sharper. The new party stood for “bad economics, bad sense, and bad temper”, Nehru said at the end of 1961.",
+     "s": [
+      "k-guha-rajaji3",
+      "w-rajaji"
+     ]
+    },
+    {
+     "t": "In August Masani opened its first convention in Bombay. They would lead the country back from Nehru to Gandhi, he said. In the election of 1962 its best known face was Gayatri Devi, the maharani of Jaipur. Her Hindi was not good. But she drove from village to village in an old Buick, and in a jeep where the road ended, and people came in crowds to see her. She got 1,92,909 of 2,46,516 votes. In Bihar the raja of Ramgarh flew from meeting to meeting in his own helicopter.",
+     "s": [
+      "r-masani-raju",
+      "w-gayatri",
+      "k-print-gayatri26",
+      "k-ht-jaipur",
+      "k-lhi-rajaji"
+     ]
+    },
+    {
+     "t": "Swatantra won 18 seats, and in the assemblies 207, more than the communists. In Bihar, Orissa, Rajasthan and Gujarat it now led the opposition. In 1967 it was the largest party against the Congress in the Lok Sabha.",
+     "s": [
+      "k-lhi-rajaji",
+      "w-swatantra"
      ]
     }
    ]
@@ -104,11 +272,19 @@
    "d": "Afterwards",
    "p": [
     {
-     "t": "In 1962 Swatantra won 18 seats, and in 1967 it was the largest party against the Congress in the Lok Sabha. In 1974 it was dissolved. The licences lasted much longer. Most of them went after 1991. In 2015 {narendra-modi|Narendra Modi} put another body, the NITI Aayog, in the place of the Planning Commission.",
+     "t": "When Nehru died in May 1964, his old opponent wrote about him: “Eleven years younger than me, eleven times more important to the nation.” He had fought him for ten years over his policies, he added. But Nehru alone could have put them right.",
+     "s": [
+      "k-guha-rajaji3"
+     ]
+    },
+    {
+     "t": "Rajagopalachari died in 1972, and two years later Swatantra was dissolved. The third plan fell far short of its goal, with {#3-china-war|a war}, {#4-war-1965|a second war} and a drought in its way. The licences lasted much longer than their fiercest critic. Most of them went {#8-reforms-1991|in 1991}. In 2015 {narendra-modi|Narendra Modi} put another body, the NITI Aayog, in the place of the Planning Commission. The dams still give water and power, and the mill of Bhilai still makes steel.",
      "s": [
       "w-swatantra",
+      "w-rajaji",
       "w-licence",
-      "w-plans"
+      "w-plans",
+      "w-bhilai"
      ]
     }
    ]
@@ -140,7 +316,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-bc-1958-02-09"
    ],
@@ -152,7 +328,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 8,
    "s": [
     "n-ew-1959-07-04"
    ],
@@ -567,6 +743,9 @@
   "deendayal-upadhyaya",
   "m-s-golwalkar",
   "narendra-modi",
-  "jawaharlal-nehru"
+  "jawaharlal-nehru",
+  "indira-gandhi",
+  "rajendra-prasad",
+  "jayaprakash-narayan"
  ]
 }

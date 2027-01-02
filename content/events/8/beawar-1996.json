@@ -1,5 +1,6 @@
 {
  "id": "beawar-1996",
+ "full": "2027-01-02",
  "chapter": 8,
  "n": 11,
  "state": "rajasthan",
@@ -25,68 +26,212 @@
  "oneLine": "Women from dry villages sit down under a tent roof in a small town of Rajasthan and stay for forty days. They want to see the bills of the government.",
  "story": [
   {
-   "h": "A wage that is too small",
-   "d": "1987 to 1994",
+   "h": "Six rupees",
+   "d": "1987 to 1989",
    "p": [
     {
-     "t": "{aruna-roy|Aruna Roy} was once a high official. In 1987 she moves with two friends into a hut in the village of Devdungri. Nearby, people dig for a drought relief work of the state and get less than the minimum wage. They want to see the list on which their work is written. The answer: that is a state secret.",
+     "t": "{aruna-roy|Aruna Roy} had been a high official in Delhi and had given it up. In 1987 she moved into a mud hut in the village of Devdungri in Rajasthan, together with the young Nikhil Dey and with Shankar Singh, a man who could make people laugh with puppets, and his family. Close by, 140 people were digging for an irrigation work of the state. The law said that each of them was owed eleven rupees a day. They were offered six.",
      "s": [
       "w-arunaroy",
-      "k-week-beawar"
+      "k-week-beawar",
+      "k-undp-raj"
      ]
-    }
-   ]
-  },
-  {
-   "h": "Reading aloud",
-   "d": "1990 to 1995",
-   "p": [
+    },
     {
-     "t": "In 1990 they found a union of workers and peasants, the MKSS. In December 1994 it calls a public hearing for the first time. Somebody has got hold of the official papers, and now they are read out in front of the whole village. Again and again the papers do not fit what the listeners know from their own eyes. On 5 April 1995 chief minister {bhairon-singh-shekhawat|Bhairon Singh Shekhawat} of the BJP promises in the assembly that everybody shall see such papers and copy them for a fee.",
-     "s": [
-      "k-undp-raj",
-      "w-mazdoorks",
-      "k-dte-beawar96"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Forty days",
-   "d": "6 April to 16 May 1996",
-   "p": [
-    {
-     "t": "A year later nothing has happened. On 6 April 1996 the villagers sit down in Beawar, in the middle of the election campaign. On the same day the government allows them to look into the papers, but not to copy them. They stay. Vegetable sellers bring vegetables, doctors come for nothing, a retired sweeper cleans the place every morning and gives five rupees a day. The villages around send wheat.",
-     "s": [
-      "k-undp-raj",
-      "k-dte-beawar96"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "A song, a slogan",
-   "d": "1996 and 1997",
-   "p": [
-    {
-     "t": "There is singing, puppet theatre and a mock procession, the “Ghotala Rath Yatra”, a chariot journey of swindles. After forty days the government appoints a committee, and the people go home. One of them, Sushila, is asked in Delhi later that year what a woman with so little schooling wants with such a law. Her answer becomes a slogan: “Hamara paisa, hamara hisaab”, our money, our accounts. In 1997 they sit in Jaipur for another 53 days, until the right to copies is there.",
-     "s": [
-      "k-undp-raj",
-      "k-week-beawar"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "A law for all",
-   "d": "2000 to 2026",
-   "p": [
-    {
-     "t": "Rajasthan passes a law of its own in 2000, under a government of the Congress. In 2002 the parliament in Delhi passes a weak one that never comes into force. On 12 October 2005 a strong one does. It gives everybody a right to information. Now any citizen may question an office. A new law on data, passed in 2023, takes a piece away from it. Whether it may do so is before the Supreme Court.",
+     "t": "They had not done enough, it was said. Yet some had done all that was asked, and nobody had ever come to measure it. So they asked to see the list on which their work was written down. That was not possible, they were told. It was a secret of the state, by a law of the British from 1923. The workers refused the money. After two years an office in Jaipur admitted that they were right. They were paid nine rupees.",
      "s": [
       "k-week-beawar",
+      "k-undp-raj"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A thousand people from 27 villages",
+   "d": "1990 and 1991",
+   "p": [
+    {
+     "t": "A policeman from the area brought the three to its villages, Lal Singh, who had been dismissed because he did not want constables to be used as house servants. In the village of Sohangarh a former lord held more than 1,500 acres to which he had no right. They helped the villagers to get it back, and a cooperative of women planted it.",
+     "s": [
+      "k-undp-raj",
+      "k-week-beawar"
+     ]
+    },
+    {
+     "t": "On 1 May 1990 a thousand people from 27 villages founded the Mazdoor Kisan Shakti Sangathan, the MKSS, a union of workers and peasants. Its speakers still live on the minimum wage of a farm labourer today. They first tried it with hunger strikes. In 1991 the police broke one up in the small town of Bhim on the fifth day. After that the MKSS went hungry no more. It was looking for another way.",
+     "s": [
+      "k-undp-raj",
+      "k-week-beawar",
+      "l-scroll-aroy"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The house without a roof",
+   "d": "2 December 1994",
+   "p": [
+    {
+     "t": "In the village of Kot Kirana they found it. Somebody had got hold of the papers of the village council. On 2 December 1994 everybody came together, and the papers were read aloud. First came the list of the workers. This one had never been there, people called out. That one had long been dead. And that one nobody knew.",
+     "s": [
+      "k-undp-raj",
+      "k-sem-account"
+     ]
+    },
+    {
+     "t": "Then it was the turn of a new house for the land clerk. It was finished, the papers said. The bill for the roof was read out, then the one for the doors and windows. But everybody knew the house, and it had nothing but holes in those places. They laughed until they grew angry. A few days later people came together in Bhim. There a company had collected 36 lakh rupees from the offices. It existed only on paper, and it belonged to the wives and relatives of officials.",
+     "s": [
+      "k-undp-raj",
+      "k-sem-account"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Fifteen hundred rupees",
+   "d": "January to summer 1995",
+   "p": [
+    {
+     "t": "The village clerks went on strike, so that nobody else could look into their books. It did not help them. In January 1995, two days after the reading in Jawaja, five Dalit families got back 1,500 rupees each that had been kept from them. But elsewhere witnesses were threatened, and some Dalits were beaten. Even some of the newly elected heads of the villages, women among them, turned against the people who read aloud.",
+     "s": [
+      "k-undp-raj",
+      "k-sem-account"
+     ]
+    },
+    {
+     "t": "On 5 April 1995 chief minister {bhairon-singh-shekhawat|Bhairon Singh Shekhawat} of the BJP stood up in the assembly in Jaipur. Everybody should be allowed to see the bills and the lists of workers, he promised, and to copy them for a fee. Whoever had stolen was to pay it back. The next day it was in the papers. Then a year went by, and no order came.",
+     "s": [
+      "k-undp-raj",
+      "k-dte-beawar96"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A tent at the gate",
+   "d": "6 April 1996",
+   "p": [
+    {
+     "t": "On 6 April 1996, in the middle of the election campaign, 250 people sat down under a tent roof at the Chang Gate in the town of Beawar. More than half were women, and some had babies in their laps. They had sacks of grain with them. They had gone through the villages beforehand, and every family had given five kilos and a few days of its time. On the same day the government gave way by half. Anybody might look at the papers and take notes in pencil. But nobody might copy them.",
+     "s": [
+      "k-undp-raj",
+      "l-scroll-aroy",
+      "k-sem-account",
+      "k-dte-beawar96"
+     ]
+    },
+    {
+     "t": "For the people in the tent the copy was the one thing that counted. They had the government’s order printed and sold it, 500 times in five days. And they stayed where they were.",
+     "s": [
+      "k-dte-beawar96",
+      "k-sem-account"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The sweeper comes at half past five",
+   "d": "April and May 1996",
+   "p": [
+    {
+     "t": "Nobody had reckoned with the town. The vegetable sellers brought potatoes and tomatoes, and the man who had hired out the tent took only half the price. Doctors came and asked for no money. A retired sweeper was there at half past five every morning, cleaned the place and put down five rupees. What had been given stood on a board every day, to the last rupee. At the end it was about 46,000 rupees and 2,000 kilos of wheat.",
+     "s": [
+      "k-undp-raj",
+      "l-scroll-aroy",
+      "k-cv-beawar24"
+     ]
+    },
+    {
+     "t": "There was singing, and Shankar Singh’s puppets talked. {l-k-advani|L. K. Advani} had once driven through the land in a chariot {#8-rath-yatra-1990|for the temple}. Shankar Singh drove a chariot too, the “Ghotala Rath Yatra”, the journey of the swindles. Famous journalists came from Delhi. We will know, we will live, wrote one of them, Prabhash Joshi, above his article. Candidates of all parties except the BJP promised their help.",
+     "s": [
+      "k-week-beawar",
+      "k-undp-raj",
+      "w-mazdoorks"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A question to Sushila",
+   "d": "May to August 1996",
+   "p": [
+    {
+     "t": "On 14 May the government announced a committee. Two days later, after forty days, the people went home. In the summer the committee wrote that copies should be allowed, for five rupees a page. Its report on the right to information was at once declared secret. Somebody passed it on to the MKSS all the same.",
+     "s": [
+      "k-undp-raj"
+     ]
+    },
+    {
+     "t": "Meanwhile judges, journalists and officials sat together in Delhi and worked on a law for all of India. Sushila from the villages was there too. She had gone to school for four years. What did a woman like her want with such a law, she was asked. When she sent her son to the market with ten rupees, she asked him afterwards what he had spent it on, she answered. The government spent huge sums in the name of people like her. Why should she not ask there too? She put it in four words: “Hamara paisa, hamara hisaab.” Our money, our accounts.",
+     "s": [
+      "k-week-beawar",
+      "k-tbi-devdungri",
+      "k-undp-raj"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A law that nobody had heard of",
+   "d": "26 May to 14 July 1997",
+   "p": [
+    {
+     "t": "The chief minister repeated his promise several times, and no order came. In May 1997 they sat down in the street again, this time in Jaipur, right in front of the seat of the government. Now it was to come on 3 June. Instead there was another committee. They stayed for 53 days. The journalist Kuldip Nayar wrote to the Prime Minister that what was being stolen in the villages could be more than {#8-lalu-1997|the fodder money of Bihar}.",
+     "s": [
+      "k-undp-raj",
+      "n-bs-1997-06-23"
+     ]
+    },
+    {
+     "t": "On 14 July the deputy chief minister had a surprise. The rule had long been in force, he said. It had been printed in the official gazette in December, half a year earlier. Villagers might copy the papers of their councils. Nobody had thought of telling them. They packed up their tent and went home with it.",
+     "s": [
+      "k-undp-raj",
+      "n-bs-1997-06-23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From the village to Delhi",
+   "d": "2000 to 2005",
+   "p": [
+    {
+     "t": "In 2000 Rajasthan got a real law, under a government of the Congress. Even so the people of the village of Janawad had to fight for a year until they had the papers of their own council in their hands. In April 2001 they were read aloud, and then the state had everything checked. Many of the works that had been paid for could not be found.",
+     "s": [
+      "k-week-beawar",
+      "k-undp-raj",
+      "k-tbi-devdungri"
+     ]
+    },
+    {
+     "t": "In December 2002, when {atal-bihari-vajpayee|Atal Bihari Vajpayee} governed, the parliament in Delhi passed one as well. But it was weak, and the day on which it was to begin was never fixed. Then the government changed. Aruna Roy now sat on a council that advised it. {#10-information-2005|The new law} came into force on 12 October 2005. For ten rupees anybody in India may ask an office a question, and it has thirty days for the answer.",
+     "s": [
       "k-chri-rti",
-      "k-ll-rti26"
+      "w-arunaroy",
+      "k-nyaaya-rti"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who reads aloud today",
+   "d": "2005 to today",
+   "p": [
+    {
+     "t": "In a single year, 2023 to 2024, 17.5 lakh questions were counted. But more than four lakh complaints are waiting at the commissions that are to enforce the answers. In one state it takes over five years until one is heard. And a law passed in 2023 lets offices keep back whatever has to do with a person, even if it concerns everybody. “Instead of using a chisel, they have used a sledgehammer,” a lawyer for those who are against it told the Supreme Court in February 2026. It passed the question on to more judges. In December they were to hear it.",
+     "s": [
+      "k-tbi-devdungri",
+      "k-dte-rti20",
+      "k-ll-rti26",
+      "k-egov-dpdp26",
+      "k-chambers-dpdp"
+     ]
+    },
+    {
+     "t": "In April 2015 the people of the MKSS came back to the Chang Gate. They hung up pictures of the forty days in the street, and a museum is to remind people of them. In October 2024 Beawar was to have a festival of democracy. It was a small struggle, as many saw it, the old editor Nikhil Chakravartty had said in the tent in 1996. But great changes could come of it.",
+     "s": [
+      "w-mazdoorks",
+      "k-cv-beawar24"
      ]
     }
    ]
@@ -330,7 +475,7 @@
     "q": "The BJP promised it in 1995. Why did people have to sit in the street for 93 days?",
     "a": "Because the promise was not kept. In June 1997 a business paper counted: more than two years, several repetitions and no order. When one was found, it had been in the official gazette for half a year, and nobody had told the people. The law of 2002, of which Organiser is proud, never came into force. The laws of the states before 2005 were passed under other parties, a campaigner counts. A good sentence about corruption is not yet a paper that one may copy.",
     "s": [
-     "k-bs-rti97",
+     "n-bs-1997-06-23",
      "k-undp-raj",
      "k-chri-rti",
      "k-week-nayak26"
@@ -367,6 +512,19 @@
   "aruna-roy",
   "bhairon-singh-shekhawat",
   "atal-bihari-vajpayee",
-  "narendra-modi"
+  "narendra-modi",
+  "l-k-advani"
+ ],
+ "news": [
+  {
+   "at": 8,
+   "s": [
+    "n-bs-1997-06-23"
+   ],
+   "h": "Promise On Right To Information Lands Shekhawat In Trouble",
+   "t": [
+    "Chief Minister Bhairon Singh Shekhawat has promised such access on several occasions, but has not yet issued the necessary orders."
+   ]
+  }
  ]
 }

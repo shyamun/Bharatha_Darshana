@@ -1,5 +1,6 @@
 {
  "id": "punjab-1961",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 9,
  "state": "punjab",
@@ -39,14 +40,43 @@
  "story": [
   {
    "h": "A wish refused",
-   "d": "1955 – 1959",
+   "d": "1955 – 1956",
    "p": [
     {
-     "t": "Nearly every big language now has a state of its own, but not {#2-punjab-language|Punjabi}. The commission for the {#3-new-map|new map} of India says no. The Akali Dal, the party of the Sikhs, calls for protest, and thousands go to jail. In 1956 it accepts a middle way: one Punjab with two regions. A year later others fill the jails, this time for Hindi. Many Hindus who speak Punjabi at home name Hindi as their language.",
+     "t": "Nearly every big language had a state of its own by now, but not {#2-punjab-language|Punjabi}. In 1955 the commission for the {#3-new-map|new map} of India said no. Even the slogan for a Punjabi state was forbidden for a while, and 12,000 Sikhs went to jail for shouting it. One night that July the police forced their way into the grounds of the Golden Temple and took away even the cooks. Eight days later the ban was lifted, and the chief minister went to the temple and said that he was sorry.",
+     "s": [
+      "w-suba",
+      "k-eos-suba"
+     ]
+    },
+    {
+     "t": "Why not Punjabi? It was too near to Hindi, the commission had found, and both were understood everywhere in the state. “While others got States for their languages, we lost even our language”, said {hukam-singh|Sardar Hukam Singh}. In February 1956 the Congress held its great meeting in Amritsar. The Sikhs answered with a march of their own. More than 100,000 people walked through the main streets, eight abreast, for five hours. One of their leaders stood in a jeep with his arm in a sling and called to them to keep in step.",
      "s": [
       "w-suba",
       "k-eos-suba",
-      "p-ls-1961-08-29"
+      "p-ls-1961-08-29m"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two tongues in one house",
+   "d": "1956 – 1960",
+   "p": [
+    {
+     "t": "In 1956 the Akali Dal, the party of the Sikhs, took a middle way: one Punjab with two regions. A year later others filled the jails, this time for Hindi. Every child was to learn both languages at school, and in the Hindi half of the state many parents did not want that. The Arya Samaj, a movement of Hindu reformers, led them, and the Jana Sangh helped. By one count nearly 15,000 went to prison, most of them from around Rohtak. In December 1957 it was called off. Many Hindus who spoke Punjabi at home named Hindi as their language. They feared that a Punjabi state would be a Sikh state. Delhi feared the same.",
+     "s": [
+      "w-suba",
+      "k-eos-suba",
+      "p-ls-1961-08-29",
+      "n-ew-1960-10-01",
+      "k-trib-hindi57"
+     ]
+    },
+    {
+     "t": "So two brothers in one house could have two mother tongues. That happened when one was a Sikh and the other a Hindu, wrote The Economic Weekly in 1960. {tara-singh|Master Tara Singh}, the old leader of the Akalis, was open about his own fear. The two peoples were alike, he said. “We believe in the affinity, but dare not acknowledge it lest the Hindus should absorb us.”",
+     "s": [
+      "k-ew-twolang60"
      ]
     }
    ]
@@ -56,11 +86,33 @@
    "d": "May – December 1960",
    "p": [
     {
-     "t": "{tara-singh|Master Tara Singh} calls for a march on Delhi. On the night of 24 May the police take him from his house in Amritsar. A preacher, {sant-fateh-singh|Sant Fateh Singh}, leads on from the Golden Temple. Day after day men walk out and let themselves be arrested. The chief minister, {partap-singh-kairon|Partap Singh Kairon}, is a Sikh too, and he does not give way. On 9 October the police shoot at prisoners in the jail of Bathinda. Four men die.",
+     "t": "Tara Singh had led the Akalis for thirty years. He was born a Hindu, became a Sikh as a schoolboy and then a schoolmaster; in 1947 he had shouted “Death to Pakistan” in the streets of Lahore. In 1960 he called for a march on Delhi. On the night of 24 May the police took him from his house in Amritsar. A preacher, {sant-fateh-singh|Sant Fateh Singh}, led on from the Golden Temple.",
+     "s": [
+      "k-eos-tara",
+      "k-eos-suba",
+      "w-suba"
+     ]
+    },
+    {
+     "t": "Two days before, a large meeting in Amritsar had called for the new state. A Hindu, Pandit Sundar Lal, had been in the chair, and a Muslim, Saifuddin Kitchlew, had opened it. It was to show that this was about a language. On 29 May the march to Delhi set out from the temple without its leader. The government forbade it to enter the capital. On 12 June Sikhs gathered there in the old gurdwara of Sis Ganj, and the police drove them back with sticks and tear gas.",
      "s": [
       "k-eos-suba",
+      "w-suba"
+     ]
+    },
+    {
+     "t": "Day after day eleven people walked out of the temple and let themselves be arrested. By the end of the year 30,000 had been in jail, said the government; 57,129, said the Akalis. The chief minister, {partap-singh-kairon|Partap Singh Kairon}, was a Sikh too, and he did not give way. On 9 October the police shot at prisoners in the jail of Bathinda. Four men died.",
+     "s": [
       "w-suba",
+      "k-eos-suba",
       "k-eos-kairon"
+     ]
+    },
+    {
+     "t": "“Throttling of popular sentiment may generate explosive heat”, warned The Statesman in July. In September a boy of ten was killed by the police in Karnal. On 24 November Delhi saw it with its own eyes. Loudspeakers shouted from a gurdwara close to Parliament. Some threw sand into the eyes of the policemen, and then bricks, glass and broken furniture flew. {jawaharlal-nehru|Nehru} was greeted with the same cry in the hills at Nainital. “Go to your Punjabi Suba”, he called back.",
+     "s": [
+      "w-suba",
+      "p-ls-1960-12-05"
      ]
     }
    ]
@@ -70,11 +122,23 @@
    "d": "18 December 1960 – 9 January 1961",
    "p": [
     {
-     "t": "Fateh Singh stops eating. A red lamp burns above his hut: as long as it shines, he is alive. {jawaharlal-nehru|Nehru} calls Punjabi the main language of Punjab, but he promises no new state. Tara Singh is let out of jail, meets Nehru and tells the Sant to stop. After 22 days Fateh Singh drinks a glass of juice. He meets Nehru three times. Nothing comes of it.",
+     "t": "Then Fateh Singh stopped eating. He was a big man of 260 pounds, and lay in a small hut in the temple. A red lamp burned above it: as long as it shone, he was alive. Long lines of people walked past. He spoke of the language, not of the faith. “We do not seek a Sikh-majority area”, he said. “We are not concerned about percentages.”",
      "s": [
       "n-tm-1961-01-06",
-      "w-suba",
       "k-eos-suba"
+     ]
+    },
+    {
+     "t": "Nehru called Punjabi the main language of Punjab, but he promised no new state. Tara Singh was let out of jail, met Nehru and told the Sant to stop. After 22 days Fateh Singh drank a glass of juice. He met Nehru three times that spring. They were friendly with each other, and nothing came of it.",
+     "s": [
+      "k-eos-suba",
+      "w-suba"
+     ]
+    },
+    {
+     "t": "The people of Amritsar were not pleased. When Tara Singh spoke in the temple grounds, they heckled him: why had he let the Sant stop? He offered to leave India and public life for good, if that would bring the state. Nehru did not trust him. How could he put power “into the hands of the enemies”, he is said to have asked. In June some fifty leaders of the Akalis were arrested again.",
+     "s": [
+      "w-suba"
      ]
     }
    ]
@@ -84,11 +148,42 @@
    "d": "15 August – 1 October 1961",
    "p": [
     {
-     "t": "Now Tara Singh himself lies on a cot in the Golden Temple, 76 years old. A swami in Delhi fasts against him. In Parliament Nehru, whose mother came from Lahore, calls himself half a Punjabi. He offers a university for the language and an inquiry into complaints. But he wants no second partition of Punjab. {hukam-singh|Sardar Hukam Singh}, once an Akali, asks for peace between Hindus and Sikhs first. On 1 October the old man drinks lemon juice with honey.",
+     "t": "Now it was Tara Singh’s turn. He had to do it himself this time, “just to avoid looking a coward”, wrote a letter in The Economic Weekly. Before the Akal Takht, the highest seat of the Sikhs, he vowed to have the state or to die. He was 76. On 15 August, Independence Day, he lay down on a string cot in the courtyard of the temple. “I will have Punjabi Suba or death.”",
+     "s": [
+      "n-ew-1961-09-16",
+      "n-tm-1961-09-22",
+      "k-eos-suba",
+      "w-suba"
+     ]
+    },
+    {
+     "t": "He took nothing but water with salt. Twice a day a bulletin told the country how he was. His vow set off others. In Delhi a Hindu monk, Swami Rameshwaranand, began to starve against the new state, and in Amritsar a yogi did the same. In Rajasthan a farmer ate nothing for two weeks because of a line between two villages. Fateh Singh travelled to Delhi and sat with Nehru on three evenings. Their talks were “frank and friendly”, and they agreed on nothing.",
      "s": [
       "n-tm-1961-09-22",
+      "p-ls-1961-08-28n"
+     ]
+    },
+    {
+     "t": "At the end of August Parliament spent two days on him. Nehru, whose mother came from Lahore, called himself half a Punjabi. He offered a university for the language and an inquiry into complaints, and he wrote to the old man and asked him to eat. But he wanted no second partition of Punjab, and no state won by hunger. Others would lie down next. {balraj-madhok|Balraj Madhok} of the Jana Sangh wanted him arrested. The communist {hiren-mukerjee|Hiren Mukerjee} asked whether “a rightful principle” should be refused because the wrong people stood up for it. Hukam Singh, once an Akali, had fought for that state himself. “Communal harmony between Hindus and Sikhs is more dear to me”, he said now.",
+     "s": [
       "p-ls-1961-08-28",
       "p-ls-1961-08-29",
+      "n-tm-1961-09-22"
+     ]
+    },
+    {
+     "t": "“Wrong means could not lead to right results”, Nehru had told the Sant. And no state of India had only one language. A member from the Hindi half of Punjab counted for the house what the Sikhs already had: the chief minister, the head of the police and the Speaker of the assembly. Another, Siva Raj, sat there for the lowest castes. He looked at both communities. The Sikhs were afraid of losing their weight, he said, but the Hindus who fought for Hindi thought of their community too. Hardly any demand in India was free of that.",
+     "s": [
+      "p-ls-1961-08-28n",
+      "p-ls-1961-08-29m"
+     ]
+    },
+    {
+     "t": "By the middle of September Tara Singh was too weak to put his palms together for a greeting. Go-betweens travelled back and forth. Outside Amritsar life went on. “Suba agitation fails to enthuse people”, a letter from Punjab was headed. At last there was a paper: a commission would look into the complaints of the Sikhs. On 1 October, the 48th day, the Maharaja of Patiala and Fateh Singh gave him lemon juice with honey, and he drank.",
+     "s": [
+      "n-tm-1961-09-22",
+      "n-ew-1961-09-16",
+      "n-ew-1961-10-07",
       "k-eos-suba"
      ]
     }
@@ -99,25 +194,49 @@
    "d": "November 1961",
    "p": [
     {
-     "t": "He had taken his vow before the Akal Takht, the highest seat of the Sikhs. Now he is alive, and there is no state. Five elders look into it. On 29 November they find him guilty. For a month he must say an extra prayer each day. For five days he must clean the shoes of the worshippers and wash dishes. Fateh Singh washes dishes too.",
+     "t": "He had sworn to die or to win. Now he was alive, and there was no state. Many Sikhs said that he had backed down and broken a solemn oath. So five elders were named to judge him, as the old custom asks. They took five days.",
      "s": [
       "k-eos-suba",
+      "w-suba",
+      "w-tara"
+     ]
+    },
+    {
+     "t": "On 29 November they found him guilty. For a month he had to say an extra prayer each day. He had to have the holy book read from end to end without a pause, and to give sweet food for 125 rupees. And for five days the old leader cleaned the shoes of the worshippers, and washed dishes in the kitchen. Fateh Singh washed dishes too, for his own fast had also ended without a state.",
+     "s": [
+      "k-eos-suba",
+      "w-suba"
+     ]
+    },
+    {
+     "t": "Newspapers all over the country printed the picture: the old leader over the shoes of other people. Some hearts softened. But he never had his old power again.",
+     "s": [
       "w-suba"
      ]
     }
    ]
   },
   {
-   "h": "Afterwards",
+   "h": "What came of it",
    "d": "1962 – 1966",
    "p": [
     {
-     "t": "In February 1962 the commission of the judge S. R. Das reports: Sikhs are not treated worse than others. The Akali Dal had given it no evidence. Fateh Singh breaks with Tara Singh and leads the movement on. Kairon resigns in 1964 and is shot dead in 1965. On 1 November 1966 a Punjab of the Punjabi language is born, and {#state-haryana|Haryana} beside it.",
+     "t": "In February 1962 the commission of the judge S. R. Das reported: Sikhs were not treated worse than others. The Akali Dal had not liked its members and had given it no evidence. One promise was kept. In the same year a university for Punjabi opened in an old palace at Patiala. Tara Singh’s time was over. That summer Fateh Singh broke with him, and by 1965 he had won the gurdwaras too, by 90 seats to 45. Kairon resigned in 1964 and was shot dead on the road in 1965.",
      "s": [
       "k-eos-suba",
       "w-fateh",
       "w-kairon",
-      "w-haryana"
+      "k-eos-tara"
+     ]
+    },
+    {
+     "t": "What the fasts had not brought, {#4-war-1965|a war} did. In September 1965 Sikh soldiers and farmers stood in the front line against Pakistan, and afterwards it was hard to call the Sikhs a danger. A committee of Parliament, led by Hukam Singh, said yes. On 1 November 1966 a Punjab of the Punjabi language was born, and {#4-haryana-1967|Haryana} beside it. “A handsome baby has been born into my household”, said Fateh Singh. Tara Singh saw it. He died a year later, at 82.",
+     "s": [
+      "w-suba",
+      "k-eos-suba",
+      "p-suba-report",
+      "w-haryana",
+      "k-lhi-tarasingh"
      ]
     }
    ]
@@ -142,7 +261,7 @@
    }
   },
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-ew-1960-10-01"
    ],
@@ -161,7 +280,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 4,
    "s": [
     "n-tm-1961-01-06"
    ],
@@ -179,7 +298,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-ew-1961-09-16"
    ],
@@ -191,7 +310,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-tm-1961-09-22"
    ],
@@ -202,7 +321,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-ew-1961-10-07"
    ],

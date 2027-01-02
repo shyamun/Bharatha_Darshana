@@ -1,5 +1,6 @@
 {
  "id": "election-1967",
+ "full": "2027-01-01",
  "chapter": 4,
  "n": 5,
  "when": "February 1967 to March 1969",
@@ -64,64 +65,159 @@
  "care": "The police shot at a crowd in Jaipur in March 1967, and people died. We do not name them. The seat numbers of the parties changed from week to week, because members changed sides. We give them for the day of the result.",
  "story": [
   {
-   "h": "A tired party asks for votes",
-   "d": "1965 to February 1967",
+   "h": "A tired country",
+   "d": "1965 to January 1967",
    "p": [
     {
-     "t": "Two wars, two dry years and a cut in the value of the rupee lie behind India. Prices climb, and there is {#4-hunger-1966|hunger} in Bihar. {ram-manohar-lohia|Ram Manohar Lohia} the socialist has an idea for the opposition. In every election so far more than half the votes went to other parties, but they were split. If its rivals stop fighting each other, they can beat it.",
+     "t": "Two wars, two years without rain and a cut in the value of the rupee lay behind India. In Bihar people went {#4-hunger-1966|hungry}. Grain had become 17 per cent dearer within a year, and a worker spent more than half of his wages on food. On Republic Day 1967 the old President, Sarvepalli Radhakrishnan, spoke to the nation for the last time. He complained of “widespread incompetence and the gross mismanagement of our resources”. These were hard words about his own government. The next day the steel maker J. R. D. Tata spoke of a “mood of frustration and despair”.",
      "s": [
       "n-tm-1967-03-10",
+      "k-khare-67"
+     ]
+    },
+    {
+     "t": "The Congress had ruled in Delhi for twenty years and in nearly every state. But in no election had it won half of the votes. Its rivals always stood against one another, and so the biggest party took the seat. The socialist {ram-manohar-lohia|Ram Manohar Lohia} had an idea. If the others stopped fighting each other, they could beat it. In 1963 he had even spoken for {deendayal-upadhyaya|Deendayal Upadhyaya} of the Jana Sangh, and Upadhyaya for him. Some socialists later called it a blunder.",
+     "s": [
       "l-smohan-lohia10",
       "l-pratap-noncong18",
+      "k-lhi-lohia",
       "w-ge67"
      ]
     }
    ]
   },
   {
-   "h": "Giants fall",
-   "d": "February 1967",
+   "h": "A stone at a meeting",
+   "d": "January and February 1967",
    "p": [
     {
-     "t": "The Congress wins 283 of 520 seats in the Lok Sabha. It had 361. In Madras the president of the party, {k-kamaraj|K. Kamaraj}, loses his home town by 1,285 votes to P. Seenivasan of the DMK. In Bombay {george-fernandes|George Fernandes}, a union leader of 36, beats the minister S. K. Patil. {indira-gandhi|Indira Gandhi} stays Prime Minister and has to take her rival {morarji-desai|Morarji Desai} as her deputy.",
+     "t": "{indira-gandhi|Indira Gandhi} had been Prime Minister for a year. She flew from meeting to meeting, and not everybody was friendly. In Orissa a stone hit her in the face and broke her nose. She held the end of her sari over the blood and went on speaking. This was no insult to her, she said, but an insult to the country. The Election Commission remembers a campaign “marked by a degree of tension”. Meetings were broken up. In Madras and West Bengal the parties wrote rules for themselves, so that it would not get worse.",
      "s": [
-      "w-ge67",
-      "w-virudhunagar",
-      "w-kamaraj",
-      "w-georgef",
-      "w-indira"
+      "k-patrika-nose26",
+      "k-eci-leap74"
+     ]
+    },
+    {
+     "t": "Few expected the Congress to fall. “The Opposition has been competing against itself rather than against the Congress”, wrote Chanchal Sarkar in The Spectator of London. Neville Maxwell of The Times saw something darker. This was “the fourth, and surely last, general election”, he wrote. “The great experiment of developing India within a democratic framework has failed.” In the end, he thought, only the army would be left to keep order. Sarkar did not believe that. India “will endure and so will her democracy”, he wrote.",
+     "s": [
+      "n-spec-sarkar67",
+      "k-guha-maxwell"
      ]
     }
    ]
   },
   {
-   "h": "New masters",
-   "d": "March to July 1967",
+   "h": "Giants fall",
+   "d": "17 February to early March 1967",
    "p": [
     {
-     "t": "Within weeks others govern in Kerala, Madras, West Bengal, Orissa, Punjab and Bihar. In Madras {c-n-annadurai|C. N. Annadurai}’s DMK rules alone. Elsewhere it takes many parties. In Bihar communists, socialists and the Jana Sangh sit in one cabinet. In Haryana, in Uttar Pradesh and in Madhya Pradesh the Congress wins, or nearly wins, and then loses its own men. {charan-singh|Charan Singh} walks out with his followers and becomes chief minister in Lucknow.",
+     "t": "India voted from 17 to 21 February, for Parliament and for the states on the same days. About 150 million people came, more than ever before, and some 25 million of them could vote for the first time. Helpers counted the papers by hand. In Madras the president of the Congress, {k-kamaraj|K. Kamaraj}, lost in his own home town, Virudhunagar. “I can lie down and yet win”, he is said to have told people. P. Seenivasan, a student leader of the DMK, beat him by 1,285 votes.",
+     "s": [
+      "w-ge67",
+      "n-tm-1967-03-03",
+      "n-spec-wilson67",
+      "w-virudhunagar",
+      "w-kamaraj",
+      "k-dtn-1967"
+     ]
+    },
+    {
+     "t": "In Bombay the minister S. K. Patil was called the uncrowned king of the city. A union leader of 36 stood against him, {george-fernandes|George Fernandes}. He had led a strike of the city’s workers. On the walls of Bombay his people painted: Patil can be defeated. He won with 48 per cent of the votes, and the papers named him the giant killer. In another part of Bombay {v-k-krishna-menon|V. K. Krishna Menon} lost his old seat. TIME counted five beaten ministers and four beaten heads of states.",
+     "s": [
+      "w-georgef",
+      "k-quint-gfbombay",
+      "n-spec-wilson67",
+      "n-tm-1967-03-03"
+     ]
+    },
+    {
+     "t": "The Congress had 283 of 520 seats in the Lok Sabha. Before, it had had 361. Its share of the votes had gone down much less, from 44.7 to 40.8 per cent. It could still govern in Delhi, but only just. The Swatantra Party came second with 44 seats, the Jana Sangh had 35. In Gujarat Swatantra beat the Congress by one seat, in Delhi the Jana Sangh took six of seven. “We have proved to the world that we have a fair and free election”, said Indira Gandhi.",
+     "s": [
+      "w-ge67",
+      "n-tm-1967-03-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A rival in the cabinet",
+   "d": "March 1967",
+   "p": [
+    {
+     "t": "Who should lead now? {morarji-desai|Morarji Desai} wanted it, as he had the year before. Most of the strong men who had wanted to be rid of her had lost their own seats. The heads of the states liked a weak Prime Minister better than a strict one. “Enough blood has flowed already”, one of them told TIME. They found a way out. Indira Gandhi stayed Prime Minister, and Desai became her deputy. On 13 March the new government took its oath. Three days later 487 members took theirs in the Lok Sabha, 196 of them in Hindi, 131 in English and 35 in Tamil.",
+     "s": [
+      "n-tm-1967-03-10",
+      "w-indira",
+      "w-ge67",
+      "p-lsb-0401"
+     ]
+    },
+    {
+     "t": "Why had it gone so badly? Hiranmay Karlekar, who wrote for the students’ paper of Harvard, gave his reasons. There was too little food, and everything cost more. Madras was afraid of {#4-hindi-1965|Hindi}. In the north {#4-cow-march-1966|the quarrel about the cow} had brought votes to the Jana Sangh. And after twenty years in power the Congress had grown “smug and arrogant”. Some of its people had helped the other side in secret. Karlekar called it “the end of an era in Indian politics”.",
+     "s": [
+      "n-crimson67"
+     ]
+    },
+    {
+     "t": "What came next? Dick Wilson of The Spectator saw no move to one side or the other. India had become “more local”, he found. In one state the landlords and princes had won, in the next the communists, in the third a party that spoke for the Tamil language. TIME heard more anger at the old party than love for a new one. It was a warning, the magazine wrote, “to either get India moving or get out”.",
+     "s": [
+      "n-spec-wilson67",
+      "n-tm-1967-03-10",
+      "n-tm-1967-03-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "New masters in the states",
+   "d": "March 1967",
+   "p": [
+    {
+     "t": "The real change came in the states. In Madras {c-n-annadurai|C. N. Annadurai} {#4-tamil-nadu-1967|formed a government of the DMK alone}. In Kerala the communist {e-m-s-namboodiripad|E. M. S. Namboodiripad} {#4-kerala-1967|came back to power} with several partners. In Calcutta Ajoy Mukherjee, who had left the Congress, led {#4-west-bengal-1967|a front of some fourteen parties}, and {jyoti-basu|Jyoti Basu} sat beside him. In Orissa R. N. Singh Deo, once a prince, governed with a group of former Congress people. In Punjab Gurnam Singh of the Akali Dal had seven parties behind him and hardly one vote to spare.",
      "s": [
       "w-svd",
-      "w-bihar67",
-      "w-raobirender",
-      "w-gnsingh",
-      "w-rnsingh",
-      "w-ems",
       "w-madras67",
+      "w-ems",
       "w-wb67",
+      "k-ray-asj67",
+      "w-rnsingh",
       "w-gurnam"
+     ]
+    },
+    {
+     "t": "Nowhere was the mixture as bold as in Bihar. On 5 March Mahamaya Prasad Sinha became chief minister there. Socialists, communists and men of the Jana Sangh sat at one table. Before the vote the CPI had refused any front with the Jana Sangh. Now it wrote that the people would not understand if the party stayed away. Power passed from hand to hand in peace, in one state after the other. Only Jaipur was different.",
+     "s": [
+      "w-bihar67",
+      "l-cpi-rev67",
+      "k-ray-asj67"
      ]
     }
    ]
   },
   {
    "h": "Eighty-nine or ninety-three?",
-   "d": "March 1967",
+   "d": "March and April 1967",
    "p": [
     {
-     "t": "In Rajasthan the Congress has 89 members, the others together say they have 93. The Governor calls the Congress. Crowds protest in Jaipur, and the police shoot. On 13 March Delhi takes over the state. {atal-bihari-vajpayee|Atal Bihari Vajpayee} moves a vote of no confidence. On 20 March the government wins it by 257 to 162. In April the Congress forms the government in Jaipur after all.",
+     "t": "In Rajasthan the Congress had won 89 of 184 seats. The others joined hands and said that they were 93. {gayatri-devi|Gayatri Devi}, the former queen of Jaipur, was one of their leaders. The Governor, Sampurnanand, did not count the independents. He called Mohan Lal Sukhadia of the Congress, the biggest party. Angry crowds went into the streets of Jaipur. A curfew came, the police fired, and people died. On 13 March Delhi took over the state.",
+     "s": [
+      "w-raj67",
+      "p-ls-1967-03-18",
+      "p-ls-1967-03-20",
+      "w-cmraj"
+     ]
+    },
+    {
+     "t": "So the new Lok Sabha began with a quarrel. {atal-bihari-vajpayee|Atal Bihari Vajpayee} moved that it had no trust in the government. The assembly of Rajasthan had been made unconscious, he said in Hindi. During the curfew, said {balraj-madhok|Balraj Madhok}, the leaders of the opposition had been “almost prisoners in their own houses”, while Sukhadia’s people moved freely. Who had how many members was “a matter for the Governor to consider”, answered the home minister, {yashwantrao-chavan|Y. B. Chavan}.",
      "s": [
       "p-ls-1967-03-18",
+      "p-pm-1967-03-20"
+     ]
+    },
+    {
+     "t": "The Prime Minister replied on 20 March. Her party did not “cling to power”, she said. “In six States today we have non-Congress ministries.” She had offered the new chief ministers her “hand of cooperation and friendship”. But such a matter could not be fought out “in the streets of Jaipur”. She won the vote by 257 to 162. On 26 April Sukhadia formed the government in Jaipur after all.",
+     "s": [
+      "p-pm-1967-03-20",
       "p-ls-1967-03-20",
       "w-cmraj"
      ]
@@ -129,33 +225,138 @@
    ]
   },
   {
-   "h": "Ram comes, Ram goes",
-   "d": "1967 and 1968",
+   "h": "One man walks across",
+   "d": "March to July 1967",
    "p": [
     {
-     "t": "In Haryana a member named Gaya Lal changes his party three times in two weeks. “Aya Ram, Gaya Ram”, people say: Ram has come, Ram has gone. In twelve months nearly 438 such changes are counted across India. In November 1967 the governments of Haryana, West Bengal and Punjab fall within one week, in early 1968 those of Bihar and Uttar Pradesh.",
+     "t": "The Congress had kept Haryana, Uttar Pradesh and Madhya Pradesh. Within months it lost all three, and not by an election. In Haryana {#4-haryana-1967|thirteen of its own members left}, and on 24 March Rao Birender Singh, one of them, became chief minister. In Lucknow {charan-singh|Charan Singh} had talked with the chief minister about places in the cabinet, and nothing came of it. On 1 April he left with sixteen members. Two days later he was chief minister, with everybody behind him from the Jana Sangh to the communists.",
+     "s": [
+      "w-raobirender",
+      "k-ray-asj67",
+      "w-charan",
+      "w-svd"
+     ]
+    },
+    {
+     "t": "In Madhya Pradesh the chief minister, D. P. Mishra, had quarrelled with {vijaya-raje-scindia|Vijaya Raje Scindia}, whose family had once ruled Gwalior. She had left the Congress before the election. In July some 36 members of his party went over to her, and his majority was gone. She could have taken his place, but she did not want it. On 30 July Govind Narayan Singh, one of those who had left, became chief minister. Was this freedom of conscience, or was it trade? Some of the 36 had been promised posts as ministers, people said.",
+     "s": [
+      "k-lhi-scindia20",
+      "k-ians-scindia20",
+      "k-dt-defect",
+      "w-gnsingh"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "From Howrah to Amritsar",
+   "d": "Summer and autumn 1967",
+   "p": [
+    {
+     "t": "Now one could ride the train from Howrah to Amritsar without passing a single state of the Congress, joked Vajpayee, and that was Lohia’s work. But Lohia wanted more than new faces. Within six months each new government should do something real for the poor. In Bihar {karpoori-thakur|Karpoori Thakur}, a socialist, was minister for schools and second man in the government. Lohia would not even see him until he had acted. Then English was no longer needed to pass Class 10, and farmers with less than seven acres paid no land rent.",
+     "s": [
+      "k-lhi-lohia",
+      "l-smohan-lohia10",
+      "k-scroll-karpoori24"
+     ]
+    },
+    {
+     "t": "In Uttar Pradesh the socialists wanted the same, and they got a no. The state needed the money, said Charan Singh. He also refused to free government workers who had been locked up for striking. In January 1968 the socialists left him, in February he gave up. Lohia did not live to see it. He died in a Delhi hospital on 12 October 1967. He had been in jail nearly eighteen times, in India, in Goa and in Nepal. “This House will not be the same without him”, said the Prime Minister.",
+     "s": [
+      "w-charan",
+      "w-svd",
+      "p-lohia-nov67",
+      "k-lhi-lohia"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ram comes, Ram goes",
+   "d": "1967",
+   "p": [
+    {
+     "t": "In Haryana there was a member named Gaya Lal. He had won as an independent. Then he joined the Congress, left it for the front, came back and left again, all within two weeks. Some say that he changed three times in nine hours. Rao Birender Singh showed him to the newspapers: Gaya Ram was now Aya Ram. “Aya Ram, Gaya Ram”, Ram has come, Ram has gone: India has used these words ever since for politicians who change their party.",
      "s": [
       "w-ayaram",
+      "w-gayalal"
+     ]
+    },
+    {
+     "t": "Haryana was only the worst case. In eight months 37 of its 79 members changed at least once, and some did it several times. Who came over could become a minister. In the chief minister’s own party of thirty, 22 had such a post. Across India the Law Commission later counted about 438 changes in twelve months. The Chief Election Commissioner, S. P. Sen-Varma, warned those who did it. “More often than not it acts as a boomerang”, he said.",
+     "s": [
+      "n-chp-1967-12-13-p20",
+      "k-itv-haryana24",
       "k-lawcom255",
+      "k-eci-leap79"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three governments in one week",
+   "d": "November 1967",
+   "p": [
+    {
+     "t": "In November the new governments began to fall. On 20 November Haryana came under Delhi’s rule. The ministers were busy only with keeping their members together, the Governor had written. The next day the Governor of West Bengal, Dharma Vira, dismissed Ajoy Mukherjee. P. C. Ghosh had left the front with sixteen others and became chief minister with the help of the Congress. But the Speaker in Calcutta would not accept it. He sent the assembly home. A few days later Gurnam Singh gave up in Punjab.",
+     "s": [
       "w-raobirender",
+      "k-itv-haryana24",
       "w-ajoymuk",
-      "w-gurnam",
-      "w-bihar67",
-      "w-svd"
+      "n-chp-1967-12-13-p20",
+      "p-wb-dec67",
+      "w-gurnam"
+     ]
+    },
+    {
+     "t": "Hiren Mukerjee wanted the Governor of West Bengal removed. He had acted “at the pleasure” of Delhi, he told the Lok Sabha. Only the assembly itself could say who had a majority, said Sezhiyan of the DMK. Indira Gandhi answered that she had done “everything I could to discourage any attempt to topple these governments”. It was “pointless to apportion blame as to who started this”. On 24 November another vote of no confidence failed.",
+     "s": [
+      "p-wb-dec67",
+      "p-pm-1967-11-24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“The voters are not your slaves”",
+   "d": "24 November and 8 December 1967",
+   "p": [
+    {
+     "t": "On the same 24 November the Lok Sabha talked about the men who walked across. P. Venkatasubbaiah of the Congress had brought the motion. “This menace must be put an end to”, he said, so that democracy could be saved. The socialist {madhu-limaye|Madhu Limaye} found a hole in it. The Constitution did not know parties at all. Rajaram of the DMK blamed the Congress itself. As long as it ruled everywhere, it had gained from such men.",
+     "s": [
+      "p-ls-1967-11-24f",
+      "n-chp-1967-12-13-p20"
+     ]
+    },
+    {
+     "t": "Two weeks later they went on. To change for the sake of a post was a “pure and simple case of corruption”, said Bakar Ali Mirza. Srinibas Misra warned the members not to treat the people as their own. “The voters are not your slaves.” Politics, said Chavan drily, “is not something which is completely devoid of power”. The House asked for a committee of all parties. But for many years there was no law.",
+     "s": [
+      "p-ls-1967-12-08f",
+      "w-ayaram"
      ]
     }
    ]
   },
   {
    "h": "Never again on one day",
-   "d": "Afterwards",
+   "d": "1968 to today",
    "p": [
     {
-     "t": "Lohia dies in October 1967. Several states vote again in 1969, on their own. Until then India had mostly chosen its Parliament and its states together. That is over. In 1985 a law takes the seat from members who change their party. In December 2024 the government of {narendra-modi|Narendra Modi} brings a bill to make all India vote together again.",
+     "t": "In January 1968 the government of Bihar fell, in February that of Uttar Pradesh. Some states had to vote again in 1968 and 1969, on their own. Until then India had chosen its Parliament and nearly all its states together. That was over, and it has never come back. In December 2024 the government of {narendra-modi|Narendra Modi} brought a bill to make the whole country vote together again. A committee of Parliament is still looking at it.",
      "s": [
-      "l-pratap-noncong18",
+      "w-bihar67",
+      "w-svd",
       "w-onoe",
-      "w-ayaram"
+      "k-eci-leap74"
+     ]
+    },
+    {
+     "t": "In 1985 a law took the seat from every member who leaves the party that put him there. From 1967 to 1971 that would have hit very many. PRS Legislative Research counts 1,969 changes in the assemblies and 142 in Parliament. They brought down 32 governments, and 212 of those who walked across became ministers. Neville Maxwell’s “surely last” election was not the last. {#4-garibi-hatao-1971|The next one} came four years later, and India has voted for its Parliament fourteen times since.",
+     "s": [
+      "w-ayaram",
+      "k-prs-defect11",
+      "k-guha-maxwell",
+      "w-ge67"
      ]
     }
    ]
@@ -163,7 +364,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 4,
    "s": [
     "n-mr-1967-03-01-p163"
    ],
@@ -174,7 +375,7 @@
    ]
   },
   {
-   "at": 2,
+   "at": 4,
    "s": [
     "n-tm-1967-03-10"
    ],
@@ -664,6 +865,9 @@
   "morarji-desai",
   "yashwantrao-chavan",
   "charan-singh",
-  "c-n-annadurai"
+  "c-n-annadurai",
+  "v-k-krishna-menon",
+  "karpoori-thakur",
+  "madhu-limaye"
  ]
 }

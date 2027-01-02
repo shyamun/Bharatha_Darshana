@@ -1,5 +1,6 @@
 {
  "id": "panchayats-1993",
+ "full": "2027-01-02",
  "chapter": 8,
  "n": 8,
  "when": "22 December 1992 to 24 April 1993",
@@ -23,28 +24,42 @@
  "oneLine": "Sixteen days after the mosque of Ayodhya falls, a divided Parliament agrees on something almost without a dissenting vote. Every village gets an elected council, and in every third chair sits a woman.",
  "story": [
   {
-   "h": "What Rajiv Gandhi had wanted",
-   "d": "1989 to 1992",
+   "h": "The same man for sixteen years",
+   "d": "Before December 1992",
    "p": [
     {
-     "t": "Village councils are old in India, but most states let them fall asleep. Some put off elections for fifteen years. In 1989 {rajiv-gandhi|Rajiv Gandhi} wanted to write them into the Constitution. {#7-panchayat-1989|The upper house stopped him by a few votes}. Two years later {p-v-narasimha-rao|P. V. Narasimha Rao} tries again, this time with two bills, one for the villages and one for the towns. A committee of all parties works on them.",
+     "t": "In the villages of India elections were a rare thing. In one part of Uttar Pradesh there had been none for about twenty years, said a member of Parliament. In Bihar, said another, the same village heads had been sitting in their chairs for fifteen or sixteen years and did what they liked with the money for the poor. When a state did not like a council, it dissolved it and sent an official.",
      "s": [
       "p-ls-1992-12-02",
-      "w-panchayat",
-      "p-ls-1992-12-01b"
+      "w-panchayat"
+     ]
+    },
+    {
+     "t": "{rajiv-gandhi|Rajiv Gandhi} had wanted to end that and write the councils into the Constitution. {#7-panchayat-1989|In October 1989 the upper house stopped him}, by three votes. Now he was dead. {p-v-narasimha-rao|P. V. Narasimha Rao} took up the idea again, with one bill for the villages and one for the towns. This time a committee of both houses, with members of all parties, had gone over every sentence.",
+     "s": [
+      "p-ls-1992-12-02",
+      "p-ls-1992-12-01b",
+      "w-panchayat"
      ]
     }
    ]
   },
   {
-   "h": "Who shall choose the head?",
+   "h": "On bended knees",
    "d": "1 and 2 December 1992",
    "p": [
     {
-     "t": "Four days before the mosque falls, the Lok Sabha debates calmly. Hardly anybody is against the bills. The quarrel is over details. Should the people elect the head of the village directly, or the council? May voters call back a member who disappoints them? Who pays? {nitish-kumar|Nitish Kumar} is for the right to recall. Ram Nihore Rai warns that it could be used against the lowest castes.",
+     "t": "On 1 December the minister G. Venkat Swamy opened the debate with a sentence of Gandhi’s: “Independence must begin at the bottom.” Hardly anybody was against it. They argued over how. Should the whole village elect its head, or only the council? May people call back a member who has let them down? {nitish-kumar|Nitish Kumar} was for it. Ram Nihore Rai was against it, for the powerful would use it first of all to get rid of the Dalits.",
      "s": [
-      "p-ls-1992-12-02",
-      "p-ls-1992-12-01b"
+      "p-ls-1992-12-01",
+      "p-ls-1992-12-01b",
+      "p-ls-1992-12-02"
+     ]
+    },
+    {
+     "t": "Then it came out that the government wanted to leave more to the states than the committee had. Mani Shankar Aiyar, who had written the first bill for Rajiv Gandhi, sat on the benches of the ruling party himself. He pleaded “on bended knees” that the work of the committee should not be undone. “Decentralisation does not mean giving powers to the state capitals,” said Nitish Kumar.",
+     "s": [
+      "p-ls-1992-12-02"
      ]
     }
    ]
@@ -54,35 +69,186 @@
    "d": "22 December 1992",
    "p": [
     {
-     "t": "The country still counts its dead when the vote comes. On 22 December 317 members are for the village bill and nobody against it. The upper house agrees too. On 24 April 1993 the change of the Constitution comes into force.",
+     "t": "Four days later {#8-ayodhya-1992|the mosque of Ayodhya fell}. For days the house did nothing but shout. On 21 December Rao survived a vote of no confidence. And on the next evening the same members sat down and voted together. “There is no discussion on it. There is voting,” said the minister for Parliament.",
      "s": [
       "p-ls-1992-12-22b",
-      "w-panchayat"
+      "k-zee-noconf",
+      "n-tm-1992-12-21"
      ]
-    }
-   ]
-  },
-  {
-   "h": "What it says",
-   "d": "Since 1993",
-   "p": [
+    },
     {
-     "t": "Councils at three levels, two in the smallest states, and all of them elected anew every five years. Seats for Dalits and Adivasis by their share of the people. A third of all seats for women, and a third of the heads too. A list names 29 subjects, from fields to schools. What the councils really get of it is decided by each state for itself.",
+     "t": "For a change of the Constitution every clause has to be voted on by itself. At 7.32 in the evening there were 303 votes for and one against, and that one was a mistake. At 7.52 the whole bill for the villages was passed with 317 votes to nothing. Three minutes later came the one for the towns. On 24 April 1993 the law for the villages came into force.",
      "s": [
-      "w-panchayat",
+      "p-ls-1992-12-22b",
       "w-73rd"
      ]
     }
    ]
   },
   {
-   "h": "Fourteen and a half lakh women",
-   "d": "Today",
+   "h": "What it says",
+   "d": "Since April 1993",
    "p": [
     {
-     "t": "In December 1996 the law is extended to the regions of the Adivasis in several states, with rights of their own for the village assembly. In 2026 the government counts more than fourteen and a half lakh elected women in the councils, about 46 of every hundred members. Many states have raised the share for women to half.",
+     "t": "Every village gets an elected council, and above it there are two more, for the block and for the district. Very small states may leave out the middle one. Every five years there must be an election. If a state dissolves a council, a new one has to be elected within six months. Dalits and Adivasis get seats according to their number. At least one seat in three belongs to women, and one in three of the heads’ chairs as well. Anybody who is 21 may stand.",
+     "s": [
+      "p-ls-1992-12-01",
+      "w-panchayat"
+     ]
+    },
+    {
+     "t": "That is what the states must do. At the end there is a list with 29 subjects, from fields and wells to schools. About those the law only says that the states may hand them over.",
+     "s": [
+      "w-73rd",
+      "w-panchayat"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two lakh posts",
+   "d": "May to August 1994",
+   "p": [
+    {
+     "t": "Madhya Pradesh was the first to try it out. In May and June 1994 more than a million people there stood for about two lakh posts. In some places the day ended badly. Fifteen people were killed, among them a woman who had just been elected head of her village. On 20 August more than 30,000 new heads took up their office.",
+     "s": [
+      "k-iep-joke94",
+      "k-dte-rulers94"
+     ]
+    },
+    {
+     "t": "What did they have in their hands? More than 20,000 councils did not even have a room, said the leader of the opposition. “There is no money with the panchayats,” said B. L. Patidar, who had been minister for the villages before. Even the largest hardly got 40,000 rupees a year from the great programme for work. An activist among the Adivasis called the village council a body that may give a little advice. Three hundred heads met in Bhopal all the same and drew up a list of what had to change: land, forest, robbers, liquor shops, work.",
+     "s": [
+      "k-dte-rulers94",
+      "k-iep-joke94"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The head’s husband",
+   "d": "1994 until today",
+   "p": [
+    {
+     "t": "In the village of Navagaon a woman named Ashwati had become deputy head. Whatever had to be signed would go through him first, her husband Devjan told a reporter. “She has the rights, but she will use them on my instructions.” There was soon a word for such men, sarpanch pati, the head’s husband. In Rajasthan two elected heads told a reporter in 2017 how their husbands had told them to stand. Now the men did the paperwork, and at the meetings the women sat on the floor with their faces covered.",
+     "s": [
+      "k-dte-rulers94",
+      "k-vv-pati17"
+     ]
+    },
+    {
+     "t": "“What do we do? Our wives are not educated!” said a husband near Alwar. In 2023 the Supreme Court wanted to know what was being done about it. In February 2025 a committee of the government proposed harsh penalties for such husbands, and that women heads take their oath in front of the whole village.",
+     "s": [
+      "k-out-queens10",
+      "k-scroll-pati25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What was hard came afterwards",
+   "d": "1994 to 2010",
+   "p": [
+    {
+     "t": "But others did not let themselves be told. In Savalkheda in Madhya Pradesh Kantibai Dhurve, an Adivasi woman with a disability, won against seven men. She had a road built and many hand pumps set up. “Getting elected was not difficult,” said Majah Wankhede from a village in Maharashtra. What was hard came afterwards. Her council had bought forty metal boxes for the village, and an official of the block wanted a sheet of tin for himself out of every one. She refused. Later she suspended two village clerks for corruption. He warned her to think of her good name. The next one would be him, she answered.",
+     "s": [
+      "k-iep-women98"
+     ]
+    },
+    {
+     "t": "Geeta Chaudhury from Jaguvas in Rajasthan had left school after the eighth class. In 1995 she won a seat that was kept for women. Five years later she lost. Then she stood for a seat that was open to everybody and beat a man by 36 votes. “I am capable of taking decisions now,” she said.",
+     "s": [
+      "k-out-queens10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is in charge of the one in charge?",
+   "d": "The 1990s",
+   "p": [
+    {
+     "t": "Parties did not like heads with a will of their own either. In Kerala Fatima Suhra, a teacher, became president of the council of Puthige, with the help of the CPI(M). The party wanted to tell her what to do, and she refused. Then people were told to have nothing to do with her, and she resigned. “I was on the side of justice,” she said. In Nitaya in Madhya Pradesh men of the higher castes tried several times to vote Muktiben Patel out. She went on repairing the school.",
+     "s": [
+      "k-iep-women98"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Melavalavu",
+   "d": "1996 to 2019",
+   "p": [
+    {
+     "t": "In Melavalavu near Madurai the head’s chair was kept for a Dalit in 1996. The richer castes did not want that. They threatened everybody who thought of standing, and twice the election had to be put off. On 31 December K. Murugesan was elected, and only 716 of 4,433 voters had come. He could not get into his own office at first. On 30 June 1997 he went to Madurai with his deputy and others to ask the collector for protection. On the way home men stopped the bus and murdered him and six more.",
+     "s": [
+      "k-hindu-mela",
+      "w-melavalavu"
+     ]
+    },
+    {
+     "t": "Seventeen men were sentenced to prison for life. In 2019 the last thirteen were let out early. His widow M. Manimekalai went to court against it. Since then the village has elected other Dalits. “Why was my husband alone not allowed to work or even live?” she asks.",
+     "s": [
+      "k-hindu-mela",
+      "w-melavalavu"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five days at most",
+   "d": "1996 to 2006",
+   "p": [
+    {
+     "t": "In Pappapatti, Keeripatti, Nattarmangalam and one more village of Tamil Nadu it went on in another way. There too the chair was kept for Dalits. For ten years nobody was let near it. Those who wanted to stand were frightened until they withdrew. Those who were elected had to resign, none later than after five days.",
+     "s": [
+      "k-dtn-four21"
+     ]
+    },
+    {
+     "t": "In 2006 two collectors sent away officials who were on the side of the powerful, and talked with one village elder after another. Then there was an election at last. Each of the villages got twenty lakh rupees. But some of the new heads were told to sit on the floor at their own meetings. The collectors were to warn whoever did that, first by word of mouth, then in writing, and after that with the police.",
+     "s": [
+      "k-dtn-four21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twelve villages and a mountain",
+   "d": "1996 to 2013",
+   "p": [
+    {
+     "t": "The law had left out the regions of the Adivasis. In December 1996 Parliament made one of its own for them. There the assembly of all the people of a village was to guard the customs, the land and the forest. For a long time that stood on paper. But in 2013 a company wanted to dig for bauxite in the Niyamgiri hills of Orissa, where the Dongria Kondh worship their highest god. Ask the villages, said the Supreme Court.",
      "s": [
       "w-panchayat",
+      "k-dte-niyam23",
+      "k-bt-niyam13"
+     ]
+    },
+    {
+     "t": "Twelve villages were asked, from July to August, one after the other. All twelve said no. “We have lived here for so long,” said Lashkiya Sikata. “How can the government sell our donger now?” Donger is their word for the wooded hill.",
+     "s": [
+      "k-bt-niyam13",
+      "k-dte-niyam23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ninety thousand or sixty-six lakh",
+   "d": "1998 until today",
+   "p": [
+    {
+     "t": "How much a village may decide still depends on where it lies. In 1998 somebody did the sum. A village council in Uttar Pradesh got about 90,000 rupees, one in Madhya Pradesh 6.5 lakh, one in Kerala 66 lakh. There the government, pushed by the old {e-m-s-namboodiripad|E. M. S. Namboodiripad}, gave the villages money of the state for plans of their own. In the towns it looks worse. In 2025 a study found that in seventeen states six of every ten councils had been elected too late.",
+     "s": [
+      "k-iep-women98",
+      "l-ems-frontline",
+      "k-bs-cities25"
+     ]
+    },
+    {
+     "t": "In March 2026 the government called seven hundred women from the councils to Delhi. More than fourteen and a half lakh of them sit there by now, it said, almost half of all members. From 2026 to 2031 the villages are to get about 4.35 lakh crore rupees from the Centre, many times more than fifteen years before. And more than seven lakh of the women had been to a course within a year, on leading, on money and on their rights.",
+     "s": [
       "p-pib-women26"
      ]
     }

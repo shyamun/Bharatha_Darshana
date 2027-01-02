@@ -1,5 +1,6 @@
 {
  "id": "bengal-food-1959",
+ "full": "2027-01-01",
  "chapter": 3,
  "n": 5,
  "state": "west-bengal",
@@ -30,16 +31,25 @@
    "d": "Before 1959",
    "p": [
     {
-     "t": "Bengal has a bitter memory. In 1942 the state fixed the price of rice, and rice vanished. In March 1943 it freed the price, and the price shot up. Two million people or more died in {#1-bengal-famine|the famine}.",
+     "t": "Bengal had a bitter memory. In 1942 the state had fixed the price of rice, and rice vanished. In March 1943 it freed the price, and the price shot up. Two million people or more died in {#1-bengal-famine|the famine}.",
      "s": [
       "w-famine"
      ]
     },
     {
-     "t": "Partition cut the west of Bengal off from the rice fields of the east, and refugees keep coming. By 1958 the state is several lakh tons short (1 lakh = 100,000). In Calcutta a maund of rice, 37 kilos, costs under 24 rupees in June and 27 in September. At the end of the year the communists and other left parties form a committee against high prices and hunger.",
+     "t": "Partition had cut the west of Bengal off from the rice fields of the east, and refugees kept coming. By 1958 the state was several lakh tons short (1 lakh = 100,000). In Calcutta a maund of rice, 37 kilos, cost under 24 rupees in June and 27 in September. At the end of the year the communists and other left parties formed a committee against high prices and hunger.",
      "s": [
       "p-ls-1959-08-21",
-      "w-foodmovement"
+      "w-foodmovement",
+      "k-saha-rebel"
+     ]
+    },
+    {
+     "t": "The city knew how to fight over small money. In July 1953 a ticket in the second class of the tram had become dearer by one pice, the smallest coin. For a month the city fought it. More than 4,000 people were arrested, and a few died. Then the company had to bring the old fare back. Rice was not small money. In December 1955 a ton had cost 382 rupees, a year later 532. In March 1958 the young minister for law, {siddhartha-shankar-ray|Siddhartha Shankar Ray}, left the government because of its food policy.",
+     "s": [
+      "k-saha-rebel",
+      "k-basu-food59",
+      "l-pd-maheshwari09"
      ]
     }
    ]
@@ -49,28 +59,78 @@
    "d": "January – June 1959",
    "p": [
     {
-     "t": "On 1 January 1959 the Congress government of {b-c-roy|Bidhan Chandra Roy} fixes the price of rice and paddy. The mills must sell a quarter of their rice to the state. By May the shops are empty, and rice is sold in secret for more. On 23 June the order is withdrawn. Women and children come to Calcutta to beg.",
+     "t": "On 1 January 1959 the Congress government of {b-c-roy|Bidhan Chandra Roy} fixed the price of rice and paddy. The mills had to sell a quarter of their rice to the state. But the big dealers and the rich farmers waited. By May the shops were empty, and rice was sold in secret for more. On 23 June the order was withdrawn, and the price jumped. “Whatever he has touched, rice, cloth, or kerosene, has disappeared from the market”, a member of the state assembly said of the food minister, Prafulla Chandra Sen.",
      "s": [
-      "p-ls-1959-08-21"
+      "p-ls-1959-08-21",
+      "k-basu-food59"
      ]
     },
     {
-     "t": "In Parliament {renu-chakravartty|Renu Chakravartty}, a communist, blames the traders and the food minister of the state, Prafulla Chandra Sen. A member of the Congress answers that the left parties themselves had asked for controls.",
+     "t": "The quarrel began on the second day. In the assembly {jyoti-basu|Jyoti Basu} of the Communist Party and Ray, who now sat there without a party, wanted to speak about the rice that could not be found. The order was one day old, Sen answered, and there were 47,000 maunds in the stores of Calcutta. A Congress man said that the opposition was spreading fear, and that only the profiteers would gain by it. In April the food minister of India came to look. The situation was “easy, smooth and comfortable”, he found. A month later a committee of citizens led by Ray broke into a store at the Lansdowne market. In it lay 600 maunds of fine rice.",
      "s": [
+      "k-basu-food59"
+     ]
+    },
+    {
+     "t": "In the districts around the city people ate once a day, and then not every day. “The hungry and the destitutes have started trekking to the city in search of food”, wrote The Economic Weekly on 20 June. In Parliament the communist {renu-chakravartty|Renu Chakravartty} blamed the traders and the minister. A member of the Congress answered that the left parties had asked for controls themselves.",
+     "s": [
+      "n-ew-1959-06-20",
       "p-ls-1959-08-21"
      ]
     }
    ]
   },
   {
-   "h": "The march",
-   "d": "20 – 31 August 1959",
+   "h": "Before the march",
+   "d": "July – August 1959",
    "p": [
     {
-     "t": "The committee calls for a new movement from 20 August. The police are faster. From the night before they arrest its leaders, and {jyoti-basu|Jyoti Basu} goes into hiding. On 31 August a huge crowd meets in the middle of Calcutta, three lakh people by his account, and sets out for the offices of the government. The police attack the march with sticks. Many are killed or hurt.",
+     "t": "On 25 June a first general strike had closed the state. “There is no other way. Hence the struggle!” wrote the communists’ newspaper two weeks later. In the middle of July villagers in Midnapore sat down before the offices of the state and let themselves be arrested. They wanted rice at the fixed price, and land for those who had none. By early August 700 were in jail. Three of every four people arrested in those months were peasants, writes the paper of the communists.",
+     "s": [
+      "k-basu-food59",
+      "l-pd-food20",
+      "l-basu-memoir"
+     ]
+    },
+    {
+     "t": "Then came news from the south. On 31 July Delhi dismissed {#3-kerala-1959|the communist government of Kerala}. Was this still about rice? Members of the Congress held that the whole movement had a political goal and not an economic one. Roy warned that he would act hard against any agitation, and a leader of the Praja Socialists signed the warning with him. By the end of August 6,408 people were in prison.",
+     "s": [
+      "k-basu-food59",
+      "l-pd-maheshwari09"
+     ]
+    },
+    {
+     "t": "The committee called for a great movement from 20 August. The police were faster. From the night before they arrested its leaders, seven members of the assembly among them, and Basu went into hiding.",
      "s": [
       "l-basu-memoir",
       "w-foodmovement"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty-first of August",
+   "d": "31 August 1959",
+   "p": [
+    {
+     "t": "It rained hard that Monday. Trains brought people in from Howrah, Hooghly, Nadia and the 24 Parganas: farm workers, women with children on their arms. Many were taken off at stations on the way. On the Maidan, the great green in the middle of Calcutta, the police counted 25,000. The organisers spoke of more than 100,000, Jyoti Basu later of 300,000. In the evening they set out for the offices of the government, to ask for the food minister’s resignation.",
+     "s": [
+      "k-basu-food59",
+      "k-saha-rebel",
+      "l-basu-memoir"
+     ]
+    },
+    {
+     "t": "Subodh Chandra Haldar was 27. With some 300 others he had walked from Ranaghat in Nadia. From Sealdah station they went on towards the Maidan. Near Bow Bazar policemen in helmets were waiting. A stick broke his right hand. Around him he saw blood, and friends with wounds on their heads, and women who were beaten like the men. He told it when he was 77, sitting on the platform with the families of the dead.",
+     "s": [
+      "l-pd-haldar09"
+     ]
+    },
+    {
+     "t": "A dozen empty buses stood ready nearby for those who would be arrested. A rope of policemen closed the road near the Great Eastern Hotel. More than four people together were forbidden beyond it. The leaders who were still free sat down on the wet street. At about twenty past seven some fifty people broke through and let themselves be arrested. Then the sticks came down on all of them, and tear gas. The street lamps went out. When it was over, the road was “strewn with shoes, festoons, banners”, wrote a Calcutta paper. The crowd had begun it, said the government the next day, with bricks, soda bottles and crackers. How many lay dead that night was never settled.",
+     "s": [
+      "k-basu-food59",
+      "k-newsclick-food23"
      ]
     }
    ]
@@ -80,14 +140,23 @@
    "d": "1 – 4 September 1959",
    "p": [
     {
-     "t": "The next day the students strike, and the police shoot. Buses, milk vans and ambulances burn. In Howrah a policeman is killed with a sword. The army comes. On 3 September a general strike closes the city.",
+     "t": "The next day the students came out. They wanted to go to the chief minister’s house and were beaten back. They pulled handcarts across College Street and threw stones and soda-water bottles, and for some hours the police had to leave the street to them. Now the police shot. Buses, milk vans and ambulances burned, and food shops were emptied. The shopkeepers of the New Market put up their shutters. It had “not only gone out of police control but also of the organisers”, wrote a Calcutta newspaper.",
      "s": [
-      "l-basu-memoir",
-      "p-ls-1959-09-04"
+      "k-basu-food59",
+      "p-ls-1959-09-04",
+      "l-basu-memoir"
      ]
     },
     {
-     "t": "On the 4th Parliament is in uproar. {hiren-mukerjee|Hiren Mukerjee} of the Communist Party speaks of 27 dead in two days. {jawaharlal-nehru|Nehru} tells how the policeman died: “utter, naked brutality”. Prices are falling, he says, so why does nobody call the movement off?",
+     "t": "On 3 September a general strike closed the city, and the fire jumped across the river to Howrah, the town of the iron mills. At least eleven people were killed there, and about 120 were wounded. A policeman was killed with a sword. At six in the evening the army came. The next day two men were beaten to death at a jute mill, and some fifty huts burned. Soldiers surrounded the quarter and took nearly 500 people away.",
+     "s": [
+      "k-basu-food59",
+      "p-ls-1959-09-04",
+      "l-basu-memoir"
+     ]
+    },
+    {
+     "t": "On the 4th Parliament was in uproar. {hiren-mukerjee|Hiren Mukerjee} of the Communist Party spoke of 27 dead in two days. “Here they have only demanded a handful of rice”, said Muhammed Elias, who sat there for Howrah. {jawaharlal-nehru|Nehru} told how the policeman had died: “utter, naked brutality”. Prices were falling, he said, by three to seven rupees a maund. So why did nobody say that the movement should stop? Its leaders were in jail, answered the others.",
      "s": [
       "p-ls-1959-09-04"
      ]
@@ -95,23 +164,64 @@
    ]
   },
   {
-   "h": "Afterwards",
-   "d": "After 1959",
+   "h": "Who counts the dead",
+   "d": "September 1959",
    "p": [
     {
-     "t": "On 26 September the committee ends the movement. The chief minister refuses a judicial inquiry. Since then 31 August is the day of the food martyrs for the left parties.",
+     "t": "The government counted 41 dead and 300 wounded from 31 August to 4 September. Jyoti Basu spoke of 80 dead and 200 missing, and others since of more than a hundred. The chief minister refused a judicial inquiry. On 6 September Triguna Sen, the head of Jadavpur University, raised a black flag over his campus.",
      "s": [
+      "k-basu-food59",
       "l-basu-memoir",
+      "k-newsclick-food23",
+      "k-saha-rebel"
+     ]
+    },
+    {
+     "t": "In the assembly, at the end of September, members are said to have shown each other their shoes, and then to have thrown them. Ugly words were struck from the record. Basu had come out of hiding and asked the house to dismiss the government. He called 31 August the Jallianwala Bagh of free India, after the garden where British soldiers had shot into a crowd in 1919. “People are cursing you today”, he told the ministers. “Anybody with even a little blood left in his veins, will never forgive you.” His motion was voted down. A man named Arun Bose had put it more quietly that month in a letter to a newspaper: “only good living conditions bring about good tempers”.",
+     "s": [
+      "k-saha-rebel",
+      "l-pd-maheshwari09",
+      "k-basu-food59"
+     ]
+    },
+    {
+     "t": "Delhi’s new food minister, {#3-andhra-1955|S. K. Patil}, sent grain and said that Bengal had received whatever it asked for. “By the time the movement got moving prices were in fact falling”, wrote a Calcutta man in The Economic Weekly. On 26 September the committee ended it, and laid the first stone of a column for the dead in a square in the middle of the city.",
+     "s": [
+      "p-ls-1959-09-08",
+      "n-ew-1959-09-12-p1260",
+      "k-basu-food59",
       "l-pd-food20"
      ]
     },
     {
-     "t": "In 1966 there is a second movement for food. In 1967 the Congress loses the state, and from 1977 the communists and their allies rule it for 34 years, most of them under Jyoti Basu. In 2026 the BJP wins West Bengal for the first time.",
+     "t": "The committee asked people to hang photographs of the dead in the tents of the Durga festival that autumn. Small columns had already been built overnight in several parts of the city. The big one would be “a beacon-light to all future generations”, said Hemanta Kumar Basu of the Forward Bloc. A year after the march a first, makeshift one was opened by Muzaffar Ahmad, one of the founders of the communist movement in India.",
+     "s": [
+      "k-saha-rebel",
+      "k-basu-food59",
+      "l-pd-maheshwari09"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What came of it",
+   "d": "After 1959",
+   "p": [
+    {
+     "t": "Those weeks taught the quarrelling communist and socialist parties to act together. In 1966 there was {#4-hunger-1966|a second movement for food}, after a schoolboy had been shot at a protest. In 1967 the Congress lost the state. From 1977 the communists and their allies ruled it for 34 years, most of them under Jyoti Basu. In 2026 the BJP won West Bengal for the first time.",
      "s": [
       "l-basu-memoir",
+      "k-nbu-students",
       "w-basu",
       "w-leftfront",
       "w-wb26"
+     ]
+    },
+    {
+     "t": "The left parties still meet at the column every 31 August. And the old question, whether a state should fix the price of rice or leave it to the market, was asked again in the whole country when the harvests failed in the 1960s.",
+     "s": [
+      "l-pd-food20",
+      "k-newsclick-food23"
      ]
     }
    ]
@@ -147,7 +257,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-ew-1959-09-12-p1260"
    ],
@@ -164,7 +274,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 5,
    "s": [
     "n-tm-1959-09-14"
    ],
@@ -521,6 +631,7 @@
   "minoo-masani",
   "narendra-modi",
   "jawaharlal-nehru",
-  "b-c-roy"
+  "b-c-roy",
+  "siddhartha-shankar-ray"
  ]
 }

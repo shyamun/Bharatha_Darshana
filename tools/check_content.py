@@ -29,6 +29,7 @@ MIN_NEWS, MAX_NEWS = 10, 100      # words quoted from one newspaper report
 MIN_LIFE, MAX_LIFE = 200, 550     # words of a whole life, and it has three to six parts
 # A page that is told in full has "full" with the day on which it was finished. Its lengths stand in tools/next_story.py, the
 # rules in EXPAND_THE_STORY.md. "thin" says what was looked for and not found, and allows a shorter story with fewer sources.
+# "again" is the day on which the owner asked for a longer version: until it is written, the lengths of before count.
 # "long" says why an event or a person matters so much that the story may be longer.
 SPARE = 0.1                       # a tenth more or less is fine
 THIN = {"event": 500, "life": 300}
@@ -462,7 +463,11 @@ def check_event(path, chapter, local=False):
         err(w, "start must look like 1942-08-08")
 
     check_neutral(f"{w}.oneLine", ev.get("oneLine"))
-    told = check_story(f"{w}.story", ev, next_story.STATE if local else next_story.CENTRE, "event")
+    size = next_story.STATE if local else next_story.CENTRE
+    if "again" in ev:
+        before = next_story.BEFORE["state" if local else "centre"]
+        size = (before[0], size[1], before[2], size[3])
+    told = check_story(f"{w}.story", ev, size, "event")
     check_news(ev)
     for i, step in enumerate(ev["facts"]["steps"]):
         check_block(f"{w}.facts.steps[{i}]", step, ("d", "t"))

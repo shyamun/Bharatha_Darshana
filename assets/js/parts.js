@@ -31,7 +31,7 @@ export const storyText = (parts, { news = [], papers = {}, name = 'part', long =
 // square brackets, and the note below, is ours.
 function cutting(n) {
   const paper = source(n.s[0]);
-  const [name, day, page] = n.paper || [paper.t, ...paper.d.split(', ')];
+  const [name, day, page] = n.paper || [paper.t, ...paper.d.split(/, (.*)/)];
   const text = n.t.map((words, i) => `<p data-say>${i || !n.from ? '' : `<span class="from">${esc(n.from)}:</span> `}${esc(words).replace(/\[[^\]]+\]/g, '<span class="ours">$&</span>')}${i === n.t.length - 1 ? cite(n.s) : ''}</p>`).join('');
   return `<figure class="cutting" data-keep><figcaption data-say><b>${esc(name)}</b> <span>${esc(day)}</span> <span>${esc(page)}</span></figcaption>
     <blockquote><h4 data-say>${esc(n.h)}</h4>${n.sub ? `<p class="deck">${esc(n.sub)}</p>` : ''}${text}</blockquote>

@@ -12,7 +12,8 @@ beginning and its end belong to its first part) or the page of a chapter (chapte
 events and the pages of the chapters, one the people and the groups. So each kind has its own order and its own part in the guide.
 Which people are told in full, and in which order, stands in the guide between "<!-- people" and "<!-- end of people -->".
 
-What is finished stands in the files themselves: "full" with the day. What is being worked on stands in work/, one file for
+What is finished stands in the files themselves: "full" with the day. "again" beside it is the day on which the owner asked for
+a longer version: the piece counts as open until "done" takes that mark away. What is being worked on stands in work/, one file for
 each piece. Its first line is the piece, the second the day, the branch and the word that says how far it is. Everything
 else here, and the part "Where it stands now" of the guide, is made from the two. tools/make_lists.py writes that part too.
 """
@@ -33,8 +34,9 @@ LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")
 STEPS = {"facts": "collecting the facts", "english": "writing the English", "kannada": "writing the Kannada"}
 
 # words of the whole story, from and to, and its parts, from and to
-CENTRE, STATE, CHAPTER = (1200, 1800, 6, 10), (900, 1500, 5, 8), (2500, 3500, 8, 12)
-LONG = (3000, 14)                                         # an event or a person may go up to here when the file says in "long" why they matter so much
+CENTRE, STATE, CHAPTER = (1800, 3200, 8, 14), (1600, 2800, 7, 13), (2500, 3500, 8, 12)     # about 1,800 words are enough for an event, more where it has more to tell
+BEFORE = {"centre": (1200, 1800, 6, 10), "state": (900, 1500, 5, 8)}     # until 1 January 2027. They count while a page still says "again"
+LONG = (3600, 16)                                         # an event or a person may go up to here when the file says in "long" why they matter so much
 LIVES = [(10, (1500, 2200, 6, 10)), (4, (900, 1400, 5, 8)), (0, (500, 900, 3, 6))]      # by the number of event pages of a person
 GROUP, GROUP_EVENT = (800, 1500, 3, 12), (40, 100)        # a group itself, without its events, and what it says about each of them
 
@@ -104,8 +106,14 @@ def data_of(piece):
 
 
 def full(piece):
-    """The day on which a piece was finished."""
-    return (data_of(piece)[1] or {}).get("full")
+    """The day on which a piece was finished. A piece that is to be told again at more length is not finished."""
+    data = data_of(piece)[1] or {}
+    return None if data.get("again") else data.get("full")
+
+
+def short(piece):
+    """Is it told in full, but still at the shorter length of before?"""
+    return bool((data_of(piece)[1] or {}).get("again"))
 
 
 def exists(piece):
@@ -182,7 +190,9 @@ def progress_of(kind):
     new = [x for d, x in done if d == done[0][0]]
     last = f"{', '.join(title(x) for x in new[:5])}{f' and {len(new) - 5} more' if len(new) > 5 else ''}, on {day(done[0][0])}" if done else "none yet"
     todo = order(kind)
-    counts = [f"{n}: {sum(1 for x in some if full(x))} of {len(some)}." for n, some in pieces(kind).items() if any(map(full, some))] if kind != "chapters" else []
+    longer = lambda some: f", and {k} told that will be made longer" if (k := sum(map(short, some))) else ""
+    counts = [f"{n}: {sum(1 for x in some if full(x))} of {len(some)}{longer(some)}." for n, some in pieces(kind).items()
+              if any(full(x) or short(x) for x in some)] if kind != "chapters" else []
     lines = [f"**Being worked on:** {upper('; '.join(now) or 'nothing at the moment')}.", f"**Finished last:** {upper(last)}."]
     if todo:
         lines += ["**Next:**", "\n".join(f"{i}. {upper(title(x))}." for i, x in enumerate(todo[:5], 1))]
@@ -237,6 +247,8 @@ def done(piece):
     for name in [path, *(f"{path[:-5]}.{lang}.json" for lang in make_lists.LANGUAGES)]:
         whole = json.loads((CONTENT / name).read_text(encoding="utf-8"))
         part = whole["chapters"][group[2]] if group else whole
+        if part.pop("again", None):
+            part["full"] = date.today().isoformat()
         part.setdefault("full", date.today().isoformat())
         if part is whole and "id" in whole:                        # beside the id, where a reader of the file sees it
             whole = {"id": whole["id"], "full": whole.pop("full"), **{k: v for k, v in whole.items() if k != "id"}}

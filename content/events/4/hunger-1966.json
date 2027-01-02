@@ -1,5 +1,6 @@
 {
  "id": "hunger-1966",
+ "full": "2027-01-01",
  "chapter": 4,
  "n": 3,
  "when": "Autumn 1965 to 1967",
@@ -45,72 +46,262 @@
  "care": "Nobody counted the dead of Bihar, so we give no number of our own. The word famine was itself a quarrel. We use it for the districts where Bihar’s own government declared it in April 1967. We do not name people who starved, or the young people shot in the food riots.",
  "story": [
   {
-   "h": "Grain from across the sea",
+   "h": "Ships from across the sea",
    "d": "1956 to autumn 1965",
    "p": [
     {
-     "t": "India does not grow enough to eat. Since 1956 ships have brought wheat from America. An American law, called PL 480, lets India pay for it in rupees. In 1965 the rain fails. In the {#4-war-1965|war with Pakistan} America stops its other aid. President Lyndon Johnson now lets the wheat go only month by month. India must do more for her farms, he says. He also wants to hear less against his war in Vietnam.",
+     "t": "India did not grow enough to eat. Since 1956 ships had brought wheat from America. An American law, called PL 480, let India pay for it in rupees. In 1965 every second bag of wheat in the markets came from abroad. Then the rain failed. The harvest had been 88 million tonnes the year before. Now fewer than 75 million were expected, and there were twelve million more people to feed.",
      "s": [
-      "p-ls-1965-11-12",
       "w-pl480",
-      "k-ninan13",
-      "n-tm-1965-12-03"
-     ]
-    }
-   ]
-  },
-  {
-   "h": "Miss a meal",
-   "d": "November 1965",
-   "p": [
-    {
-     "t": "Prime Minister {lal-bahadur-shastri|Lal Bahadur Shastri} asks everyone to go without dinner on Mondays. He has his own lawn dug up and sown with wheat. On 12 November the communist {hiren-mukerjee|Hiren Mukerjee} asks the Lok Sabha to turn against the American grain. Food minister {c-subramaniam|C. Subramaniam} answers that he will not play with people’s lives. The House decides: less foreign wheat year by year, and in the end none.",
-     "s": [
       "p-ls-1965-11-12",
-      "p-ls-1966-08-02",
+      "n-tm-1965-12-03",
+      "n-spec-wheatline66"
+     ]
+    },
+    {
+     "t": "In the {#4-war-1965|war with Pakistan} America had stopped its other aid. President Lyndon Johnson now let the wheat go only month by month. India must do more for her farms, he said. He also wanted to hear less against his war in Vietnam. So some 600 ships sailed in a year, nearly two a day. In the Bay of Bengal a giant tanker, the Manhattan, lay at anchor as a harbour. Small boats took the grain from her up the Ganga. That was life from ship to mouth.",
+     "s": [
+      "k-brown-monsoon14",
+      "k-ninan13",
+      "w-pl480",
       "n-tm-1965-12-03"
      ]
     }
    ]
   },
   {
-   "h": "Riots for rice",
-   "d": "January to April 1966",
+   "h": "“A boon to blundering bureaucracy”",
+   "d": "12 November 1965",
    "p": [
     {
-     "t": "Shastri is dead, and {indira-gandhi|Indira Gandhi} is Prime Minister. Kerala has too little rice. Students stop trains and fight the police. The communist {e-m-s-namboodiripad|E. M. S. Namboodiripad} is put in jail. Indira Gandhi eats no rice herself until Kerala has enough. In West Bengal the police shoot at angry crowds. More than fifty people were killed in four months, the communist {jyoti-basu|Jyoti Basu} writes later.",
+     "t": "On 12 November the Lok Sabha asked whether all this was right. The communist {hiren-mukerjee|Hiren Mukerjee} wanted the American wheat to end. It was “derogatory to our honour”, he said, and “a boon to blundering bureaucracy”. Because the ships came, the government had neither put the farms in order nor bought enough grain from its own farmers. He read out the price: nearly 1,200 crore rupees for the grain of only a few years. {madhu-limaye|Madhu Limaye}, a socialist, was for him. A people that is fed by others is not free, he thought.",
      "s": [
-      "n-tm-1966-02-11",
+      "p-pl480-mukerjee65",
+      "p-pl480-debate65"
+     ]
+    },
+    {
+     "t": "The food minister {c-subramaniam|C. Subramaniam} also wanted to be rid of the ships, but not now. “I am not prepared to play with the lives of the people, even if it is for satisfying our Communist friends”, he said. The House looked for a middle way. Farmers should get better prices, cheap loans, water and fertiliser. Then there should be less foreign wheat year by year, and in the end none.",
+     "s": [
+      "p-pl480-debate65",
+      "p-ls-1965-11-12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A dinnerless day",
+   "d": "November and December 1965",
+   "p": [
+    {
+     "t": "Prime Minister {lal-bahadur-shastri|Lal Bahadur Shastri} asked everyone to miss one meal a week, the dinner on Monday. “Today is a dinnerless day”, said big advertisements in the newspapers. He had his own lawn dug up and sown with wheat. “A well-kept garden should be a matter of pride to every household”, he said. From December hotels and restaurants in Delhi could serve no grain on Monday evenings. In the capital grain was rationed now.",
+     "s": [
+      "n-tm-1965-12-03",
+      "p-ls-1966-08-02"
+     ]
+    },
+    {
+     "t": "Not everyone joined in. “Why should I suffer for the folly of others?” a young editor asked TIME. The Economic Weekly reckoned that most Indians missed more than one meal a week anyway. If they all missed only one, the country would need far more grain.",
+     "s": [
+      "n-tm-folly65",
+      "n-ew-1965-11-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A paper signed in Rome",
+   "d": "25 November to 31 December 1965",
+   "p": [
+    {
+     "t": "In Rome Subramaniam met the American minister for farms, Orville Freeman. On 25 November they signed a plan. India would spend more than twice as much on farming as before, about 2,400 crore rupees in five years. New kinds of seed would be sown on 32 million acres. By 1971 India should need no foreign grain at all. The paper was kept secret.",
+     "s": [
+      "p-frus-rome65",
+      "k-critind-gromet20"
+     ]
+    },
+    {
+     "t": "In December the minister went to Washington himself. “Your great President gave me confidence that the problem will be solved”, he told the reporters there. But Johnson kept the ships on a short rope. Each time India had to show first what she had done for her farms. Several times the ships had to wait.",
+     "s": [
+      "n-tm-folly65",
+      "k-brown-monsoon14",
+      "w-pl480"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Shoot us or give us rice!”",
+   "d": "January and February 1966",
+   "p": [
+    {
+     "t": "Kerala grows only half of the rice that it eats. On 9 January 1966 the ration there was cut from 170 grams of rice a day to 113. Shastri died two days later in Tashkent, and {indira-gandhi|Indira Gandhi} became Prime Minister. On 28 January all of Kerala shut down: factories, shops, schools, banks and buses. Even the Congress of Kerala had called for it.",
+     "s": [
+      "p-menon-kerala66",
+      "n-tm-hunger66",
+      "n-spec-wheatline66"
+     ]
+    },
+    {
+     "t": "Then the anger broke loose. Near Cannanore ten thousand people stopped a goods train and emptied it. “Shoot us or give us rice!”, they cried. In Trivandrum they wrecked a railway station. The police fired into the air. Scores of people were hurt. The communist {e-m-s-namboodiripad|E. M. S. Namboodiripad} was put in jail. Indira Gandhi gave back half of what had been cut. She herself would eat no rice, she promised, until Kerala had enough.",
+     "s": [
+      "n-tm-hunger66",
+      "n-tm-1966-02-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rice and kerosene in Bengal",
+   "d": "February to April 1966",
+   "p": [
+    {
+     "t": "In West Bengal a kilo of rice cost five rupees in some places. There was no kerosene either, and without it no lamp and often no fire for cooking. The chief minister, Prafulla Sen, advised people to eat wheat and green bananas. On 16 February people protested at Swarupnagar, a small place in the east of the state. The police fired, and a schoolboy of 15 died. Now the anger ran from one small town to the next. Crowds blocked the roads and the railway and burned government offices.",
+     "s": [
+      "k-basu-food1966",
+      "n-press-riots66",
+      "n-spec-wheatline66"
+     ]
+    },
+    {
+     "t": "On 10 March the left parties closed down Calcutta for a day. The police fired in five places. At least 15 people died that day in and around the city. No foreign plane landed. Sen saw the communists behind it all. The communist {jyoti-basu|Jyoti Basu} wrote later that more than fifty people had been killed in four months. In the end Calcutta got a little more: two kilos of grain a week for each person instead of 1,900 grams.",
+     "s": [
+      "n-press-calcutta66",
+      "l-basu-memoir",
       "w-basu",
-      "l-basu-memoir"
+      "p-ls-ration66"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A visitor in a sari",
+   "d": "March 1966",
+   "p": [
+    {
+     "t": "At the end of March Indira Gandhi flew to Washington. Johnson had put off an invitation to Shastri the year before. Then Shastri had died. At the dinner in the White House she spoke of what a human being needs: “food barely sufficient to keep one from hunger”, a roof, medicine, a school. Hunger was “a challenge to humanity as a whole”, said the paper that both signed off. Johnson promised to ask Congress for more wheat. She came home with the hope of much money too.",
+     "s": [
+      "k-time-apr66",
+      "p-toast-gandhi66",
+      "p-joint-gandhi66"
      ]
     }
    ]
   },
   {
    "h": "The rupee falls",
-   "d": "March to August 1966",
+   "d": "6 June to 4 August 1966",
    "p": [
     {
-     "t": "At the end of March Indira Gandhi flies to Washington. She comes home with the promise of more wheat and more money. But the World Bank wants a cheaper rupee first. On 6 June 1966 it is done. {k-kamaraj|K. Kamaraj}, the president of her own party, was not asked and is furious. On 4 August the opposition votes together, from the communists to the Jana Sangh, to bring her down. It loses.",
+     "t": "The World Bank wanted something first. The rupee must become cheaper, so that India could sell more abroad and would buy less. On 6 June 1966 it was done. A dollar now cost 7.50 rupees, no longer 4.76. Everything from abroad became dearer, and every loan that India had to pay back in dollars too. {k-kamaraj|K. Kamaraj}, the president of her own party, had not been asked. He was furious.",
      "s": [
-      "k-time-apr66",
       "k-lhi-dev22",
-      "p-ls-1966-08-04"
+      "n-press-rupee66",
+      "k-vro-rupee16"
+     ]
+    },
+    {
+     "t": "In Parliament a storm broke out. “Now you have done it behind the back of Parliament”, cried the communist {renu-chakravartty|Renu Chakravartty}. It would bring ruin, and slavery to America. It was “an unhappy decision”, answered Indira Gandhi, but taken “with eyes open”. Nobody had pressed her, she said. On 4 August all the opposition, from the communists to the Jana Sangh, voted together to bring her down. It lost by 61 votes to 267. The money from America came late, and it was less than promised.",
+     "s": [
+      "p-ls-renu66",
+      "p-pms-deval66",
+      "p-ls-1966-08-04",
+      "k-lhi-dev22",
+      "k-ninan13"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bihar without rain",
+   "d": "July to November 1966",
+   "p": [
+    {
+     "t": "And then the rain failed again. It was worst in the south of Bihar. Hardly one field in fourteen had water from a canal or a stream. From July to October nearly nothing fell. Around Gaya the fields brought a fifth of a normal harvest. Wells ran dry one after the other. In the end nearly 70 villages in every hundred were short of drinking water.",
+     "s": [
+      "w-bihar66",
+      "k-renu-drought22"
+     ]
+    },
+    {
+     "t": "In November the writer Phanishwarnath Renu travelled through this land with a friend, the poet Agyeya. In the village of Khosla the women had not eaten rice for weeks. They had sold their pots and their goats. Five men worked all day for five handfuls of the cheapest peas. “If mothers do not eat, how will babies survive?”, one woman asked. At a building site three hundred people were digging. “These days we eat rice in our dreams”, they told him.",
+     "s": [
+      "k-renu-drought22"
+     ]
+    },
+    {
+     "t": "The poorest were to get a red card, and with it free grain. In Khosla people laughed when he asked for it. None had reached them. The official in the nearby town said that all would soon be better. When he heard of Khosla he was shaken. Farther south another official knew what was coming. For an hour he said the same sentence again and again: “Bad days lie ahead!”",
+     "s": [
+      "k-renu-drought22"
      ]
     }
    ]
   },
   {
    "h": "The word famine",
-   "d": "Summer 1966 to May 1967",
+   "d": "November 1966 to April 1967",
    "p": [
     {
-     "t": "The rain fails again. In Bihar the wells run dry. Around Gaya the fields bring a fifth of a normal harvest. {jayaprakash-narayan|Jayaprakash Narayan} opens free kitchens. The Congress government in Patna speaks of drought and scarcity, not of famine. In February 1967 the voters turn it out. The new government declares famine in April. Now American wheat feeds Bihar through 20,000 shops. How many people have died? On 22 May the Lok Sabha asks, and nobody can say.",
+     "t": "{jayaprakash-narayan|Jayaprakash Narayan} had left politics long ago. Now he built up a relief committee with hundreds of helpers and opened free kitchens. At the station of Gaya he told Renu about the worst corner: “There isn’t even water to drink left there.” People were starving to death, he said. There were reports of deaths, answered Subramaniam in the Lok Sabha on 29 November, but they still had to be checked. The Congress government in Patna spoke of drought and of scarcity. It asked Delhi for 400,000 tonnes of grain a month. In November it got 110,000. To declare a famine “does not serve any purpose”, Subramaniam thought.",
+     "s": [
+      "p-bihar-debate66",
+      "p-ls-1966-11-29",
+      "p-ls-nov66",
+      "k-renu-drought22"
+     ]
+    },
+    {
+     "t": "In Washington the minister Freeman had just told Johnson that India had kept most of her promises. By the middle of January she would have no grain left: “They are going to be naked.” Johnson wanted to give only about half a million tonnes more. India could buy wheat with her own money “instead of airplanes”, he grumbled. His ambassador in Delhi, Chester Bowles, asked whether America wanted to “stand by idly”. In February two million tonnes were promised.",
+     "s": [
+      "p-frus-johnson66",
+      "p-frus-bowles66",
+      "p-frus-food67"
+     ]
+    },
+    {
+     "t": "In February 1967 the voters of Bihar turned the Congress out. The new chief minister, Mahamaya Prasad Sinha, did what the old one had not done. On 20 April his government declared famine in more than a third of the state. Seven districts stood on the list. It brought no new money by itself, said the minister in Delhi. But the word had been said.",
      "s": [
       "w-bihar66",
-      "p-ls-1966-11-29",
-      "p-ls-1967-05-22"
+      "k-myhrvold-bihar03",
+      "p-ls-aug67",
+      "p-ls-june67"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A plane without a name",
+   "d": "January to June 1967",
+   "p": [
+    {
+     "t": "In January 1967 an American military plane without markings landed outside Delhi. It carried tanks under its wings. Over Vietnam the Americans were secretly trying to make rain. Now they wanted to try it over Bihar too, together with India. The plan was called Gromet. But to make rain one needs clouds, and there were hardly any. Over Punjab there were some, but that was too close to Pakistan. What if Pakistan said that India was stealing its rain? In summer a good monsoon came by itself. Nobody spoke of Gromet any more.",
+     "s": [
+      "k-outlook-gromet16",
+      "p-frus-gromet67"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How many?",
+   "d": "Spring and summer 1967",
+   "p": [
+    {
+     "t": "Now the grain came. It was sold cheap in 20,000 shops, and 7.3 million people got it free. Schools became kitchens, and in August almost five million mothers and children were fed there. Water came by truck and on people’s shoulders. In June more than seven lakh people worked at relief sites for a wage. Near Gaya two volunteers of a small aid group dug wells with the villagers. In the dry fields mothers searched the cracks in the earth for lost grains of rice, one of the group wrote. In one village the women had cut a sari in two, so that each could wear half. Most of the 2.5 million tonnes that Bihar got was American wheat.",
+     "s": [
+      "w-bihar66",
+      "p-ls-aug67",
+      "k-thomas-bam70"
+     ]
+    },
+    {
+     "t": "How many had died? On 22 May the Lok Sabha argued about it for hours. Hundreds, said a member from Delhi. {atal-bihari-vajpayee|Atal Bihari Vajpayee} of the Jana Sangh blamed the government of Indira Gandhi. It did not send the grain it had promised, he said, least of all to states where the Congress had lost. The motion against her was voted down. Not one death by hunger had been proved, the government said still in August. The registers of Bihar say that in 1967 a third more people died than in the year after. Smallpox killed many of them, and it finds the hungry first. Nobody has ever counted the rest.",
+     "s": [
+      "p-ls-food67",
+      "p-ls-1967-05-22",
+      "p-ls-aug67",
+      "k-myhrvold-bihar03",
+      "w-bihar66"
      ]
     }
    ]
@@ -120,13 +311,14 @@
    "d": "Afterwards",
    "p": [
     {
-     "t": "Indira Gandhi never asks for food aid again. When harvests are poor in 1972, India buys American wheat with her own money. New kinds of wheat and rice bring bigger harvests. In 2026 the farmers bring in more wheat than ever, and 80 crore people get free grain from the state. In December 2026 India and America announce a trade deal. It opens no door for American wheat and rice, says the government.",
+     "t": "Indira Gandhi never asked for food aid again. When harvests were poor in 1972, India bought American wheat with her own money. {#4-new-seeds-1968|New kinds of wheat and rice} brought bigger harvests. In 2026 the farmers brought in more wheat than ever, and 80 crore people get free grain from the state. In December 2026 India and America announced a trade deal. It opens no door for American wheat and rice, says the government. “I don’t ever want us ever to have to beg for food grains”, Indira Gandhi had said.",
      "s": [
       "w-indira",
       "w-greenrev",
       "k-pio-wheat26",
       "k-prs-food26",
-      "r-goyal-deal26"
+      "r-goyal-deal26",
+      "k-critind-gromet20"
      ]
     }
    ]
@@ -146,7 +338,7 @@
    ]
   },
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-ew-1965-11-20"
    ],
@@ -157,7 +349,7 @@
    ]
   },
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-tm-1965-12-03"
    ],
@@ -167,7 +359,7 @@
    ]
   },
   {
-   "at": 3,
+   "at": 5,
    "s": [
     "n-tm-1966-02-11"
    ],
@@ -177,7 +369,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 8,
    "s": [
     "n-tm-1966-06-03"
    ],
@@ -193,7 +385,7 @@
    }
   },
   {
-   "at": 4,
+   "at": 8,
    "s": [
     "n-mr-1966-07-01"
    ],
@@ -210,7 +402,7 @@
    }
   },
   {
-   "at": 5,
+   "at": 11,
    "s": [
     "n-mr-1967-03-01"
    ],
@@ -750,6 +942,7 @@
   "lal-bahadur-shastri",
   "k-kamaraj",
   "utsa-patnaik",
-  "narendra-modi"
+  "narendra-modi",
+  "renu-chakravartty"
  ]
 }

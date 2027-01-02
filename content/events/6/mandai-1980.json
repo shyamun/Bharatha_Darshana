@@ -1,5 +1,6 @@
 {
  "id": "mandai-1980",
+ "full": "2027-01-02",
  "chapter": 6,
  "n": 7,
  "state": "tripura",
@@ -26,30 +27,104 @@
  "care": "This page tells of mass murder and of the revenge that followed. It names no victim.",
  "story": [
   {
-   "h": "Become a minority",
-   "d": "1947 to 1978",
+   "h": "Fewer and fewer",
+   "d": "1875 to 1981",
    "p": [
     {
-     "t": "Tripura was a kingdom of hill peoples who speak Kokborok. Then came the partition, and with it Bengali Hindus who had to flee from East Pakistan. In time the hill peoples become a minority of about three in ten. Many have lost their fields. Some want them back, and some want the strangers gone.",
+     "t": "Tripura is a finger of land that points into Bangladesh. Until 1949 kings ruled there, and the land belonged to peoples of the hills who speak Kokborok. Farmers from Bengal had lived beside them for a long time. In 1875 nearly two in three people were from the hills. Then came the partition of 1947, and Bengali Hindus fled over the border from East Pakistan, in 1952 alone 233,000 and in the end some 610,000. In 1951 only 37 of a hundred people were from the hills, in 1981 only 28.",
      "s": [
-      "w-mandwi",
-      "l-dasarathdeb86",
+      "k-sem-bhaumik02"
+     ]
+    },
+    {
+     "t": "The king had set aside almost two thousand square miles for the hill peoples in 1943. Five years later his widow’s government opened the first piece of it to refugees, and more pieces followed. The refugees were poor people who had lost everything. They needed fields, and there were no others.",
+     "s": [
+      "k-sem-bhaumik02",
       "w-bengalistripura"
      ]
     }
    ]
   },
   {
-   "h": "The communists from the hills",
-   "d": "January 1978 to 1979",
+   "h": "The boy from Ampura",
+   "d": "1945 to 1971",
    "p": [
     {
-     "t": "An alliance under the CPI(M) has won 56 of 60 seats. Here the peoples of the hills and the refugees vote for the same party. {dasarath-deb|Dasarath Deb}, himself a man from the hills, is a minister. The government promises a council of their own for the hills and wants to give back sold land. Bengalis found a league against it, young hill people a secret army.",
+     "t": "For one measure of rice that a farmer in the hills borrowed, the moneylender often wanted three back. At the end of 1945 eleven young people from the hills decided to begin with reading. One of them was {dasarath-deb|Dasarath Deb}, a poor farmer’s son from Ampura. Within a few months there were four hundred schools in the hills, which the villages built themselves.",
+     "s": [
+      "l-dasarathdeb86",
+      "l-debbarma"
+     ]
+    },
+    {
+     "t": "The king’s police arrested their leaders, and Deb lived in hiding for years. He became a communist, and his people called him a king without a crown. In 1952 they elected him to Parliament. After shots and deaths in a village in 1948 he warned the people of the hills not to turn against the Bengalis.",
+     "s": [
+      "l-debbarma"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The lake over the fields",
+   "d": "1967 to 1976",
+   "p": [
+    {
+     "t": "For some younger people this was too soft. In 1967 they founded a party of their own, the youth league of the hills. They wanted the lost land back, a council of their own and their language in school and office, and they wanted it louder than the communists.",
+     "s": [
+      "k-satp-tripura",
+      "k-sem-bhaumik02"
+     ]
+    },
+    {
+     "t": "Then the state dammed the river Gumti for electricity. From 1974 the water rose over the fields of the valley. 2,558 families had papers and stand in the official books. Those who had only tilled the soil as their fathers had done, without any paper, got nothing. People from there speak of eight to ten thousand families.",
+     "s": [
+      "k-iwp-dumboor"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One room in the party office",
+   "d": "January 1978",
+   "p": [
+    {
+     "t": "On the last day of 1977 a front led by the CPI(M) won 56 of 60 seats. Hill people and refugees had voted for the same party. Nripen Chakraborty became chief minister, a Bengali, 72 years old, who had spent eighteen years of his life in prisons. He had no wife and no house. He lived in one room in the office of the party, and what he owned fitted into a tin box.",
      "s": [
       "l-debbarma",
-      "l-dasarathdeb86",
+      "k-dh-nripen",
+      "l-pd-nripen05"
+     ]
+    },
+    {
+     "t": "Dasarath Deb became minister for education. Why not chief minister? An old leader of the party later called it “one big mistake by our party in Tripura”. With a man from the hills at the top, he said, the men with the guns would never have grown strong. For in the same year some of the young men from the hills went into the forest. They were led by Bijoy Hrangkhawl, and they wanted a free Tripura.",
+     "s": [
+      "k-sem-bhaumik02",
+      "l-debbarma",
+      "k-outl-hrang23",
+      "k-satp-tripura"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A law for the hills",
+   "d": "1979",
+   "p": [
+    {
+     "t": "In 1979 the government had a law passed. The hill areas were to get a council of their own, and disputed fields were to go back to them. Now many Bengalis were afraid that they would lose everything a second time. A league called “We Bengalis” went through the small towns against the council. In Teliamura it came to a brawl with the police and with people of the CPI(M), and a member of the assembly was hurt. In the same year the member for Mandai was murdered by men from the forest. He came from the hills himself and belonged to the CPI(M).",
+     "s": [
+      "k-tripurainfo25",
       "w-ttaadc",
-      "k-tripurainfo25"
+      "n-tm-1980-06-30",
+      "k-satp-tripura",
+      "k-pion-mandai15"
+     ]
+    },
+    {
+     "t": "“Thus with 1.3 million Bengalis in Tripura,” an American magazine reckoned, “there was simply no longer enough land to go around.” And in Assam next door students were already calling for all strangers to be driven out.",
+     "s": [
+      "n-tm-1980-06-30",
+      "k-csm-trip80"
      ]
     }
    ]
@@ -59,20 +134,40 @@
    "d": "6 June 1980",
    "p": [
     {
-     "t": "In an orchard in the village of Lembucherra near Agartala a quarrel breaks out over pineapples. One man dies. Then houses burn in one place after another. By the next day thousands are on the road and look for shelter. The soldiers who have come are only told to show themselves.",
+     "t": "On the morning of 6 June 1980 people in Lembucherra, a village near Agartala, quarrelled about the harvest of pineapples. Others tell that traders in the market had beaten a boy from the hills. One man died. By evening houses were burning in many places. Armed men from the hills shut in the quarters of the settlers.",
      "s": [
       "k-tripurainfo25",
+      "r-opindia-mandai25",
+      "w-mandwi"
+     ]
+    },
+    {
+     "t": "On the next day thousands were walking along the highway, with children and bundles. A school in Khayerpur became the first camp. Soldiers were there, but they had orders only to drive up and down and to show themselves.",
+     "s": [
       "w-mandwi"
      ]
     }
    ]
   },
   {
-   "h": "Mandai",
-   "d": "Night to 8 June 1980",
+   "h": "Three in the morning",
+   "d": "8 June 1980",
    "p": [
     {
-     "t": "Armed men from the hills surround the settlers of Mandai at night. People run to the police post; no one is there. At three in the morning two men reach an office and ask for help. When the first police arrive, only one building stands. The government counts 255 dead, others say 350 to 400. An officer says that he has heard of My Lai, a massacre in Vietnam, and doubts that it was half as gruesome.",
+     "t": "Mandai is a market village in the hills, thirty kilometres from Agartala. Most people there came from the hills, and the shops belonged to Bengalis. In the night to 8 June armed men stood around the place. People ran to the police post. It was empty. At three in the morning two men reached the office in Jirania, the head of the village cooperative and a man from the CPI(M). More than five hundred people were shut in, they said, and nobody was there to help them.",
+     "s": [
+      "w-mandwi"
+     ]
+    },
+    {
+     "t": "Three hours later two troops of police set out. On the way a village was burning, and they put out the fire. When they came to Mandai, only the building of the cooperative still stood. The attackers had first demanded money, and people had paid. Then they had driven them together in the market and set fire to the houses, and then they had killed them, whole families. The wounded were taken to Agartala on lorries.",
+     "s": [
+      "w-mandwi",
+      "r-opindia-mandai25"
+     ]
+    },
+    {
+     "t": "The government counted 255 dead, others 350 to 400. On the next day soldiers came. “I have heard of My Lai,” said their major, and meant a village in Vietnam where American soldiers had killed hundreds of people. “I wonder whether that was half as gruesome as here.”",
      "s": [
       "w-mandwi",
       "r-opindia-mandai25"
@@ -81,17 +176,91 @@
    ]
   },
   {
-   "h": "What followed",
-   "d": "June 1980 to 1985",
+   "h": "Revenge",
+   "d": "June 1980",
    "p": [
     {
-     "t": "Now hill people are attacked as well, and flee. A committee from Delhi later counts 1,300 dead in the state. More than three hundred thousand have lost their homes, four in ten of them from the hills. The council for the hills comes all the same, in 1982, and with stronger rights in 1985. The secret war in the forests goes on for twenty-five years.",
+     "t": "Now it turned round. Hill people were attacked as well and fled, and more than a dozen camps had to be opened for them alone. The house of Dasarath Deb in Agartala was raided, and he fled with his family to the chief minister’s. In the whole state about 1,300 people died, as a committee from Delhi counted, others say 1,800. More than three hundred thousand sat in camps, four in ten of them from the hills.",
      "s": [
-      "w-mandwi",
       "l-debbarma",
-      "w-ttaadc",
+      "k-nenow-tripura",
+      "k-satp-tripura",
       "w-bengalistripura",
+      "r-opindia-mandai25"
+     ]
+    },
+    {
+     "t": "{zail-singh|Zail Singh}, the home minister in Delhi, came and went through the camps. He is said to have wept there. Tripura had been thrown back by ninety years, he said. Delhi sent five thousand tonnes of rice. Two districts were declared disturbed areas.",
+     "s": [
+      "k-tripurainfo25",
+      "r-opindia-mandai25",
+      "n-tm-1980-06-30",
+      "p-ls-1980-06-12"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who is to blame?",
+   "d": "June to August 1980",
+   "p": [
+    {
+     "t": "In Parliament they quarrelled in the same month. {jyotirmoy-bosu|Jyotirmoy Bosu} of the CPI(M) spoke of genocide and asked what the secret services had known about the weapons. A speaker of the Congress turned it round: the chief minister himself had stirred people up, and his government should be dismissed. That was “absolutely a slander”, a man of the CPI(M) replied. In Agartala Chakraborty said that it had been planned long before, and that Delhi had not sent the soldiers in time.",
+     "s": [
+      "p-ls-1980-06-13",
+      "r-opindia-mandai25"
+     ]
+    },
+    {
+     "t": "In July Delhi sent a committee under Dinesh Singh. On 7 August it handed in its report, four days later it lay before Parliament. Most of what it advised was never done, writes a journalist from Agartala.",
+     "s": [
+      "k-tripurainfo25",
+      "w-mandwi"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The council comes",
+   "d": "1982 to 1988",
+   "p": [
+    {
+     "t": "The council for the hills came all the same. It began its work in January 1982, and in 1985 the constitution gave it stronger rights. Two thirds of the state belong to its area. In the forests the shooting went on. “Armed insurgency was necessary to reach your heart,” Hrangkhawl wrote to {indira-gandhi|Indira Gandhi} in 1983. Before the election of 1988 his men killed about a hundred settlers. The front lost that election, and the Congress came in with the party of the young hill people. Letters that came to light later made the journalist Subir Bhaumik suspect that this had been agreed.",
+     "s": [
+      "w-ttaadc",
+      "k-outl-hrang23",
+      "k-csm-trip88",
+      "k-sem-bhaumik02"
+     ]
+    },
+    {
+     "t": "In August 1988 he made peace with {rajiv-gandhi|Rajiv Gandhi}, and 447 of his men handed in their weapons. Other groups went on. Only after about thirty years was it quiet around Mandai. “I knew that the gun was not the best way,” Hrangkhawl said later as an old politician, “but for some reasons, I had to take it up.” Its roots, he said, lay in the poverty of his people.",
+     "s": [
+      "k-outl-hrang23",
+      "w-mandwi",
+      "k-satp-tripura",
+      "k-dte-hrang"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Mandai today",
+   "d": "2009 until today",
+   "p": [
+    {
+     "t": "The Bengalis of Mandai did not come back. Almost everybody who lives in the villages around it today is from the hills. They grow rubber, and for knowing how to deal with a bank their block was named the best of 6,835 in India. Some of those who had been driven out were still waiting. In 2018 fifty-five families got a place near Agartala, with hardly room for one small chamber each.",
+     "s": [
+      "k-pion-mandai15",
       "k-nenow-tripura"
+     ]
+    },
+    {
+     "t": "In April 2026 a party that wants a land of its own for the hill peoples won 24 of 28 seats in the council. The state itself has been governed since {#11-tripura-2018|2018} by the BJP. Hrangkhawl, too, had gone over to it.",
+     "s": [
+      "w-ttaadc",
+      "k-print-mandai23",
+      "k-outl-hrang23"
      ]
     }
    ]
@@ -99,7 +268,7 @@
  ],
  "news": [
   {
-   "at": 5,
+   "at": 8,
    "s": [
     "n-tm-1980-06-30"
    ],
@@ -385,6 +554,9 @@
  ],
  "people": [
   "dasarath-deb",
-  "zail-singh"
+  "zail-singh",
+  "jyotirmoy-bosu",
+  "indira-gandhi",
+  "rajiv-gandhi"
  ]
 }

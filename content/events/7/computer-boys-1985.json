@@ -1,5 +1,6 @@
 {
  "id": "computer-boys-1985",
+ "full": "2027-01-02",
  "chapter": 7,
  "n": 4,
  "when": "16 March to 28 December 1985",
@@ -26,14 +27,59 @@
  "oneLine": "Taxes fall, licences go, computers come. A young Prime Minister wants to take India into the next century, and scolds his own party.",
  "story": [
   {
-   "h": "Friends from the airfield and the office",
-   "d": "Winter 1984 to 1985",
+   "h": "“I am afraid of facing your PC”",
+   "d": "1982 to 1985",
    "p": [
     {
-     "t": "{rajiv-gandhi|Rajiv Gandhi} brings two men with him who come from private firms: his cousin Arun Nehru and his school friend Arun Singh. Older men of the Congress make fun of the “computer boys”. In the party office a machine sorts voters by caste and religion and helps to choose the candidates. How much it really decided, scholars doubt.",
+     "t": "The Congress had its headquarters in Akbar Road in Delhi. But whoever wanted to know where the party was going had to look in another house, the office of {rajiv-gandhi|Rajiv Gandhi}. There stood a computer. It had been told how the districts had voted, and how many voters of which caste and religion lived there. In 1983 young people were trained in a stadium and sent into other states to report on corruption. Their letters went into the machine as well.",
+     "s": [
+      "k-sharma-mrclean22"
+     ]
+    },
+    {
+     "t": "His closest helpers came from private firms, his cousin Arun Nehru and his school friend Arun Singh, both forty. One had sold paint and the other shoe polish. They wanted plans that said who would do what, and by when. “I can face you but I am afraid of facing your PC”, an older helper is said to have told Rajiv Gandhi. The veterans of the party had a name for these young men. They called them the computer boys, and they did not mean it kindly.",
      "s": [
       "n-csm-1985-01-07",
       "k-sharma-mrclean22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Ten thousand pages",
+   "d": "1984 and 1985",
+   "p": [
+    {
+     "t": "Before the election of 1984 the helpers questioned 17 chief ministers, 360 members of Parliament and some 3,000 members of the state assemblies. That made almost ten thousand typed pages. With them the machine was to find the best candidates. People who wanted a seat now wrote “electronic gadgets” as their hobby on the form, it was said. In 1985, when several states voted, the party refused dozens of sitting members their seat. In Assam it was four in ten.",
+     "s": [
+      "k-sharma-mrclean22"
+     ]
+    },
+    {
+     "t": "And did the machine really decide? Hardly, scholars think who looked at it later. Among the new candidates were many relatives of those who had been sent away, and some had a criminal record. In all four states that they examined the Congress had a smaller share of the seats afterwards than before. But with a machine nobody could argue.",
+     "s": [
+      "k-sharma-mrclean22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The nineteenth of November",
+   "d": "19 November 1984",
+   "p": [
+    {
+     "t": "Rajiv Gandhi had been Prime Minister for less than three weeks when his government announced a new policy for computers. Private firms could build larger ones, and as many as they liked. They could bring in finished circuit boards from abroad. Writing programs now counted as an industry, so a bank could lend money for it. His mother’s cabinet had already approved a part of this. But it was he who made it his cause.",
+     "s": [
+      "k-dh-itpolicy",
+      "k-mistree-elec"
+     ]
+    },
+    {
+     "t": "One sentence allowed programs to be sent abroad by satellite. The American firm Texas Instruments made use of it. In the seventies it had asked whether it might open an office in India, and had been turned away. Now it came to Bangalore in 1985, and its engineers there sent their work to Dallas through the sky. “We broke 26 separate rules” for that, boasted N. Seshagiri, who advised the Prime Minister on electronics, “and are willing to break more!”",
+     "s": [
+      "k-dh-itpolicy",
+      "k-mistree-elec",
+      "n-csm-1989-08-17"
      ]
     }
    ]
@@ -43,35 +89,144 @@
    "d": "16 March 1985",
    "p": [
     {
-     "t": "The finance minister {v-p-singh|V. P. Singh} lowers the highest rate of the income tax from almost 62 percent to 50. The tax on inheritances is abolished, the one on wealth more than halved. Factories in many branches no longer need a licence. Poorer farmers get an insurance for their harvest. In America people compare it with the policy of Ronald Reagan. A year later the minister reports that more income tax came in than he had planned.",
+     "t": "On 16 March 1985 the finance minister {v-p-singh|V. P. Singh} read out his first budget. The highest rate of the income tax fell from almost 62 percent to fifty. A million people would no longer pay any, because they earned too little. The highest rate of the tax on wealth fell from five percent to two. The one on inheritances was abolished altogether. It had brought in only about twenty crore rupees a year. The duty on four important parts of computers went down from 75 percent to 25.",
+     "s": [
+      "p-budget85"
+     ]
+    },
+    {
+     "t": "He was betting that people would pay their taxes honestly if the rates were bearable. Whoever cheated all the same should be punished, and the punishment should be “swift and severe”. In a number of industries one could soon open a factory without a licence. There was an insurance for the harvest of farmers who had taken a loan, and for the small ones the state paid two thirds of the price. In America the budget was compared with the policy of Ronald Reagan.",
      "s": [
       "p-budget85",
-      "k-1991-budget85",
-      "n-csm-1985-06-06",
+      "n-csm-1985-06-06"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Forty lakhs out of seventy crores",
+   "d": "March 1985",
+   "p": [
+    {
+     "t": "In the Lok Sabha {indrajit-gupta|Indrajit Gupta} of the CPI did a sum. Four million people paid income tax, out of seven hundred million. So the lower rate helped one Indian in 175. The others would notice the budget when they bought petrol, kerosene and cooking gas, which had become dearer. Why did the rich in the villages still pay nothing? {madhu-dandavate|Madhu Dandavate}, a socialist, called the budget kind to the wealthy.",
+     "s": [
+      "p-ls-1985-03-23",
+      "p-ls-1985-03-25"
+     ]
+    },
+    {
+     "t": "{datta-samant|Datta Samant}, who had led the great strike in the mills of Bombay, said that no government in thirty years had given so much to the owners. And the workers, and those without work? P. Chidambaram of the Congress defended the minister. Why should a man with a fortune of twenty lakh rupees pay five percent and not two? One member from Bangalore had counted what the new prices would cost a family there. It came to about a hundred rupees a month.",
+     "s": [
+      "p-ls-1985-03-25"
+     ]
+    },
+    {
+     "t": "A year later Singh could report that more income tax had come in than he had planned. His friends saw in it the proof that he had been right.",
+     "s": [
       "p-budget86"
      ]
     }
    ]
   },
   {
-   "h": "Machines on the desk",
-   "d": "1985 to 1989",
+   "h": "Three million telephones",
+   "d": "1984 to 1988",
    "p": [
     {
-     "t": "Parts for computers may be brought into the country more cheaply. In four years the number of computers in India grows threefold to more than a hundred thousand. Sales rise from 50 million dollars to 300 million. In towns and villages small shops appear in which one can telephone over long distances. In the banks the unions resist the machines, because they fear for the jobs.",
+     "t": "India had 750 million people and three million telephones. A million stood on the waiting list, and it could take five years. Of ten telephones in Calcutta three worked at any time. It was easier to ring Bombay from a foreign country than from Delhi. In August 1986 a member of Parliament lost his patience, because his call to Bombay did not come through. He went to the exchange with a pistol and shouted at the operators. The police carried him out, and the telephone workers went on strike.",
      "s": [
-      "n-csm-1989-08-17",
+      "n-csm-1988-01-28"
+     ]
+    },
+    {
+     "t": "One man wanted to change that. Sam Pitroda came from a family of carpenters and blacksmiths in Titlagarh, a hot little town in Orissa. In America he had become rich with telephone exchanges. On a visit in 1981 he had tried to ring his family in Chicago, and that had been enough for him. Early in 1984 he showed {indira-gandhi|Indira Gandhi} his plan. She said one word: “Good.” He gave up his American passport and worked in Delhi for one rupee a year.",
+     "s": [
+      "k-open-pitroda",
+      "n-csm-1988-01-28",
+      "w-pitroda"
+     ]
+    },
+    {
+     "t": "He promised an exchange that stood up to heat and dust and could be built in India. It would take 36 months and 36 crore rupees. He had a goatee and wore cowboy boots, and he told people what he thought of them. The officials did not like that, and neither did the unions. But the small exchange for villages was ready for the factories in the second year. In the shops that now opened everywhere, one could telephone over long distances without having a telephone.",
+     "s": [
+      "k-vnd-cdot",
+      "n-csm-1988-01-28",
       "w-rajiv"
      ]
     }
    ]
   },
   {
-   "h": "The fence eats the crop",
+   "h": "Ticket number 610040",
+   "d": "1985 to 1987",
+   "p": [
+    {
+     "t": "Whoever wanted a berth in a night train stood in a queue for hours. Behind the counter lay thick registers, one for each train, in which the clerk looked for a free place. In October 1985 the railway tried it in New Delhi with a computer, for a few trains at first. In the early months every ticket was checked once more by hand. In 1987 Bombay, Calcutta and Madras followed.",
+     "s": [
+      "k-tdg-rail",
+      "k-pai-prs"
+     ]
+    },
+    {
+     "t": "On 11 November 1987 the minister for railways, {madhavrao-scindia|Madhavrao Scindia}, was to have his own ticket printed in Calcutta, for the night train to Delhi. That train left from Howrah, across the river from the computer, and the antenna from abroad had not arrived. An engineer went out and bought an aluminium bowl for less than ten rupees. With it the data crossed over. Ticket number 610040 is in a museum today. The name of the engineer is not known.",
+     "s": [
+      "k-bs-pnr17"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The year against the computer",
+   "d": "1984 to 1989",
+   "p": [
+    {
+     "t": "In the banks the machine was no help but a threat. Whoever had learned to keep ledgers feared for his job. The unions of the communists resisted, and so did the one that stood close to the RSS. It had even named the whole of 1984 the year against the computer. The banks tried it with another word and spoke of “advanced-ledger-posting machines”. It calmed nobody.",
+     "s": [
+      "n-csm-1989-08-17",
+      "r-bms-report87",
+      "k-week-samata24"
+     ]
+    },
+    {
+     "t": "In Bengal the CPI(M) governed, and there the quarrel stuck to the party for decades. Buddhadeb Bhattacharjee, a later chief minister, said of its no to computers: “that was foolish, foolish”. Others in the party deny that there ever was such a no. They had only stood by the clerks who were afraid for their bread.",
+     "s": [
+      "k-week-samata24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One school for each district",
+   "d": "8 May 1986",
+   "p": [
+    {
+     "t": "The next plan was about children. In each district the state wanted to open a boarding school without fees, for gifted children from the villages. They were to be called Navodaya, new dawn. In May 1986 the Lok Sabha debated it. “If you are going to have only one school in each district, who will go there, Mr Minister?” asked Syed Shahabuddin. C. Janga Reddy of the BJP thought he knew: the children of officials and rich people.",
+     "s": [
+      "p-ls-1986-05-08",
+      "w-rajiv"
+     ]
+    },
+    {
+     "t": "Another member feared that the gap between the good schools and the poor ones would only grow. Chintamani Jena from Orissa was for the plan and already wanted to know which languages would be taught. Janga Reddy himself admitted that the idea was new. The schools began in the same year. They took children in the sixth class and kept them until the twelfth, and the state paid for everything.",
+     "s": [
+      "p-ls-1986-05-08",
+      "w-rajiv"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The brokers of power",
    "d": "28 December 1985",
    "p": [
     {
-     "t": "The Congress celebrates its hundredth birthday in Bombay. Rajiv Gandhi uses the hour for a speech against his own people. He speaks of “the brokers of power and influence” who have turned a movement of the masses into a rule of a few lords, and of tax collectors who help the cheats. “The fence has started eating the crop.”",
+     "t": "On 28 December 1985 the Congress was a hundred years old. It celebrated in Bombay, where 72 men had founded it. One morning at a quarter past nine Rajiv Gandhi raised the flag. The police had shut the gate and pushed back everybody who still wanted to get in, among them {gulzarilal-nanda|Gulzarilal Nanda}, who had twice been acting Prime Minister. They even stopped the chief minister of the state, who was the host. The next day they beat the crowd in front of the stadium with their sticks. Former ministers and old freedom fighters came home hurt.",
+     "s": [
+      "n-spec-1986-01-11"
+     ]
+    },
+    {
+     "t": "Then the head of the party spoke about his party. On the backs of millions of ordinary members, he said, “ride the brokers of power and influence”. He spoke of government servants “who do not serve but oppress the poor and the helpless”, and of tax collectors who made common cause with the cheats. “The fence has started eating the crop.” The people in front of him had come to celebrate. Now and then somebody tried to start a cheer, and it died away.",
      "s": [
       "p-rajiv-bombay85",
       "n-spec-1986-01-11"
@@ -80,15 +235,66 @@
    ]
   },
   {
-   "h": "Back to the village",
-   "d": "1987 to 1989",
+   "h": "Five thousand two hundred searches",
+   "d": "1985 to January 1987",
    "p": [
     {
-     "t": "Little changes in the party. V. P. Singh, whose officers search the houses of rich taxpayers, loses the finance ministry in January 1987. In 1989, before the election, the Prime Minister speaks less of the next century and more of the village. Yet something remains from his years: software that is sold abroad for a hundred million dollars a year, a new kind of boarding school for gifted children, and an open question: for whom was all this?",
+     "t": "One man took him at his word. V. P. Singh had lowered the taxes, and now he wanted people to pay them. In one year his officers made more than 5,200 searches. In the Lok Sabha he read out names that everybody knew: Kirloskar, Bata, Orkay. At the borders the customs officers found two and a half tons of smuggled gold. Many people praised him for it. In the offices of the big firms he was less popular.",
      "s": [
+      "p-ls-1986-11-14",
+      "w-vpsingh"
+     ]
+    },
+    {
+     "t": "“We will continue our raids”, he said in November 1986. Ten weeks later he was minister of defence. There was danger from Pakistan, it was said. Others recalled how many of the people who had been searched had given the Congress money. In the new ministry he began to ask about commissions on weapons, and in April he was out of the government. The party had held no elections among its own members since 1972, and the brokers stayed where they were.",
+     "s": [
+      "p-ls-1986-11-14",
       "w-vpsingh",
+      "n-csm-1987-04-14",
+      "n-spec-1986-01-11"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The price of a machine",
+   "d": "1989",
+   "p": [
+    {
+     "t": "In the summer of 1989 there were more than a hundred thousand computers in India, three times as many as a few years before. One cost about two thousand dollars. But the current failed so often that one also needed a power supply of one’s own, and an air conditioner, and together that was more than most families of the middle class could pay. The government had promised a computer for each village. Many people laughed at it. In the schools, where children were to learn about computers, teachers were missing who knew how.",
+     "s": [
+      "n-csm-1989-08-17"
+     ]
+    },
+    {
+     "t": "In the autumn there was an election. The Prime Minister now spoke less of the next century and more of the village. A computer, it was said, had worked out 170 seats where a visit by him would help the most. The Congress lost more than half of its seats.",
+     "s": [
       "n-csm-1989-08-17",
+      "k-sharma-mrclean22",
       "w-rajiv"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What remained",
+   "d": "After 1989",
+   "p": [
+    {
+     "t": "Pitroda had to leave his institute. The new people had felt “that if Rajiv Gandhi lost the elections, then we should lose too”, he said later. Yet the opening went on. Two years later India had hardly any foreign money left, and a government of the Congress {#8-reforms-1991|opened the country much further}. Some economists say that this had begun in March 1985. Others say that the debts had begun then.",
+     "s": [
+      "k-out-pitroda09",
+      "k-1991-budget85",
+      "p-budget86",
+      "k-lhi-baru91"
+     ]
+    },
+    {
+     "t": "In 1985 India sold programs for 28 million dollars abroad, four years later for a hundred million. Thirty years after that sentence about the satellite it was 98,000 million. Bangalore became the centre of this trade. And the question that Indrajit Gupta had asked in 1985 has stayed: how many Indians have something of it, and how many only hear of it?",
+     "s": [
+      "k-mistree-elec",
+      "n-csm-1989-08-17",
+      "p-ls-1985-03-23"
      ]
     }
    ]
@@ -96,7 +302,7 @@
  ],
  "news": [
   {
-   "at": 4,
+   "at": 10,
    "s": [
     "n-spec-1986-01-11"
    ],
@@ -113,7 +319,7 @@
    }
   },
   {
-   "at": 5,
+   "at": 12,
    "s": [
     "n-csm-1989-08-17"
    ],
@@ -480,6 +686,9 @@
   "v-p-singh",
   "indrajit-gupta",
   "madhu-dandavate",
-  "datta-samant"
+  "datta-samant",
+  "indira-gandhi",
+  "madhavrao-scindia",
+  "gulzarilal-nanda"
  ]
 }
