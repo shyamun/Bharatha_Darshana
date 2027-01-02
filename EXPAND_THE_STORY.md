@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *A village changes its name* (Chapter 6, Tamil Nadu), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 25 more, on 2 January 2027.
 
@@ -18,8 +18,8 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 1. The event *Tanks before the holiest house* (Chapter 6).
 2. The event *The wicket gate* (Chapter 6).
 3. The event *Three days without police* (Chapter 6).
-4. The event *A village changes its name* (Chapter 6, Tamil Nadu).
-5. The event *The sirens of Girangaon fall silent* (Chapter 6, Maharashtra).
+4. The event *The sirens of Girangaon fall silent* (Chapter 6, Maharashtra).
+5. The event *An election that no one came to* (Chapter 6, Assam).
 
 **How far:** 138 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 19 of 27.
 
