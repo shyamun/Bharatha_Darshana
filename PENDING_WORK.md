@@ -38,9 +38,9 @@ Chapter 6 (1977–1984) is written: thirteen events at the Centre and fourteen s
 
 Chapter 7 (1984–1989) is written: thirteen events at the Centre and thirteen stories from the states (Gujarat, Odisha, Andhra Pradesh, Assam, West Bengal, Mizoram, Goa, Jammu and Kashmir, Uttar Pradesh, Rajasthan, Tamil Nadu, Karnataka, Bihar). Version 0.11. It ends on 2 December 1989, when V. P. Singh was sworn in. All twenty-six are told in full by now.
 
-The 153 events of Chapters 2 to 7 (and *Travancore* in Chapter 1) were told at their full length on 1 and 2 January 2027, about 1,900 words each on average. Every sentence rests on a page that was opened. Still to be done for them: a second reader for the Kannada, and a look at every page in a real browser. The pages of these chapters themselves are still short.
+The 180 events of Chapters 2 to 8 (and *Travancore* in Chapter 1) were told at their full length on 1 and 2 January 2027, about 1,850 words each on average. Those of Chapter 8 are the shortest, about 1,620 words. Every sentence rests on a page that was opened. Still to be done for them: a second reader for the Kannada, and a look at every page in a real browser. The pages of these chapters themselves are still short.
 
-Chapter 8 (1989–1998) is written: fifteen events at the Centre and twelve stories from the states (Jammu and Kashmir, Chhattisgarh, Maharashtra, Gujarat, West Bengal, Karnataka, Tamil Nadu, Uttarakhand, Uttar Pradesh, Punjab, Rajasthan, Bihar). Version 0.12. It ends on 19 March 1998, when Atal Bihari Vajpayee was sworn in.
+Chapter 8 (1989–1998) is written: fifteen events at the Centre and twelve stories from the states (Jammu and Kashmir, Chhattisgarh, Maharashtra, Gujarat, West Bengal, Karnataka, Tamil Nadu, Uttarakhand, Uttar Pradesh, Punjab, Rajasthan, Bihar). Version 0.12. It ends on 19 March 1998, when Atal Bihari Vajpayee was sworn in. All twenty-seven are told in full by now.
 
 Chapter 9 (1998–2004) is written: sixteen events at the Centre and thirteen stories from the states (Delhi, Odisha, Bihar, West Bengal, Telangana, Manipur, Maharashtra, Tamil Nadu, Gujarat, Jammu and Kashmir, Haryana, Kerala, Uttar Pradesh). Version 0.13. It ends on 22 May 2004, when Manmohan Singh was sworn in.
 
@@ -54,7 +54,7 @@ Chapter 13 (2024–2026) is written: sixteen events at the Centre and sixteen st
 
 The tab Events (version 0.25) lists all 355 events with three sentences each, in English and Kannada. A new event needs a line in `content/synopses/`, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Every one of these 355 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about half of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the thirteen chapters.
+Every one of these 355 pages, and every chapter page, opens with a story of its own that takes no side. Newspaper reports of the time stand inside all stories of Chapters 1 to 3 but one (Ayodhya 1949), inside all stories from the Centre in Chapters 4 and 5, inside most of them in Chapters 6 and 7, and inside about two thirds of them in Chapter 8. The stories from the states in Chapters 4 to 8 often have none yet. In Chapter 9 only one story has none (Malom 2000). All 36 states and union territories have facts for each of the thirteen chapters.
 
 New work goes on a branch of its own and is merged to `main`, which is the live site, whenever a piece is finished and tested.
 
@@ -142,7 +142,7 @@ All planned stories are written.
 
 Also open:
 
-- 15 of the 27 stories in this chapter have no newspaper report of the time yet: the law on places of worship, the judgment on Mandal, the village councils, the vote of 1993, the treaty on world trade, the bill for women, Niyogi, the Narmada, Calcutta 1993, Hubli, the 69 per cent, Uttarakhand, Mayawati, Beawar and Lalu Prasad.
+- 10 of the 27 stories in this chapter have no newspaper report of the time yet: the law on places of worship, the judgment on Mandal, the village councils, the treaty on world trade, the bill for women, Niyogi, Calcutta 1993, Hubli, the 69 per cent and Uttarakhand.
 - Words of the BJP from those very days were not found on the shots in Calcutta in 1993 and on the murder of Shankar Guha Niyogi in 1991. Words of the Left were not found on the night of Rampur Tiraha in 1994 and on Rabri Devi in 1997. The pages say so.
 - Two empty cells in the table of the chapter page: the Congress on the jobs for the backward castes in 1990, and the Janata Dal on the opening of the market in 1991.
 - More stories from the states and the Centre, if the owner wants them: the earthquake of Latur (1993), the war between Nagas and Kukis in Manipur (1992 to 1998), the plague in Surat (1994), N. T. Rama Rao and his son-in-law (1995), the people’s plan in Kerala (1996), Bhanwari Devi and the rules against harassment at work (1992 to 1997), Laxmanpur Bathe (1997).

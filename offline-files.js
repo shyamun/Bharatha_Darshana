@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '6a13b557f036';
+self.VERSION = '24d341e61a2e';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -993,6 +993,7 @@ self.FILES = [
  "content/search/b.json",
  "content/search/ba.json",
  "content/search/be.json",
+ "content/search/bi.json",
  "content/search/bo.json",
  "content/search/br.json",
  "content/search/bu.json",
@@ -1736,6 +1737,10 @@ self.TONGUES = {
   "content/search/kn/c85cb2.json",
   "content/search/kn/c85cb5.json",
   "content/search/kn/c86.json",
+  "content/search/kn/c86c97.json",
+  "content/search/kn/c86ca6.json",
+  "content/search/kn/c86cb0.json",
+  "content/search/kn/c86cb3.json",
   "content/search/kn/c87.json",
   "content/search/kn/c88.json",
   "content/search/kn/c89.json",
@@ -1765,6 +1770,9 @@ self.TONGUES = {
   "content/search/kn/c95ccd.json",
   "content/search/kn/c96.json",
   "content/search/kn/c97.json",
+  "content/search/kn/c97cbe.json",
+  "content/search/kn/c97cc1.json",
+  "content/search/kn/c97cc6.json",
   "content/search/kn/c98.json",
   "content/search/kn/c9a.json",
   "content/search/kn/c9b.json",
@@ -1781,6 +1789,7 @@ self.TONGUES = {
   "content/search/kn/ca4cbe.json",
   "content/search/kn/ca4cbf.json",
   "content/search/kn/ca4cc0.json",
+  "content/search/kn/ca4cc1.json",
   "content/search/kn/ca4cc6.json",
   "content/search/kn/ca5.json",
   "content/search/kn/ca6.json",
@@ -1831,6 +1840,7 @@ self.TONGUES = {
   "content/search/kn/caecca.json",
   "content/search/kn/caf.json",
   "content/search/kn/cb0.json",
+  "content/search/kn/cb0c82.json",
   "content/search/kn/cb0cb2.json",
   "content/search/kn/cb0cbe.json",
   "content/search/kn/cb2.json",

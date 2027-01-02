@@ -1,5 +1,6 @@
 {
  "id": "mayawati-1995",
+ "full": "2027-01-02",
  "chapter": 8,
  "n": 9,
  "state": "uttar-pradesh",
@@ -21,15 +22,76 @@
  "care": "This page tells of an attack on elected members. It repeats no insults.",
  "story": [
   {
-   "h": "Together against the temple",
-   "d": "1984 to 1993",
+   "h": "A holiday that was struck off",
+   "d": "1934 to 1971",
    "p": [
     {
-     "t": "{kanshi-ram|Kanshi Ram} from Punjab, who once worked in a laboratory of the state, has thought it out: Dalits, the lower castes and the minorities are 85 of a hundred, so they must govern. In 1984 he founds the Bahujan Samaj Party. At his side stands {mayawati|Mayawati}, a young teacher from Delhi. In 1993, a year after Ayodhya, he joins hands with {mulayam-singh-yadav|Mulayam Singh Yadav}. Together they keep the BJP out of power in Uttar Pradesh, and Mulayam becomes chief minister.",
+     "t": "{kanshi-ram|Kanshi Ram} came from a village in Punjab, from a family of Dalits who had become Sikhs. From 1957 he worked as a young scientist for the ministry of defence in Pune. Then the management struck two holidays off the list, the birthdays of Buddha and of {b-r-ambedkar|B. R. Ambedkar}. The fight to get them back changed his life. When a young Dalit woman did not get a post for which she was qualified, he quarrelled with his superior, and in 1971 he gave up his own post. He would never marry and never own anything, he vowed. What Ambedkar had begun was to be his only work.",
+     "s": [
+      "k-quint-kanshi",
+      "k-out-kanshi06",
+      "w-kanshiram"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The young teacher",
+   "d": "1977",
+   "p": [
+    {
+     "t": "In September 1977 the minister Raj Narain was speaking in Delhi about the untouchables. He called them Harijans, children of God, as Gandhi had done. A young woman of 21 went up to the front and told him to his face that this word was an insult. She was {mayawati|Mayawati}, the daughter of a post office clerk. She taught at a primary school, studied law and wanted to become a high official of the state.",
+     "s": [
+      "k-bs-maya11",
+      "w-mayawati"
+     ]
+    },
+    {
+     "t": "On a cold night two months later Kanshi Ram knocked at her door. He paid no heed to her father. He could make her so great a leader, he told her, that a whole row of high officials would stand in line for her orders. She followed him. In the years afterwards she rode from village to village on a bicycle.",
+     "s": [
+      "k-bs-maya11",
+      "k-quint-kanshi",
+      "w-mayawati"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eighty-five of a hundred",
+   "d": "1978 to 1992",
+   "p": [
+    {
+     "t": "Kanshi Ram had done a sum. Dalits, the lower castes, the Adivasis and the minorities made up 85 of a hundred people in India. But they were split into some six thousand castes. He first brought together those among them who had been to school and had a post with the state. On 14 April 1984, Ambedkar’s birthday, he founded the Bahujan Samaj Party, the party of the many. Its sign is the elephant.",
      "s": [
       "w-kanshiram",
+      "k-quint-kanshi",
+      "w-bsp",
+      "k-out-kanshi06"
+     ]
+    },
+    {
+     "t": "At first it lost almost everywhere. But it took votes away, above all from the Congress. In 1989 Mayawati was elected to the Lok Sabha. In 1991 Kanshi Ram won a seat in the homeland of {mulayam-singh-yadav|Mulayam Singh Yadav}, and with his help.",
+     "s": [
+      "w-bsp",
       "w-mayawati",
-      "w-bsp"
+      "k-quint-kanshi",
+      "w-kanshiram"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "176 to 177",
+   "d": "November and December 1993",
+   "p": [
+    {
+     "t": "Then the mosque in Ayodhya fell, and a year later Uttar Pradesh voted. Everybody expected the BJP to win. Mulayam Singh Yadav, the man of the farming castes, and Kanshi Ram, the man of the Dalits, stood on a stage together in Lucknow. When Mulayam and Kanshi Ram came together, their followers shouted, the cry for the temple was blown away by the wind. It worked. Together they had 176 seats, the BJP had 177, and nobody had a majority. With the help of the Congress, Mulayam became chief minister.",
+     "s": [
+      "k-wire-combine19",
+      "k-dh-guest19",
+      "w-kanshiram",
+      "k-car-rallied",
+      "k-lok-june2"
      ]
     }
    ]
@@ -39,52 +101,143 @@
    "d": "1994 to 1 June 1995",
    "p": [
     {
-     "t": "But the two parties do not trust each other. Even the CPI turns away from Mulayam in the winter: his people win over members of other parties with threats. The Bahujan Samaj Party says that the government is full of criminals. At the beginning of June 1995 it takes its support away. The BJP lets it be known that it would help Mayawati.",
+     "t": "But from the first day the two parties pulled in different directions. Mayawati came to Lucknow every month to see how things stood. She asked for the head of a minister who was close to Mulayam, and Mulayam refused. His people won over members of other parties with threats, the CPI said. It had supported him too and had already left him in the autumn of 1994. Kanshi Ram had a heart attack that year and the next year a clot in his brain. Meanwhile his party was talking to the BJP.",
      "s": [
-      "w-kanshiram",
       "k-lok-june2",
-      "p-ls-1995-06-03b"
+      "p-ls-1995-06-03b",
+      "k-wire-combine19",
+      "k-quint-kanshi"
+     ]
+    },
+    {
+     "t": "On 1 June 1995 Mayawati went to the governor, Motilal Vora. Her party was leaving the alliance, she told him, and she herself wanted to govern, with the votes of the BJP. So the men who had fought over Ayodhya were to make a Dalit woman chief minister. Mulayam no longer had a majority. He wanted to have it counted in the assembly, in July.",
+     "s": [
+      "k-wire-combine19",
+      "k-bs-maya11",
+      "p-ls-1995-06-03"
      ]
     }
    ]
   },
   {
    "h": "The guest house",
-   "d": "2 June 1995",
+   "d": "2 June 1995, in the afternoon",
    "p": [
     {
-     "t": "On 2 June Mayawati sits with her members in a guest house of the state in Lucknow. A crowd appears, followers of Mulayam’s party. The members close the door of the hall. The attackers break it open, beat them and drag some of them away. The power and the telephone are cut. Mayawati locks herself in a room with some of the others while men bang on the door. Among those who come to protect her is a member of the BJP who lives close by. The siege lasts for many hours. The police of the state obey the attackers, says Vajpayee in Delhi. In the Lok Sabha on the next day members of nearly all parties are appalled.",
+     "t": "On the next day Mayawati met her members in a guest house of the state in Lucknow. In the afternoon a crowd came into the yard, men of Mulayam’s party, some of its members among them. There were two hundred, says one report, more than three thousand, said a member of her own party. They broke open the hall. Members of the assembly were beaten and dragged out. Others hid under chairs and in the bathrooms.",
      "s": [
-      "k-lok-june2",
-      "p-ls-1995-06-03",
       "p-ls-1995-06-03c",
-      "k-dh-guest19"
+      "k-lok-june2",
+      "k-bs-maya11",
+      "p-ls-1995-06-03b"
+     ]
+    },
+    {
+     "t": "Mayawati and a few others got as far as a room, locked it and pushed the furniture against the door. Outside men were banging on it. The power went off, the telephone was dead. A cameraman of an agency filmed it. The chief of police of the city was in his office for the first day. He had been called at about two o’clock, he wrote later. He arrived at twenty past five.",
+     "s": [
+      "k-wire-combine19",
+      "k-lok-june2",
+      "k-hans-singh24"
      ]
     }
    ]
   },
   {
-   "h": "Sworn in the evening",
+   "h": "A long evening",
+   "d": "2 June 1995, in the evening",
+   "p": [
+    {
+     "t": "A member of the BJP who lived close by, Brahm Dutt Dwivedi, climbed over the wall, his son tells. He put himself between her and the attackers, and he knew how to use a stick. Later she spoke of him as of an elder brother. When his wife stood for election in 1997, she put up nobody against her. The police drove the crowd out of the yard. But at 8.35 in the evening it was not the attackers against whom a complaint was written down, but Mayawati: she was holding eight members of her own party against their will, it said. She unlocked the door only late at night.",
+     "s": [
+      "r-swa-meerabai19",
+      "p-ls-1995-06-03c",
+      "k-bs-maya11",
+      "k-dh-guest19"
+     ]
+    },
+    {
+     "t": "Thirty members of the BJP sat down in the governor’s house that night. Mayawati wrote the governor a letter about what had happened. The next day the Lok Sabha heard three different stories. {atal-bihari-vajpayee|Atal Bihari Vajpayee}, whose constituency was Lucknow, spoke of a dozen people who had been carried off. Members of Mulayam’s party turned the story round. Sixty men had wanted to get out of that house, one of them said, and they had been held back with threats. The home minister read out what the police had written.",
+     "s": [
+      "p-ls-1995-06-03",
+      "p-ls-1995-06-03b",
+      "p-ls-1995-06-03c"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The oath",
    "d": "3 June 1995",
    "p": [
     {
-     "t": "The governor dismisses Mulayam Singh Yadav. On the evening of 3 June Mayawati takes the oath, 39 years old, with the votes of the BJP. India has never before had a woman from the Dalits as chief minister. {p-v-narasimha-rao|P. V. Narasimha Rao} speaks of a miracle of democracy.",
+     "t": "The governor did not wait for July. He dismissed Mulayam Singh Yadav, and on the evening of 3 June Mayawati took the oath. She was 39 years old. Never before had a Dalit woman governed a state of India, and no state has more people than this one. {p-v-narasimha-rao|P. V. Narasimha Rao}, the Prime Minister, saw in it a proof of what democracy can do. {l-k-advani|L. K. Advani} promised the votes of the BJP. {indrajit-gupta|Indrajit Gupta} of the CPI refused her his. The chief of police who had come so late lost his post the next day. “Overnight I had become a pariah,” he wrote in his memoirs. He had been made the villain of that day, he complained.",
      "s": [
+      "w-mayawati",
       "k-lok-june2",
-      "w-mayawati"
+      "k-out-maya13",
+      "p-ls-1995-06-03b",
+      "k-hans-singh24"
      ]
     }
    ]
   },
   {
-   "h": "Four times",
-   "d": "1995 to 2012",
+   "h": "A hundred and thirty-seven days",
+   "d": "June to October 1995",
    "p": [
     {
-     "t": "In October 1995 the BJP lets her fall again. She comes back in 1997 and in 2002, each time with the BJP, and in 2007 with a majority of her own. Villages of Dalits get roads, water and power. She has parks built with statues of {b-r-ambedkar|Ambedkar}, of Kanshi Ram and of herself. In 2019 she forgives Mulayam’s party for one election. Since then her own has grown small.",
+     "t": "She was in a hurry. Two new districts got the names of Ambedkar and of a revolutionary. She gave posts to Dalits who had been passed over, moved officials who did not go along with her, named universities after heroes of the Dalits and abolished the lottery of the state. Her picture hung on almost every street corner in Lucknow. When she wanted to hold a fair for Periyar, the southern critic of the Hindu gods, the BJP objected, and nothing came of it. Critics said that little had changed on the ground.",
+     "s": [
+      "n-csm-1995-10-27",
+      "w-mayawati",
+      "k-cc-periyar23"
+     ]
+    },
+    {
+     "t": "On 17 October leaders of the BJP went to the governor and took their votes back. She had 69 members of 425. She would have liked to stay, a man of her party said, but Kanshi Ram made her give up the chair. She would teach the BJP a lesson, she announced. Delhi took over the state, and the parties tried to lure away each other’s members.",
+     "s": [
+      "k-out-susp95",
+      "p-ls-1995-11-29",
+      "n-csm-1995-10-27"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Once alone",
+   "d": "1997 to 2012",
+   "p": [
+    {
+     "t": "The BJP and she tried it twice more, in 1997 and in 2002, and each time it broke. Kanshi Ram died in October 2006. He did not live to see the greatest day of his party. She had courted the upper castes as well, and in May 2007 she won the state alone. “People of all castes have brought us to power,” she said. She built roads, and she built parks with statues of Ambedkar, of Kanshi Ram and of herself. In 2012 she was voted out.",
      "s": [
       "w-mayawati",
-      "k-lok-june2"
+      "n-it-2007-05-14",
+      "w-bsp",
+      "k-out-maya13",
+      "k-quint-kanshi"
+     ]
+    },
+    {
+     "t": "Had the poorest gained by it? In 2003 a reporter from New York went to the villages. In one of them 42 families had at last been given the small plots of land that they had long been promised. Mayawati showed that anything can be achieved, a girl of 22 said, who wanted to become a teacher. But there were still lines in the village that no Dalit crossed. S. R. Darapuri, a retired police officer who leads a small party, drew up a list of what she had not done. In 2001 she had even weakened the law that protects Dalits from violence, he wrote.",
+     "s": [
+      "k-nyt-maya03",
+      "l-darapuri24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The elephant grows small",
+   "d": "2019 to today",
+   "p": [
+    {
+     "t": "In April 2019 an old man sat on a stage in Mainpuri, Mulayam Singh Yadav, and next to him sat Mayawati. She had put the guest house aside in the interest of the country, she said. Always respect her, he told his people. The alliance won fifteen seats in the state and broke a few weeks later. In 2024 her party stood alone for all eighty seats of Uttar Pradesh. Nine in a hundred voted for it, and it won none.",
+     "s": [
+      "k-wire-combine19",
+      "k-lok-june2",
+      "k-tri-bsp24",
+      "w-mayawati",
+      "r-swa-meerabai19"
      ]
     }
    ]
@@ -402,5 +555,17 @@
   "l-k-advani",
   "indrajit-gupta",
   "b-r-ambedkar"
+ ],
+ "news": [
+  {
+   "at": 10,
+   "s": [
+    "n-csm-1995-10-27"
+   ],
+   "h": "India’s Untouchables Strive to Find Political Niche in Strict Caste System",
+   "t": [
+    "The people of the upper castes who have ruled for so long won’t give up power so easily."
+   ]
+  }
  ]
 }

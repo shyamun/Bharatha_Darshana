@@ -1,5 +1,6 @@
 {
  "id": "hawala-1996",
+ "full": "2027-01-02",
  "chapter": 8,
  "n": 12,
  "when": "16 January 1996",
@@ -19,12 +20,59 @@
  "oneLine": "The police look for the money of militants and find a diary with payments beside the initials of politicians. Five years later ministers fall over it, and so does the leader of the BJP. In the end no court convicts any of them.",
  "story": [
   {
-   "h": "A search in 1991",
-   "d": "March to May 1991",
+   "h": "Money for a war",
+   "d": "March 1991",
    "p": [
     {
-     "t": "In March 1991 a man is arrested in Delhi who is said to belong to a group of militants from Kashmir. Its money has come by hawala: you give cash to a trader in one country, and a partner pays it out in another, with no bank and no paper. The trail leads to the house of the businessman Surendra Kumar Jain and his brothers. There the police find cash, two diaries and two notebooks. Beside sums of money stand only initials.",
+     "t": "On 25 March 1991 Ashfaq Hussain Lone was arrested. He was said to be the deputy head of intelligence of the Hizbul Mujahideen, a group that fought with arms in Kashmir. Two days later the police took a student of a university in Delhi. They wanted to know where the group got its money from. It came by hawala: you give cash to a trader in one country, and a partner pays it out in another, with no bank and no paper.",
      "s": [
+      "w-hawala",
+      "k-out-risk96",
+      "k-adf-hawala1"
+     ]
+    },
+    {
+     "t": "One of the traders talked. He named twenty-five people who had received money through him. One of them was J. K. Jain, a man in the south of Delhi who worked for a family of businessmen. So the trail led away from the mountains and the militants, to a farmhouse at the edge of the capital.",
+     "s": [
+      "k-adf-hawala1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two diaries",
+   "d": "3 May 1991",
+   "p": [
+    {
+     "t": "On 3 May 1991 officers of the Central Bureau of Investigation, the CBI, searched the houses. They found 58 lakh rupees in cash, twenty thousand dollars, two diaries and two notebooks. The officers signed the books, so that they could serve as evidence one day. In the books stood sums of money from the years 1988 to 1991, about 65 crore rupees in all. Beside them stood only initials. Jain said that he had kept the accounts for his employers.",
+     "s": [
+      "k-adf-hawala1",
+      "k-out-risk96"
+     ]
+    },
+    {
+     "t": "The employers were four brothers. The eldest, an engineer, had begun with a small workshop by the Yamuna and had gone to Bhilai in 1960, when the great steel plant was built there. He grew rich on its orders. Surendra Kumar Jain, one of the younger ones, looked after friendships in Delhi. He gave feasts on his farm in Mehrauli, ten acres large. Whoever wanted to build for the state in those days needed a minister who liked him.",
+     "s": [
+      "k-out-jains96",
+      "k-adf-hawala1"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Some others”",
+   "d": "June 1991 to March 1992",
+   "p": [
+    {
+     "t": "In June 1991 the officer who had led the search was himself arrested. He was said to have taken 19 lakh rupees from Surendra Jain. The diaries were now evidence against him, and they were sealed. In August the weekly Blitz in Bombay printed the story on its first page. “Nobody knew about the raid, nobody knew about the existence of the diary,” its reporter Sanjay Kapoor remembered. Lawyers rang him up and threatened him. No other large paper took it up.",
+     "s": [
+      "k-adf-hawala1"
+     ]
+    },
+    {
+     "t": "In March 1992 the CBI brought charges in the case of the militants. The traders stood in the paper, but the Jains did not, and neither did the diaries. In one place it spoke of “some others”. Officers who knew the case had been transferred. The initials fitted names from nearly all the big parties. For more than a year nobody spoke of them.",
+     "s": [
+      "k-adf-hawala1",
       "w-hawala",
       "n-csm-1996-01-22"
      ]
@@ -32,13 +80,41 @@
    ]
   },
   {
-   "h": "Nothing happens",
-   "d": "1991 to 1995",
+   "h": "The man with the camera",
+   "d": "August to October 1993",
    "p": [
     {
-     "t": "The initials fit names from nearly all the big parties. The Central Bureau of Investigation, the CBI, puts the diaries away, and its officers are transferred. Two journalists of a Hindi paper write about them. In October 1993 the journalist Vineet Narain and others go to the Supreme Court: why does nobody investigate? From then on the judges keep asking.",
+     "t": "Vineet Narain was thirty-six and made Kalchakra, a news magazine on video cassettes. A cousin of the Jains gave him papers. He set out to question those whose names he thought he could read there, and some politicians said openly before his camera that they had received money. “Nobody risks their life to become a global hero,” he said later. In August 1993 the Hindi paper Jansatta wrote about the diaries, and the lawyer {ram-jethmalani|Ram Jethmalani} showed Narain’s film to the press.",
      "s": [
+      "k-adf-hawala1"
+     ]
+    },
+    {
+     "t": "In October 1993 Narain and three others went to the Supreme Court. Jethmalani did not want to speak for them there. Anil Divan did, a well known lawyer who had at first had his doubts. The judges asked them to strike the names of the politicians from their petition. Divan agreed. He did not want to know who was guilty, but why nobody was looking.",
+     "s": [
+      "k-adf-hawala2",
+      "k-out-puri96",
       "w-hawala"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judges do not let go",
+   "d": "1994 and 1995",
+   "p": [
+    {
+     "t": "For a year hardly anything happened. Then J. S. Verma took over the case. In December 1994 he tried something new. He gave no single order, but told the CBI to come back again and again and to report what it had done. “It appears as if the Jains are too hot to handle,” he said in the courtroom. “There is something rotten in the State of Denmark,” the judges found, in the words of Shakespeare.",
+     "s": [
+      "k-adf-hawala2",
+      "k-out-delay96"
+     ]
+    },
+    {
+     "t": "In the spring of 1995 three of the brothers were arrested. They told the police which names belonged to the initials. Towards the end of the year the first charges came, against the Jains and a few officials. The government asked that the hearings be held behind closed doors. The lawyers had to promise that they would keep silent about what they heard there.",
+     "s": [
+      "k-adf-hawala2",
+      "k-out-delay96"
      ]
     }
    ]
@@ -48,37 +124,123 @@
    "d": "January 1996",
    "p": [
     {
-     "t": "In January 1996, three months before an election, the CBI brings its first charges. Among those charged are ministers of the Congress, among them Madhavrao Scindia. The best known name is that of {l-k-advani|L. K. Advani}, who heads the BJP. He gives up his seat in the Lok Sabha at once and does not stand in the election that follows. {p-v-narasimha-rao|P. V. Narasimha Rao} says that the CBI has acted on its own. Many observers see politics behind it.",
+     "t": "On 16 January 1996, three months before an election, the CBI told the court that it had charged seven well known politicians. Three of them were ministers of the Congress: {madhavrao-scindia|Madhavrao Scindia}, V. C. Shukla and Balram Jakhar. The best known name was that of {l-k-advani|L. K. Advani}, who headed the BJP. He gave up his seat in the Lok Sabha on the same evening. He would not come back, he vowed, before a court had cleared him. The three ministers took a few days longer.",
      "s": [
-      "n-csm-1996-01-22",
+      "k-out-delay96",
+      "k-out-siege96",
+      "k-quint-diaries16",
+      "n-csm-1996-01-22"
+     ]
+    },
+    {
+     "t": "In the following weeks came 39 charge sheets against more than fifty politicians and officials. {sharad-yadav|Sharad Yadav} of the Janata Dal was among them, and he too gave up his seat. Only the two communist parties were hardly touched. {p-v-narasimha-rao|P. V. Narasimha Rao} said that the CBI had acted on its own. Many did not believe him. The men who fell were rivals in his own party, or they led the opposition.",
+     "s": [
+      "k-adf-hawala2",
+      "k-out-siege96",
+      "n-csm-1996-01-22"
+     ]
+    },
+    {
+     "t": "But why did parties need such money at all? Elections cost more and more, a commentator told an American paper, and since about 1970 companies had not been allowed to give anything openly. So go-betweens had grown up who carried the money in secret. Let the state pay for election campaigns, he advised, and then put an end to it. Nothing came of that.",
+     "s": [
+      "k-adf-hawala2",
+      "k-out-siege96",
+      "n-csm-1996-01-22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A greeting and an accusation",
+   "d": "23 January to 28 February 1996",
+   "p": [
+    {
+     "t": "On 23 January Parliament remembered the birthday of {subhas-chandra-bose|Subhas Chandra Bose}. Rao and {atal-bihari-vajpayee|Atal Bihari Vajpayee} greeted each other in the Central Hall. A few hours later Vajpayee told the press that Jain claimed to have given three and a half crore rupees to Rao. The law would take its own course, answered Rao, and his office denied it. His name did not stand in the diaries. Jain had added it by word of mouth, said Rajinder Puri, one of the men who had gone to court.",
+     "s": [
+      "k-out-siege96",
+      "k-out-puri96"
+     ]
+    },
+    {
+     "t": "On 28 February the Lok Sabha debated the affair. Vajpayee read aloud from what Jain had told the police. The Congress answered that the paper was not even signed. {somnath-chatterjee|Somnath Chatterjee} asked why the government had known about the diaries for years and had done nothing. We have found no charge against Rao over this money.",
+     "s": [
       "p-ls-1996-02-28",
+      "p-ls-1996-02-28b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A vault with one key",
+   "d": "March to May 1996",
+   "p": [
+    {
+     "t": "In March 1996 Anil Divan asked the judges to protect the diaries. They were put into the vault of a bank, and an official of the court kept the only key. An expert in Shimla was to compare the handwriting. From now on the head of the CBI had to report to the court in this case, and not to the Prime Minister. Two governors whose names had come up left their posts.",
+     "s": [
+      "k-adf-hawala3"
+     ]
+    },
+    {
+     "t": "In the election of April and May the Congress lost more heavily than ever before. Advani did not stand. So he was not in the house when {#8-thirteen-days-1996|the first government of his party} came and went after thirteen days.",
+     "s": [
+      "k-adf-hawala3",
       "w-hawala"
      ]
     }
    ]
   },
   {
-   "h": "The Prime Minister too",
-   "d": "February 1996",
+   "h": "Loose sheets of paper",
+   "d": "May 1996 to May 1998",
    "p": [
     {
-     "t": "On 28 February the Lok Sabha debates the affair. {atal-bihari-vajpayee|Atal Bihari Vajpayee} reads out that Jain claims to have given three crore rupees to the Prime Minister himself. The Congress answers that the paper is not even signed.",
+     "t": "On 8 May 1996 a judge in Delhi found that there was enough for a trial. Advani went to the High Court, and his lawyer was Ram Jethmalani, the same man who had shown the film in 1993. “I could hardly believe my eyes,” Divan wrote to him. On 8 April 1997 Justice M. Shamim struck out the charges on seventy pages. A diary is not an account book, he found. Nobody had said on which day who had been given money, or what for. Vineet Narain was bitter. The CBI had made no real effort to collect evidence, he said, and it should at least appeal.",
      "s": [
-      "p-ls-1996-02-28"
+      "k-adf-hawala3",
+      "k-bs-hawala97"
+     ]
+    },
+    {
+     "t": "The CBI had not found out where the money came from, said a former officer of its own, and not whose initials they were. With that everything collapsed. The Supreme Court agreed with the High Court in 1998. On 5 May 1998 nineteen politicians were discharged on one day. In the end not one was convicted. Advani had already won back his seat.",
+     "s": [
+      "k-adf-hawala3",
+      "k-bs-hawala98",
+      "w-hawala"
      ]
     }
    ]
   },
   {
-   "h": "Not enough for a court",
-   "d": "1997 to 1998",
+   "h": "What remained",
+   "d": "December 1997",
    "p": [
     {
-     "t": "In April 1997 the High Court in Delhi drops the charges against Advani and the Congress politician V. C. Shukla. Diaries alone prove nothing, says the judge. The Supreme Court agrees in 1998, and one after another the others are cleared. In December 1997 the judges draw a lesson from it all: nobody shall be able to push the head of the CBI out of office for two years.",
+     "t": "On 18 December 1997 the judges gave their last word on the petition of 1993. For almost thirty years there had been a secret order of the government: the CBI might not investigate a high official unless the government allowed it. Divan had got hold of a copy. The judges struck it down. And nobody should be able to push the head of the CBI out of office for two years. The Central Vigilance Commission was to watch over it.",
      "s": [
-      "k-bs-hawala97",
-      "w-hawala",
-      "k-bs-hawala98"
+      "k-adf-hawala3",
+      "w-hawala"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A few letters in a notebook",
+   "d": "2009 to 2021",
+   "p": [
+    {
+     "t": "Was it worth it? In 2009 Verma said that the CBI had not made enough of its freedom. In 2013 one man was convicted after all: the officer who had found the diaries, for the money that he had taken from the Jains. In September 2017 a court closed the last case against the Jains themselves. There was no evidence, it found. Two of the brothers had died by then.",
+     "s": [
+      "k-adf-hawala3",
+      "k-bs-jains17"
+     ]
+    },
+    {
+     "t": "The old case still has its effect. In January 2017 citizens wanted the Supreme Court to have other lists examined, found at two large companies, Sahara and Birla, with names of politicians from many parties. The judges pointed to the Jain diaries and refused. Loose papers were not enough. In June 2021 {mamata-banerjee|Mamata Banerjee} said that the governor of West Bengal, Jagdeep Dhankhar, had been in a charge sheet of that time. “She should name the charge-sheet in which I was named,” he answered. All this had begun thirty years before with a few letters in a notebook.",
+     "s": [
+      "k-bs-sahara17",
+      "k-nh-sahara17",
+      "k-quint-diaries16",
+      "k-dh-dhankhar21"
      ]
     }
    ]
@@ -86,7 +248,7 @@
  ],
  "news": [
   {
-   "at": 1,
+   "at": 6,
    "s": [
     "n-csm-1996-01-22"
    ],
@@ -412,6 +574,10 @@
   "p-v-narasimha-rao",
   "atal-bihari-vajpayee",
   "somnath-chatterjee",
-  "sharad-yadav"
+  "sharad-yadav",
+  "subhas-chandra-bose",
+  "ram-jethmalani",
+  "madhavrao-scindia",
+  "mamata-banerjee"
  ]
 }
