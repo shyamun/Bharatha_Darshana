@@ -67710,6 +67710,62 @@
    "d": null,
    "u": "https://en.wikipedia.org/wiki/Karpoori_Thakur_ministry",
    "k": "fact"
+  },
+  "k-wire-ibm19": {
+   "t": "George Fernandes and the infamous IBM exit",
+   "by": "Dinesh C. Sharma, The Wire",
+   "d": "1 February 2019",
+   "u": "https://cms.thewire.in/politics/full-story-george-fernandes-and-the-infamous-ibm-exit",
+   "k": "fact"
+  },
+  "k-bt-ibm11": {
+   "t": "Rise, fall and rise of IBM in India",
+   "by": "Dinesh C. Sharma, Business Today",
+   "d": "17 June 2011",
+   "u": "https://www.businesstoday.in/current/corporate/ibm-india-george-fernandes-history-in-india/story/16367.html",
+   "k": "fact"
+  },
+  "k-ob-thumsup": {
+   "t": "Thums up, forever",
+   "by": "Outlook Business",
+   "d": null,
+   "u": "https://www.outlookbusiness.com/super-seven/thums-up-forever-1116",
+   "k": "fact"
+  },
+  "k-ht-notes16": {
+   "t": "When Morarji Desai sprang a similar surprise 38 years ago",
+   "by": "Hindustan Times",
+   "d": "10 November 2016",
+   "u": "https://www.pressreader.com/india/hindustan-times-delhi/20161110/282071981474677",
+   "k": "fact"
+  },
+  "k-qz-notes16": {
+   "t": "Demonetisation: if only the Modi government and the Indian parliament had looked back at 1978",
+   "by": "Shubhankar Dam, Quartz",
+   "d": "19 December 2016",
+   "u": "https://qz.com/india/866430/demonetisation-if-only-the-modi-government-and-the-indian-parliament-had-looked-back-at-1978",
+   "k": "fact"
+  },
+  "p-ls-1977-12-07-ibm": {
+   "t": "Lok Sabha, the Prime Minister on IBM",
+   "by": "Lok Sabha",
+   "d": "7 December 1977",
+   "u": "https://eparlib.sansad.in/bitstream/123456789/838312/1/06_III_07-12-1977_p110_p110_PII.pdf",
+   "k": "primary"
+  },
+  "k-dq-bigblue": {
+   "t": "1976-1985: the Big Blue impact",
+   "by": "Dataquest",
+   "d": "30 December 2006",
+   "u": "https://www.dqindia.com/1976-1985-the-big-blue-impact",
+   "k": "fact"
+  },
+  "n-cw-1978-04-14": {
+   "t": "Computerwoche",
+   "by": "Weekly paper on computers, Munich",
+   "d": "14 April 1978",
+   "u": "https://www.computerwoche.de/article/2885076/icl-und-ostblockrechner-stossen-in-eine-luecke-ibms-provozierter-rueckzug-bringt-indien-nichts-als-ungemach.html",
+   "k": "news"
   }
  }
 }
