@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *Fifty-nine in the train, a thousand after it* (Chapter 9, Gujarat), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 98 more, on 2 January 2027.
 
@@ -273,3 +273,4 @@ What the owner decided:
 - 2 January 2027: he sets up a second session for the events, which works from the last chapter backwards. Where the two parts meet, between Chapters 10 and 11, was not his choice but a proposal.
 - 2 January 2027, about the length, which replaces the 2,500 words of the day before: “1800 is also fine try to reach 2000 words only if that event has more info (if more info you can go higher numbers also no problem) otherwise 1800 is enough”.
 - 2 January 2027, about the live site: “after 7 go live after merging and after each chapter merge for 8th 9th 10th”. So the branch `claude/events-in-full` goes into `main` after each of these four chapters, without another question. This holds for that branch and these chapters only.
+- 2 January 2027, about Gujarat 2002 and events of its kind: “those kind of things required more contexts,facts, Court Judgement (brief), alligations, cleanchit etc”. So a big disputed event (a riot, a scam, a fight in court) tells in the story or under “disputed”: what came before, who alleged what, who investigated, who gave a clean chit and who contested it, what each court decided and when, and where it stands today. Such an event may run well above 2,000 words where the sources carry it. Every allegation has its owner named, and nobody who was acquitted is called guilty.
