@@ -402,14 +402,18 @@ mark { background: var(--found); color: var(--ink); border-radius: 2px; box-shad
 
 /* ---- parties and groups ---- */
 .parties { margin-top: .4rem; }
-.party { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 0 1rem; padding-block: 1.1rem 1.2rem; border-top: 1px solid var(--line); break-inside: avoid; }
-.party-mark { --ground: var(--wash); align-self: start; width: 4rem; height: 4rem; display: grid; place-items: center; background: var(--ground); border-radius: 8px; color: var(--fact); }
-.party-mark .symbol { width: 2.9rem; height: 2.9rem; } .party-mark.none { color: var(--ink2); font-size: 1.5rem; opacity: .75; }
-.symbol { display: block; fill: currentColor; } .symbol [fill="#fff"] { fill: var(--ground); } .symbol [stroke="#fff"] { stroke: var(--ground); }
+.party { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: 0 1rem; padding-block: 1.1rem 1.2rem; border-top: 1px solid var(--line); break-inside: avoid; }
+/* a symbol, a flag or a photograph. Black lines need a white ground in the dark mode too */
+.emblem { align-self: start; flex: none; width: 5rem; height: 5rem; display: grid; grid-template: 100% / 100%; place-items: center; padding: .4rem; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.emblem img { display: block; width: 100%; height: 100%; object-fit: contain; } span.emblem.full { padding: 0; } .emblem.full img { object-fit: cover; }
+.emblem.none { background: var(--wash); border: 0; color: var(--ink2); font-size: 1.5rem; opacity: .75; }
+.emblem.drawn { --ground: #fff; color: #111; } .symbol { display: block; width: 100%; height: 100%; fill: currentColor; } .symbol [fill="#fff"] { fill: var(--ground); } .symbol [stroke="#fff"] { stroke: var(--ground); }
+.named { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.25rem; } .named > div { flex: 1 1 14rem; min-width: 0; } .named > div > * + * { margin-top: .8rem; } .named .emblem { width: 6.5rem; height: 6.5rem; padding: .55rem; }
+.marks { display: flex; flex-wrap: wrap; gap: .9rem 1rem; } .marks li { width: 6rem; } .marks .emblem { width: 6rem; height: 6rem; } .marks span:last-child { display: block; margin-top: .3rem; font-size: .9375rem; line-height: 1.25; text-align: center; color: var(--ink2); }
 .party h3 { font-size: 1.3rem; line-height: 1.2; } .party h3 small { font: 550 1rem/1 var(--ui); color: var(--ink2); white-space: nowrap; }
 .party-text > * + * { margin-top: .3rem; } .party .when { color: var(--ink2); }
-.party-symbol { line-height: 1.4; } .party-before { --ground: var(--bg); display: grid; gap: .3rem; color: var(--ink2); }
-.party-before li { display: flex; align-items: center; gap: .55rem; line-height: 1.35; } .party-before .symbol { flex: none; width: 1.7rem; height: 1.7rem; }
+.party-symbol { line-height: 1.4; } .party-before { display: grid; gap: .45rem; color: var(--ink2); }
+.party-before li { display: flex; align-items: center; gap: .65rem; line-height: 1.35; } .party-before .emblem { align-self: center; width: 2.9rem; height: 2.9rem; padding: .2rem; border-radius: 6px; }
 .party-story { display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; font-weight: 650; }
 .party summary { display: inline-flex; align-items: center; min-height: 40px; cursor: pointer; font-weight: 600; color: var(--fact); } .party summary:hover { text-decoration: underline; }
 .party .links { margin-top: .2rem; columns: 1 !important; } .party .links b { font-size: 1.05rem; } .party .links a { padding: .55rem 0; }

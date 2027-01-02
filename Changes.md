@@ -2,7 +2,7 @@
 
 ## 0.35: The events at the length they deserve (begun on 1 January 2027)
 
-The owner wanted about 2,500 words for an event on average. On 2 January 2027 he settled it: about 1,800 words are enough, and 2,000 or more only where an event has more to tell. The events of Chapters 2 and 3, told a few hours before with about 1,170 words each, are read anew and made longer first. Then the chapters from the fourth on follow.
+The owner wanted about 2,500 words for an event on average. On 2 January 2027 the owner settled it: about 1,800 words are enough, and 2,000 or more only where an event has more to tell. The events of Chapters 2 and 3, told a few hours before with about 1,170 words each, are read anew and made longer first. Then the chapters from the fourth on follow.
 
 - The lengths in [EXPAND_THE_STORY.md](EXPAND_THE_STORY.md), `tools/next_story.py` and `tools/check_content.py` have changed. A page that still waits for its longer version carries `"again"` and counts as open.
 - **[A cabinet of rivals, a city of refugees](https://shyamun.github.io/Bharatha_Darshana/#2-cabinet-of-rivals)**: 2,586 words in twelve parts, before that 1,307. New are Zakir Husain at Jalandhar station, the night train from Simla, Nehru at Connaught Place, the streets in which neighbours stood by each other, the quarrel over the houses and mosques of those who had fled, the search for the abducted women, and how the refugees built Faridabad. Corrected: the line under the title said that every fourth person in Delhi was a refugee after three weeks. That was so only later (28 per cent in 1951).
@@ -160,7 +160,9 @@ The owner wanted about 2,500 words for an event on average. On 2 January 2027 he
 - **[Fields of cauliflower](https://shyamun.github.io/Bharatha_Darshana/#7-bhagalpur-1989)**: about 1,530 words in 12 parts, before that about 330. New are the town of silk and its older wounds, the quarrel over one road, the peaceful procession before the other one, what civil rights groups wrote about the police, the house by the pond in Chanderi, the village where nothing happened, the lost looms, the two reports of 1995, and a widow who still waits. It names no victim.
 - **[From 414 to 197](https://shyamun.github.io/Bharatha_Darshana/#7-election-1989)**: about 1,750 words in 11 parts, before that about 330. New are the white cover of April 1987, the birth of the Janata Dal, the voices of the village of Khadoli, Rajmohan Gandhi in Amethi, Assam, Kashmir and Punjab on the days of voting, north and south, Rajiv Gandhi’s farewell on television, the President’s rule, and the afternoon of 1 December in the Central Hall. The open question about that afternoon now has an answer from a journalist’s book.
 
-## 0.34: The events of Chapter 2, told in full (begun on 1 January 2027)
+## 0.34: The last events of Chapter 1 and the events of Chapter 2, told in full (begun on 1 January 2027)
+
+### The events of Chapter 2
 
 - **[A cabinet of rivals, a city of refugees](https://shyamun.github.io/Bharatha_Darshana/#2-cabinet-of-rivals)**: 1,307 words in eight parts, before that about 420. New are how the list of ministers was made, the empty envelope of the first night, Ambedkar’s surprise, the secret committee that governed Delhi in September 1947, Nehru among the looters, the guns and the rumours about guns, the camps of the Muslims and those of the Hindus and Sikhs, and the flight over the roads of Punjab. The main sources are volume 12 of *The Transfer of Power*, the diary of Mountbatten’s press man, Pyarelal, studies of Gyanendra Pandey and Pippa Virdee, and *The Bombay Chronicle*. Two more of its reports stand in the story.
 - Corrected there: on the first day the cabinet had thirteen ministers beside Nehru (the page said fifteen). New under “What is disputed”: did Nehru leave Patel out of his first list?
@@ -246,7 +248,7 @@ The owner wanted about 2,500 words for an event on average. On 2 January 2027 he
 - **[Sixteen points, the sixteenth state](https://shyamun.github.io/Bharatha_Darshana/#3-nagaland-1963)**: 1,278 words in eight parts, before that about 430. New are the telegram of 1947 that was never sent, the talk of six Nagas with Nehru in 1956, the villages behind two fences, Matikhrü as the survivors told it, the reporter who walked in from Burma, the day of the new state, and the cease-fire of 1964 with its end.
 - Corrected there: nothing was wrong. Not found: an answer of the army about Matikhrü, and who sent the man who shot Imkongliba Ao.
 
-## 0.33: The last events of Chapter 1 (1 January 2027)
+### The last events of Chapter 1
 
 - **[One Bengal or two?](https://shyamun.github.io/Bharatha_Darshana/#1-one-bengal-or-two)**: 2,236 words in twelve parts, before that about 280. New are the first cut of 1905, the petitions with their thumb-prints and the poll of a newspaper, the meeting at Tarakeswar, Suhrawardy’s “I speak for Bengal” and the questions that he left open, Gandhi’s offer to serve him as his secretary, the evening at Sarat Bose’s house, those who were against it in every camp, the two radio speeches that Mountbatten had recorded, the last letters, and 20 June from the official record with the names of all who voted. The main sources are that record, volumes 10 and 11 of *The Transfer of Power*, Pyarelal, the two books of Joya Chatterji, and *The Bombay Chronicle* of April to June 1947. Two more of its reports stand in the story, 14 new sources.
 - Settled there: how the communists in the assembly voted on 20 June. The page said that no source could be found. The official record has Jyoti Basu and Ratanlal Brahmin among the 58 who voted for dividing Bengal. New under “What is disputed”: did Gandhi have an answer for Mookerjee, and what did most Hindus want?
@@ -254,7 +256,7 @@ The owner wanted about 2,500 words for an event on average. On 2 January 2027 he
 - Corrected there: Travancore was never independent, not even on paper. The maharaja’s declaration was meant for 15 August, and by 30 July he had agreed to join India. The minister did not ban the State Congress as a party. Officials could ban its meetings, and it held one before five thousand people in July. The page of the Congress said the same and is corrected too. New under “What is disputed”: did the knife decide it, and what did the people of Travancore want?
 - With these two, all nineteen events of Chapter 1 are told in full.
 
-## 0.32: The Punjab between the League and the Congress (1 January 2027)
+### The Punjab between the League and the Congress
 
 - **[The Punjab that was neither League nor Congress](https://shyamun.github.io/Bharatha_Darshana/#1-punjab-unionists)**: 3,299 words in thirteen parts, before that 279. New are the law of 1900 and the party of the village against the town, Jinnah’s finger in “the Punjab pie”, the pact made at night in Lucknow and what each side thought it had signed, the farm laws of 1938 and 1939 with those who cheered them and those who called them black, Sikandar’s “Pakistan would mean a massacre” and the night after the weddings on which he died, the quarrel about the wheat for starving Bengal, the talk of April 1944 about a wife and a mistress, the death of Chhotu Ram, the government of 1946 under “a General without an Army”, the steel helmets and the flags of early 1947, the last night from the letters of the governor, and what became of Khizar and of the memory of Chhotu Ram. The main sources are Penderel Moon’s *Divide and Quit*, volumes 4 to 7 and 9 of *The Transfer of Power*, V. P. Menon, the studies of Tahir Kamran, Maqbool Ahmad Awan and Javed Haider Syed, and *The Bombay Chronicle* of 1937 to 1947. 23 new sources. Five more reports of those years stand in the story.
 - Corrected there: in 1937 the party won 96 to 99 of the 175 seats, depending on who counts (the page said 98). The League expelled Khizar on 27 May 1944 (the page said “later that year”). The great farm laws came in 1938 and 1939 (the page said 1934 – 1938). In 1946 the official list gives the Unionists 21 seats, twelve of them held by Muslims (the page said 10 to 20). New under “What is disputed”: did Jinnah break a promise, and on which day did Sikandar die?
@@ -262,6 +264,24 @@ The owner wanted about 2,500 words for an event on average. On 2 January 2027 he
 - A report of a newspaper that stood on several pages showed only the first of them (Cabinet Mission, 12 May 1946: pages 8, 12 and 22). It shows all of them now. Three Kannada pages had English words in these page numbers, and they are gone. The read-aloud function skips the line “…” with which a card shows that words are left out.
 - Seventeen of the nineteen events of Chapter 1 are told in full. *One Bengal or two?* and *Travancore declares itself a country* are still to come.
 - Checked: `check_content.py`, the search, the update for returning readers, every page in a browser in both languages (`test_app.mjs`), and the look of the new page at laptop and phone width. Not checked: the Kannada by a second reader.
+
+## 0.33: Symbols in colour, and whole (2 January 2027)
+
+- **37 more parties show their symbol in colour**, so now 39: the hand of the Congress in the three colours of the flag, the orange lotus of the BJP, the red hammer, sickle and star of the CPI(M), the white elephant on blue of the BSP, the flowers of the Trinamool Congress, the lantern of the RJD on green and many more. They are real pictures from Wikimedia Commons, mostly cut from the logo or the flag of the party, and none was coloured in for this site. Parties that share a symbol, such as the bicycle of the TDP and of the SP, each have their own picture now. Which ones stay black and white, and why, is in [PENDING_WORK.md](PENDING_WORK.md).
+- Symbols on a coloured ground fill their whole box.
+- **Tall symbols are no longer cut off.** In a real browser the hand of the Congress, the lantern of the RJD, the clock of the NCP and the symbols of 19 more parties lost their lower part, because the row in their box grew with the picture. The row has a fixed height now, and the whole symbol is shown.
+- Seen on the live site in a real browser after 0.32: the whole lists of the people and the parties, a page of a person and two of parties, at laptop and phone width, light and dark, in English and Kannada. Every picture loaded, and this was the only fault found. Not checked: a real phone.
+
+## 0.32: Real pictures (2 January 2027)
+
+- **192 more people have a picture**, so now 265 of 308. 51 came over from [Itihāsa](https://github.com/shyamun/Indian_History), 141 were found on Wikimedia Commons: photographs, and stamps of India Post where no free photograph was found. Each was looked at, its own title or description names the person, and its maker and licence stand on the page of the person and on the About page. Who is still without one, and why, is in [PENDING_WORK.md](PENDING_WORK.md).
+- **The parties show their real election symbols** in place of the drawings made for this site. Most are the Election Commission’s own drawings. The symbols of earlier days are there too: the two bullocks and the calf and cow of the Congress, the lamp of the Jana Sangh, the tree of the Socialists, the elephant of Ambedkar’s federation.
+- **Groups that never had a symbol show their flag or their emblem**: the RSS, the Muslim League, the Dravidar Kazhagam, the Kisan Sabha, the ULFA and others. The Justice Party, the Unionist Party and the ABVP are shown with a photograph.
+- The symbols of three parties were found at a source, and the page no longer says that they are unknown: the cock of the Jharkhand Party, the bow and arrow of the Ganatantra Parishad, and the plough of the Bangla Congress.
+- The pages with the whole story of a party begin with its symbol, and those of a family of parties with all of theirs.
+- The symbols stand on white in the dark theme too, because most of them are black lines.
+- Checked: `check_content.py`, which now also looks at the pictures of the symbols, the search, the update for returning readers, all 662 pages of people and parties drawn in both languages with no picture missing, each new portrait and symbol looked at, and the look of the cards and the heads of the pages at laptop and phone width, light and dark, with a simple renderer. Not checked: a real browser and a real phone.
+
 
 ## 0.31: The rest of the main parties (begun on 31 December 2026)
 
