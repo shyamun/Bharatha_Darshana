@@ -1,5 +1,6 @@
 {
  "id": "lockdown-2020",
+ "full": "2027-01-02",
  "chapter": 12,
  "n": 4,
  "when": "22 March to 31 May 2020",
@@ -39,11 +40,35 @@
    "d": "22 to 24 March 2020",
    "p": [
     {
-     "t": "On Sunday, 22 March 2020, the country stays indoors for fourteen hours, as a test. On Tuesday evening {narendra-modi|Narendra Modi} speaks on television. From midnight nobody may leave the house, for 21 days. If this is not done, he says, India may fall back by 21 years. Trains, buses, building sites and factories stop.",
+     "t": "A new virus had spread from China over the whole world. In India the first patient was found in Kerala on 30 January 2020. On Sunday, 22 March, the country stayed indoors for fourteen hours, as a test. At five in the afternoon people stood on their balconies and clapped for the doctors and nurses. {narendra-modi|Narendra Modi} had asked them to do so. The same day the railways stopped their passenger trains.",
+     "s": [
+      "w-lockdown"
+     ]
+    },
+    {
+     "t": "On Tuesday evening, 24 March, at eight o’clock, Modi spoke on television. From midnight nobody was to leave the house, for 21 days. If this was not done, he said, India might fall back by 21 years. Trains, buses, building sites, schools and factories stopped. Only food shops, hospitals, banks and a few other services stayed open. The order concerned 138 crore people. They had four hours to prepare.",
      "s": [
       "w-lockdown",
       "r-pib-lock20",
-      "l-cpim-pand20"
+      "r-swj-walk20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who had been asked?",
+   "d": "March 2020",
+   "p": [
+    {
+     "t": "On that day India knew of 519 sick people and nine dead. Thirty states and territories had already closed down by themselves, many of them until the end of March. The government said that one rule for the whole country was needed. Oxford University later called it the strictest lockdown in the world.",
+     "s": [
+      "n-bbc-lockrti21"
+     ]
+    },
+    {
+     "t": "A year later the BBC asked ministries and offices with more than 240 letters under the right to information who had been consulted. It found no evidence that experts, the key ministries or the states had been asked. The office for disasters knew of no meeting about it with Modi. The home ministry refused to answer. Rajiv Kumar of the government’s planning body NITI Aayog objected. Modi had acted “only after consultations with everyone”, he said.",
+     "s": [
+      "n-bbc-lockrti21"
      ]
     }
    ]
@@ -53,9 +78,23 @@
    "d": "from 25 March 2020",
    "p": [
     {
-     "t": "In the big cities live millions who have come from the villages: masons, cooks, tailors. Their pay ends in one night, and often their bed with it. There is no train. So they walk. Eight men set out from Kanpur for a town 250 kilometres away. A girl of fifteen takes her sick father home on a bicycle, 1,200 kilometres. On 29 March Modi asks the poor to forgive him.",
+     "t": "In the big cities lived millions who had come from the villages: masons, cooks, tailors. Many were paid by the day and slept where they worked. Their pay ended in one night, and often their bed went with it. There was no train. So they walked. Eight men set out from Kanpur for their village 250 kilometres away. Their contractor had told them that they could not stay. They ate for the first time after a hundred kilometres, when policemen shared their own food with them.",
      "s": [
       "r-swj-walk20",
+      "w-migrants20"
+     ]
+    },
+    {
+     "t": "Others were treated worse. In Badaun a policeman made walkers crawl and jump along the road. At borders between states people were arrested. In May a girl of fifteen took her sick father home to Bihar on a bicycle, 1,200 kilometres in a week.",
+     "s": [
+      "r-swj-walk20",
+      "w-migrants20"
+     ]
+    },
+    {
+     "t": "On 26 March the finance minister, {nirmala-sitharaman|Nirmala Sitharaman}, promised 1.7 lakh crore rupees for the poor, in grain, cash and cooking gas. On 29 March Modi asked the poor to forgive him. There had been no other way, he said. The same day the government ordered employers to go on paying wages, and landlords not to ask for rent. In the middle of May it dropped the order about the wages.",
+     "s": [
+      "w-lockdown",
       "w-migrants20",
       "n-aj-2020-03-29"
      ]
@@ -63,15 +102,110 @@
    ]
   },
   {
-   "h": "The tracks",
-   "d": "8 May 2020",
+   "h": "Caught outside",
+   "d": "March to May 2020",
    "p": [
     {
-     "t": "The lockdown is made longer, and longer again. On 1 May special trains begin to take workers home. Some still have to pay for the seat. In the night of 8 May sixteen men who are walking to Madhya Pradesh fall asleep on a railway line near Aurangabad. They think that nothing runs. A goods train comes.",
+     "t": "On 5 April, at nine in the evening, people all over the country switched off their lamps for nine minutes and lit candles and torches. It was a sign that everybody stood together. Outside, the police had to keep a whole country indoors. Many people were arrested, and some were beaten. A human rights group listed fifteen men who had died by the end of April, twelve after beatings in the street and three in custody. Their families blamed the police. The National Human Rights Commission asked eight states for reports. What came of them was not found for this page.",
+     "s": [
+      "n-wire-chri20",
+      "w-lockdown"
+     ]
+    },
+    {
+     "t": "The court cases lasted longer than the lockdown. In October 2024 the High Court of Punjab and Haryana ended more than a thousand of them at one stroke. People had sometimes had to go out to look for food or medicine, the judges said.",
+     "s": [
+      "n-scr-phhc24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The congregation",
+   "d": "March 2020 to September 2025",
+   "p": [
+    {
+     "t": "In March the Tablighi Jamaat, a Muslim missionary movement, had held a large meeting in Delhi. It was blamed for thousands of infections. Hatred followed: people called for a boycott of Muslim traders. The police charged 955 foreign guests. Most of them made a deal with the prosecution and went home. Forty-four chose a trial. The court let eight go at once, and acquitted the other 36 in December 2020.",
+     "s": [
+      "n-scr-tabl20",
+      "n-scr-tabl25"
+     ]
+    },
+    {
+     "t": "In August 2020 the Bombay High Court had already ended other cases. The foreigners had been made “scapegoats”, it said. In July 2025 the Delhi High Court ended the cases against 70 Indians who had given such guests shelter. Where should they have gone when the city was suddenly closed, it had asked the police. The case against the movement’s leader, Maulana Saad, was still open in September 2025. According to a report, an investigator had found “nothing objectionable” in his speeches.",
+     "s": [
+      "n-scr-tabl20",
+      "n-scr-tabl25",
+      "n-wire-saad25",
+      "n-nh-saad25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The camps",
+   "d": "April and May 2020",
+   "p": [
+    {
+     "t": "The government wanted the workers to stay where they were. On 27 March it told the states not to let them travel, and to open camps. By 7 April there were more than 22,000 such camps, about two thirds of them in Kerala. There the cooks added dishes from the north to the meals, and there were games and credit for the telephones. Aid groups ran some 3,900 more.",
      "s": [
       "w-migrants20",
+      "w-lockdown"
+     ]
+    },
+    {
+     "t": "But help did not reach everybody. There was grain enough in the state stores for a year and a half. A ration card, however, was mostly valid only at home, in the village. In a survey printed by The Hindu 96 in a hundred migrants said that they had got no ration from the government, and 90 in a hundred no wages. In the middle of April the lockdown was made longer, and at the beginning of May the districts were sorted into red, orange and green ones. In the green ones more was allowed.",
+     "s": [
+      "w-migrants20",
+      "w-lockdown"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The tracks",
+   "d": "1 to 16 May 2020",
+   "p": [
+    {
+     "t": "On 1 May special trains began to take workers home. The forms were often in English or in a language that the workers could not read, and some had to pay for the seat. Many did not wait.",
+     "s": [
       "w-lockdown",
-      "n-aj-2020-05-08"
+      "w-migrants20"
+     ]
+    },
+    {
+     "t": "On the evening of 7 May twenty men left a steel factory in Jalna, in Maharashtra. They wanted to reach a station from which a train would take them home to Madhya Pradesh. They walked about 40 kilometres. Then they fell asleep, most of them on the railway line, because they thought that nothing was running. Shortly after five in the morning a goods train came. The driver saw them from 160 metres away and braked. Sixteen men died.",
+     "s": [
+      "w-aurrail20",
+      "n-fpj-tracks20",
+      "n-scr-nhrc20"
+     ]
+    },
+    {
+     "t": "The Human Rights Commission said that it could have been averted if somebody had arranged a shelter for them. A week later a lawyer asked the Supreme Court to have the walkers looked after. The judges refused. “How can anyone stop this when they sleep on railway tracks?”, they said. It was for the states to act. On 16 May at least 24 workers died in Uttar Pradesh when a lorry ran into another.",
+     "s": [
+      "n-scr-nhrc20",
+      "n-fpj-tracks20",
+      "w-migrants20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Court changes its mind",
+   "d": "26 May to June 2020",
+   "p": [
+    {
+     "t": "On 26 May the Supreme Court took up the matter itself. It now spoke of “certain lapses” by the governments. Two days later it ordered that nobody need pay for the journey home, and that the states and the railways must give the travellers food and water. The government’s lawyer, Tushar Mehta, spoke of an “unprecedented crisis”. Single cases were being shown again and again, he said, while all governments were working together.",
+     "s": [
+      "w-migrants20",
+      "n-scr-fare20"
+     ]
+    },
+    {
+     "t": "By 12 June more than 4,200 special trains had carried some 60 lakh people. Even these journeys were hard. Some trains took days longer than planned, and food was thrown down at the doors. About 80 people died on board in May. Most of them had been ill before, the railways said. In all, a study found, 4.3 crore people went home, and 3.5 crore of them walked or found their own way.",
+     "s": [
+      "w-migrants20"
      ]
     }
    ]
@@ -81,10 +215,64 @@
    "d": "May to September 2020",
    "p": [
     {
-     "t": "The government gives grain, some money and cooking gas, and in May it speaks of a package of 20 lakh crore rupees. On 26 May the Supreme Court finds that the states and the Centre have failed the workers. From April to June the economy shrinks by almost a quarter, more than ever before. A study says later that some 43 million people went home. In September a member of Parliament asks how many of them died. The government has not counted.",
+     "t": "On 12 May Modi promised help worth 20 lakh crore rupees. Free grain was announced for eight crore migrants. Even so, from April to June the economy shrank by 23.9 per cent compared with the year before, more than ever since such figures exist. Building work fell by half.",
      "s": [
       "w-lockdown",
       "w-migrants20"
+     ]
+    },
+    {
+     "t": "Early in May Uttar Pradesh, Madhya Pradesh and Gujarat wanted to suspend parts of their labour laws for a time, to bring in factories and investors. The trade unions protested, among them the Bharatiya Mazdoor Sangh, and ten of them wrote to the International Labour Organization. By June many workers were on their way back to the cities. There was not enough work in the villages, and the building sites were looking for people. Some employers even paid for their flights.",
+     "s": [
+      "w-migrants20"
+     ]
+    },
+    {
+     "t": "In September members of Parliament asked how many workers had died on the way home. The labour minister answered that there were no figures. Researchers had counted 971 deaths up to 4 July from newspapers and other reports, none of them from the virus itself. Forty-seven people had died of exhaustion while walking. This count was certainly too low, they said. A junior home minister said that false news about a long lockdown had caused the panic.",
+     "s": [
+      "n-wire-swan20",
+      "w-migrants20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Did it save lives?",
+   "d": "2020 to 2021",
+   "p": [
+    {
+     "t": "Here too the numbers are far apart. On 22 May 2020 the government showed several studies. One of them, by a consulting firm, said that the lockdown had saved between 1.2 and 2.1 lakh lives. A group of scientists came to between 8,000 and 32,000 by the middle of May. The researcher Suvrat Raju objected to both. Such models show that deaths are put off, he wrote, and not that they are prevented. They could not settle the question.",
+     "s": [
+      "k-raju-lock20"
+     ]
+    },
+    {
+     "t": "The lockdown ended on 31 May, after 68 days. Cases rose quickly afterwards. Some experts say that the country had gained time to prepare its hospitals. In the spring of 2021 {#12-second-wave-2021|the second wave} put that to the test.",
+     "s": [
+      "n-bbc-lockrti21",
+      "w-lockdown"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A card for the worker",
+   "d": "2021 to 2026",
+   "p": [
+    {
+     "t": "One thing had become plain: nobody knew who these workers were. On 29 June 2021 the Supreme Court ordered the governments to register them and to give them ration cards. That August a list called e-Shram was opened. In March 2024 eight crore people on it still had no ration card, and the judges gave the states two months. Four months later many had still not finished, and the Court called the delay “unfortunate”.",
+     "s": [
+      "n-out-mig24",
+      "n-scr-mig22",
+      "n-scr-ration24",
+      "n-wire-delay24"
+     ]
+    },
+    {
+     "t": "In December 2024 other judges of the same Court had doubts. For how long could food be given away, they asked, and why not create work instead? In July 2026 the list held 31.78 crore names. This page is told up to then. No final end of the case at the Supreme Court was found.",
+     "s": [
+      "n-etv-mig24",
+      "n-mill-eshram26"
      ]
     }
    ]
@@ -92,7 +280,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-aj-2020-03-29"
    ],
@@ -110,7 +298,7 @@
    "front": 1
   },
   {
-   "at": 3,
+   "at": 7,
    "s": [
     "n-aj-2020-05-08"
    ],
@@ -407,9 +595,10 @@
  "disputed": [
   {
    "q": "How many lives did the lockdown save, and how many did it cost?",
-   "t": "Nobody knows. The government kept no list of the workers who died on the way home.",
+   "t": "Nobody knows. Estimates of the lives saved by the middle of May 2020 run from 8,000 to more than two lakh, and a critic says that such models cannot answer the question. The government kept no list of the workers who died. Researchers counted 971 deaths up to 4 July 2020 that did not come from the virus.",
    "s": [
-    "w-migrants20"
+    "k-raju-lock20",
+    "n-wire-swan20"
    ]
   }
  ],
