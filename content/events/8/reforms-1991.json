@@ -1,5 +1,6 @@
 {
  "id": "reforms-1991",
+ "full": "2027-01-02",
  "chapter": 8,
  "n": 4,
  "when": "July 1991",
@@ -25,26 +26,42 @@
  "oneLine": "India has money for two weeks of imports. It flies its gold to London, and in the same month it gives up the system of permits by which it had governed its economy for forty years.",
  "story": [
   {
-   "h": "Money for two weeks",
-   "d": "August 1990 to June 1991",
+   "h": "Fifty trips to Delhi",
+   "d": "Before 1991",
    "p": [
     {
-     "t": "Iraq attacks Kuwait, oil becomes dear, and Indians who work in the Gulf send less money home. The Soviet Union, a great customer, falls apart. The foreign debt has reached 71 billion dollars, and no bank wants to lend more. In May 1991 the government of {chandra-shekhar|Chandra Shekhar}, in office only until the election, has twenty tonnes of gold shipped abroad and sold. The gold had been seized from the black market.",
+     "t": "N. R. Narayana Murthy had a small firm for computer programs, and he had no proper computer. To buy one abroad and bring it into the country he needed a permit, and the permits were in Delhi. He took the train, because he could not afford to fly, and slept in a cheap lodging near the station. The officials asked what he needed so much memory for. He went there about fifty times in three years, he says, and then he had the permit for one computer.",
      "s": [
-      "w-liberal91",
-      "n-csm-1991-07-03",
-      "p-ls-1991-07-18"
+      "k-oc-murthy23"
+     ]
+    },
+    {
+     "t": "That was how India worked. Whoever wanted to build a factory, make more of something or bring in a machine from abroad had to ask the state. People called it the licence raj. It had been meant to build up the country’s own industry and to hold the big houses in check. For everybody else it mostly meant waiting. A telephone took a year. A woman in Delhi sewed the clothes for her baby herself, because those in the shops were so bad. Whoever had relatives abroad asked them for jeans, chocolate and a calculator.",
+     "s": [
+      "k-inq-before11",
+      "w-liberal91"
      ]
     }
    ]
   },
   {
-   "h": "Boxes for London",
-   "d": "July 1991",
+   "h": "Money for two weeks",
+   "d": "August 1990 to May 1991",
    "p": [
     {
-     "t": "{p-v-narasimha-rao|P. V. Narasimha Rao} has been Prime Minister for ten days when the rupee is made cheaper, on 1 July and again on the 3rd. Then the gold of the Reserve Bank goes to the Bank of England as a pledge, 46.91 tonnes. On the way one of the vans breaks down in the middle of Bombay. On 18 July {manmohan-singh|Manmohan Singh}, the finance minister, tells Parliament. No more gold will leave, he promises.",
+     "t": "For years the state had spent more than it took in. Then, in August 1990, Iraq attacked Kuwait. Oil became three times as dear. Indians who worked in the Gulf had to be flown home, and the money that they had sent was missing. Others took their savings out of Indian banks, because they no longer trusted the matter. The Soviet Union, the greatest customer, was falling apart. India owed the world 71 billion dollars, and nobody wanted to lend it any more.",
      "s": [
+      "w-liberal91",
+      "w-crisis1991",
+      "k-bw-july91",
+      "k-bs-ramesh26",
+      "n-csm-1991-07-03"
+     ]
+    },
+    {
+     "t": "{chandra-shekhar|Chandra Shekhar} governed, and he had not even been able to pass a budget. What was left would pay for imports for two or three weeks. India did not want to be a country that fails to pay its debts. So his finance minister Yashwant Sinha proposed to use gold. At the end of May 1991, between two days of voting, twenty tonnes went to a Swiss bank. It had been taken from smugglers.",
+     "s": [
+      "w-crisis1991",
       "p-ls-1991-07-18",
       "k-bs-goldvan21"
      ]
@@ -52,30 +69,152 @@
    ]
   },
   {
-   "h": "24 July",
+   "h": "What a family sells last",
+   "d": "Spring and summer 1991",
+   "p": [
+    {
+     "t": "In India gold is not just metal. A family buys it for a daughter and sells it only when there is nothing else left. So it was a shock when it came out. A small newspaper in Orissa had it first. In his shop in Old Delhi the jeweller Naresh Khanna heard his customers talk. “They are losing faith,” he told a reporter.",
+     "s": [
+      "n-csm-1991-07-03",
+      "k-bs-goldvan21"
+     ]
+    },
+    {
+     "t": "And it was not enough. In July the gold of the Reserve Bank itself had to go, 46.91 tonnes, to the Bank of England in London. There were not even proper boxes for it in the country, so London sent empty ones. The boxes were filled, and vans drove them through Bombay. One of them broke down in the middle of the city, with the gold inside. A newspaper found out, and somebody telephoned its owner to ask him to keep quiet. It was printed all the same.",
+     "s": [
+      "k-bs-goldvan21",
+      "p-ls-1991-07-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A late telephone call",
+   "d": "June 1991",
+   "p": [
+    {
+     "t": "On 21 June {p-v-narasimha-rao|P. V. Narasimha Rao} became Prime Minister, {#8-rajiv-killed-1991|one month after the murder of Rajiv Gandhi}. He was 69 and had no majority. He needed a finance minister whom the lenders of the world would believe. The first man he asked declined. The second had just come back from a conference in Holland when the telephone rang late at night. His son-in-law answered it. {manmohan-singh|Manmohan Singh} was an economist, 58 years old, and had never stood for an election.",
+     "s": [
+      "k-bt-call24",
+      "k-bw-july91",
+      "w-crisis1991"
+     ]
+    },
+    {
+     "t": "On 21 June he was sitting in his office at the commission for universities when he was told to go home, dress and come to the palace of the President. He was to take the oath with the others. “Everybody was surprised to see me,” he told his daughter later. On television Rao warned the country of hard times. There was no time to lose, he said, one could not live beyond one’s means year after year. “There are no soft options left.”",
+     "s": [
+      "k-bt-call24",
+      "n-csm-1991-07-03"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Half past nine",
+   "d": "1 to 4 July 1991",
+   "p": [
+    {
+     "t": "The first thing was the rupee. It was worth less than the state pretended, and that made everything that India sold too dear abroad. But to lower it was a shame. {indira-gandhi|Indira Gandhi} had done it in 1966 and had never heard the end of it. Singh wanted to do it in two steps, a small one to test the water and then a larger one. He persuaded Rao not to ask the cabinet, because it would say no. Rao agreed on the spot, on a note written by hand.",
+     "s": [
+      "k-bt-note18",
+      "k-bs-twostep15",
+      "k-out-mantris"
+     ]
+    },
+    {
+     "t": "On 1 July the first step came, and the newspapers and parties fell upon the government. In the night before the second Rao lost his courage. He rang up Singh: stop it. Singh argued and gave in. At half past nine in the morning of 3 July he telephoned the Reserve Bank. Too late, said the deputy governor, C. Rangarajan. It had been done at nine. Singh was delighted, writes Jairam Ramesh, who was working in Rao’s office. But he passed the news on to the Prime Minister with less joy in his voice. Singh had some savings in dollars from his years abroad, and through the two steps they had become worth more. He gave the difference to the Prime Minister’s fund for people in need.",
+     "s": [
+      "k-bt-note18",
+      "k-bs-twostep15",
+      "k-bs-ramesh26",
+      "k-out-mantris"
+     ]
+    },
+    {
+     "t": "One day later the minister for trade, P. Chidambaram, did away with a large part of the rules on what might be brought into the country. He is said to have written the new policy in a single day.",
+     "s": [
+      "k-vr-july91",
+      "k-out-mantris"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "18 July",
+   "d": "18 July 1991",
+   "p": [
+    {
+     "t": "In the Lok Sabha Singh had to explain the gold. It was “a painful necessity”, he said. India had sent it away so as not to become a country that does not pay. With it the Reserve Bank could borrow 400 million dollars, for one month at a time. The members called out, and the Speaker had trouble keeping order. That very day the last of it had been sent. No more would follow, he promised, and he would do everything to bring home what was in London.",
+     "s": [
+      "p-ls-1991-07-18"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One day in July",
    "d": "24 July 1991",
    "p": [
     {
-     "t": "On one day the government presents a new policy for industry and a budget. Factories need no permit any longer, except in eighteen branches. Foreign firms may own 51 per cent in many fields. Fertiliser becomes forty per cent dearer on average. Singh calls it “adjustment with a human face”. He ends with a sentence of Victor Hugo: no power on earth can stop an idea whose time has come.",
+     "t": "On 24 July, around noon, a junior minister laid a paper on the table of the Lok Sabha. He did not make much of it. But with it the licence raj came to an end. Factories no longer needed a permit, except in eighteen branches. Big firms did not have to ask any longer before they grew. Foreigners might own 51 per cent in many fields.",
+     "s": [
+      "k-vr-july91",
+      "k-bs-twostep15",
+      "w-liberal91",
+      "k-bs-ramesh26"
+     ]
+    },
+    {
+     "t": "Four hours later Manmohan Singh read out the budget. The crisis was “both acute and deep”, he said. The state would save: on the army, on the subsidies, on itself. Cars, air conditioners and video recorders became dearer, kerosene for the lamps of the poor became cheaper. Fertiliser, which had cost the same for ten years, was to rise by 40 per cent. He ended with a saying of Victor Hugo: no power on earth can stop an idea whose time has come.",
      "s": [
       "p-budget91",
-      "w-liberal91",
       "n-csm-1991-08-01",
+      "k-vr-july91",
       "k-print-mms91"
      ]
     }
    ]
   },
   {
-   "h": "A minority that stays",
-   "d": "1991 to 1992",
+   "h": "A lonely figure",
+   "d": "25 July to 6 August 1991",
    "p": [
     {
-     "t": "Rao has no majority. The communists and the Janata Dal are against him, and yet his budget passes. The BJP does not bring him down over it. In November people close to the RSS found the Swadeshi Jagran Manch, a movement for Indian goods. In January 1992 the CPI(M) calls for protest against the loan of the International Monetary Fund.",
+     "t": "The worst anger came from his own party. Many of its members had farmers among their voters, and hardly anybody had told them beforehand. On 1 August they met, and Rao stayed away. He let his finance minister stand there alone. One after another they stood up and scolded him. He “cut a lonely figure”, writes Jairam Ramesh. Two of them, Mani Shankar Aiyar and the old farmers’ leader Nathuram Mirdha, defended him strongly. At the next meetings Rao was present, and he did not help much either.",
      "s": [
-      "r-org-rao21",
+      "k-ys-budget24",
+      "k-bs-ramesh26"
+     ]
+    },
+    {
+     "t": "In the end they found a way. Fertiliser rose by 30 per cent, not by 40, and the small farmers were spared. Petrol and cooking gas stayed dear. Both sides had won, Ramesh found. Singh offered to resign three times in those years, and three times he stayed.",
+     "s": [
+      "k-ys-budget24",
+      "k-out-mantris"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Against it",
+   "d": "1991 and 1992",
+   "p": [
+    {
+     "t": "For the communists and the unions it was a surrender to the lenders in Washington. Part of the RSS thought the same, and in November its people founded the Swadeshi Jagran Manch, a movement for Indian goods. Even the big manufacturers of Bombay were afraid that foreign firms would swallow them.",
+     "s": [
+      "n-csm-1992-01-13",
       "k-print-sjm20",
-      "n-csm-1992-01-13"
+      "k-bt-call24",
+      "n-csm-1991-08-01"
+     ]
+    },
+    {
+     "t": "On 29 November 1991 the unions called their people out. Everybody was with them, said Basudeb Acharia of the CPI(M) in the Lok Sabha, even the union of the Congress. The minister {arjun-singh|Arjun Singh} did not dispute their right to strike. He only begged them to think again. In June 1992 about twelve million stayed away from work, and banks, insurance companies and aircraft stood still in many places. They were afraid for their jobs. One person died. But nobody brought the government down. The politicians shrank from a new election, wrote the newspaper from Boston. And {atal-bihari-vajpayee|Atal Bihari Vajpayee}, who attacked Singh in the house, told him afterwards not to take it too much to heart.",
+     "s": [
+      "p-ls-1991-11-28",
+      "n-csm-1992-06-17",
+      "n-csm-1991-08-01",
+      "k-bs-ramesh26"
      ]
     }
    ]
@@ -85,10 +224,20 @@
    "d": "Since 1991",
    "p": [
     {
-     "t": "Foreign money comes: 132 million dollars in the first year, 5.3 billion in 1995 and 1996. In 1992 a broker is found to have used money of the banks for the stock market. The economy grows faster than before. The share of the very poor falls. But the richest tenth now earns a far larger part of the whole than in 1991, and scholars argue about how much of all this the reforms caused.",
+     "t": "Foreign money came: 132 million dollars in the first year, 5.3 billion four years later. In 1992 it turned out that a broker had used money of the banks to drive up the shares. Narayana Murthy’s little firm was called Infosys. Today more than 350,000 people work there. In the summer of 1991 the country had about 900 million dollars in reserve. Today it has about 690 billion.",
      "s": [
       "w-liberal91",
-      "w-scam92"
+      "w-scam92",
+      "k-oc-murthy23",
+      "k-bs-ramesh26"
+     ]
+    },
+    {
+     "t": "India grew by about six and a half per cent a year from then on. There are far fewer very poor people than in 1991. But the richest tenth now takes a much larger part of everything than it did. Scholars argue about how much of all this began in that July. In 2024 the Reserve Bank had a hundred tonnes of gold flown home from England.",
+     "s": [
+      "k-bs-ramesh26",
+      "w-liberal91",
+      "w-crisis1991"
      ]
     }
    ]
@@ -96,7 +245,7 @@
  ],
  "news": [
   {
-   "at": 1,
+   "at": 3,
    "s": [
     "n-csm-1991-07-03"
    ],
@@ -455,6 +604,9 @@
   "e-m-s-namboodiripad",
   "dattopant-thengadi",
   "arun-jaitley",
-  "jyoti-basu"
+  "jyoti-basu",
+  "indira-gandhi",
+  "arjun-singh",
+  "atal-bihari-vajpayee"
  ]
 }
