@@ -2,7 +2,7 @@
  "id": "vande-mataram-2025",
  "chapter": 13,
  "n": 10,
- "when": "1 October 2025 to December 2026",
+ "when": "1 October 2025 to 30 November 2026",
  "start": "2025-10-01",
  "place": "New Delhi and Nagpur",
  "touches": [
@@ -26,56 +26,261 @@
  "oneLine": "The RSS turns a hundred, and the state strikes a coin for it. Then an old song is to be sung in full, all six verses.",
  "story": [
   {
-   "h": "A hundred years",
-   "d": "1 and 2 October 2025",
+   "h": "A goddess on a coin",
+   "d": "1 October 2025",
    "p": [
     {
-     "t": "In 1925 a doctor in Nagpur founded the Rashtriya Swayamsevak Sangh. It drills, it helps after floods, and it wants India to be a nation of the Hindus. {narendra-modi|Narendra Modi} grew up in it. For its hundredth year his government brings out a stamp and a coin of a hundred rupees. On the coin stands Mother India, perhaps for the first time on Indian money, he says. The next day {mohan-bhagwat|Mohan Bhagwat}, the leader of the RSS, speaks in Nagpur of a Hindu nation that respects all differences.",
+     "t": "On 1 October 2025 {narendra-modi|Narendra Modi} presented a coin in New Delhi. It was worth a hundred rupees, and on one side stood the lions of the state. On the other stood Mother India with a lion of her own, and before her men in uniform bowed down. It was perhaps the first time since independence, he said, that she was seen on Indian money. The men belonged to the Rashtriya Swayamsevak Sangh, the RSS, and the RSS was a hundred years old. For its birthday the state also printed a stamp.",
      "s": [
-      "r-pib-rss100",
-      "r-org-bhagwat100",
-      "w-rss"
+      "r-pib-rss100"
+     ]
+    },
+    {
+     "t": "The CPI(M) called it “a grave injury and insult to the Constitution of India”. That the state puts a Hindu goddess on its money, it found wrong. The stamp showed volunteers of the RSS marching in the great parade of 1963, after the war with China. That was no parade of soldiers, answered the party. More than 100,000 citizens had walked there, and if the RSS was among them, nobody had reported it.",
+     "s": [
+      "l-cpim-stamp25",
+      "r-pib-rss100"
      ]
     }
    ]
   },
   {
-   "h": "Two verses or six",
-   "d": "1875 to 1950",
+   "h": "The doctor in Nagpur",
+   "d": "1925 to 2002",
    "p": [
     {
-     "t": "“Vande Mataram” means: I bow to you, mother. Bankim Chandra Chatterjee wrote the poem in Bengal 150 years ago and later put it into a novel. In the fight against the British people went to prison with it on their lips. The first two verses sing of the land, later ones of goddesses. Muslims took offence at that. In 1937 the Congress decided to sing only the first two. In 1950 it became the national song beside the anthem.",
+     "t": "In September 1925 K. B. Hedgewar, a doctor in Nagpur, had founded it. He took ordinary people and trained them every day. Such a daily meeting is called a shakha, a branch. Nobody is written down as a member; there are thought to be about four million. India, says its leader today, is a nation of the Hindus already, and needs no consent of the constitution for it.",
+     "s": [
+      "w-rss",
+      "r-pib-rss100",
+      "k-it-rss101"
+     ]
+    },
+    {
+     "t": "Modi himself was one of those who give their whole life to it. The RSS had stood by the fighters for freedom, he said at the birthday. Hedgewar had gone to prison more than once, he recalled. But to the salt march of 1930 he went alone; the RSS as such did not go, and {#1-quit-india|in 1942} it stayed away. Three times it was forbidden: {#2-rss-ban|in 1948}, after a former member had shot Gandhi, {#5-rss-ban-1975|in 1975} and in 1992. For 52 years it did not raise the national flag at its headquarters; in 2002 it did so again.",
+     "s": [
+      "w-rss",
+      "r-pib-rss100"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Gandhi’s birthday",
+   "d": "2 October 2025",
+   "p": [
+    {
+     "t": "The next day the volunteers marched in Nagpur. By the Hindu calendar it was the RSS’s birthday, and by the other one it was Gandhi’s. {mohan-bhagwat|Mohan Bhagwat}, who leads the RSS, named Gandhi with respect. The guest of honour was Ram Nath Kovind, who had been India’s President. Two doctors had formed his life, Kovind said, Hedgewar and Ambedkar.",
+     "s": [
+      "r-org-bhagwat100"
+     ]
+    },
+    {
+     "t": "India must stand on its own feet, said Bhagwat, for America thinks only of itself when it lays {#13-tariffs-2025|duties on goods}. Nobody may take the law into their own hands, and the government must act by the law and take no side. Differences need not divide. But what guarantees the unity of the country, he said, is the strength of the Hindus when they are organised.",
+     "s": [
+      "r-org-bhagwat100"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Three hundred men in Chittapur",
+   "d": "18 October to 16 November 2025",
+   "p": [
+    {
+     "t": "In hundreds of places in Karnataka the RSS wanted to march that autumn. The Congress governs there, and the town of Chittapur elects the minister Priyank Kharge. After a letter from him the government had ordered that no group may gather on public land without permission. Early on 18 October workers of the town took down the saffron flags, and on the next day, the day of the march, permission was refused. Others wanted to march there on the same day, among them the Bhim Army, which fights for Dalits.",
+     "s": [
+      "k-open-chittapur26"
+     ]
+    },
+    {
+     "t": "The case went to the High Court. On 16 November they marched after all: 300 men in uniform and a band of 50, a little more than one kilometre. With them went 1,200 police, 56 cameras and ten drones. “No one is above the law”, wrote Kharge. In August 2026 his government drew up a law: whoever wants to march on public land must ask seven days before. In the same month the new chief minister, D. K. Shivakumar of the Congress, sang some lines of the RSS’s prayer in the assembly, and the head of his own party in the state demanded an apology.",
+     "s": [
+      "k-open-chittapur26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "I bow to you, mother",
+   "d": "1875 to 1937",
+   "p": [
+    {
+     "t": "At the same time India quarrelled about a song. “Vande Mataram” means: I bow to you, mother. Bankim Chandra Chatterjee wrote it in Bengal, about 1875, two verses about the land. For years they lay with his magazine. An assistant wanted to fill a page with them, and the poet said: “You cannot possibly guess now if this is good or bad.”",
+     "s": [
+      "n-tri-2025-12-09",
+      "w-anandam",
+      "k-sco-vande26",
+      "k-sf-vande26"
+     ]
+    },
+    {
+     "t": "In 1882 the song stood in his novel “Anandamath”. There is famine in Bengal, and monks rise against the soldiers of the East India Company. They bow to their country as to a goddess, and for this the song got four more verses. Muslims are villains in the book. Rabindranath Tagore gave the song a tune and sang it in 1896 before the Congress.",
+     "s": [
+      "w-anandam",
+      "k-sco-vande26",
+      "k-sf-vande26",
+      "w-vandemat"
+     ]
+    },
+    {
+     "t": "Then it went out into the streets. In Barisal in 1906 more than ten thousand people marched with it, Hindus and Muslims together. The British forbade it, and people went to prison because they sang it all the same. In 1907 Bhikaiji Cama unrolled a flag for India in Germany, and the two words stood in the middle. Matangini Hazra is said to have called them out {#1-quit-india|when the police shot her}.",
+     "s": [
+      "w-vandemat"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two verses",
+   "d": "October 1937 to 1950",
+   "p": [
+    {
+     "t": "But the later verses pray to Durga, and {muhammad-ali-jinnah|Muhammad Ali Jinnah} and his Muslim League wanted nothing to do with the song. {jawaharlal-nehru|Jawaharlal Nehru} got himself the novel in English to understand the quarrel. He and {subhas-chandra-bose|Subhas Chandra Bose} asked Tagore. The beginning he loved for its tenderness, the poet answered; but at its core the whole was “a hymn to goddess Durga”, and it could wound Muslims.",
      "s": [
       "w-vandemat",
-      "n-tri-2025-12-09",
-      "l-cpim-vande26"
+      "k-dna-nehru25",
+      "k-sf-vande26"
+     ]
+    },
+    {
+     "t": "At the end of October 1937 the leaders of the Congress decided that only the first two verses would be sung, among them Gandhi, Patel, Bose and Nehru. Gandhi had never thought of it as a song for Hindus alone. But not one quarrel was worth it to him, he wrote two years later.",
+     "s": [
+      "k-fed-vande26",
+      "k-sf-vande26"
+     ]
+    },
+    {
+     "t": "On 14 August 1947, an hour before midnight, Sucheta Kripalani sang the first verse in the assembly that was to make the constitution, and then India was free. On 24 January 1950 {rajendra-prasad|Rajendra Prasad} told the same assembly that the song would be honoured like the anthem. He did not say how many verses he meant.",
+     "s": [
+      "k-fed-vande26",
+      "w-vandemat",
+      "k-sco-vande26"
      ]
     }
    ]
   },
   {
-   "h": "A debate about a song",
-   "d": "8 to 11 December 2025",
+   "h": "One letter, read twice",
+   "d": "8 December 2025",
    "p": [
     {
-     "t": "In December 2025 Parliament debates it for days. Modi says that {jawaharlal-nehru|Jawaharlal Nehru} gave way to the Muslim League and cut the song to pieces. {mallikarjun-kharge|Mallikarjun Kharge} answers that the Congress has always begun its meetings with it, and that others have only just learnt to sing it. He asks why nobody speaks of work and prices. In Bengal, where the song comes from, there will be an election in spring.",
+     "t": "For the song’s 150th birthday the lower house talked about it for nearly ten hours. Modi began. On 20 October 1937 Nehru had written to Bose that the story around the song was likely to irritate the Muslims. Nine days later the Congress had cut it to pieces, and with the same wish to please the Muslim League it had later agreed to cut up the country. The Congress of today, he said, was a “Muslim Maoist Congress”.",
      "s": [
+      "r-org-vande26",
       "n-tri-2025-12-09",
+      "k-dna-nehru25"
+     ]
+    },
+    {
+     "t": "Priyanka Gandhi had brought the same letter. Modi had left out a line, she said. In it Nehru calls the outcry against the song “to a large extent a manufactured one by the communalists”, by people who set one faith against another. The song was “alive in every part of the country”; why this debate? Because “the Bengal polls are coming soon”. With Bengal it had nothing to do, answered the minister Kiren Rijiju.",
+     "s": [
+      "n-nb-priyanka25",
+      "k-dna-nehru25",
+      "n-out-battle25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A stamp and the rupee",
+   "d": "9 December 2025",
+   "p": [
+    {
+     "t": "In the upper house {mallikarjun-kharge|Mallikarjun Kharge} began his speech by calling out the two words. The Congress had gone to prison with them, he said. “Those who never had this habit have started singing it, and I thank them for that.” He held up a stamp: {indira-gandhi|Indira Gandhi} had printed it when the song was a hundred years old. And he talked of work, of prices and of the rupee, of which one now needed ninety for a dollar.",
+     "s": [
+      "n-tri-2025-12-10"
+     ]
+    },
+    {
+     "t": "Today the song is the subject, called J. P. Nadda of the BJP, and then both went on talking at the same time. {amit-shah|Amit Shah} said that the cut in the song had led to the cut through the country.",
+     "s": [
       "n-tri-2025-12-10"
      ]
     }
    ]
   },
   {
-   "h": "Three minutes and ten seconds",
-   "d": "January to December 2026",
+   "h": "Seven slow steps",
+   "d": "November 2025 to February 2026",
    "p": [
     {
-     "t": "In January 2026 the Home Ministry orders: at occasions of the state all six verses are played, and before the anthem. All stand. In summer Parliament passes a law. Whoever disturbs the song or prevents it can go to prison for up to three years, as with the anthem. Whoever is silent may be silent. The singer T. M. Krishna and others go to the Supreme Court. At the end of November 2026 it leaves the order in force for now.",
+     "t": "In Aligarh it had already cost a teacher his place. In November 2025 the song was new in the morning at his school, and Shamsul Hasan objected. He had only proposed to ask the families first, he said. He was suspended. Whoever opposed the song was “opposing Mother India”, said {yogi-adityanath|Yogi Adityanath}, the chief minister of Uttar Pradesh, and made it a duty in all schools there.",
+     "s": [
+      "n-dh-aligarh25"
+     ]
+    },
+    {
+     "t": "On 28 January 2026 the Home Ministry sent ten pages to all states. When the President comes or a governor, and when the flag goes up, all six verses are to be sung or played, three minutes and ten seconds long, and before the anthem. Everybody stands. Even the drum is described: seven slow steps long, first soft, then loud, then soft again. Only in the cinema may people stay in their seats. Two great bodies of Muslims asked the ministry to take it back: in the fourth and fifth verses Durga is worshipped. “Blatant attack” on the freedom of faith, they called it.",
      "s": [
       "r-org-vande26",
+      "n-itv-jamiat26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The third song",
+   "d": "May 2026",
+   "p": [
+    {
+     "t": "In May 2026 the BJP won {#13-bengal-2026|Bengal}, the land of the song, for the first time. In the same month the song caused trouble in the south. Tamil Nadu has a song of its own, and whatever the state begins, it begins with that praise of Mother Tamil. On 10 May C. Joseph Vijay had just been sworn in as chief minister {#13-tamil-nadu-2026|in Chennai}. But at the oath they had first played “Vande Mataram”, then the anthem, and only then the Tamil song. His own allies protested. That was what the new paper from Delhi demanded, the governor’s office had said. “This practice will not continue in the future”, promised the minister Aadhav Arjuna.",
+     "s": [
+      "k-it-rss101",
+      "n-tnm-thai26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A quarter of an hour",
+   "d": "30 July to 6 August 2026",
+   "p": [
+    {
+     "t": "On 30 July 2026 the lower house made a law of it, in less than fifteen minutes and without counting. Whoever keeps others from singing the song, or disturbs them while they sing, can go to prison for up to three years, as with the anthem. The second time it is at least one. Kanimozhi of the DMK was against it. {shashi-tharoor|Shashi Tharoor} asked: “Can respect, patience be legislated?” The CPI(M) had nothing against the first two verses, it wrote, but now the song was made the one test of who loves the country. The BJP called the Congress the “new Muslim League”, because it did not want all six. “We want no politicisation”, said Sajal Chattopadhyay, the poet’s great-grandson, who is in the BJP himself.",
+     "s": [
       "k-fed-vande26",
-      "k-pio-vande26"
+      "k-sco-vande26",
+      "k-sf-vande26",
+      "l-cpim-vande26"
+     ]
+    },
+    {
+     "t": "Whoever is silent does nothing forbidden. This goes back to three children in Kerala. In the 1980s they had stood up for the anthem with the others but had not sung, because their faith forbade it, and had been sent away from school. In 1986 the highest court gave them right.",
+     "s": [
+      "k-fed-vande26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Six verses in court",
+   "d": "22 September to 30 November 2026",
+   "p": [
+    {
+     "t": "T. M. Krishna, a singer of the classical music of the south, went to the Supreme Court. So did a Buddhist who had been a customs officer, and a retired high official from Kerala. The state is turning a symbol about which people disagree into a faith by force, Krishna argued. On 22 September the judges said what they expected: whoever does not sing because of their faith “should not face criminal prosecution”. The judgment about the three children still counted.",
+     "s": [
+      "k-sco-vande26",
+      "n-hans-krishna26"
+     ]
+    },
+    {
+     "t": "But on 30 November they let the order stand for now. It was being sung everywhere, said the lawyer, even where the order did not ask for it. There was good reason to hear the case soon, answered the court. At the end of 2026 it had not yet decided.",
+     "s": [
+      "n-cla-stay26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Eighty-five thousand",
+   "d": "29 November 2026",
+   "p": [
+    {
+     "t": "The day before that hearing the RSS had ended its year. In Rohini, on the edge of Delhi, more than 85,000 volunteers stood in uniform, by its own count, with 800 musicians. A former Chief Justice of India was the guest of honour. Amit Shah sat there too, and the BJP’s new president Nitin Nabin. The BJP and its friends were governing 22 states and territories. A hundred million homes had been visited in the year, the RSS reckoned, and every day more than 101,000 branches met, 14,000 more than the year before. “A beginning, not an endpoint”, Bhagwat called it.",
+     "s": [
+      "r-org-vandanam26",
+      "k-it-rss101"
      ]
     }
    ]
@@ -83,7 +288,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 7,
    "s": [
     "n-tri-2025-12-09"
    ],
@@ -100,7 +305,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 8,
    "s": [
     "n-tri-2025-12-10"
    ],
