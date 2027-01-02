@@ -1,5 +1,6 @@
 {
  "id": "hunger-2001",
+ "full": "2027-01-02",
  "chapter": 9,
  "n": 9,
  "when": "April to November 2001",
@@ -32,26 +33,63 @@
  "care": "This page speaks of people who died in a time of hunger.",
  "story": [
   {
-   "h": "A mountain of wheat",
-   "d": "2000 to 2001",
+   "h": "Sacks to the moon",
+   "d": "2000 and 2001",
    "p": [
     {
-     "t": "The state buys wheat and rice from the farmers and is supposed to sell them cheaply to the poor. But the ration shops have become dearer, and many of the poor stay away. By the summer of 2001 some 60 million tonnes lie in the stores, some of it under plastic sheets in the open. On his birthday in December 2000 {atal-bihari-vajpayee|Atal Bihari Vajpayee} has started a plan with very cheap grain for ten million of the poorest families.",
+     "t": "India had never owned so much grain. Each year the state bought wheat and rice from the farmers at a fixed price, and each year it put the price up. The farmers, above all in Punjab and Haryana, sold it all they could. By the summer of 2001 some 60 million tonnes lay in its stores. About 24 million would have been enough for bad times.",
      "s": [
       "p-ls-2001-08-30",
+      "k-outl-grains00",
+      "k-scroll-dreze01"
+     ]
+    },
+    {
+     "t": "The economist Jean Drèze worked out a picture for it. Laid end to end, the sacks would reach to the moon and back. Or one could give a whole tonne to every poor family. Instead the grain stood along the highways of Punjab until it rotted. Keeping it cost more and more, nearly half of the money that was meant to make food cheap. Some of it was no longer good even for cattle. Late in 2000 a committee of Parliament suggested that it be dumped in the sea.",
+     "s": [
+      "k-scroll-dreze01",
+      "k-outl-grains00",
+      "k-pgt-stocks02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Why the poor did not buy",
+   "d": "1997 to December 2000",
+   "p": [
+    {
+     "t": "The state had some hundreds of thousands of ration shops in which grain was sold cheaply. Once they had been open to everybody. Since 1997 only families with a card for the poor got the low price, and lists decided who was poor. In the summer of 2001 sixteen states had not even finished their lists. In the budget of 2000 even the price for the poor went up steeply. Others stayed away because the grain was bad. In ten years the amount that the shops sold fell by half.",
+     "s": [
+      "w-pds",
+      "k-wider-food07",
+      "k-scroll-dreze01",
+      "l-cpiml-kashipur01",
       "l-cpim-hunger04",
+      "k-dawn-stocks02"
+     ]
+    },
+    {
+     "t": "The government saw it too. On his birthday, 25 December 2000, {atal-bihari-vajpayee|Atal Bihari Vajpayee} began a plan for the ten million poorest families. They got a card of their own and wheat for two rupees a kilo, rice for three. But the card had to reach them first.",
+     "s": [
       "w-antyodaya",
-      "k-outl-ironic01"
+      "l-cpiml-kashipur01"
      ]
     }
    ]
   },
   {
    "h": "The third dry year",
-   "d": "Spring 2001",
+   "d": "Autumn 2000 to spring 2001",
    "p": [
     {
-     "t": "In Rajasthan the rain has failed again. In 30,583 villages of the state the fields are bare. Seventy-five kilometres from the hungry villages the stores are bursting. “There is so much grain that the state government has run out of storage space”, says an official. In April the People’s Union for Civil Liberties asks the Supreme Court: does the right to life not include food?",
+     "t": "In Rajasthan the rain had failed for the third time. The chief minister, Ashok Gehlot, had given warning in September. By spring 30,583 villages were without a harvest, with 33 million people in them. From the district of Banswara came news of deaths from hunger. An old rule book, the Famine Code, obliged the state to give work to all who asked for it. In fact it had work for about three people in a hundred.",
+     "s": [
+      "k-outl-ironic01"
+     ]
+    },
+    {
+     "t": "Some of the stores stood 75 kilometres from the hungry villages. “There is so much grain that the state government has run out of storage space”, an official told a reporter. Groups of citizens marched and demanded work, paid in that grain.",
      "s": [
       "k-outl-ironic01",
       "k-wider-food07"
@@ -60,41 +98,190 @@
    ]
   },
   {
-   "h": "Kashipur",
-   "d": "August and September 2001",
+   "h": "May one sue for bread?",
+   "d": "Spring to summer 2001",
    "p": [
     {
-     "t": "In the hills of Odisha more than twenty people die within weeks, almost all of them Adivasis. They had eaten a mash made of the kernels of mangoes. Poisoned, says the doctor of the block. Starved, say others. The Human Rights Commission wants an answer within one week. In the Lok Sabha members of all parties demand that the stores be opened.",
+     "t": "One of these groups was the People’s Union for Civil Liberties. Jayaprakash Narayan had founded it against the {#5-emergency-1975|Emergency}. Its people in Rajasthan had an idea that even most of their own lawyers thought hopeless. They went to the Supreme Court. The constitution protects life, they said. Does the right to life not include food? The lawyer Colin Gonsalves saw little to lose in trying and took the case. Economists like Drèze helped.",
      "s": [
-      "n-tri-2001-09-10",
-      "n-tri-2001-09-12",
-      "p-nhrc-kashipur",
-      "p-ls-2001-08-food"
+      "k-wider-food07",
+      "k-iied-food02",
+      "w-pucl"
      ]
-    }
-   ]
-  },
-  {
-   "h": "An order for a meal",
-   "d": "July to 28 November 2001",
-   "p": [
+    },
     {
-     "t": "In July the court orders that closed ration shops be opened again within a week. On 28 November it goes much further. Every child in every primary school run by the state is to get a cooked meal. Eight programmes for the poor, which had often stood only on paper, become a duty.",
+     "t": "It was not quite the first time. In the 1980s two men had already written to the court because of the {#7-kalahandi-1985|hunger in Kalahandi}, and the judges had then trusted the word of the state. But this time the judges listened. The petition was about six dry states. They soon made it a case about all of India. On 23 July 2001 came the first order: every ration shop that had closed had to open again within a week.",
      "s": [
+      "p-sc-pattnayak89",
+      "k-combat-starve",
       "k-wider-food07"
      ]
     }
    ]
   },
   {
-   "h": "How it went on",
-   "d": "2002 to 2005",
+   "h": "Green hills",
+   "d": "Kashipur, August 2001",
    "p": [
     {
-     "t": "Many states say that they have no money for it. The court sends its own inspectors through the country. In the autumn of 2002 more than forty Sahariyas, a people of the forest in Rajasthan, die. The authorities speak of illness there too. By January 2005 almost all schools of India cook at noon.",
+     "t": "Kashipur lies in the south of Odisha, 500 kilometres from the capital. It is no desert. In August the hills are green, and water runs everywhere. Most of the people are Adivasis, and most live from day to day. In the months of rain nobody hires them. So in summer they put by what the forest gives: tamarind, and the kernels of mangoes, which they grind and cook to a gruel.",
+     "s": [
+      "k-hindu-plenty01",
+      "l-cpiml-kashipur01",
+      "l-pd-kashipur01"
+     ]
+    },
+    {
+     "t": "The forest had once given more. But traders had felled it, and officials and politicians had earned with them, a man from the region told a reporter. The rain washed the bare slopes away. Whoever had a field had a poor one, and whoever needed money went to the moneylender. He took interest that came to more than four times the sum in a year. A doctor could be 15 kilometres away, on foot.",
+     "s": [
+      "k-hbl-dignity01",
+      "k-iep-kernel01",
+      "l-cpiml-kashipur01"
+     ]
+    },
+    {
+     "t": "That year it rained long and hard. Fungus grew on the kernels, and people ate them all the same. Between 27 July and 28 August twenty-one died, seven of them in the village of Panasguda. By 11 September a reporter counted 29. In Uparjhiri, a few kilometres from the office of the block, six people had died, and the office knew nothing of it. “Even today I am eating it, as I have no other option”, said Kandra Mahji, who lived there.",
+     "s": [
+      "k-hindu-plenty01",
+      "n-tri-2001-09-12",
+      "k-hbl-dignity01",
+      "k-iep-kernel01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What did they die of?",
+   "d": "August and September 2001",
+   "p": [
+    {
+     "t": "Of bad food, said the collector and the doctor of the block. {naveen-patnaik|Naveen Patnaik}, the chief minister, said so too and called everything else politics. Kernels were a custom of the Adivasis, one heard, and nourishing. The National Human Rights Commission too found later that it had been the fungus. But it also wrote that nobody has to die first to prove that people are starving.",
+     "s": [
+      "k-hindu-plenty01",
+      "n-tri-2001-09-12",
+      "l-pd-kashipur01",
+      "k-nc-kernel24",
+      "p-nhrc-rtf"
+     ]
+    },
+    {
+     "t": "A leader of the CPI(M) went into forty houses and found no grain in any. Many had pawned their ration cards with moneylenders. Some 8,000 poor families had never been given one. In 1987, after earlier deaths, {rajiv-gandhi|Rajiv Gandhi} had come to Kashipur, and a great plan for the Adivasis had followed. It swallowed 60 crore rupees in ten years. At its end more families were poor than before.",
+     "s": [
+      "l-pd-kashipur01",
+      "k-hindu-plenty01",
+      "l-cpiml-kashipur01"
+     ]
+    },
+    {
+     "t": "The state now offered rice in exchange for kernels. According to the CPI(M) people were handed empty bags. In September Patnaik came himself, with the food minister from Delhi, and they promised more cheap rice. “Give us work and not charity”, said a village councillor, Dut Duriya.",
+     "s": [
+      "l-pd-kashipur01",
+      "k-hbl-dignity01",
+      "k-hindu-plenty01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A debate in Delhi",
+   "d": "29 August to September 2001",
+   "p": [
+    {
+     "t": "On 29 August the Human Rights Commission wanted an answer from Odisha within one week. Parliament spoke for two days of the full stores and the empty pots, and members of all parties demanded that the doors be opened. The stocks cost about 15 crore rupees a day in interest alone, reckoned M. V. V. S. Murthi from the coast of Andhra. The states did not fetch the grain and did not give it out, said Bikram Keshari Deo from Kalahandi, whose party governed in Delhi. Who decides where poverty ends, asked Rupchand Pal from Bengal.",
+     "s": [
+      "p-nhrc-kashipur",
+      "p-ls-2001-08-30",
+      "p-ls-2001-08-food"
+     ]
+    },
+    {
+     "t": "The judges too now looked to the hills. “Let us target the area which need an immediate attention and Orissa appears to be in the greater need”, they said on 3 September. Twice that month they told the states to finish their lists of the poor.",
+     "s": [
+      "l-pd-kashipur01",
+      "k-wider-food07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "An order for a meal",
+   "d": "28 November 2001",
+   "p": [
+    {
+     "t": "On 28 November the court went much further. It took eight programmes for the poor, which often stood only on paper, and made them a duty. And it ordered that every child in every primary school of the state get a cooked meal on at least 200 days a year. The order was to be translated and hung up in the villages. When states complained that they had no money, Justice B. N. Kirpal would not hear of it. “We cannot compromise on school meals”, he said. “Cut out the flab somewhere else.”",
      "s": [
       "k-wider-food07",
-      "k-guardian-sahariya"
+      "k-iied-food02"
+     ]
+    },
+    {
+     "t": "The idea was old. In the 1920s a school of the city of Madras had given its pupils something to eat. From 1956 the chief minister K. Kamaraj spread the noon meal through thousands of schools of the state, and in 1982 {m-g-ramachandran|M. G. Ramachandran} made it far bigger. In 1995 Delhi too had promised the pupils of India a meal. But only Tamil Nadu, Kerala and Gujarat cooked for every child.",
+     "s": [
+      "k-tnm-schoolmeal",
+      "w-midday",
+      "k-wider-food07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Plates in the schoolyard",
+   "d": "2002 to 2004",
+   "p": [
+    {
+     "t": "The day by which all should have been cooking passed, and only Rajasthan had begun. Others feared poisoned food, or wrote that midday meals were “not a part of our eating habit”. On 9 April 2002 groups all over the country held a day of action for the school meal. In May the court named two commissioners, N. C. Saxena and S. R. Sankaran, to travel and look.",
+     "s": [
+      "k-wider-food07"
+     ]
+    },
+    {
+     "t": "Early in 2003 researchers visited 81 villages in three states. In 76 of the schools there was food. In Rajasthan 29 per cent more girls had started school than the year before. There it was mostly boiled wheat, now and then half raw. Some mothers now had one pot less to cook. Here and there parents of higher castes did not want their children to eat what a Dalit had cooked. In April 2004 the judges replied that Dalits and Adivasis were to be hired first as cooks.",
+     "s": [
+      "k-gpf-midday03",
+      "k-wider-food07"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Grass",
+   "d": "Baran, autumn 2002",
+   "p": [
+    {
+     "t": "And still people died. In the district of Baran in Rajasthan the harvest had failed once more. The sixty households of Mundiar, Sahariyas, a people of the forest, had lived on a wild grass for most of the summer. Murari, a labourer of 25, lost his father, his wife and his little daughter within about a week. In all more than forty died. The village head had handed the cards for cheap grain to his friends. No one had starved, said the state government, led by the Congress. It had been illness.",
+     "s": [
+      "k-guardian-sahariya",
+      "k-dte-rapped02"
+     ]
+    },
+    {
+     "t": "In October the court made the highest officials of every state answer for such deaths. “It is like holding the superintendent of police accountable for all the murder cases in his area”, a former chief secretary complained. In that year India sold about eight million tonnes of rice abroad, at times more cheaply than to its own poor. “India has all the food it needs”, a foreign aid official told the Financial Times. But half of it was being eaten by rats.",
+     "s": [
+      "k-dte-rapped02",
+      "k-wider-food07",
+      "k-ft-stocks02",
+      "k-ft-luce02"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The bell at noon",
+   "d": "2005 until today",
+   "p": [
+    {
+     "t": "By January 2005 almost all primary schools of India cooked at noon. The case went on for years more, with nearly 200 orders. Out of it and the movement around it grew a {#10-food-2013|law in 2013} that gives two thirds of the people a right to cheap grain.",
+     "s": [
+      "k-wider-food07",
+      "k-ids-campaign19",
+      "w-nfsa"
+     ]
+    },
+    {
+     "t": "The kernels have not gone. In November 2024 two women died in Kandhamal in Odisha after eating the gruel. Relatives said that the free rice had not come for a long time, and the authorities denied it. And at the end of December 2026 The Wire reported that almost two crore fewer children were eating at school than four years before.",
+     "s": [
+      "k-nc-kernel24",
+      "k-wire-meals26"
      ]
     }
    ]
@@ -102,7 +289,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-tri-2001-09-10"
    ],
@@ -118,7 +305,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-tri-2001-09-12"
    ],
@@ -445,6 +632,9 @@
  "people": [
   "atal-bihari-vajpayee",
   "somnath-chatterjee",
-  "sonia-gandhi"
+  "sonia-gandhi",
+  "naveen-patnaik",
+  "rajiv-gandhi",
+  "m-g-ramachandran"
  ]
 }

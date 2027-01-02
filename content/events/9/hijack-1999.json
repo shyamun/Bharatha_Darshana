@@ -1,5 +1,6 @@
 {
  "id": "hijack-1999",
+ "full": "2027-01-02",
  "chapter": 9,
  "n": 4,
  "when": "24 to 31 December 1999",
@@ -32,25 +33,43 @@
  "care": "This page speaks of a murder and of people held in fear of death.",
  "story": [
   {
-   "h": "Christmas Eve",
-   "d": "24 December 1999",
+   "h": "Two hours to Delhi",
+   "d": "24 December 1999, afternoon",
    "p": [
     {
-     "t": "Flight IC-814 has left Kathmandu for Delhi with 190 people on board. Over India five masked men get up from their seats. They want to go to Lahore, but Pakistan does not let the plane land. The fuel is running out, and so it comes down in Amritsar. There it stands for about an hour. The hijackers stab two passengers. One of them, Rupin Katyal, 25 years old and just married, dies.",
+     "t": "It was the day before Christmas. Flight IC-814 had left Kathmandu at about four in the afternoon, and in two hours it was to be in Delhi. There were 190 people on board, among them eight couples who had just married and were coming back from their honeymoon. Above Lucknow purser Anil Sharma had just brought the pilots their tea. When he came out of the cockpit, a man in a grey suit and a red monkey cap stood in front of him, with a pistol and a grenade.",
      "s": [
+      "k-week-fear19",
       "w-ic814",
-      "n-tri-1999-12-27"
+      "k-tt-burger00"
+     ]
+    },
+    {
+     "t": "The man called himself “Chief”. Four others had got up at the same time. To Lahore, he ordered. There was not enough fuel for that, said Captain Devi Sharan. Then they would blow up the plane, answered Chief. Lahore did not let them land. So the captain turned towards Amritsar.",
+     "s": [
+      "k-week-fear19",
+      "p-mea-ic814"
      ]
     }
    ]
   },
   {
-   "h": "The plane that got away",
-   "d": "24 and 25 December 1999",
+   "h": "Forty-seven minutes",
+   "d": "24 December 1999, 7 in the evening",
    "p": [
     {
-     "t": "In Amritsar the fuel truck does not come, and nobody stops the plane. It takes off without permission. When the special police arrive, it is gone. It lands in Lahore, then in Dubai, where 27 people may leave. On Christmas morning it reaches Kandahar in Afghanistan. The country belongs to the Taliban, whom India does not recognise.",
+     "t": "At seven the plane stood in Amritsar, on Indian soil. Captain Sharan hoped for a rescue. He thought that the fuel truck would stand in his way, and then they could not leave. But the truck did not come. Every five minutes the hijackers threatened to kill somebody. They had tied seven passengers to their seats at the front and stabbed two of them. “We are all dying”, called the captain over the radio.",
      "s": [
+      "k-week-fear19",
+      "w-ic814",
+      "p-mea-ic814"
+     ]
+    },
+    {
+     "t": "In Delhi 23 people sat around a table, the group for such emergencies. The list of names they had was out of date. “There was no handbook”, one of them recalled. Foreign minister {jaswant-singh|Jaswant Singh} demanded that the plane must not get away. {atal-bihari-vajpayee|Atal Bihari Vajpayee} had been sitting in an aeroplane himself and learned of it only after landing. The commandos were on their way. After 47 minutes the captain had to take off, without permission and almost without fuel. When the commandos arrived, the runway was empty.",
+     "s": [
+      "k-week-fear19",
+      "r-jaswant-call06",
       "w-ic814",
       "p-mea-ic814"
      ]
@@ -58,42 +77,213 @@
    ]
   },
   {
-   "h": "Waiting",
-   "d": "25 to 30 December 1999",
+   "h": "The lights go out",
+   "d": "24 and 25 December 1999, night",
    "p": [
     {
-     "t": "The hijackers ask for the release of 36 prisoners and for 200 million dollars. In Delhi relatives of the passengers shout in front of the Prime Minister’s house. Officials bargain in Kandahar for days, among them Ajit Doval. In the end three names are left: Masood Azhar, Omar Sheikh and Mushtaq Zargar. {farooq-abdullah|Farooq Abdullah}, chief minister of Jammu and Kashmir, where some of them sit in jail, is against it. He gives in.",
+     "t": "Lahore refused again and switched off the lights of the runway. Captain Sharan had fuel for a few minutes. He flew low over the dark city as if he wanted to land on a road. Two hijackers stood behind him, so he could not tell even his co-pilot that it was a trick. It worked: the lights went on. “Believe me, my plan worked”, he said 24 years later.",
+     "s": [
+      "k-bs-sharan23",
+      "k-week-fear19",
+      "k-fed-kandahar"
+     ]
+    },
+    {
+     "t": "In Lahore the plane got fuel. The wounded had to stay on board. At half past one in the night it landed at an air base near Dubai. There 27 people were allowed to go. They also carried out Rupin Katyal, 25 years old. He had died of the stab wounds. His wife was still sitting in the plane, and nobody told her. India wanted to storm the plane in Dubai. The Emirates did not allow it.",
      "s": [
       "p-mea-ic814",
-      "k-tri-ic814-24",
-      "w-ic814"
+      "w-ic814",
+      "k-tt-burger00",
+      "k-huff-farooq15"
      ]
     }
    ]
   },
   {
-   "h": "The exchange",
+   "h": "A city without an ambassador",
+   "d": "25 to 27 December 1999",
+   "p": [
+    {
+     "t": "On Christmas morning the plane landed in Kandahar. Afghanistan was ruled by the Taliban. India did not recognise them and had nobody there who could have spoken for it. Armed men and later tanks surrounded the plane. Nobody would be allowed to storm it, they let it be known. That was also meant for India. India had learned only by chance where the plane was going. The manager of the Afghan airline in Dubai had whispered it to the Indian consul.",
+     "s": [
+      "p-mea-ic814",
+      "w-ic814",
+      "k-open-manvendra"
+     ]
+    },
+    {
+     "t": "Two days later a team from Delhi arrived: the diplomat Vivek Katju, Ajit Doval and C. D. Sahay from the secret services, with doctors and technicians. They bargained with the hijackers over the radio and telephoned with Delhi by satellite, as some units had done in {#9-kargil-1999|Kargil}. Between them and the plane stood the foreign minister of the Taliban. How do you talk to people whose ideas are not from your century, Katju asked a friend later.",
+     "s": [
+      "k-open-manvendra",
+      "w-ic814",
+      "k-week-fear19"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Seventy angry people",
+   "d": "25 to 29 December 1999",
+   "p": [
+    {
+     "t": "In Delhi the relatives ran from office to office. On 27 December about seventy of them stormed the building where the emergency group sat, and came to blows with the riot police. Others sat down in front of the Prime Minister’s house. He asked five of them in. “Sixty-seven hours have passed and the passengers are almost dead”, cried Anil Kumar, whose brother was in the plane. The television cameras were always there.",
+     "s": [
+      "n-it-1999-12-28",
+      "k-tri-offguard00"
+     ]
+    },
+    {
+     "t": "{mamata-banerjee|Mamata Banerjee}, then minister for railways, went to them. There was a bomb on board, she told them. Some prayed in the temple, some in the church. Every night, at midnight or later, the wife of the co-pilot rang Jaswant Singh at home and wept. Give them the prisoners, many relatives shouted. In the cabinet, too, people knew from the second day that something would have to be given, said the head of the secret service, A. S. Dulat.",
+     "s": [
+      "k-etv-bhuyan24",
+      "k-open-manvendra",
+      "k-quint-dulat15"
+     ]
+    },
+    {
+     "t": "On the same 27 December all parties sat together. The government asked them what was to be done. They should think of the lives of the passengers, said the opposition, but also of the country. Nobody said in public what that meant. Jaswant Singh rang foreign ministers in about two dozen countries. Few could help, because few spoke with the Taliban.",
+     "s": [
+      "k-tri-offguard00",
+      "l-cpim-ic814"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A man called Burger",
+   "d": "25 to 30 December 1999",
+   "p": [
+    {
+     "t": "In the plane the curtains were drawn. The toilets overflowed, there was half a cup of water on some days, and on others one small apple. Some ate nothing at all, so as not to have to go to the toilet. The hijackers called each other Chief, Doctor, Burger, Bhola and Shankar. Doctor gave lectures about Islam. Burger told jokes, had people sing and was kind to the children. He could change from a very sweet person into one who would shoot you within seconds, said a passenger.",
+     "s": [
+      "k-week-fear19",
+      "k-tt-burger00",
+      "k-hans-pooja24",
+      "k-etv-bhuyan24"
+     ]
+    },
+    {
+     "t": "Pooja Kataria had her birthday on 27 December. She begged for freedom, and Burger gave her his shawl. Later he wrote on it: “To my dearest sister and her handsome husband.” She has kept it to this day, and she has not forgiven him. Kalyan Bhuyan, a doctor from Assam, got a can of beer from one of the men when he was thirsty. What Burger did not like was the little knife with which the doctor cut his betel nuts.",
+     "s": [
+      "k-tri-pooja24",
+      "k-etv-bhuyan24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Thirty-six, a coffin and 200 million",
+   "d": "27 to 30 December 1999",
+   "p": [
+    {
+     "t": "On paper the hijackers wanted 36 prisoners, above all Masood Azhar. He was a preacher from Pakistan who had been in jail in India since 1994. His own brothers had planned the hijacking, and one of them was on board. They also wanted the coffin of a dead comrade and 200 million dollars. Jean Moore, the only American in the plane, had to tell them how to spell “coffin”. Money and corpses, that was against Islam, said the foreign minister of the Taliban. They dropped both. The officials haggled over each name, from 36 down to three.",
+     "s": [
+      "p-mea-ic814",
+      "k-week-fear19",
+      "k-tri-offguard00",
+      "n-it-1999-12-28"
+     ]
+    },
+    {
+     "t": "In the night to 30 December the talks broke off. Everyone had to lay his head on his knees. They were going to die now, said the loudspeaker. “We sat there for a long while”, remembers one. But he noticed that the threat was being broadcast so loudly that the officials outside could hear it. So they still wanted to talk. After twelve hours the talks went on.",
+     "s": [
+      "k-week-fear19",
+      "k-tri-offguard00",
+      "k-tt-burger00"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“What you are doing is wrong”",
+   "d": "30 December 1999",
+   "p": [
+    {
+     "t": "Some of the men they wanted were in the prisons of Jammu and Kashmir. So Dulat had to go to chief minister {farooq-abdullah|Farooq Abdullah}. Abdullah shouted at him. {#8-kashmir-1990|In December 1989} he had been made to release five men for the kidnapped daughter of a minister. “I said then whatever you are doing is wrong, and I am saying it again.” He rang Jaswant Singh and told him the same. Then he drove to the governor in order to resign. Delhi saw no other way, the governor told him. Abdullah gave in and stayed.",
+     "s": [
+      "k-huff-farooq15",
+      "k-wire-dulat15",
+      "w-rubaiya",
+      "w-ic814"
+     ]
+    },
+    {
+     "t": "Early on the 31st the ministers agreed. Home minister {l-k-advani|L. K. Advani} and defence minister {george-fernandes|George Fernandes} were said to be not quite in favour. All three were to be let go, but only for all the passengers together.",
+     "s": [
+      "k-tri-offguard00",
+      "p-mea-ic814"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One plane, three prisoners",
    "d": "31 December 1999",
    "p": [
     {
-     "t": "On the last day of the year foreign minister {jaswant-singh|Jaswant Singh} flies to Kandahar, and the three prisoners sit in the same plane. “Why have you come so late?”, a young mother asks him on the way back. The passengers are home for the new year, and the hijackers disappear.",
+     "t": "Somebody had to be there who could decide if something went wrong at the last moment. So Jaswant Singh flew himself. In the same plane sat Masood Azhar, Omar Sheikh and Mushtaq Zargar. In Kandahar the three walked off in one direction, and the passengers came from the other. Burger apologised to them. “We’ll meet again”, he said.",
      "s": [
-      "w-ic814",
-      "k-dh-mishra09",
-      "r-jaswant-call06"
+      "r-jaswant-call06",
+      "k-week-fear19",
+      "k-tt-burger00",
+      "p-mea-ic814"
+     ]
+    },
+    {
+     "t": "In the evening, a few hours before the new year, they were in Delhi. On the way Jaswant Singh had gone from seat to seat. “Why have you come so late?” a young mother had asked him. The Taliban gave the hijackers and the three men ten hours to leave the country. Nobody arrested them. A “bloody disgrace”, Doval called the whole affair. At home a granddaughter was waiting for Jaswant Singh. She had been born on the evening of the hijacking.",
+     "s": [
+      "r-jaswant-call06",
+      "p-mea-ic814",
+      "k-open-manvendra",
+      "k-fed-kandahar"
      ]
     }
    ]
   },
   {
    "h": "What the three did next",
-   "d": "2000 to 2008",
+   "d": "2000 to 2021",
    "p": [
     {
-     "t": "In 2000 Azhar founds an armed group in Pakistan. India holds it responsible for {#9-parliament-2001|the attack on Parliament}. Omar Sheikh is convicted in Pakistan in 2002 because of the kidnapping and murder of the American reporter Daniel Pearl. In 2020 a higher court there overturns the part about the murder. In 2008 a court in India sentences three helpers of the hijackers to life in prison. Two of them get off more lightly later. The five men themselves never stand before a court in India.",
+     "t": "Within months Masood Azhar founded an armed group in Pakistan, Jaish-e-Mohammed. India blames it for {#9-parliament-2001|the attack on Parliament} in 2001 and for the one at Pulwama {#11-balakot-2019|in 2019}. Mushtaq Zargar is said to have trained fighters in the Pakistani part of Kashmir.",
      "s": [
       "w-ic814",
-      "w-omarsheikh"
+      "k-fed-kandahar",
+      "k-lwj-rauf25"
+     ]
+    },
+    {
+     "t": "Omar Sheikh had studied in London. In 2002 a court in Pakistan sentenced him to death for the kidnapping and murder of the American reporter Daniel Pearl. In 2020 a higher court overturned the sentence for murder. In January 2021 the Supreme Court of Pakistan acquitted him and ordered his release. The family of Pearl spoke of a travesty of justice.",
+     "s": [
+      "w-omarsheikh",
+      "k-aj-sheikh21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Why did he not ground the plane?”",
+   "d": "2000 to today",
+   "p": [
+    {
+     "t": "Flights to Kathmandu stood still until June 2000. Then India’s own guards were allowed to search the passengers there. In 2008 a court in India convicted three helpers and gave them life. Two of them later got off with less. The five hijackers never stood before a court. One of them was shot dead in Karachi in 2022. Azhar’s brother Rauf was killed by {#13-sindoor-2025|an Indian missile} in May 2025, says the Indian government. Pakistan has not confirmed it.",
+     "s": [
+      "w-ic814",
+      "k-lwj-rauf25"
+     ]
+    },
+    {
+     "t": "In 2024 a television series told the story anew. Why were two of the hijackers called Bhola and Shankar there, asked many people angrily, like Hindus? Because that is what they had called each other on board, said the passengers. In the end the real names were shown before every episode.",
+     "s": [
+      "k-tri-ic814-24",
+      "k-hans-pooja24",
+      "k-tri-pooja24"
+     ]
+    },
+    {
+     "t": "When it was over, Vajpayee had only one question left, tells Ajay Bisaria, who worked in his office. “But why did he not ground the plane in Amritsar?”",
+     "s": [
+      "k-bisaria-ic814"
      ]
     }
    ]
@@ -101,7 +291,7 @@
  ],
  "news": [
   {
-   "at": 1,
+   "at": 2,
    "s": [
     "n-tri-1999-12-26"
    ],
@@ -117,7 +307,7 @@
    }
   },
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-tri-1999-12-27"
    ],
@@ -132,6 +322,16 @@
     ]
    },
    "front": 1
+  },
+  {
+   "at": 5,
+   "s": [
+    "n-it-1999-12-28"
+   ],
+   "h": "Angry relatives of passengers clash with riot police",
+   "t": [
+    "Sixty-seven hours have passed and the passengers are almost dead."
+   ]
   }
  ],
  "facts": {
@@ -474,6 +674,8 @@
   "jaswant-singh",
   "atal-bihari-vajpayee",
   "l-k-advani",
-  "farooq-abdullah"
+  "farooq-abdullah",
+  "mamata-banerjee",
+  "george-fernandes"
  ]
 }

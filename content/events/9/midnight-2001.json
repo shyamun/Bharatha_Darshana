@@ -1,5 +1,6 @@
 {
  "id": "midnight-2001",
+ "full": "2027-01-02",
  "chapter": 9,
  "n": 8,
  "state": "tamil-nadu",
@@ -20,14 +21,35 @@
  "oneLine": "In the middle of the night the police carry a former chief minister of 78 out of his house. Hours later the whole country can see it on television.",
  "story": [
   {
-   "h": "A chief minister without a seat",
-   "d": "May 2001",
+   "h": "Two who could not forgive",
+   "d": "1972 to 1997",
    "p": [
     {
-     "t": "In May 2001 {jayalalithaa|J. Jayalalithaa} wins the election in Tamil Nadu by a wide margin. The Congress and both communist parties are on her side, the BJP on the other. She was not even allowed to stand herself, because a court had convicted her in a matter of land. The Governor, Fathima Beevi, swears her in all the same.",
+     "t": "Since the seventies two parties had taken turns in Tamil Nadu. {m-karunanidhi|M. Karunanidhi} led the one, the DMK. The other had been founded in 1972 by the actor {m-g-ramachandran|M. G. Ramachandran}, after a quarrel with him. {jayalalithaa|J. Jayalalithaa} had inherited it. In March 1989 members of the two parties came to blows in the assembly. Jayalalithaa left the hall and swore to come back only as chief minister. In 1991 she did. In 1996 Karunanidhi won, and his government brought one case after another against her, 28 in all. In December police took her to jail in Madras, over the purchase of colour television sets. She stayed there for 27 days. In that case a court later found her not guilty.",
+     "s": [
+      "k-onm-feud18",
+      "w-jaya"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A chief minister without a seat",
+   "d": "October 2000 to May 2001",
+   "p": [
+    {
+     "t": "One of the cases was about a piece of land. While she governed, two firms close to her had bought it from a company of the state, called TANSI, far too cheaply, it was said. In October 2000 a court gave her two years in prison. The High Court put the sentence on hold, but she was not allowed to stand for election. She handed in papers in four places, and all four were refused on 24 April 2001. It was a conspiracy, she said, and many voters felt sorry for her.",
+     "s": [
+      "w-tansi",
+      "w-tn2001"
+     ]
+    },
+    {
+     "t": "Her party went to the voters in May 2001 all the same, with the Congress and both communist parties at its side. The BJP stood with Karunanidhi. Her alliance won 196 of the 234 seats. On 14 May the Governor, Fathima Beevi, once a judge of the Supreme Court, swore her in, though she had no seat.",
      "s": [
       "w-tn2001",
-      "k-arab-fathima"
+      "k-arab-fathima",
+      "w-tansi"
      ]
     }
    ]
@@ -37,10 +59,12 @@
    "d": "29 June 2001",
    "p": [
     {
-     "t": "At nine in the evening an officer of the city signs a complaint. Under the last government nine small bridges for cars were built in Madras. Twelve crore rupees are said to have been lost over that. A few hours later the police already stand before the house of the man who governed then, {m-karunanidhi|M. Karunanidhi}.",
+     "t": "J. C. T. Acharyalu was an officer whom Karunanidhi’s government had once suspended. The new government put him at the head of the city administration of Madras. He had been there for about a week when he signed a complaint at nine in the evening on 29 June. Under the last government nine small bridges for cars had been built in the city. Karunanidhi, his son {m-k-stalin|M. K. Stalin}, who was mayor, and others had conspired over that, it said, and the city had lost 12 crore rupees. Jayalalithaa later put it like this: as chief minister the father had given the son a free hand over the money. Nobody had heard a witness yet. Less than five hours later the police stood before Karunanidhi’s house.",
      "s": [
       "w-flyover01",
-      "k-oneindia-flyover07"
+      "k-oneindia-flyover07",
+      "k-out-arrest01",
+      "p-jaya-july01"
      ]
     }
    ]
@@ -50,40 +74,141 @@
    "d": "30 June 2001, half past one at night",
    "p": [
     {
-     "t": "They break the door. The old man is pulled and carried. A television station of his party is there, and in the morning the pictures run from north to south. Two ministers of the government in Delhi, Murasoli Maran and T. R. Baalu, try to help him. They are arrested too. That has never happened before.",
+     "t": "Karunanidhi was 78 and asleep. The telephone was cut. The police broke open the door of his bedroom upstairs and told him to get dressed. “There was no summons and charges against me,” he said that day. But he had still managed to warn his nephew, Murasoli Maran, a minister in the government in Delhi, who was in Madras that night. Maran came, and with him a team of Sun TV, a station close to the DMK. The camera ran while policemen pulled the old man down the stairs and carried him to the car. “They are committing murder,” he cried in Tamil.",
      "s": [
       "w-flyover01",
-      "n-tri-2001-07-01",
-      "n-tri-2001-07-03"
+      "k-out-arrest01",
+      "k-fed-balaji23"
      ]
     }
    ]
   },
   {
-   "h": "Delhi is furious",
-   "d": "30 June to 4 July 2001",
+   "h": "Two ministers from Delhi",
+   "d": "30 June 2001",
    "p": [
     {
-     "t": "Karunanidhi’s party belongs to the government of {atal-bihari-vajpayee|Vajpayee}. The Prime Minister wants a report by nine in the morning. The Governor writes that all is in order, and Delhi calls her back. She resigns. Some allies want Delhi to take over the state, but that does not happen. In the end the old man is let out for the sake of humanity.",
+     "t": "Maran asked for the paper that allowed the arrest. There was a scuffle. He wore a device for his heart, and was hit in the chest, he wrote later. He was taken to hospital and arrested there. T. R. Baalu, the minister for the environment, was arrested as well. Never before in free India had ministers of the central government been locked up while in office. Stalin gave himself up to a magistrate. Karunanidhi had been “carried away like a bundle”, Maran wrote from custody, and he named four officers. Thousands of followers of the DMK were taken away, and about twenty journalists for some hours.",
+     "s": [
+      "w-flyover01",
+      "n-tri-2001-07-03",
+      "k-fed-balaji23",
+      "k-out-arrest01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A drive through the night",
+   "d": "30 June 2001",
+   "p": [
+    {
+     "t": "His daughter Kanimozhi drove behind the police cars and wrote down what she saw. For an hour she had to wait outside an office of the police. Then she saw her father led out, without shoes. In the house of the judge he complained of dizziness. The judge said that he must first go to a government hospital, she wrote, but the police drove him straight to the prison. There three groups of doctors came and went. He wanted neither food nor water. The judge had him locked up until 10 July. A former head of the state’s officials was sent to prison with him. Were the hearts of the police made of muscle or of mud, he is said to have asked.",
+     "s": [
+      "k-out-kani01",
+      "k-out-arrest01",
+      "k-dtn-midnight20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two stations, two films",
+   "d": "30 June and 1 July 2001",
+   "p": [
+    {
+     "t": "By morning the pictures of Sun TV ran all over India. People saw an old man being dragged, and heard him scream. The station of Jayalalithaa’s party showed a different film. In that one the night was calm until Maran came. She herself wrote that three hours had been cut down to three minutes. Karunanidhi had asked the officers into his bedroom. They had been polite, and Maran had attacked one of them. The police sent Sun TV a written warning.",
+     "s": [
+      "w-flyover01",
+      "p-jaya-july01",
+      "k-tri-letter01"
+     ]
+    },
+    {
+     "t": "Hardly anybody outside her party defended the arrest. The Congress, her partner in the election, called the way it was done “improper and unacceptable”. Both communist parties warned her against revenge. {v-p-singh|V. P. Singh}, once Prime Minister, wanted an independent inquiry. The Samata Party was reminded of {#5-emergency-1975|the Emergency}. The friends of the BJP in Tamil Nadu called for a general strike on 2 July.",
+     "s": [
+      "k-outl-flay01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The Governor has to go",
+   "d": "30 June to 2 July 2001",
+   "p": [
+    {
+     "t": "The DMK belonged to the government of {atal-bihari-vajpayee|Atal Bihari Vajpayee} in Delhi. Two years before, {#9-one-vote-1999|Jayalalithaa had brought down an earlier government of his}. He demanded a report from Madras by nine in the morning. The Governor wrote that everything had been done by the law. On 1 July the ministers in Delhi decided to call her back. She had “failed to discharge her obligations”, said {arun-jaitley|Arun Jaitley}, the minister of law. She resigned the same evening. {h-d-deve-gowda|H. D. Deve Gowda}, once Prime Minister himself, said that Delhi was using Governors as pawns. {george-fernandes|George Fernandes} flew to Madras with two others, came back and called the case about the bridges a “big fraud”.",
      "s": [
       "n-tri-2001-07-01",
       "k-arab-fathima",
       "k-outl-nda01",
-      "n-tri-2001-07-02",
-      "w-karunanidhi"
+      "w-jaya"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "To take over, or not",
+   "d": "3 to 5 July 2001",
+   "p": [
+    {
+     "t": "Should Delhi throw out Jayalalithaa’s government and rule the state itself, under Article 356 of the Constitution? {l-k-advani|L. K. Advani}, the minister of the interior, came back from abroad for that question, and the government’s highest lawyer from London. On 3 July most ministers in Vajpayee’s cabinet were for it. Three spoke against it: {jaswant-singh|Jaswant Singh}, {arun-shourie|Arun Shourie} and Sukhdev Singh Dhindsa. {#7-bommai-1989|Since the Bommai judgment} a court could look at every such step. They wanted to go forward slowly. So Delhi wrote a letter of four pages instead. The officers of that night were to be punished, the arrested followers let out, and the press left alone. Otherwise Delhi would keep a close watch.",
+     "s": [
+      "k-tri-release01",
+      "k-tri-letter01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty past five",
+   "d": "4 July 2001",
+   "p": [
+    {
+     "t": "Karunanidhi refused to ask for bail, for the case was made up, he said. The two ministers refused to leave custody until their cases had been dropped. Jayalalithaa gave way. On 4 July at twenty past five in the afternoon Karunanidhi walked out of the prison, released “on humanitarian grounds” because of his age. He thanked the Tamils all over the world for their outcry.",
+     "s": [
+      "n-tri-2001-07-03",
+      "k-tri-release01"
+     ]
+    },
+    {
+     "t": "Then he asked the state to take away his police guards. They had only looked on in that night, he wrote. Jayalalithaa’s government had a judge look into the behaviour of the police. He did not take part, because it was only meant to protect them, he said. We have not found a report. The National Human Rights Commission, too, asked the state for an explanation. The Supreme Court had long laid down when and how a person may be arrested, it reminded the police. Whoever did not keep to that hurt human rights.",
+     "s": [
+      "n-tri-2001-07-03",
+      "k-tri-release01",
+      "k-out-raman01",
+      "p-nhrc-tn01"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five judges",
+   "d": "21 September 2001 to November 2003",
+   "p": [
+    {
+     "t": "On 21 September 2001 five judges of the Supreme Court ruled, all of one mind. Whoever has been sentenced to two years or more may not be made chief minister, even if the voters want it. Her oath had been a “clear infringement of the Constitution”. Jayalalithaa resigned the same day, and a loyal man of her party, O. Panneerselvam, took her place. In December the High Court in Madras acquitted her in the case about the land. She won a seat, and on 2 March 2002 she was chief minister again. In November 2003 the Supreme Court, too, found her not guilty. The suspicion was strong, it said, but the proof was missing. She should atone, and give back the land. That was done.",
+     "s": [
+      "k-tri-kapur01",
+      "w-tansi",
+      "w-jaya"
      ]
     }
    ]
   },
   {
    "h": "The bridges stand",
-   "d": "2001 to 2007",
+   "d": "2005 until today",
    "p": [
     {
-     "t": "In September 2001 the Supreme Court rules that Jayalalithaa should never have been sworn in. She has to go and comes back half a year later. The case about the bridges reaches a court only in 2005. In 2007, when Karunanidhi governs again, his police close it. It was a “mistake of fact”.",
+     "t": "Nearly four years passed before the police brought the case about the bridges to court, in May 2005. Then it was put off again and again. A judge found that the officer had signed his complaint in great haste, without asking the engineers, and that nobody had been shown to have taken money. In 2006 Karunanidhi won the election. In January 2007 his police closed the case as a “mistake of fact”. The cars still drove over the bridges. Jayalalithaa died in December 2016 and Karunanidhi in August 2018. Stalin became chief minister in 2021. When a minister of his was fetched at night in June 2023, the papers wrote once more about 30 June 2001.",
      "s": [
-      "w-tn2001",
-      "k-oneindia-flyover07"
+      "w-flyover01",
+      "k-oneindia-flyover07",
+      "w-jaya",
+      "w-karunanidhi",
+      "w-mkstalin",
+      "k-fed-balaji23"
      ]
     }
    ]
@@ -91,7 +216,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 4,
    "s": [
     "n-tri-2001-07-01"
    ],
@@ -109,7 +234,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 8,
    "s": [
     "n-tri-2001-07-03"
    ],
@@ -127,6 +252,13 @@
  ],
  "facts": {
   "steps": [
+   {
+    "d": "9 October 2000",
+    "t": "A court sentences Jayalalithaa to two years in prison over a piece of land.",
+    "s": [
+     "w-tansi"
+    ]
+   },
    {
     "d": "14 May 2001",
     "t": "Jayalalithaa becomes chief minister.",
@@ -161,6 +293,13 @@
     "s": [
      "k-oneindia-flyover07"
     ]
+   },
+   {
+    "d": "24 November 2003",
+    "t": "The Supreme Court acquits Jayalalithaa in the case about the land.",
+    "s": [
+     "w-tansi"
+    ]
    }
   ],
   "numbers": [
@@ -187,6 +326,14 @@
     "note": "From June 2001 to January 2007",
     "s": [
      "k-oneindia-flyover07"
+    ]
+   },
+   {
+    "k": "Nights that Karunanidhi was held",
+    "v": "4",
+    "note": "Arrested on 30 June, released on 4 July 2001",
+    "s": [
+     "k-tri-release01"
     ]
    }
   ]
@@ -407,6 +554,12 @@
   "atal-bihari-vajpayee",
   "arun-jaitley",
   "george-fernandes",
-  "m-k-stalin"
+  "m-k-stalin",
+  "m-g-ramachandran",
+  "h-d-deve-gowda",
+  "jaswant-singh",
+  "arun-shourie",
+  "v-p-singh",
+  "l-k-advani"
  ]
 }

@@ -1,5 +1,5 @@
 // Made by tools/make_lists.py. Do not edit by hand.
-self.VERSION = '113d74719ef9';
+self.VERSION = 'cf1f83b163e7';
 self.FILES = [
  "./",
  "assets/css/app.css",
@@ -1003,6 +1003,7 @@ self.FILES = [
  "content/search/af.json",
  "content/search/ag.json",
  "content/search/al.json",
+ "content/search/am.json",
  "content/search/an.json",
  "content/search/ar.json",
  "content/search/as.json",
@@ -1025,6 +1026,11 @@ self.FILES = [
  "content/search/do.json",
  "content/search/e.json",
  "content/search/f.json",
+ "content/search/fa.json",
+ "content/search/fe.json",
+ "content/search/fi.json",
+ "content/search/fo.json",
+ "content/search/fr.json",
  "content/search/g.json",
  "content/search/h.json",
  "content/search/i.json",
@@ -1786,6 +1792,7 @@ self.TONGUES = {
   "content/search/kn/c95cb2.json",
   "content/search/kn/c95cb3.json",
   "content/search/kn/c95cbe.json",
+  "content/search/kn/c95cbf.json",
   "content/search/kn/c95cc1.json",
   "content/search/kn/c95cc2.json",
   "content/search/kn/c95cc6.json",
@@ -1862,6 +1869,7 @@ self.TONGUES = {
   "content/search/kn/caecb0.json",
   "content/search/kn/caecb9.json",
   "content/search/kn/caecbe.json",
+  "content/search/kn/caecbf.json",
   "content/search/kn/caecc1.json",
   "content/search/kn/caecc2.json",
   "content/search/kn/caecc7.json",
