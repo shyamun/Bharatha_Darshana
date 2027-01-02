@@ -1,5 +1,6 @@
 {
  "id": "kashmir-1987",
+ "full": "2027-01-02",
  "chapter": 7,
  "n": 8,
  "state": "jammu-and-kashmir",
@@ -25,39 +26,96 @@
  "oneLine": "More people than ever come to vote in Kashmir. Then a man who seems to be winning is led away by the police. Two years later many take up guns.",
  "story": [
   {
-   "h": "The deal",
-   "d": "November 1986",
+   "h": "Two friends make peace",
+   "d": "7 November 1986",
    "p": [
     {
-     "t": "{farooq-abdullah|Farooq Abdullah} lost his office in 1984, when a part of his own party went over to a rival whom the Congress supported. In November 1986 he makes his peace with {rajiv-gandhi|Rajiv Gandhi}. He becomes chief minister again, and the two parties go into the election together. The Front will say that he has given up the special rights of the state for the sake of power.",
+     "t": "On 7 November 1986 {farooq-abdullah|Farooq Abdullah} took the oath as chief minister of Jammu and Kashmir, all alone. The ministers were to follow later. {#6-farooq-1984|Two years before} Delhi had overthrown him. Thirteen members of his own party, the National Conference, had gone over to his brother-in-law, and the Congress had made that man chief minister. Now it was the Congress that brought him back. {rajiv-gandhi|Rajiv Gandhi} and he had known each other since they were boys. They had talked for months, and not everybody in the two parties was told.",
      "s": [
-      "k-caravan-mufti16",
-      "w-jk87",
-      "k-klife-dateline87"
+      "k-scr-lotus20",
+      "k-car-collab16",
+      "w-farooq"
+     ]
+    },
+    {
+     "t": "Why did he agree? Whoever wants to run programmes in Kashmir has to stay on the right side of Delhi, he explained. That was simply the truth. But until then the two parties had been opponents. Who was angry with Delhi voted for the National Conference, and who was angry with the National Conference voted for the Congress. The leader of the Congress in the state, {mufti-mohammad-sayeed|Mufti Mohammad Sayeed}, warned against the pact. Where should those people go now? He walked out of the swearing-in.",
+     "s": [
+      "k-car-collab16",
+      "k-ms-puri10"
      ]
     }
    ]
   },
   {
-   "h": "The Front",
-   "d": "early 1987",
+   "h": "Two sheep in the square",
+   "d": "1986",
    "p": [
     {
-     "t": "Against the pact stands the Muslim United Front, an alliance of religious and other groups, with the Jamaat-e-Islami as its strongest part. It protests against the pact and against posts that are given away unfairly. In the two weeks before the vote about six hundred of its helpers are arrested, writes India Today.",
+     "t": "A great deal of anger had piled up in the valley in that year. In February, after {#7-ayodhya-1986|the lock at Ayodhya} had been opened, crowds had attacked the houses and temples of Hindus near Anantnag. In one village the Muslims guarded their neighbours. In March the state came under the governor, {jagmohan|Jagmohan}. Teachers and engineers lost their posts, because they were said to be against India. In the summer the lists of the colleges came out. Three out of four places for future doctors and engineers had gone to people who were not Muslims, in a state where most people were. The colleges closed, and young people marched. The police shot four of them.",
      "s": [
-      "w-jk87",
+      "k-klife-muffed",
+      "k-klife-dateline87",
+      "k-klife-dday"
+     ]
+    },
+    {
+     "t": "In August the governor forbade the sale of meat on a Hindu feast day. A preacher in Anantnag, Qazi Nisar, slaughtered two sheep in the middle of the town on that day. Many young people admired him for it, and the police arrested him a few days later.",
+     "s": [
+      "k-klife-muffed",
+      "k-klife-battle"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Pen and inkpot",
+   "d": "September 1986",
+   "p": [
+    {
+     "t": "On 2 September 1986 some of these people met in a hotel in Srinagar and founded the Muslim United Front. A dismissed professor was among them, the preacher Abbas Ansari, and the head of the Jamaat-e-Islami, a religious party with schools of its own. Their sign was a pen in an inkpot. They wanted the prisoners freed and the dismissed back in their posts, and fair shares in colleges and offices. But at their meetings people also shouted that the law of the Quran should rule in the assembly. The Front had hardly any money, and there was one car for all of it.",
+     "s": [
+      "k-klife-muffed",
+      "k-kpost-march87",
+      "w-muf",
+      "k-car-collab16"
+     ]
+    },
+    {
+     "t": "Was it one front? Abdul Gani Lone, whose own party was strong in the north, wanted to join, and so did Farooq’s brother-in-law. The Jamaat feared for its place and kept both out. It took almost half of the seats for itself. Even the preacher Qazi Nisar campaigned against some of the Front’s own men in the end.",
+     "s": [
       "k-klife-muffed"
      ]
     }
    ]
   },
   {
-   "h": "23 March 1987",
+   "h": "Candidates in shrouds",
+   "d": "February and March 1987",
+   "p": [
+    {
+     "t": "On 27 February 1987 a cheering crowd of students carried a man through Srinagar. Mohammad Yusuf Shah, a preacher of the Jamaat in his late forties, was going to hand in his papers for the constituency of Amira Kadal, in the middle of the city. At Habba Kadal men of the National Conference fell upon them and scattered the crowd. “It was unimaginable to take out an anti-National Conference rally in Srinagar then”, said one of the students later. His name was Yasin Malik.",
+     "s": [
+      "k-klife-battle"
+     ]
+    },
+    {
+     "t": "On 4 March the candidates of the Front stood in a park in Srinagar before a huge crowd. They were wearing shrouds, the cloths in which the dead are buried. Four days later Rajiv Gandhi came to the city. He had promised the state a thousand crore rupees. Farooq had won the Mirwaiz to his side, the chief preacher of the great mosque. Did the Front have a chance? One of its founders, Professor Abdul Gani Bhat, warned his friends. They should not take crowds for votes, he said, and the other side would not give up without a fight.",
+     "s": [
+      "k-klife-muffed",
+      "k-klife-dday",
+      "k-kpost-march87"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What is a voters’ list?",
    "d": "March 1987",
    "p": [
     {
-     "t": "Three voters out of four go to the polls. The counting drags on for days in some places. In three constituencies more votes are thrown out as invalid than the winner is ahead. In Amira Kadal in Srinagar Mohammad Yusuf Shah of the Front seems to lead by far. His opponent is declared the winner. Shah and his helpers are arrested and held until the end of the year.",
+     "t": "The Front was full of enthusiasm and had no experience. An official who helped it found that most of its candidates did not know what a voters’ list was. A boy of seventeen went from one polling station to the next with his friends, to see whether everything was right. There was “no formal structure, just emotions”, he said later. For each helper of the Front he counted five of the National Conference. And the helpers grew fewer. In the two weeks before the vote the police arrested about six hundred helpers of the Front.",
      "s": [
+      "k-klife-dday",
       "w-jk87",
       "k-klife-muffed"
      ]
@@ -65,14 +123,153 @@
    ]
   },
   {
-   "h": "Guns",
-   "d": "1988 and after",
+   "h": "The day of the vote",
+   "d": "23 March 1987",
    "p": [
     {
-     "t": "The two governing parties get 66 of 76 seats, the Front gets four. In July 1988 the first bombs explode in Srinagar. Yusuf Shah later calls himself Syed Salahuddin and leads an armed group, the Hizbul Mujahideen. His election helper Yasin Malik leads another.",
+     "t": "On 23 March more people voted than ever before. In the whole state it was three out of four, and in the valley about four out of five. Yasin Malik was on the road as a volunteer. At a convent school, he told later, men of the National Conference had thrown out the helpers of the Front and were casting one vote after the other. In Amira Kadal the candidate Yusuf Shah himself was beaten. He needed twenty-seven stitches. In a village in the south somebody struck a helper with an axe.",
+     "s": [
+      "k-klife-dday",
+      "k-klife-where",
+      "w-jk87"
+     ]
+    },
+    {
+     "t": "The National Conference tells it differently to this day. The Front had taken over polling stations in the old city as well, says one of its winners. Whoever felt cheated could have gone to the Election Commission or to court. The Front did bring eleven cases, another recalls, and not one vote had to be held again. Abdul Gani Lone wrote to the Election Commission. Ballot boxes had been taken away overnight, he complained, and a hundred of his counting helpers had been locked up. He lost by about 1,400 votes. Reporters from Delhi wrote of stolen polling stations, and a biographer of Farooq blames the very officer who led the count in Amira Kadal.",
+     "s": [
+      "k-klife-where",
+      "k-klife-muffed",
+      "w-muf"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Five minutes in Devsar",
+   "d": "24 to 27 March 1987",
+   "p": [
+    {
+     "t": "The counting took up to three days in some places. In Devsar, in the south, an official told the candidate of the Front that he had won, with 2,600 votes more. Some minutes later the same official announced that the other man had won, by the same number. So a fellow candidate tells it. In Bijbehara the counting was broken off while the Front was ahead. In Dooru the winner was named while more than a thousand ballot papers were still lying there.",
+     "s": [
+      "k-klife-dday",
+      "w-jk87",
+      "k-klife-muffed"
+     ]
+    },
+    {
+     "t": "And there was something that everybody can check, because it stands in the official figures. In Bijbehara a hundred votes decided, and 1,172 had been declared invalid. In Wachi it was 122 against 1,703, and in Shopian 336 against 1,122.",
+     "s": [
+      "k-klife-muffed",
+      "w-jk87"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The count at Amira Kadal",
+   "d": "March 1987",
+   "p": [
+    {
+     "t": "The votes of Amira Kadal were counted in a college building in Bemina, for two days. Round after round the Front was ahead, its chief helper tells. The opponent is said to have left the building already. Then he was called back, and the officials declared him the winner. 19,567 votes for him, it said in the end, and 15,278 for Yusuf Shah.",
+     "s": [
+      "k-klife-battle",
+      "k-car-collab16"
+     ]
+    },
+    {
+     "t": "On the same day the police came to the office of the Jamaat. They took Yusuf Shah with them, the professor and most of the others. Yasin Malik and two friends jumped out of a window on the first floor and got away. Parts of the valley were as good as under curfew while votes were still being counted.",
+     "s": [
+      "k-klife-battle",
+      "k-klife-dday",
+      "k-car-collab16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Sixty-six to four",
+   "d": "End of March 1987",
+   "p": [
+    {
+     "t": "The two governing parties got sixty-six seats out of seventy-six. In the valley nearly every third vote had gone to the Front, and it got four seats. One of them went to Syed Ali Shah Geelani of the Jamaat, in the town of Sopore. The BJP won two seats in Jammu. Jagmohan, who was still governor, is said to have objected to what he saw. He had been told from Delhi not to interfere.",
      "s": [
       "w-jk87",
-      "k-caravan-mufti16"
+      "k-klife-muffed"
+     ]
+    },
+    {
+     "t": "“The victory found none in Valley to celebrate it”, wrote a columnist of the Kashmir Times. The reporter Inderjit Badhwar came to a hard conclusion at the time. “Congress may have won an election but India has lost Kashmir”, he wrote.",
+     "s": [
+      "k-klife-dateline87",
+      "k-ile-badhwar"
+     ]
+    },
+    {
+     "t": "How many seats had been stolen? Some say four, others fifteen or twenty. A high official, Wajahat Habibullah, found clear signs in ten constituencies, most of them in Srinagar, and the National Conference had won all of them. Farooq admitted later that the election had been falsified, but not by him. Someone who had been with the Front in the beginning says that it was Delhi and not the National Conference. No court ever settled it.",
+     "s": [
+      "w-jk87",
+      "k-car-collab16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A year in prison",
+   "d": "April 1987 to January 1988",
+   "p": [
+    {
+     "t": "On 4 April the shops of the valley stayed closed in protest. Yasin Malik had been arrested the evening before. He was tortured in an interrogation centre, he says, and an infection damaged a valve of his heart. Most of the others were held for the rest of the year, without a charge and without a judge. The professor came free on 1 January 1988. By then there was hardly a Front left. In June its chairman expelled the Jamaat.",
+     "s": [
+      "k-klife-battle",
+      "k-klife-muffed",
+      "k-kpost-march87",
+      "w-yasinmalik"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two bombs",
+   "d": "1988",
+   "p": [
+    {
+     "t": "In November 1987 a first group of young men crossed the line into the part of Kashmir that Pakistan holds, to learn how to use weapons. In June 1988 electricity and meat became dearer. There were days of protest, the police fired, and five people died. In the night of 31 July two bombs exploded in Srinagar, one at the telegraph office and one at a club by the river. Hardly anyone took them seriously. The police suspected two Sikhs. In fact it was a group around Yasin Malik and three of his friends from the election campaign.",
+     "s": [
+      "k-klife-quarter",
+      "k-klife-blast",
+      "w-jk87"
+     ]
+    },
+    {
+     "t": "In September armed men attacked the house of the police officer whom Lone had accused over the count in his constituency. One of them was killed. He had been the bodyguard of Yusuf Shah in the campaign. Yusuf Shah himself took the name Syed Salahuddin and became the head of an armed group, the Hizbul Mujahideen. In August 1989 three of the four members of the Front gave up their seats in the assembly. The fourth was murdered.",
+     "s": [
+      "k-klife-quarter",
+      "k-klife-battle",
+      "k-klife-muffed",
+      "k-car-collab16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Was it that election?",
+   "d": "1990 until today",
+   "p": [
+    {
+     "t": "In January 1990 Farooq Abdullah resigned, and {#8-kashmir-1990|the war in the valley} began, which in twenty-five years killed more than forty thousand people, by the count of the police. Would there have been peace without 23 March 1987? Many scholars see the false count as the spark. Yasin Malik himself contradicts them: “rigging in 1987 elections didn’t result in armed militancy”. Farooq said in 2024 that men like Salahuddin were “products of Pakistan, not the National Conference”.",
+     "s": [
+      "w-jk87",
+      "w-yasinmalik",
+      "k-rk-farooq24",
+      "k-klife-quarter"
+     ]
+    },
+    {
+     "t": "The writer Balraj Puri saw the mistake in the pact and not only in the count. If government and opposition become one, the angry have nobody left to vote for. Rajiv Gandhi is said to have called the accord the biggest mistake of his time in office. And in every election in the state somebody still holds up that year to somebody else. In 2024 Sajad Lone, whose father had lost in 1987 and never stood again, demanded a police case against Farooq, leaders of the Congress and officials.",
+     "s": [
+      "k-ms-puri10",
+      "k-outlook-jk24",
+      "k-tri-lone24"
      ]
     }
    ]
@@ -340,6 +537,7 @@
  "people": [
   "farooq-abdullah",
   "rajiv-gandhi",
-  "jagmohan"
+  "jagmohan",
+  "mufti-mohammad-sayeed"
  ]
 }

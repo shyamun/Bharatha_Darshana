@@ -9,7 +9,7 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** Nothing at the moment.
+**Being worked on:** The event *The count at Amira Kadal* (Chapter 7, Jammu and Kashmir), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
 **Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 48 more, on 2 January 2027.
 
@@ -208,8 +208,9 @@ The preparation (pull request 13) and three samples (pull request 14: Quit India
 
 | Part | Pieces | Order | Branch |
 |---|---|---|---|
-| **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/events-in-full` |
-| **Pages of the chapters** | 13 | each when all its events are told in full | the same |
+| **Events, Chapters 1 to 10** | 259 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/events-in-full` |
+| **Events from the end, Chapters 13, 12 and 11** | 96 | Chapter 13 first, then 12, then 11, in each the same order | `claude/events-from-the-end`, begun from `claude/events-in-full` |
+| **Pages of the chapters** | 13 | each when all its events are told in full | `claude/events-in-full` |
 | **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-parties` |
 | **Parties and groups** | 20 pages, in each one part for every chapter that names the group | the order of `tools/groups.json`, in each the chapters in their order | the same |
 
@@ -230,7 +231,8 @@ The session writes them and the parties in turns: first the prime ministers and 
 **So that the two do not get in each other’s way:**
 
 - The events session writes in `content/events/` and `content/chapters/`, the people session in `content/lives/`, `content/groups/` and `content/parties.json`. Whoever finds a wrong fact on a page of the other part corrects that one fact and names it in [Changes.md](Changes.md), as rule 9 of section 4 says.
-- Each part has its own branch and its own pull requests, begun from `main` and never from the branch of the other.
+- Each part has its own branch and its own pull requests, begun from `main` and never from the branch of the other. The one exception are the two sessions on the events.
+- Since 2 January 2027 two sessions tell the events. One goes on with Chapters 7 to 10, the other begins at the end with Chapter 13 and stops after Chapter 11. Neither changes an event page in the part of the other: a wrong fact found there is named in Changes.md. Each writes an entry of its own in Changes.md.
 - An event links people and a life links events as always, whether the other page is told in full already or not.
 - When something of the other part has gone live, bring it in with `python3 tools/bring_main.py`. It makes the made files again, keeps the new sources of both, and names what is left to settle by hand. For a page the version of the session whose part it is counts. In [Changes.md](Changes.md) both entries stay, and the later one takes the next number.
 - If two sessions ever work on the same part, they share its branch, and the claims keep them apart.
@@ -268,3 +270,4 @@ What the owner decided:
 - 1 January 2027: the session that told the events so far ends with *The Punjab that was neither League nor Congress*. Another session goes on with the events, from *One Bengal or two?*.
 - 31 December 2026: “dont stop until you hit a limit and restart again when it get reset”. So the people’s session goes from one piece straight to the next. A question to him, an open pull request or a merge that waits for his word does not stop the writing.
 - 1 January 2027, about the length of the events: “those are very inportant events so based on the relevence and importance(i think all events what we have listed are important) make it longer as per the initial instruction like 2.5k words on avg continue dont stop after each chapter unless you have something to say or need any input”. So Chapters 2 and 3 are made longer first, then Chapters 4 to 13 follow, one piece straight after the other. Section 3 has the new lengths.
+- 2 January 2027: he sets up a second session for the events, which works from the last chapter backwards. Where the two parts meet, between Chapters 10 and 11, was not his choice but a proposal.
