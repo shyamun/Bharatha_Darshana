@@ -5,6 +5,7 @@
 The events of the last three chapters are told in full, about 2,500 words each, beginning with Chapter 13. Another session tells the chapters before them at the same time. The number of this entry leaves room for its entries.
 
 - **[A government that has to count again](https://shyamun.github.io/Bharatha_Darshana/#13-coalition-2024)**: 2,300 words in twelve parts, before that 262. New are the wishes of the two partners, the meeting of 7 June and the evening of the oaths, the two minutes of silence for the Emergency, what was struck from Rahul Gandhi’s speech, the no to a special status for Bihar, the four steps back of August 2024, and how the partners lost their weight in 2026. Told up to the end of December 2026.
+- **[One day for all the votes](https://shyamun.github.io/Bharatha_Darshana/#13-one-election-2024)**: 2,222 words in thirteen parts, before that 282. New are how the common elections came to an end, the letters of Mamata Banerjee and Kharge, the count of the machines, Kerala’s resolution, what a study says about voters with two papers, the bill itself, the six former chief justices, the quarrel about the money, and the plan for 2029. Told up to 28 December 2026.
 
 ## 0.35: The events at the length they deserve (begun on 1 January 2027)
 
