@@ -9,19 +9,19 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 <!-- progress: kept by tools/next_story.py -->
 ### Events
 
-**Being worked on:** The event *A chariot with a motor* (Chapter 8), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
+**Being worked on:** The event *Between two days of voting* (Chapter 8), on the branch `claude/events-in-full`, since 2 January 2027 (collecting the facts).
 
-**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 60 more, on 2 January 2027.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 61 more, on 2 January 2027.
 
 **Next:**
 
-1. The event *Between two days of voting* (Chapter 8).
-2. The event *Forty-seven tonnes of gold* (Chapter 8).
-3. The event *As it was on 15 August 1947* (Chapter 8).
-4. The event *Fifty per cent, and not one more* (Chapter 8).
-5. The event *The sixth of December* (Chapter 8).
+1. The event *Forty-seven tonnes of gold* (Chapter 8).
+2. The event *As it was on 15 August 1947* (Chapter 8).
+3. The event *Fifty per cent, and not one more* (Chapter 8).
+4. The event *The sixth of December* (Chapter 8).
+5. The event *A third of the chairs* (Chapter 8).
 
-**How far:** 173 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 1 of 27.
+**How far:** 174 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 2 of 27.
 
 ### Pages of the chapters
 
@@ -56,12 +56,12 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 **Next:**
 
 1. The part of *The Bharatiya Jana Sangh* for 1984–1989.
-2. The part of *The Naxalites and Maoists* for 1950–1964.
-3. The part of *The Janata Dal and its heirs* for 1977–1984.
-4. The part of *The VHP and the Bajrang Dal* for 1950–1964.
-5. The part of *The Shiv Sena* for 1950–1964.
+2. The part of *The Bharatiya Jana Sangh* for 1989–1998.
+3. The part of *The Naxalites and Maoists* for 1950–1964.
+4. The part of *The Janata Dal and its heirs* for 1977–1984.
+5. The part of *The VHP and the Bajrang Dal* for 1950–1964.
 
-**How far:** 148 of 153. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 6. The Muslim League: 9 of 9. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 4. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 9 of 9. The Shiv Sena: 7 of 8. The National Conference: 7 of 7. The Trinamool Congress: 4 of 4.
+**How far:** 148 of 154. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 10 of 10. The Bharatiya Jana Sangh: 5 of 7. The Muslim League: 9 of 9. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 5. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 3 of 4. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 9 of 9. The Shiv Sena: 7 of 8. The National Conference: 7 of 7. The Trinamool Congress: 4 of 4.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
