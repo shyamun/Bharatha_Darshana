@@ -1,5 +1,6 @@
 {
  "id": "pegasus-2021",
+ "full": "2027-01-02",
  "chapter": 12,
  "n": 8,
  "when": "18 July 2021 to 29 April 2025",
@@ -20,15 +21,71 @@
  "oneLine": "A list with fifty thousand telephone numbers turns up. Three hundred of them belong to well-known Indians. Who wanted to read their messages?",
  "story": [
   {
+   "h": "Calls from strangers",
+   "d": "2019",
+   "p": [
+    {
+     "t": "Nihalsing Rathod, a lawyer in Maharashtra, got video calls from numbers he did not know. In early 2019 they came every day. He defended people who had been arrested after the riots of {#11-koregaon-2018|Bhima Koregaon}. He complained to WhatsApp and heard nothing. In October 2019 WhatsApp itself spoke up. Somebody had attacked the telephones of 1,400 of its users by such calls, it said, and journalists and activists in India were among them.",
+     "s": [
+      "n-aj-spy19"
+     ]
+    },
+    {
+     "t": "The tool was called Pegasus and came from Israel. Whoever puts it on a telephone can read and hear everything, and can even switch on the camera. Often the owner need not touch anything for it. The maker, NSO, says that it sells it only to states which it has checked, for use against criminals and terrorists. So which state wanted to know what a lawyer in Maharashtra was saying? The activists accused their own government. The government asked WhatsApp for an explanation.",
+     "s": [
+      "n-aj-spy19",
+      "w-pegasus-in",
+      "r-scr-shahpeg21",
+      "n-sco-pegasus"
+     ]
+    },
+    {
+     "t": "Al Jazeera spoke to several of them. Of twenty people whom WhatsApp had warned, thirteen knew at least one of the prisoners of Bhima Koregaon. Shalini Gera, a lawyer in Chhattisgarh, had seen calls from a number in Sweden and never picked up. That had not been needed, an expert told her: the program came in by the ringing alone. “The moral of the story is that anyone can be targeted, even you or your neighbour,” said the writer Anand Teltumbde, who was one of the accused himself.",
+     "s": [
+      "n-aj-spy19"
+     ]
+    }
+   ]
+  },
+  {
    "h": "A Sunday evening",
    "d": "18 July 2021",
    "p": [
     {
-     "t": "Pegasus is a program from Israel. It creeps into a telephone, reads everything and can switch on the camera. The firm that makes it, NSO, says that it sells it only to states. On 18 July 2021 newspapers of several countries publish what they have found in a secret list. Among the numbers of about three hundred Indians are those of {rahul-gandhi|Rahul Gandhi}, of forty journalists, of people who were in jail, and of two ministers of the government.",
+     "t": "On the evening of 18 July 2021 seventeen newsrooms in many countries published what they had found together. A group of journalists in Paris and the rights group Amnesty International had got hold of a secret list. It held 50,000 telephone numbers in which customers of NSO were believed to have been interested. More than a thousand were Indian, and for some three hundred of them the reporters could find out the names.",
+     "s": [
+      "n-aj-2021-07-20",
+      "r-scr-shahpeg21",
+      "w-pegasus-in"
+     ]
+    },
+    {
+     "t": "{rahul-gandhi|Rahul Gandhi} stood there with two numbers, chosen before and during the election of 2019. There were more than forty journalists, and Ashok Lavasa, who as a member of the Election Commission had found fault with a speech of the prime minister. There were a former head of the national police agency, people close to the Dalai Lama, and prisoners such as Umar Khalid. Two ministers of {narendra-modi|Narendra Modi} were on it too.",
      "s": [
       "w-pegasus-in",
       "n-aj-2021-07-20",
-      "l-cpim-pegasus21"
+      "r-scr-shahpeg21"
+     ]
+    },
+    {
+     "t": "One entry caused special anger. Eleven numbers belonged to a woman who had worked at the Supreme Court, and to her family. She had accused the chief justice of that time, Ranjan Gogoi, of sexual harassment, and had lost her post. By the reports the numbers were put on the list in the very week in which her complaint became known. NSO called all that the newsrooms had written exaggerated and without a basis. It did not say who its customers were.",
+     "s": [
+      "w-pegasus-in",
+      "n-aj-2021-07-20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What a number proves",
+   "d": "July 2021",
+   "p": [
+    {
+     "t": "A number on a list does not prove that the telephone was broken into. The newsrooms said so themselves. Only the telephone can show it. Experts of Amnesty looked at 22 Indian ones, and in at least ten they found traces of Pegasus. Seven of these attacks had succeeded. Among these were telephones of founders of the news site The Wire and of Prashant Kishor, who had just planned the election campaign of {mamata-banerjee|Mamata Banerjee}. “These days, our phones literally contain every aspect of our lives,” said Vijaita Singh, a reporter of The Hindu whose number was on the list.",
+     "s": [
+      "n-aj-2021-07-20",
+      "n-sco-pegasus",
+      "w-pegasus-in"
      ]
     }
    ]
@@ -38,37 +95,130 @@
    "d": "19 July to August 2021",
    "p": [
     {
-     "t": "The next morning Parliament meets. The minister for computers, Ashwini Vaishnaw, calls the reports a sensation without a basis. His own number is on the list. Whether a number stands there says nothing about whether the telephone was opened, he says. Experts have looked at 22 of the phones and found traces of an attack in ten. The opposition asks one thing: has the government bought the program? It gets no answer, and the summer session goes down in shouting.",
+     "t": "On Monday morning Parliament met for its summer session. Ashwini Vaishnaw, the minister for computers, called the reports a sensation without a basis in fact. They came one day before the session, and that could be no accident, he said. Every interception in India was done by the law. His own number was on the list; he had not been a minister when it was put there.",
      "s": [
       "w-pegasus-in",
       "n-aj-2021-07-20",
       "r-swj-vaishnaw21"
+     ]
+    },
+    {
+     "t": "{amit-shah|Amit Shah}, the home minister, spoke of a report “by the disrupters for the obstructers”. Foreign groups and the opposition wanted to hold back India’s growth together, he meant. His party asked why only India was attacked when 45 countries used Pegasus. The Congress spoke of treason and wanted Shah dismissed.",
+     "s": [
+      "r-scr-shahpeg21",
+      "n-aj-2021-07-20",
+      "w-pegasus-in"
+     ]
+    },
+    {
+     "t": "Fourteen parties of the opposition joined forces. They asked one simple thing: has the government bought Pegasus, yes or no? The defence ministry said that it had had no dealings with NSO. Nobody in the government said that for all ministries and secret services together. A committee of members of Parliament wanted to question officials. Members of the BJP came but did not sign the list, so that there were too few to begin. Most of the session was lost in noise.",
+     "s": [
+      "w-pegasus-in",
+      "n-aj-nyt22",
+      "n-occrp22"
      ]
     }
    ]
   },
   {
    "h": "No free pass",
-   "d": "27 October 2021",
+   "d": "August to December 2021",
    "p": [
     {
-     "t": "Journalists go to the Supreme Court. The government says that it cannot speak in public about tools against terror. Chief Justice N. V. Ramana replies that the state does not get a free pass each time it speaks of the safety of the nation. The court appoints three experts of its own.",
+     "t": "Journalists, a member of Parliament and the association of newspaper editors went to the Supreme Court. The government handed in a short paper. It denied everything, but would not say in public which programs it used against terror. To tell it would harm the safety of the nation, its lawyer said. It offered to set up a group of experts itself.",
+     "s": [
+      "n-sco-pegasus",
+      "n-aj-2021-10-27"
+     ]
+    },
+    {
+     "t": "That was not enough for the judges. On 27 October 2021 Chief Justice N. V. Ramana’s court wrote that the state does not get a “free pass” each time it speaks of national security. It named three professors of computer science, and over them a retired judge, R. V. Raveendran. They were to find out whether the state owned Pegasus, and whether it had been used on citizens. Over the winter they heard thirteen people. A professor of computer science warned them that such a tool was too dangerous even for a state. West Bengal had set up an inquiry of its own, under another retired judge. The Supreme Court stopped it in December.",
      "s": [
       "n-aj-2021-10-27",
-      "w-pegasus-in"
+      "n-sco-pegasus",
+      "n-sco-depo22",
+      "n-scr-lokur21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two reports from abroad",
+   "d": "January and October 2022",
+   "p": [
+    {
+     "t": "In January 2022 the New York Times wrote that India had bought Pegasus in 2017, as part of a deal with Israel worth two thousand million dollars. The deal was made around the time of Modi’s visit, when he walked barefoot on the beach with Israel’s prime minister. The government denied it. In October a network of reporters showed customs papers. By these the Intelligence Bureau, the secret service for the home country, had received devices from NSO in April 2017. They fitted the description of what Pegasus needs. That was a hint, not a proof. Neither the firm nor the service answered.",
+     "s": [
+      "n-aj-nyt22",
+      "n-occrp22"
      ]
     }
    ]
   },
   {
    "h": "A sealed envelope",
-   "d": "August 2022 to April 2025",
+   "d": "August 2022 to 2025",
    "p": [
     {
-     "t": "The experts report in August 2022. In five of 29 telephones they have found harmful programs, but no proof that it was Pegasus. The government had not helped them, the court notes. The report stays sealed. In April 2025 the judges say that a state may own such a program. The question is against whom it is used. They will not lay open the report.",
+     "t": "The experts of the court had 29 telephones to look at. On 25 August 2022 the chief justice read out the result. Harmful programs were found in five, but it could not be said that they were Pegasus. The government had not helped the experts, he added. “The same stand you took here, you took there,” he told its lawyer. “I am not aware of that,” the lawyer replied. Raveendran proposed a better law to protect privacy, and a place where people can complain. His part was to be put on the internet; the rest went back under seal.",
      "s": [
+      "n-scr-five22",
       "w-pegasus-in",
-      "k-scr-spy25"
+      "n-wire-peg22"
+     ]
+    },
+    {
+     "t": "The case then lay still for more than two years. On 29 April 2025 two other judges heard it. “What survives in this matter?” asked one of them, Surya Kant, for the experts had done their work. What was wrong, he asked, if a country used such a program against its enemies? The question was against whom. “Terrorists cannot claim privacy rights,” said the government’s lawyer. Ordinary citizens had a right to privacy, the judge replied, and would be protected. People might be told whether their own telephone was affected, but the report was not for “discussion on the streets”.",
+     "s": [
+      "k-scr-spy25",
+      "n-ll-peg25"
+     ]
+    },
+    {
+     "t": "Kapil Sibal, a lawyer for a journalist, pointed to a new judgment from America. WhatsApp itself had proved there that telephones in India were attacked, he argued. When the experts were chosen in 2021, nobody had known that for certain. He asked for at least a version with the secret parts blacked out. The court wanted to see how much could be told.",
+     "s": [
+      "k-scr-spy25",
+      "n-ll-peg25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A warning from Apple",
+   "d": "31 October 2023",
+   "p": [
+    {
+     "t": "One night in autumn 2023 members of Parliament from many opposition parties got the same message from Apple. “State-sponsored attackers” might be trying to get into their telephones. Shashi Tharoor, Mahua Moitra, Asaduddin Owaisi and {sitaram-yechury|Sitaram Yechury} were among them, and some journalists. A minister said that a colleague from the BJP had got one too. Apple would not say which state it meant. It did not accuse India’s government, and did not rule it out either. “It’s possible that some Apple threat notifications may be false alarms,” it added.",
+     "s": [
+      "n-scr-apple23"
+     ]
+    },
+    {
+     "t": "Leaders of the opposition accused the government all the same, a few months before the next election. “Is this the most optimal way to spend the taxpayers’ money?” asked T. S. Singhdeo of the Congress, who was then deputy chief minister of Chhattisgarh. The government called that destructive politics and ordered an inquiry. The page found no report of its result.",
+     "s": [
+      "n-scr-apple23",
+      "n-scr-cert23"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The judge in California",
+   "d": "December 2024 to November 2026",
+   "p": [
+    {
+     "t": "In America the matter went further. WhatsApp had sued NSO in 2019. Papers of the court showed that of 1,223 people attacked in those weeks 100 were in India, more than in any other country except Mexico. In December 2024 the judge found NSO liable. A jury awarded WhatsApp 168 million dollars. In October 2025 the judge cut that to four million, but forbade NSO to attack WhatsApp’s users ever again. Her words were hard: what WhatsApp sells is also privacy, and every break-in takes something from that. NSO appealed, and by November 2026 there was no decision. WhatsApp said that it had not been paid anything.",
+     "s": [
+      "n-scr-wa25",
+      "n-scr-nsoban25",
+      "n-tf-nso26"
+     ]
+    },
+    {
+     "t": "In India the next hearing was set for 30 July 2025. The page found no report of a judgment after it, up to the end of 2026. So the simple question of that Monday in 2021 is still open. The government has never said before a court whether it owns Pegasus, and no court has found that it used it.",
+     "s": [
+      "k-scr-spy25",
+      "n-sco-pegasus"
      ]
     }
    ]
@@ -76,7 +226,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 3,
    "s": [
     "n-aj-2021-07-20"
    ],
@@ -93,7 +243,7 @@
    }
   },
   {
-   "at": 3,
+   "at": 6,
    "s": [
     "n-aj-2021-10-27"
    ],
