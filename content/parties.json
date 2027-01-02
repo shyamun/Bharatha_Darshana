@@ -123,7 +123,7 @@
    "group": "ambedkar-parties",
    "symbols": [
     {
-     "icon": "elephant",
+     "icon": "elephant_bsp",
      "k": "Elephant",
      "s": [
       "p-eci-2023"
@@ -194,7 +194,7 @@
    "state": "andhra-pradesh",
    "symbols": [
     {
-     "icon": "bicycle",
+     "icon": "bicycle_tdp",
      "k": "Bicycle",
      "s": [
       "p-eci-2024"
@@ -538,7 +538,7 @@
    "group": "national-conference",
    "symbols": [
     {
-     "icon": "plough",
+     "icon": "plough_nc",
      "k": "Plough",
      "s": [
       "p-eci-1979",
@@ -585,7 +585,7 @@
    "state": "jharkhand",
    "symbols": [
     {
-     "icon": "bow_arrow",
+     "icon": "bow_arrow_jmm",
      "k": "Bow and arrow",
      "s": [
       "p-eci-2024"
@@ -735,7 +735,7 @@
    "group": "shiv-sena",
    "symbols": [
     {
-     "icon": "bow_arrow",
+     "icon": "bow_arrow_shiv_sena",
      "k": "Bow and arrow",
      "when": "since 1989",
      "s": [
@@ -759,7 +759,7 @@
    "group": "shiv-sena",
    "symbols": [
     {
-     "icon": "torch",
+     "icon": "torch_ubt",
      "k": "Flaming torch",
      "when": "since 2022",
      "s": [
@@ -974,7 +974,7 @@
    "state": "nagaland",
    "symbols": [
     {
-     "icon": "cock",
+     "icon": "cock_npf",
      "k": "Cock",
      "s": [
       "p-eci-2024"
@@ -1141,7 +1141,7 @@
    "group": "dravidian-parties",
    "symbols": [
     {
-     "icon": "two_leaves",
+     "icon": "two_leaves_aiadmk",
      "k": "Two leaves",
      "s": [
       "p-eci-1975",
@@ -1329,7 +1329,7 @@
    "group": "janata-dal",
    "symbols": [
     {
-     "icon": "bicycle",
+     "icon": "bicycle_sp",
      "k": "Bicycle",
      "s": [
       "p-eci-2024"
@@ -1716,7 +1716,7 @@
    "group": "swatantra",
    "symbols": [
     {
-     "icon": "star_1962",
+     "icon": "star_swatantra",
      "k": "Star",
      "when": "since 1962",
      "s": [

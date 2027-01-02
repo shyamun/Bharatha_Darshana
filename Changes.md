@@ -1,5 +1,12 @@
 # Changes
 
+## 0.33: Symbols in colour, and whole (2 January 2027)
+
+- **37 more parties show their symbol in colour**, so now 39: the hand of the Congress in the three colours of the flag, the orange lotus of the BJP, the red hammer, sickle and star of the CPI(M), the white elephant on blue of the BSP, the flowers of the Trinamool Congress, the lantern of the RJD on green and many more. They are real pictures from Wikimedia Commons, mostly cut from the logo or the flag of the party, and none was coloured in for this site. Parties that share a symbol, such as the bicycle of the TDP and of the SP, each have their own picture now. Which ones stay black and white, and why, is in [PENDING_WORK.md](PENDING_WORK.md).
+- Symbols on a coloured ground fill their whole box.
+- **Tall symbols are no longer cut off.** In a real browser the hand of the Congress, the lantern of the RJD, the clock of the NCP and the symbols of 19 more parties lost their lower part, because the row in their box grew with the picture. The row has a fixed height now, and the whole symbol is shown.
+- Seen on the live site in a real browser after 0.32: the whole lists of the people and the parties, a page of a person and two of parties, at laptop and phone width, light and dark, in English and Kannada. Every picture loaded, and this was the only fault found. Not checked: a real phone.
+
 ## 0.32: Real pictures (2 January 2027)
 
 - **192 more people have a picture**, so now 265 of 308. 51 came over from [Itihāsa](https://github.com/shyamun/Indian_History), 141 were found on Wikimedia Commons: photographs, and stamps of India Post where no free photograph was found. Each was looked at, its own title or description names the person, and its maker and licence stand on the page of the person and on the About page. Who is still without one, and why, is in [PENDING_WORK.md](PENDING_WORK.md).
