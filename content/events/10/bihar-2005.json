@@ -1,5 +1,6 @@
 {
  "id": "bihar-2005",
+ "full": "2027-01-02",
  "chapter": 10,
  "n": 2,
  "state": "bihar",
@@ -20,15 +21,64 @@
  "oneLine": "Bihar votes twice in one year. An engineer takes over a state where people do not dare to go out in the evening, and he gives every schoolgirl a bicycle.",
  "story": [
   {
-   "h": "Nobody wins",
-   "d": "February to May 2005",
+   "h": "Fifteen years",
+   "d": "1990 to 2005",
    "p": [
     {
-     "t": "For fifteen years {lalu-prasad|Lalu Prasad} and his wife {rabri-devi|Rabri Devi} have governed Bihar. He has given the lower castes pride. But the roads have fallen to pieces, and gangs live from kidnapping. In February 2005 nobody gets a majority. In May the Centre dissolves the new house before it has met even once.",
+     "t": "When {lalu-prasad|Lalu Prasad} came to power in 1990, many a man from a lower caste sat down on a chair in front of an official for the first time. He gave them their pride, people say to this day. But the state itself fell to pieces under him and his wife {rabri-devi|Rabri Devi}. Officials who stood in his way were left without work, and empty posts were not filled. In ten years a third of the teachers needed were hired. In the villages one teacher had 122 children. The offices of the animal department had been {#8-lalu-1997|robbed of a fortune}.",
+     "s": [
+      "k-scroll-bihar17",
+      "w-lalu",
+      "w-fodder"
+     ]
+    },
+    {
+     "t": "Above all people were afraid. Between 2001 and 2005 nearly one person a day was kidnapped for ransom. In Patna gangs with good friends in politics carried their guns openly, and women did not go out after dark. In the countryside landlords and the poor killed each other. In ten years 566 people died in {#9-jehanabad-1999|massacres between the castes}.",
+     "s": [
+      "k-bs-nitish26",
+      "k-out-beforenitish",
+      "k-out-thenow25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The engineer",
+   "d": "1951 to 2004",
+   "p": [
+    {
+     "t": "{nitish-kumar|Nitish Kumar} was the son of a healer of the old Indian school, had studied electrical engineering and had held out for a short time at the electricity board. Like Lalu Prasad he came from the movement of {jayaprakash-narayan|Jayaprakash Narayan} in 1974, and like him from a lower caste, though a much smaller one. Twice he lost an election before he won one. In 1994 he broke with Lalu and founded a party of his own with {george-fernandes|George Fernandes}. It joined hands with the BJP. He became railway minister in Delhi. In the year 2000 he was chief minister of Bihar for a week, and then had to go because he had no majority.",
+     "s": [
+      "w-nitish",
+      "k-bs-nitish26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nobody wins",
+   "d": "February and March 2005",
+   "p": [
+    {
+     "t": "In February 2005 Bihar voted. Lalu Prasad’s party was still the largest, with 75 seats, but it was far from a majority of the 243. Nitish Kumar and the BJP had 92. Between them stood {ram-vilas-paswan|Ram Vilas Paswan}, a Dalit, with 29 men. He wanted to help neither the one nor the other. On 7 March the state came under the rule of Delhi. There the Congress governed, and Lalu Prasad sat in its cabinet. The governor in Patna was Buta Singh, an old man of the Congress.",
      "s": [
       "w-bihar05",
-      "w-nitish",
-      "l-cpim-biharsc05",
+      "k-out-butaline",
+      "n-tri-2005-11-23",
+      "l-pd-bihar05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A fax to Moscow",
+   "d": "21 to 24 May 2005",
+   "p": [
+    {
+     "t": "In May some of Paswan’s men wanted to go over to Nitish Kumar. He came to the governor and said that he soon had enough. Buta Singh wrote to Delhi that members were being bought. On the night of 22 May the cabinet met and decided to dissolve the house. It had been elected in February and had never once sat. President {a-p-j-abdul-kalam|A. P. J. Abdul Kalam} was in Moscow. {manmohan-singh|Manmohan Singh} telephoned him, the paper came by fax, and in the middle of the night he signed it. Robbery, cried the BJP. Lalu Prasad was pleased.",
+     "s": [
+      "k-out-butaline",
+      "k-dawn-bihar05",
       "r-org-dissolution05"
      ]
     }
@@ -36,43 +86,174 @@
   },
   {
    "h": "Twenty-second of November",
-   "d": "October and November 2005",
+   "d": "7 October 2005 to January 2006",
    "p": [
     {
-     "t": "The people vote again. In the middle of the election the Supreme Court finds that the dissolution broke the constitution, but lets the voting go on. On 22 November the alliance of {nitish-kumar|Nitish Kumar} and the BJP has 143 of 243 seats. “We happily accept the mandate”, says Lalu Prasad.",
+     "t": "On 7 October the Supreme Court said in a few lines that the dissolution had broken the constitution. But new elections were already on the way, and the judges did not bring the old house back. Manmohan Singh took the blame. In January they gave their reasons. The governor had only wanted to keep one party from power, and had done it in great haste. The cabinet should not have taken his word for gospel. Buta Singh resigned.",
+     "s": [
+      "k-bs-biharsc05",
+      "k-out-butaline",
+      "p-sc-rameshwar06",
+      "k-bs-buta06"
+     ]
+    },
+    {
+     "t": "Meanwhile the people had voted once more, in four rounds. On 22 November Nitish Kumar and the BJP had 143 seats. Lalu Prasad’s party still had 54, and Paswan had lost two thirds of his men. Some of the Muslims, who had stood by Lalu for fifteen years, had gone over as well. He had done nothing for the poorest among them, said one of their leaders. Many had voted this time for roads and quiet and not for their caste, wrote a newspaper.",
      "s": [
       "w-bihar05",
       "n-tri-2005-11-23",
-      "n-arab-2005-11-23",
-      "l-cpim-biharsc05"
+      "l-pd-bihar05",
+      "n-arab-2005-11-23"
      ]
     }
    ]
   },
   {
-   "h": "Police, roads, wheels",
-   "d": "From 2006",
+   "h": "A charge in three days",
+   "d": "2006 to 2010",
    "p": [
     {
-     "t": "Nitish Kumar, an engineer, has offenders tried quickly under the law on weapons, and more than 70,000 are jailed over the years. Roads are built. In the villages half of the seats in the councils go to women. And every girl who enters the ninth class gets money for a bicycle. In the mornings long rows of girls in school dress now ride along the new roads.",
+     "t": "Twice a week the new chief minister sat in his garden and listened to people’s complaints, and a computer noted what became of them. The first thing was the gangs. Trials in Bihar took years, and witnesses were afraid. So the police took men to court for something simple, an unlawful gun, and there the word of the policeman who had found it was enough. Some were charged within three days. Judges passed 27 sentences a day. Five thousand retired soldiers were hired as policemen.",
      "s": [
+      "k-bs-newrepublic06",
+      "k-bs-nitish26"
+     ]
+    },
+    {
+     "t": "In the four years from 2001 to 2004 there had been 1,527 kidnappings for ransom. In the four years from 2006 to 2009 there were 429. More than 70,000 people went to prison over the years. Mohammad Shahabuddin too, a member of Parliament of Lalu Prasad’s party whom a whole district had feared, got a life sentence in 2007, for the murder of a communist.",
+     "s": [
+      "k-out-thenow25",
       "k-bs-nitish26",
-      "w-nitish",
-      "k-cycle"
+      "k-out-dons20"
+     ]
+    },
+    {
+     "t": "Nitish Kumar was less strict with his friends. He had taken a feared strongman from Mokama into his party himself and had asked people to vote for him. There were certain compulsions in politics, he said when somebody asked him about it. Only in 2015 did he drop the man.",
+     "s": [
+      "k-carn-mokama17",
+      "k-out-dons20"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Half of the chairs",
+   "d": "2006",
+   "p": [
+    {
+     "t": "One of his first decisions was about the village councils. Half of all their seats were kept for women from 2006, and a fifth for the smallest of the lower castes: barbers, for example. Until then the big castes of a village had shared out these posts. In the village of Chiraili the barber Dilip Kumar Thakur sat in a council for the first time at the age of fifty. Without the kept seat it would never have happened, he said.",
+     "s": [
+      "k-caravan-ebc25",
+      "k-out-secret21"
+     ]
+    },
+    {
+     "t": "It was good sense and good politics at once. Nitish Kumar’s own caste was small. If he wanted to stay, he needed others: the women, the very small castes, and through the BJP the upper castes too. Today women stand at the head of some 4,200 of the 8,400 councils. With some of them it is the husband who decides.",
+     "s": [
+      "k-caravan-ebc25",
+      "k-bs-nitish26",
+      "k-out-secret21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two thousand rupees",
+   "d": "2006 to 2012",
+   "p": [
+    {
+     "t": "In the villages many girls stopped going to school after the eighth class. The next school was often some kilometres away. The bus cost money, and the parents were afraid of what might happen on the way. In 2006 the state began to give every girl who went on to the ninth class 2,000 rupees. With it she was to buy a bicycle. The state did not buy the bicycles itself, for then somebody would have earned money with it.",
+     "s": [
+      "k-cycle",
+      "k-tri-cycle11"
+     ]
+    },
+    {
+     "t": "Nahid Farzana from the village of Rampur Singhara had six kilometres to school, and the bus cost fifteen rupees a day. Her father mended cars. Without the bicycle he could not have kept her at school for long, he told a reporter. Now one saw the girls riding to school in rows, and afterwards to the market for their mothers. In four years their number in the ninth class grew from 175,000 to 600,000, said the state.",
+     "s": [
+      "k-dawn-cycle12"
+     ]
+    },
+    {
+     "t": "Was it the bicycles? Economists compared Bihar with its neighbour Jharkhand, which had no such programme. A third more girls than otherwise went to the higher school, above all where the way was longer than three kilometres. More of them also passed the examination. Hardly any parents had kept the money for something else. It was one of the cheapest ways ever tried to get girls to school, and other states took it up. In 2005 fewer than two lakh girls had sat the examination after the tenth class. In 2019 it was more than eight lakh.",
+     "s": [
+      "k-cycle",
+      "k-dawn-cycle12",
+      "k-nsoj-wheels"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Roads, doctors, numbers",
+   "d": "2005 to 2015",
+   "p": [
+    {
+     "t": "In January 2006 a health centre had 39 patients a month, since there was neither a doctor nor medicine. Six years later it was thousands, the state reckoned. It built ten times as many kilometres of road a day as before. The economy grew by ten per cent a year, it said. The share of the poor fell from 54 to 34 in a hundred.",
+     "s": [
+      "k-igc-biharstory",
+      "k-bs-newrepublic06",
+      "k-bs-rungs15"
+     ]
+    },
+    {
+     "t": "And still Bihar stayed at the bottom. Two states alone had a larger share of poor people. In the villages almost nobody had a toilet. The district hospital of Muzaffarpur needed 48 doctors and had twelve. Hardly a factory came, and millions went on looking for work in Delhi, Punjab or Mumbai.",
+     "s": [
+      "k-bs-rungs15",
+      "k-scroll-bihar17",
+      "k-bs-nitish26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What he left alone",
+   "d": "2006 to 2009",
+   "p": [
+    {
+     "t": "There was something that he did not touch. A judge, Amir Das, had been looking since 1997 into which politicians had protected the private army of the landlords. He was nearly done. In April 2006 the government dissolved his commission, to save time and money, as it said. Politicians of nearly all the parties had had to appear before him, of Lalu’s as of Nitish’s, of the BJP and of the Congress. The communists of the CPI(ML) said that the guilty were being shielded.",
+     "s": [
+      "l-cpiml-amirdas06"
+     ]
+    },
+    {
+     "t": "A second commission was about land. In April 2008 D. Bandyopadhyay, who had once given the sharecroppers of Bengal {#6-operation-barga-1978|their rights}, handed in his report. Sharecroppers should have a safe claim to their field here too, and the landless a piece of ground. The government did not publish the report. It had another committee study it, and then nothing more came. Nitish Kumar had promised the big landowners beforehand that they had nothing to fear, a journal wrote. They belonged to the castes that voted for him and for the BJP.",
+     "s": [
+      "k-ms-land09",
+      "k-scroll-bihar17"
      ]
     }
    ]
   },
   {
    "h": "He changes sides",
-   "d": "2010 to 2026",
+   "d": "2010 to 2024",
    "p": [
     {
-     "t": "In 2010 he wins almost everything. In 2013 he leaves the BJP, because it wants to make {narendra-modi|Narendra Modi} Prime Minister, then goes back, leaves again and comes back once more. In April 2026, at 75, he gives up the office and moves to the Rajya Sabha. For the first time a man of the BJP governs Bihar, Samrat Choudhary.",
+     "t": "In 2010 he won nearly everything. In 2013 {#10-election-2014|he left the BJP}, because it wanted {narendra-modi|Narendra Modi} for prime minister. After his defeat in 2014 he put a Dalit, Jitan Ram Manjhi, in his chair, and nine months later he took it back. In 2015 he won {#11-bihar-2015|together with Lalu Prasad}, of all people. In 2016 he forbade alcohol, as he had promised the women. Since then it has been sold in secret, and about two hundred people have died of bad liquor. In 2017 he was back with the BJP within a day. In 2022 he left it again, and in January 2024 he came back once more. Each time he remained chief minister.",
      "s": [
       "w-nitish",
-      "k-bs-nitish26",
+      "k-bs-nitish26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "After twenty years",
+   "d": "2025 and 2026",
+   "p": [
+    {
+     "t": "In {#13-bihar-2025|November 2025} he won again, and took the oath for the tenth time. His health had grown weak. On 14 April 2026 he gave up the office, at 75, and went to the Rajya Sabha. Samrat Choudhary followed him, the first man of the BJP to govern Bihar. He had once been a minister under Rabri Devi.",
+     "s": [
+      "w-nitish",
       "k-bt-samrat26"
+     ]
+    },
+    {
+     "t": "The time of fear is still spoken of in every election. The figures have become less clear. From 2015 to 2024 the crimes in Bihar rose by four fifths, much faster than in the rest of India, and in 2023 only one state had more murders. But in 1998 voting had been disturbed by force at 4,995 polling places, and in 2024 there were 47 complaints. He would rather be remembered for the girls on their way to school than for his roads and bridges, Nitish Kumar once said.",
+     "s": [
+      "k-out-thenow25",
+      "k-nsoj-wheels"
      ]
     }
    ]
@@ -80,7 +261,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 5,
    "s": [
     "n-arab-2005-11-23"
    ],
@@ -339,6 +520,11 @@
   "nitish-kumar",
   "lalu-prasad",
   "rabri-devi",
-  "narendra-modi"
+  "narendra-modi",
+  "jayaprakash-narayan",
+  "george-fernandes",
+  "ram-vilas-paswan",
+  "a-p-j-abdul-kalam",
+  "manmohan-singh"
  ]
 }
