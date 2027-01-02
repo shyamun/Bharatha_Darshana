@@ -1,5 +1,6 @@
 {
  "id": "election-1980",
+ "full": "2027-01-02",
  "chapter": 6,
  "n": 8,
  "when": "3 January to 16 December 1980",
@@ -40,58 +41,272 @@
  "oneLine": "Thirty-four months after the voters threw her out they call her back. Then she loses the one person on whom she leans.",
  "story": [
   {
-   "h": "The price of an onion",
+   "h": "The lady is the question",
    "d": "Autumn 1979",
    "p": [
     {
-     "t": "In the shops everything has become dearer. Within a year prices have risen by a fifth. {#6-janata-falls-1979|Two governments have fallen in one summer.} {indira-gandhi|Indira Gandhi} travels for 63 days and speaks up to twenty times a day. She talks of the price of onions. Of the Emergency she says little. “Elect a government that works” is her slogan.",
+     "t": "{#6-janata-falls-1979|Two governments had fallen in one summer}, and India had to vote again. Nobody argued much about programmes. The question was a person. In 29 of the 32 years since independence a Nehru had governed the country, and now {indira-gandhi|Indira Gandhi} wanted to come back. “The lady is the issue,” wrote a visitor from London. Would people forgive her for the prisons, for the censors and for what had been done to men’s bodies?",
+     "s": [
+      "n-spec-1979-11-10"
+     ]
+    },
+    {
+     "t": "Her opponents were old and had quarrelled. {charan-singh|Charan Singh}, who still held the office, was 76. He knew his own Uttar Pradesh like nobody else, but he had never seen Calcutta, and he had only just made his first journey to the south. {jagjivan-ram|Jagjivan Ram} was to become Prime Minister if the Janata Party won, and it still fought within itself. She, on the other hand, was said to have been in every district of India.",
+     "s": [
+      "n-spec-1979-11-10",
+      "w-ge80"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The price of an onion",
+   "d": "November 1979 to January 1980",
+   "p": [
+    {
+     "t": "In the shops everything had become dearer. Within a year prices had risen by a fifth. Salt, sugar and cooking oil were hard to get, and for a kilo of onions some had to pay six rupees. That was unheard of. She took the onion and made an election out of it. “Elect a government that works” was her slogan. She had brought it home from {#6-indira-returns-1978|Chikmagalur}, where she had won her seat back a year before.",
      "s": [
       "n-tm-1980-01-21",
+      "l-mainstream80b",
       "k-gab-slogan22",
       "k-vow-onion"
      ]
-    }
-   ]
-  },
-  {
-   "h": "351 seats",
-   "d": "3 to 7 January 1980",
-   "p": [
+    },
     {
-     "t": "Nobody has foreseen it. With 43 of 100 votes her party wins two thirds of the seats. The Janata Party falls from 295 seats to 31. {charan-singh|Charan Singh} gets 41. Only in Bengal do the communists stand like a wall, with 38 of 42 seats. {sanjay-gandhi|Sanjay Gandhi}, sentenced to prison in a lower court, now sits in Parliament. A higher court soon frees him.",
+     "t": "She travelled for 63 days and 64,000 kilometres. Up to twenty times a day she spoke, in 384 of the constituencies, and she reached perhaps 24 crore people. There was no hour at which one had to stop, so some meetings went on until the early morning. She carried the whole campaign almost alone. Her party had been put together in haste after the split of 1978, and it was hardly more than a team for this one election. The victory, she said later, had come “entirely on my name”.",
      "s": [
-      "w-ge80",
       "n-tm-1980-01-21",
-      "w-sanjay",
-      "w-kissa"
+      "l-mainstream80b",
+      "k-nh-opposition"
      ]
     }
    ]
   },
   {
-   "h": "Nine states again",
-   "d": "17 February 1980",
+   "h": "Shock treatment",
+   "d": "Winter 1979",
    "p": [
     {
-     "t": "She does {#6-janata-1977|what the Janata did in 1977}. On one Sunday the governments of nine states are sent home, from Punjab to Tamil Nadu. Haryana is spared, for its chief minister {bhajan-lal|Bhajan Lal} has come over to her with most of his men. In May the nine states vote. She wins eight of them. Only in Tamil Nadu does {m-g-ramachandran|M. G. Ramachandran} come back.",
+     "t": "When somebody asked about the Emergency, she did not beg for pardon. It had been a shock treatment, she said, and it had been needed. In 1977 the Muslims had turned away from her. Now she courted them again, and her son {sanjay-gandhi|Sanjay} made an agreement of ten points with the Shahi Imam of the great mosque in Delhi. Some men of the RSS are said to have worked for her as well. Others of them deny it.",
+     "s": [
+      "n-csm-1980-01-08-p2",
+      "n-csm-1980-01-08",
+      "w-sanjay",
+      "k-print-chowdhury23"
+     ]
+    },
+    {
+     "t": "In a village somebody told a reporter why he would take her back all the same. Along with freedom one also needs something to eat, he said. Others spoke of strikes, of crime and of ministers who only quarrelled. She would at least govern. Still, hardly anybody foresaw what was coming, no expert, no astrologer and no tea seller.",
+     "s": [
+      "k-gab-slogan22",
+      "n-csm-1980-01-08",
+      "n-csm-1980-01-08-p2",
+      "l-mainstream80b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "“Oh no, not her again”",
+   "d": "3 to 8 January 1980",
+   "p": [
+    {
+     "t": "India voted on 3 and 6 January. A few hours after the last polling station had closed, some of her people were ahead by a lakh of votes. In the north, where her party had won a single seat in 1977, people held up the open hand, the sign of her party. “I can’t believe it,” even her own friends called. A taxi driver was so glad that he drove off the road. “Oh no, not her again,” groaned a man who had often criticised her.",
+     "s": [
+      "n-csm-1980-01-08",
+      "w-ge80"
+     ]
+    },
+    {
+     "t": "Her party had won 353 seats, two thirds of the house. The Janata Party fell from 295 to 31. Charan Singh’s people got 41, and 29 of these lay in his own Uttar Pradesh. In Andhra Pradesh she took 41 of 42 seats, in Karnataka 27 of 28. She herself won twice, once in Andhra Pradesh and once in Rae Bareli, which had thrown her out in 1977. Sanjay won in Amethi next door, by more than a lakh of votes. Only in Bengal did the communists and their friends stand like a wall, with 38 of 42.",
+     "s": [
+      "w-ge80",
+      "n-tm-1980-01-21"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A rose at half past eight",
+   "d": "January 1980",
+   "p": [
+    {
+     "t": "On the morning after the vote a crowd stood before 12 Willingdon Crescent, her house in Delhi. She came out small and thin, in a dark sari with a gold border, and folded her hands. Dealers were selling garlands of orange marigolds. She could not bear their smell. A man from her party knew better and brought a single red rose. Was she surprised, a reporter asked. “Certainly not,” she said. “You can fool people some of the time, but you can’t fool all the people all the time.”",
+     "s": [
+      "n-csm-1980-01-10"
+     ]
+    },
+    {
+     "t": "Within days the officials of Delhi were at their desks at ten and no longer at eleven, a reporter noticed, and drivers stopped at red lights. Onions became a little cheaper. But the grain harvest had been poor, oil grew dearer from month to month, and prices were now rising by 21 percent a year. Those who had hoped for freedom asked something else. Would she do it again? Her first task, she said, was law and order, and the second was prices.",
+     "s": [
+      "n-tm-1980-01-21",
+      "n-csm-1980-01-08-p2",
+      "p-frus-ge80"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "43 of 100",
+   "d": "January 1980",
+   "p": [
+    {
+     "t": "So had India forgiven her? 43 of 100 voters had chosen her party, and 57 had chosen somebody else. The Janata Party and Charan Singh’s people together had won 28 of 100. In 1977 they had stood side by side against her. Now they stood against each other, and so a smaller share of the votes gave her twice as many seats as all the rest together. “You have got just 43 per cent of the votes,” {samar-mukherjee|Samar Mukherjee} of the CPI(M) called in Parliament.",
+     "s": [
+      "w-ge80",
+      "p-ls-1980-01-28",
+      "n-csm-1980-02-14"
+     ]
+    },
+    {
+     "t": "Nikhil Chakravartty, the editor of the weekly Mainstream, looked more closely. People had voted against prices and against quarrels, he wrote, and not for the Emergency. It would be a mistake if she read it in that way. He warned her of the young men around her son, and of people who were loyal to one person and to nothing else. There was no room for her “to be dizzy with success”.",
+     "s": [
+      "l-mainstream80b"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "New faces",
+   "d": "14 January to February 1980",
+   "p": [
+    {
+     "t": "On 14 January she took the oath for the fourth time. 14 ministers of the cabinet stood beside her, and most of them had never governed in Delhi before. Nobody from the small circle of the Emergency was among them. Sanjay was not among them either. Would she give him an office? “No, why should I?” she said. But he had looked through the names of those who were to become ministers, wrote TIME, and at least a hundred of the new members had been picked by him.",
+     "s": [
+      "n-csm-1980-01-15",
+      "n-tm-1980-07-07",
+      "w-ge80"
+     ]
+    },
+    {
+     "t": "“We are not petty people. We do not think in terms of vendetta,” she had said. In her first great speech she counted up what had been done to her: 34 commissions, and dozens of cases against her son. The Emergency had at least come openly and not “through the back door”. Then the cases melted away. On 18 February the special courts gave up their last one. Sanjay, whom a court had sentenced to two years in the matter of a burnt film, was cleared by a higher one.",
+     "s": [
+      "n-tm-1980-01-21",
+      "p-ls-1980-01-30-p2",
+      "n-csm-1980-02-19",
+      "w-kissa"
+     ]
+    },
+    {
+     "t": "The world did not wait for her to settle in. Around the New Year Soviet soldiers had marched into Afghanistan. Her predecessors had wanted to keep an equal distance from Moscow and Washington. Her man at the United Nations was told to stand by the Soviet view. She herself found mild words of blame, and no more. In May India ordered Soviet weapons for 1.6 billion dollars, to be paid for over 17 years. She also bought from Britain and France. Moscow’s friend, people called her. “Indira is Indira,” said others.",
+     "s": [
+      "n-tm-1980-01-21",
+      "n-tm-1980-07-07",
+      "n-csm-1980-01-08"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Forty men cross over",
+   "d": "January 1980",
+   "p": [
+    {
+     "t": "In most states her opponents still governed. In Haryana this was settled in a few days. {bhajan-lal|Bhajan Lal}, chief minister for the Janata Party, went over to her and took about forty members of the assembly with him. There was land for it, and money, and a place in the cabinet for every second man. His rival Devi Lal kept his own 42 members on a farm, and men with guns stood at the gate. Himachal Pradesh changed sides as well. Elsewhere it did not work.",
+     "s": [
+      "w-bhajanlal",
+      "l-mainstream80"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What the others had done",
+   "d": "17 February to June 1980",
+   "p": [
+    {
+     "t": "So she took the other road. On Sunday, 17 February, nine governments and nine assemblies were sent home at one stroke, from Punjab to Tamil Nadu and from Gujarat to Orissa. They no longer spoke for the will of the people, it was said. It was the very sentence with which {#6-janata-1977|the Janata had sent home nine states in 1977}. At that time her party had protested loudly. Now her home minister {zail-singh|Zail Singh} found that, looking back, it had been right.",
+     "s": [
+      "l-mainstream80",
+      "n-csm-1980-02-19",
+      "p-ls-1980-03-11"
+     ]
+    },
+    {
+     "t": "“Unconstitutional, undemocratic, and totally dictatorial,” called the Akali Dal in Punjab, which had lost its government. On 11 March the papers were laid before Parliament. Madhu Dandavate wished to speak about them and about prices, and he was not allowed to. {jyotirmoy-bosu|Jyotirmoy Bosu} led many of the opposition out of the house. At the end of May the nine states voted. She won eight, and Sanjay’s friends became chief ministers in several of them. Only in Tamil Nadu did {m-g-ramachandran|M. G. Ramachandran} come back.",
      "s": [
       "n-csm-1980-02-19",
       "p-ls-1980-03-11",
       "n-csm-1980-07-28",
-      "w-bhajanlal"
+      "w-presrule",
+      "w-sanjay"
      ]
     }
    ]
   },
   {
    "h": "A red aeroplane",
-   "d": "23 June 1980",
+   "d": "22 and 23 June 1980",
    "p": [
     {
-     "t": "Sanjay loves flying. On a Monday morning he takes up a small sports plane over Delhi and turns loops, much too low. It falls in the quarter of the embassies. He is 33, and his teacher dies with him. In the new Parliament at least a hundred members owe him their seats. His brother {rajiv-gandhi|Rajiv}, a pilot who dislikes politics, lights the fire.",
+     "t": "Sanjay had run those campaigns, and since the spring he was also general secretary of the party. He was 33 and had a son of a hundred days. He loved everything that was fast. Since 1977 he had learnt to fly. That summer a small red sports plane stood at the flying club of Delhi, built for loops and spins, and in the last days he had begun to fly it. He had no licence for this type, TIME found out. On Sunday, 22 June, he took his wife {maneka-gandhi|Maneka} up with him, and then friends of the house.",
      "s": [
       "n-tm-1980-07-07",
-      "n-csm-1980-06-24"
+      "k-ht-sanjay80",
+      "w-sanjay",
+      "w-maneka"
+     ]
+    },
+    {
+     "t": "On Monday he left the house at half past seven and told his mother where he was going. Two minutes before eight he took off with Captain Subhash Saxena, a teacher of the club. For such tricks one had to climb to 1,500 metres. He did not. He flew his loops low over New Delhi. At ten past eight the plane struck a tree and fell beside some huts, not far from his mother’s house. Both men died at once.",
+     "s": [
+      "n-tm-1980-07-07",
+      "k-ht-sanjay80"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The mother",
+   "d": "23 and 24 June 1980",
+   "p": [
+    {
+     "t": "She was told ten minutes later and drove there. The two men had already been cut out of the wreck. She climbed into the ambulance and rode with them, and there she wept. Before the crowd at the hospital she showed nothing. Her eyes were dry, and she spoke comforting words to others. The offices should stay open, she ordered. The shopkeepers closed all the same. On the next evening hundreds of thousands stood there when {rajiv-gandhi|Rajiv}, the elder brother, lit the fire, close to the place where Nehru is remembered.",
+     "s": [
+      "k-ht-sanjay80",
+      "n-csm-1980-06-24",
+      "n-tm-1980-07-07"
+     ]
+    },
+    {
+     "t": "What now? “The party had become a personal vehicle for the Gandhis,” a man who knew it well told a reporter, and there was no second row behind them. All summer it was whispered that she was ill and had lost the will to go on.",
+     "s": [
+      "n-csm-1980-06-24",
+      "n-tm-1980-11-24"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The son who did not want to",
+   "d": "July 1980 to 1982",
+   "p": [
+    {
+     "t": "Rajiv was 35 and flew passengers from town to town for Indian Airlines. Politics had never interested him. Seventy members of Parliament signed a paper that he must come. His wife Sonia fought against it “like a tigress”, as she said later, for him, for the children and for their freedom. “If my mother gets help from it, then I will enter politics,” he said. In 1981 he stood in Amethi, his dead brother’s seat, and won by 2.37 lakh votes.",
+     "s": [
+      "w-rajiv",
+      "k-print-kidwai18",
+      "n-tm-1980-07-07"
+     ]
+    },
+    {
+     "t": "Sanjay’s widow had hoped for a place at Indira Gandhi’s side, and first it had been promised to her. Then Sonia objected, and the offer was taken back. Maneka was 23. Her husband’s friends founded a club in his memory, and she spoke at its meeting in Lucknow although Indira Gandhi had forbidden it. In 1982, after a quarrel, she had to leave the house.",
+     "s": [
+      "k-print-kidwai18",
+      "w-maneka",
+      "k-trib-mathur16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A government that works?",
+   "d": "August to November 1980",
+   "p": [
+    {
+     "t": "The onion had been the easy part. In June settlers from Bengal were killed in great numbers {#6-mandai-1980|in Tripura}. In August police and Muslims clashed {#6-moradabad-1980|in Moradabad}, and the dying went on for months. In {#6-assam-1983|Assam} students had closed the oil pipes, and oil from abroad already ate up 60 of every 100 rupees that India earned outside. Inflation did fall, from 22 percent to 15. But sugar and lentils were too dear for many. A secret report by Australia’s ambassador got into the newspapers. She had “run out of political steam”, it said.",
+     "s": [
+      "n-tm-1980-11-24"
      ]
     }
    ]
@@ -101,12 +316,20 @@
    "d": "September to December 1980",
    "p": [
     {
-     "t": "Prices still climb, and there is unrest in Assam and in Moradabad. In September comes the National Security Act: a year in jail without a trial. In Parliament {ram-jethmalani|Ram Jethmalani} of the BJP and {somnath-chatterjee|Somnath Chatterjee} of the CPI(M) stand on the same side. It passes. It is in force today.",
+     "t": "In September, while Parliament was not sitting, the President signed an order that one could be locked up for a year without a trial. It was needed against those who stirred up hatred between communities and castes, said the government. There was more protection in it than in the law of the Emergency, for three men had to look at every case. Yet one of those who were taken was a member of Parliament. A. K. Roy spoke there for the miners of Dhanbad.",
      "s": [
-      "p-ls-1980-12-16",
-      "p-ls-1980-12-15",
+      "n-tm-1980-11-24",
       "w-nsa",
-      "n-tm-1980-11-24"
+      "k-taxguru-roy"
+     ]
+    },
+    {
+     "t": "In December it came before the Lok Sabha as the National Security Act. They wanted “to substitute suspicion for evidence”, said Ravindra Varma of the Janata Party. {ram-jethmalani|Ram Jethmalani} of the new BJP and {somnath-chatterjee|Somnath Chatterjee} of the CPI(M) pulled at the same rope. Could a man not at least be told at once why he was arrested, asked Geeta Mukherjee. Every change was voted down, with about 180 against 80. Roy went to the Supreme Court, and it let the law stand. It is in force to this day.",
+     "s": [
+      "p-ls-1980-12-15",
+      "p-ls-1980-12-16",
+      "k-taxguru-roy",
+      "w-nsa"
      ]
     }
    ]
@@ -114,7 +337,7 @@
  ],
  "news": [
   {
-   "at": 2,
+   "at": 6,
    "s": [
     "n-tm-1980-01-21"
    ],
@@ -126,7 +349,7 @@
    "front": 2
   },
   {
-   "at": 3,
+   "at": 9,
    "s": [
     "n-csm-1980-02-19"
    ],
@@ -136,7 +359,7 @@
    ]
   },
   {
-   "at": 4,
+   "at": 10,
    "s": [
     "n-csm-1980-06-24"
    ],
@@ -540,6 +763,7 @@
   "somnath-chatterjee",
   "ram-jethmalani",
   "jyotirmoy-bosu",
-  "jagjivan-ram"
+  "jagjivan-ram",
+  "zail-singh"
  ]
 }
