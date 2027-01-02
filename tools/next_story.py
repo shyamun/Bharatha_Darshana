@@ -34,7 +34,7 @@ LINK = re.compile(r"\{(#?)([a-z0-9-]+)\|([^{}|]+)\}")
 STEPS = {"facts": "collecting the facts", "english": "writing the English", "kannada": "writing the Kannada"}
 
 # words of the whole story, from and to, and its parts, from and to
-CENTRE, STATE, CHAPTER = (2000, 3200, 8, 14), (1600, 2800, 7, 13), (2500, 3500, 8, 12)     # an event has about 2,500 words on average
+CENTRE, STATE, CHAPTER = (1800, 3200, 8, 14), (1600, 2800, 7, 13), (2500, 3500, 8, 12)     # about 1,800 words are enough for an event, more where it has more to tell
 BEFORE = {"centre": (1200, 1800, 6, 10), "state": (900, 1500, 5, 8)}     # until 1 January 2027. They count while a page still says "again"
 LONG = (3600, 16)                                         # an event or a person may go up to here when the file says in "long" why they matter so much
 LIVES = [(10, (1500, 2200, 6, 10)), (4, (900, 1400, 5, 8)), (0, (500, 900, 3, 6))]      # by the number of event pages of a person

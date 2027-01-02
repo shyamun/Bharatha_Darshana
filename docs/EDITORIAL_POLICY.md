@@ -70,6 +70,8 @@ Each source has a mark: reference page, newspaper of the time, first-hand docume
 
 - Maps show only coast and rivers. They draw no borders, because the borders of these years changed and some are still disputed.
 - Portraits are shown as they are, only cut to size, with credit and licence. No edited or generated pictures of real people.
+- Where no picture with a free licence exists, a portrait may be used that is free by its age in India: a photograph made before 1958, because the law of that time protected it for 50 years from its making, or a picture printed by the Government or by Parliament more than 60 years ago (Copyright Act, section 28). Its date must be known, or the person must have died before 1958. It is marked “Public domain (India)”, with the book or the page it is taken from. Other countries can count longer: in the USA a picture made after 1945 may still be protected.
+- Parties are shown with their real election symbol, in the party’s own colours where a free picture of that kind exists, mostly cut from its logo or its flag, and otherwise as the black and white drawing of the Election Commission. No symbol is coloured in by us. Groups without a symbol are shown with their flag, their emblem or a photograph. Every picture has its maker and its licence on the About page. A picture under copyright is not used.
 
 ## 12. Plain language
 

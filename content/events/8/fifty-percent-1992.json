@@ -1,5 +1,6 @@
 {
  "id": "fifty-percent-1992",
+ "full": "2027-01-02",
  "chapter": 8,
  "n": 6,
  "when": "16 November 1992 to 8 September 1993",
@@ -19,14 +20,84 @@
  "oneLine": "Nine judges decide whether the backward castes get their share of the government’s jobs. They say yes, and draw two lines: half of the posts stay open, and the well-off families must stand aside.",
  "story": [
   {
-   "h": "The order that sleeps",
-   "d": "October 1990 to November 1992",
+   "h": "A protest near Jhandewalan",
+   "d": "Autumn 1990",
    "p": [
     {
-     "t": "In August 1990 {v-p-singh|V. P. Singh} had {#8-mandal-1990|promised the backward castes 27 per cent}. In October the Supreme Court halted the order. One of those who sued was the lawyer Indra Sawhney, and the case bears that name. Nine judges sit over it. Meanwhile two governments have fallen and a third has begun.",
+     "t": "Indra Sawhney was a young lawyer at the Supreme Court. In 1990 {v-p-singh|V. P. Singh} {#8-mandal-1990|promised the backward castes 27 of every hundred posts} in the service of the Centre, and the universities were in uproar. One student protested near Jhandewalan in Delhi, and she could not forget it. “That changed everything,” she said many years later, “and I decided to fight the case.” Her petition was given the number 930 of that year. Others had gone to court too, but the whole matter bears her name.",
+     "s": [
+      "k-scroll-sawhney19",
+      "k-wire-mandal25",
+      "p-sc-mandal91"
+     ]
+    },
+    {
+     "t": "On 1 October 1990 the judges stopped the order until they had decided. What had they been asked? Whether the state may count by caste when it gives out its posts. And how much it may keep back before nothing is left of the promise that everybody has the same chance. Both promises stand in the Constitution, one beside the other.",
      "s": [
       "k-polis-mandal21",
-      "w-indrasawhney"
+      "w-indrasawhney",
+      "p-sc-mandal92"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where the fifty comes from",
+   "d": "1962 to 1990",
+   "p": [
+    {
+     "t": "The number was older than the quarrel. In 1962 twenty-three young people from Mysore went to the Supreme Court. Six wanted to become doctors, seventeen engineers. But the state kept 68 of every hundred places for the backward classes, the Dalits and the Adivasis. That was too much, said the judges. “Speaking generally and in a broad way, a special provision should be less than 50%.” How much less would depend on the case, they added. It was meant as a rough measure, and it became a wall.",
+     "s": [
+      "p-sc-balaji62",
+      "k-ipl-balaji21"
+     ]
+    },
+    {
+     "t": "{b-p-mandal|B. P. Mandal} kept to it when he wrote his report. By his count the backward castes were 52 of every hundred Indians. But 22.5 places already belonged to the Dalits and Adivasis. So he could ask for no more than 27. Together that made 49.5, a hair’s breadth below the line.",
+     "s": [
+      "k-scroll-krishnan18",
+      "w-mandalcomm"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What does the government want?",
+   "d": "1991 to August 1992",
+   "p": [
+    {
+     "t": "While the case was waiting, the governments changed. V. P. Singh fell, {chandra-shekhar|Chandra Shekhar} came and went, and in June 1991 {p-v-narasimha-rao|P. V. Narasimha Rao} took over. The judges now wanted to know whether he still stood by the order. In July {ram-vilas-paswan|Ram Vilas Paswan} complained in the Lok Sabha that the court was being told one thing one day and another the next. In August the government asked for two months to think it over.",
+     "s": [
+      "w-ge91",
+      "p-ls-1991-07-17",
+      "p-sc-mandal91"
+     ]
+    },
+    {
+     "t": "On 25 September 1991 the answer came, a second order. Among the backward castes the poorer ones should come first. And ten more places of every hundred were to go to poor people of all other castes. But who was poor? The order did not say, and the judges asked for it again and again. In August 1992 V. P. Singh stood up in the house and reminded the government of a promise from January. It was “already August by now”, said Paswan.",
+     "s": [
+      "p-sc-mandal92",
+      "p-ls-1992-08-10"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Nine judges",
+   "d": "1991 and 1992",
+   "p": [
+    {
+     "t": "At first five judges had sat over it. But the court had not always spoken with the same voice on this question, and so they passed it on to nine, to settle it once and for all. So many seldom sit together in India. The Supreme Court Observer counts nineteen such judgments in more than sixty years. For the state of Bihar, where {lalu-prasad|Lalu Prasad} governed, the famous lawyer {ram-jethmalani|Ram Jethmalani} spoke for the order.",
+     "s": [
+      "p-sc-mandal91",
+      "p-sc-mandal92",
+      "k-sco-nine"
+     ]
+    },
+    {
+     "t": "The judges read old papers. They quoted {b-r-ambedkar|B. R. Ambedkar}, who had said that there was no Hindu without a caste. “He is either a Brahmin or a Mahratta or a Kundby or a Kumbhar or a carpenter.” They read in Mandal’s report of two boys, Lallu from the village and Mohan from the city, who sit the same examination. And they wrote of the young people who had died two years before.",
+     "s": [
+      "p-sc-mandal92"
      ]
     }
    ]
@@ -36,20 +107,86 @@
    "d": "16 November 1992",
    "p": [
     {
-     "t": "On 16 November 1992 the court speaks. Six judges are for the order, three against it. Caste may be taken as a sign that a group has been kept back. But all reservations together may not be more than fifty per cent. They hold for the first job, not for promotions. And whoever has already risen among the backward castes gets no share. The judges call these families the “creamy layer”.",
+     "t": "On 16 November 1992 they read out what they had decided. Six were for the order, three against it. Caste may be taken as a sign that a group has been held back, for in India a caste is also a class of people. The 27 per cent stood. But all such places together were not to be more than half. They counted for the first post a person gets, and not for promotion. The ten per cent for the poor of other castes fell. Poverty alone, they said, was not what the Constitution meant.",
      "s": [
       "w-indrasawhney",
-      "k-polis-mandal21"
+      "k-jgu-promo22",
+      "p-sc-mandal92"
+     ]
+    },
+    {
+     "t": "The other three held the whole order to be against the Constitution. {arun-shourie|Arun Shourie}, who fought such places for castes in his books, leaned on them later.",
+     "s": [
+      "w-indrasawhney",
+      "r-shourie-fob06"
      ]
     }
    ]
   },
   {
-   "h": "Who is the cream?",
+   "h": "The carpenter who went to the Gulf",
+   "d": "16 November 1992",
+   "p": [
+    {
+     "t": "Then there was something that the order had not contained. Those who had already made it were to step aside. The judges called them the “creamy layer”, the cream on the milk. The word was not new. In 1976 Justice Krishna Iyer had warned that the well-off in a caste would take all the places for themselves and leave the weakest with nothing. At that time it was only a remark. Now it became law.",
+     "s": [
+      "k-sco-creamy",
+      "w-indrasawhney"
+     ]
+    },
+    {
+     "t": "But how does one tell who has made it? Justice B. P. Jeevan Reddy thought it through with an example. A man from the caste of carpenters goes to the Middle East and works there as a carpenter. In rupees he earns a great deal. But has he risen because of that? At home he is still a carpenter. It is different if he comes to own a factory and others work for him. And whoever becomes one of the high officials of the country no longer needs the help for his children. So money alone was not to decide it, but standing.",
+     "s": [
+      "p-sc-nss07",
+      "p-sc-thakur95"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A fear that nobody had expected",
+   "d": "4 December 1992",
+   "p": [
+    {
+     "t": "The judgment was about the backward castes. But one sentence hit others, the one on promotion. Dalits and Adivasis had been promoted under a quota of their own for a long time. It might go on for five years, the court had said, and after that no more. On 4 December the members of the Lok Sabha were alarmed. Punjab had already sent a circular to its offices, said Paswan. {sharad-yadav|Sharad Yadav} found that somebody wanted to rob the weakest of their rights. The minister said that he would ask his colleague.",
+     "s": [
+      "p-ls-1992-12-04",
+      "k-jgu-promo22"
+     ]
+    },
+    {
+     "t": "Two days later {#8-ayodhya-1992|the mosque of Ayodhya was torn down}, and the country had other worries. Only in June 1995 did Parliament change the Constitution and allow the promotions again, for Dalits and Adivasis alone.",
+     "s": [
+      "k-jgu-promo22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The son of my servant",
    "d": "February to August 1993",
    "p": [
     {
-     "t": "A committee needs less than three weeks to say who counts as well-off. On 10 March 1993 its report is ready. Then nothing happens for months. On 27 August the Lok Sabha loses its patience. The minister {sitaram-kesri|Sitaram Kesri} says that the parties have not answered his letters. {nitish-kumar|Nitish Kumar} of the Janata Dal calls the statement “politically motivated” and leaves the hall.",
+     "t": "Now somebody had to draw up a list of those who were well off. A committee needed less than three weeks. On 10 March 1993 its report was ready. Then months went by. In the debate on 5 August Paswan wanted to know whether a single young person had been given work so far. Others feared for the farmers. Somebody may plough thirty or fifty bighas of land, said a member from Bihar, and still not have enough for food and clothes.",
+     "s": [
+      "p-ls-1993-08-27",
+      "p-ls-1993-08-05"
+     ]
+    },
+    {
+     "t": "Ram Lakhan Singh Yadav, the member for Arrah, saw it otherwise. “If my son and the son of my servant both apply for a single post,” he said, “the preference should be given to the son of my servant.”",
+     "s": [
+      "p-ls-1993-08-05"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Twenty past seven in the evening",
+   "d": "27 August 1993",
+   "p": [
+    {
+     "t": "On 27 August {sitaram-kesri|Sitaram Kesri}, the minister for welfare, read out a statement. He had written to the parties and asked for their views by the 18th. One had answered in time. So it was they who were to blame for the delay. That was too much for the house. One member compared the government to a father who will not give his child the money for a toffee. In the end Kesri wanted to call them all together the very next day. {nitish-kumar|Nitish Kumar} had had enough. At twenty past seven in the evening he walked out with his friends, and a minute later the next ones followed.",
      "s": [
       "p-ls-1993-08-27"
      ]
@@ -57,28 +194,64 @@
    ]
   },
   {
-   "h": "Applied",
-   "d": "8 September 1993",
+   "h": "The first name",
+   "d": "September 1993 to 1999",
    "p": [
     {
-     "t": "On 8 September 1993 the government of {p-v-narasimha-rao|P. V. Narasimha Rao} puts the 27 per cent into force, thirteen years after Mandal’s report. A family with an income above one lakh rupees a year is left out. The limit is raised again and again. Since 2017 it has stood at eight lakh.",
+     "t": "Twelve days later, on 8 September 1993, the 27 per cent came into force. Whoever had parents in the highest class of officials was left out, and so were families with more than one lakh rupees a year. On 20 February 1994 a man named Rajasekhara Achari took up his work as an assistant manager at the commission for the backward classes. He was the first of all.",
      "s": [
       "k-polis-mandal21",
       "w-indrasawhney",
-      "w-creamy"
+      "p-sc-rohith26",
+      "p-ls-1994-05-13"
+     ]
+    },
+    {
+     "t": "It went on slowly. About two hundred young people were turned away from the examination for high officials, because they were said to be too old. In Sambhal the officials would not write out the paper that proved a caste. In August 1994 members complained that only about twelve of every hundred who had passed the first round came from the backward castes. Kerala, on the other hand, wrote into a law that there was no well-off family among its backward castes at all. The Supreme Court had it looked into by a judge and struck that down in 1999.",
+     "s": [
+      "p-ls-1994-05-13",
+      "p-ls-1994-08-19",
+      "p-sc-nss07",
+      "p-sc-kerala96"
      ]
     }
    ]
   },
   {
    "h": "The line moves",
-   "d": "2019 to 2022",
+   "d": "1994 to 2024",
    "p": [
     {
-     "t": "In 2019 Parliament adds ten per cent for poor families of all other castes. That makes more than half. In November 2022 the Supreme Court lets this stand with three votes to two. The fifty per cent of 1992 is no longer a wall. Several states have gone beyond it too, {#8-sixty-nine-1994|Tamil Nadu first of all}.",
+     "t": "And the fifty? {#8-sixty-nine-1994|Tamil Nadu kept 69}. In 2021 five judges refused to touch the line for the Marathas of Maharashtra. In 2023 {#12-bihar-2023|Bihar} went up to 65, and a year later the High Court in Patna struck it down. But in January 2019 {#11-ten-percent-2019|Parliament had changed the Constitution} and given ten per cent to the poor of all other castes, almost what the nine judges had refused to Narasimha Rao. Indra Sawhney found the new law unjust, because it left out the poor of the lower castes. “At present, I have not decided whether I will move the SC,” she said. “I am thinking about it.” Others went. In November 2022 the court let it stand, by three votes to two.",
      "s": [
+      "k-tnm-69",
+      "k-sco-fifty24",
       "w-103rd",
+      "k-scroll-sawhney19",
       "l-pd-ews22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rank 174",
+   "d": "2012 to 2026",
+   "p": [
+    {
+     "t": "Rohith Nathan sat the examination for high officials in 2012. He came in at rank 174 of the whole country, and that was enough for the police service. But he wanted to become a diplomat, and for that he needed a place of the backward castes. No, said the ministry, his father earns too much. The father worked for a computer firm. But the rules of 1993 look first at the post and not at the salary, and for private firms nobody had ever settled which post counts as high. Rohith Nathan went to court in 2014.",
+     "s": [
+      "p-sc-rohith26",
+      "k-lawst-cse26"
+     ]
+    },
+    {
+     "t": "On 11 March 2026 the Supreme Court gave him and others right. Income from a salary alone must not decide it. Five days before, 958 young people had passed the examination of 2025. They had to wait for their posts until November, because the government asked first whether the ruling was meant for them too. It was, said the court. The limit for other income has stood at eight lakh rupees since 2017. A committee of Parliament finds that much too low. And how many people the backward castes really number, nobody has counted since 1931. {#13-caste-census-2025|The next census is to do it}.",
+     "s": [
+      "p-sc-rohith26",
+      "k-imm-cse26",
+      "k-lawst-cse26",
+      "r-swa-layer25",
+      "w-mandalcomm"
      ]
     }
    ]
@@ -400,6 +573,14 @@
   "sitaram-kesri",
   "nitish-kumar",
   "prakash-karat",
-  "arun-shourie"
- ]
+  "arun-shourie",
+  "chandra-shekhar",
+  "b-p-mandal",
+  "ram-vilas-paswan",
+  "lalu-prasad",
+  "ram-jethmalani",
+  "b-r-ambedkar",
+  "sharad-yadav"
+ ],
+ "news": []
 }

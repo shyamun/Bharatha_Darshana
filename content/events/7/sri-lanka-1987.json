@@ -1,5 +1,6 @@
 {
  "id": "sri-lanka-1987",
+ "full": "2027-01-02",
  "chapter": 7,
  "n": 10,
  "when": "29 July 1987 to March 1990",
@@ -31,12 +32,20 @@
  "story": [
   {
    "h": "The island across the water",
-   "d": "Until June 1987",
+   "d": "1948 to 1983",
    "p": [
     {
-     "t": "In Sri Lanka the Tamils of the north fight for a state of their own, because the Sinhalese majority has pushed them aside. Many of the fighters were trained in camps in Tamil Nadu. In the summer of 1987 the army of Sri Lanka besieges the town of Jaffna. On 4 June Indian planes drop food over it. That is also a warning to Colombo.",
+     "t": "Only a narrow strait separates Sri Lanka from the south of India. Three out of four people on the island are Sinhalese, most of them Buddhists. The Tamils live above all in the north and east. After independence the language of the majority became the language of the state, and young Tamils found it harder to get into the universities. They asked for a share in power, and later for a state of their own. In July 1983 Tamil fighters killed thirteen soldiers. Crowds took revenge on Tamils in the cities, and about three thousand were killed.",
      "s": [
+      "w-indolanka",
       "w-ipkf",
+      "k-out-ipkf22",
+      "n-csm-1987-08-10"
+     ]
+    },
+    {
+     "t": "Refugees came over the sea to Tamil Nadu. There fifty million people speak their language. They wanted India to help, and so did both big parties in Madras.",
+     "s": [
       "k-out-ipkf22",
       "n-csm-1987-10-16"
      ]
@@ -44,15 +53,118 @@
    ]
   },
   {
-   "h": "Two signatures",
-   "d": "29 July 1987",
+   "h": "Camps in the south",
+   "d": "1983 to 1987",
    "p": [
     {
-     "t": "{rajiv-gandhi|Rajiv Gandhi} flies to Colombo and signs a treaty with President Jayewardene. The Tamils shall have councils of their own in the north and east, their language shall count, and the fighters shall give up their weapons. India gives up its help for them and promises soldiers to keep the peace. The strongest group, the Tigers of Velupillai Prabhakaran, does not sign. At the farewell a Sri Lankan sailor strikes at Rajiv Gandhi with his rifle.",
+     "t": "And India helped, without saying so. Its secret service trained young Tamils from the island in camps in Tamil Nadu and gave them weapons. It wanted to have a hand in the affair. Pakistan, Israel and others were arming the government in Colombo, and no foreign power was to get a base on the island.",
      "s": [
       "w-indolanka",
-      "w-ipkf",
+      "k-out-ipkf22",
       "n-csm-1987-10-16"
+     ]
+    },
+    {
+     "t": "The strongest of the groups became the Liberation Tigers of Velupillai Prabhakaran. The chief minister in Madras, {m-g-ramachandran|M. G. Ramachandran}, was on his side. When his police once had to take away Prabhakaran’s weapons, the man refused to eat until he got them back. {m-karunanidhi|M. Karunanidhi}, the leader of the opposition there, helped other groups. But in 1986 the Tigers killed the head of one of them. Karunanidhi had phoned and asked them to spare him. It was of no use, and he was shocked.",
+     "s": [
+      "w-indolanka",
+      "k-out-ipkf22",
+      "k-scr-karuna20",
+      "n-csm-1987-10-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Bread from the sky",
+   "d": "June 1987",
+   "p": [
+    {
+     "t": "In the early summer of 1987 the army of Sri Lanka surrounded the Tigers in Jaffna, in the far north. The people in the town had hardly any food and medicine left. On 2 June India sent nineteen fishing boats with supplies, and the navy of Sri Lanka turned them back. Two days later five planes came, guarded by fighters. They dropped twenty-five tons of food over Jaffna. Whoever fired at them would be answered with full force, Delhi had let them know.",
+     "s": [
+      "w-ipkf",
+      "w-indolanka",
+      "k-dm-armtwist21",
+      "k-week-pawan26"
+     ]
+    },
+    {
+     "t": "“A naked violation of our sovereignty”, said President Jayewardene. He asked his friends in the West for help, and nobody came. So he called off his army and began to talk with {rajiv-gandhi|Rajiv Gandhi}.",
+     "s": [
+      "k-dm-armtwist21",
+      "w-indolanka"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A hotel in Delhi",
+   "d": "End of July 1987",
+   "p": [
+    {
+     "t": "An Indian helicopter fetched Prabhakaran from a temple near Jaffna. In a hotel in Delhi the ambassador J. N. Dixit laid the finished treaty before him. It was a treaty between two governments, he said, and not a word could be changed. Prabhakaran did not want it. The Tigers should give up their weapons and get only a promise for it. India was a great power, Dixit is said to have answered, and his was a small group: “You will be destroyed.” For a week nobody let him leave. Then he met Rajiv Gandhi, and it was said that he had agreed. To his own people he spoke of playing games.",
+     "s": [
+      "k-ada-mgr17",
+      "n-csm-1987-08-10",
+      "k-tnm-swamy22"
+     ]
+    },
+    {
+     "t": "In Delhi, too, somebody warned. Let the Tamils and the Sinhalese sign it, and not India, said {p-v-narasimha-rao|P. V. Narasimha Rao}, who had been foreign minister. Another wanted to keep Prabhakaran in India until his men had handed over most of their weapons. Neither was listened to.",
+     "s": [
+      "k-tnm-swamy22"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Two signatures",
+   "d": "29 and 30 July 1987",
+   "p": [
+    {
+     "t": "On 29 July Rajiv Gandhi flew to Colombo. Nobody was allowed in the streets, and still thousands were there. They burned buses and shouted against the treaty. Buddhist monks led them. The police and the army shot dead 137 people on that day, writes a newspaper in Colombo. In the afternoon the two men signed. The island stays one state. But the provinces get councils of their own, north and east are joined for the time being, and Tamil becomes an official language. Within 72 hours after the end of the fighting all groups hand over their weapons. India stands surety for it, and sends soldiers if Colombo asks for them. And no foreign navy may use the great harbour of Trincomalee.",
+     "s": [
+      "k-dm-armtwist21",
+      "k-dm-accord26",
+      "p-mea-accord87",
+      "n-csm-1987-08-10"
+     ]
+    },
+    {
+     "t": "Why only now, and only under pressure, Jayewardene was asked. He had lacked the courage for it, he answered, and the intelligence. On the next day Rajiv Gandhi walked past a line of sailors. One of them swung his rifle and struck at his head. He ducked, and it hit his shoulder.",
+     "s": [
+      "k-dm-accord26",
+      "k-dm-armtwist21",
+      "n-csm-1987-07-31"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Coconut water",
+   "d": "August and September 1987",
+   "p": [
+    {
+     "t": "At that hour the first three thousand Indian soldiers were already landing near Jaffna. They had come without heavy weapons. People brought them coconut water and sweets. The Tigers handed over some old rifles at a ceremony, and hid the rest. In the south young Sinhalese were furious about the foreign soldiers. In August somebody threw two hand grenades at the President in the Parliament of Colombo. He escaped, but a minister died.",
+     "s": [
+      "n-csm-1987-07-31",
+      "k-week-pawan26",
+      "k-tnm-swamy22",
+      "n-csm-1987-08-10",
+      "k-dm-accord26"
+     ]
+    },
+    {
+     "t": "“India now is Jayewardene’s sword arm, champion of Tamil rights, and mediator - all in one”, wrote the columnist B. G. Verghese in Delhi. Could that go well? The soldiers must not stay “a day longer than necessary”, an editor demanded.",
+     "s": [
+      "n-csm-1987-08-10"
+     ]
+    },
+    {
+     "t": "In September one of the Tigers’ young leaders sat down before the great temple of Jaffna and refused to eat. He had five demands, and he put them to India: no new police stations, no new Sinhalese settlements in the north. Thousands came to see him. After twelve days he was dead. From then on many Tamils hated the soldiers whom they had welcomed.",
+     "s": [
+      "w-thileepan",
+      "w-ipkf"
      ]
     }
    ]
@@ -62,39 +174,133 @@
    "d": "October 1987",
    "p": [
     {
-     "t": "The secret services had promised that the Tigers would hand over their arms within three days. They do not. On 10 October the Indian army attacks them in Jaffna. Soldiers who jump from helicopters over the university fall into a trap, and 29 die there. On 22 October more than seventy people are killed in the hospital of the town, among them doctors and patients, as Indian soldiers storm it.",
+     "t": "At the beginning of October the army of Sri Lanka held a group of Tigers prisoner, among them two of their commanders. They took their own lives. For the Tigers the peace was now over, and they attacked Sinhalese civilians. On 10 October Rajiv Gandhi gave the order to take their weapons by force. In three days everything would be over, the secret services and the chief of the army had said. After all, India itself had trained these boys. The officers got maps from the thirties.",
      "s": [
-      "k-out-ipkf22",
+      "k-week-pawan26",
+      "w-ipkf",
       "n-csm-1987-10-16",
-      "w-ipkf"
+      "k-out-ipkf22",
+      "k-pion-mehta26"
+     ]
+    },
+    {
+     "t": "In the night of the 12th helicopters were to drop soldiers over the university of Jaffna and catch Prabhakaran there. But the Tigers had been listening to the radio of the Indians. Their machine guns stood on the roofs. Only seven helicopters got through. Of thirty men of one regiment one survived. About seventy Indians died in that one night.",
+     "s": [
+      "k-week-pawan26",
+      "n-csm-1987-10-16"
      ]
     }
    ]
   },
   {
-   "h": "Two and a half years",
-   "d": "1988 to 1990",
+   "h": "“The Indians are capturing a shadow”",
+   "d": "October 1987",
    "p": [
     {
-     "t": "Out of a few thousand men become almost eighty thousand. The Tigers do not give up. Tamils accuse the Indians of killings and disappearances. In the south of the island young Sinhalese take up arms as well, embittered by the treaty and the foreign soldiers. The new President, Premadasa, wants them gone. {v-p-singh|V. P. Singh}, Prime Minister from December 1989, calls them home. The last units leave in March 1990.",
+     "t": "Then the fourth largest army of the world fought for a town street by street. The Tigers had laid mines everywhere. Half of the people of the region fled, into schools and temples. Electricity, water and bread were gone. On 22 October soldiers stormed the hospital, in which they believed the Tigers to be, and more than seventy people were killed there, among them doctors and patients. India spoke of crossfire, and of people used as shields.",
+     "s": [
+      "n-csm-1987-10-16-p2",
+      "n-csm-1987-10-28",
+      "w-ipkf",
+      "k-week-pawan26"
+     ]
+    },
+    {
+     "t": "It took twenty days, and then India held the town. “They have been shelling worse than the Sri Lankan government has done in the past”, a priest told American reporters. He was looking after 1,500 refugees in his church. Another refugee hated the Tigers just as much. They had missed their chance for peace, he said. Prabhakaran had long gone, in a sarong and sandals, people said. “The Indians are capturing a shadow”, said a politician of the town.",
+     "s": [
+      "n-csm-1987-10-28",
+      "k-week-pawan26"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "A question in Parliament",
+   "d": "November 1987",
+   "p": [
+    {
+     "t": "In November the Lok Sabha talked about it. “Do you need tanks, planes, helicopters, gunships and thousands of troops to disarm a few LTTE?”, asked a member from Madras. {datta-samant|Datta Samant} from Bombay reckoned that the war cost three crore rupees a day. {indrajit-gupta|Indrajit Gupta} of the CPI asked the government to stop shooting first. K. Natwar Singh answered for it. “We have never called LTTE our enemies”, he said. One fought only so that they would come back to the table.",
+     "s": [
+      "p-ls-1987-11-11"
+     ]
+    },
+    {
+     "t": "Outside the house an old professor of world politics gave other advice. He thought of America and Vietnam. “It is better to admit a mistake and cut one’s losses before it becomes too late.”",
+     "s": [
+      "n-csm-1987-10-16"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The long war",
+   "d": "1988 and 1989",
+   "p": [
+    {
+     "t": "The Tigers went into the jungle, and the soldiers after them. In the end almost eighty thousand of them stood on the island. They won no decisive battle there. And the civilians suffered from both. Tamils later listed more than ten thousand people who were killed or disappeared in those years. Some Indian soldiers were punished for rape, with dismissal and six months or a year of prison. In August 1989 more than fifty people were killed in one coastal town within three days, and over a hundred houses and shops burned. India never published a count of its own.",
      "s": [
       "w-ipkf",
-      "w-indolanka",
+      "k-week-pawan26"
+     ]
+    },
+    {
+     "t": "What were the soldiers there for? An officer who later became chief of the army writes that nobody had told them clearly. They were to keep a peace between the army of Sri Lanka and the Tigers, and now they were at war with one of the two. Such a quarrel can only be settled by politics, says the general who commanded them, and only by the government of the country itself. Nobody had thought of how to get out again.",
+     "s": [
       "k-out-ipkf22"
      ]
+    },
+    {
+     "t": "Something was achieved as well. A council for the north and east was elected, and about two out of three voters came, says the Indian general Kalkat. But in the south young Sinhalese rose against their own government, because it had let the foreigners in. And the new President Premadasa wanted the Indians gone so badly that he talked with the Tigers and had weapons sent to them, says Kalkat.",
+     "s": [
+      "k-out-ipkf22",
+      "w-indolanka",
+      "k-dm-armtwist21",
+      "k-pion-mehta26"
+     ]
     }
    ]
   },
   {
-   "h": "Sriperumbudur",
-   "d": "21 May 1991",
+   "h": "Nobody at the harbour",
+   "d": "December 1989 to March 1990",
    "p": [
     {
-     "t": "Of the Indian soldiers 1,165 did not come back alive. On 21 May 1991 a suicide bomber of the Tigers kills Rajiv Gandhi at a meeting near Madras. The war on the island goes on until 2009. The councils that the treaty promised still exist.",
+     "t": "{v-p-singh|V. P. Singh} became Prime Minister in December 1989 and ordered everybody home. On 24 March 1990 the last ship put in at Madras. Karunanidhi, now the chief minister, did not come to the harbour. Once he had asked for these soldiers himself. Then he had demanded that they be called home, and now he refused to receive them. On banners the peacekeeping force was called a killing force. The Prime Minister did not come either. The soldiers were flown to Delhi and thanked there.",
+     "s": [
+      "k-tri-mehta25",
+      "k-scr-karuna20",
+      "w-ipkf"
+     ]
+    },
+    {
+     "t": "1,157 of them had died, by the army’s count, and more than three thousand had been wounded. “They came as proud soldiers. They leave as proud soldiers”, said General Kalkat.",
+     "s": [
+      "k-week-pawan26",
+      "k-tri-mehta25"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What remained",
+   "d": "1991 until today",
+   "p": [
+    {
+     "t": "The Tigers feared that Rajiv Gandhi could return to power and send soldiers once more. On 21 May 1991 {#8-rajiv-killed-1991|a woman with a bomb killed him} near Madras, and with him many others. After that hardly anybody in India wanted to hear of the Tigers. In 2009 the army of Sri Lanka defeated them, and Prabhakaran died. Many thousands of Tamil civilians died with the last of his men.",
      "s": [
       "w-ipkf",
       "w-indolanka",
-      "w-slwar"
+      "k-out-ipkf22",
+      "k-tnm-swamy22"
+     ]
+    },
+    {
+     "t": "The councils of 1987 still exist, with little power. In Colombo a wall bears the names of the dead Indian soldiers. In India their widows and comrades asked for decades to have them remembered on an official day. It happened in January 2026. And whenever somebody proposes to send Indian soldiers to a foreign war, somebody else says: Sri Lanka.",
+     "s": [
+      "w-ipkf",
+      "k-pion-mehta26",
+      "k-tri-mehta25",
+      "k-out-ipkf22"
      ]
     }
    ]
@@ -102,7 +308,7 @@
  ],
  "news": [
   {
-   "at": 3,
+   "at": 7,
    "s": [
     "n-csm-1987-10-16"
    ],
@@ -480,6 +686,9 @@
   "v-p-singh",
   "indrajit-gupta",
   "datta-samant",
-  "george-fernandes"
+  "george-fernandes",
+  "m-g-ramachandran",
+  "p-v-narasimha-rao",
+  "m-karunanidhi"
  ]
 }

@@ -11,17 +11,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 80 more, on 2 January 2027.
+**Finished last:** The event *Fifty-nine clauses* (Chapter 5), the event *Every day a few more* (Chapter 5, Punjab), the event *Peace, signed by the brother* (Chapter 5, Nagaland), the event *The tailor and the farmer* (Chapter 5, Telangana), the event *The minister in the front row* (Chapter 5, Maharashtra) and 118 more, on 2 January 2027.
 
 **Next:**
 
-1. The event *Winding-up charges* (Chapter 7).
-2. The event *Peacekeepers at war* (Chapter 7).
-3. The event *Twenty-four days* (Chapter 7).
-4. The event *Power to the village* (Chapter 7).
-5. The event *From 414 to 197* (Chapter 7).
+1. The event *The desert shakes* (Chapter 9).
+2. The event *269 to 270* (Chapter 9).
+3. The event *The peaks above the road* (Chapter 9).
+4. The event *A week in Kandahar* (Chapter 9).
+5. The event *Has it failed us, or we it?* (Chapter 9).
 
-**How far:** 193 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 15 of 26. Chapter 13: 32 of 32.
+**How far:** 231 of 355. Chapter 1: 19 of 19. Chapter 2: 23 of 23. Chapter 3: 24 of 24. Chapter 4: 31 of 31. Chapter 5: 22 of 22. Chapter 6: 27 of 27. Chapter 7: 26 of 26. Chapter 8: 27 of 27. Chapter 13: 32 of 32.
 
 ### Pages of the chapters
 
@@ -51,17 +51,17 @@ Only the **story** of a page grows. The numbers, the days, the two sides, the vo
 
 **Being worked on:** Nothing at the moment.
 
-**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 144 more, on 31 December 2026.
+**Finished last:** The part of *The Congress* for 1942–1947, the part of *The Congress* for 1947–1950, the part of *The Congress* for 1950–1964, the part of *The Congress* for 1964–1975, the part of *The Congress* for 1975–1977 and 145 more, on 31 December 2026.
 
 **Next:**
 
 1. The part of *The Bharatiya Jana Sangh* for 1984–1989.
-2. The part of *The Hindu Mahasabha* for 2024–2026.
-3. The part of *The Naxalites and Maoists* for 1950–1964.
-4. The part of *The Janata Dal and its heirs* for 1977–1984.
-5. The part of *The VHP and the Bajrang Dal* for 1950–1964.
+2. The part of *The Bharatiya Jana Sangh* for 1989–1998.
+3. The part of *The Hindu Mahasabha* for 2024–2026.
+4. The part of *The Naxalites and Maoists* for 1950–1964.
+5. The part of *The Janata Dal and its heirs* for 1977–1984.
 
-**How far:** 150 of 156. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 11 of 11. The Bharatiya Jana Sangh: 5 of 6. The Muslim League: 9 of 9. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 6. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 4 of 5. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 9 of 9. The Shiv Sena: 8 of 9. The National Conference: 6 of 6. The Trinamool Congress: 4 of 4.
+**How far:** 151 of 158. The Congress: 13 of 13. The BJP: 11 of 11. The CPI(M): 11 of 11. The RSS: 13 of 13. The CPI: 11 of 11. The Bharatiya Jana Sangh: 5 of 7. The Muslim League: 10 of 10. The Janata Party: 4 of 4. The Hindu Mahasabha: 5 of 6. The Naxalites and Maoists: 6 of 7. The Socialists: 8 of 8. The Janata Dal and its heirs: 4 of 5. The VHP and the Bajrang Dal: 6 of 7. The Swatantra Party: 2 of 2. The parties of Ambedkar and the BSP: 4 of 4. The Dravidian movement: 11 of 11. The Akali Dal: 8 of 8. The Shiv Sena: 8 of 9. The National Conference: 7 of 7. The Trinamool Congress: 4 of 4.
 <!-- end of progress -->
 
 This part is for whoever opens the file: what is being worked on and where, what was finished last, what comes next. It is brought up to date **when a piece begins and when it is finished**, in the same commit. It is no list of its own: what is being worked on comes from the claims in `work/`, what is finished from the marks in the files, and the order from section 8. Each kind has its own lines, so that two branches do not change the same ones.
@@ -103,7 +103,7 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 | Piece | Today | Told in full | Parts | File |
 |---|---|---|---|---|
-| Event at the Centre (187) | about 320 words | 2,000 to 3,200 | 8 to 14 | `story` in `content/events/<n>/<id>.json` |
+| Event at the Centre (187) | about 320 words | 1,800 to 3,200 | 8 to 14 | `story` in `content/events/<n>/<id>.json` |
 | Story from a state (168) | about 300 | 1,600 to 2,800 | 7 to 13 | the same |
 | Person on 10 or more event pages (58) | a profile of about 75 words, 105 people also have a life of about 460 | 1,500 to 2,200 | 6 to 10 | `story` in `content/lives/<id>.json` |
 | Person on 4 to 9 (72) | the same | 900 to 1,400 | 5 to 8 | the same |
@@ -113,7 +113,7 @@ The numbers are a guide. Facts make the length, never the other way round.
 
 The full story **replaces** the short one in the same place. There is no short and long version side by side: the brief one is already in the tab Events. A finished piece gets `"full"` with the day in its file, like `"full": "2026-12-30"`. That mark is the progress list, and it tells the check which lengths count. Where [CONTRIBUTING.md](CONTRIBUTING.md) still gives a shorter length, this file counts.
 
-**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. On 1 January 2027 he added that all events on the list are important and that an event should have **about 2,500 words on average**. So the weight of an event decides where it lies in its range: one that turned the way of the whole country, or of a state for good, goes above the average, a smaller one may stay below it. The heaviest may have up to 3,600 words in 16 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
+**How much does it matter?** The owner wants every event told “with relevance and importance”, and longer “if it is that important”. On 1 January 2027 the owner added that all events on the list are important, and on 2 January 2027 settled the length: **about 1,800 words are enough for an event, and 2,000 or more only where it has more to tell**. Then it may be much longer. So the facts and the weight of an event decide where it lies in its range: one that turned the way of the whole country, or of a state for good, usually has more to tell. The heaviest may have up to 3,600 words in 16 parts, and so may the life of a person who did that. The file then says why: `"long": "the reason in one sentence"`. It needs the facts for it, about 100 for 3,000 words.
 
 **Is it big and disputed?** A riot, a scam, a court case: for these the owner asked on 2 January 2027 for more context and facts. Such an event says what was alleged and who alleged it, who investigated and what they found, whether somebody was given a clean chit and by whom, what the courts said in brief, and where the case stands today. It may be longer than 2,000 words for that. Nobody who is only accused is called guilty (docs/EDITORIAL_POLICY.md, rule 8).
 
@@ -173,7 +173,7 @@ Save after steps 3, 4 and 6 as well, and write the word that says where you are 
 
 The owner wants only groups that were “important and relevant for many years” or “very influencing”, and those “much more”, with “almost all events”.
 
-**The list of all of them** is the tab Parties, `content/parties.json`: every party and group that acts in the stories of this site or governs a state, with its years, its election symbol and one to three sentences. A symbol needs a source, best a list of the Election Commission, and its years only where a source gives them. The drawings are in `assets/js/symbols.js`; they are made for this site and are not the Commission's artwork. A group that never stood in an election has none, and the page says so. When a group gets its page, the entry leads there by its `group`.
+**The list of all of them** is the tab Parties, `content/parties.json`: every party and group that acts in the stories of this site or governs a state, with its years, its election symbol and one to three sentences. A symbol needs a source, best a list of the Election Commission, and its years only where a source gives them. The pictures are listed in `content/symbols.json` with their maker and licence; `icon` is the name of a picture there. A group that never stood in an election has none, and the page says so; its `mark` is a picture of its flag, its emblem or its people. When a group gets its page, the entry leads there by its `group`.
 
 **Who gets a page:** a party or organisation that shaped the country, or ruled or moved a state, for about twenty years or longer, or that turned its course once and for all. It must act in the stories of this site, not only comment on them. A smaller group gets no page. It is explained in half a line where it appears.
 
@@ -210,8 +210,9 @@ The preparation (pull request 13) and three samples (pull request 14: Quit India
 
 | Part | Pieces | Order | Branch |
 |---|---|---|---|
-| **Events** | 355 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/events-in-full` |
-| **Pages of the chapters** | 13 | each when all its events are told in full | the same |
+| **Events, Chapters 1 to 10** | 259 | chapter by chapter, in each first the events at the Centre, then the stories from the states | `claude/events-in-full` |
+| **Events from the end, Chapters 13, 12 and 11** | 96 | Chapter 13 first, then 12, then 11, in each the same order | `claude/events-from-the-end`, begun from `claude/events-in-full` |
+| **Pages of the chapters** | 13 | each when all its events are told in full | `claude/events-in-full` |
 | **People** | the famous and influential ones, 160 of the 308 | the list below | `claude/expand-parties` |
 | **Parties and groups** | 20 pages, in each one part for every chapter that names the group | the order of `tools/groups.json`, in each the chapters in their order | the same |
 
@@ -232,7 +233,8 @@ The session writes them and the parties in turns: first the prime ministers and 
 **So that the two do not get in each other’s way:**
 
 - The events session writes in `content/events/` and `content/chapters/`, the people session in `content/lives/`, `content/groups/` and `content/parties.json`. Whoever finds a wrong fact on a page of the other part corrects that one fact and names it in [Changes.md](Changes.md), as rule 9 of section 4 says.
-- Each part has its own branch and its own pull requests, begun from `main` and never from the branch of the other.
+- Each part has its own branch and its own pull requests, begun from `main` and never from the branch of the other. The one exception are the two sessions on the events.
+- Since 2 January 2027 two sessions tell the events. One goes on with Chapters 7 to 10, the other begins at the end with Chapter 13 and stops after Chapter 11. Neither changes an event page in the part of the other: a wrong fact found there is named in Changes.md. Each writes an entry of its own in Changes.md.
 - An event links people and a life links events as always, whether the other page is told in full already or not.
 - When something of the other part has gone live, bring it in with `python3 tools/bring_main.py`. It makes the made files again, keeps the new sources of both, and names what is left to settle by hand. For a page the version of the session whose part it is counts. In [Changes.md](Changes.md) both entries stay, and the later one takes the next number.
 - If two sessions ever work on the same part, they share its branch, and the claims keep them apart.
@@ -271,3 +273,6 @@ What the owner decided:
 - 31 December 2026: “dont stop until you hit a limit and restart again when it get reset”. So the people’s session goes from one piece straight to the next. A question to him, an open pull request or a merge that waits for his word does not stop the writing.
 - 1 January 2027, about the length of the events: “those are very inportant events so based on the relevence and importance(i think all events what we have listed are important) make it longer as per the initial instruction like 2.5k words on avg continue dont stop after each chapter unless you have something to say or need any input”. So Chapters 2 and 3 are made longer first, then Chapters 4 to 13 follow, one piece straight after the other. Section 3 has the new lengths.
 - 2 January 2027, about the big and disputed events: “For big and disputed events (riots, scams, court cases), give more context and facts: the allegations and who made them, the investigations, any clean chit and who gave it, the court judgments in brief, and where the case stands today. These may be longer than 2,000 words.” It holds for every event told after that day, and the disputed ones of Chapter 13 told before are looked at again. Section 3 says it too.
+- 2 January 2027: he sets up a second session for the events, which works from the last chapter backwards. Where the two parts meet, between Chapters 10 and 11, was not his choice but a proposal.
+- 2 January 2027, about the length, which replaces the 2,500 words of the day before: “1800 is also fine try to reach 2000 words only if that event has more info (if more info you can go higher numbers also no problem) otherwise 1800 is enough”.
+- 2 January 2027, about the live site: “after 7 go live after merging and after each chapter merge for 8th 9th 10th”. So the branch `claude/events-in-full` goes into `main` after each of these four chapters, without another question. This holds for that branch and these chapters only.

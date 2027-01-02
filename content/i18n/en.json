@@ -278,7 +278,8 @@
  "group.camp.outside": "This history places this group outside the two camps.",
  "parties.title": "Political parties and groups",
  "parties.lead": "Every party and organisation that plays a part in this history or governs a state: when it was there, its election symbol, and the events in which it is named. The most important ones have their whole story as well, and it grows chapter by chapter.",
- "parties.drawn": "The symbols are simple drawings made for this site, not the artwork of the Election Commission. Which symbol belongs to which party comes from the lists of the Commission, as far as they were found.",
+ "parties.drawn": "These are the real symbols. Where a picture in the party’s own colours was found that is free to use, it is shown, mostly taken from the logo or the flag of the party. The others are the black and white drawings of the Election Commission, or were drawn after them by users of Wikimedia Commons. A group without a symbol is shown with its flag, its emblem or a photograph. Only the horse of the Kerala Congress and the flower of the hill leaders were drawn for this site. Which symbol belongs to which party comes from the lists of the Commission, as far as they were found.",
+ "parties.credits": "Where each picture comes from",
  "parties.country": "In the whole country",
  "parties.country.short": "Whole country",
  "parties.country.text": "Parties that stand in many states.",
@@ -328,6 +329,8 @@
  "about.lead": "Politics is not only what happened. It is also the story you were told about it. This site first tells what happened. Then it lets the two big camps of Indian politics speak about the same facts.",
  "about.pictures": "Pictures of people",
  "about.pictures.text": "From Wikimedia Commons, made smaller to load quickly. Each link opens the original file.",
+ "about.symbols": "Symbols, flags and pictures of parties",
+ "about.symbols.text": "From Wikimedia Commons as well, cut to size. Each line gives the parties that have the symbol or had it, who made the picture, and its licence.",
 
  "error.title": "This page could not be opened",
  "error.text": "It may not exist yet, or the connection was lost. Go back to the chapters and try again.",
